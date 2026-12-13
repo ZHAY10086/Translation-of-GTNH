@@ -1,0 +1,104 @@
+name: 0. Nightly Commit To Branch
+
+on:
+  workflow_dispatch:
+    inputs:
+      branch:
+        description: "提交目标分支（留空则取仓库变量 NIGHTLY_COMMIT_BRANCH，再缺省为 Personal-Customization）"
+        required: false
+        type: string
+  schedule:
+    # 中国时间每天凌晨 3 点，避开凌晨 2 点的 Nightly Build
+    - cron: '0 19 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nightly-commit-to-branch
+  cancel-in-progress: false
+
+env:
+  PARATRANZ_TOKEN: ${{ secrets.PARATRANZ_TOKEN }}
+  PARATRANZ_PROJECT_ID: ${{ secrets.PARATRANZ_PROJECT_ID }}
+
+  REPO_PATH: .repo.local.d
+
+jobs:
+  nightly-commit:
+    name: Nightly Commit
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Resolve Target Branch
+        id: target
+        env:
+          INPUT_BRANCH: ${{ inputs.branch }}
+          VAR_BRANCH: ${{ vars.NIGHTLY_COMMIT_BRANCH }}
+        run: |
+          branch="${INPUT_BRANCH:-${VAR_BRANCH:-Personal-Customization}}"
+          echo "TARGET_BRANCH=${branch}" >> "$GITHUB_ENV"
+          echo "### 目标分支：\`${branch}\`" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Setup Compare Repo
+        uses: Kiwi233/Translation-of-GTNH/.github/actions/setup-compare-repo@master
+
+      - name: Checkout Target Branch
+        uses: actions/checkout@v6
+        with:
+          ref: ${{ env.TARGET_BRANCH }}
+          path: ${{ env.REPO_PATH }}
+
+      - name: Setup Bun
+        uses: Kiwi233/Translation-of-GTNH/.github/actions/setup-bun@master
+
+      # 这里不传 --message：工具仅在带 --message 时才会自己 git commit，
+      # 且内容无变化时 commit 会以非零码退出，导致整个步骤失败。
+      # 统一交给最后的 Commit And Push 步骤处理，比较安全。
+      - name: ParaTranz To Quest Book
+        run: >-
+          bun run src/index.ts from-paratranz:quest-book
+          --repo-path='${{ env.REPO_PATH }}'
+
+      - name: ParaTranz To Lang And zs
+        run: >-
+          bun run src/index.ts from-paratranz:lang-zs
+          --repo-path='${{ env.REPO_PATH }}'
+
+      - name: ParaTranz To GT Lang
+        run: >-
+          bun run src/index.ts from-paratranz:gt-lang
+          --repo-path='${{ env.REPO_PATH }}'
+
+      - name: Commit And Push
+        working-directory: ${{ env.REPO_PATH }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git remote set-url origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "- 没有需要提交的更改，跳过" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+
+          now="$(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M:%S')"
+          git add -A
+          git commit -m "[自动化] 夜间同步 ${now}"
+          echo "- 本地提交：${now}" >> "$GITHUB_STEP_SUMMARY"
+
+          for attempt in 1 2 3; do
+            if git push origin "HEAD:${TARGET_BRANCH}"; then
+              echo "- 已推送到 \`${TARGET_BRANCH}\`" >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            echo "第 ${attempt} 次推送失败，拉取远端后重试..."
+            git pull --rebase origin "${TARGET_BRANCH}"
+          done
+
+          echo "- 推送失败：重试 3 次仍未成功" >> "$GITHUB_STEP_SUMMARY"
+          exit 1
