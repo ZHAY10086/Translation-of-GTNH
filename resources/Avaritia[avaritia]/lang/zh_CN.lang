@@ -72,7 +72,7 @@ tile.cluster_opener.name=物质团解压器
 #
 # Tooltips
 tooltip.armok.desc=当手持或置于祭坛中时
-tooltip.armok.desc2=始终存储有等同上限的原始生命源质。
+tooltip.armok.desc2=始终存储有等同上限的原始生命本质。
 tooltip.armok.capacity=容量: %,d LP
 tooltip.crystal_matrix_ingot.desc=这甚至不是最终形态。
 tooltip.neutron_pile.desc=尽量不要去想它。

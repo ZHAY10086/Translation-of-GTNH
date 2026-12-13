@@ -3975,7 +3975,7 @@ gtpp.gui.multiblock.duration.text=持续时间：§c%s§r ticks
 gtpp.gui.multiblock.max_voltage.txt=%s EU/t(*2A) 等级：%s
 gtpp.gui.multiblock.pollution.txt=污染：§c%s§r/秒
 gtpp.gui.atmospheric_reconditioner.slot.conveyor=传送带槽
-gtpp.gui.atmospheric_reconditioner.slot.conveyor.1=§7放入一个相同等级的传送带模块以启用自动化
+gtpp.gui.atmospheric_reconditioner.slot.conveyor.1=§7放入一个相同等级的传送带以启用自动化
 
 gtpp.chat.wireless_charger.mode_change=目前在%s %s。
 gtpp.chat.wireless_charger.mode_info=当前：%s %s
@@ -4216,8 +4216,8 @@ gt.blockmachines.pollutioncleaner.07.tier.single.name=进阶空气回收器
 gt.blockmachines.pollutioncleaner.08.tier.single.name=精密空气回收器
 gt.blockmachines.pollutioncleaner.09.tier.single.name=大气净化者
 gt.blockmachines.pollutioncleaner.10.tier.single.name=生物圈净化者
-gt.blockmachines.pollutioncleaner.desc=确保你不会住在瓜廖尔——耗电：2A\n需要涡轮转子和空气滤网[T1/T2]才能运行\n涡轮转子必须手动放入或更换\n可使用电烙铁切换模式\n低效模式：消除一半污染，涡轮转子的耐久损耗为50%%\n高效模式：消除全部污染，涡轮转子的耐久损耗为100%%\n低效模式下涡轮转子不会损坏\n放入一个相同等级的传送带模块以启用自动化
-gt.blockmachines.pollutioncleaner.chunks.desc=确保你不会住在瓜廖尔——耗电：2A\n会尝试消除周围8个区块中各1/4的污染\n未加载的区块将被忽略\n需要涡轮转子和空气滤网[T1/T2]才能运行\n涡轮转子必须手动放入或更换\n可使用电烙铁切换模式\n低效模式：消除一半污染，涡轮转子的耐久损耗为50%%\n高效模式：消除全部污染，涡轮转子的耐久损耗为100%%\n低效模式下涡轮转子不会损坏\n放入一个相同等级的传送带模块以启用自动化
+gt.blockmachines.pollutioncleaner.desc=确保你不会住在瓜廖尔——耗电：2A\n需要涡轮转子和空气滤网[T1/T2]才能运行\n涡轮转子必须手动放入或更换\n可使用电烙铁切换模式\n低效模式：消除一半污染，涡轮转子的耐久损耗为50%%\n高效模式：消除全部污染，涡轮转子的耐久损耗为100%%\n低效模式下涡轮转子不会损坏\n放入一个相同等级的传送带以启用自动化
+gt.blockmachines.pollutioncleaner.chunks.desc=确保你不会住在瓜廖尔——耗电：2A\n会尝试消除周围8个区块中各1/4的污染\n未加载的区块将被忽略\n需要涡轮转子和空气滤网[T1/T2]才能运行\n涡轮转子必须手动放入或更换\n可使用电烙铁切换模式\n低效模式：消除一半污染，涡轮转子的耐久损耗为50%%\n高效模式：消除全部污染，涡轮转子的耐久损耗为100%%\n低效模式下涡轮转子不会损坏\n放入一个相同等级的传送带以启用自动化
 
 gt.blockmachines.advancedgenerator.geothermalfuel.tier.01.name=基础地热引擎
 gt.blockmachines.advancedgenerator.geothermalfuel.tier.02.name=涡轮地热引擎
