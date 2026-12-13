@@ -15313,7 +15313,7 @@ languagefile {
     S:gt.metaitem.01.32747.tooltip=无线传输红石信号
     S:gt.metaitem.01.32748.name=维护提示覆盖板
     S:gt.metaitem.01.32748.tooltip=附着在多方块结构的控制器方块上。在其需要维护时发出红石信号。
-    S:gt.metaitem.01.32749.name=扇板
+    S:gt.metaitem.01.32749.name=扇板模块覆盖板
     S:gt.metaitem.01.32749.tooltip=阻塞本侧的物品/流体缓存。与机器控制覆盖板共同使用。
     S:gt.metaitem.01.32750.name=太阳能覆盖板
     S:gt.metaitem.01.32750.tooltip=愿太阳常伴你身边

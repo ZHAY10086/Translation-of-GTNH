@@ -5828,7 +5828,7 @@ gt.item.cover.crafting.name=工作台覆盖板
 gt.item.cover.crafting.tooltip=总比木质工作台好
 gt.item.cover.drain.name=排水模块覆盖板
 gt.item.cover.drain.tooltip=吸收流体并收集雨水
-gt.item.cover.shutter.name=扇板
+gt.item.cover.shutter.name=扇板模块覆盖板
 gt.item.cover.shutter.tooltip=阻塞本侧的物品/流体缓存。与机器控制覆盖板共同使用。
 
 ### Solar Panels
@@ -7262,7 +7262,7 @@ achievement.lvmotor.desc=制造一个电动马达（LV）
 achievement.pumpcover=泵
 achievement.pumpcover.desc=制造一个电动泵（LV）
 achievement.closeit=把它关了!
-achievement.closeit.desc=得到一块扇板
+achievement.closeit.desc=得到一块扇板覆盖板
 achievement.slurp=嘶溜嘶溜
 achievement.slurp.desc=制造一台进阶泵 II
 achievement.transport=运输
