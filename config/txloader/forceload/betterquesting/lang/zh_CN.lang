@@ -7106,7 +7106,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAB3Q.desc=现在这种线圈是可选的�
 
 # Quest: An Industrial Mobfarm
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABdQ.name=§6§l工业化怪物农场
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABdQ.desc=§6§l工业屠宰场§r是最新的，并且可能是§l最好的§r刷怪笼+怪物磨床。有了它，你不仅可以在不影响§lTPS§r的情况下获取掉落物，而且§l极其§r高效，颇具风度。%n%n当然了，这也取决于你的剑；它的伤害、抢夺和耐久是仅有的与机器效率有关的属性。§3（不过也可以不用武器，毕竟机器内部还有锥刺！）§r%n%n在允许的情况下，偶尔会生成精英怪，这将消耗§2§l8倍§r的电力，记住这点！%n%n如果你正在使用血魔法的“§c§l苦难之井§r”仪式为你的祭坛提供lp，可以将这个多方块结构与仪式连接，它会自动“生成”并“杀死”怪物，获取生命本质，这样你就不需要含有真正的刷怪笼的装置了！%n%n§l注：§r%n每轮运行将会生产§2§l120L§r液态经验。%n如果多方块结构的动画出现了什么问题，可以使用§5电烙铁§r右键主机以关闭动画。%n阅读它的tooltip！它有一些独特的改善游戏体验的设置，你可能会用到。%n%n[warn]对多方块中的锥刺附魔不会影响机器的效率。[/warn]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABdQ.desc=§6§l工业屠宰场§r是最新的，并且可能是§l最好的§r刷怪笼+怪物磨床。有了它，你不仅可以在不影响§lTPS§r的情况下获取掉落物，而且§l极其§r高效，颇具风度。%n%n当然了，这也取决于你的剑；它的伤害、抢夺和耐久是仅有的与机器效率有关的属性。§3（不过也可以不用武器，毕竟机器内部还有锥刺！）§r%n%n在允许的情况下，偶尔会生成精英怪，这将消耗§2§l8倍§r的电力，记住这点！%n%n如果你正在使用血魔法的“§c§l苦难之井§r”仪式为你的祭坛提供lp，可以将这个多方块结构与仪式连接，它会自动“生成”并“杀死”怪物，获取生命源质，这样你就不需要含有真正的刷怪笼的装置了！%n%n§l注：§r%n每轮运行将会生产§2§l120L§r液态经验。%n如果多方块结构的动画出现了什么问题，可以使用§5电烙铁§r右键主机以关闭动画。%n阅读它的tooltip！它有一些独特的改善游戏体验的设置，你可能会用到。%n%n[warn]对多方块中的锥刺附魔不会影响机器的效率。[/warn]
 
 # Quest: Powderbarrels
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC-Q.name=§6§l火药桶

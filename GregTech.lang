@@ -859,7 +859,7 @@ languagefile {
     S:Material.lftrfuel3=液态氟钍反应堆燃料3
     S:Material.lftrfuelbase=液态氟钍反应堆基燃料
     S:Material.li2co3cao2h2compound=碳酸锂+氢氧化钙复合物
-    S:Material.lifeessence=生命本质
+    S:Material.lifeessence=生命源质
     S:Material.lightfuel=轻燃油
     S:Material.lightnaquadahfuel=轻质硅岩燃料
     S:Material.lightnaquadahfuel.ChemicalFormula=还远远不够
