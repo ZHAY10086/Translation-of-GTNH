@@ -15305,7 +15305,7 @@ languagefile {
     S:gt.metaitem.01.32742.tooltip=无线传输红石信号
     S:gt.metaitem.01.32744.name=工作台覆盖板
     S:gt.metaitem.01.32744.tooltip=总比木质工作台好
-    S:gt.metaitem.01.32745.name=排水道覆盖板
+    S:gt.metaitem.01.32745.name=排水模块覆盖板
     S:gt.metaitem.01.32745.tooltip=吸收流体并收集雨水
     S:gt.metaitem.01.32746.name=红石信号接收器(外)
     S:gt.metaitem.01.32746.tooltip=无线传输红石信号
