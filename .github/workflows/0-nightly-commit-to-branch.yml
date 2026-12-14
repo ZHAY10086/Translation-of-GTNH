@@ -48,6 +48,8 @@ jobs:
         with:
           ref: ${{ env.TARGET_BRANCH }}
           path: ${{ env.REPO_PATH }}
+          # 需要完整历史：要定位上一次同步提交，并以其为三方合并基线
+          fetch-depth: 0
 
       - name: Setup Bun
         uses: Kiwi233/Translation-of-GTNH/.github/actions/setup-bun@master
@@ -70,7 +72,12 @@ jobs:
           bun run src/index.ts from-paratranz:gt-lang
           --repo-path='${{ env.REPO_PATH }}'
 
-      - name: Commit And Push
+      # 关键：导出结果是「ParaTranz 的整份文件」，直接 commit 会把分支上
+      # 只存在于 git、没上传到 ParaTranz 的本地修改覆盖掉。
+      # 因此这里把导出内容做成一个「以本次同步之前的状态为父提交」的提交，
+      # 再把它三方合并进目标分支：ParaTranz 的新译文会合进来，
+      # 本地改过而 ParaTranz 没跟进的条目则保留本地版本。
+      - name: Merge Export Into Branch
         working-directory: ${{ env.REPO_PATH }}
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -81,15 +88,115 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git remote set-url origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
 
-          if [ -z "$(git status --porcelain)" ]; then
-            echo "- 没有需要提交的更改，跳过" >> "$GITHUB_STEP_SUMMARY"
+          now="$(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M:%S')"
+
+          # 上一次同步提交作为合并基线（首个参数为空时退化为以当前 HEAD 为基线）
+          base="$(git log --date-order --format='%H%x09%s' | awk -F'\t' '$2 ~ /^\[自动化\] 夜间同步/ {print $1; exit}')"
+          if [ -z "$base" ]; then
+            base="$(git rev-parse HEAD)"
+            echo "- 未找到历史同步提交，本次以当前 HEAD 作为合并基线" >> "$GITHUB_STEP_SUMMARY"
+          fi
+          echo "- 合并基线：\`${base:0:8}\`" >> "$GITHUB_STEP_SUMMARY"
+
+          git add -A
+          tree="$(git write-tree)"
+          if [ "$tree" = "$(git rev-parse 'HEAD^{tree}')" ]; then
+            echo "- 导出内容与当前分支完全一致，无需提交" >> "$GITHUB_STEP_SUMMARY"
             exit 0
           fi
 
-          now="$(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M:%S')"
-          git add -A
-          git commit -m "[自动化] 夜间同步 ${now}"
-          echo "- 本地提交：${now}" >> "$GITHUB_STEP_SUMMARY"
+          export_commit="$(git commit-tree "$tree" -p "$base" -m "[自动化] 夜间同步 ${now}")"
+          git reset -q --hard HEAD
+
+          if ! git merge --no-ff --no-commit "$export_commit" > /tmp/merge.log 2>&1; then
+            # .lang 是 key=value 结构，逐键三方合并：本地改过且 ParaTranz 未跟进的键保留本地，
+            # 其余键（含 ParaTranz 新增的）按远端来。避免行级冲突把相邻的新条目一起丢掉。
+            cat > /tmp/merge-lang.awk <<'AWK'
+          BEGIN {
+            while ((getline line < ENVIRON["M_BASE"]) > 0) {
+              p = index(line, "=")
+              if (p > 1 && line !~ /^[ \t]*[#!]/)
+                B[substr(line, 1, p - 1)] = substr(line, p + 1)
+            }
+            close(ENVIRON["M_BASE"])
+            while ((getline line < ENVIRON["M_OURS"]) > 0) {
+              p = index(line, "=")
+              if (p > 1 && line !~ /^[ \t]*[#!]/) {
+                k = substr(line, 1, p - 1)
+                O[k] = substr(line, p + 1)
+                if (!(k in seen)) { seen[k] = 1; order[++n] = k }
+              }
+            }
+            close(ENVIRON["M_OURS"])
+          }
+          {
+            p = index($0, "=")
+            if (p == 0 || $0 ~ /^[ \t]*[#!]/) { print; next }
+            k = substr($0, 1, p - 1)
+            if (k in O && (!(k in B) || O[k] != B[k]))
+              print k "=" O[k]
+            else
+              print
+            used[k] = 1
+          }
+          END {
+            for (i = 1; i <= n; i++) {
+              k = order[i]
+              if (k in used) continue
+              if (k in B && O[k] == B[k]) continue
+              print k "=" O[k]
+            }
+          }
+          AWK
+
+            conflicted=""
+            merged_lang=""
+            while IFS= read -r -d '' f; do
+              case "$f" in
+                *.lang)
+                  git show "${base}:${f}" > /tmp/m-base.txt 2>/dev/null || : > /tmp/m-base.txt
+                  git show "HEAD:${f}" > /tmp/m-ours.txt 2>/dev/null || : > /tmp/m-ours.txt
+                  git show "${export_commit}:${f}" > /tmp/m-theirs.txt 2>/dev/null || : > /tmp/m-theirs.txt
+                  M_BASE=/tmp/m-base.txt M_OURS=/tmp/m-ours.txt \
+                    awk -f /tmp/merge-lang.awk /tmp/m-theirs.txt > "$f"
+                  git add -- "$f"
+                  merged_lang="${merged_lang}${f}"$'\n'
+                  ;;
+                *)
+                  git checkout --ours -- "$f"
+                  git add -- "$f"
+                  conflicted="${conflicted}${f}"$'\n'
+                  ;;
+              esac
+            done < <(git diff --name-only -z --diff-filter=U)
+
+            if [ -z "$merged_lang$conflicted" ]; then
+              echo "- 合并失败：$(tail -3 /tmp/merge.log | tr '\n' ' ')" >> "$GITHUB_STEP_SUMMARY"
+              git merge --abort || true
+              exit 1
+            fi
+
+            git add -A
+            {
+              if [ -n "$merged_lang" ]; then
+                echo "- 以下 .lang 文件已逐键合并（本地改动优先，同时保留 ParaTranz 新增条目）："
+                printf '%s' "$merged_lang" | sed 's/^/  - /'
+              fi
+              if [ -n "$conflicted" ]; then
+                echo "- 以下文件非键值结构，冲突处保留本地版本，请人工确认："
+                printf '%s' "$conflicted" | sed 's/^/  - /'
+              fi
+            } >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+          if git diff --cached --quiet; then
+            git merge --abort >/dev/null 2>&1 || git reset -q --hard HEAD
+            echo "- 除冲突条目外没有新内容，本次不产生提交" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+
+          git commit -q -m "[自动化] 夜间同步 ${now}"
+          echo "- 已合并 ParaTranz 更新：${now}" >> "$GITHUB_STEP_SUMMARY"
 
           for attempt in 1 2 3; do
             if git push origin "HEAD:${TARGET_BRANCH}"; then
@@ -97,7 +204,8 @@ jobs:
               exit 0
             fi
             echo "第 ${attempt} 次推送失败，拉取远端后重试..."
-            git pull --rebase origin "${TARGET_BRANCH}"
+            git fetch origin "${TARGET_BRANCH}"
+            git merge --no-edit -X ours "origin/${TARGET_BRANCH}"
           done
 
           echo "- 推送失败：重试 3 次仍未成功" >> "$GITHUB_STEP_SUMMARY"
