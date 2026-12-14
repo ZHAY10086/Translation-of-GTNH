@@ -16,7 +16,7 @@ date: 2026-05-27
 <GameScene wrap="square" align="right">
   <ImportStructureLib controller="gregtech:gt.blockmachines:15557"/>
 </GameScene>
-<Color id="GREEN">地热锅炉</Color> 是一台 IV 级多方块，利用岩浆、绳状熔岩、热冷却液或热太阳能盐的热量，把水蒸发为蒸汽。它还能从岩浆或绳状熔岩中回收少量副产物，但前提是控制器中装有 <Color id="GREEN">岩浆滤网</Color>。<Color id="GREEN">地热锅炉</Color> 不消耗电力，也不消耗传统燃料，但只要供水不足，依旧存在爆炸风险。4 种高温流体配方的输入输出速率全部固定，没有任何调节空间。高温流体会 100% 回收成对应的低温版本，而蒸汽在 [大型蒸汽涡轮](./large_steam_turbine.md) 满效率运行时，也能 100% 回收为蒸馏水，从而形成可持续闭环。你也可以改用蓄水仓供水，再把多余蒸馏水直接销毁。到了 LuV，<Color id="GREEN">地热锅炉</Color> 在蒸汽吞吐方面会被 <Color id="GREEN">超级热交换机</Color> <ItemImage id="gregtech:gt.blockmachines:32017"/> 和 <Color id="GREEN">特大热交换机</Color> <ItemImage id="gregtech:gt.blockmachines:31079"/> 取代。
+<Color id="GREEN">地热锅炉</Color> 是一台 IV 级多方块，利用岩浆、绳状熔岩、热冷却液或热太阳能盐的热量，把水蒸发为蒸汽。它还能从岩浆或绳状熔岩中回收少量副产物，但前提是控制器中装有 <Color id="GREEN">熔岩滤网</Color>。<Color id="GREEN">地热锅炉</Color> 不消耗电力，也不消耗传统燃料，但只要供水不足，依旧存在爆炸风险。4 种高温流体配方的输入输出速率全部固定，没有任何调节空间。高温流体会 100% 回收成对应的低温版本，而蒸汽在 [大型蒸汽涡轮](./large_steam_turbine.md) 满效率运行时，也能 100% 回收为蒸馏水，从而形成可持续闭环。你也可以改用蓄水仓供水，再把多余蒸馏水直接销毁。到了 LuV，<Color id="GREEN">地热锅炉</Color> 在蒸汽吞吐方面会被 <Color id="GREEN">超级热交换机</Color> <ItemImage id="gregtech:gt.blockmachines:32017"/> 和 <Color id="GREEN">特大热交换机</Color> <ItemImage id="gregtech:gt.blockmachines:31079"/> 取代。
 
 <Color id="GREEN">地热锅炉</Color> 与 <Color id="GREEN">大型热交换机（LHE）</Color> <ItemImage id="gregtech:gt.blockmachines:1154"/> 十分相似。区别在于：LHE 吞吐更高、没有副产物、只接受蒸馏水，而且不接受绳状熔岩。换句话说，如果你是为了钽、钨酸盐或金等资源，就用 <Color id="GREEN">地热锅炉</Color>；如果是纯发电，则更偏向使用 <Color id="GREEN">大型热交换机</Color>。
 
@@ -55,7 +55,7 @@ date: 2026-05-27
 <Color id="GREEN">地热锅炉</Color> 每秒会把高温流体转化为对应的低温流体，同时把水转化为蒸汽。产出的蒸汽种类只取决于输入高温流体的种类，并不会随着输入速率变化，因为这些速率全部固定。超出配方需求的多余输入 <Color id="RED">不会</Color> 被消耗。
 
 ## 副产物
-<Color id="GREEN">地热锅炉</Color> 的主要用途之一，就是从岩浆或绳状熔岩中提取副产物。除黑曜石以外，其余副产物都要求控制器内放有 <Color id="GREEN">岩浆滤网</Color>，否则根本没有产出机会。岩浆滤网初始有 100 点耐久，每次运行有 1/30 的概率损失 1 点耐久。也就是说，一个岩浆滤网的平均寿命约为 3000 次运行，也就是 50 分钟。热冷却液和热太阳能盐不会产出任何副产物，因此也完全用不上岩浆滤网。无论是否装有滤网，蒸汽本身照常产出。
+<Color id="GREEN">地热锅炉</Color> 的主要用途之一，就是从岩浆或绳状熔岩中提取副产物。除黑曜石以外，其余副产物都要求控制器内放有 <Color id="GREEN">熔岩滤网</Color>，否则根本没有产出机会。熔岩滤网初始有 100 点耐久，每次运行有 1/30 的概率损失 1 点耐久。也就是说，一个熔岩滤网的平均寿命约为 3000 次运行，也就是 50 分钟。热冷却液和热太阳能盐不会产出任何副产物，因此也完全用不上熔岩滤网。无论是否装有滤网，蒸汽本身照常产出。
 
 岩浆来源包括 <Color id="GREEN">永燃瓮</Color> <ItemImage id="ThaumicExploration:everburnUrn"/>、Ross128b 上的 <Color id="GREEN">流体钻机</Color> <ItemImage id="gtneioreplugin:blockDimensionDisplay_Rb"/>，以及由 <Color id="GREEN">激化蜂窝</Color> <ItemImage id="Forestry:beeCombs:2"/> 提取的磷。三者之中，<Color id="GREEN">永燃瓮</Color> 是最优方案，因为它不需要电力，也能直接和 <Color id="GREEN">地热锅炉</Color> 放在一起。
 

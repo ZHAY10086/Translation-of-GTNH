@@ -7230,7 +7230,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAGCQ.desc=自动采矿机很不错，但�
 
 # Quest: Thermal Boiler - Lava you long time
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAH6w.name=§6§l地热锅炉-爱（Lava-Love）你一万年
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAH6w.desc=如果你想获得岩浆中的能量和副产物，地热锅炉是完美的解决方案。它可以极快地处理岩浆并产生蒸汽，并且岩浆滤网会提供离心出的岩浆副产物。副产物可以提供大量的铜、银、金、锡、钽和钨酸盐。这相比现在常规的岩浆离心处理，可以产出更棒的产物。%n%n与大型热交换机配合可获得更高的效率。  大型热交换机可以将普通岩浆转化成绳状熔岩，而绳状熔岩可以在地热锅炉里产出蒸汽以及副产物，一举两得！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAH6w.desc=如果你想获得岩浆中的能量和副产物，地热锅炉是完美的解决方案。它可以极快地处理岩浆并产生蒸汽，并且熔岩滤网会提供离心出的岩浆副产物。副产物可以提供大量的铜、银、金、锡、钽和钨酸盐。这相比现在常规的岩浆离心处理，可以产出更棒的产物。%n%n与大型热交换机配合可获得更高的效率。  大型热交换机可以将普通岩浆转化成绳状熔岩，而绳状熔岩可以在地热锅炉里产出蒸汽以及副产物，一举两得！
 
 # Quest: Electrum Flux Coil Upgrade
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHGQ.name=§6§l升级通流琥珀金线圈
