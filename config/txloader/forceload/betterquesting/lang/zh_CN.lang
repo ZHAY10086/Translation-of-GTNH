@@ -2369,7 +2369,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHdQ.desc=超级箱III实在太可笑了�
 
 # Quest: Separating Molecules
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHgQ.name=§5§l分子分离器
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHgQ.desc=大部分的离心机的配方很慢。你最好升级一下机器了。%n%n除了普通的矿物处理与甲烷制造以外，你还可以离心很多有趣的东西。荧石粉，红石，灵魂沙，岩浆，灰，行星尘，压缩空气等等。请多多留意一下。%n%n译者注： 由于熔岩岩浆和末影黏浆mod本身就有流体，所以NEI中直接对该流体查看用途是搜不出来的，可以通过对相应单元查看用途，可以看到GT版本的这两种流体。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHgQ.desc=大部分的离心机的配方很慢。你最好升级一下机器了。%n%n除了普通的矿物处理与甲烷制造以外，你还可以离心很多有趣的东西。荧石粉，红石，灵魂沙，岩浆，灰，行星尘，压缩空气等等。请多多留意一下。%n%n译者注： 由于绳状熔岩和末影黏浆mod本身就有流体，所以NEI中直接对该流体查看用途是搜不出来的，可以通过对相应单元查看用途，可以看到GT版本的这两种流体。
 
 # Quest: Getting Your First Platinum
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI9w.name=§5§l获得第一块铂锭
@@ -7230,7 +7230,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAGCQ.desc=自动采矿机很不错，但�
 
 # Quest: Thermal Boiler - Lava you long time
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAH6w.name=§6§l地热锅炉-爱（Lava-Love）你一万年
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAH6w.desc=如果你想获得岩浆中的能量和副产物，地热锅炉是完美的解决方案。它可以极快地处理岩浆并产生蒸汽，并且岩浆滤网会提供离心出的岩浆副产物。副产物可以提供大量的铜、银、金、锡、钽和钨酸盐。这相比现在常规的岩浆离心处理，可以产出更棒的产物。%n%n与大型热交换机配合可获得更高的效率。  大型热交换机可以将普通岩浆转化成熔岩岩浆，而熔岩岩浆可以在地热锅炉里产出蒸汽以及副产物，一举两得！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAH6w.desc=如果你想获得岩浆中的能量和副产物，地热锅炉是完美的解决方案。它可以极快地处理岩浆并产生蒸汽，并且岩浆滤网会提供离心出的岩浆副产物。副产物可以提供大量的铜、银、金、锡、钽和钨酸盐。这相比现在常规的岩浆离心处理，可以产出更棒的产物。%n%n与大型热交换机配合可获得更高的效率。  大型热交换机可以将普通岩浆转化成绳状熔岩，而绳状熔岩可以在地热锅炉里产出蒸汽以及副产物，一举两得！
 
 # Quest: Electrum Flux Coil Upgrade
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHGQ.name=§6§l升级通流琥珀金线圈

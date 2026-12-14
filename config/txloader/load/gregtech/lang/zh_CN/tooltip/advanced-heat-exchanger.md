@@ -1,6 +1,6 @@
 相当于32台大型热交换器
 输入{color_hot:岩浆}、{color_hot:热冷却液}或{color_hot:热太阳能盐}
-产出{color_cold:熔岩岩浆}、{color_cold:IC2冷却液}或{color_cold:冷太阳能盐}
+产出{color_cold:绳状熔岩}、{color_cold:IC2冷却液}或{color_cold:冷太阳能盐}
 在过程中将蒸馏水转化为{color_steam:蒸汽}或{color_steam:过热蒸汽}
 如果高温流体的输入速率高于特定{light_purple:阈值}，则产出{color_steam:过热蒸汽}
 如果蒸馏水用完，会立即爆炸。

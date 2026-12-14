@@ -2548,7 +2548,7 @@ gt.multiblock.DieselEngine.lubricant=接受润滑油，紧邻齿轮箱
 gt.multiblock.DieselEngine.oxygen_optional=接受氧气，可选，紧邻齿轮箱
 
 gt.multiblock.ThermalBoiler.desc1=利用§c高温流体§7的热量将水蒸发成§r蒸汽
-gt.multiblock.ThermalBoiler.desc2=从§c岩浆§7和§c熔岩岩浆中过滤原材料
+gt.multiblock.ThermalBoiler.desc2=从§c岩浆§7和§c绳状熔岩中过滤原材料
 gt.multiblock.ThermalBoiler.desc3=需要在控制器槽位中放置岩浆滤网以获得副产物
 gt.multiblock.ThermalBoiler.desc4=会在水耗尽10秒后爆炸
 

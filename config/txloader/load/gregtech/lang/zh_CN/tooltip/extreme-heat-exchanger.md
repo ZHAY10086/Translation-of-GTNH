@@ -1,5 +1,5 @@
 输入为{color_hot:岩浆}、{color_hot:热冷却液}、{color_hot:热太阳能盐}或{color_hot:等离子体}
-输出为{color_cold:熔岩岩浆}、{color_cold:IC2冷却液}、{color_cold:冷太阳能盐}或{color_cold:熔融金属}
+输出为{color_cold:绳状熔岩}、{color_cold:IC2冷却液}、{color_cold:冷太阳能盐}或{color_cold:熔融金属}
 过程中将蒸馏水转化为{color_steam:过热蒸汽}或{color_steam:超临界蒸汽}
 若高温流体输入速率超过特定{color_mechanic:阈值}，则输出{color_steam:超临界蒸汽}
 {color_danger:蒸馏水耗尽时会立即爆炸}
