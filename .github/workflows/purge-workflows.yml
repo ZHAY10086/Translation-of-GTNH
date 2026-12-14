@@ -1,10 +1,8 @@
 name: 0. Purge Workflows
 
 on:
+  # 定时触发已在本 fork 关闭，仅保留手动运行（清理历史运行记录时使用）。
   workflow_dispatch:
-  schedule:
-    # 中国时间每天凌晨 2 点
-    - cron: '0 18 * * *'
 
 permissions:
   actions: write

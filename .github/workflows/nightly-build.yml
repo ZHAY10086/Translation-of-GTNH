@@ -1,10 +1,10 @@
 name: 0. Nightly Build
 
 on:
+  # 定时触发已在本 fork 关闭（GitHub 只按默认分支上的定义调度）：
+  # 02:00 的上游内容构建与 03:00 的个人构建链重复，且因缺少 contents: write
+  # 权限每天在 Push tag 处失败。需要时在 Actions 页手动运行本工作流。
   workflow_dispatch:
-  schedule:
-    # 中国时间每天凌晨 2 点
-    - cron: '0 18 * * *'
 
 env:
   PARATRANZ_TOKEN: ${{ secrets.PARATRANZ_TOKEN }}
