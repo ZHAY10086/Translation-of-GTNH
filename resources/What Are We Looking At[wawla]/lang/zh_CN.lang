@@ -79,7 +79,7 @@ option.wawla.info.showResistance=是否显示爆炸抗性?
 
 #Vanilla Enchantment Descriptions
 description.enchantment.protect.all=该附魔减少装备者从诸多伤害源获得的伤害.它可以与火焰保护和摔落保护这样的附魔叠加,但它减少的伤害也是有限的. 该附魔能用于所有种类的护甲.
-description.enchantment.protect.fire=该附魔减少装备者从火源获得的伤害,如火,烈焰人和岩浆.也会减少玩家着火的时间.能用于所有种类的护甲.
+description.enchantment.protect.fire=该附魔减少装备者从火源获得的伤害,如火,烈焰人和熔岩.也会减少玩家着火的时间.能用于所有种类的护甲.
 description.enchantment.protect.fall=该附魔减少装备者从摔落获得的伤害,也会减少使用末影珍珠时的伤害.仅用于靴子.
 description.enchantment.protect.explosion=该附魔减少装备者从爆炸获得的伤害,如TNT或苦力怕.它也会减弱爆炸的冲击效果.能用于所有种类的护甲.
 description.enchantment.protect.projectile=该附魔减少装备者从弹射物获得的伤害,如箭矢和火焰弹.能用于所有种类的护甲.

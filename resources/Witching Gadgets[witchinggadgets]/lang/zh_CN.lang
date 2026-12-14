@@ -257,7 +257,7 @@ witchinggadgets_research_page.ETHEREALWALL.2=其次，你能将它伪装成大�
 #
 witchinggadgets_research_name.STONEEXTRUDER=神秘造石机
 witchinggadgets_research_text.STONEEXTRUDER=[WG]圆石不嫌多
-witchinggadgets_research_page.STONEEXTRUDER.1=即便是神秘学的麻瓜也知道流动的岩浆被水冷却时会凝固成圆石。而精于魔法的家伙们可不想将时间浪费在挖石头上，因此他们想出了自动化的方法。<BR>这台机器会在内部生成圆石，破坏它并将其抛在一边或输入到相连的容器中。当容器已满或有红石信号时则会停止运行。你也可以用法杖来旋转它。
+witchinggadgets_research_page.STONEEXTRUDER.1=即便是神秘学的麻瓜也知道流动的熔岩被水冷却时会凝固成圆石。而精于魔法的家伙们可不想将时间浪费在挖石头上，因此他们想出了自动化的方法。<BR>这台机器会在内部生成圆石，破坏它并将其抛在一边或输入到相连的容器中。当容器已满或有红石信号时则会停止运行。你也可以用法杖来旋转它。
 #
 witchinggadgets_research_name.ICESOLIDIFIER=神秘造雪机
 witchinggadgets_research_text.ICESOLIDIFIER=[WG]雪永远不嫌多
@@ -414,7 +414,7 @@ witchinggadgets_research_name.INFERNALBLASTFURNACE=炼狱高炉
 witchinggadgets_research_text.INFERNALBLASTFURNACE=[WG]火焰跃动……
 witchinggadgets_research_page.INFERNALBLASTFURNACE.1.GT5u=这种熔炉燃烧着炽热无比的魔法火焰，是神秘使对工程师繁琐矿石净化步骤的回应。任何投入其中的金属团块都会被熔炼成三块锭，偶尔还会额外产出少许金属粒。<BR>与地狱熔炉相同，可通过相同方式提升该装置的熔炼速度。
 witchinggadgets_research_page.INFERNALBLASTFURNACE.1.External=燃烧着炽热魔法火焰的熔炉，是神秘使对工程师繁琐矿石提纯步骤的回应。任何投入其中的金属簇都将被熔炼为三块金属锭，偶尔还会额外产出些许金属粒。<BR>此外，若您需要钢铁进行其他操作，这件恶魔造物不纯的火焰正是获取钢铁的可靠途径。只需投入铁锭或铁块并静候即可。<BR>与地狱熔炉同理，可通过相同方式提升此装置的熔炼速度。
-witchinggadgets_research_page.INFERNALBLASTFURNACE.2=对于普通的烧制而言，它的火焰温度实在是太高了，因此请不要将鸡肉投入炼狱高炉。<BR>免责声明：尽管炉子中的岩浆经过了魔法的增强，危险性依然存在。任何不该投入的物品在炉中都会被气化，包括那些蠢到掉进炉子的神秘使。
+witchinggadgets_research_page.INFERNALBLASTFURNACE.2=对于普通的烧制而言，它的火焰温度实在是太高了，因此请不要将鸡肉投入炼狱高炉。<BR>免责声明：尽管炉子中的熔岩经过了魔法的增强，危险性依然存在。任何不该投入的物品在炉中都会被气化，包括那些蠢到掉进炉子的神秘使。
 witchinggadgets_research_page.INFERNALBLASTFURNACE.3=§o魔导手册中对于建造结构的显示不太准确。该结构顶部的楼梯方块需要对着中心放置，四角的则与其相适。§r
 
 
@@ -485,7 +485,7 @@ witchinggadgets_research_page.GEMCUTTING.2=你可以用新造的切割台来制�
 witchinggadgets_research_page.GEMCUTTING.3=§l自然亲和§r<BR>一些石头与生俱来就对特定的源质有自然亲和，这会增强它们的效果。如果亲和属性与注入的源质匹配，宝石就会被附魔“闪耀”，附魔等级取决于制作时所用的源质量。<BR>§l自然疏离§r<BR>类似的，一些宝石对特定源质也会有自然疏离，如果向宝石注入了这些源质就会使其变得脆弱，削弱它们的效果，并且会让可反复使用的宝石的损坏几率增大。<BR>按住shift就可以查看宝石的自然亲和与自然疏离属性。
 
 witchinggadgets_research_page.GEMCUTTING.4=            §l结晶体琢型§r<LINE>结晶体琢型是蕴魔宝石最基础的琢型。尽管它能储存魔法能量，但你只能通过粉碎宝石来释放。使用过后的宝石会变为一摊宝石粉末。各种源质的效果如下：<BR>§e§lAer:§r§0让你短暂获得大幅的跳跃力提升。<BR>§2§lTerra:§r§0赋予你对击退效果的抗性。<BR>§c§lIgnis:§r§0用临时的光源照亮你周围的区域。
-witchinggadgets_research_page.GEMCUTTING.5=§3§lAqua:§r§0释放出一阵极寒的能量，使附近的水结冰，岩浆凝固。<BR>§f§lOrdo:§r§0让你回复一些生命值。<BR>§8§lPerditio:§r§0增加一些临时扭曲值。
+witchinggadgets_research_page.GEMCUTTING.5=§3§lAqua:§r§0释放出一阵极寒的能量，使附近的水结冰，熔岩凝固。<BR>§f§lOrdo:§r§0让你回复一些生命值。<BR>§8§lPerditio:§r§0增加一些临时扭曲值。
 
 witchinggadgets_research_page.GEMCUTTING.6=              §l椭圆琢型§r<LINE>椭圆琢型是蕴魔宝石的高级琢型。增多雕琢的翻光面后，它就能储存更多的能量。并且会以更集中的脉冲来释放能量。它们的效果与结晶体琢型的截然不同，此外这种琢型的宝石能通过相应的源质魔力充能。<BR>由于其结构的复杂性，将没有自然亲和的原石用于雕琢会使成品十分脆弱，同时制作闪耀宝石所需的源质也会增多。
 witchinggadgets_research_page.GEMCUTTING.7=§e§lAer:§r§0风之力会推动你前行，每次使用消耗1充能。<BR>§2§lTerra:§r§0在一个方块上使用时，它会检测相连的方块来搜寻矿物，每次使用消耗1充能。<BR>§c§lIgnis:§r§0在所指方块上燃起一团火焰，每次使用消耗1充能。<BR>§3§lAqua:§r§0在所指方块上生成水方块。每次使用消耗2充能。<BR>§7§lOrdo:§r§0为你指出最近的节点所在的方位。每次使用消耗2充能。<BR>§8§lPerditio:§r§0对魔镜使用时，会将你传送到相连的另一个魔镜，每次使用消耗16充能。（需要shift右击）
@@ -587,7 +587,7 @@ witchinggadgets_research_text.TERRAFORMFOCUS_JUNGLE=[WG]欢迎！
 witchinggadgets_research_page.TERRAFORMFOCUS_JUNGLE.1=这位热爱动物的神秘使竭尽全力让他的猫咪们开心。住在丛林中虽然极其容易出汗，但应该能让它们回想起自己曾是灌木丛中凶猛捕食者的过去……在它们变成挡箱子的烦人家伙之前。<BR>……<BR>为了让此核心生效，需要§6Arbor§0源质。
 witchinggadgets_research_name.TERRAFORMFOCUS_HELL=群系核心：地狱
 witchinggadgets_research_text.TERRAFORMFOCUS_HELL=[WG]钻穿下界
-witchinggadgets_research_page.TERRAFORMFOCUS_HELL.1=实话说，就算这些神智被扭曲的家伙们都不会想要住在岩浆和硫磺环绕的地方。<BR>……<BR>什么？！你想？！好吧，随你了。给这个核心供应Tenebrae源质，然后享受你的人间地狱吧。
+witchinggadgets_research_page.TERRAFORMFOCUS_HELL.1=实话说，就算这些神智被扭曲的家伙们都不会想要住在熔岩和硫磺环绕的地方。<BR>……<BR>什么？！你想？！好吧，随你了。给这个核心供应Tenebrae源质，然后享受你的人间地狱吧。
 witchinggadgets_research_name.TERRAFORMFOCUS_MUSHROOM=群系核心：蘑菇岛
 witchinggadgets_research_text.TERRAFORMFOCUS_MUSHROOM=[WG]哞~！
 witchinggadgets_research_page.TERRAFORMFOCUS_MUSHROOM.1=颜色可能令人不适，牛的样子也很滑稽，但凭借其保证无怪物的特性，蘑菇岛是理想的度假胜地。<BR>…… <BR>现在，你可以将这种感觉带到你家门口，只需为此核心提供§aLimus§0源质。
@@ -678,7 +678,7 @@ witchinggadgets_research_page.ANGELIC_LEGS.1=当你在某位神秘使自力更�
 #
 witchinggadgets_research_name.ANGELIC_BOOTS=女武神的安息日
 witchinggadgets_research_text.ANGELIC_BOOTS=[WG]羽毛般轻灵的脚步
-witchinggadgets_research_page.ANGELIC_BOOTS.1=这双靴子的魔法让你跑得更快，同时免疫跌落伤害。<BR>此外，你获得了能在任何液体表面行走的能力。包括水和岩浆。按住下蹲会下沉。
+witchinggadgets_research_page.ANGELIC_BOOTS.1=这双靴子的魔法让你跑得更快，同时免疫跌落伤害。<BR>此外，你获得了能在任何液体表面行走的能力。包括水和熔岩。按住下蹲会下沉。
 #
 witchinggadgets_research_name.THAUMICAPPLICATOR=
 witchinggadgets_research_text.THAUMICAPPLICATOR=[WG] 

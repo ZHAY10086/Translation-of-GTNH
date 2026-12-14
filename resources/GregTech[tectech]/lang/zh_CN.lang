@@ -90,7 +90,7 @@ item.tm.teslaCoilCapacitor.5.name=LuV特斯拉电容
 item.tm.teslaCoilCapacitor.6.name=ZPM特斯拉电容
 item.tm.teslaCoilCapacitor.desc.0=存储量：
 item.tm.teslaCoilCapacitor.desc.1=EU；充能速度：
-item.tm.teslaCoilCapacitor.desc.2=把这个坏掉的东西扔进岩浆里！
+item.tm.teslaCoilCapacitor.desc.2=把这个坏掉的东西扔进熔岩里！
 item.tm.teslaCoilCapacitor.desc.3=插入特斯拉电塔的电容仓中
 item.tm.teslaCoilCapacitor.desc.4=电容器就像电池一样，对吗?
 
@@ -104,7 +104,7 @@ item.tm.teslaCover.0.name=特斯拉线圈帽
 item.tm.teslaCover.1.name=豪华特斯拉线圈帽
 item.tm.teslaCover.desc.0=为机器启用特斯拉！
 item.tm.teslaCover.desc.1=为机器启用特斯拉！（不过更花哨！！）
-item.tm.teslaCover.desc.2=把这个坏掉的东西扔进岩浆里！
+item.tm.teslaCover.desc.2=把这个坏掉的东西扔进熔岩里！
 item.tm.teslaCover.desc.3=对机器顶部右键使用，启用机器的特斯拉供电功能
 item.tm.teslaCover.desc.4=到底谁在用电缆?
 

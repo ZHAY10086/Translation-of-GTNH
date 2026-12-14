@@ -200,8 +200,8 @@ subtitle.footsteps=脚步声
 subtitle.note.harp=音符盒：播放
 
 subtitle.liquid.water=水：流动
-subtitle.liquid.lava=岩浆：流动
-subtitle.liquid.lavapop=岩浆：迸裂
+subtitle.liquid.lava=熔岩：流动
+subtitle.liquid.lavapop=熔岩：迸裂
 
 subtitle.item.bucket.empty=铁桶：倒空
 subtitle.item.bucket.fill=铁桶：装满
@@ -1274,7 +1274,7 @@ util.totemBreak=§a§o你的不死图腾碎掉了…
 
 # Damage types
 
-death.attack.hotFloor=%1$s 发现地板是岩浆做的
+death.attack.hotFloor=%1$s 发现地板是熔岩做的
 death.attack.hotFloor.player=%1$s因%2$s而步入危险之地
 death.attack.sweetBerryBush=%1$s被甜浆果丛刺死了
 death.attack.sweetBerryBush.player=%1$s在试图逃离%2$s时被甜浆果丛刺死了

@@ -1173,7 +1173,7 @@ tc.research_page.ELEMENTALAXE.2=如此砍下的原木都会自动地流向你。
 #
 tc.research_name.ELEMENTALPICK=炽心镐
 tc.research_text.ELEMENTALPICK=熔岩之心
-tc.research_page.ELEMENTALPICK.1=将火之碎片与神秘锭制作的镐融合，你打造出一柄冒着熊熊火光的魔镐。<BR>使用炽心镐采掘矿物时有一定几率掉落原矿簇而非矿石。冶炼原矿簇能得到双倍的产出。<BR>持有炽心镐右击任意方块表面，能够探测并显示附近的水，岩浆或者最有价值的矿物。
+tc.research_page.ELEMENTALPICK.1=将火之碎片与神秘锭制作的镐融合，你打造出一柄冒着熊熊火光的魔镐。<BR>使用炽心镐采掘矿物时有一定几率掉落原矿簇而非矿石。冶炼原矿簇能得到双倍的产出。<BR>持有炽心镐右击任意方块表面，能够探测并显示附近的水，熔岩或者最有价值的矿物。
 tc.research_page.ELEMENTALPICK.2=按住潜行则可以抑制其特效，将其作为普通镐子使用。
 #
 tc.research_name.ELEMENTALSWORD=风雷剑

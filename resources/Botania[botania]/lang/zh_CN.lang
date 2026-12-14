@@ -347,7 +347,7 @@ relics.enabled=启用诸神遗物
 ringOfOdin.fireResist=启用奥丁之戒的抗火效果
 flower.forceCheck=花的对象检查
 enderPickpocket.enabled=启用末影之手
-thermalily.obsidian=炽玫瑰吸收黑曜石上的岩浆
+thermalily.obsidian=炽玫瑰吸收黑曜石上的熔岩
 passiveWither.time=被动产能花凋零时间
 flowerParticles.frequency=花粒子频率
 lexicon.enable.rotatingItems=辞典页面物品旋转特效
@@ -2511,7 +2511,7 @@ botania.page.apothecary0=为了让植物魔法师做出有特殊作用的植物�
 botania.page.apothecary1=&1花药台&0。
 botania.page.apothecary2=给该方块放置并添加一些水（使用&1水桶&0），能接受任何投入的&1神秘花瓣&0，释放它们的能量。<br>一旦放入了正确的花瓣，扔一些&1种子&0就完成了整个过程。<br>直接投入水桶也能给它加水。
 botania.page.apothecary3=使用这种方法可以做出相当多的植物，更多信息请阅读本辞典&4功能类植物&0和&4产能类植物&0的部分。<br>最后一点，空手shift右击&1花药&0&1台&0会取出上一次投入的物品。
-botania.page.apothecary4=除了&1水&0，你也可以将&1岩浆&0放入其中，那样的话，它就成为了一个火盆或是焚化炉，会破坏一切碰到它的物品。<br>最后，投入&1藤蔓&0也会给它加上藤蔓覆盖的视觉效果。
+botania.page.apothecary4=除了&1水&0，你也可以将&1熔岩&0放入其中，那样的话，它就成为了一个火盆或是焚化炉，会破坏一切碰到它的物品。<br>最后，投入&1藤蔓&0也会给它加上藤蔓覆盖的视觉效果。
 botania.page.apothecary7=&1红石比较器&0能检测其中是否有水。<br>因为&1花药台&0能够用&1水桶&0装满水，且&1发射器&0也能装水，那么制造一个自动花药台自动填水系统应该不是太困难。
 botania.page.apothecary6=对于想要挖掘出每一个方块潜力的人，这里有一个小提示，在花药台合成一朵花之后20s内空手右击，就会将上一次合成所用的原料从背包送入其中，以便进行快速大量的合成。前提是花药台里有水。
 botania.page.apothecary5=合成&1花药台&0。
@@ -3011,7 +3011,7 @@ botania.page.nightshade1=&o白日的阴影&r。
 botania.entry.endoflame=火红莲
 botania.tagline.endoflame=燃烧产能
 botania.page.endoflame0=尽管&1太阳花&0很好，对植物魔法师而言还需要更有效的生产&4魔力&0的方法。<br>&1火红莲&0恰好是那样的，它会吸收掉落在附近的任何可燃物品和方块（每次一个）并在燃烧期间释放出魔力。
-botania.page.endoflame1=有个小提示，&1火红莲&0不会燃烧有燃烧产物的物品，比如&1岩浆&0&1桶&0，会留下&1空桶&0。<br>根据它们的特性，你在书中所见的&1花格箱&0或许能助你实现它的补给。
+botania.page.endoflame1=有个小提示，&1火红莲&0不会燃烧有燃烧产物的物品，比如&1熔岩&0&1桶&0，会留下&1空桶&0。<br>根据它们的特性，你在书中所见的&1花格箱&0或许能助你实现它的补给。
 botania.page.endoflame3=&1火红莲&0是植物学家初涉自动化时经常用到的&4主动型产能花&0，别一直手动了。由于此花需要掉落物，所以一个&1花格箱&0（见&4自然装置&0）加上某种限制机制（计时器或压力板）就挺合适的。
 botania.page.endoflame2=&o不是闪耀之光&r。
 
@@ -3025,9 +3025,9 @@ botania.page.hydroangeas1=&o超次元来物&r？
 # -- THERMALILY
 botania.entry.thermalily=炽玫瑰
 botania.tagline.thermalily=地热发电植魔版
-botania.page.thermalily0=&1炽玫瑰&0作为&1水绣球&0的&1岩浆&0对应物。顾名思义，这朵花会吸收其同一高度周围的&1岩浆&0来生成&4魔力&0。<br>吸收&1岩浆&0后，花朵将在大约45秒内持续产生&4魔力&0。重新开始产能前，它需要大约5分钟的冷却时间才能再次吸收&1岩浆&0。
-botania.page.thermalily2=&1炽玫瑰&0工作时产生的&4魔力&0非常多，可用于为需要快速充能的功能花供能。<br>在"冷却"期间，炽玫瑰碰到的&4岩浆&0将被直接消耗，同时没有&4魔力&0产出，并重新计算5分钟的等待时间。
-botania.page.thermalily3=想要将&1岩浆&0放置到世界上肯定需要通过&1红线发射器&0，而自动收集岩浆并将其从&4下界&0或者地下深处送回基地就是另一个故事了。<br>因此，&1炽玫瑰&0被列为"半自动"产能花。
+botania.page.thermalily0=&1炽玫瑰&0作为&1水绣球&0的&1熔岩&0对应物。顾名思义，这朵花会吸收其同一高度周围的&1熔岩&0来生成&4魔力&0。<br>吸收&1熔岩&0后，花朵将在大约45秒内持续产生&4魔力&0。重新开始产能前，它需要大约5分钟的冷却时间才能再次吸收&1熔岩&0。
+botania.page.thermalily2=&1炽玫瑰&0工作时产生的&4魔力&0非常多，可用于为需要快速充能的功能花供能。<br>在"冷却"期间，炽玫瑰碰到的&4熔岩&0将被直接消耗，同时没有&4魔力&0产出，并重新计算5分钟的等待时间。
+botania.page.thermalily3=想要将&1熔岩&0放置到世界上肯定需要通过&1红线发射器&0，而自动收集熔岩并将其从&4下界&0或者地下深处送回基地就是另一个故事了。<br>因此，&1炽玫瑰&0被列为"半自动"产能花。
 botania.page.thermalily1=&o0108款&r。
 
 # -- ROSA ARCANA
@@ -3947,7 +3947,7 @@ botania.page.icePendant1=你想堆个雪人么？
 # -- PYROCLAST PENDANT
 botania.entry.lavaPendant=火石项链
 botania.tagline.lavaPendant=抵抗火焰...稍微的
-botania.page.lavaPendant0=&1火石项链&0是个吸收少量热量的&4饰品&0，若穿戴者着火且没有直接处于&1火&0，&1岩浆&0或其他能引起燃烧的地方，火就会被扑灭。
+botania.page.lavaPendant0=&1火石项链&0是个吸收少量热量的&4饰品&0，若穿戴者着火且没有直接处于&1火&0，&1熔岩&0或其他能引起燃烧的地方，火就会被扑灭。
 botania.page.lavaPendant1=花子本应用到这个
 
 # -- GOLDEN LAUREL CROWN
@@ -4009,7 +4009,7 @@ botania.page.itemFinder2=你听见它们的细语了么？
 # -- CRIMSON PENDANT
 botania.entry.superLavaPendant=绯红项链
 botania.tagline.superLavaPendant=彻底的火免
-botania.page.superLavaPendant0=&1绯红项链&0简而言之，就是&1火石&0&1项链&0的升级版，穿着时能提供对火和岩浆的免疫力，而不是单纯的灭火。
+botania.page.superLavaPendant0=&1绯红项链&0简而言之，就是&1火石&0&1项链&0的升级版，穿着时能提供对火和熔岩的免疫力，而不是单纯的灭火。
 botania.page.superLavaPendant1=[秘碑解码]亚军
 
 # -- TAINTED BLOOD PENDANT

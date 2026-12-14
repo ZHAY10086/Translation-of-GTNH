@@ -261,7 +261,7 @@ tb.rec.capthauminite.page.0=神秘使总是在尽可能简单的方法内寻找�
 
 tc.research_name.TB.Pyrofluid=魔力熔岩
 tc.research_text.TB.Pyrofluid=仅仅是一次快速的下界旅行
-tb.rec.pyrofluid.page.0=有时候神秘使仅仅想要一些下界的精华——烈焰粉。然而，下界十分炎热而且危险，因此许多神秘使不愿意进入下界。你发现了一种不进入下界而获得烈焰粉的方法——向一桶岩浆中注入Ignis源质与Praecantatio源质。这种注魔得到的魔法液体会失去它的流动能力并且会在世界中缓慢的结晶化。它完全结晶化之后，你可以收获一定随机数量的烈焰粉。值得注意的是，它仍和熔岩一样危险，你最好不要在其中游泳……
+tb.rec.pyrofluid.page.0=有时候神秘使仅仅想要一些下界的精华——烈焰粉。然而，下界十分炎热而且危险，因此许多神秘使不愿意进入下界。你发现了一种不进入下界而获得烈焰粉的方法——向一桶熔岩中注入Ignis源质与Praecantatio源质。这种注魔得到的魔法液体会失去它的流动能力并且会在世界中缓慢的结晶化。它完全结晶化之后，你可以收获一定随机数量的烈焰粉。值得注意的是，它仍和熔岩一样危险，你最好不要在其中游泳……
 
 tc.research_name.ROD_tbthaumium=神秘杖柄
 tc.research_text.ROD_tbthaumium=当魔法遇到更多魔法！
@@ -393,7 +393,7 @@ tc.research_name.TB.Foci.Drain=法杖核心：蒸发
 tc.research_text.TB.Foci.Drain=把水蒸干！
 tb.rec.drainFoci.page.0=有时候神秘使想在海底的美丽的水晶宫§m的菠萝§r中生活。然而在水中建设是一个令人头疼的事……直到现在。这个法杖核心会很好的解决这个问题！它会摧毁神秘使看见的水方块并且可以阻止旁边水方块的流动！另一方面，它很适合在水中打隧道！然而，魔法只能在水中作用一段时间，水最终还是会回到正常的流动状态。它也可以让方块被放置在不流动的水的旁边。
 tb.rec.drainFoci.page.1=<LINE>§l          晶化升级 §r<LINE>在等级3时可以使用。这个升级可以使得蒸发核心可以在摧毁水方块时有40%的概率掉落水之晶化源质。这个源质有10%的概率由于魔法污染而带有毒性，因此会变成Venenum源质。
-tb.rec.drainFoci.page.2=<LINE>§l          下界升级 §r<LINE>在等级3时可以使用。这个升级可以使得核心可以像摧毁水方块一样摧毁岩浆。摧毁岩浆时可以让被摧毁岩浆方块周围的岩浆停止流动。和水一样，被停止的岩浆流动会在一段时间之后恢复。这时候核心仍然也可以摧毁水方块。摧毁岩浆方块会额外消耗3点§c§lIgnis§r§0源质。朴素升级也会影响火之要素的消耗。
+tb.rec.drainFoci.page.2=<LINE>§l          下界升级 §r<LINE>在等级3时可以使用。这个升级可以使得核心可以像摧毁水方块一样摧毁熔岩。摧毁熔岩时可以让被摧毁熔岩方块周围的熔岩停止流动。和水一样，被停止的熔岩流动会在一段时间之后恢复。这时候核心仍然也可以摧毁水方块。摧毁熔岩方块会额外消耗3点§c§lIgnis§r§0源质。朴素升级也会影响火之要素的消耗。
 
 tc.research_name.TB.Foci.Experience=法杖核心：经验
 tc.research_text.TB.Foci.Experience=经验永远不够
@@ -551,7 +551,7 @@ tb.foci.aquatic.name=晶化
 tb.foci.aquatic.desc=摧毁水方块时可能会将水结晶为源质
 
 tb.foci.netheric.name=下界
-tb.foci.netheric.desc=使蒸发核心可以作用于岩浆。
+tb.foci.netheric.desc=使蒸发核心可以作用于熔岩。
 
 tb.foci.decomposing.name=分解
 tb.foci.decomposing.desc=使得经验核心可以吸收生物来获得经验。

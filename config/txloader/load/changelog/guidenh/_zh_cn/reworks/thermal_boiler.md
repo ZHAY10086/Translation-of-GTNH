@@ -16,7 +16,7 @@ date: 2026-05-27
 <GameScene wrap="square" align="right">
   <ImportStructureLib controller="gregtech:gt.blockmachines:15557"/>
 </GameScene>
-<Color id="GREEN">地热锅炉</Color> 是一台 IV 级多方块，利用岩浆、绳状熔岩、热冷却液或热太阳能盐的热量，把水蒸发为蒸汽。它还能从岩浆或绳状熔岩中回收少量副产物，但前提是控制器中装有 <Color id="GREEN">熔岩滤网</Color>。<Color id="GREEN">地热锅炉</Color> 不消耗电力，也不消耗传统燃料，但只要供水不足，依旧存在爆炸风险。4 种高温流体配方的输入输出速率全部固定，没有任何调节空间。高温流体会 100% 回收成对应的低温版本，而蒸汽在 [大型蒸汽涡轮](./large_steam_turbine.md) 满效率运行时，也能 100% 回收为蒸馏水，从而形成可持续闭环。你也可以改用蓄水仓供水，再把多余蒸馏水直接销毁。到了 LuV，<Color id="GREEN">地热锅炉</Color> 在蒸汽吞吐方面会被 <Color id="GREEN">超级热交换机</Color> <ItemImage id="gregtech:gt.blockmachines:32017"/> 和 <Color id="GREEN">特大热交换机</Color> <ItemImage id="gregtech:gt.blockmachines:31079"/> 取代。
+<Color id="GREEN">地热锅炉</Color> 是一台 IV 级多方块，利用熔岩、绳状熔岩、热冷却液或热太阳能盐的热量，把水蒸发为蒸汽。它还能从熔岩或绳状熔岩中回收少量副产物，但前提是控制器中装有 <Color id="GREEN">熔岩滤网</Color>。<Color id="GREEN">地热锅炉</Color> 不消耗电力，也不消耗传统燃料，但只要供水不足，依旧存在爆炸风险。4 种高温流体配方的输入输出速率全部固定，没有任何调节空间。高温流体会 100% 回收成对应的低温版本，而蒸汽在 [大型蒸汽涡轮](./large_steam_turbine.md) 满效率运行时，也能 100% 回收为蒸馏水，从而形成可持续闭环。你也可以改用蓄水仓供水，再把多余蒸馏水直接销毁。到了 LuV，<Color id="GREEN">地热锅炉</Color> 在蒸汽吞吐方面会被 <Color id="GREEN">超级热交换机</Color> <ItemImage id="gregtech:gt.blockmachines:32017"/> 和 <Color id="GREEN">特大热交换机</Color> <ItemImage id="gregtech:gt.blockmachines:31079"/> 取代。
 
 <Color id="GREEN">地热锅炉</Color> 与 <Color id="GREEN">大型热交换机（LHE）</Color> <ItemImage id="gregtech:gt.blockmachines:1154"/> 十分相似。区别在于：LHE 吞吐更高、没有副产物、只接受蒸馏水，而且不接受绳状熔岩。换句话说，如果你是为了钽、钨酸盐或金等资源，就用 <Color id="GREEN">地热锅炉</Color>；如果是纯发电，则更偏向使用 <Color id="GREEN">大型热交换机</Color>。
 
@@ -47,7 +47,7 @@ date: 2026-05-27
 <Color id="GREEN">地热锅炉</Color> 的每个侧面都可以共墙，以节省机械方块、框架与仓室。由于所有输入输出速率都固定，因此共用输入仓或输出仓都没有问题。只要确保所有 <Color id="GREEN">地热锅炉</Color> 都能持续吃到足够的水，并且输出仓足够大，能承受合并后的总蒸汽吞吐即可（10,000 L/t 的过热蒸汽至少需要 LV+ 输出仓）。
 
 ## 使用
-<Color id="GREEN">地热锅炉</Color> 利用岩浆、绳状熔岩、热冷却液或热太阳能盐的热量，把水蒸发为蒸汽。必要时也可以使用蒸馏水。<Color id="GREEN">地热锅炉</Color> 不消耗电力，但如果连续 10 秒以上缺水，就会爆炸。在它运行时补水，或直接拆掉控制器，都是安全的。<Color id="RED">没有水就绝不会产蒸汽</Color>。
+<Color id="GREEN">地热锅炉</Color> 利用熔岩、绳状熔岩、热冷却液或热太阳能盐的热量，把水蒸发为蒸汽。必要时也可以使用蒸馏水。<Color id="GREEN">地热锅炉</Color> 不消耗电力，但如果连续 10 秒以上缺水，就会爆炸。在它运行时补水，或直接拆掉控制器，都是安全的。<Color id="RED">没有水就绝不会产蒸汽</Color>。
 
 <Color id="GREEN">地热锅炉</Color> 拥有独立的效率值，而该效率与蒸汽产率直接正相关，因此也会直接影响闭环系统中能回流多少蒸馏水。当地热锅炉运行时，效率会线性上升；一旦闲置，则几乎立刻归零。到达满效率大约需要 42 秒，因此保持稳定的高温流体供应极其重要。每个维护问题都会让最大效率降低 10%。
 
@@ -55,9 +55,9 @@ date: 2026-05-27
 <Color id="GREEN">地热锅炉</Color> 每秒会把高温流体转化为对应的低温流体，同时把水转化为蒸汽。产出的蒸汽种类只取决于输入高温流体的种类，并不会随着输入速率变化，因为这些速率全部固定。超出配方需求的多余输入 <Color id="RED">不会</Color> 被消耗。
 
 ## 副产物
-<Color id="GREEN">地热锅炉</Color> 的主要用途之一，就是从岩浆或绳状熔岩中提取副产物。除黑曜石以外，其余副产物都要求控制器内放有 <Color id="GREEN">熔岩滤网</Color>，否则根本没有产出机会。熔岩滤网初始有 100 点耐久，每次运行有 1/30 的概率损失 1 点耐久。也就是说，一个熔岩滤网的平均寿命约为 3000 次运行，也就是 50 分钟。热冷却液和热太阳能盐不会产出任何副产物，因此也完全用不上熔岩滤网。无论是否装有滤网，蒸汽本身照常产出。
+<Color id="GREEN">地热锅炉</Color> 的主要用途之一，就是从熔岩或绳状熔岩中提取副产物。除黑曜石以外，其余副产物都要求控制器内放有 <Color id="GREEN">熔岩滤网</Color>，否则根本没有产出机会。熔岩滤网初始有 100 点耐久，每次运行有 1/30 的概率损失 1 点耐久。也就是说，一个熔岩滤网的平均寿命约为 3000 次运行，也就是 50 分钟。热冷却液和热太阳能盐不会产出任何副产物，因此也完全用不上熔岩滤网。无论是否装有滤网，蒸汽本身照常产出。
 
-岩浆来源包括 <Color id="GREEN">永燃瓮</Color> <ItemImage id="ThaumicExploration:everburnUrn"/>、Ross128b 上的 <Color id="GREEN">流体钻机</Color> <ItemImage id="gtneioreplugin:blockDimensionDisplay_Rb"/>，以及由 <Color id="GREEN">激化蜂窝</Color> <ItemImage id="Forestry:beeCombs:2"/> 提取的磷。三者之中，<Color id="GREEN">永燃瓮</Color> 是最优方案，因为它不需要电力，也能直接和 <Color id="GREEN">地热锅炉</Color> 放在一起。
+熔岩来源包括 <Color id="GREEN">永燃瓮</Color> <ItemImage id="ThaumicExploration:everburnUrn"/>、Ross128b 上的 <Color id="GREEN">流体钻机</Color> <ItemImage id="gtneioreplugin:blockDimensionDisplay_Rb"/>，以及由 <Color id="GREEN">激化蜂窝</Color> <ItemImage id="Forestry:beeCombs:2"/> 提取的磷。三者之中，<Color id="GREEN">永燃瓮</Color> 是最优方案，因为它不需要电力，也能直接和 <Color id="GREEN">地热锅炉</Color> 放在一起。
 
 ## 发电
 尽管这不是它的主要用途，<Color id="GREEN">地热锅炉</Color> 产出的蒸汽仍可通过一串 [大型蒸汽涡轮](./large_steam_turbine.md) 来发电，顺序如下。两种蒸汽的转换比例是固定的，因此前一级的输出可以直接喂给后一级。满效率时，100% 的蒸汽都能回收成蒸馏水，从而形成可持续闭环。后期也可以改用对应的特大涡轮变体。相同最佳流量下，过热蒸汽的 EU 产出是普通蒸汽的 2 倍。

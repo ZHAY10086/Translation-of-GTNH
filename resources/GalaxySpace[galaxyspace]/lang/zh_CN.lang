@@ -356,8 +356,8 @@ tile.TCetiEBlockDandelions.TCetiEDandelion6.name=鲸鱼座T星E藻类
 
 tile.AssemblyMachine.name=熔合机
 tile.AssemblyMachine.desc=压缩机的高级版本。用激光熔合材料。
-tile.GeothermalGenerator.name=岩浆发电机
-tile.GeothermalGenerator.desc=把岩浆的热量转化为可用能量。
+tile.GeothermalGenerator.name=熔岩发电机
+tile.GeothermalGenerator.desc=把熔岩的热量转化为可用能量。
 tile.FuelGenerator.name=燃油发电机
 tile.FuelGenerator.desc=燃油发电机消耗燃油，产生大量的能量。燃料大亨的最佳选择。
 tile.SolarWindPanel.name=太阳风发电机
@@ -545,8 +545,8 @@ gui.ssjetplate.desc=集成的喷气背包让你在星球上快速移动。
 gui.ssboots.desc=附加的致密镁板能增加你的重量。
 
 gui.module.desc=火箭模块
-gui.status.nolava.name=没有岩浆
-gui.message.lava.name=岩浆
+gui.status.nolava.name=没有熔岩
+gui.message.lava.name=熔岩
 gui.message.water.name=水
 gui.status.nofuelgenerator.name=没有燃料
 gui.warning.atmosphericPressure=高压！

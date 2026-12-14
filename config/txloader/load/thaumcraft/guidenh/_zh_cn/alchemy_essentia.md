@@ -28,7 +28,7 @@ navigation:
 
 <ItemLink id="Thaumcraft:blockMetalDevice:0" showIcon="left" />是基础炼金设施,由放置的炼药锅使用法杖转化而成.<br>
 它容纳 1000 mB 水,下方需要持续热源；水沸腾并出现气泡后,便可以分解材料和执行配方.<br>
-水可以由流体管道补充,热源可使用火、岩浆或<ItemLink id="Thaumcraft:ItemResource:1" showIcon="left" />等.
+水可以由流体管道补充,热源可使用火、熔岩或<ItemLink id="Thaumcraft:ItemResource:1" showIcon="left" />等.
 
 投入的材料会提供自身所含的要素.当坩埚内已有配方所需的要素,投入对应**催化物**就会消耗这些要素并生成产物.<br>
 催化物的判定受研究和配方条件影响；无法执行配方时,具有要素的催化物也可能被溶解.

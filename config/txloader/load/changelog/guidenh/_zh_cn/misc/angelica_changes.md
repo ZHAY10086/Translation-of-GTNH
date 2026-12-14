@@ -30,6 +30,6 @@ date: 2026-05-30
 
 <FloatingImage src="../assets/misc/lava.png" displayWidth="384">
   <ImageAnnotation>
-    由岩浆生成的彩色照明
+    由熔岩生成的彩色照明
   </ImageAnnotation>
 </FloatingImage>

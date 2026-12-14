@@ -211,7 +211,7 @@ tile.openblocks.beartrap.name=捕兽夹
 tile.openblocks.beartrap.description=将捕兽夹放置在地上,再右键打开它,这样一来当有生物路过上方时就会被夹住动弹不得.
 
 tile.openblocks.sponge.name=海绵
-tile.openblocks.sponge.description=这种海绵是原版海绵的重置版.它十分利于清理一片范围内的水或岩浆.但在清理一大片液体的时候要注意了,因为它会让液体的流动变的相当混乱.
+tile.openblocks.sponge.description=这种海绵是原版海绵的重置版.它十分利于清理一片范围内的水或熔岩.但在清理一大片液体的时候要注意了,因为它会让液体的流动变的相当混乱.
 
 item.openblocks.spongeonastick.name=海绵棒
 item.openblocks.spongeonastick.description=类似海绵,海绵棒可用于清理一片范围内的液体.但它比海绵更方便,也很容易坏掉.

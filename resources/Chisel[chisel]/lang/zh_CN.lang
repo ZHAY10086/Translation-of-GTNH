@@ -1470,7 +1470,7 @@ tile.netherBrick.2.desc=污秽下界砖
 tile.netherBrick.3.desc=内脏砌成的下界砖
 tile.netherBrick.4.desc=内脏砌成的深色下界砖
 tile.netherBrick.5.desc=小块内脏砌成的深色下界砖
-tile.netherBrick.6.desc=溢出岩浆的蓝色下界砖
+tile.netherBrick.6.desc=溢出熔岩的蓝色下界砖
 tile.netherBrick.7.desc=棕色下界砖
 tile.netherBrick.8.desc=黑曜石质下界砖
 tile.netherBrick.9.desc=石质下界砖
@@ -1496,7 +1496,7 @@ tile.hellrock.10.desc=肉块砌成的下界岩
 tile.hellrock.11.desc=肉块砌成的鲜红色下界岩
 tile.hellrock.12.desc=小肉块砌成的下界岩
 tile.hellrock.13.desc=深红色下界岩
-tile.hellrock.14.desc=溢出岩浆的下界岩
+tile.hellrock.14.desc=溢出熔岩的下界岩
 
 #Mossy Stone
 tile.chisel.mossy_cobblestone.name=苔石

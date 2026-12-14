@@ -628,7 +628,7 @@ ttresearch.page.INFUSED_POTIONS.1=你只能直接做出元始源质种子，但�
 ttresearch.page.INFUSED_POTIONS.2=培育作物因不同的源质倾向将会受特定效果影响。Terra源质可以增加土壤中魔法物质的残留量。Ignis源质有助于融合源质的形成。Ordo源质增加产量。Perditio源质增加种子掉落量。Aer源质使得作物受其他源质的影响效果更显著。同一株作物受源质影响所产生的倾向不超过50点。
 ttresearch.page.INFUSED_POTIONS.3=有两种方法能够赋予作物元始源质倾向。首先，作物会偶然地受相邻特定源质作物的影响而产生倾向，然而以这种方式同一株植物最多只能增加同种源质倾向5点。
 ttresearch.page.INFUSED_POTIONS.4=另外，作物还会直接抽走临近作物的要素倾向，被抽走要素倾向的作物必须拥有相等或更多的要素倾向点。
-ttresearch.page.INFUSED_POTIONS.5=有些作物会产出特殊的谷物，可用于酿造药水。<BR>地元药水会在攻击你的怪物与你之间召唤出障碍物。<BR>火元药水会让你的敌人陷入灼烧火球的包围。<BR>风元药水会让你的敌人一冲飞天。<BR>水元药水则会凝固邻近的岩浆。
+ttresearch.page.INFUSED_POTIONS.5=有些作物会产出特殊的谷物，可用于酿造药水。<BR>地元药水会在攻击你的怪物与你之间召唤出障碍物。<BR>火元药水会让你的敌人陷入灼烧火球的包围。<BR>风元药水会让你的敌人一冲飞天。<BR>水元药水则会凝固邻近的熔岩。
 
 # -- WAILA
 ttwaila.nothing=空无一物

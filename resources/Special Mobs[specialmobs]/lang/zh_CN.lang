@@ -291,7 +291,7 @@ death.attack.cooked=§c%1$s§f被烤熟了，从头到脚
 
 //Lava Monster
 entity.SpecialMobs.LavaMonster.desc.1=向敌人喷吐火球
-entity.SpecialMobs.LavaMonster.desc.2=在岩浆湖中生成
+entity.SpecialMobs.LavaMonster.desc.2=在熔岩湖中生成
 
 //Blazes
 entity.SpecialMobs.CinderBlaze.desc.1=近战烈焰人

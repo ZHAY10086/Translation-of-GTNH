@@ -173,7 +173,7 @@ capsule.void=%s虚空胶囊
 #Liquids
 liquid.=空
 liquid.water=水
-liquid.lava=岩浆
+liquid.lava=熔岩
 liquid.biomass=生物质
 liquid.bioethanol=乙醇
 liquid.oil=石油

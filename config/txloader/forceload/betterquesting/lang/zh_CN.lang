@@ -103,7 +103,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFww.desc=什么鬼……？你应该发�
 
 # Quest: Creeping Dread
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHMg.name=§9§l苦力怕梦魇
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHMg.desc=苦力怕可能会让你倒大大大霉。%n%n水栖苦力怕（Drowning Creeper）：它爆炸时，会把你困在一个装满水的圆石球里。你不光要逃命，圆石里还藏着一堆蠹虫！而且这些蠹虫全是精英怪！最好的应对方式就是先从上面或者下面逃出去。如果非要清理这个圆石球，得先把水清掉。然后用泥土壕沟将其围起来，这样蠹虫就跑不出去，无所遁形。然后用尖竹钉、流沙或者岩浆（还可搭配灵魂玻璃）来处理它们。建一堵带一格窗口的围墙，隔着窗口挖开圆石——钓鱼蠹虫尤为危险。%n%n震荡苦力怕（Concussion Creeper）：爆炸后会把你随机传送到一小段距离之外——没准会直接送你到地底深处。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHMg.desc=苦力怕可能会让你倒大大大霉。%n%n水栖苦力怕（Drowning Creeper）：它爆炸时，会把你困在一个装满水的圆石球里。你不光要逃命，圆石里还藏着一堆蠹虫！而且这些蠹虫全是精英怪！最好的应对方式就是先从上面或者下面逃出去。如果非要清理这个圆石球，得先把水清掉。然后用泥土壕沟将其围起来，这样蠹虫就跑不出去，无所遁形。然后用尖竹钉、流沙或者熔岩（还可搭配灵魂玻璃）来处理它们。建一堵带一格窗口的围墙，隔着窗口挖开圆石——钓鱼蠹虫尤为危险。%n%n震荡苦力怕（Concussion Creeper）：爆炸后会把你随机传送到一小段距离之外——没准会直接送你到地底深处。
 
 # Quest: Caught in the Web
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHMw.name=§9§l身陷蛛网
@@ -261,7 +261,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAKA.desc=既然你已经集齐了搭建�
 
 # Quest: Don't Burn Your Fingers!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAKQ.name=§a§l别烫到你的手指！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAKQ.desc=你已经决定，是时候做些美味比萨了，结果手指却被烫得够呛。读了本古老的烹饪秘籍后，你发现有一副魔法道具，能让你拿起任何高温的东西，甚至一桶岩浆都不在话下。%n%n§5手套需要被要装备在Baubles饰品栏内，左右手位置随意。%n%n§r手套只对你手上拿着的物品有效。我在想，是否有办法能一次多带几桶呢？
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAKQ.desc=你已经决定，是时候做些美味比萨了，结果手指却被烫得够呛。读了本古老的烹饪秘籍后，你发现有一副魔法道具，能让你拿起任何高温的东西，甚至一桶熔岩都不在话下。%n%n§5手套需要被要装备在Baubles饰品栏内，左右手位置随意。%n%n§r手套只对你手上拿着的物品有效。我在想，是否有办法能一次多带几桶呢？
 
 # Quest: Cow Tipper
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAKg.name=§a§l屠牛者
@@ -521,8 +521,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAPA.name=§c§l升级：燃煤锅炉
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAPA.desc=说白了，这就是你手头那台燃煤锅炉的升级版，但蒸汽产量直接翻了两倍不止。如果你打算做些更高阶的机器，那这个锅炉绝对值得你造一台。
 
 # Quest: Another Use for Java, I Mean Lava
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAPQ.name=§c§lJava的另一个用途，呃，我是说岩浆（Lava）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAPQ.desc=既然有了钢，你就可以制作一台坚固到足以装岩浆的锅炉了。注意，蒸汽只会从背面输出，而且你需要从侧面输入水，从顶部输入岩浆。此外，这台锅炉还会附赠黑曜石产出！%n%n§3你知道吗？超过30亿台机器依靠Lava运行！（译注：该句改编自Java宣传词）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAPQ.name=§c§lJava的另一个用途，呃，我是说熔岩（Lava）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAPQ.desc=既然有了钢，你就可以制作一台坚固到足以装熔岩的锅炉了。注意，蒸汽只会从背面输出，而且你需要从侧面输入水，从顶部输入熔岩。此外，这台锅炉还会附赠黑曜石产出！%n%n§3你知道吗？超过30亿台机器依靠Lava运行！（译注：该句改编自Java宣传词）
 
 # Quest: The Power of the Sun
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAPg.name=§c§l太阳之力
@@ -602,7 +602,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAC5Q.desc=制造出锌曜钢后，就该�
 
 # Quest: One Block Mining is so Old School
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC5g.name=§c§l一格一格挖矿已经过气了
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC5g.desc=制作一柄大锤，你就可以一次挖3x3范围的矿。你可以使用各种材料，如冶炼炉中浇铸出的铁、钢或锌曜钢，不一定非得是钢。更高阶的材料需要MV压模机。你需要一个锤头、两个大板、一个坚韧手柄来制造一柄大锤。在下界小心点，因为一不小心你就会被岩浆煮熟。%n%n§6本任务接受任意材料制成的相应工具。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC5g.desc=制作一柄大锤，你就可以一次挖3x3范围的矿。你可以使用各种材料，如冶炼炉中浇铸出的铁、钢或锌曜钢，不一定非得是钢。更高阶的材料需要MV压模机。你需要一个锤头、两个大板、一个坚韧手柄来制造一柄大锤。在下界小心点，因为一不小心你就会被熔岩煮熟。%n%n§6本任务接受任意材料制成的相应工具。
 
 # Quest: Cutting a Tree log by log is so Old School
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC5w.name=§c§l一根一根砍树已经过气了
@@ -726,7 +726,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAEbA.desc=你的剑太钝了？拿一些�
 
 # Quest: GT6-Styled Wires and Cables
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEew.name=§c§lGT6型导线和线缆
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEew.desc=它们和管道的机制差不多，但你需要的不是扳手，而是剪线钳（或者电烙铁）。还有，如果你碰到没有绝缘的导线，就会受伤；而线缆是安全的。%n%n提示：如果你把一根导线或线缆对着另一根右键放下，它们就会自动连接。线缆和管道可以涂色，以防止你把MV的线缆和EV的接到一起，或者把炽热的岩浆灌进塑料水管道里。今天总不会再爆炸了吧。%n%n哈哈哈哈逗你玩的！在GT里，爆炸永不缺席！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEew.desc=它们和管道的机制差不多，但你需要的不是扳手，而是剪线钳（或者电烙铁）。还有，如果你碰到没有绝缘的导线，就会受伤；而线缆是安全的。%n%n提示：如果你把一根导线或线缆对着另一根右键放下，它们就会自动连接。线缆和管道可以涂色，以防止你把MV的线缆和EV的接到一起，或者把炽热的熔岩灌进塑料水管道里。今天总不会再爆炸了吧。%n%n哈哈哈哈逗你玩的！在GT里，爆炸永不缺席！
 
 # Quest: Rubber Soft Mallet
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEhQ.name=§c§l橡胶软锤
@@ -1215,7 +1215,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAEPA.desc=在切割机中使用润滑油�
 
 # Quest: Time to Dry Out the Nether
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEQg.name=§2§l是时候抽干下界了
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEQg.desc=泵能做的不只是抽取石油和水。你还可以去下界，从巨大的岩浆湖中抽取岩浆。%n%n当你达到HV后，可以离心岩浆获得二氧化硅、氧化镁、生石灰、金、蓝宝石粉和钽铁矿粉，从中可以提取出硅、镁、钙、金、铝、锰、钽和氧。%n%n当你升级到MV泵来抽石油后，你的LV泵正好可以用来抽岩浆。如果你涉足了神秘时代或者血魔法，还有办法无限且便捷地生产岩浆。%n%n[note]你得用超低压流体储罐加单元，或BC储罐加手推车来搬运岩浆。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEQg.desc=泵能做的不只是抽取石油和水。你还可以去下界，从巨大的熔岩湖中抽取熔岩。%n%n当你达到HV后，可以离心熔岩获得二氧化硅、氧化镁、生石灰、金、蓝宝石粉和钽铁矿粉，从中可以提取出硅、镁、钙、金、铝、锰、钽和氧。%n%n当你升级到MV泵来抽石油后，你的LV泵正好可以用来抽熔岩。如果你涉足了神秘时代或者血魔法，还有办法无限且便捷地生产熔岩。%n%n[note]你得用超低压流体储罐加单元，或BC储罐加手推车来搬运熔岩。[/note]
 
 # Quest: Diamond Tanks... Ooo, Shiny
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEQw.name=§2§l钻石储罐……哦，闪闪发亮
@@ -1223,7 +1223,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAEQw.desc=在你制造了一台切割机�
 
 # Quest: Firestone Ore/Dust
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAE_w.name=§2§l火石矿/粉
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAE_w.desc=BC里面的建筑机和填充机都要用到火石。不幸的是火石只会在下界岩浆湖的底部生成……%n%n不过这里有一些提示可能会帮助到你：%n%n-火石只会在6格深以上的岩浆湖中生成，并且它只会取代下界岩，所以一个充满了灵魂沙的峡谷是绝对不会产生火石的。你能想到检查岩浆深度，并获知底部有什么的方法吗？%n-或者，如果你可以让自己的脑袋保持在岩浆上方正确的高度，并找到一个正确的角度，你就能直接看到岩浆湖的底部-当然，一个可以悬停的背包是必不可少的。%n-……或者直接把鼠标移到旅行者地图上查看生物群系。 地狱（Hell）就是默认的下界岩地形。%n%n只要在GT采矿机的工作范围内，火石也可以直接被挖出来。火石矿石或火石都会不断点燃身边的方块，因此找到后马上将它们收纳到背包里。%n%n[warn]点击下方选框以确认你已经准备好获取本任务的奖励，以及处理它可能导致的火灾。[/warn]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAE_w.desc=BC里面的建筑机和填充机都要用到火石。不幸的是火石只会在下界熔岩湖的底部生成……%n%n不过这里有一些提示可能会帮助到你：%n%n-火石只会在6格深以上的熔岩湖中生成，并且它只会取代下界岩，所以一个充满了灵魂沙的峡谷是绝对不会产生火石的。你能想到检查熔岩深度，并获知底部有什么的方法吗？%n-或者，如果你可以让自己的脑袋保持在熔岩上方正确的高度，并找到一个正确的角度，你就能直接看到熔岩湖的底部-当然，一个可以悬停的背包是必不可少的。%n-……或者直接把鼠标移到旅行者地图上查看生物群系。 地狱（Hell）就是默认的下界岩地形。%n%n只要在GT采矿机的工作范围内，火石也可以直接被挖出来。火石矿石或火石都会不断点燃身边的方块，因此找到后马上将它们收纳到背包里。%n%n[warn]点击下方选框以确认你已经准备好获取本任务的奖励，以及处理它可能导致的火灾。[/warn]
 
 # Quest: Ardite and Cobalt
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEaw.name=§2§l阿迪特和钴
@@ -1295,7 +1295,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAGBA.desc=菱镁矿是镁的来源，可�
 
 # Quest: Node Upgrades
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGPw.name=§2§l节点升级
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAGPw.desc=节点可以安装多种升级。 现在，尝试制作节点升级：世界交互（WIU）。 有了它，你可以搭建简单的自动合成系统。%n%n在连接到工作台的传输节点中放入一个WIU。工作台另一侧的3x3区域就会被视为合成栏。 将物品放在另一侧的库存中，只要它们能组成有效配方，WIU就会自动进行合成。若要加快速度，你需要等到HV阶段，用不锈钢制作节点升级：速度提升。%n%n另外，当你将一个节点放在一块圆石上，且其旁边有岩浆和水，再在节点中放入WIU，它就能自动为你生产圆石。使用升级可以提高单次产量与生成速度。%n%n[warn]在GTNH中，WIU无法制造无限水。[/warn]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAGPw.desc=节点可以安装多种升级。 现在，尝试制作节点升级：世界交互（WIU）。 有了它，你可以搭建简单的自动合成系统。%n%n在连接到工作台的传输节点中放入一个WIU。工作台另一侧的3x3区域就会被视为合成栏。 将物品放在另一侧的库存中，只要它们能组成有效配方，WIU就会自动进行合成。若要加快速度，你需要等到HV阶段，用不锈钢制作节点升级：速度提升。%n%n另外，当你将一个节点放在一块圆石上，且其旁边有熔岩和水，再在节点中放入WIU，它就能自动为你生产圆石。使用升级可以提高单次产量与生成速度。%n%n[warn]在GTNH中，WIU无法制造无限水。[/warn]
 
 # Quest: Oilsand, or How You Get Heavy Oil
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG_w.name=§2§l油砂，或如何获取重油
@@ -1379,7 +1379,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALIg.desc=你是否梦想过能用管道�
 
 # Quest: Prison Gangs are Obsolete
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALLQ.name=§2§l黑奴时代宣告终结
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALLQ.desc=想要大量的圆石、石头、黑曜石，或者其他岩石？这台机器正适合你！%n%n§l圆石：§r将水和岩浆放置在机器侧面。%n§l石头：§r水放置在侧面，岩浆放置在顶面。%n§l黑曜石：§r岩浆放置在顶面或侧面，水放置在侧面，机器内放入红石。%n§l下界岩：§r岩浆放置在顶面或侧面，水放置在侧面，机器内放入荧石。%n§l玄武岩：§r岩浆放置在侧面，灵魂沙放置在底面，机器内放入一块浮冰。%n§l深板岩圆石：§r岩浆放置在侧面，灵魂沙放置在底面，机器内放入一块岩浆块。%n%n当然，还要给它供能。如果不想在圆石上浪费电力，你也可以使用ExU的节点升级：世界交互。%n%n你需要根据配方使用1号或6号虚拟电路板，详情请见NEI。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALLQ.desc=想要大量的圆石、石头、黑曜石，或者其他岩石？这台机器正适合你！%n%n§l圆石：§r将水和熔岩放置在机器侧面。%n§l石头：§r水放置在侧面，熔岩放置在顶面。%n§l黑曜石：§r熔岩放置在顶面或侧面，水放置在侧面，机器内放入红石。%n§l下界岩：§r熔岩放置在顶面或侧面，水放置在侧面，机器内放入荧石。%n§l玄武岩：§r熔岩放置在侧面，灵魂沙放置在底面，机器内放入一块浮冰。%n§l深板岩圆石：§r熔岩放置在侧面，灵魂沙放置在底面，机器内放入一块岩浆块。%n%n当然，还要给它供能。如果不想在圆石上浪费电力，你也可以使用ExU的节点升级：世界交互。%n%n你需要根据配方使用1号或6号虚拟电路板，详情请见NEI。
 
 # Quest: Magnets != Magic
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALSw.name=§2§l磁铁 ≠ 魔法
@@ -1423,11 +1423,11 @@ betterquesting.quest.kYGqUPpnQqq4aQJJTQakqw.desc=垃圾桶另一个好用途就�
 
 # Quest: Refined Firestone
 betterquesting.quest.njE33db1TxaiJhEBA16E4A.name=§2§l精炼火石
-betterquesting.quest.njE33db1TxaiJhEBA16E4A.desc=使用切割火石作为原料，你就能制作出精炼火石。%n使用钻石或火石透镜进一步切割它。%n接着，在工业高炉里将其和岩浆一起煅烧。%n%n最后将它丢进岩浆，它会吸收周围的岩浆源并充能。%n想要将其充满，一共需要5000桶岩浆，所以你需要寻找一个大型的岩浆湖，下界就是一个不错的选择。%n%n它通常用于快速预热蒸汽锅炉或作为蒸汽锅炉燃料。此外它还能用作打火石。%n%n[note]如果精炼火石碎裂，你可以将其放回工业高炉中煅烧来修复它，并用岩浆再次充能。[/note]
+betterquesting.quest.njE33db1TxaiJhEBA16E4A.desc=使用切割火石作为原料，你就能制作出精炼火石。%n使用钻石或火石透镜进一步切割它。%n接着，在工业高炉里将其和熔岩一起煅烧。%n%n最后将它丢进熔岩，它会吸收周围的熔岩源并充能。%n想要将其充满，一共需要5000桶熔岩，所以你需要寻找一个大型的熔岩湖，下界就是一个不错的选择。%n%n它通常用于快速预热蒸汽锅炉或作为蒸汽锅炉燃料。此外它还能用作打火石。%n%n[note]如果精炼火石碎裂，你可以将其放回工业高炉中煅烧来修复它，并用熔岩再次充能。[/note]
 
 # Quest: Precision Laser Engraver
 betterquesting.quest.vV8Pw_lTTSiMmWOLqkyIWg.name=§2§l精密激光蚀刻机
-betterquesting.quest.vV8Pw_lTTSiMmWOLqkyIWg.desc=精密激光蚀刻机在LV阶段没有多少用途，但之后你需要用它来制造切割火石。进一步将其充满岩浆即可制造精炼火石
+betterquesting.quest.vV8Pw_lTTSiMmWOLqkyIWg.desc=精密激光蚀刻机在LV阶段没有多少用途，但之后你需要用它来制造切割火石。进一步将其充满熔岩即可制造精炼火石
 
 
 ## Quest Line: Tier 2 - MV
@@ -2369,7 +2369,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHdQ.desc=超级箱III实在太可笑了�
 
 # Quest: Separating Molecules
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHgQ.name=§5§l分子分离器
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHgQ.desc=大部分的离心机的配方很慢。你最好升级一下机器了。%n%n除了普通的矿物处理与甲烷制造以外，你还可以离心很多有趣的东西。荧石粉，红石，灵魂沙，岩浆，灰，行星尘，压缩空气等等。请多多留意一下。%n%n译者注： 由于绳状熔岩和末影黏浆mod本身就有流体，所以NEI中直接对该流体查看用途是搜不出来的，可以通过对相应单元查看用途，可以看到GT版本的这两种流体。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHgQ.desc=大部分的离心机的配方很慢。你最好升级一下机器了。%n%n除了普通的矿物处理与甲烷制造以外，你还可以离心很多有趣的东西。荧石粉，红石，灵魂沙，熔岩，灰，行星尘，压缩空气等等。请多多留意一下。%n%n译者注： 由于绳状熔岩和末影黏浆mod本身就有流体，所以NEI中直接对该流体查看用途是搜不出来的，可以通过对相应单元查看用途，可以看到GT版本的这两种流体。
 
 # Quest: Getting Your First Platinum
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI9w.name=§5§l获得第一块铂锭
@@ -2478,7 +2478,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAvQ.desc=要是不做好防护，某些�
 
 # Quest: Quit Exhaling Dusts
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAxw.name=§8§lQED（Quit Exhaling Dusts）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAxw.desc=QED可以制造的东西十分有限，我直接在此列举：%n%n卓越火炬： 防止怪物生成。%n末影采石场，及其配套的末影路标： 用于标记末影采石场的工作范围。 不同于采矿场，末影采石场会挖掘范围内的所有方块，是获取各种星球石头/泥土的最佳方式。%n末影岩浆泵： 用于在下界抽岩浆，延迟比较小。%n传输节点（能量）/（高能）： 传输RF，所以……没啥用。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAxw.desc=QED可以制造的东西十分有限，我直接在此列举：%n%n卓越火炬： 防止怪物生成。%n末影采石场，及其配套的末影路标： 用于标记末影采石场的工作范围。 不同于采矿场，末影采石场会挖掘范围内的所有方块，是获取各种星球石头/泥土的最佳方式。%n末影熔岩泵： 用于在下界抽熔岩，延迟比较小。%n传输节点（能量）/（高能）： 传输RF，所以……没啥用。
 
 # Quest: Advanced Mob Protection
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAyA.name=§8§l进阶怪物防护
@@ -3328,7 +3328,7 @@ betterquesting.quest.7YjYGaWnQ4uXqUOfMA0C9Q.desc=在开始生产半流质下界�
 
 # Quest: Hot Netherite Scrap
 betterquesting.quest.8zpQos1hR1CbwmWldvxSpg.name=§d§l热下界合金碎片
-betterquesting.quest.8zpQos1hR1CbwmWldvxSpg.desc=加热下界合金碎片是个很快的低开销过程。只需要将它丢进§5§l化学浸洗机§r并配上一点岩浆就好！%n%n但你应该记着，你会重复加热这些碎片很多很多次。所以极其推荐你获取一个稳定、持续的岩浆来源。
+betterquesting.quest.8zpQos1hR1CbwmWldvxSpg.desc=加热下界合金碎片是个很快的低开销过程。只需要将它丢进§5§l化学浸洗机§r并配上一点熔岩就好！%n%n但你应该记着，你会重复加热这些碎片很多很多次。所以极其推荐你获取一个稳定、持续的熔岩来源。
 
 # Quest: Netherite Materials
 betterquesting.quest.9dt9i3MYRa-NB6KROtAYFA.name=§d§l下界合金材料
@@ -3588,7 +3588,7 @@ betterquesting.quest.P_nO8frbRM2c-MLKAaJUkw.desc=§4下界合金纳米颗粒§r�
 
 # Quest: Netherite Scrap
 betterquesting.quest.SmLW-ht6TrKSmAUDyDoNqg.name=§d§l下界合金碎片
-betterquesting.quest.SmLW-ht6TrKSmAUDyDoNqg.desc=下界合金碎片是你下界合金生产线不可或缺的一部分，幸运的是你不需要很多。理论上，§n仅仅两片§r下界合金碎片便可满足冷热之间的自循环，§3（不过准备更多的碎片会提升你的生产效率）。§r%n%n你可以通过§5熔炼§r或使用§5§l锻造锤§r处理远古残骸来获得下界合金碎片，不过考虑到使用锻造锤有§2§l25%%§r的概率可以额外获得一个碎片，选择第一种方式的你一定有点大病。%n%n如果你不知道要去哪里找远古残骸，试试去下界跑图。残骸更有可能在下层的岩浆附近生成，而且是类似贫瘠矿石的零星分布而非和其他GT矿石一样在矿脉中生成。§3采矿机也可以挖掘它！§r%n%n[warn]如果你不想离开家或者你的下界空空荡荡，也有一颗§l陨星§r能满足你的远古残骸需求。[/warn]
+betterquesting.quest.SmLW-ht6TrKSmAUDyDoNqg.desc=下界合金碎片是你下界合金生产线不可或缺的一部分，幸运的是你不需要很多。理论上，§n仅仅两片§r下界合金碎片便可满足冷热之间的自循环，§3（不过准备更多的碎片会提升你的生产效率）。§r%n%n你可以通过§5熔炼§r或使用§5§l锻造锤§r处理远古残骸来获得下界合金碎片，不过考虑到使用锻造锤有§2§l25%%§r的概率可以额外获得一个碎片，选择第一种方式的你一定有点大病。%n%n如果你不知道要去哪里找远古残骸，试试去下界跑图。残骸更有可能在下层的熔岩附近生成，而且是类似贫瘠矿石的零星分布而非和其他GT矿石一样在矿脉中生成。§3采矿机也可以挖掘它！§r%n%n[warn]如果你不想离开家或者你的下界空空荡荡，也有一颗§l陨星§r能满足你的远古残骸需求。[/warn]
 
 # Quest: Netherrack Froth
 betterquesting.quest.WNC6mX67QGG5gpjX0YkvDw.name=§d§l下界岩泡沫
@@ -4618,7 +4618,7 @@ betterquesting.quest.-fvTafFJRo67bYWh46USSw.desc=§3进阶§r压缩时空场发�
 
 # Quest: Finally, Universium!
 betterquesting.quest.21tDEYptRuOgSJym30Watg.name=§c§l§n最后--宇宙素！
-betterquesting.quest.21tDEYptRuOgSJym30Watg.desc=你终于解决了这个问题。谁能想到，让死去的恒星保持足够长的时间，会导致你的人造太阳系内爆，进而引发宇宙大爆炸？%n%n如果你能在恒星再次开始膨胀之前，立刻充分利用那么多质量，你就能把整个宇宙握在手心了。%n%n这是你从鸿蒙之眼中获得的第三种也是最后一种材料。%n%n[note]它主要用于UXV的合成，但你的前几批宇宙素应该放在永恒生产循环中。它的任务位于“终极目标”篇章中！%n%n恭喜！现在你可以制造磁流体约束恒星物质（蓝框岩浆）了。[/note]
+betterquesting.quest.21tDEYptRuOgSJym30Watg.desc=你终于解决了这个问题。谁能想到，让死去的恒星保持足够长的时间，会导致你的人造太阳系内爆，进而引发宇宙大爆炸？%n%n如果你能在恒星再次开始膨胀之前，立刻充分利用那么多质量，你就能把整个宇宙握在手心了。%n%n这是你从鸿蒙之眼中获得的第三种也是最后一种材料。%n%n[note]它主要用于UXV的合成，但你的前几批宇宙素应该放在永恒生产循环中。它的任务位于“终极目标”篇章中！%n%n恭喜！现在你可以制造磁流体约束恒星物质（蓝框熔岩）了。[/note]
 
 # Quest: Wireless Multi-Amp Hatches
 betterquesting.quest.2TXAUm6oQ0OhtMK79tC5cw.name=§c§l§n无线多安仓
@@ -4626,7 +4626,7 @@ betterquesting.quest.2TXAUm6oQ0OhtMK79tC5cw.desc=现在有了调律源金，你�
 
 # Quest: Magnetohydrodynamically Constrained Star Matter
 betterquesting.quest.52Yelo6KSLGumzXo-_F5DQ.name=§c§l§n磁流体约束恒星物质
-betterquesting.quest.52Yelo6KSLGumzXo-_F5DQ.desc=或简称MHDCSM。%n%n这是你制造UXV部件的主要材料。就和其他所有的终极材料一样，它的制造非常麻烦，而且价格极其昂贵。%n%n你需要在永恒部件上浇筑它，而不是直接将其固化。%n%n祝你玩得开心！%n%n[note]译者注：中文社区常用蓝框岩浆称呼该物质，为书写简便，任务书其他篇章会称其为蓝框岩浆。[/note]
+betterquesting.quest.52Yelo6KSLGumzXo-_F5DQ.desc=或简称MHDCSM。%n%n这是你制造UXV部件的主要材料。就和其他所有的终极材料一样，它的制造非常麻烦，而且价格极其昂贵。%n%n你需要在永恒部件上浇筑它，而不是直接将其固化。%n%n祝你玩得开心！%n%n[note]译者注：中文社区常用蓝框熔岩称呼该物质，为书写简便，任务书其他篇章会称其为蓝框熔岩。[/note]
 
 # Quest: Guzzling Massive Amounts of Gas
 betterquesting.quest.5vAyoCzxQkSRpjzlDNwtrw.name=§c§l§n狂饮整个行星的气体
@@ -4670,7 +4670,7 @@ betterquesting.quest.Hgj4aBbmQUCkp325rL-McQ.desc=§9稳定§r压缩时空场发�
 
 # Quest: Resplendent Components
 betterquesting.quest.LxgRRQ25SE2IQOCMxZa8ug.name=§c§l§n光辉组件
-betterquesting.quest.LxgRRQ25SE2IQOCMxZa8ug.desc=即使到了鸿蒙之眼的最后几级，精炼组件也开始力不从心。唯有远胜于恒星物质的材料方能胜任。%n%n将蓝框岩浆融入其结构后，光辉组件便足以承受你的鸿蒙之眼所能制造出的最极端条件。
+betterquesting.quest.LxgRRQ25SE2IQOCMxZa8ug.desc=即使到了鸿蒙之眼的最后几级，精炼组件也开始力不从心。唯有远胜于恒星物质的材料方能胜任。%n%n将蓝框熔岩融入其结构后，光辉组件便足以承受你的鸿蒙之眼所能制造出的最极端条件。
 
 # Quest: Yet Another Space Elevator Upgrade
 betterquesting.quest.MiGXZ65sRwiAdpsCrVB0Eg.name=§c§l§n是的，太空电梯再次升级
@@ -4786,7 +4786,7 @@ betterquesting.quest.va9yzhTSSUWxgareXVIaXQ.desc=§a卓越§r压缩时空场发�
 
 # Quest: Eternity
 betterquesting.quest.wGq5FvuuROyyMPbT_SkMYg.name=§c§l§n永恒
-betterquesting.quest.wGq5FvuuROyyMPbT_SkMYg.desc=请务必考虑使用它来改进磁流体约束恒星物质的生产。你还需要它来制造蓝框岩浆部件。%n%n这个生产循环的敲门砖是随机产生且昂贵的。为了一个催化剂和头5次摇奖机会，你总共需要20,736L宇宙素。%n%n量子操纵者的配方每次尝试有25%%的几率生产永恒。你也许应该用等离子体来开启量子操纵者的聚焦模式，并聚焦生产永恒。%n%n[note]你知道量子操纵者有流体模式吗？它可以用来提取熔融调律源金。只要用§a螺丝刀§r右击控制器就可以了.[/note]%n%n[note]用永恒块建造一个完整的信标可能有点奢侈，你觉得呢?[/note]
+betterquesting.quest.wGq5FvuuROyyMPbT_SkMYg.desc=请务必考虑使用它来改进磁流体约束恒星物质的生产。你还需要它来制造蓝框熔岩部件。%n%n这个生产循环的敲门砖是随机产生且昂贵的。为了一个催化剂和头5次摇奖机会，你总共需要20,736L宇宙素。%n%n量子操纵者的配方每次尝试有25%%的几率生产永恒。你也许应该用等离子体来开启量子操纵者的聚焦模式，并聚焦生产永恒。%n%n[note]你知道量子操纵者有流体模式吗？它可以用来提取熔融调律源金。只要用§a螺丝刀§r右击控制器就可以了.[/note]%n%n[note]用永恒块建造一个完整的信标可能有点奢侈，你觉得呢?[/note]
 
 
 ## Quest Line: Endgame Goals
@@ -4807,7 +4807,7 @@ betterquesting.quest.3jUq4tkmRty9x5vvnqtD9w.desc=算力发展得太快了！我�
 
 # Quest: Tier 13 (UXV)
 betterquesting.quest.7wI7VuLKRe6lqAJpuYKKJg.name=§4§l§n第13阶段（UXV）
-betterquesting.quest.7wI7VuLKRe6lqAJpuYKKJg.desc=欢迎来到GTNH的最终电压等级（截至目前）。%n%n希望你在这一等级玩得开心，不过你得做好长时间挂机的准备。%n%n既然你已经有了稳定制造蓝框岩浆的方法，不妨把鸿蒙之眼集群升级到T9，这样能大幅提升宇宙素的产量。%n%n祝你星门合成快乐！%n%n[warn]这个电压等级还远未完成，以后很可能会有不少改动。[/warn]%n%n[note]中文wiki UXV阶段：  §1§n[url]https://gtnh.huijiwiki.com/p/94633[/url]§r[/note]
+betterquesting.quest.7wI7VuLKRe6lqAJpuYKKJg.desc=欢迎来到GTNH的最终电压等级（截至目前）。%n%n希望你在这一等级玩得开心，不过你得做好长时间挂机的准备。%n%n既然你已经有了稳定制造蓝框熔岩的方法，不妨把鸿蒙之眼集群升级到T9，这样能大幅提升宇宙素的产量。%n%n祝你星门合成快乐！%n%n[warn]这个电压等级还远未完成，以后很可能会有不少改动。[/warn]%n%n[note]中文wiki UXV阶段：  §1§n[url]https://gtnh.huijiwiki.com/p/94633[/url]§r[/note]
 
 # Quest: The Door to Heaven?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKDA.name=§6§l§n天堂之门？
@@ -5798,7 +5798,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACiQ.desc=你的燃煤喷气背包需要�
 
 # Quest: Copterpack, More 'Hover' than 'Jet'
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACig.name=直升机背包，更擅悬停
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACig.desc=直升机背包是第一个有盘旋模式的喷气背包。它可以使用所有桶装的燃料。%n%n桶装杂酚油、岩浆、石油，或燃料都可以。%n%n装备你的直升机背包，按住潜行键并按下探险背包动作键来启动它。你可以在正常模式跟盘旋模式间切换。%n%n最大飞行高度是200层。%n%n垂直速度在超过理想高度后，会线性降低。喷气背包的理想高度是135层，直升机背包的理想高度是100层。%n%n[note]掉落物会被吹走，就像现实里的直升机一样，所以在末地或悬崖边需要注意这一点。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACig.desc=直升机背包是第一个有盘旋模式的喷气背包。它可以使用所有桶装的燃料。%n%n桶装杂酚油、熔岩、石油，或燃料都可以。%n%n装备你的直升机背包，按住潜行键并按下探险背包动作键来启动它。你可以在正常模式跟盘旋模式间切换。%n%n最大飞行高度是200层。%n%n垂直速度在超过理想高度后，会线性降低。喷气背包的理想高度是135层，直升机背包的理想高度是100层。%n%n[note]掉落物会被吹走，就像现实里的直升机一样，所以在末地或悬崖边需要注意这一点。[/note]
 
 # Quest: Electric Jetpack
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACiw.name=电力喷气背包
@@ -5830,7 +5830,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACnQ.desc=哦不，我是指船……充�
 
 # Quest: Carbon Fiber Boat
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACng.name=碳纤维轻艇
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACng.desc=与其他小艇不同，这惊人的碳纤维轻艇*坚不可摧*！这表示你可以开着它冲向沙滩、荷叶，甚至是鳄鱼--连一点刮伤都不会有！%n%n警告：对任何驶入岩浆或虚空造成的损伤，我们恕不负责。%n%n*因此，不予保修。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACng.desc=与其他小艇不同，这惊人的碳纤维轻艇*坚不可摧*！这表示你可以开着它冲向沙滩、荷叶，甚至是鳄鱼--连一点刮伤都不会有！%n%n警告：对任何驶入熔岩或虚空造成的损伤，我们恕不负责。%n%n*因此，不予保修。
 
 # Quest: Electric Boat
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACnw.name=电动船
@@ -5985,7 +5985,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAM3Q.name=传送²
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAM3Q.desc=如果能用传送的，那为啥还用走的？本次全新升级的传送之杖更快、更远，而且绝无断电风险。%n%n右键：%n*若指向一个旅行锚：传送到其位置，2048格范围%n*若指向一个方块：传送到其位置，512格范围%n*若范围内没有指向方块：向前传送，64格范围%n*若指向一个2格内的方块：传送到这面墙的另一端，16格范围%n*没有任何冷却时间%n%nShift右键：与右键相同，但是忽略旅行锚%n*旅行锚会在按住shift时隐藏%n%n[note]提示：你可能无法看到太远的传送锚，但只要它们在范围内且被加载，你仍然可以传送过去；可以用JounneyMap路径点来标注旅行锚。[/note]%n%n[note]注意：右键和shift右键的功能是完全可配置的。查看EnderIO的config配置文件！%n配置动作值：%n0：不执行任何操作%n1：向前传送/传送到所看的位置%n2：传送到旅行锚%n3：传送到旅行锚，若没有锚则向前传送/传送到所看的位置[/note]
 
 # Quest: Let's Go Lava Surfing!
-betterquesting.quest.BC7LS6iHTYW_U0-SuIA4Sg.name=让我们在岩浆上冲浪吧！
+betterquesting.quest.BC7LS6iHTYW_U0-SuIA4Sg.name=让我们在熔岩上冲浪吧！
 betterquesting.quest.BC7LS6iHTYW_U0-SuIA4Sg.desc=神秘船是宏伟之木船的升级版本。你从制造由魔法材料制成的船只中获得的经验使你能够建造一艘速度更快的船。此外，神秘涂层不仅允许它在河流中航行，还能在熔岩河流中航行！带上它在下界度假并享受吧。
 
 # Quest: Enhanced Charm of Dislocation
@@ -6841,7 +6841,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAEvg.desc=传说中的手撸发电引擎�
 
 # Quest: Bio Gas Engine
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEvw.name=生物燃油引擎
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEvw.desc=加热生物质来产生RF能量的引擎。 首先你需要向引擎中加入岩浆作为热源，燃料可以选用水、菜籽油、牛奶、生物质或者其他什么玩意。 引擎最大输出50RF/t，具体的输出功率取决于你的燃料类型。 水：10RF/t，可燃烧1000t. 果汁：10RF/t，可燃烧2500t. 蜂蜜：20RF/t，可燃烧2500t. 种子油：30RF/t，可燃烧2500t. 牛奶：10RF/t，可燃烧10000t. 生物质：50RF/t，可燃烧2500t。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEvw.desc=加热生物质来产生RF能量的引擎。 首先你需要向引擎中加入熔岩作为热源，燃料可以选用水、菜籽油、牛奶、生物质或者其他什么玩意。 引擎最大输出50RF/t，具体的输出功率取决于你的燃料类型。 水：10RF/t，可燃烧1000t. 果汁：10RF/t，可燃烧2500t. 蜂蜜：20RF/t，可燃烧2500t. 种子油：30RF/t，可燃烧2500t. 牛奶：10RF/t，可燃烧10000t. 生物质：50RF/t，可燃烧2500t。
 
 # Quest: Peat Fired Engine
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEwA.name=泥炭引擎
@@ -7230,7 +7230,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAGCQ.desc=自动采矿机很不错，但�
 
 # Quest: Thermal Boiler - Lava you long time
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAH6w.name=§6§l地热锅炉-爱（Lava-Love）你一万年
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAH6w.desc=如果你想获得岩浆中的能量和副产物，地热锅炉是完美的解决方案。它可以极快地处理岩浆并产生蒸汽，并且熔岩滤网会提供离心出的岩浆副产物。副产物可以提供大量的铜、银、金、锡、钽和钨酸盐。这相比现在常规的岩浆离心处理，可以产出更棒的产物。%n%n与大型热交换机配合可获得更高的效率。  大型热交换机可以将普通岩浆转化成绳状熔岩，而绳状熔岩可以在地热锅炉里产出蒸汽以及副产物，一举两得！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAH6w.desc=如果你想获得熔岩中的能量和副产物，地热锅炉是完美的解决方案。它可以极快地处理熔岩并产生蒸汽，并且熔岩滤网会提供离心出的熔岩副产物。副产物可以提供大量的铜、银、金、锡、钽和钨酸盐。这相比现在常规的熔岩离心处理，可以产出更棒的产物。%n%n与大型热交换机配合可获得更高的效率。  大型热交换机可以将普通熔岩转化成绳状熔岩，而绳状熔岩可以在地热锅炉里产出蒸汽以及副产物，一举两得！
 
 # Quest: Electrum Flux Coil Upgrade
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHGQ.name=§6§l升级通流琥珀金线圈
@@ -7936,7 +7936,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHaQ.desc=它们同样意义不大，我�
 
 # Quest: Large Heat Exchanger - Fermat's Last
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHcQ.name=§8§l大型热交换机-“费马大定理”
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHcQ.desc=大型热交换机是一种产能多方块机器，可以接受非直接的燃料，输出的也不是EU。那是它是用来做什么的呢？ §7烧开水！§r%n%n实际上，它是一种蒸汽锅炉，使用某些流体替代了固体燃料，不过机制更加复杂。它的三种主要“燃料”是岩浆，热冷却液和太阳能盐（热），其中太阳能盐（热）最强，但获取也最困难。 通过炼狱之壶或无数其他选择都可以轻易实现岩浆自动化，热冷却液通常出产于流体核反应堆，而太阳能盐（热）则在太阳能塔中生产。%n%n使用岩浆时，大型热交换机§d每1L岩浆输出160L蒸汽，输入岩浆速度最高为1000L/s§r（也就是100%%涡轮效率下§a4000 EU/t§r）。使用冷却液时，大型热交换机§d每1L热冷却液输出400L蒸汽，输入热冷却液速度最高为800L/s§r（也就是100%%涡轮效率下§a8000 EU/t§r）。使用太阳能盐（热）时，大型热交换机§d每1L太阳能盐（热）输出2000L蒸汽，输入太阳能盐（热）速度最高为160L/s§r（也就是100%%涡轮效率下§a8000 EU/t§r）。%n%n§c当你超出此输入速度时，输出变为过热蒸汽，需要通过高压蒸汽涡轮才能变回普通蒸汽。§r这时的最大输入速度为之前的两倍，转换率变为§d岩浆1:80§r，§d热冷却液1:200§r，而§d太阳能盐（热）1:1000§r，同时100%%涡轮效率下能量输出为岩浆的§a12000 EU/t§r，热冷却液的§a24000 EU/t§r以及太阳能盐（热）的§a24000 EU/t§r。%n%n§6§l非常强大，但也很复杂，需要大型蒸汽涡轮！§r%n%n想要获知更多信息，请到[url]https://wiki.gtnewhorizons.com/wiki/Large_Heat_Exchanger[/url]阅读其机制，或去到[url]https://wiki.gtnewhorizons.com/wiki/Fluid_Reactor[/url]，学习如何使用流体反应堆。%n%n[note]中文wiki 大型热交换机：  §1§n[url]https://gtnh.huijiwiki.com/p/959[/url]§r[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHcQ.desc=大型热交换机是一种产能多方块机器，可以接受非直接的燃料，输出的也不是EU。那是它是用来做什么的呢？ §7烧开水！§r%n%n实际上，它是一种蒸汽锅炉，使用某些流体替代了固体燃料，不过机制更加复杂。它的三种主要“燃料”是熔岩，热冷却液和太阳能盐（热），其中太阳能盐（热）最强，但获取也最困难。 通过炼狱之壶或无数其他选择都可以轻易实现熔岩自动化，热冷却液通常出产于流体核反应堆，而太阳能盐（热）则在太阳能塔中生产。%n%n使用熔岩时，大型热交换机§d每1L熔岩输出160L蒸汽，输入熔岩速度最高为1000L/s§r（也就是100%%涡轮效率下§a4000 EU/t§r）。使用冷却液时，大型热交换机§d每1L热冷却液输出400L蒸汽，输入热冷却液速度最高为800L/s§r（也就是100%%涡轮效率下§a8000 EU/t§r）。使用太阳能盐（热）时，大型热交换机§d每1L太阳能盐（热）输出2000L蒸汽，输入太阳能盐（热）速度最高为160L/s§r（也就是100%%涡轮效率下§a8000 EU/t§r）。%n%n§c当你超出此输入速度时，输出变为过热蒸汽，需要通过高压蒸汽涡轮才能变回普通蒸汽。§r这时的最大输入速度为之前的两倍，转换率变为§d熔岩1:80§r，§d热冷却液1:200§r，而§d太阳能盐（热）1:1000§r，同时100%%涡轮效率下能量输出为熔岩的§a12000 EU/t§r，热冷却液的§a24000 EU/t§r以及太阳能盐（热）的§a24000 EU/t§r。%n%n§6§l非常强大，但也很复杂，需要大型蒸汽涡轮！§r%n%n想要获知更多信息，请到[url]https://wiki.gtnewhorizons.com/wiki/Large_Heat_Exchanger[/url]阅读其机制，或去到[url]https://wiki.gtnewhorizons.com/wiki/Fluid_Reactor[/url]，学习如何使用流体反应堆。%n%n[note]中文wiki 大型热交换机：  §1§n[url]https://gtnh.huijiwiki.com/p/959[/url]§r[/note]
 
 # Quest: Rocket Engine EV
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI9g.name=§8§l火箭引擎（EV）
@@ -8056,7 +8056,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAK7Q.desc=这是UV版本。
 
 # Quest: Geothermal Power EV
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAK7g.name=§9§l地热引擎（EV）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAK7g.desc=以相当低效的转化率，将岩浆转化为能量。另外，似乎产生的污染比它说的要多……而且相比于它的输出电压，制造它的材料还要高2个电压等级。以上。%n%n[note]地热能不是应该对环境友好吗？[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAK7g.desc=以相当低效的转化率，将熔岩转化为能量。另外，似乎产生的污染比它说的要多……而且相比于它的输出电压，制造它的材料还要高2个电压等级。以上。%n%n[note]地热能不是应该对环境友好吗？[/note]
 
 # Quest: Geothermal Power IV
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAK7w.name=§d§l地热引擎（IV）
@@ -9477,7 +9477,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFwQ.desc=即使在最寒冷的外层空�
 
 # Quest: Io Dungeon
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGuw.name=木卫一地牢
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAGuw.desc=前往木卫一地牢，获取5阶火箭的设计图。小心岩浆！%n%n这将解锁土星和天王星的卫星。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAGuw.desc=前往木卫一地牢，获取5阶火箭的设计图。小心熔岩！%n%n这将解锁土星和天王星的卫星。
 
 # Quest: Tier 5 Heavy Duty Plates
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGvA.name=5阶重型装甲板
@@ -9726,7 +9726,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAag.desc=好吧，也许不是第一种�
 
 # Quest: Cart Modules: Coal Power
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAaw.name=矿车模块：煤炭引擎
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAaw.desc=你的矿车显然需要能量。矿车可以通过太阳能或岩浆供能。但现在你只能用简单的煤炭引擎。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAaw.desc=你的矿车显然需要能量。矿车可以通过太阳能或熔岩供能。但现在你只能用简单的煤炭引擎。
 
 # Quest: Automated (un-)Loading
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAbA.name=自动装（卸）载
@@ -9750,7 +9750,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAcA.desc=基础伐木机用一段时间�
 
 # Quest: Cart Modules: Solar Power
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEuA.name=矿车模块：太阳能引擎
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEuA.desc=你的矿车需要动力。 矿车可以使用煤、太阳能或者岩浆来供电。 如果你造了太阳能电池板，你可以用太阳能来为你的矿车充电。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEuA.desc=你的矿车需要动力。 矿车可以使用煤、太阳能或者熔岩来供电。 如果你造了太阳能电池板，你可以用太阳能来为你的矿车充电。
 
 # Quest: Cart modules: Digging
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEuQ.name=矿车模块：挖掘
@@ -9758,7 +9758,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAEuQ.desc=想试一试让矿车来挖掘�
 
 # Quest: Cart Modules: Thermal Engine
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEug.name=矿车模块：地热引擎
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEug.desc=你的矿车需要动力。 矿车可以使用煤、太阳能或者岩浆来供电。 试着用岩浆来驱动矿车吧。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEug.desc=你的矿车需要动力。 矿车可以使用煤、太阳能或者熔岩来供电。 试着用熔岩来驱动矿车吧。
 
 # Quest: Cart Modules: More Storage
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEuw.name=矿车模块：更多的存储空间
@@ -11142,7 +11142,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIIQ.desc=Binnie的基因工程（Genetic
 
 # Quest: Making Bees More Comfortable
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIIg.name=让蜜蜂住得更舒服
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIIg.desc=适应性调整器可以扩大蜜蜂的温度适应性。这实际上是Binnie的基因工程机器的一个小支线任务，但这些改变是永久性的，并会携带到他们的基因组中。%n%n请注意，蜜蜂的品种决定了它的最适温度。你不能用它让蜜蜂在其他气候下生产第二产品。%n%n雄蜂、公主蜂、蜂后，甚至幼体都可以放进这台机器。这意味着你可以调整一只蜂后，并终生使用这只蜜蜂。%n%n（你也可以将其用于花粉、蝴蝶、毛虫、植物……）%n%n当一个样品的适应性被调整到最大，这只蜜蜂会移动到输出槽。这里典型的做法是将蜜蜂用管道送入另一台适应性调整器，就像那些遭受如康佳舞队伍一样连续袭来的创伤的角色一样。在最后，这只蜜蜂应当能适应任何环境了。%n%n以下是你可以调整的适应性及相应的可用物品：%n* 温度，更低%n * 冰：0.75%n * 雪球：0.15%n* 温度，更高%n * 岩浆（罐装！）：0.75%n * 烈焰粉：0.5%n * 烈焰棒：0.75%n*湿度，更高：%n * 水（罐装！）：0.75%n* 湿度，更低：%n * 沙子：0.15%n%n流体容器会被消耗。要是你有某种蜡溢出了，你就可以用来做一次性液体容器了！%n%n[note]Ole的“双向技巧”：如果你的样本已经至少有温度或湿度的加/减1适应性，那么在相反的方向上进行适应性调整将使其变为全1。技巧在于，它现在只需花费单向增加适应性的成本就能双向增加适应性。%n%n所以，如果处理罐装水和熔岩很烦人，你可以从温度/湿度增1开始，用增加更低温度和湿度的步骤来堆它。它将变成全1适应性，然后最终变为全5，而无需再增加更高温度或湿度适应性。%n%n这样你就无需给液体装罐了，你这只老狐狸。%n[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIIg.desc=适应性调整器可以扩大蜜蜂的温度适应性。这实际上是Binnie的基因工程机器的一个小支线任务，但这些改变是永久性的，并会携带到他们的基因组中。%n%n请注意，蜜蜂的品种决定了它的最适温度。你不能用它让蜜蜂在其他气候下生产第二产品。%n%n雄蜂、公主蜂、蜂后，甚至幼体都可以放进这台机器。这意味着你可以调整一只蜂后，并终生使用这只蜜蜂。%n%n（你也可以将其用于花粉、蝴蝶、毛虫、植物……）%n%n当一个样品的适应性被调整到最大，这只蜜蜂会移动到输出槽。这里典型的做法是将蜜蜂用管道送入另一台适应性调整器，就像那些遭受如康佳舞队伍一样连续袭来的创伤的角色一样。在最后，这只蜜蜂应当能适应任何环境了。%n%n以下是你可以调整的适应性及相应的可用物品：%n* 温度，更低%n * 冰：0.75%n * 雪球：0.15%n* 温度，更高%n * 熔岩（罐装！）：0.75%n * 烈焰粉：0.5%n * 烈焰棒：0.75%n*湿度，更高：%n * 水（罐装！）：0.75%n* 湿度，更低：%n * 沙子：0.15%n%n流体容器会被消耗。要是你有某种蜡溢出了，你就可以用来做一次性液体容器了！%n%n[note]Ole的“双向技巧”：如果你的样本已经至少有温度或湿度的加/减1适应性，那么在相反的方向上进行适应性调整将使其变为全1。技巧在于，它现在只需花费单向增加适应性的成本就能双向增加适应性。%n%n所以，如果处理罐装水和熔岩很烦人，你可以从温度/湿度增1开始，用增加更低温度和湿度的步骤来堆它。它将变成全1适应性，然后最终变为全5，而无需再增加更高温度或湿度适应性。%n%n这样你就无需给液体装罐了，你这只老狐狸。%n[/note]
 
 # Quest: Incubator
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIKA.name=恒温箱
@@ -11162,7 +11162,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIKw.desc=这些蜂箱组的基础升级�
 
 # Quest: Busy Bees Buzzing Boldly
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAILA.name=忙碌的蜜蜂尽情嗡鸣
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAILA.desc=这些升级通过使蜜蜂保持工作（不因环境因素停止工作），极大地提升你的生产效率。%n%n挡雨方块-可在雨中工作%n蜂箱组日光灯-为没有夜行性的蜜蜂提供光照%n蜂箱组加热器-将平均温度提高30%%（需要能量）%n蜂箱组风扇-将平均温度降低20%%（需要能量）%n蜂箱组保湿器-有两种模式，水和岩浆%n岩浆-温度提高10%%，湿度降低20%%%n水-温度降低10%%，湿度提高20%%%n%n很遗憾，暂时没有升级可以让这些蜜蜂喜欢穴居环境……
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAILA.desc=这些升级通过使蜜蜂保持工作（不因环境因素停止工作），极大地提升你的生产效率。%n%n挡雨方块-可在雨中工作%n蜂箱组日光灯-为没有夜行性的蜜蜂提供光照%n蜂箱组加热器-将平均温度提高30%%（需要能量）%n蜂箱组风扇-将平均温度降低20%%（需要能量）%n蜂箱组保湿器-有两种模式，水和熔岩%n熔岩-温度提高10%%，湿度降低20%%%n水-温度降低10%%，湿度提高20%%%n%n很遗憾，暂时没有升级可以让这些蜜蜂喜欢穴居环境……
 
 # Quest: A Stim a Day Keeps the Doctor Awake
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAILQ.name=一天一刺激，医生找上门
@@ -11607,7 +11607,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIgA.desc=最好小心这个！它会让�
 
 # Quest: Sinister
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIgQ.name=邪恶蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIgQ.desc=邪恶蜂会伤害靠近的生物和玩家，所以最好穿上你的养蜂员套装。只有在下界才能培育出它，由温和蜂和田野蜂杂交培育而来。%n%n它们产出的激化蜂窝绝非儿戏！离心处理后可以获得荧光粉，进一步榨取就能得到岩浆。岩浆！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIgQ.desc=邪恶蜂会伤害靠近的生物和玩家，所以最好穿上你的养蜂员套装。只有在下界才能培育出它，由温和蜂和田野蜂杂交培育而来。%n%n它们产出的激化蜂窝绝非儿戏！离心处理后可以获得荧光粉，进一步榨取就能得到熔岩。熔岩！
 
 # Quest: Fiendish
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIgg.name=残忍蜂
@@ -11771,7 +11771,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIrA.desc=你需要在蜂箱下方放个�
 
 # Quest: Firey
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIrQ.name=烈焰蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIrQ.desc=烈焰蜂只有在岩浆之上才能培育出来，由以太蜂和超能蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIrQ.desc=烈焰蜂只有在熔岩之上才能培育出来，由以太蜂和超能蜂杂交培育而来。
 
 # Quest: Earthen
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIrg.name=陶土蜂
@@ -11923,7 +11923,7 @@ betterquesting.quest.B0XRo_S1RveAsKZSXms9vg.desc=你是否已经厌倦了不断�
 
 # Quest: Attuned
 betterquesting.quest.EM4Z9io4QGSBNdSnymJNmg.name=调谐
-betterquesting.quest.EM4Z9io4QGSBNdSnymJNmg.desc=你现在开始将接触魔法蜜蜂。这个模组里有一种普通蜜蜂叫谐振蜂，只能从主世界的深层蜂巢中获取。这些蜂巢找起来相当折磨人，所以我建议直接用硬币买蜂巢，直到你拿到一只公主蜂和一只雄蜂。不过如果你是个真正的受虐狂或者全收集强迫症肝帝，这里有一些关于它们的生成的信息：%n%n* 生成在 Y=1 到 Y=25 的高度%n* 生成在石头中，需要五面被包围，不限于原版石头%n* 所在的生物群系需要带有以下一个或多个标签：%n   * MOUNTAINS：实际的山地地形可能不算，重要的是生物群系类型%n      * 例如：峡谷%n   * HILLS：同理，实际的丘陵地形也不算%n      * 例如：积雪针叶林%n   * MAGICAL：和前两者不同，这里确实带点魔幻要素%n      * 例如：魔法森林是显而易见的，但樱花林也算%n* 周围会环绕一小条红石矿脉，这通常会把蜂巢旁边的任何空隙都填满%n%n它们偶尔也会莫名其妙地出现在其他群系里。我们的养蜂实习生就在繁茂沙漠里发现过一个深层蜂巢：%n%n繁茂沙漠 [炎热， 干燥， 热带草原， 繁茂， 沙地]%n%n你可以在NEI里导出群系数据：点击NEI选项按钮（那个扳手图标），然后点工具按钮，接着是数据导出按钮，最后点群系分类里的导出按钮。这会在整合包根目录下创建一个“dumps”文件夹，里面有 biome.csv 文件。列表中任何带有 HILLS、MOUNTAINS 和/或 MAGICAL 标签的群系都可能生成深层蜂巢。你可以把这些群系名称输入到自然指南针里，看看附近有没有。%n%n探矿仪可以探测到这些蜂巢周围的小型矿物囊（痕迹、少量样本）。如果你用的是那种带显示屏的电子探矿仪，它会显示成几个红色像素点。大块的显示通常只是普通的矿脉。在地表用寻矿法杖效果不好，顺着岩浆脉络和矿道找会更有帮助。充满红石的矿脉会让这两种工具的信号都爆表。%n%n当然，直接买蜂巢是最省事的办法。%n%n[note]养蜂人笔记：%n%n如果你运气实在差到家，得到了一只卑贱种公主蜂，那就先拿它多产些工蜂，以后拿来把其他优质公主蜂转成调谐蜂。不过，如果直接用原版的公主蜂，蜜蜂会被强制突变成寻常蜂。你有两个选择：%n%n1. 使用带有稳定器模块的蜂箱组来阻止突变%n2. 在开始前，先培养一只不会落入谐振蜂育种路线里的公主蜂[/note]
+betterquesting.quest.EM4Z9io4QGSBNdSnymJNmg.desc=你现在开始将接触魔法蜜蜂。这个模组里有一种普通蜜蜂叫谐振蜂，只能从主世界的深层蜂巢中获取。这些蜂巢找起来相当折磨人，所以我建议直接用硬币买蜂巢，直到你拿到一只公主蜂和一只雄蜂。不过如果你是个真正的受虐狂或者全收集强迫症肝帝，这里有一些关于它们的生成的信息：%n%n* 生成在 Y=1 到 Y=25 的高度%n* 生成在石头中，需要五面被包围，不限于原版石头%n* 所在的生物群系需要带有以下一个或多个标签：%n   * MOUNTAINS：实际的山地地形可能不算，重要的是生物群系类型%n      * 例如：峡谷%n   * HILLS：同理，实际的丘陵地形也不算%n      * 例如：积雪针叶林%n   * MAGICAL：和前两者不同，这里确实带点魔幻要素%n      * 例如：魔法森林是显而易见的，但樱花林也算%n* 周围会环绕一小条红石矿脉，这通常会把蜂巢旁边的任何空隙都填满%n%n它们偶尔也会莫名其妙地出现在其他群系里。我们的养蜂实习生就在繁茂沙漠里发现过一个深层蜂巢：%n%n繁茂沙漠 [炎热， 干燥， 热带草原， 繁茂， 沙地]%n%n你可以在NEI里导出群系数据：点击NEI选项按钮（那个扳手图标），然后点工具按钮，接着是数据导出按钮，最后点群系分类里的导出按钮。这会在整合包根目录下创建一个“dumps”文件夹，里面有 biome.csv 文件。列表中任何带有 HILLS、MOUNTAINS 和/或 MAGICAL 标签的群系都可能生成深层蜂巢。你可以把这些群系名称输入到自然指南针里，看看附近有没有。%n%n探矿仪可以探测到这些蜂巢周围的小型矿物囊（痕迹、少量样本）。如果你用的是那种带显示屏的电子探矿仪，它会显示成几个红色像素点。大块的显示通常只是普通的矿脉。在地表用寻矿法杖效果不好，顺着熔岩脉络和矿道找会更有帮助。充满红石的矿脉会让这两种工具的信号都爆表。%n%n当然，直接买蜂巢是最省事的办法。%n%n[note]养蜂人笔记：%n%n如果你运气实在差到家，得到了一只卑贱种公主蜂，那就先拿它多产些工蜂，以后拿来把其他优质公主蜂转成调谐蜂。不过，如果直接用原版的公主蜂，蜜蜂会被强制突变成寻常蜂。你有两个选择：%n%n1. 使用带有稳定器模块的蜂箱组来阻止突变%n2. 在开始前，先培养一只不会落入谐振蜂育种路线里的公主蜂[/note]
 
 # Quest: Uranus
 betterquesting.quest.L38n8nAGSHGtZuBgrrf1mg.name=天王星
@@ -12096,7 +12096,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJNw.desc=这个被腐化的岛屿大部�
 
 # Quest: Visit the Fiery Island
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJOA.name=探索燃烧岛屿
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJOA.desc=这是一种火系生物群系，有巨大的山脉、大量的洞穴和矿石。  除了默认矿石外，该生物群系还有火成岩。%n%n此生物群系有两种变体-灼烧和矿山。%n%n灼烧变体有大块的炉渣，到处流淌的岩浆还有火莲。  每个岛屿还有一个地牢谜题。  这里是火傀儡和灼热之眼的唯一生成地。%n%n矿山变体生成幽魂矿工，它们保护着矿坑（末地和岩浆中的矿洞）和长条的主世界矿石。%n%n并非所有的主世界矿石都存在于同一个岛中，通常随机缺少一两种矿石。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJOA.desc=这是一种火系生物群系，有巨大的山脉、大量的洞穴和矿石。  除了默认矿石外，该生物群系还有火成岩。%n%n此生物群系有两种变体-灼烧和矿山。%n%n灼烧变体有大块的炉渣，到处流淌的熔岩还有火莲。  每个岛屿还有一个地牢谜题。  这里是火傀儡和灼热之眼的唯一生成地。%n%n矿山变体生成幽魂矿工，它们保护着矿坑（末地和熔岩中的矿洞）和长条的主世界矿石。%n%n并非所有的主世界矿石都存在于同一个岛中，通常随机缺少一两种矿石。
 
 # Quest: Ghost Amulet
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJOQ.name=幽魂护符
@@ -12180,7 +12180,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJTA.desc=强化TNT是原版TNT的特殊�
 
 # Quest: Enderpearl Enchantments
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJTQ.name=强化末影珍珠
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJTQ.desc=强化末影珍珠是原版末影珍珠的特殊版本，具有一个或多个特殊效果（强化）。%n%n想要强化你的末影珍珠，手持末影粉末shift右键，再将珍珠放入。这种强化效果的重要特征是可堆叠，这意味着你可以根据需要继续向一个珍珠添加尽可能多的强化效果。%n%n这些效果在投掷珍珠进行传送时非常有用。%n%n自然生成：%n在地牢高塔的宝箱中可能会发现随机效果的末影珍珠。%n%n强化：%n无掉落伤害（羊毛）%n珍珠落地时，玩家不会受到任何掉落伤害。%n%n失重（羽毛）%n珍珠不会遵循重力定律，因此可以将其垂直向上抛掷。飞行10秒后，珍珠会自动销毁，而不会传送或造成任何掉落伤害。%n%n射程增加（线）%n与失重不同，珍珠会因重力而掉落，但掉落速度会慢25%%。如果珍珠同时有“失重”效果，它将覆盖此效果。%n%n倍速（金粒）%n使珍珠的速度提高2倍，但不会改变飞行轨迹。在一些糟糕环境下急需逃生时，这一点会很有用（掉在岩浆中，周围有一堆怪……）。结合骑乘效果，可能会发现服务器上的轻微卡顿。%n%n爆炸（火药）%n着陆后，珍珠将以2.7为半径爆炸（TNT的半径为4）。只要投掷者离着陆点足够远，就不会受到此伤害。%n%n冰冻（雪球）%n珍珠将使着陆点周围5格内的怪物或玩家冻结至少4秒。就像爆炸效果一样，这不会影响投掷者，除非他们将珍珠扔到附近，或有骑乘效果。这种效果还伴随着冰裂声和雪粒子效果。%n%n骑乘（拴绳）%n投掷者将会“骑着”珍珠抵达目的地。在骑行过程中，如果抛出另一颗具有此效果的珍珠，则前一颗珍珠会自动销毁并造成掉落伤害（除非有“无掉落伤害”效果）。%n%n杂项：%n已强化的末影珍珠仍可用于制作末影之眼；在物品栏中可看到附魔物品特有的光效。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJTQ.desc=强化末影珍珠是原版末影珍珠的特殊版本，具有一个或多个特殊效果（强化）。%n%n想要强化你的末影珍珠，手持末影粉末shift右键，再将珍珠放入。这种强化效果的重要特征是可堆叠，这意味着你可以根据需要继续向一个珍珠添加尽可能多的强化效果。%n%n这些效果在投掷珍珠进行传送时非常有用。%n%n自然生成：%n在地牢高塔的宝箱中可能会发现随机效果的末影珍珠。%n%n强化：%n无掉落伤害（羊毛）%n珍珠落地时，玩家不会受到任何掉落伤害。%n%n失重（羽毛）%n珍珠不会遵循重力定律，因此可以将其垂直向上抛掷。飞行10秒后，珍珠会自动销毁，而不会传送或造成任何掉落伤害。%n%n射程增加（线）%n与失重不同，珍珠会因重力而掉落，但掉落速度会慢25%%。如果珍珠同时有“失重”效果，它将覆盖此效果。%n%n倍速（金粒）%n使珍珠的速度提高2倍，但不会改变飞行轨迹。在一些糟糕环境下急需逃生时，这一点会很有用（掉在熔岩中，周围有一堆怪……）。结合骑乘效果，可能会发现服务器上的轻微卡顿。%n%n爆炸（火药）%n着陆后，珍珠将以2.7为半径爆炸（TNT的半径为4）。只要投掷者离着陆点足够远，就不会受到此伤害。%n%n冰冻（雪球）%n珍珠将使着陆点周围5格内的怪物或玩家冻结至少4秒。就像爆炸效果一样，这不会影响投掷者，除非他们将珍珠扔到附近，或有骑乘效果。这种效果还伴随着冰裂声和雪粒子效果。%n%n骑乘（拴绳）%n投掷者将会“骑着”珍珠抵达目的地。在骑行过程中，如果抛出另一颗具有此效果的珍珠，则前一颗珍珠会自动销毁并造成掉落伤害（除非有“无掉落伤害”效果）。%n%n杂项：%n已强化的末影珍珠仍可用于制作末影之眼；在物品栏中可看到附魔物品特有的光效。
 
 # Quest: Infused Altar
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJTg.name=强化祭坛
@@ -12325,7 +12325,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAA_g.desc=这个漂亮的小装置会帮�
 
 # Quest: An Alternative to Torches
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA_w.name=火把的代替品
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA_w.desc=还可以替代岩浆！它可是很好的魔法热/光源。也可用于坩埚下方作为热源！ 不过巫术的坩埚可不认这个。 :(
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA_w.desc=还可以替代熔岩！它可是很好的魔法热/光源。也可用于坩埚下方作为热源！ 不过巫术的坩埚可不认这个。 :(
 
 # Quest: Not Coal
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABAA.name=不用煤
@@ -12336,8 +12336,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABAQ.name=保护鱿鱼，人人有责
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABAQ.desc=有一个非常方便的办法获得墨水并且能让PETA（善待动物组织）的活动家们高兴。%n%n提示：那些玫瑰的源质可能会有用……（魔导手册伪经页面-暗影玫瑰）
 
 # Quest: Infinite... Lava?
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABAg.name=无限的……岩浆？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABAg.desc=好吧，它确实需要一点火之要素的Centivis。但是如果你将它做出来你就再也不需要考虑岩浆的问题了。 不过，这玩意可不便宜。（魔导手册秘术学）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABAg.name=无限的……熔岩？
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABAg.desc=好吧，它确实需要一点火之要素的Centivis。但是如果你将它做出来你就再也不需要考虑熔岩的问题了。 不过，这玩意可不便宜。（魔导手册秘术学）
 
 # Quest: Infinite Water!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABAw.name=无限的水源！
@@ -12838,11 +12838,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHyg.desc=将这个强化应用到法杖�
 
 # Quest: A Travel Companion
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI2w.name=旅行伴侣
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI2w.desc=感到孤单？箱子宝宝是一种简单的旅行伴侣，为你提供额外的空间。升级后（每个箱子）它可以为你提供一些不错的增益。与其他傀儡类似，你可以用傀儡铃铛将其重新变成掉落物捡起。它的脑子不太好用，所以很容易卡住。你可以通过GUI命令它在原地停留。只要区块在加载，即使被卡住它也会传送回你身边。它还能跟随你到其他维度。%n%n它会缓慢治疗自己，如果你手持食物（任何食物，甚至腐肉也可以）右键它，它就能更快地恢复。远离岩浆。%n%n傀儡升级效果：%n风：更快移动。%n地：多一行物品栏。%n火：攻击敌对生物，点燃它们。%n水：几乎无懈可击。只能由放置它的玩家打开或捡起。%n混沌：内部有空间时，拾取附近掉落物。%n秩序：捡起时可携带内部物品，并可嵌套进其他存储物（如箱子）。别犯傻。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI2w.desc=感到孤单？箱子宝宝是一种简单的旅行伴侣，为你提供额外的空间。升级后（每个箱子）它可以为你提供一些不错的增益。与其他傀儡类似，你可以用傀儡铃铛将其重新变成掉落物捡起。它的脑子不太好用，所以很容易卡住。你可以通过GUI命令它在原地停留。只要区块在加载，即使被卡住它也会传送回你身边。它还能跟随你到其他维度。%n%n它会缓慢治疗自己，如果你手持食物（任何食物，甚至腐肉也可以）右键它，它就能更快地恢复。远离熔岩。%n%n傀儡升级效果：%n风：更快移动。%n地：多一行物品栏。%n火：攻击敌对生物，点燃它们。%n水：几乎无懈可击。只能由放置它的玩家打开或捡起。%n混沌：内部有空间时，拾取附近掉落物。%n秩序：捡起时可携带内部物品，并可嵌套进其他存储物（如箱子）。别犯傻。
 
 # Quest: Who Needs Friends?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI3A.name=谁需要朋友？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI3A.desc=行李箱总比笨重老旧的箱子宝宝好。它会自动拾取周围的掉落物，帮你在挖掘时节省时间。它近乎无懈可击，包括在岩浆中。它会像一只热切的小狗一样跟着你，直到世界的尽头-但在改换维度之前，你可能需要把它捡起来。雷击可提供更多空间。Shift+右键将会把它变成物品（携带内部物品）。在魔导手册，GTNH章节寻找它的相关研究。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI3A.desc=行李箱总比笨重老旧的箱子宝宝好。它会自动拾取周围的掉落物，帮你在挖掘时节省时间。它近乎无懈可击，包括在熔岩中。它会像一只热切的小狗一样跟着你，直到世界的尽头-但在改换维度之前，你可能需要把它捡起来。雷击可提供更多空间。Shift+右键将会把它变成物品（携带内部物品）。在魔导手册，GTNH章节寻找它的相关研究。
 
 # Quest: Healing Your Nodes
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIEA.name=治疗你的节点
@@ -12886,7 +12886,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMyA.desc=这不是个好主意，但你�
 
 # Quest: Primordial Armor
 betterquesting.quest.IU6FR1ikR2iDES8JOyklMg.name=元始护甲
-betterquesting.quest.IU6FR1ikR2iDES8JOyklMg.desc=§5§l元始护甲§r是要塞系列盔甲的究极体，由一整套暗影要塞盔甲以元始能量升级而来。这是一套强大的盔甲，提供优秀的防御和多得过头的机动性选项。%n%n手持任何一件盔甲Shift右键可以切换其元始能量的调谐，每种调谐都提供独特的效果，其中一些强大的效果需要多件盔甲调谐到同一要素才能生效：%n%n§6§lAer§r%n1件：向你飞来的弹射物会弹回给发射者。实践中它有一个不稳定的最小范围，大概几个方块。%n2件：获得创造飞行。%n%n§2§lTerra§r%n靴子：获得击退免疫。%n1件：受伤时获得（2+Terra调谐盔甲件数）级生命恢复效果，来自牺牲匕首的伤害除外。%n%n§c§lIgnis§r%n头盔：在夜晚或亮度低于4时获得夜视效果，在水下也有效。%n1件：自动扑灭火焰，对火焰和爆炸伤害获得25%%减免。此外，当你受到来自非不死生物的伤害时，将其点燃（5*Ignis调谐盔甲件数）秒。%n2件：浸没在岩浆中时获得火焰保护效果，免疫其伤害，并且视野不会加上红色滤镜，但你会受到失明效果，限制你的视野。%n%n§9§lAqua§r%n头盔：获得水下呼吸效果，并在水下获得夜视效果。%n1件：治愈失明、中毒、凋零、困惑、腐毒、挖掘疲劳和虚弱。%n%n§7§lOrdo§r%n任意盔甲：将其扭曲值从10减小到5，并将vis减免从6%%提升到10%%。%n1件：获得生命恢复I效果，并且来自扭曲的所有负面效果（咒流、奥妙、反常之饥、视瞻昏渺、日之辱蔑、死亡凝视）的等级减少（Ordo调谐盔甲数）级，时间减少到1/(1+Ordo调谐盔甲数)倍。%n%n§8§lPerditio§r%n1件：当你受到来自非不死生物的伤害时，令其获得（10*Perditio调谐盔甲数）秒的缓慢IV和失明效果。
+betterquesting.quest.IU6FR1ikR2iDES8JOyklMg.desc=§5§l元始护甲§r是要塞系列盔甲的究极体，由一整套暗影要塞盔甲以元始能量升级而来。这是一套强大的盔甲，提供优秀的防御和多得过头的机动性选项。%n%n手持任何一件盔甲Shift右键可以切换其元始能量的调谐，每种调谐都提供独特的效果，其中一些强大的效果需要多件盔甲调谐到同一要素才能生效：%n%n§6§lAer§r%n1件：向你飞来的弹射物会弹回给发射者。实践中它有一个不稳定的最小范围，大概几个方块。%n2件：获得创造飞行。%n%n§2§lTerra§r%n靴子：获得击退免疫。%n1件：受伤时获得（2+Terra调谐盔甲件数）级生命恢复效果，来自牺牲匕首的伤害除外。%n%n§c§lIgnis§r%n头盔：在夜晚或亮度低于4时获得夜视效果，在水下也有效。%n1件：自动扑灭火焰，对火焰和爆炸伤害获得25%%减免。此外，当你受到来自非不死生物的伤害时，将其点燃（5*Ignis调谐盔甲件数）秒。%n2件：浸没在熔岩中时获得火焰保护效果，免疫其伤害，并且视野不会加上红色滤镜，但你会受到失明效果，限制你的视野。%n%n§9§lAqua§r%n头盔：获得水下呼吸效果，并在水下获得夜视效果。%n1件：治愈失明、中毒、凋零、困惑、腐毒、挖掘疲劳和虚弱。%n%n§7§lOrdo§r%n任意盔甲：将其扭曲值从10减小到5，并将vis减免从6%%提升到10%%。%n1件：获得生命恢复I效果，并且来自扭曲的所有负面效果（咒流、奥妙、反常之饥、视瞻昏渺、日之辱蔑、死亡凝视）的等级减少（Ordo调谐盔甲数）级，时间减少到1/(1+Ordo调谐盔甲数)倍。%n%n§8§lPerditio§r%n1件：当你受到来自非不死生物的伤害时，令其获得（10*Perditio调谐盔甲数）秒的缓慢IV和失明效果。
 
 # Quest: The BEST Soap!
 betterquesting.quest.Jl453zbkSfC4pl9kglgy6A.name=最好的肥皂！
@@ -13368,8 +13368,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMww.name=花！！！无限的花！！�
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMww.desc=翡翠苋（Jaded Amaranthus）能使附近长出神秘花。神秘花鲜艳的花瓣可以用于魔法，所以你就再也不需要去找蘑菇了。%n%n确实§o还有§r一种可以获得神秘花的方法，不过这回你要自己找出来了。
 
 # Quest: Obligatory Lava Power
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMxA.name=强制性岩浆能量
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMxA.desc=炽玫瑰（thermalily）会消耗岩浆，但这并非持续补充岩浆池那么简单。你得考虑到它的冷却时间。尽管如此，如果你有好的岩浆来源，它还是极易自动化的。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMxA.name=强制性熔岩能量
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMxA.desc=炽玫瑰（thermalily）会消耗熔岩，但这并非持续补充熔岩池那么简单。你得考虑到它的冷却时间。尽管如此，如果你有好的熔岩来源，它还是极易自动化的。
 
 # Quest: Chickenization
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMxQ.name=鸡化
@@ -13770,7 +13770,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJeA.desc=现在你有了蟾蜍和猫头�
 
 # Quest: Greenhouses on Mountains, Hell on Earth
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJeQ.name=山巅的温室，地上的炼狱
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJeQ.desc=你就快完成了！ 想要让仪式发挥效果，你需要先召集聚会女巫。 寻找聚会女巫并完成她们交付的任务：%n掌控亡者的奥义（The means to control the dead） -> 死灵石%n统治恶魔位面的暴力手段（The beating means to master the infernal dimension） -> 恶魔之心%n我必须施展许多诅咒，为我带回必要的药水 -> 怪诞之酿药水 x5%n我想预知未来（I desire to predict the future） -> 水晶球%n另外还有些战斗任务。%n%n完成任务后，聚会女巫就会消失，直到你召唤她们。 当你经过自己的出生点时，聚会女巫偶尔会出现在附近，所以不要把出生点放在岩浆或别的什么上面，因为聚会女巫会死的，并降低你的聚会数量。 你最多拥有6名聚会女巫，还可以有一名额外的女巫帮助你进行炼药锅仪式。 可以考虑在地牢里留几个聚会女巫以防万一。%n%n等你的聚会召集完毕后，只需要再准备仪式本身所需物品即可： 蜘蛛眼、青蛙趾、蝙蝠毛、狗之舌、小毛头鹰之翼、调谐之石和调谐之石（充能）。%n%n指定生物群系： 查看生态之书，然后查找 1) 类型 （森林、平原等等）,2) 记住序号。 类型决定了所需的核心，序号决定了获得特定生物群系所需的荧石粉数量。 记得将圆环法阵打包进环形护身符中，这样你就不用重新绘制了，然后携带一些圆石准备搭个平台 （15x15，任意高度）。 尽量别在夜晚进行此仪式，除非你喜欢与恶魔打交道。%n%n想要进行仪式，你需要将圆环法阵放置到地上（译者注： 环形护身符右键地面即可，以右键处为圆心展开所保存的圆环法阵，若法阵环上有障碍物则会失败），仪式物品（包括核心与荧石粉）在圆环之内，然后手持先知之石右键法阵中心。%n%n有效范围由你的聚会女巫数量决定。 以16*（聚会女巫数量-3）为半径的圆，要是不失败的话，半径就会是16/32/48这几个数字。%n%n不幸的是，当你退出重新登录后，有时会发现在一些特定的区块并未生效，这（可能）是因为区块更新有限，并未能正确保存改变的生物群系ID。 单纯地重新进行仪式并不会有什么效果，相反仪式结束后，退出之前，放置水可能会有助于解决此问题。 或者用鸡也行。 得用很多鸡……%n%n另外，如果你在范围里种植过作物，它们在方块更新或者重新登录前会消失。%n%n[note]PS：想要把你的圆环法阵重新打包回家，你最好带上一颗充能的调谐之石和一个荧石粉来将其重新装回环形护身符中， 见《巫术：圆环法阵》第三页。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJeQ.desc=你就快完成了！ 想要让仪式发挥效果，你需要先召集聚会女巫。 寻找聚会女巫并完成她们交付的任务：%n掌控亡者的奥义（The means to control the dead） -> 死灵石%n统治恶魔位面的暴力手段（The beating means to master the infernal dimension） -> 恶魔之心%n我必须施展许多诅咒，为我带回必要的药水 -> 怪诞之酿药水 x5%n我想预知未来（I desire to predict the future） -> 水晶球%n另外还有些战斗任务。%n%n完成任务后，聚会女巫就会消失，直到你召唤她们。 当你经过自己的出生点时，聚会女巫偶尔会出现在附近，所以不要把出生点放在熔岩或别的什么上面，因为聚会女巫会死的，并降低你的聚会数量。 你最多拥有6名聚会女巫，还可以有一名额外的女巫帮助你进行炼药锅仪式。 可以考虑在地牢里留几个聚会女巫以防万一。%n%n等你的聚会召集完毕后，只需要再准备仪式本身所需物品即可： 蜘蛛眼、青蛙趾、蝙蝠毛、狗之舌、小毛头鹰之翼、调谐之石和调谐之石（充能）。%n%n指定生物群系： 查看生态之书，然后查找 1) 类型 （森林、平原等等）,2) 记住序号。 类型决定了所需的核心，序号决定了获得特定生物群系所需的荧石粉数量。 记得将圆环法阵打包进环形护身符中，这样你就不用重新绘制了，然后携带一些圆石准备搭个平台 （15x15，任意高度）。 尽量别在夜晚进行此仪式，除非你喜欢与恶魔打交道。%n%n想要进行仪式，你需要将圆环法阵放置到地上（译者注： 环形护身符右键地面即可，以右键处为圆心展开所保存的圆环法阵，若法阵环上有障碍物则会失败），仪式物品（包括核心与荧石粉）在圆环之内，然后手持先知之石右键法阵中心。%n%n有效范围由你的聚会女巫数量决定。 以16*（聚会女巫数量-3）为半径的圆，要是不失败的话，半径就会是16/32/48这几个数字。%n%n不幸的是，当你退出重新登录后，有时会发现在一些特定的区块并未生效，这（可能）是因为区块更新有限，并未能正确保存改变的生物群系ID。 单纯地重新进行仪式并不会有什么效果，相反仪式结束后，退出之前，放置水可能会有助于解决此问题。 或者用鸡也行。 得用很多鸡……%n%n另外，如果你在范围里种植过作物，它们在方块更新或者重新登录前会消失。%n%n[note]PS：想要把你的圆环法阵重新打包回家，你最好带上一颗充能的调谐之石和一个荧石粉来将其重新装回环形护身符中， 见《巫术：圆环法阵》第三页。[/note]
 
 # Quest: Dreams of Gold
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMxw.name=黄金之梦
@@ -13915,7 +13915,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABsQ.desc=是时候进行些仪式了。 
 
 # Quest: Bound Tools: Pickaxe
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABsg.name=约束工具：镐
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABsg.desc=采矿从未如此简单。只需手持此工具右键，所有石头都消失了！ 像所有约束工具一样，它使用了大量的LP。%n%n[note]当心别掉进岩浆！[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABsg.desc=采矿从未如此简单。只需手持此工具右键，所有石头都消失了！ 像所有约束工具一样，它使用了大量的LP。%n%n[note]当心别掉进熔岩！[/note]
 
 # Quest: Bound Tools: Shovel
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABsw.name=约束工具：铲
@@ -14063,7 +14063,7 @@ betterquesting.quest.FiNzfQEmSlOHb8fuC-FWBw.desc=最好的香灰%n%n§d紫香粉
 
 # Quest: Ritual of Gaia's Transformation
 betterquesting.quest.Lljg4YMJTmKDgqRzk2yrzw.name=盖亚仪式
-betterquesting.quest.Lljg4YMJTmKDgqRzk2yrzw.desc=§5盖亚仪式§r是血魔法的生态群系转换方法。它由116个仪式石组成，包含薄暮仪式石，并且需要§9[觉醒]激活水晶§r。%n%n要使用这个仪式，只需激活它，它便能转换最大§221x21§r区域内的群系。%n%n如果你想要改变仪式所转换的群系，需要使用奥术基柱。仪式以0.5湿度和0.5温度开始，随后消耗奥术基柱上的物品来增减以上数值。它初始也具有两个方向上各0.1的可接受范围。%n%n以下是可以调整这些数值的物品：%n- 沙子 -> 湿度 -0.1%n- 沙石 -> 湿度 -0.2%n- 下界岩 -> 湿度 -0.4%n- 青金石 -> 湿度 +0.1%n- 水桶 -> 湿度 +0.2%n- 青金石块 -> 湿度+0.4%n- 煤炭 -> 温度+0.1%n- 煤炭块 -> 温度+0.2%n- 岩浆桶 -> 温度 +0.4%n- 雪球 -> 温度-0.1%n- 雪块 -> 温度-0.2%n- 冰块 -> 温度-0.4%n%n使用以上物品达到你所需的环境后，仪式会据此转化出一个群系。如果有多个具有该温湿度数值的群系，你可以使用羊毛来指定具体群系，至多支持17个冲突的群系。如果群系找不到合适的群系，它会默认产生平原群系。%n%n一些炫酷的选项包括但不限于：%n- Sky （即末地） -> 橙色羊毛%n- Eldritch -> 青色羊毛%n- Eerie -> 浅灰色羊毛%n- TF Forest -> 粉色羊毛%n- Sacred Springs -> 黄色羊毛%n- Tainted Land -> 蓝色或紫色羊毛%n- Moon -> 0%% 湿度， 无羊毛%n- Mars Flat -> 0%% 湿度， 白色羊毛%n- Asteroids -> 0%% 湿度， 橙色羊毛%n- Space -> 0%% 湿度， 品红色羊毛%n- Toxic Everglades -> 70%% 湿度， 无羊毛%n%n[note]要在客户端正确显示群系改变，你可能需要重新登录。[/note]
+betterquesting.quest.Lljg4YMJTmKDgqRzk2yrzw.desc=§5盖亚仪式§r是血魔法的生态群系转换方法。它由116个仪式石组成，包含薄暮仪式石，并且需要§9[觉醒]激活水晶§r。%n%n要使用这个仪式，只需激活它，它便能转换最大§221x21§r区域内的群系。%n%n如果你想要改变仪式所转换的群系，需要使用奥术基柱。仪式以0.5湿度和0.5温度开始，随后消耗奥术基柱上的物品来增减以上数值。它初始也具有两个方向上各0.1的可接受范围。%n%n以下是可以调整这些数值的物品：%n- 沙子 -> 湿度 -0.1%n- 沙石 -> 湿度 -0.2%n- 下界岩 -> 湿度 -0.4%n- 青金石 -> 湿度 +0.1%n- 水桶 -> 湿度 +0.2%n- 青金石块 -> 湿度+0.4%n- 煤炭 -> 温度+0.1%n- 煤炭块 -> 温度+0.2%n- 熔岩桶 -> 温度 +0.4%n- 雪球 -> 温度-0.1%n- 雪块 -> 温度-0.2%n- 冰块 -> 温度-0.4%n%n使用以上物品达到你所需的环境后，仪式会据此转化出一个群系。如果有多个具有该温湿度数值的群系，你可以使用羊毛来指定具体群系，至多支持17个冲突的群系。如果群系找不到合适的群系，它会默认产生平原群系。%n%n一些炫酷的选项包括但不限于：%n- Sky （即末地） -> 橙色羊毛%n- Eldritch -> 青色羊毛%n- Eerie -> 浅灰色羊毛%n- TF Forest -> 粉色羊毛%n- Sacred Springs -> 黄色羊毛%n- Tainted Land -> 蓝色或紫色羊毛%n- Moon -> 0%% 湿度， 无羊毛%n- Mars Flat -> 0%% 湿度， 白色羊毛%n- Asteroids -> 0%% 湿度， 橙色羊毛%n- Space -> 0%% 湿度， 品红色羊毛%n- Toxic Everglades -> 70%% 湿度， 无羊毛%n%n[note]要在客户端正确显示群系改变，你可能需要重新登录。[/note]
 
 # Quest: Smelling Even Better
 betterquesting.quest.MFGBdpO5TH6jRZXJSQistA.name=兄弟你好香
@@ -14368,15 +14368,15 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALHQ.desc=在各个地标中，集群蜘�
 
 # Quest: Time to Kill (Pinch Beetle)
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALHg.name=杀戮时刻（枯萎甲虫）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALHg.desc=枯萎甲虫生命值为20心，被其夹住会受到4心伤害。 它们会在最大的空心矿山、牛头人迷宫或黑暗高塔中生成。 枯萎甲虫会向你冲锋并夹住你的身体。当你被夹住时需要快速攻击并杀死它。 它们的移动速度非常快，特别是靠近岩浆、悬崖或其他敌人时，遭遇它们十分危险。 当通道很矮时，你被夹住后可能会窒息。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALHg.desc=枯萎甲虫生命值为20心，被其夹住会受到4心伤害。 它们会在最大的空心矿山、牛头人迷宫或黑暗高塔中生成。 枯萎甲虫会向你冲锋并夹住你的身体。当你被夹住时需要快速攻击并杀死它。 它们的移动速度非常快，特别是靠近熔岩、悬崖或其他敌人时，遭遇它们十分危险。 当通道很矮时，你被夹住后可能会窒息。
 
 # Quest: Time to Kill (Wraith)
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALHw.name=杀戮时刻（幽灵）
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALHw.desc=暮色幽灵是漂浮的灵魂，并不会主动攻击玩家，但过于靠近会激怒它们。 要是被幽灵盯上了就很难把它们甩掉，因为它们会不懈的追逐你，且可以穿过方块。 暮色幽灵通常生成于大型空心矿山中。 
 
 # Quest: Time to Kill (Lava Monster)
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALIw.name=杀戮时刻（岩浆怪）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALIw.desc=有岩浆的地方，它们到处都是，还会用火球射你。%n从空中用弓箭或弩射杀，它们就是活靶子。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALIw.name=杀戮时刻（熔岩怪物）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALIw.desc=有熔岩的地方，它们到处都是，还会用火球射你。%n从空中用弓箭或弩射杀，它们就是活靶子。
 
 # Quest: Time to Kill (Wisp)
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALJA.name=杀戮时刻（小精灵）
@@ -14551,7 +14551,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACFQ.desc=有些离心处理配方会副�
 
 # Quest: Hello Baron, How's Your Black Gold Today?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACIg.name=§2§l你好啊大亨，今天你的黑色黄金收成如何？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACIg.desc=在旅途中，你可能会看到一些巨大的石油喷口。现在做台泵将这些“黑色黄金”收集进储罐吧！石油可以直接在内燃发电机中燃烧（比如现场为泵供电？），也可以精炼成更优秀的燃料和合成材料。%n%n记得带上发电机或电池箱（当然要装满电池）为泵供电。得益于科技进步，泵可以从顶部自动输出。叠放多个泵可以让它们工作得更快。在这种情况下，必须通过电动泵覆盖板或导管等方式从从最底部的泵中抽出石油。%n%n油泉在地表喷出得越高，说明储量越多！但对于LV泵来说，如果可以的话，最好使用较低的油泉，因为它的水平工作范围不足以完整收集较大的油泉。把那些高油泉留给MV或HV泵吧。%n%n抽取石油需要用到采矿管道，和自动采矿机一样。当管道触底（或遇到障碍物）时，如果没有剩余流体可收集，泵就会开始收回管道。如果用软锤禁用泵，它也会收回管道。如果有必要，你也可以用螺丝刀调整采集范围，例如为了更快地收集一定范围内的岩浆。%n%n这些泵和发电机都是GT机器，所以别忘了防雨。用旅行地图设置一个路径点，这样你就不会忘记把它放在哪里了！%n%n[note]一旦地表的石油耗尽，你就需要转向以下途径：%n1) 油砂，不过它更适合用来制造重油%n2) 在热解炉中用原木制造石油%n3) 细菌培养缸(EV+)%n4) 作物%n5) 蜜蜂%n6) 基岩下的虚拟油气田。不同维度会生成不同的地下流体，可以使用多方块钻井获取它们，MV+即可制造。[/note] %n%n[note]在MV之前，重油只能制作润滑油或塞进半流质发电机。蒸馏重油需要MV蒸馏室。[/note]%n%n[note]中文wiki 石油工业：§1§n[url]https://gtnh.huijiwiki.com/p/1252[/url]§r[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACIg.desc=在旅途中，你可能会看到一些巨大的石油喷口。现在做台泵将这些“黑色黄金”收集进储罐吧！石油可以直接在内燃发电机中燃烧（比如现场为泵供电？），也可以精炼成更优秀的燃料和合成材料。%n%n记得带上发电机或电池箱（当然要装满电池）为泵供电。得益于科技进步，泵可以从顶部自动输出。叠放多个泵可以让它们工作得更快。在这种情况下，必须通过电动泵覆盖板或导管等方式从从最底部的泵中抽出石油。%n%n油泉在地表喷出得越高，说明储量越多！但对于LV泵来说，如果可以的话，最好使用较低的油泉，因为它的水平工作范围不足以完整收集较大的油泉。把那些高油泉留给MV或HV泵吧。%n%n抽取石油需要用到采矿管道，和自动采矿机一样。当管道触底（或遇到障碍物）时，如果没有剩余流体可收集，泵就会开始收回管道。如果用软锤禁用泵，它也会收回管道。如果有必要，你也可以用螺丝刀调整采集范围，例如为了更快地收集一定范围内的熔岩。%n%n这些泵和发电机都是GT机器，所以别忘了防雨。用旅行地图设置一个路径点，这样你就不会忘记把它放在哪里了！%n%n[note]一旦地表的石油耗尽，你就需要转向以下途径：%n1) 油砂，不过它更适合用来制造重油%n2) 在热解炉中用原木制造石油%n3) 细菌培养缸(EV+)%n4) 作物%n5) 蜜蜂%n6) 基岩下的虚拟油气田。不同维度会生成不同的地下流体，可以使用多方块钻井获取它们，MV+即可制造。[/note] %n%n[note]在MV之前，重油只能制作润滑油或塞进半流质发电机。蒸馏重油需要MV蒸馏室。[/note]%n%n[note]中文wiki 石油工业：§1§n[url]https://gtnh.huijiwiki.com/p/1252[/url]§r[/note]
 
 # Quest: Working Table 2.0
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACQA.name=§c§l工作台2.0
@@ -15027,7 +15027,7 @@ betterquesting.quest.JCfcbke6SGO9KCPqXsTyaQ.desc=§5§l日耀投射强化§r（H
 
 # Quest: Balance is Everything
 betterquesting.quest.K0_-BjVuR3qh_GZt19SReQ.name=§9§l§n关键在于平衡
-betterquesting.quest.K0_-BjVuR3qh_GZt19SReQ.desc=你已经能超越维度了，但当你的电力需求激增到一种荒诞的程度时，你也许需要超越物质了！%n%n利用原初恒坚钢不毁的特性，掌控[warn]混沌[/warn]成为了现实。半稳定反物质稳定序列器引入了半稳定反物质的概念。这种物质由元始物质制成。%n%n但它可是个难伺候的主子……掌握不当的话，反物质就会湮入虚无！%n%n半稳定反物质从周期为1秒的循环中产出，每次的产量基于16个反物质仓中储存的反物质量之和，并消耗等量的元始物质。%n%n每个周期，每个反物质仓的基础产出为：%n(1/16)*(§3反物质量§r)^(0.5+§6§nC§r)。%n随后每个仓将各自从均值为（0.2+§b§nA§r）、方差为1的正态分布中抽取随机数，乘在基础产量上——这意味着反物质总量变化可能为负值。%n%n该机制将导致仓室间的反物质量失衡。想要实现反物质生产自动化，重新配平各仓室的反物质存量至关重要。每周期结束时，所有反物质仓中反物质存量最低值将被记录，所有存量高于最低值的仓室将损失差值的一半！%n%n正确使用稳定流体可以显著减少能量消耗并增加产出：%n%n机器被动消耗 10,000,000+(§3反物质量§r*1000)^§ (1.5-§2§nM§r§) EU/t。%n磁性稳定液可减轻被动不稳定性，表现为§2指数上§r的剪除：%n熔融纯镃：§2§n0.1§r%n富快子时间流体：§2§n0.2§r%n熔融磁物质：§2§n0.3§r%n%n机器每个运行周期消耗(§3反物质§r*10000)^(1.5-§5§nG§r) EU%n调整锻炉中的引力约束可以剪除这一§5指数§r：%n熔融时空：§5§n0.05§r%n扩大化空间流体：§5§n0.10§r%n熔融永恒：§5§n0.15§r%n%n更紧凑地约束反物质可以增加每个循环的产出。遏制稳定流体可在产出公式中提供§6指数上§r的提升：%n熔融调律源金：§6§n0.05§r%n熔融磁流体约束恒星物质（蓝框岩浆）：§6§n0.10§r%n%n输入高能垒的流体能够调节反物质的流动混沌性，使其随机性向有利的方向偏转。活化稳定流体能引起正态分布的§b均值§r变化，降低负产出的风险并有利于更高的产出。%n硅岩基流体燃料 MK-V（枯竭的）：§b§n0.05§r%n硅岩基流体燃料 MK-VI（枯竭的）：§b§n0.10§r
+betterquesting.quest.K0_-BjVuR3qh_GZt19SReQ.desc=你已经能超越维度了，但当你的电力需求激增到一种荒诞的程度时，你也许需要超越物质了！%n%n利用原初恒坚钢不毁的特性，掌控[warn]混沌[/warn]成为了现实。半稳定反物质稳定序列器引入了半稳定反物质的概念。这种物质由元始物质制成。%n%n但它可是个难伺候的主子……掌握不当的话，反物质就会湮入虚无！%n%n半稳定反物质从周期为1秒的循环中产出，每次的产量基于16个反物质仓中储存的反物质量之和，并消耗等量的元始物质。%n%n每个周期，每个反物质仓的基础产出为：%n(1/16)*(§3反物质量§r)^(0.5+§6§nC§r)。%n随后每个仓将各自从均值为（0.2+§b§nA§r）、方差为1的正态分布中抽取随机数，乘在基础产量上——这意味着反物质总量变化可能为负值。%n%n该机制将导致仓室间的反物质量失衡。想要实现反物质生产自动化，重新配平各仓室的反物质存量至关重要。每周期结束时，所有反物质仓中反物质存量最低值将被记录，所有存量高于最低值的仓室将损失差值的一半！%n%n正确使用稳定流体可以显著减少能量消耗并增加产出：%n%n机器被动消耗 10,000,000+(§3反物质量§r*1000)^§ (1.5-§2§nM§r§) EU/t。%n磁性稳定液可减轻被动不稳定性，表现为§2指数上§r的剪除：%n熔融纯镃：§2§n0.1§r%n富快子时间流体：§2§n0.2§r%n熔融磁物质：§2§n0.3§r%n%n机器每个运行周期消耗(§3反物质§r*10000)^(1.5-§5§nG§r) EU%n调整锻炉中的引力约束可以剪除这一§5指数§r：%n熔融时空：§5§n0.05§r%n扩大化空间流体：§5§n0.10§r%n熔融永恒：§5§n0.15§r%n%n更紧凑地约束反物质可以增加每个循环的产出。遏制稳定流体可在产出公式中提供§6指数上§r的提升：%n熔融调律源金：§6§n0.05§r%n熔融磁流体约束恒星物质（蓝框熔岩）：§6§n0.10§r%n%n输入高能垒的流体能够调节反物质的流动混沌性，使其随机性向有利的方向偏转。活化稳定流体能引起正态分布的§b均值§r变化，降低负产出的风险并有利于更高的产出。%n硅岩基流体燃料 MK-V（枯竭的）：§b§n0.05§r%n硅岩基流体燃料 MK-VI（枯竭的）：§b§n0.10§r
 
 # Quest: Asgardandelion
 betterquesting.quest.M7CE2a0uSOSZZsyNloB0zg.name=§4§l§n阿斯加德蒲公英
