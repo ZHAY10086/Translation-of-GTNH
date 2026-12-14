@@ -13,7 +13,7 @@
 放入{color_key:{lang:gt.item.black_hole.collapser.name}}以关闭黑洞
 关闭黑洞并重新开启，即可重置黑洞稳定度和时空消耗量
 {hr}
-电路板设置：{color_mode:20为压缩机}，{color_mode:21为中子态素压缩机}
+电路板设置：{color_mode:20为压缩机}，{color_mode:21为中子素压缩机}
 并行：每{color_tier:电压}增加{color_parallel:8}
 运行速度：{color_speed:500%} 
 功率系数：{color_eu_usage:70%} {EU}

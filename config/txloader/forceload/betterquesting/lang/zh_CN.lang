@@ -4002,7 +4002,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKbg.desc=如果你之前没做过这种�
 
 # Quest: Neutrons From Space
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKcQ.name=§2§l§n来自空间中的中子
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKcQ.desc=现在让我们来制作宇宙中子态素，它大量用于游戏后期物品的制造。%n离心黑钚以获得宇宙中子态素尘埃。再通过聚爆压缩机将其制成宇宙中子态素粒。%n%n将颗粒再次聚爆最终可获得锭。%n%n[note]无尽贪婪的中子锭和GT的宇宙中子态素锭共用矿辞，它们不同于GT的中子锭。如果你将无尽贪婪的中子锭制造成某种物品，比如板，它会重新被称为宇宙中子态素。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKcQ.desc=现在让我们来制作宇宙中子素，它大量用于游戏后期物品的制造。%n离心黑钚以获得宇宙中子素尘埃。再通过聚爆压缩机将其制成宇宙中子素粒。%n%n将颗粒再次聚爆最终可获得锭。%n%n[note]无尽贪婪的中子锭和GT的宇宙中子素锭共用矿辞，它们不同于GT的中子锭。如果你将无尽贪婪的中子锭制造成某种物品，比如板，它会重新被称为宇宙中子素。[/note]
 
 # Quest: Quantum Mechanics is Hot
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKiw.name=§2§l§n量子力学有点热
@@ -4058,7 +4058,7 @@ betterquesting.quest.yo1cuNvYSU2JAczbJLAfjg.desc=我们可以在激光蚀刻机�
 
 # Quest: Elastic Singularity
 betterquesting.quest.zmLCpjodTjOklgwPb5bGSA.name=§2§l§n弹性奇点
-betterquesting.quest.zmLCpjodTjOklgwPb5bGSA.desc=既然你已建造了中子态素压缩机，你终于能够制作弹性奇点来强化你的§5§lL.A.T.E.X.§r了。%n%n借助它的力量，你能减少§2§l25%%§r的橡胶消耗，增加§2§l2倍§r并行，并且解锁多A能源仓。%n%n你现在足以被称为线缆仙人了。
+betterquesting.quest.zmLCpjodTjOklgwPb5bGSA.desc=既然你已建造了中子素压缩机，你终于能够制作弹性奇点来强化你的§5§lL.A.T.E.X.§r了。%n%n借助它的力量，你能减少§2§l25%%§r的橡胶消耗，增加§2§l2倍§r并行，并且解锁多A能源仓。%n%n你现在足以被称为线缆仙人了。
 
 
 ## Quest Line: Tier 9 - UHV
@@ -4091,7 +4091,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKIw.desc=在解锁了无尽之后，你�
 
 # Quest: Tier 9 (UHV)
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKOA.name=§4§l§n第9阶段（UHV）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKOA.desc=欢迎来到极高压（UHV）阶段……你已经快进入游戏后期了。在这一阶段，你将会用宇宙中子态素制造强韧的部件，最终开始自主生产无尽。在这一章中，你还会解锁各种非常强力的、用于提升生活质量的工具。%n%n[note]哦，以及……祝你和异氙玩得开心！[/note]%n%n[note]中文wiki UHV阶段：  §1§n[url]https://gtnh.huijiwiki.com/p/94597[/url]§r[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKOA.desc=欢迎来到极高压（UHV）阶段……你已经快进入游戏后期了。在这一阶段，你将会用宇宙中子素制造强韧的部件，最终开始自主生产无尽。在这一章中，你还会解锁各种非常强力的、用于提升生活质量的工具。%n%n[note]哦，以及……祝你和异氙玩得开心！[/note]%n%n[note]中文wiki UHV阶段：  §1§n[url]https://gtnh.huijiwiki.com/p/94597[/url]§r[/note]
 
 # Quest: Harder, Better, Faster, Stronger... Pt 1 in UHV
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKOQ.name=§4§l§n更硬，更好，更快，更强…… UHV篇 第1部分
@@ -4155,7 +4155,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKaQ.desc=生物主机是游戏中的第�
 
 # Quest: Compressing the Core of a Star
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKcg.name=§4§l§n压缩星核
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKcg.desc=下一种材料是无尽催化剂。无尽催化剂需要以极大的力进行压缩。唯一可以做到这种事的机器就是中子态素压缩机。如果你还没做的话，查阅多方块结构任务页中的中子态素压缩机任务。%n%n想要合成无尽催化剂，你需要前往织女一B通过贫瘠矿获得粉。然后用中子态素压缩机将64个无尽催化剂粉压缩成一个无尽催化剂。%n%n当然你想试试无尽贪婪那个疯狂的手搓无尽催化剂的配方也没人拦着你，挑战自我吧：P%n%n[note]这台压缩机还可用于制造奇点，最终制成永恒奇点，可以用于备选配方。[/note]%n%n[note]如果想要自动化合成奇点，现在，在样板终端中可以用鼠标中键调整样板中物品的数量，这可以超越通常的限制。[/note]%n%n译者注：最大可到每格2.1G。感谢vfyjxf！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKcg.desc=下一种材料是无尽催化剂。无尽催化剂需要以极大的力进行压缩。唯一可以做到这种事的机器就是中子素压缩机。如果你还没做的话，查阅多方块结构任务页中的中子素压缩机任务。%n%n想要合成无尽催化剂，你需要前往织女一B通过贫瘠矿获得粉。然后用中子素压缩机将64个无尽催化剂粉压缩成一个无尽催化剂。%n%n当然你想试试无尽贪婪那个疯狂的手搓无尽催化剂的配方也没人拦着你，挑战自我吧：P%n%n[note]这台压缩机还可用于制造奇点，最终制成永恒奇点，可以用于备选配方。[/note]%n%n[note]如果想要自动化合成奇点，现在，在样板终端中可以用鼠标中键调整样板中物品的数量，这可以超越通常的限制。[/note]%n%n译者注：最大可到每格2.1G。感谢vfyjxf！
 
 # Quest: One Ingot, Infinite Power
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKcw.name=§4§l§n一锭在手，无尽力量
@@ -4336,7 +4336,7 @@ betterquesting.quest.WIx0jq8hS8ifWxZWTmC5yA.desc=光学超级计算机是第三�
 
 # Quest: The Final Frontier!
 betterquesting.quest.X1tb5rwVSVi5SR5rY7vQIw.name=§5§l§n最后的边疆！
-betterquesting.quest.X1tb5rwVSVi5SR5rY7vQIw.desc=借助§1§l母舰§r（搭建方法详见“太空竞赛”章节），你可以到访最后一个（真的！）星系：阿蒙-拉星系。它有6个可造访的星球，每个星球都有至少一个独有的矿脉。%n%n§l§n阿努比斯§r%n无尽催化剂矿脉（中子、精金、无尽催化剂、基岩）%n%n§l§n荷鲁斯§r%n宇宙中子态素矿脉（中子、宇宙中子态素、黑钚、基岩）%n%n§l§n马赫斯（注：塞赫美特的卫星）§r%n超能硅岩矿脉（硅岩、富集硅岩、超能硅岩、三元金属）%n%n§l§n迈罕带§r%n觉醒龙矿脉（龙、龙、觉醒龙、下界之星）%n%n§l§n奈佩里（注：巴里的卫星）§r%n双锂矿脉（双锂、双锂、神秘水晶、温特姆）%n%n§l§n赛特（注：塞赫美特的卫星）§r%n生镃矿脉（生镃、生镃、蓝石、钐）%n%n生镃大概是你最需要的矿脉，因为你可以把生镃处理成谐镃，它是磁化钐在UEV+时期的取代物。在荷鲁斯和奈佩里也会生成充能赛特斯石英矿脉（赛特斯石英、赛特斯石英、充能赛特斯石英、石英矿砂）。§m虽然我想不出来你为什么还会需要这个矿脉§r。
+betterquesting.quest.X1tb5rwVSVi5SR5rY7vQIw.desc=借助§1§l母舰§r（搭建方法详见“太空竞赛”章节），你可以到访最后一个（真的！）星系：阿蒙-拉星系。它有6个可造访的星球，每个星球都有至少一个独有的矿脉。%n%n§l§n阿努比斯§r%n无尽催化剂矿脉（中子、精金、无尽催化剂、基岩）%n%n§l§n荷鲁斯§r%n宇宙中子素矿脉（中子、宇宙中子素、黑钚、基岩）%n%n§l§n马赫斯（注：塞赫美特的卫星）§r%n超能硅岩矿脉（硅岩、富集硅岩、超能硅岩、三元金属）%n%n§l§n迈罕带§r%n觉醒龙矿脉（龙、龙、觉醒龙、下界之星）%n%n§l§n奈佩里（注：巴里的卫星）§r%n双锂矿脉（双锂、双锂、神秘水晶、温特姆）%n%n§l§n赛特（注：塞赫美特的卫星）§r%n生镃矿脉（生镃、生镃、蓝石、钐）%n%n生镃大概是你最需要的矿脉，因为你可以把生镃处理成谐镃，它是磁化钐在UEV+时期的取代物。在荷鲁斯和奈佩里也会生成充能赛特斯石英矿脉（赛特斯石英、赛特斯石英、充能赛特斯石英、石英矿砂）。§m虽然我想不出来你为什么还会需要这个矿脉§r。
 
 # Quest: Dimensional Breach Imminent
 betterquesting.quest._TtL1y6-SfCCNKRrWSvrNQ.name=§5§l§n维度超越近在咫尺
@@ -4449,7 +4449,7 @@ betterquesting.quest.595xDGWEQQiWmCoN4jJuTQ.desc=要使用戴森云地面模块�
 
 # Quest: Pseudostable Black Hole Containment Field
 betterquesting.quest.6OibD9bRQwq_hBPWz-y9xQ.name=§9§l§n亚稳态黑洞遏制场
-betterquesting.quest.6OibD9bRQwq_hBPWz-y9xQ.desc=随着你周围材料的卓越特性逐渐显现，你发现传统的压缩方式，如活塞或气体的压力，已然无法将它们紧密地压缩到所需的程度。%n%n那么解决方案是什么呢？答案是利用引力的强大力量。通过在四维的充能超立方体上施加极大的爆炸力，你可以在时空结构上撕开微小的裂缝，从而创造出一个能够孕育黑洞的种子。如果你能构建一台能驾驭它的机器，它将能够将即使是最坚固的材料压缩到可能达到的最致密状态。%n%n驯服黑洞绝非易事——即便有了所有预防措施，它仍然会不断挑战你试图稳定它的努力，并试图使自己坍缩。因此，有效延长黑洞的寿命将是极其困难的。通过精确校准的玻璃来弯曲时空，你可以逆转霍金辐射，使其流回黑洞，从而保持其完全稳定——然而，需要注意的是，为了维持这一过程所需的时空量以指数级增长。%n%n随着黑洞衰变，其威力反而增强——但请谨慎，因为它最终会变得不稳定，而你也将无法从事件视界边缘取回物品。为了安全关闭黑洞并重新启动此过程，你已经用相同的四维材料设计了一个坍缩器。%n%n[note]亚稳态黑洞遏制场是游戏中最强大的压缩机，可以将任何材料制造为超致密板，同时还能够执行更高级的中子态素压缩机配方，从而节省大量资源.[/note]%n%n[note]请务必在输入总线中使用编程电路，以确定机器是作为压缩机还是中子态素压缩机运行![/note]
+betterquesting.quest.6OibD9bRQwq_hBPWz-y9xQ.desc=随着你周围材料的卓越特性逐渐显现，你发现传统的压缩方式，如活塞或气体的压力，已然无法将它们紧密地压缩到所需的程度。%n%n那么解决方案是什么呢？答案是利用引力的强大力量。通过在四维的充能超立方体上施加极大的爆炸力，你可以在时空结构上撕开微小的裂缝，从而创造出一个能够孕育黑洞的种子。如果你能构建一台能驾驭它的机器，它将能够将即使是最坚固的材料压缩到可能达到的最致密状态。%n%n驯服黑洞绝非易事——即便有了所有预防措施，它仍然会不断挑战你试图稳定它的努力，并试图使自己坍缩。因此，有效延长黑洞的寿命将是极其困难的。通过精确校准的玻璃来弯曲时空，你可以逆转霍金辐射，使其流回黑洞，从而保持其完全稳定——然而，需要注意的是，为了维持这一过程所需的时空量以指数级增长。%n%n随着黑洞衰变，其威力反而增强——但请谨慎，因为它最终会变得不稳定，而你也将无法从事件视界边缘取回物品。为了安全关闭黑洞并重新启动此过程，你已经用相同的四维材料设计了一个坍缩器。%n%n[note]亚稳态黑洞遏制场是游戏中最强大的压缩机，可以将任何材料制造为超致密板，同时还能够执行更高级的中子素压缩机配方，从而节省大量资源.[/note]%n%n[note]请务必在输入总线中使用编程电路，以确定机器是作为压缩机还是中子素压缩机运行![/note]
 
 # Quest: Ultimate Voltages Require Ultimate Lubricant™!
 betterquesting.quest.8JcG3DR5QU6_FbhIWHm05g.name=§9§l§n终极电压需要终极润滑油™！
@@ -7234,7 +7234,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAH6w.desc=如果你想获得岩浆中的�
 
 # Quest: Electrum Flux Coil Upgrade
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHGQ.name=§6§l升级通流琥珀金线圈
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHGQ.desc=要处理更高级的材料，比如宇宙中子态素、三钛、觉醒龙，你需要超过9000K的温度。将你的工业高炉温度提高到9900K。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHGQ.desc=要处理更高级的材料，比如宇宙中子素、三钛、觉醒龙，你需要超过9000K的温度。将你的工业高炉温度提高到9900K。
 
 # Quest: Grinding With Wind
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHKA.name=§6§l用风来研磨
@@ -11974,8 +11974,8 @@ betterquesting.quest.ZViN0XrYRwmXV0P60dODWg.name=奥利哈钢
 betterquesting.quest.ZViN0XrYRwmXV0P60dODWg.desc=奥利哈钢的无限来源，可进一步用于生产旋律合金。
 
 # Quest: Cosmic Neutronium
-betterquesting.quest._-pwbrvZQVu63dm85nDNsw.name=宇宙中子态素
-betterquesting.quest._-pwbrvZQVu63dm85nDNsw.desc=你终于获得了这种新蜜蜂，它堪称游戏规则的改变者！其蜂巢在超维度等离子锻炉中处理宇宙中子态素时尤为有用，能使配方的运行速度翻倍。
+betterquesting.quest._-pwbrvZQVu63dm85nDNsw.name=宇宙中子素
+betterquesting.quest._-pwbrvZQVu63dm85nDNsw.desc=你终于获得了这种新蜜蜂，它堪称游戏规则的改变者！其蜂巢在超维度等离子锻炉中处理宇宙中子素时尤为有用，能使配方的运行速度翻倍。
 
 # Quest: Enceladus
 betterquesting.quest.akUvx1lTTwavvywH38qDtQ.name=土卫二
@@ -14947,7 +14947,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMbg.desc=你听说过气冷反应堆吗�
 
 # Quest: Two Million Turbines
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMcw.name=§2§l§n2M涡轮
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMcw.desc=希望一只手能把握得住。现在的目标是让每台涡轮都能输出接近2M EU/t。%n%n怎么做到呢？看看UV动力仓的合成表吧，然后你就有了新的目标。等你制造出UV动力仓后，每台配备它的涡轮都可以将输出功率上限提升为2,097,152 EU/t，这再次拓展了你选择涡轮的范围。以下有一些不错的选择：%n%n大型宇宙中子态素涡轮：效率225%%，输出功率1,360,800 EU/t%n大型灵宝涡轮：效率225%%，输出功率1,360,800 EU/t（耐久极高）%n大型觉醒龙涡轮：效率195%%，输出功率491,400 EU/t%n大型三元金属涡轮：效率185%%，输出功率1,451,840 EU/t%n%n也许现在你正在考虑修建更多的1级核聚变反应堆，用以处理其他材料。其实，即便你停下生产等离子体的反应堆，重启它所消耗的EU也不到1桶等离子体，所以应该没什么大不了的。%n%n[note]到这个份上，你实在该去看看特大等离子涡轮线，从特大超临界蒸汽涡轮到高压蒸汽，再到普通蒸汽。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMcw.desc=希望一只手能把握得住。现在的目标是让每台涡轮都能输出接近2M EU/t。%n%n怎么做到呢？看看UV动力仓的合成表吧，然后你就有了新的目标。等你制造出UV动力仓后，每台配备它的涡轮都可以将输出功率上限提升为2,097,152 EU/t，这再次拓展了你选择涡轮的范围。以下有一些不错的选择：%n%n大型宇宙中子素涡轮：效率225%%，输出功率1,360,800 EU/t%n大型灵宝涡轮：效率225%%，输出功率1,360,800 EU/t（耐久极高）%n大型觉醒龙涡轮：效率195%%，输出功率491,400 EU/t%n大型三元金属涡轮：效率185%%，输出功率1,451,840 EU/t%n%n也许现在你正在考虑修建更多的1级核聚变反应堆，用以处理其他材料。其实，即便你停下生产等离子体的反应堆，重启它所消耗的EU也不到1桶等离子体，所以应该没什么大不了的。%n%n[note]到这个份上，你实在该去看看特大等离子涡轮线，从特大超临界蒸汽涡轮到高压蒸汽，再到普通蒸汽。[/note]
 
 # Quest: Infinite Turbines
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMeA.name=§4§l§n无尽涡轮
@@ -15078,8 +15078,8 @@ betterquesting.quest.WqDynhbQQ4GdNMKm0BlbcQ.name=§2§l§n高能激光净化
 betterquesting.quest.WqDynhbQQ4GdNMKm0BlbcQ.desc=为了获得更纯净的水，你需要使用强激光来精确轰击水并去除杂质。与以往的净化水产线一样，这个多方块机器提出了一个复杂的自动化难题。%n%n[note]中文wiki 净化水线/高能激光净化单元：  §1§n[url]https://gtnh.huijiwiki.com/p/94111[/url]§r[/note]
 
 # Quest: Neutronium Compressor
-betterquesting.quest.XKKP2E5ORG-ju42dSDd3sw.name=§2§l§n中子态素压缩机
-betterquesting.quest.XKKP2E5ORG-ju42dSDd3sw.desc=为了压缩出无尽催化剂和奇点，你需要现存最强的压缩机：中子态素压缩机。这种多方块式压缩机通过精心校准过的活性中子态素压缩机机械方块来传导和控制极高的压力，但其巨大的压力无法生产方块或者致密板，因为任何放入设备的普通材料都会被压缩成奇点。理论上制作更高级的奇点是可能的，但你需要比这台机器更强大的东西……%n%n[note]注意，制造奇点需要巨量的物品！考虑使用压缩输入总线、量子输入总线或ME存储输入总线来容纳全部物品。[/note]
+betterquesting.quest.XKKP2E5ORG-ju42dSDd3sw.name=§2§l§n中子素压缩机
+betterquesting.quest.XKKP2E5ORG-ju42dSDd3sw.desc=为了压缩出无尽催化剂和奇点，你需要现存最强的压缩机：中子素压缩机。这种多方块式压缩机通过精心校准过的活性中子素压缩机机械方块来传导和控制极高的压力，但其巨大的压力无法生产方块或者致密板，因为任何放入设备的普通材料都会被压缩成奇点。理论上制作更高级的奇点是可能的，但你需要比这台机器更强大的东西……%n%n[note]注意，制造奇点需要巨量的物品！考虑使用压缩输入总线、量子输入总线或ME存储输入总线来容纳全部物品。[/note]
 
 # Quest: Matter Manipulator MKI
 betterquesting.quest.Y4bRCOWFTgyxdTJXWXjFfA.name=§9§l物质操纵者 MK-I

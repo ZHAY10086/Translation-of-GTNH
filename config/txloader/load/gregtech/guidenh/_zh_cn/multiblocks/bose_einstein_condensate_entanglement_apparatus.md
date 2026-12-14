@@ -91,7 +91,7 @@ navigation:
 | --- | --- | --- | --- | --- | --- |
 | ^^ | ^^ | ^^ | 每并行所需 || 每并行消耗 |
 | <ItemLink id="NotEnoughItems:neiFluidDisplay:941" showIcon="left">中子</ItemLink> | 144 L | 30 s | 7,864,320 EU/t | 1A UEV | 393,216 EU/t |
-| <ItemLink id="NotEnoughItems:neiFluidDisplay:942" showIcon="left">宇宙中子态素</ItemLink> | 144 L | 30 s | 7,864,320 EU/t | 1A UEV | 393,216 EU/t |
+| <ItemLink id="NotEnoughItems:neiFluidDisplay:942" showIcon="left">宇宙中子素</ItemLink> | 144 L | 30 s | 7,864,320 EU/t | 1A UEV | 393,216 EU/t |
 | <ItemLink id="NotEnoughItems:neiFluidDisplay:943" showIcon="left">基岩</ItemLink> | 144 L | 30 s | 7,864,320 EU/t | 1A UEV | 393,216 EU/t |
 | <ItemLink id="NotEnoughItems:neiFluidDisplay:944" showIcon="left">彩色玻璃</ItemLink> | 144 L | 30 s | 31,457,280 EU/t | 1A UIV | 1,572,864 EU/t |
 | <ItemLink id="NotEnoughItems:neiFluidDisplay:945" showIcon="left">天体钨</ItemLink> | 144 L | 30 s | 31,457,280 EU/t | 1A UIV | 1,572,864 EU/t |
