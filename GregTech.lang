@@ -208,7 +208,7 @@ languagefile {
     S:Material.boundlesscosmicsolder=无界寰宇焊料
     S:Material.brass=黄铜
     S:Material.brick=砖
-    S:Material.bricknether=地狱砖
+    S:Material.bricknether=下界砖
     S:Material.brightlumipodextract=明亮卢米坡德提取物
     S:Material.brine=卤水
     S:Material.bromine=溴
@@ -1077,7 +1077,7 @@ languagefile {
     S:Material.neptuniumhexafluoride=六氟化镎
     S:Material.nether=下界
     S:Material.netherair=下界空气
-    S:Material.netherbrick=地狱砖
+    S:Material.netherbrick=下界砖
     S:Material.netherite=下界合金
     S:Material.netherquartz=下界石英
     S:Material.netherrack=地狱岩

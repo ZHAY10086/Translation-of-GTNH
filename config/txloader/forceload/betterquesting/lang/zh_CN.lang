@@ -12393,7 +12393,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAETQ.desc=你在宝箱中摸到了分割�
 
 # Quest: Cursed Earth
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAETw.name=诅咒之土
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAETw.desc=诅咒之土上会刷出强力的怪物，你可以跟它们大干一场，或者直接上床无视它们。 你可以用带有精准采集的铲子挖走诅咒之土。 这种被诅咒的土壤上面的刷怪速度很快，你可以将它们带到别的地方来建立你的刷怪装置。 另外，在原版刷怪笼下方放置一块诅咒之土，可使其无需玩家在附近也可以生成怪物。%n%n使用诅咒土在下界建造刷怪屋时，不良的设计会导致严重的TPS问题。%n%n确保诅咒土与下界不要产生一毛钱关系。比如你可以将其放置在大理石上，但大理石不能碰到任何下界相关物品（地狱岩，地狱砖等），且必须浮空。%n%n同时，诅咒土最大面积要限制在1区块以内，且与区块边缘需保持2格缓冲。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAETw.desc=诅咒之土上会刷出强力的怪物，你可以跟它们大干一场，或者直接上床无视它们。 你可以用带有精准采集的铲子挖走诅咒之土。 这种被诅咒的土壤上面的刷怪速度很快，你可以将它们带到别的地方来建立你的刷怪装置。 另外，在原版刷怪笼下方放置一块诅咒之土，可使其无需玩家在附近也可以生成怪物。%n%n使用诅咒土在下界建造刷怪屋时，不良的设计会导致严重的TPS问题。%n%n确保诅咒土与下界不要产生一毛钱关系。比如你可以将其放置在大理石上，但大理石不能碰到任何下界相关物品（地狱岩，下界砖等），且必须浮空。%n%n同时，诅咒土最大面积要限制在1区块以内，且与区块边缘需保持2格缓冲。
 
 # Quest: Silky Jewel
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEUA.name=精致的珠宝
