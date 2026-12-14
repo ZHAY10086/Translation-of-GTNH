@@ -7,6 +7,11 @@ on:
         description: "提交目标分支（留空则取仓库变量 NIGHTLY_COMMIT_BRANCH，再缺省为 Personal-Customization）"
         required: false
         type: string
+      force_build:
+        description: "即使今天没有新内容也强制构建并发布（用于验证发布链路；同日会覆盖已有个人构建）"
+        required: false
+        default: false
+        type: boolean
   schedule:
     # 中国时间每天凌晨 3 点，避开凌晨 2 点的 Nightly Build
     - cron: '0 19 * * *'
@@ -37,6 +42,7 @@ jobs:
         env:
           INPUT_BRANCH: ${{ inputs.branch }}
           VAR_BRANCH: ${{ vars.NIGHTLY_COMMIT_BRANCH }}
+          FORCE_BUILD: ${{ inputs.force_build }}
         run: |
           set -euo pipefail
           branch="${INPUT_BRANCH:-${VAR_BRANCH:-Personal-Customization}}"
@@ -49,6 +55,9 @@ jobs:
             echo "PB_ARCHIVE=personal-nightly-${date_cn}.7z"
           } >> "$GITHUB_ENV"
           echo "### 目标分支：\`${branch}\`" >> "$GITHUB_STEP_SUMMARY"
+          if [ "${FORCE_BUILD:-false}" = "true" ]; then
+            echo "### 已开启强制构建：即使今天没有新内容，也会按当前分支内容打包含发布" >> "$GITHUB_STEP_SUMMARY"
+          fi
 
       - name: Setup Compare Repo
         uses: Kiwi233/Translation-of-GTNH/.github/actions/setup-compare-repo@master
@@ -237,7 +246,7 @@ jobs:
       # release.ts 会复制 config / resources / GregTech.lang 等并按发行版目录结构重命名。
       # IS_NIGHTLY_BUILD=true 时不打包 GregTech_US.lang、也不下载 NotEnoughCharacters。
       - name: Build Assets
-        if: steps.merge.outputs.pushed == 'true'
+        if: steps.merge.outputs.pushed == 'true' || inputs.force_build == true
         uses: Kiwi233/Translation-of-GTNH/.github/actions/run-script@master
         with:
           script: release.ts
@@ -248,7 +257,7 @@ jobs:
       # tag 指向合并后的提交，便于从 Release 反查具体内容。
       # 同一天重复运行（手动触发）时先删掉旧 release 与 tag，避免同名冲突。
       - name: Publish Release
-        if: steps.merge.outputs.pushed == 'true'
+        if: steps.merge.outputs.pushed == 'true' || inputs.force_build == true
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -284,7 +293,7 @@ jobs:
 
       # 与上游 nightly 一致：各自保留最近 7 份，只清理本序列的 tag
       - name: Cleanup Outdated Releases
-        if: steps.merge.outputs.pushed == 'true'
+        if: steps.merge.outputs.pushed == 'true' || inputs.force_build == true
         shell: bash
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
