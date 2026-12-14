@@ -23,12 +23,14 @@ env:
   PARATRANZ_PROJECT_ID: ${{ secrets.PARATRANZ_PROJECT_ID }}
 
   REPO_PATH: .repo.local.d
+  ASSETS_PATH: .assets.local.d
 
 jobs:
   nightly-commit:
     name: Nightly Commit
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    # 导出约 10 分钟，7z -mx=9 打包另需数分钟，留足余量
+    timeout-minutes: 60
     steps:
       - name: Resolve Target Branch
         id: target
@@ -36,8 +38,16 @@ jobs:
           INPUT_BRANCH: ${{ inputs.branch }}
           VAR_BRANCH: ${{ vars.NIGHTLY_COMMIT_BRANCH }}
         run: |
+          set -euo pipefail
           branch="${INPUT_BRANCH:-${VAR_BRANCH:-Personal-Customization}}"
-          echo "TARGET_BRANCH=${branch}" >> "$GITHUB_ENV"
+          # 构建包使用独立的 tag 序列，避免与 02:00 上游 nightly（0-nightly-build/<日期>）抢同一个 tag
+          date_cn="$(TZ=Asia/Shanghai date '+%F')"
+          {
+            echo "TARGET_BRANCH=${branch}"
+            echo "PB_DATE=${date_cn}"
+            echo "PB_TAG=0-personal-nightly/${date_cn}"
+            echo "PB_ARCHIVE=personal-nightly-${date_cn}.7z"
+          } >> "$GITHUB_ENV"
           echo "### 目标分支：\`${branch}\`" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Setup Compare Repo
@@ -78,11 +88,15 @@ jobs:
       # 再把它三方合并进目标分支：ParaTranz 的新译文会合进来，
       # 本地改过而 ParaTranz 没跟进的条目则保留本地版本。
       - name: Merge Export Into Branch
+        id: merge
         working-directory: ${{ env.REPO_PATH }}
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
+
+          # 只有真正推送了新提交，后续才构建并发布；无变化则整条发布链跳过
+          echo "pushed=false" >> "$GITHUB_OUTPUT"
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -201,6 +215,7 @@ jobs:
           for attempt in 1 2 3; do
             if git push origin "HEAD:${TARGET_BRANCH}"; then
               echo "- 已推送到 \`${TARGET_BRANCH}\`" >> "$GITHUB_STEP_SUMMARY"
+              echo "pushed=true" >> "$GITHUB_OUTPUT"
               exit 0
             fi
             echo "第 ${attempt} 次推送失败，拉取远端后重试..."
@@ -210,3 +225,77 @@ jobs:
 
           echo "- 推送失败：重试 3 次仍未成功" >> "$GITHUB_STEP_SUMMARY"
           exit 1
+
+      # 打包内容直接取自刚合并完成的工作区：REPO_PATH 此刻已是合并提交的内容，
+      # release.ts 会复制 config / resources / GregTech.lang 等并按发行版目录结构重命名。
+      # IS_NIGHTLY_BUILD=true 时不打包 GregTech_US.lang、也不下载 NotEnoughCharacters。
+      - name: Build Assets
+        if: steps.merge.outputs.pushed == 'true'
+        uses: Kiwi233/Translation-of-GTNH/.github/actions/run-script@master
+        with:
+          script: release.ts
+        env:
+          IS_NIGHTLY_BUILD: 'true'
+          ARCHIVE_NAME: ${{ env.PB_ARCHIVE }}
+
+      # tag 指向合并后的提交，便于从 Release 反查具体内容。
+      # 同一天重复运行（手动触发）时先删掉旧 release 与 tag，避免同名冲突。
+      - name: Publish Release
+        if: steps.merge.outputs.pushed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+
+          git -C "${REPO_PATH}" config user.name "github-actions[bot]"
+          git -C "${REPO_PATH}" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C "${REPO_PATH}" remote set-url origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+
+          commit="$(git -C "${REPO_PATH}" rev-parse --short HEAD)"
+
+          gh release delete "${PB_TAG}" --repo "${GITHUB_REPOSITORY}" --cleanup-tag --yes >/dev/null 2>&1 || true
+          git -C "${REPO_PATH}" tag -f "${PB_TAG}" HEAD
+          git -C "${REPO_PATH}" push -f origin "refs/tags/${PB_TAG}"
+
+          {
+            echo "基于 ${TARGET_BRANCH} 分支构建，包含该分支上的本地译名修改，与上游每日构建相互独立。"
+            echo
+            echo "- 分支：${TARGET_BRANCH}"
+            echo "- 提交：${commit}"
+            echo "- 构建日期：${PB_DATE}"
+            echo
+            echo "请阅读主页 ReadMe 以获知详细用法。"
+          } > /tmp/pb-notes.md
+
+          gh release create "${PB_TAG}" \
+            --repo "${GITHUB_REPOSITORY}" \
+            --title "个人构建 - ${PB_DATE}" \
+            --notes-file /tmp/pb-notes.md \
+            "${ASSETS_PATH}/"*
+
+          echo "- 已发布 Release：\`${PB_TAG}\`（提交 \`${commit}\`）" >> "$GITHUB_STEP_SUMMARY"
+
+      # 与上游 nightly 一致：各自保留最近 7 份，只清理本序列的 tag
+      - name: Cleanup Outdated Releases
+        if: steps.merge.outputs.pushed == 'true'
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+
+          mapfile -t stale < <(
+            gh release list --repo "${GITHUB_REPOSITORY}" --limit 200 --json tagName --jq '.[].tagName' \
+              | grep '^0-personal-nightly/' | sort | head -n -7 || true
+          )
+
+          if [ ${#stale[@]} -eq 0 ]; then
+            echo "- 无需清理旧的个人构建" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+
+          for tag in "${stale[@]}"; do
+            gh release delete "${tag}" --repo "${GITHUB_REPOSITORY}" --cleanup-tag --yes \
+              && echo "- 已清理 \`${tag}\`" >> "$GITHUB_STEP_SUMMARY" \
+              || echo "- 清理 \`${tag}\` 失败" >> "$GITHUB_STEP_SUMMARY"
+          done
