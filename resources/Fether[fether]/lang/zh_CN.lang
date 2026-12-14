@@ -26,13 +26,13 @@ item.fether.scrambled_weevil_egg.name=炸象鼻虫卵
 
 item.fether.weevil.desc=§o 一只小象鼻虫
 
-tile.fether.nether_log.normal.name=地狱树原木
-tile.fether.nether_log.infested.name=蛀虫地狱树原木
-tile.fether.nether_log.normal_stripped.name=去皮地狱树原木
-tile.fether.nether_log.infested_stripped.name=去皮蛀虫地狱树原木
-tile.fether.nether_leaves.name=地狱树叶
-tile.fether.nether_planks.name=地狱木板
-tile.fether.nether_sapling.name=地狱树苗
+tile.fether.nether_log.normal.name=下界树原木
+tile.fether.nether_log.infested.name=蛀虫下界树原木
+tile.fether.nether_log.normal_stripped.name=去皮下界树原木
+tile.fether.nether_log.infested_stripped.name=去皮蛀虫下界树原木
+tile.fether.nether_leaves.name=下界树叶
+tile.fether.nether_planks.name=下界木板
+tile.fether.nether_sapling.name=下界树苗
 tile.fether.nether_bed.name=下界床
 tile.fether.nether_garden.name=下界菜园
 tile.fether.ignis_fruit.name=炙炎果

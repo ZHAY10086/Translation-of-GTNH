@@ -461,7 +461,7 @@ Automagy.research_page.NETHERRUNE_BAT.1=炎蝠那自我毁灭的天性使得它�
 
 Automagy.research_name.NETHERRUNE_WISP=符文黑曜石：精灵
 Automagy.research_text.NETHERRUNE_WISP=火之化身
-Automagy.research_page.NETHERRUNE_WISP.1=尽管你已在地狱发现了许多类型的精灵，其中大部分都能通过异界之饵所创造的裂痕。但它们的魔法能量会相互影响使得各自消散。你最终发现了一种完全不同于这些精灵的地狱变种。<BR>将你的装置连接到它们的领地，加上其与生俱来的稳定性，你相信这样一来便能召唤它们了 - 但你需要一个十分稳定的结构来进行。
+Automagy.research_page.NETHERRUNE_WISP.1=尽管你已在下界发现了许多类型的精灵，其中大部分都能通过异界之饵所创造的裂痕。但它们的魔法能量会相互影响使得各自消散。你最终发现了一种完全不同于这些精灵的下界变种。<BR>将你的装置连接到它们的领地，加上其与生俱来的稳定性，你相信这样一来便能召唤它们了 - 但你需要一个十分稳定的结构来进行。
 Automagy.research_page.NETHERRUNE_WISP.2=§l下界之核§r - 每次生成消耗： %s。<BR>§l异界之饵§r - 每%s次生成消耗： %s。<BR>§l不稳定性§r： §4危险§0。
 
 Automagy.research_name.FOCUSCRAFTING=法杖核心：合成
