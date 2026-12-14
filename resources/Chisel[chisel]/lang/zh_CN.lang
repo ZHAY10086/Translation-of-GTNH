@@ -1482,21 +1482,21 @@ tile.netherBrick.14.desc=红色下界砖
 tile.netherBrick.15.desc=小块红色下界砖
 
 #Netherrack
-tile.chisel.netherrack.name=地狱岩
+tile.chisel.netherrack.name=下界岩
 tile.hellrock.1.desc=染血的下界沙砾
-tile.hellrock.2.desc=染血的地狱岩
-tile.hellrock.3.desc=染血的深色地狱岩
-tile.hellrock.4.desc=蓝色地狱岩
-tile.hellrock.5.desc=页状蓝色地狱岩
-tile.hellrock.6.desc=经典地狱岩
-tile.hellrock.7.desc=污秽地狱岩
-tile.hellrock.8.desc=内脏砌成的地狱岩
-tile.hellrock.9.desc=内脏砌成的深色地狱岩
-tile.hellrock.10.desc=肉块砌成的地狱岩
-tile.hellrock.11.desc=肉块砌成的鲜红色地狱岩
-tile.hellrock.12.desc=小肉块砌成的地狱岩
-tile.hellrock.13.desc=深红色地狱岩
-tile.hellrock.14.desc=溢出岩浆的地狱岩
+tile.hellrock.2.desc=染血的下界岩
+tile.hellrock.3.desc=染血的深色下界岩
+tile.hellrock.4.desc=蓝色下界岩
+tile.hellrock.5.desc=页状蓝色下界岩
+tile.hellrock.6.desc=经典下界岩
+tile.hellrock.7.desc=污秽下界岩
+tile.hellrock.8.desc=内脏砌成的下界岩
+tile.hellrock.9.desc=内脏砌成的深色下界岩
+tile.hellrock.10.desc=肉块砌成的下界岩
+tile.hellrock.11.desc=肉块砌成的鲜红色下界岩
+tile.hellrock.12.desc=小肉块砌成的下界岩
+tile.hellrock.13.desc=深红色下界岩
+tile.hellrock.14.desc=溢出岩浆的下界岩
 
 #Mossy Stone
 tile.chisel.mossy_cobblestone.name=苔石

@@ -352,7 +352,7 @@ ttresearch.page.TTENCH_AUTO_SMELT.0=你研究出一种凭空召唤火焰的附�
 # -- ENCHANTMENT: DISINTEGRATE
 ttresearch.name.TTENCH_DESINTEGRATE=附魔：解离
 ttresearch.lore.TTENCH_DESINTEGRATE=异界型时崎狂三
-ttresearch.page.TTENCH_DESINTEGRATE.0=你研究出一种能够快速采集柔软材料方块的附魔。<BR><BR>附魔后的工具能够非常轻易地采集泥土，石头，地狱岩这种常见的不是非常硬的材料，然后，该工具会变得难以采集其他方块，且耐久双倍减少。
+ttresearch.page.TTENCH_DESINTEGRATE.0=你研究出一种能够快速采集柔软材料方块的附魔。<BR><BR>附魔后的工具能够非常轻易地采集泥土，石头，下界岩这种常见的不是非常硬的材料，然后，该工具会变得难以采集其他方块，且耐久双倍减少。
 
 # -- ENCHANTMENT: QUICK DRAW
 ttresearch.name.TTENCH_QUICK_DRAW=附魔：即时战备

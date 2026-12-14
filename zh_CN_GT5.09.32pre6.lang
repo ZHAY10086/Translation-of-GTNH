@@ -687,7 +687,7 @@ languagefile {
     S:Material.nether=下界
     S:Material.netherbrick=下界砖
     S:Material.netherquartz=下界石英
-    S:Material.netherrack=地狱岩
+    S:Material.netherrack=下界岩
     S:Material.netherstar=下界之星
     S:Material.neutronium=中子素
     S:Material.nichrome=镍铬合金
@@ -7239,7 +7239,7 @@ languagefile {
     S:gt.blockores.18063.name=贫瘠%material矿石
     S:gt.blockores.18065.name=贫瘠%material矿石
     S:gt.blockores.18067.name=贫瘠%material矿石
-    S:gt.blockores.1807.name=地狱岩矿石
+    S:gt.blockores.1807.name=下界岩矿石
     S:gt.blockores.18070.name=贫瘠%material矿石
     S:gt.blockores.18078.name=贫瘠%material矿石
     S:gt.blockores.1808.name=末地石矿石
@@ -9580,7 +9580,7 @@ languagefile {
     S:gt.blockores.2804.name=黑曜石矿石
     S:gt.blockores.2805.name=粘土矿石
     S:gt.blockores.2806.name=%material矿石
-    S:gt.blockores.2807.name=地狱岩矿石
+    S:gt.blockores.2807.name=下界岩矿石
     S:gt.blockores.2808.name=末地石矿石
     S:gt.blockores.2809.name=%material矿石
     S:gt.blockores.2810.name=红石矿石
@@ -10039,7 +10039,7 @@ languagefile {
     S:gt.blockores.3804.name=黑曜石矿石
     S:gt.blockores.3805.name=粘土矿石
     S:gt.blockores.3806.name=%material矿石
-    S:gt.blockores.3807.name=地狱岩矿石
+    S:gt.blockores.3807.name=下界岩矿石
     S:gt.blockores.3808.name=末地石矿石
     S:gt.blockores.3809.name=%material矿石
     S:gt.blockores.3810.name=红石矿石
@@ -10445,7 +10445,7 @@ languagefile {
     S:gt.blockores.4804.name=黑曜石矿石
     S:gt.blockores.4805.name=粘土矿石
     S:gt.blockores.4806.name=%material矿石
-    S:gt.blockores.4807.name=地狱岩矿石
+    S:gt.blockores.4807.name=下界岩矿石
     S:gt.blockores.4808.name=末地石矿石
     S:gt.blockores.4809.name=%material矿石
     S:gt.blockores.4810.name=红石矿石
@@ -10885,7 +10885,7 @@ languagefile {
     S:gt.blockores.5804.name=黑曜石矿石
     S:gt.blockores.5805.name=粘土矿石
     S:gt.blockores.5806.name=%material矿石
-    S:gt.blockores.5807.name=地狱岩矿石
+    S:gt.blockores.5807.name=下界岩矿石
     S:gt.blockores.5808.name=末地石矿石
     S:gt.blockores.5809.name=%material矿石
     S:gt.blockores.5810.name=红石矿石
@@ -11362,7 +11362,7 @@ languagefile {
     S:gt.blockores.6804.name=黑曜石矿石
     S:gt.blockores.6805.name=粘土矿石
     S:gt.blockores.6806.name=%material矿石
-    S:gt.blockores.6807.name=地狱岩矿石
+    S:gt.blockores.6807.name=下界岩矿石
     S:gt.blockores.6808.name=末地石矿石
     S:gt.blockores.6809.name=%material矿石
     S:gt.blockores.681.name=乙酸甲酯矿石
@@ -11526,7 +11526,7 @@ languagefile {
     S:gt.blockores.804.name=黑曜石矿石
     S:gt.blockores.805.name=粘土矿石
     S:gt.blockores.806.name=%material矿石
-    S:gt.blockores.807.name=地狱岩矿石
+    S:gt.blockores.807.name=下界岩矿石
     S:gt.blockores.808.name=末地石矿石
     S:gt.blockores.809.name=%material矿石
     S:gt.blockores.81.name=%material矿石
@@ -12593,7 +12593,7 @@ languagefile {
     S:gt.metaitem.01.1806.tooltip=Ca
     S:gt.metaitem.01.18067.name=双重钕板
     S:gt.metaitem.01.18067.tooltip=Nd
-    S:gt.metaitem.01.1807.name=小堆地狱岩粉
+    S:gt.metaitem.01.1807.name=小堆下界岩粉
     S:gt.metaitem.01.1807.tooltip=
     S:gt.metaitem.01.1808.name=小堆末地石粉
     S:gt.metaitem.01.1808.tooltip=
@@ -13941,7 +13941,7 @@ languagefile {
     S:gt.metaitem.01.2805.tooltip=Na₂LiAl₂Si₂(H₂O)₆
     S:gt.metaitem.01.28057.name=锡环
     S:gt.metaitem.01.28057.tooltip=Sn
-    S:gt.metaitem.01.2807.name=地狱岩粉
+    S:gt.metaitem.01.2807.name=下界岩粉
     S:gt.metaitem.01.2807.tooltip=
     S:gt.metaitem.01.2808.name=末地石粉
     S:gt.metaitem.01.2808.tooltip=
@@ -15479,7 +15479,7 @@ languagefile {
     S:gt.metaitem.01.377.tooltip=MgCl₂
     S:gt.metaitem.01.3802.name=含杂燧石粉
     S:gt.metaitem.01.3802.tooltip=SiO₂
-    S:gt.metaitem.01.3807.name=含杂地狱岩粉
+    S:gt.metaitem.01.3807.name=含杂下界岩粉
     S:gt.metaitem.01.3807.tooltip=
     S:gt.metaitem.01.3808.name=含杂末地石粉
     S:gt.metaitem.01.3808.tooltip=
@@ -16631,7 +16631,7 @@ languagefile {
     S:gt.metaitem.01.805.tooltip=Na₂LiAl₂Si₂(H₂O)₆
     S:gt.metaitem.01.806.name=小撮骨粉
     S:gt.metaitem.01.806.tooltip=Ca
-    S:gt.metaitem.01.807.name=小撮地狱岩粉
+    S:gt.metaitem.01.807.name=小撮下界岩粉
     S:gt.metaitem.01.807.tooltip=
     S:gt.metaitem.01.808.name=小撮末地石粉
     S:gt.metaitem.01.808.tooltip=

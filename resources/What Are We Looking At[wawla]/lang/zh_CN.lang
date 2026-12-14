@@ -205,7 +205,7 @@ description.enchantment.ttinkerer:shockwave=此附魔会使你掉落时对附近
 description.enchantment.ttinkerer:autoSmelt=当用于工具时，此附魔会使破坏木制品速度更快。此效果将会使工具消耗双倍耐久。
 description.enchantment.ttinkerer:tunnel=当用于工具时，此附魔会提升沿直线挖掘方块时的效率。
 description.enchantment.ttinkerer:shatter=当用于工具时，此工具将显著提升挖掘坚硬方块的速度。
-description.enchantment.ttinkerer:desintegrate=附魔后的工具能够非常轻易地采集泥土、石头、地狱岩这些不是非常硬的材料。附魔后的工具会变得难以采集其他方块，而且耐久会双倍减少。
+description.enchantment.ttinkerer:desintegrate=附魔后的工具能够非常轻易地采集泥土、石头、下界岩这些不是非常硬的材料。附魔后的工具会变得难以采集其他方块，而且耐久会双倍减少。
 description.enchantment.ttinkerer:vampirism=此附魔仅能用于武器。当此武器对敌人造成伤害时，会将伤害数值的一部分作为生命值返还给使用者。
 description.enchantment.ttinkerer:dispersedStrike=此附魔仅能用于武器。在对一个目标进行第一次攻击时攻击力翻倍，继续攻击威力会下降。
 description.enchantment.ttinkerer:focusedStrike=此附魔仅能用于武器。对一个目标的首次攻击威力会下降，但多次攻击同一目标威力会上升。
@@ -271,7 +271,7 @@ description.enchantment.openblocks.laststand=当玩家只有一点生命值(半�
 
 #Forbidden Magic Enchantments
 description.enchantment.cluster=拥有炽心附魔的避役镐采掘特定矿石时有一定几率掉落矿簇.矿簇比原矿纯净得多,可以像矿石一样被熔炼.炽心附魔等级越高,掉落矿簇的几率越高.
-description.enchantment.consuming=使用挥霍附魔的工具采掘圆石、泥土、沙砾或地狱岩时,不会产生掉落.
+description.enchantment.consuming=使用挥霍附魔的工具采掘圆石、泥土、沙砾或下界岩时,不会产生掉落.
 description.enchantment.corrupting=堕落附魔可以让你无需前往下界即可获得七宗罪碎片.有堕落附魔的镐开采蕴魔石时,有一定几率掉落七宗罪碎片.注意只有开采蕴魔石有效,直接采掘晶簇不会触发堕落.
 description.enchantment.educational=将知识注入武器中后,你创造了一种附魔.使用带有教育附魔的武器猛力捶击怪物头部,以使它们掉落更多的经验,增益取决于附魔等级.
 description.enchantment.greedy=使用有剥削附魔的武器杀死敌对生物时,有几率掉落绿宝石碎片.而杀害村民可以掉落整块绿宝石.

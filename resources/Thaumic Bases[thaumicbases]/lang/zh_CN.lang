@@ -520,7 +520,7 @@ tb.rec.enderTree.page.0=你成功的将末地的知识与神秘自然中的树�
 
 tc.research_name.TB.NetherSapling=地狱树
 tc.research_text.TB.NetherSapling=烈焰升起！
-tb.rec.netherTree.page.0=你成功的将地狱门的知识与神秘树结合在了一起。结果你得到了一种新的树木，它能在它脚下打开一个微小的地狱门——这些裂隙足以将周围的方块腐化为对应的下界变种。偶尔还会有些下届生物从这些隐蔽的传送门中溜出。该树木的原木和树叶具有地狱岩特性：既不会被烧毁也不会引燃周围，且一旦被点燃，火焰将永不熄灭。
+tb.rec.netherTree.page.0=你成功的将地狱门的知识与神秘树结合在了一起。结果你得到了一种新的树木，它能在它脚下打开一个微小的地狱门——这些裂隙足以将周围的方块腐化为对应的下界变种。偶尔还会有些下届生物从这些隐蔽的传送门中溜出。该树木的原木和树叶具有下界岩特性：既不会被烧毁也不会引燃周围，且一旦被点燃，火焰将永不熄灭。
 
 tc.research_name.TB.PeacefulSapling=和平树
 tc.research_text.TB.PeacefulSapling=更多生命

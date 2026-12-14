@@ -2522,7 +2522,7 @@ botania.tagline.pureDaisy=活木,活石与其他的创造者
 botania.page.pureDaisy0=&1白雏菊&0不仅是最基础的，也是一个植物魔法师所有的最重要的花。<br>这种花会净化任何相邻的&1木&0&1头&0和&1石头&0方块，如下一页所示，变为净化的产物，&1活木&0和&1活石&0，可用于合成。
 botania.page.pureDaisy1=给它&4一分钟&0就会...
 botania.page.pureDaisy2=&1活木&0可做成活木枝
-botania.page.pureDaisy4=此外还有一些方块放在这朵花旁边时也能被净化。尽管它们并不像活木活石那样是必需品，或许也能派上什么用场。包括&1地狱岩&0变为&1圆石&0，&1灵魂沙&0变为&1沙子&0以及&1冰&0变为&1浮冰&0。
+botania.page.pureDaisy4=此外还有一些方块放在这朵花旁边时也能被净化。尽管它们并不像活木活石那样是必需品，或许也能派上什么用场。包括&1下界岩&0变为&1圆石&0，&1灵魂沙&0变为&1沙子&0以及&1冰&0变为&1浮冰&0。
 botania.page.pureDaisy3=白色明亮而纯洁
 
 # -- WAND OF THE FOREST
@@ -2855,8 +2855,8 @@ botania.page.orechid1=&o这可不是龙的便便（SAO）&r。
 
 # -- ORECHID IGNEM
 botania.entry.orechidIgnem=炎矿兰
-botania.tagline.orechidIgnem=地狱岩里的地狱矿
-botania.page.orechidIgnem0=&1凝矿兰&0是朵不错的花。用&4魔力&0来产生原矿，对谁而言都是极好的。然而它却不能产生来自&4下界&0的矿物。通过改变花瓣的配方，你解决了这个问题。现在它就能利用&1地狱岩&0来产生&4下界&0矿物。花必须在&4下界&0才能工作
+botania.tagline.orechidIgnem=下界岩里的地狱矿
+botania.page.orechidIgnem0=&1凝矿兰&0是朵不错的花。用&4魔力&0来产生原矿，对谁而言都是极好的。然而它却不能产生来自&4下界&0的矿物。通过改变花瓣的配方，你解决了这个问题。现在它就能利用&1下界岩&0来产生&4下界&0矿物。花必须在&4下界&0才能工作
 botania.page.orechidIgnem1=&o变热吧&r。
 
 # -- FALLEN KANADE
@@ -3265,7 +3265,7 @@ botania.page.manaConjuration3=炼造&1荧石&0
 botania.page.manaConjuration4=炼造&1石英&0
 botania.page.manaConjuration5=炼造&1煤&0
 botania.page.manaConjuration6=炼造&1雪&0
-botania.page.manaConjuration7=炼造&1地狱岩&0
+botania.page.manaConjuration7=炼造&1下界岩&0
 botania.page.manaConjuration8=炼造&1灵魂沙&0
 botania.page.manaConjuration9=炼造&1沙砾&0
 botania.page.manaConjuration10=炼造&1树叶&0
@@ -3443,7 +3443,7 @@ botania.entry.elfGear=源质钢装备
 botania.tagline.elfGear=有着特殊效果的魔力钢级装备
 botania.page.elfGear0=就像其他金属那样，&1源质钢&0能用于制作工具和护甲。<br>这些装备有不错的耐磨性，约为钻石的一半，也有抽取&4魔力&0以防磨损的能力。
 botania.page.elfGear1=每一种工具都有着它们自己独特的能力。护甲会让穿戴者在被攻击时有几率刷出一只&1小精灵&0追逐攻击者，造成一定伤害。<br>装备的&1源质钢护甲&0越多，这个几率越高。
-botania.page.elfGear2=首先，&1源质钢镐&0会破坏一切&1圆&0&1石&0，&1泥土&0，&1地狱岩&0和其他常见材料，只留下矿物和有用的资源。<br>将&1源质钢镐&0与&1泰拉粉碎者&0在合成栏中结合会给予后者这种能力。这个过程不能撤销。
+botania.page.elfGear2=首先，&1源质钢镐&0会破坏一切&1圆&0&1石&0，&1泥土&0，&1下界岩&0和其他常见材料，只留下矿物和有用的资源。<br>将&1源质钢镐&0与&1泰拉粉碎者&0在合成栏中结合会给予后者这种能力。这个过程不能撤销。
 botania.page.elfGear3=我的包里倒出来都是圆石
 botania.page.elfGear4=&1源质钢铲&0，会让所挖的受重力影响的方块（&1沙砾&0，&1沙子&0，等等），挖掉它上方/下方同样材料的方块，挖矿时再也不会有沙砾掉下来了。
 botania.page.elfGear5=把东西放在其他东西上

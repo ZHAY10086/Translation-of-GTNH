@@ -606,7 +606,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAC5g.desc=制作一柄大锤，你就可�
 
 # Quest: Cutting a Tree log by log is so Old School
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC5w.name=§c§l一根一根砍树已经过气了
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC5w.desc=制作一把伐木斧，你就可以一次砍倒整棵树。当你准备砍掉一棵神圣橡木时，别忘了带上背包。%n%n专业建议：用木质模具做出一个纯地狱岩材质的伐木斧——挖掘速度越慢，升级所需的经验越少。然后在升级得到的强化槽中打上耐久升级。等你等级刷够了，就可以换更好的材料了，例如钢、锌曜钢或者其他材料。记住，自动熔炼不会生效，别试着打上自动熔炼。%n%n本任务接受任意材料制成的伐木斧。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC5w.desc=制作一把伐木斧，你就可以一次砍倒整棵树。当你准备砍掉一棵神圣橡木时，别忘了带上背包。%n%n专业建议：用木质模具做出一个纯下界岩材质的伐木斧——挖掘速度越慢，升级所需的经验越少。然后在升级得到的强化槽中打上耐久升级。等你等级刷够了，就可以换更好的材料了，例如钢、锌曜钢或者其他材料。记住，自动熔炼不会生效，别试着打上自动熔炼。%n%n本任务接受任意材料制成的伐木斧。
 
 # Quest: Mining Dirt Block by Block is so Old School
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC6A.name=§c§l一块一块挖土已经过气了
@@ -770,7 +770,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHYA.desc=穿着防化服时得格外小�
 
 # Quest: Lucifer's Little Helper
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHdA.name=§c§l路西法的小帮手
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHdA.desc=有了一台合金炉和一些地狱岩粉之后，你就可以制作下界熔炉了，这是一种效率很高的烘烤机器。对需要短时间烧制大量物品的玩家来说很有用。%n%n它的冶炼速度只有高炉的一半，但是它消耗的燃料也只有高炉的一半。也就是说，相比于高炉，它的燃料效率相同但是速度更慢。它的另一个缺点是将来你不能用它来合成工业高炉，而高炉可以。%n%n（译者注：多半是任务书作者数学不太好，经实测，下界熔炉用相同的燃料能烧两倍的物品，燃料效率其实翻倍了，只不过速度比较慢而已。）%n%n但话又说回来，地狱岩粉也不要钱，而且不同于高炉，它可以烧制所有熔炉配方，你又有什么损失呢？再说了，你还可以用它烤成吨的面包呢！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHdA.desc=有了一台合金炉和一些下界岩粉之后，你就可以制作下界熔炉了，这是一种效率很高的烘烤机器。对需要短时间烧制大量物品的玩家来说很有用。%n%n它的冶炼速度只有高炉的一半，但是它消耗的燃料也只有高炉的一半。也就是说，相比于高炉，它的燃料效率相同但是速度更慢。它的另一个缺点是将来你不能用它来合成工业高炉，而高炉可以。%n%n（译者注：多半是任务书作者数学不太好，经实测，下界熔炉用相同的燃料能烧两倍的物品，燃料效率其实翻倍了，只不过速度比较慢而已。）%n%n但话又说回来，下界岩粉也不要钱，而且不同于高炉，它可以烧制所有熔炉配方，你又有什么损失呢？再说了，你还可以用它烤成吨的面包呢！
 
 # Quest: Mud, Can Also be Used For Facials
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHew.name=§c§l泥巴，还能用来敷面膜
@@ -1223,7 +1223,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAEQw.desc=在你制造了一台切割机�
 
 # Quest: Firestone Ore/Dust
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAE_w.name=§2§l火石矿/粉
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAE_w.desc=BC里面的建筑机和填充机都要用到火石。不幸的是火石只会在下界岩浆湖的底部生成……%n%n不过这里有一些提示可能会帮助到你：%n%n-火石只会在6格深以上的岩浆湖中生成，并且它只会取代地狱岩，所以一个充满了灵魂沙的峡谷是绝对不会产生火石的。你能想到检查岩浆深度，并获知底部有什么的方法吗？%n-或者，如果你可以让自己的脑袋保持在岩浆上方正确的高度，并找到一个正确的角度，你就能直接看到岩浆湖的底部-当然，一个可以悬停的背包是必不可少的。%n-……或者直接把鼠标移到旅行者地图上查看生物群系。 地狱（Hell）就是默认的地狱岩地形。%n%n只要在GT采矿机的工作范围内，火石也可以直接被挖出来。火石矿石或火石都会不断点燃身边的方块，因此找到后马上将它们收纳到背包里。%n%n[warn]点击下方选框以确认你已经准备好获取本任务的奖励，以及处理它可能导致的火灾。[/warn]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAE_w.desc=BC里面的建筑机和填充机都要用到火石。不幸的是火石只会在下界岩浆湖的底部生成……%n%n不过这里有一些提示可能会帮助到你：%n%n-火石只会在6格深以上的岩浆湖中生成，并且它只会取代下界岩，所以一个充满了灵魂沙的峡谷是绝对不会产生火石的。你能想到检查岩浆深度，并获知底部有什么的方法吗？%n-或者，如果你可以让自己的脑袋保持在岩浆上方正确的高度，并找到一个正确的角度，你就能直接看到岩浆湖的底部-当然，一个可以悬停的背包是必不可少的。%n-……或者直接把鼠标移到旅行者地图上查看生物群系。 地狱（Hell）就是默认的下界岩地形。%n%n只要在GT采矿机的工作范围内，火石也可以直接被挖出来。火石矿石或火石都会不断点燃身边的方块，因此找到后马上将它们收纳到背包里。%n%n[warn]点击下方选框以确认你已经准备好获取本任务的奖励，以及处理它可能导致的火灾。[/warn]
 
 # Quest: Ardite and Cobalt
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEaw.name=§2§l阿迪特和钴
@@ -1379,7 +1379,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALIg.desc=你是否梦想过能用管道�
 
 # Quest: Prison Gangs are Obsolete
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALLQ.name=§2§l黑奴时代宣告终结
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALLQ.desc=想要大量的圆石、石头、黑曜石，或者其他岩石？这台机器正适合你！%n%n§l圆石：§r将水和岩浆放置在机器侧面。%n§l石头：§r水放置在侧面，岩浆放置在顶面。%n§l黑曜石：§r岩浆放置在顶面或侧面，水放置在侧面，机器内放入红石。%n§l地狱岩：§r岩浆放置在顶面或侧面，水放置在侧面，机器内放入荧石。%n§l玄武岩：§r岩浆放置在侧面，灵魂沙放置在底面，机器内放入一块浮冰。%n§l深板岩圆石：§r岩浆放置在侧面，灵魂沙放置在底面，机器内放入一块岩浆块。%n%n当然，还要给它供能。如果不想在圆石上浪费电力，你也可以使用ExU的节点升级：世界交互。%n%n你需要根据配方使用1号或6号虚拟电路板，详情请见NEI。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALLQ.desc=想要大量的圆石、石头、黑曜石，或者其他岩石？这台机器正适合你！%n%n§l圆石：§r将水和岩浆放置在机器侧面。%n§l石头：§r水放置在侧面，岩浆放置在顶面。%n§l黑曜石：§r岩浆放置在顶面或侧面，水放置在侧面，机器内放入红石。%n§l下界岩：§r岩浆放置在顶面或侧面，水放置在侧面，机器内放入荧石。%n§l玄武岩：§r岩浆放置在侧面，灵魂沙放置在底面，机器内放入一块浮冰。%n§l深板岩圆石：§r岩浆放置在侧面，灵魂沙放置在底面，机器内放入一块岩浆块。%n%n当然，还要给它供能。如果不想在圆石上浪费电力，你也可以使用ExU的节点升级：世界交互。%n%n你需要根据配方使用1号或6号虚拟电路板，详情请见NEI。
 
 # Quest: Magnets != Magic
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALSw.name=§2§l磁铁 ≠ 魔法
@@ -2361,7 +2361,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHbw.desc=HV能源仓是一台更快的�
 
 # Quest: Recycle for the Environment
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHcg.name=§5§l为了环境循环利用
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHcg.desc=如果你有堆积如山的原木、树苗、地狱岩或别的垃圾，将它们回收然后获得废料吧。[note]（废料的产出几率并非100%%）[/note]。废料可用于生产UU物质增幅液（UU-A），可以使生产UU物质的耗时缩短为1/4,从而节省大量能量。%n%n某些物品，例如圆石、石头、小堆或者小撮粉这类太容易获取的物品不会产生废料。但是只要你能扔进去的任何粉末或垃圾都能让你获得废料。%n%n译者注：贴在回收机上的传送带模块可以帮助你分辨哪些物品无法产生废料——不会产生废料的物品不会被自动输入机器。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHcg.desc=如果你有堆积如山的原木、树苗、下界岩或别的垃圾，将它们回收然后获得废料吧。[note]（废料的产出几率并非100%%）[/note]。废料可用于生产UU物质增幅液（UU-A），可以使生产UU物质的耗时缩短为1/4,从而节省大量能量。%n%n某些物品，例如圆石、石头、小堆或者小撮粉这类太容易获取的物品不会产生废料。但是只要你能扔进去的任何粉末或垃圾都能让你获得废料。%n%n译者注：贴在回收机上的传送带模块可以帮助你分辨哪些物品无法产生废料——不会产生废料的物品不会被自动输入机器。
 
 # Quest: How Much is Too Much Cobblestone?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHdQ.name=§5§l太多的圆石是多少？
@@ -3572,7 +3572,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMEw.desc=批量生产阳光化合物的�
 
 # Quest: Behold: The Netherite Line
 betterquesting.quest.AlYEP7f4T-KHgH8vicSXdg.name=§d§l接下来为您展现：下界合金处理线
-betterquesting.quest.AlYEP7f4T-KHgH8vicSXdg.desc=你不会真以为LuV只需要做硅岩处理吧？如果是，那你可得做好准备应对下界合金处理线了！%n%n别慌，只要你能搞懂小型加工循环和概率产出机制，这条生产线其实还算直接。还好，你有一本任务书，能引导你完成初始准备。%n%n注意-你需要先获取§2§l一级净化水§r和§5§l硅岩线圈§r才能做出完整的下界合金处理线。%n%n§3本任务线将从你必须准备的三样核心物品开始，它们是开启后续流程的前提：%n%n§l- 研磨地狱岩%n- 下界空气%n- 一些远古残骸§r%n%n§3这三样物品中的至少一样、很可能是两样，都需要你前往下界获取，所以务必确保你的装备准备妥当！§r%n%n[warn]若你已自行搭建完生产线，且不想完成单个子任务，可在完成本任务后，手持以下任意一项物品即可跳过子任务：[/warn]%n%n§4§l- 1x 致密下界合金板%n- 64x 强键合下界合金纳米颗粒%n- 16x 下界合金锭%n%n[note]中文wiki 下界合金线  §1§n[url]https://gtnh.huijiwiki.com/p/90874[/url]§r[/note]
+betterquesting.quest.AlYEP7f4T-KHgH8vicSXdg.desc=你不会真以为LuV只需要做硅岩处理吧？如果是，那你可得做好准备应对下界合金处理线了！%n%n别慌，只要你能搞懂小型加工循环和概率产出机制，这条生产线其实还算直接。还好，你有一本任务书，能引导你完成初始准备。%n%n注意-你需要先获取§2§l一级净化水§r和§5§l硅岩线圈§r才能做出完整的下界合金处理线。%n%n§3本任务线将从你必须准备的三样核心物品开始，它们是开启后续流程的前提：%n%n§l- 研磨下界岩%n- 下界空气%n- 一些远古残骸§r%n%n§3这三样物品中的至少一样、很可能是两样，都需要你前往下界获取，所以务必确保你的装备准备妥当！§r%n%n[warn]若你已自行搭建完生产线，且不想完成单个子任务，可在完成本任务后，手持以下任意一项物品即可跳过子任务：[/warn]%n%n§4§l- 1x 致密下界合金板%n- 64x 强键合下界合金纳米颗粒%n- 16x 下界合金锭%n%n[note]中文wiki 下界合金线  §1§n[url]https://gtnh.huijiwiki.com/p/90874[/url]§r[/note]
 
 # Quest: Hellish Metal
 betterquesting.quest.JVZjTR4hRSaeaoXPvBcG9w.name=§d§l地狱金属
@@ -3591,12 +3591,12 @@ betterquesting.quest.SmLW-ht6TrKSmAUDyDoNqg.name=§d§l下界合金碎片
 betterquesting.quest.SmLW-ht6TrKSmAUDyDoNqg.desc=下界合金碎片是你下界合金生产线不可或缺的一部分，幸运的是你不需要很多。理论上，§n仅仅两片§r下界合金碎片便可满足冷热之间的自循环，§3（不过准备更多的碎片会提升你的生产效率）。§r%n%n你可以通过§5熔炼§r或使用§5§l锻造锤§r处理远古残骸来获得下界合金碎片，不过考虑到使用锻造锤有§2§l25%%§r的概率可以额外获得一个碎片，选择第一种方式的你一定有点大病。%n%n如果你不知道要去哪里找远古残骸，试试去下界跑图。残骸更有可能在下层的岩浆附近生成，而且是类似贫瘠矿石的零星分布而非和其他GT矿石一样在矿脉中生成。§3采矿机也可以挖掘它！§r%n%n[warn]如果你不想离开家或者你的下界空空荡荡，也有一颗§l陨星§r能满足你的远古残骸需求。[/warn]
 
 # Quest: Netherrack Froth
-betterquesting.quest.WNC6mX67QGG5gpjX0YkvDw.name=§d§l地狱岩泡沫
-betterquesting.quest.WNC6mX67QGG5gpjX0YkvDw.desc=将研磨产物与邪恶原油在§5§l浮选机§r中混合，你就可以得到§4地狱岩泡沫§r。%n%n[note]你可能需要保证它的稳定供应。[/note]
+betterquesting.quest.WNC6mX67QGG5gpjX0YkvDw.name=§d§l下界岩泡沫
+betterquesting.quest.WNC6mX67QGG5gpjX0YkvDw.desc=将研磨产物与邪恶原油在§5§l浮选机§r中混合，你就可以得到§4下界岩泡沫§r。%n%n[note]你可能需要保证它的稳定供应。[/note]
 
 # Quest: Netherrack Milling
-betterquesting.quest.XDZFjGB9RlWlrW0mHFoL0g.name=§d§l粉碎地狱岩
-betterquesting.quest.XDZFjGB9RlWlrW0mHFoL0g.desc=随着下界合金线到来的是第一处你必须用到§5§l艾萨研磨机§r的地方。你需要用它制作§4研磨地狱岩§r。你会用到很多研磨地狱岩，所以应当时刻注意维持你的地狱岩和研磨球产出。%n%n地狱岩的最佳生产方式是在碎石机里使用荧石粉，或者压缩地狱岩粉（你可能在挖矿时搞到了一大堆）。%n%n研磨球的生产有两个选项：%n%n§2§l-皂石->§r§2更便宜，但只有铝的50%%效率%n§3§l-铝->§r§3更贵，但比皂石有效两倍
+betterquesting.quest.XDZFjGB9RlWlrW0mHFoL0g.name=§d§l粉碎下界岩
+betterquesting.quest.XDZFjGB9RlWlrW0mHFoL0g.desc=随着下界合金线到来的是第一处你必须用到§5§l艾萨研磨机§r的地方。你需要用它制作§4研磨下界岩§r。你会用到很多研磨下界岩，所以应当时刻注意维持你的下界岩和研磨球产出。%n%n下界岩的最佳生产方式是在碎石机里使用荧石粉，或者压缩下界岩粉（你可能在挖矿时搞到了一大堆）。%n%n研磨球的生产有两个选项：%n%n§2§l-皂石->§r§2更便宜，但只有铝的50%%效率%n§3§l-铝->§r§3更贵，但比皂石有效两倍
 
 # Quest: Poor Nether Waste
 betterquesting.quest.afDCORKvSI-Vk_Mh2-rnZw.name=§d§l贫瘠下界废水
@@ -5397,7 +5397,7 @@ betterquesting.quest.Hgj_XYnbRj2JGb8I-8QnLQ.desc=每种作物都有一组喜好�
 
 # Quest: Evil...
 betterquesting.quest.If475S_dQ5y_f8KcSRHeXQ.name=邪恶……
-betterquesting.quest.If475S_dQ5y_f8KcSRHeXQ.desc=它并不能产出赛特斯石英水晶，不过会给你很多的下界石英和下界石英粉。%n%n§2它不需要基底方块，只需要地狱岩做土壤。
+betterquesting.quest.If475S_dQ5y_f8KcSRHeXQ.desc=它并不能产出赛特斯石英水晶，不过会给你很多的下界石英和下界石英粉。%n%n§2它不需要基底方块，只需要下界岩做土壤。
 
 # Quest: A Summary of Crossbreeding
 betterquesting.quest.Ik4r-iNLSEK_uq5FXqspQA.name=杂交综论
@@ -5612,8 +5612,8 @@ betterquesting.quest.ho__TwPPRhyUmCbuUGHlkg.name=基因提取器
 betterquesting.quest.ho__TwPPRhyUmCbuUGHlkg.desc=作物基因提取器和作物合成器可以在§5EV§r阶段制造，并且允许你使用UU物质和一些数据球来创造新的种子。%n%n§l作物基因提取器§r%n§n作物基因提取器§r用于从作物中提取“基因”。你可以通过编程电路控制从作物中提取哪一种基因：%n1. 物种%n2. 生长速度%n3. 产量%n4. 抗性%n%n提取基因一般需要150s基础配方时长（除了物种基因，需要300s基础时长）%n%n§l作物合成器§r§r%n§n作物合成器§r用于从提取的基因出发，使用一定量UU物质来创造新的种子。%n%nUU物质消耗取决于所合成的种子的等级和属性：%n - 750L 每级作物等级%n - 100L 每点属性%n%n[note]作物合成器是获得和复制满属性元始浆果种子的唯一方法。[/note]
 
 # Quest: Netherrack Lilies
-betterquesting.quest.i0bdslLETVmLNrV1ZeCpRg.name=地狱岩莲
-betterquesting.quest.i0bdslLETVmLNrV1ZeCpRg.desc=如果你在开采硫磺的过程中还没有收集到足够的地狱岩，那么它应该能帮你充实一下你的库存。
+betterquesting.quest.i0bdslLETVmLNrV1ZeCpRg.name=下界岩莲
+betterquesting.quest.i0bdslLETVmLNrV1ZeCpRg.desc=如果你在开采硫磺的过程中还没有收集到足够的下界岩，那么它应该能帮你充实一下你的库存。
 
 # Quest: The Advanced Harvesting Unit
 betterquesting.quest.iYoJw2SDRJODYwujhBz1zQ.name=进阶收获模块
@@ -11951,7 +11951,7 @@ betterquesting.quest.S8uP6eAqQ0Wc8ouKTvq2Hg.desc=这种蜜蜂可以让你在超�
 
 # Quest: Infernal
 betterquesting.quest.SlWASRc9TkKi7H0KiDPAlQ.name=地狱蜂
-betterquesting.quest.SlWASRc9TkKi7H0KiDPAlQ.desc=地狱蜂是一种平凡的蜜蜂：你可以从蜂巢中获得它们，且它们没有亲代。%n%n地狱蜂的蜂巢在下界，周围环绕着下界石英。避开矿脉区块中那些大块的下界石英，而要找小片的下界石英。任何有恶魂出没的开阔地带都会有几小片这样的石英。或者，如果你在挖隧道，也难免会撞见这些小片的石英矿。%n%n僵尸猪人如果看到你在挖掘它们的石英，就会发怒，所以不妨先把石英周围的地狱岩挖掉，看看是不是一整块实心的石英簇，有可能里面就包着一个蜂巢。如果是的话，你只需再挥一两下矿锤，就可能挖出一个地狱蜂巢。%n%n还有另一种方式获得这种蜂巢：§o用硬币买！叮当！%n§o§r%n对于一种平凡的蜜蜂来说，它们的熔融蜂巢挺不错。离心后能得到耐火蜂蜡，可以用来做防火木材和耐火胶囊。%n%n[warn]地狱蜂具有举世皆敌性状，所以它们会伤害实体——也就是你——当你处于它们领地内时。在开始摆弄它们之前，你需要一套养蜂人套装。或者，如果你把它们安置在一个偏僻的地方，你也可以单纯的快速跑开。不过顺便说一句，这招对于所有攻击性蜜蜂来说并非长久之计。[/warn]%n%n[note]育种员笔记：如果你能找到炎热/干旱的气候，就可以在主世界养殖这些蜜蜂。不确定时，放一个蜂房，看看其GUI右上角显示的是什么气候。即便蜜蜂不是“欢欣鼓舞”的状态，只要能从中获得雄蜂用于育种就行。这样你在杂交时就不必为了伺候挑剔的蜂后而反复奔波于下界了。%n%n用下界疣让它们保持愉悦，别忘了还要灵魂沙！%n%n它们不会与其他普通蜜蜂（如普通蜂、栽培蜂等）杂交产出新种类，所以如果你有炼狱雄蜂，就可以把另一只普通公主蜂转化为炼狱公主蜂。只是操作时需要小心一些。例如，如果你对一只凛冬公主蜂这样做，最终可能会得到一只需要酷热/干旱气候，但同时需要雪来授粉的地狱公主蜂。[/note]
+betterquesting.quest.SlWASRc9TkKi7H0KiDPAlQ.desc=地狱蜂是一种平凡的蜜蜂：你可以从蜂巢中获得它们，且它们没有亲代。%n%n地狱蜂的蜂巢在下界，周围环绕着下界石英。避开矿脉区块中那些大块的下界石英，而要找小片的下界石英。任何有恶魂出没的开阔地带都会有几小片这样的石英。或者，如果你在挖隧道，也难免会撞见这些小片的石英矿。%n%n僵尸猪人如果看到你在挖掘它们的石英，就会发怒，所以不妨先把石英周围的下界岩挖掉，看看是不是一整块实心的石英簇，有可能里面就包着一个蜂巢。如果是的话，你只需再挥一两下矿锤，就可能挖出一个地狱蜂巢。%n%n还有另一种方式获得这种蜂巢：§o用硬币买！叮当！%n§o§r%n对于一种平凡的蜜蜂来说，它们的熔融蜂巢挺不错。离心后能得到耐火蜂蜡，可以用来做防火木材和耐火胶囊。%n%n[warn]地狱蜂具有举世皆敌性状，所以它们会伤害实体——也就是你——当你处于它们领地内时。在开始摆弄它们之前，你需要一套养蜂人套装。或者，如果你把它们安置在一个偏僻的地方，你也可以单纯的快速跑开。不过顺便说一句，这招对于所有攻击性蜜蜂来说并非长久之计。[/warn]%n%n[note]育种员笔记：如果你能找到炎热/干旱的气候，就可以在主世界养殖这些蜜蜂。不确定时，放一个蜂房，看看其GUI右上角显示的是什么气候。即便蜜蜂不是“欢欣鼓舞”的状态，只要能从中获得雄蜂用于育种就行。这样你在杂交时就不必为了伺候挑剔的蜂后而反复奔波于下界了。%n%n用下界疣让它们保持愉悦，别忘了还要灵魂沙！%n%n它们不会与其他普通蜜蜂（如普通蜂、栽培蜂等）杂交产出新种类，所以如果你有炼狱雄蜂，就可以把另一只普通公主蜂转化为炼狱公主蜂。只是操作时需要小心一些。例如，如果你对一只凛冬公主蜂这样做，最终可能会得到一只需要酷热/干旱气候，但同时需要雪来授粉的地狱公主蜂。[/note]
 
 # Quest: Trinium
 betterquesting.quest.V3flGsmJS0KdoLi63cw0lw.name=三元金属
@@ -12285,7 +12285,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAA8A.desc=要获得源质，你需要炼�
 
 # Quest: Not For Soup
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA8Q.name=这可不是做汤的
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA8Q.desc=至少不是做能吃的汤的。拿着法杖右键对着炼药锅来一记重击，会有神奇的事情发生。 然后在坩埚下面2格处放上地狱岩用打火石点燃它，稍后向大锅注满水。（坩埚可以和管道一起工作，来自动加水）%n%n现在你就能完成坩埚配方了！%n%n别一次加入太多东西，否则，会有坏事发生的。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA8Q.desc=至少不是做能吃的汤的。拿着法杖右键对着炼药锅来一记重击，会有神奇的事情发生。 然后在坩埚下面2格处放上下界岩用打火石点燃它，稍后向大锅注满水。（坩埚可以和管道一起工作，来自动加水）%n%n现在你就能完成坩埚配方了！%n%n别一次加入太多东西，否则，会有坏事发生的。
 
 # Quest: Balanced Shards sdrahS decnalaB
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA8g.name=平衡碎片和世界盐
@@ -12393,7 +12393,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAETQ.desc=你在宝箱中摸到了分割�
 
 # Quest: Cursed Earth
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAETw.name=诅咒之土
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAETw.desc=诅咒之土上会刷出强力的怪物，你可以跟它们大干一场，或者直接上床无视它们。 你可以用带有精准采集的铲子挖走诅咒之土。 这种被诅咒的土壤上面的刷怪速度很快，你可以将它们带到别的地方来建立你的刷怪装置。 另外，在原版刷怪笼下方放置一块诅咒之土，可使其无需玩家在附近也可以生成怪物。%n%n使用诅咒土在下界建造刷怪屋时，不良的设计会导致严重的TPS问题。%n%n确保诅咒土与下界不要产生一毛钱关系。比如你可以将其放置在大理石上，但大理石不能碰到任何下界相关物品（地狱岩，下界砖等），且必须浮空。%n%n同时，诅咒土最大面积要限制在1区块以内，且与区块边缘需保持2格缓冲。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAETw.desc=诅咒之土上会刷出强力的怪物，你可以跟它们大干一场，或者直接上床无视它们。 你可以用带有精准采集的铲子挖走诅咒之土。 这种被诅咒的土壤上面的刷怪速度很快，你可以将它们带到别的地方来建立你的刷怪装置。 另外，在原版刷怪笼下方放置一块诅咒之土，可使其无需玩家在附近也可以生成怪物。%n%n使用诅咒土在下界建造刷怪屋时，不良的设计会导致严重的TPS问题。%n%n确保诅咒土与下界不要产生一毛钱关系。比如你可以将其放置在大理石上，但大理石不能碰到任何下界相关物品（下界岩，下界砖等），且必须浮空。%n%n同时，诅咒土最大面积要限制在1区块以内，且与区块边缘需保持2格缓冲。
 
 # Quest: Silky Jewel
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEUA.name=精致的珠宝
@@ -12429,7 +12429,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFWQ.desc=每个神秘蕴魔石矿脉都�
 
 # Quest: Just Tell Me What to Scan Already!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFtQ.name=告诉我要扫描什么！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFtQ.desc=不想再猜测什么物品含有什么要素？只想直接开始工作？那就扫描这些东西吧。第一组需要按顺序扫描。如果其中的某些物品无法扫描出结果，先尝试扫点别的（特别是第三组）。%n%n洒水壶%n火把%n煤%n草方块%n活板门%n箱子%n玻璃%n白骨方块%n鸡%n灵魂沙%n纸%n腐肉%n小麦%n燧石%n黑曜石%n%n灰云%n任意染料%n羊毛%n蜘蛛眼%n雪球%n牛奶%n原版锄%n原版镐%n箭%n原版护甲%n水银%n栅栏门%n铁粒%n金%n僵尸之脑%n末影珍珠%n黏液球%n任意腐化物；你可以往坩埚里塞满物品制造咒波黏浆，以生成神秘史莱姆（别在基地里这么干）%n任意要素的天域之华（小精灵的掉落物，也可以手撸节点）%n%n锌曜钢锭%n铂金属粉%n细铜导线%n磁铁矿粉%n钍粉%n猪%n地狱岩%n金制护甲%n床%n拴绳%n恶魂之泪%n时钟%n水晶矩阵锭%n%n剩下5种要素只能通过要素合成/创造节点获取。可以尝试结合以下要素：%n%nCognitio（思维） + Ordo（秩序）%nCognitio（思维） + Vitium（腐化）%nVacuos（虚空） + Motus（移动）%nLux（光明） + Primordium（始源）%nHumanus（人类） + Iter（旅行）%n%n请注意，以上列表仅用于解锁要素，你可能还需要扫描一些特定物品（比如下界传送门），以解锁某些隐藏研究。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFtQ.desc=不想再猜测什么物品含有什么要素？只想直接开始工作？那就扫描这些东西吧。第一组需要按顺序扫描。如果其中的某些物品无法扫描出结果，先尝试扫点别的（特别是第三组）。%n%n洒水壶%n火把%n煤%n草方块%n活板门%n箱子%n玻璃%n白骨方块%n鸡%n灵魂沙%n纸%n腐肉%n小麦%n燧石%n黑曜石%n%n灰云%n任意染料%n羊毛%n蜘蛛眼%n雪球%n牛奶%n原版锄%n原版镐%n箭%n原版护甲%n水银%n栅栏门%n铁粒%n金%n僵尸之脑%n末影珍珠%n黏液球%n任意腐化物；你可以往坩埚里塞满物品制造咒波黏浆，以生成神秘史莱姆（别在基地里这么干）%n任意要素的天域之华（小精灵的掉落物，也可以手撸节点）%n%n锌曜钢锭%n铂金属粉%n细铜导线%n磁铁矿粉%n钍粉%n猪%n下界岩%n金制护甲%n床%n拴绳%n恶魂之泪%n时钟%n水晶矩阵锭%n%n剩下5种要素只能通过要素合成/创造节点获取。可以尝试结合以下要素：%n%nCognitio（思维） + Ordo（秩序）%nCognitio（思维） + Vitium（腐化）%nVacuos（虚空） + Motus（移动）%nLux（光明） + Primordium（始源）%nHumanus（人类） + Iter（旅行）%n%n请注意，以上列表仅用于解锁要素，你可能还需要扫描一些特定物品（比如下界传送门），以解锁某些隐藏研究。
 
 # Quest: Warp Warnings
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG8g.name=扭曲警报
@@ -13418,7 +13418,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABTQ.desc=为了满足祭品的所有需�
 
 # Quest: ...Cauldron Bubble
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABTg.name=..。巫师炼药锅，咕噜咕噜噜
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABTg.desc=你需要做的第二件事就是巫师炼药锅。它被用来处理大多数基本物品，比如转生粉。 巫师炼药锅需要用到受魔之膏，这需要MV以上的搅拌机才能制造。%n%n用受魔之膏涂抹在普通炼药锅上，可将其转化为巫师炼药锅，然后就能炼制有趣的药水与物品了。将不同的巫术种子与水在搅拌机内混合即可得到受魔之膏。%n%n在用巫师炼药锅酿造药水、进行仪式或制造物品之前，首先需要将其装满水。 可以手动加入三桶水、使用管道泵入水、或者用内含无限水的发射器。%n%n装满水后，还需要把水烧沸。唯一方式就是在巫师炼药锅下方点上一堆火。 以地狱岩为基即可让火一直燃烧，就算火灭了，只要让它重新燃烧并加热沸腾就可以继续反应，不会有任何损失（不像水壶酿药，中断会造成损失！）。%n%n在水沸腾之后，就可以将各种原料[依次]投入炼药锅。 巫术：酿造这本书列出了所有原料，及其在酿造药水中的作用。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABTg.desc=你需要做的第二件事就是巫师炼药锅。它被用来处理大多数基本物品，比如转生粉。 巫师炼药锅需要用到受魔之膏，这需要MV以上的搅拌机才能制造。%n%n用受魔之膏涂抹在普通炼药锅上，可将其转化为巫师炼药锅，然后就能炼制有趣的药水与物品了。将不同的巫术种子与水在搅拌机内混合即可得到受魔之膏。%n%n在用巫师炼药锅酿造药水、进行仪式或制造物品之前，首先需要将其装满水。 可以手动加入三桶水、使用管道泵入水、或者用内含无限水的发射器。%n%n装满水后，还需要把水烧沸。唯一方式就是在巫师炼药锅下方点上一堆火。 以下界岩为基即可让火一直燃烧，就算火灭了，只要让它重新燃烧并加热沸腾就可以继续反应，不会有任何损失（不像水壶酿药，中断会造成损失！）。%n%n在水沸腾之后，就可以将各种原料[依次]投入炼药锅。 巫术：酿造这本书列出了所有原料，及其在酿造药水中的作用。
 
 # Quest: Don't Touch the Needle!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABTw.name=不要碰针！
@@ -13426,7 +13426,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABTw.desc=虽然本身不具有很多配�
 
 # Quest: Probably Usable For Soup
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABUA.name=也许能用来熬汤！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABUA.desc=但其主要目的是酿造药水和输送液体。%n%n水壶必须被正确放置才能使用。%n%n首先，水壶的底部必须有火（地狱岩是最好的选择，但你想用木头也不是不行）。%n%n然后，水壶必须装满水，可以用水桶或者管道供水。%n%n第三步，必须将用于酿造或注魔的配料扔进水壶中（液体颜色会根据配方变色）。%n%n最后，必须手持玻璃瓶右击水壶以取出成品。%n%n在配方准备过程中保持火势不断是很重要的，否则就会毁了酿造。 水壶出现漩涡是一个好现象，黑烟（和棕色液体）表明酿造已经毁了。 酿造毁了之后，必须使用玻璃瓶清空水壶，或是用更多的水填满水壶并重复整个过程。%n%n酿造完成后，液体将会呈现成品的颜色并伴着气泡爆裂（除了白色漩涡）。%n%n某些配方在装瓶前可能需要来自附近祭坛的魔法能量，而若是能量不足也会毁了酿造。 水壶中出现黑色漩涡就说明能量不足。 水壶必须置于祭坛14（至16）格之内以获得能量。（水壶只可从单一祭坛获得能量）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABUA.desc=但其主要目的是酿造药水和输送液体。%n%n水壶必须被正确放置才能使用。%n%n首先，水壶的底部必须有火（下界岩是最好的选择，但你想用木头也不是不行）。%n%n然后，水壶必须装满水，可以用水桶或者管道供水。%n%n第三步，必须将用于酿造或注魔的配料扔进水壶中（液体颜色会根据配方变色）。%n%n最后，必须手持玻璃瓶右击水壶以取出成品。%n%n在配方准备过程中保持火势不断是很重要的，否则就会毁了酿造。 水壶出现漩涡是一个好现象，黑烟（和棕色液体）表明酿造已经毁了。 酿造毁了之后，必须使用玻璃瓶清空水壶，或是用更多的水填满水壶并重复整个过程。%n%n酿造完成后，液体将会呈现成品的颜色并伴着气泡爆裂（除了白色漩涡）。%n%n某些配方在装瓶前可能需要来自附近祭坛的魔法能量，而若是能量不足也会毁了酿造。 水壶中出现黑色漩涡就说明能量不足。 水壶必须置于祭坛14（至16）格之内以获得能量。（水壶只可从单一祭坛获得能量）
 
 # Quest: Don't Shake it Too Much
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABUQ.name=不要这么用力摇！
@@ -14063,7 +14063,7 @@ betterquesting.quest.FiNzfQEmSlOHb8fuC-FWBw.desc=最好的香灰%n%n§d紫香粉
 
 # Quest: Ritual of Gaia's Transformation
 betterquesting.quest.Lljg4YMJTmKDgqRzk2yrzw.name=盖亚仪式
-betterquesting.quest.Lljg4YMJTmKDgqRzk2yrzw.desc=§5盖亚仪式§r是血魔法的生态群系转换方法。它由116个仪式石组成，包含薄暮仪式石，并且需要§9[觉醒]激活水晶§r。%n%n要使用这个仪式，只需激活它，它便能转换最大§221x21§r区域内的群系。%n%n如果你想要改变仪式所转换的群系，需要使用奥术基柱。仪式以0.5湿度和0.5温度开始，随后消耗奥术基柱上的物品来增减以上数值。它初始也具有两个方向上各0.1的可接受范围。%n%n以下是可以调整这些数值的物品：%n- 沙子 -> 湿度 -0.1%n- 沙石 -> 湿度 -0.2%n- 地狱岩 -> 湿度 -0.4%n- 青金石 -> 湿度 +0.1%n- 水桶 -> 湿度 +0.2%n- 青金石块 -> 湿度+0.4%n- 煤炭 -> 温度+0.1%n- 煤炭块 -> 温度+0.2%n- 岩浆桶 -> 温度 +0.4%n- 雪球 -> 温度-0.1%n- 雪块 -> 温度-0.2%n- 冰块 -> 温度-0.4%n%n使用以上物品达到你所需的环境后，仪式会据此转化出一个群系。如果有多个具有该温湿度数值的群系，你可以使用羊毛来指定具体群系，至多支持17个冲突的群系。如果群系找不到合适的群系，它会默认产生平原群系。%n%n一些炫酷的选项包括但不限于：%n- Sky （即末地） -> 橙色羊毛%n- Eldritch -> 青色羊毛%n- Eerie -> 浅灰色羊毛%n- TF Forest -> 粉色羊毛%n- Sacred Springs -> 黄色羊毛%n- Tainted Land -> 蓝色或紫色羊毛%n- Moon -> 0%% 湿度， 无羊毛%n- Mars Flat -> 0%% 湿度， 白色羊毛%n- Asteroids -> 0%% 湿度， 橙色羊毛%n- Space -> 0%% 湿度， 品红色羊毛%n- Toxic Everglades -> 70%% 湿度， 无羊毛%n%n[note]要在客户端正确显示群系改变，你可能需要重新登录。[/note]
+betterquesting.quest.Lljg4YMJTmKDgqRzk2yrzw.desc=§5盖亚仪式§r是血魔法的生态群系转换方法。它由116个仪式石组成，包含薄暮仪式石，并且需要§9[觉醒]激活水晶§r。%n%n要使用这个仪式，只需激活它，它便能转换最大§221x21§r区域内的群系。%n%n如果你想要改变仪式所转换的群系，需要使用奥术基柱。仪式以0.5湿度和0.5温度开始，随后消耗奥术基柱上的物品来增减以上数值。它初始也具有两个方向上各0.1的可接受范围。%n%n以下是可以调整这些数值的物品：%n- 沙子 -> 湿度 -0.1%n- 沙石 -> 湿度 -0.2%n- 下界岩 -> 湿度 -0.4%n- 青金石 -> 湿度 +0.1%n- 水桶 -> 湿度 +0.2%n- 青金石块 -> 湿度+0.4%n- 煤炭 -> 温度+0.1%n- 煤炭块 -> 温度+0.2%n- 岩浆桶 -> 温度 +0.4%n- 雪球 -> 温度-0.1%n- 雪块 -> 温度-0.2%n- 冰块 -> 温度-0.4%n%n使用以上物品达到你所需的环境后，仪式会据此转化出一个群系。如果有多个具有该温湿度数值的群系，你可以使用羊毛来指定具体群系，至多支持17个冲突的群系。如果群系找不到合适的群系，它会默认产生平原群系。%n%n一些炫酷的选项包括但不限于：%n- Sky （即末地） -> 橙色羊毛%n- Eldritch -> 青色羊毛%n- Eerie -> 浅灰色羊毛%n- TF Forest -> 粉色羊毛%n- Sacred Springs -> 黄色羊毛%n- Tainted Land -> 蓝色或紫色羊毛%n- Moon -> 0%% 湿度， 无羊毛%n- Mars Flat -> 0%% 湿度， 白色羊毛%n- Asteroids -> 0%% 湿度， 橙色羊毛%n- Space -> 0%% 湿度， 品红色羊毛%n- Toxic Everglades -> 70%% 湿度， 无羊毛%n%n[note]要在客户端正确显示群系改变，你可能需要重新登录。[/note]
 
 # Quest: Smelling Even Better
 betterquesting.quest.MFGBdpO5TH6jRZXJSQistA.name=兄弟你好香

@@ -310,7 +310,7 @@ forbidden.research_page.GREEDY.1=你已经研究出一种武器附魔，能让�
 #
 forbidden.research_name.CONSUMING=附魔：挥霍
 forbidden.research_text.CONSUMING=垃圾处理
-forbidden.research_page.CONSUMING.1=烦透了要手动清空口袋里无用的垃圾，你设计出一种附魔，能够让工具自动毁掉那些寻常的不需要的材料。被挥霍工具挖掉的所有圆石，泥土或地狱岩都会被销毁，而非掉落到地上。
+forbidden.research_page.CONSUMING.1=烦透了要手动清空口袋里无用的垃圾，你设计出一种附魔，能够让工具自动毁掉那些寻常的不需要的材料。被挥霍工具挖掉的所有圆石，泥土或下界岩都会被销毁，而非掉落到地上。
 #
 forbidden.research_name.WRATH=附魔：暴怒
 forbidden.research_text.WRATH=当一切都变得棘手如钉子，那你只需要一柄更沉的锤子
@@ -372,7 +372,7 @@ forbidden.research_page.RIDINGCROP.1=马鞭，顾名思义，是一种让坐骑�
 #
 forbidden.research_name.HELLFIRE=地狱火领主
 forbidden.research_text.HELLFIRE=从此势不可挡
-forbidden.research_page.HELLFIRE.1=身陷下界是最糟糕的体验。当你克服了你所需要克服的重重困难，终于就要能回到家园的时候，一些愚蠢的幽魂却打算耀武扬威地对你轰炸一通，以至于传送门都被关掉了。当然，若随身携带着打火石再重新修好也并不费事，但谁会一直随身带这些玩意儿？<BR><BR>你研究出一种利用法杖魔力点燃某些材料的方法。手持卸掉核心的法杖右击地狱岩或者黑曜石的上方，会从法杖中消耗掉一些Ignis源质并点燃一团火焰。
+forbidden.research_page.HELLFIRE.1=身陷下界是最糟糕的体验。当你克服了你所需要克服的重重困难，终于就要能回到家园的时候，一些愚蠢的幽魂却打算耀武扬威地对你轰炸一通，以至于传送门都被关掉了。当然，若随身携带着打火石再重新修好也并不费事，但谁会一直随身带这些玩意儿？<BR><BR>你研究出一种利用法杖魔力点燃某些材料的方法。手持卸掉核心的法杖右击下界岩或者黑曜石的上方，会从法杖中消耗掉一些Ignis源质并点燃一团火焰。
 #
 forbidden.research_name.EUCLIDAISY=天域菊
 forbidden.research_text.EUCLIDAISY=俺の嫁，以月亮的名义，能量超⑨千！我反正信了！
