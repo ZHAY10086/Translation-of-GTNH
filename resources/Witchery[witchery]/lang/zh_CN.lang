@@ -1167,7 +1167,7 @@ witchery:cauldronbook.cauldron=[next=cauldron2][h1 炼药锅：配方]巫师炼�
 witchery:cauldronbook.cauldron2=[h1 炼药锅：清空]丢入下列物品之一可以清空 一个炼药锅：[br][br][stack=witchery:ingredient|17 会清理炼药锅][br][stack=witchery:ingredient|16 会炸掉内容物][br][br][i 然而巫师和附近的方块不会 被伤害。]
 
 witchery:cauldronbook.crafting=[next=toc/crafting2][h1 道具制作] 巫师炼药锅可以用来制作 带有魔法效果的物品，如果 物品按照固定组合被扔进了锅里， 制作过程会自动开始。 用 [url=rituals6 仪式法阵] 来减少魔力消耗！
-witchery:cauldronbook.toc/crafting2=[next=crafting3][h1 道具制作：配方]> [url 熟肉][br]> [url 转生粉][br]> [url 超级转生粉][br]> [url 幸运滴液][br]> [url 他处粉笔][br]> [url 炼狱粉笔][br]> [url=goldenchalk 金色粉笔][br]> [url 变异枝条][br]> [url=netherwart 地狱疣][br]> [url=endstone 末地石][br]> [url=rottenflesh 腐肉]
+witchery:cauldronbook.toc/crafting2=[next=crafting3][h1 道具制作：配方]> [url 熟肉][br]> [url 转生粉][br]> [url 超级转生粉][br]> [url 幸运滴液][br]> [url 他处粉笔][br]> [url 炼狱粉笔][br]> [url=goldenchalk 金色粉笔][br]> [url 变异枝条][br]> [url=netherwart 下界疣][br]> [url=endstone 末地石][br]> [url=rottenflesh 腐肉]
 witchery:cauldronbook.crafting3=[h1 道具制作：配方]> [url=pittraps 落穴陷阱][br]> [url=compass 玩家指南针]
 witchery:cauldronbook.boiledmeat=[h1 道具制作：熟肉]生猪排，生牛排，生鸡排和 生猪排？可以被扔到沸腾的 锅里煮熟。[br][br][template=tcraft stack|0=porkchop 1=cooked_porkchop]
 witchery:cauldronbook.mutandis=[h1 道具制作：转生粉]对普通植物使用转生粉来 变成其他植物，可能变出来 未知的植物。[br][br][template=tcraft stack|0=witchery:ingredient|22，witchery:ingredient|31，egg 1=witchery:ingredient|14|6]
@@ -1177,7 +1177,7 @@ witchery:cauldronbook.dropofluck=[h1 道具制作：幸运滴液]溢满的幸运
 witchery:cauldronbook.otherwherechalk=[h1 道具制作：他处粉笔]用来绘制带有传送性质的法阵[br][br][template=tcraft stack|0=nether_wart,witchery:ingredient|37，ender_pearl,witchery:chalkritual 1=witchery:chalkotherwhere]
 witchery:cauldronbook.infernalchalk=[h1 道具制作：炼狱粉笔]用来绘制带有下界和恶魔性质 的法阵。[br][br][template=tcraft stack|0=nether_wart,blaze_powder,witchery:chalkritual 1=witchery:chalkinfernal]
 witchery:cauldronbook.goldenchalk=[h1 道具制作：金色粉笔]用来绘制大部分法阵的中心符型[br][br][template=tcraft stack|0=witchery:ingredient|22，gold_nugget,witchery:chalkritual 1=witchery:chalkheart]
-witchery:cauldronbook.netherwart=[h1 道具制作：地狱疣]当实在找不到地狱要塞的时候 可以试试这个。[br][br][template=tcraft stack|0=witchery:ingredient|22，witchery:ingredient|37，witchery:ingredient|29，ender_pearl,wheat,witchery:ingredient|14 1=nether_wart]
+witchery:cauldronbook.netherwart=[h1 道具制作：下界疣]当实在找不到地狱要塞的时候 可以试试这个。[br][br][template=tcraft stack|0=witchery:ingredient|22，witchery:ingredient|37，witchery:ingredient|29，ender_pearl,wheat,witchery:ingredient|14 1=nether_wart]
 witchery:cauldronbook.endstone=[h1 道具制作：末地石]悬空岛都没了怎么办？[br][br][template=tcraft stack|0=witchery:ingredient|22，stone,end_stone,witchery:ingredient|15 1=end_stone|0|2]
 witchery:cauldronbook.rottenflesh=[h1 道具制作：腐肉]终于能处理掉多余的爪子了。[br][br][template=tcraft stack|0=witchery:witchhand 1=rotten_flesh|0|5]
 witchery:cauldronbook.pittraps=[h1 道具制作：落穴陷阱]他们可不是实心的！[br][template=tcraft stack|0=witchery:ingredient|22，dirt,witchery:ingredient|101 1=witchery:pitdirt|0|4][br][br][template=tcraft stack|0=nether_wart,dirt,yellow_flower,witchery:ingredient|101 1=witchery:pitgrass|0|4]
