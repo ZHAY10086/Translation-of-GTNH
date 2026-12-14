@@ -5147,7 +5147,7 @@ gt.item.credit.osmium.name=锇GT币
 gt.item.credit.osmium.tooltip=4,096点
 gt.item.credit.naquadah.name=硅岩GT币
 gt.item.credit.naquadah.tooltip=32,768点
-gt.item.credit.neutronium.name=中子GT币
+gt.item.credit.neutronium.name=中子素GT币
 gt.item.credit.neutronium.tooltip=262,144点
 
 ## Coin
@@ -5344,7 +5344,7 @@ gt.item.large_fluid_cell.iridium.name=大型铱流体单元
 gt.item.large_fluid_cell.iridium.tooltip=
 gt.item.large_fluid_cell.osmium.name=大型锇流体单元
 gt.item.large_fluid_cell.osmium.tooltip=
-gt.item.large_fluid_cell.neutronium.name=大型中子流体单元
+gt.item.large_fluid_cell.neutronium.name=大型中子素流体单元
 gt.item.large_fluid_cell.neutronium.tooltip=
 
 ## Spray
@@ -5452,11 +5452,11 @@ gt.item.battery_hull.zpm.name=中型超能硅岩电池（空）
 gt.item.battery_hull.zpm.tooltip=一个空的ZPM蓄电池
 gt.item.battery_hull.uv.name=大型超能硅岩电池（空）
 gt.item.battery_hull.uv.tooltip=一个空的UV蓄电池
-gt.item.battery_hull.uhv.name=小型中子电池（空）
+gt.item.battery_hull.uhv.name=小型中子素电池（空）
 gt.item.battery_hull.uhv.tooltip=一个空的UHV蓄电池
-gt.item.battery_hull.uev.name=中型中子电池（空）
+gt.item.battery_hull.uev.name=中型中子素电池（空）
 gt.item.battery_hull.uev.tooltip=一个空的UEV蓄电池
-gt.item.battery_hull.uiv.name=大型中子电池（空）
+gt.item.battery_hull.uiv.name=大型中子素电池（空）
 gt.item.battery_hull.uiv.tooltip=一个空的UIV蓄电池
 gt.item.battery_hull.umv.name=中型等离子体电池（空）
 gt.item.battery_hull.umv.tooltip=一个空的UMV蓄电池
@@ -5506,9 +5506,9 @@ gt.item.battery.iv.name=中型阳光化合物电池
 gt.item.battery.luv.name=大型阳光化合物电池
 gt.item.battery.zpm.name=中型超能硅岩电池
 gt.item.battery.uv.name=大型超能硅岩电池
-gt.item.battery.uhv.name=小型中子电池
-gt.item.battery.uev.name=中型中子电池
-gt.item.battery.uiv.name=大型中子电池
+gt.item.battery.uhv.name=小型中子素电池
+gt.item.battery.uev.name=中型中子素电池
+gt.item.battery.uiv.name=大型中子素电池
 gt.item.battery.umv.name=中型无尽锭电池
 gt.item.battery.uxv.name=大型无尽锭电池
 
@@ -5572,7 +5572,7 @@ gt.item.tesseract.energised.tooltip=高维工程学
 gt.item.component.sawblade.diamond.name=钻石锯片
 gt.item.t1sawblade.name=碳化钨钛合金锯片
 gt.item.t2sawblade.name=神秘水晶锯片
-gt.item.t3sawblade.name=中子锯片
+gt.item.t3sawblade.name=中子素锯片
 gt.item.t4sawblade.name=超时空金属锯片
 gt.item.component.grinder.diamond.name=钻石研磨头
 gt.item.component.grinder.tungsten.name=钨研磨头
@@ -7364,7 +7364,7 @@ achievement.over9000.desc=制造一个硅岩合金线圈方块
 achievement.finalpreparations=最后的准备
 achievement.finalpreparations.desc=拾取一个超能硅岩锭
 achievement.denseaspossible=尽可能致密
-achievement.denseaspossible.desc=制作中子锭
+achievement.denseaspossible.desc=制作中子素
 achievement.zpmage=能量模块
 achievement.zpmage.desc=制造一个能量模块
 achievement.uvage=能量簇
@@ -7848,7 +7848,7 @@ for.bees.species.dob=魔晶
 for.bees.species.thorium=钍
 for.bees.species.lutetium=镥
 for.bees.species.americium=镅
-for.bees.species.neutronium=中子
+for.bees.species.neutronium=中子素
 for.bees.species.naga=娜迦
 for.bees.species.lich=巫妖
 for.bees.species.hydra=九头蛇
@@ -9123,7 +9123,7 @@ item.gt.depletedRodNaquadria2.name=二联燃料棒（枯竭超能硅岩）
 item.gt.depletedRodNaquadria4.name=四联燃料棒（枯竭超能硅岩）
 
 # Condensate Fluid and Cells
-abbrev.entangled_neutronium=中子
+abbrev.entangled_neutronium=中子素
 abbrev.entangled_cosmicneutronium=宇宙中子素
 abbrev.entangled_bedrockium=基岩
 abbrev.entangled_celestialtungsten=天体钨
@@ -9143,7 +9143,7 @@ abbrev.entangled_time=富快子时间流体
 abbrev.entangled_transcendentmetal=超时空金属
 abbrev.entangled_universium=宇宙素
 
-fluid.entangled_neutronium=纠缠玻色-爱因斯坦凝聚态中子
+fluid.entangled_neutronium=纠缠玻色-爱因斯坦凝聚态中子素
 fluid.entangled_cosmicneutronium=纠缠玻色-爱因斯坦凝聚态宇宙中子素
 fluid.entangled_bedrockium=纠缠玻色-爱因斯坦凝聚态基岩
 fluid.entangled_celestialtungsten=纠缠玻色-爱因斯坦凝聚态天体钨
@@ -9163,7 +9163,7 @@ fluid.entangled_time=纠缠玻色-爱因斯坦凝聚态富快子时间流体
 fluid.entangled_transcendentmetal=纠缠玻色-爱因斯坦凝聚态超时空金属
 fluid.entangled_universium=纠缠玻色-爱因斯坦凝聚态宇宙素
 
-item.gt.cell.entangled_neutronium.name=纠缠玻色-爱因斯坦凝聚态中子单元
+item.gt.cell.entangled_neutronium.name=纠缠玻色-爱因斯坦凝聚态中子素单元
 item.gt.cell.entangled_cosmicneutronium.name=纠缠玻色-爱因斯坦凝聚态宇宙中子素单元
 item.gt.cell.entangled_bedrockium.name=纠缠玻色-爱因斯坦凝聚态基岩单元
 item.gt.cell.entangled_celestialtungsten.name=纠缠玻色-爱因斯坦凝聚态天体钨单元
@@ -9745,7 +9745,7 @@ gt.blockcasings6.14.name=密封机械方块 XIV
 
 gt.blockcasings8.0.name=化学惰性机械方块
 gt.blockcasings8.1.name=聚四氟乙烯管道方块
-gt.blockcasings8.2.name=中子采矿机械方块
+gt.blockcasings8.2.name=中子素采矿机械方块
 gt.blockcasings8.3.name=黑钚采矿机械方块
 gt.blockcasings8.4.name=极限引擎进气机械方块
 gt.blockcasings8.5.name=铕强化防辐射机械方块
@@ -9783,7 +9783,7 @@ gt.blockcasings10.4.name=电动压缩机机械方块
 gt.blockcasings10.5.name=压缩机管道机械方块
 gt.blockcasings10.6.name=中子素压缩机机械方块
 gt.blockcasings10.7.name=活性中子素压缩机机械方块
-gt.blockcasings10.8.name=中子稳定机械方块
+gt.blockcasings10.8.name=中子素稳定机械方块
 gt.blockcasings10.9.name=冷却管道
 gt.blockcasings10.10.name=加热管道
 gt.blockcasings10.11.name=超高密度空间弯曲机械方块
@@ -9890,7 +9890,7 @@ gt.blockcasings.bec.6.name=凝聚态物质引导线圈
 gt.blockglass1.em-glass-bec.tooltip=玻色-爱因斯坦凝聚态玻璃
 
 gt.blockglass1.0.name=化学级玻璃
-gt.blockglass1.1.name=电子束透明中子镀层玻璃
+gt.blockglass1.1.name=电子束透明中子素镀层玻璃
 gt.blockglass1.2.name=万用无尽注能玻璃
 gt.blockglass1.3.name=非光子物质排斥玻璃
 gt.blockglass1.4.name=霍金辐射重组焦点
@@ -9970,7 +9970,7 @@ gt.blockreinforced.7.name=魔法超级燃料
 gt.blockreinforced.8.name=钢强化方块
 gt.blockreinforced.9.name=钛强化方块
 gt.blockreinforced.10.name=硅岩强化方块
-gt.blockreinforced.11.name=中子强化方块
+gt.blockreinforced.11.name=中子素强化方块
 gt.blockreinforced.12.name=漆黑之门粗胚
 gt.blockreinforced.13.name=防爆石
 
@@ -10035,7 +10035,7 @@ gt.180k_Space_Coolantcell.name=180k空间冷却单元
 gt.360k_Space_Coolantcell.name=360k空间冷却单元
 gt.540k_Space_Coolantcell.name=540k空间冷却单元
 gt.1080k_Space_Coolantcell.name=1080k空间冷却单元
-gt.neutroniumHeatCapacitor.name=1G中子热容
+gt.neutroniumHeatCapacitor.name=1G中子素热容
 
 # Breeder Cells
 gt.rodLithium.name=燃料棒（锂）

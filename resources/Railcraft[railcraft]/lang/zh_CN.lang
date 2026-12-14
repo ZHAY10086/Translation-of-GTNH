@@ -891,7 +891,7 @@ tile.railcraft.machine.zeta.tank.palladium.wall.tip=多方块结构：中空，�
 
 railcraft.gui.tank.iridium=铱质蓄水器
 railcraft.gui.tank.osmium=锇质蓄水器
-railcraft.gui.tank.neutronium=中子蓄水器
+railcraft.gui.tank.neutronium=中子素蓄水器
 
 tile.railcraft.machine.eta.name=蓄水器
 tile.railcraft.machine.eta.tank.iridium.gauge.name=铱质蓄水器量计
@@ -906,11 +906,11 @@ tile.railcraft.machine.eta.tank.osmium.valve.name=锇质蓄水器阀门
 tile.railcraft.machine.eta.tank.osmium.valve.tip=多方块结构：必须位于底部两层才能输出液体。\n每个方块拥有2048桶容量。\n自动从底部侧面输出。\n自动输出速率为1000L/t。
 tile.railcraft.machine.eta.tank.osmium.wall.name=锇质蓄水器壁板
 tile.railcraft.machine.eta.tank.osmium.wall.tip=多方块结构：中空，尺寸可变\n可用高度：4、5、6、7、8\n可用长宽：3、5、7、9\n每方块容量为2048桶
-tile.railcraft.machine.eta.tank.neutronium.gauge.name=中子蓄水器量计
+tile.railcraft.machine.eta.tank.neutronium.gauge.name=中子素蓄水器量计
 tile.railcraft.machine.eta.tank.neutronium.gauge.tip=多方块结构：中空，尺寸可变\n可用高度：4、5、6、7、8\n可用长宽：3、5、7、9
-tile.railcraft.machine.eta.tank.neutronium.valve.name=中子蓄水器阀门
+tile.railcraft.machine.eta.tank.neutronium.valve.name=中子素蓄水器阀门
 tile.railcraft.machine.eta.tank.neutronium.valve.tip=多方块结构：必须位于底部两层才能输出液体。\n每个方块容量为3072桶。\n自动从底部输出液体。\n自动输出速率为1000L/t。
-tile.railcraft.machine.eta.tank.neutronium.wall.name=中子蓄水器壁板
+tile.railcraft.machine.eta.tank.neutronium.wall.name=中子素蓄水器壁板
 tile.railcraft.machine.eta.tank.neutronium.wall.tip=多方块结构：中空，尺寸可变\n可用高度：4、5、6、7、8\n可用长宽：3、5、7、9
 
 tile.railcraft.ore.name=矿石

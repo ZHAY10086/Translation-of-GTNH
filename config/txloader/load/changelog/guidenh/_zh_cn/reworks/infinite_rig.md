@@ -35,10 +35,10 @@ date: 2026-05-27
 - 12 个 <ItemLink id="tectech:gt.blockcasingsTT:3"/><ItemImage id="tectech:gt.blockcasingsTT:3"/>
 - 9 个 <ItemLink id="gregtech:gt.blockcasings9"/><ItemImage id="gregtech:gt.blockcasings9"/>
 - 8 个 <ItemLink id="gregtech:gt.sheetmetal:397"/><ItemImage id="gregtech:gt.sheetmetal:397"/>
-- 1 个能源仓（任意中子采矿机械方块） <ItemImage id="gregtech:gt.blockmachines:40" />
-- 1 个维护仓（任意中子采矿机械方块） <ItemImage id="gregtech:gt.blockmachines:90" />
-- 0-1 个输入总线（任意中子采矿机械方块） <ItemImage id="gregtech:gt.blockmachines:70" />
-- 0+ 个输出仓（任意中子采矿机械方块） <ItemImage id="gregtech:gt.blockmachines:60" />
+- 1 个能源仓（任意中子素采矿机械方块） <ItemImage id="gregtech:gt.blockmachines:40" />
+- 1 个维护仓（任意中子素采矿机械方块） <ItemImage id="gregtech:gt.blockmachines:90" />
+- 0-1 个输入总线（任意中子素采矿机械方块） <ItemImage id="gregtech:gt.blockmachines:70" />
+- 0+ 个输出仓（任意中子素采矿机械方块） <ItemImage id="gregtech:gt.blockmachines:60" />
 
 ### 共墙
 <Color id="GREEN">IFDR</Color> 的每个侧面都可以共墙，以节省机械方块、框架和总线/仓室。由于机器只消耗 0.875A，因此理论上可以让 <u>__两__</u> 台机器共用 <u>__一个__</u> 能源仓。

@@ -1437,7 +1437,7 @@ tt.keyword.Chaos=混沌
 tt.keyword.Primal=元始
 tt.keyword.Aspect=要素
 
-tt.element.Neutronium=中子
+tt.element.Neutronium=中子素
 tt.element.Hydrogen=氢
 tt.element.Helium=氦
 tt.element.Lithium=锂
@@ -1557,7 +1557,7 @@ tt.element.Livermorium=
 tt.element.Tennessine=鿬
 tt.element.Oganesson=鿫
 
-tt.element.AntiNeutronium=反中子
+tt.element.AntiNeutronium=反中子素
 tt.element.AntiHydrogen=反氢
 tt.element.AntiHelium=反氦
 tt.element.AntiLithium=反锂

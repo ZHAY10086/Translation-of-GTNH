@@ -3472,7 +3472,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKMQ.desc=如果想要一些这种高度�
 
 # Quest: Fusion Rocketry
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKVQ.name=§d§l火箭相关
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKVQ.desc=太棒了！ 你完成了你的火箭和聚变反应堆！ 是时候获取一些新矿石了！ （这种事情永不过时） 你不需要手持它们，我只是将新维度列出。%n%n新的星球有土卫二、天卫五、天卫四、罗斯128ba和土卫六。 天卫五是天王星的第一大卫星，同时天卫四是最后一个大卫星。 土卫二是土星的第二卫星，同时土卫六是倒数第二个卫星。 罗斯128ba是罗斯128b的卫星，位于罗斯128星系的南部。%n%n新矿脉有镍、钨和钒矿脉。 新矿石有： 铬、深渊铁、铱、金、磁铁、镍、锇、硅、暗影铁、钨和钒矿石。%n%n在土卫二、天卫四和土卫六上可以通过贫瘠矿获得中子粉（T6火箭所需）。%n%n别忘了获取各个星球的石头（打粉离心有惊喜）。%n%n在土卫二地牢中，你能获得T6火箭的设计图。%n%n[note]你现在是不是要说，并非所有星球都值得去？ 没错，去那些你想去的星球然后跳过那些你不想去的。 使用NEI找出你需要去的地方。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKVQ.desc=太棒了！ 你完成了你的火箭和聚变反应堆！ 是时候获取一些新矿石了！ （这种事情永不过时） 你不需要手持它们，我只是将新维度列出。%n%n新的星球有土卫二、天卫五、天卫四、罗斯128ba和土卫六。 天卫五是天王星的第一大卫星，同时天卫四是最后一个大卫星。 土卫二是土星的第二卫星，同时土卫六是倒数第二个卫星。 罗斯128ba是罗斯128b的卫星，位于罗斯128星系的南部。%n%n新矿脉有镍、钨和钒矿脉。 新矿石有： 铬、深渊铁、铱、金、磁铁、镍、锇、硅、暗影铁、钨和钒矿石。%n%n在土卫二、天卫四和土卫六上可以通过贫瘠矿获得中子素粉（T6火箭所需）。%n%n别忘了获取各个星球的石头（打粉离心有惊喜）。%n%n在土卫二地牢中，你能获得T6火箭的设计图。%n%n[note]你现在是不是要说，并非所有星球都值得去？ 没错，去那些你想去的星球然后跳过那些你不想去的。 使用NEI找出你需要去的地方。[/note]
 
 # Quest: No, It Won't Repair Your Car
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKdQ.name=§d§l不，它不能修好你的车
@@ -3753,7 +3753,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKTQ.desc=电压更高后，你可以用A
 
 # Quest: Where No One Has Gone Before
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKVg.name=§b§l前人未至之境
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKVg.desc=又是一枚新火箭，又是一批新星球。行了，赶紧干活吧，你造它不就是为了这个吗？%n%n这次只有两颗新行星：海卫八和海卫一。 它们都是海王星的卫星。%n%n新矿脉有中子、铌和钍矿脉。新矿石有： 精金、镓、硅岩、中子、铌、钚-241、钛、铀-235、铀-238和钇矿石。%n%n在海卫一可以通过贫瘠矿获得黑钚。%n%n别忘了到访星球后收集一些星球石头。%n%nT7火箭的设计图在海卫八。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKVg.desc=又是一枚新火箭，又是一批新星球。行了，赶紧干活吧，你造它不就是为了这个吗？%n%n这次只有两颗新行星：海卫八和海卫一。 它们都是海王星的卫星。%n%n新矿脉有中子素、铌和钍矿脉。新矿石有： 精金、镓、硅岩、中子素、铌、钚-241、钛、铀-235、铀-238和钇矿石。%n%n在海卫一可以通过贫瘠矿获得黑钚。%n%n别忘了到访星球后收集一些星球石头。%n%nT7火箭的设计图在海卫八。
 
 # Quest: Making Tritanium
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKYg.name=§b§l制造三钛
@@ -3761,7 +3761,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKYg.desc=想要制造三钛，首先需�
 
 # Quest: Wasn't This Only Found in the Center of Neutron Stars?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKbQ.name=§b§l这不是只有中子星核心才有的吗？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKbQ.desc=UV阶段你需要用到中子锭，T7火箭也是，所以来做点吧。%n%n首先寻找拥有中子粉贫瘠矿的星球，处理获得中子粉。然后将其与氦等离子体混合制成粗制中子素粉。你需要一台炉温9000K且功率491,520EU/t的高炉，而且此配方会消耗大量的时间和电力，你最好另起一座工业高炉或者炽焱高炉。当然你多起几台，或者升级到放热壁炉都行。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKbQ.desc=UV阶段你需要用到中子素，T7火箭也是，所以来做点吧。%n%n首先寻找拥有中子素贫瘠矿的星球。然后将其与氦等离子体混合制成粗制中子素粉。你需要一台炉温9000K且功率491,520EU/t的高炉，而且此配方会消耗大量的时间和电力，你最好另起一座工业高炉或者炽焱高炉。当然你多起几台，或者升级到放热壁炉都行。
 
 # Quest: Data Bank
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKbw.name=§b§l数据库
@@ -4002,7 +4002,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKbg.desc=如果你之前没做过这种�
 
 # Quest: Neutrons From Space
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKcQ.name=§2§l§n来自空间中的中子
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKcQ.desc=现在让我们来制作宇宙中子素，它大量用于游戏后期物品的制造。%n离心黑钚以获得宇宙中子素尘埃。再通过聚爆压缩机将其制成宇宙中子素粒。%n%n将颗粒再次聚爆最终可获得锭。%n%n[note]无尽贪婪的中子锭和GT的宇宙中子素锭共用矿辞，它们不同于GT的中子锭。如果你将无尽贪婪的中子锭制造成某种物品，比如板，它会重新被称为宇宙中子素。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKcQ.desc=现在让我们来制作宇宙中子素，它大量用于游戏后期物品的制造。%n离心黑钚以获得宇宙中子尘埃。再通过聚爆压缩机将其制成宇宙中子素粒。%n%n将颗粒再次聚爆最终可获得锭。%n%n[note]无尽贪婪的中子素和GT的宇宙中子素共用矿辞，它们不同于GT的中子素。如果你将无尽贪婪的中子素制造成某种物品，比如板，它会重新被称为宇宙中子素。[/note]
 
 # Quest: Quantum Mechanics is Hot
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKiw.name=§2§l§n量子力学有点热
@@ -4336,7 +4336,7 @@ betterquesting.quest.WIx0jq8hS8ifWxZWTmC5yA.desc=光学超级计算机是第三�
 
 # Quest: The Final Frontier!
 betterquesting.quest.X1tb5rwVSVi5SR5rY7vQIw.name=§5§l§n最后的边疆！
-betterquesting.quest.X1tb5rwVSVi5SR5rY7vQIw.desc=借助§1§l母舰§r（搭建方法详见“太空竞赛”章节），你可以到访最后一个（真的！）星系：阿蒙-拉星系。它有6个可造访的星球，每个星球都有至少一个独有的矿脉。%n%n§l§n阿努比斯§r%n无尽催化剂矿脉（中子、精金、无尽催化剂、基岩）%n%n§l§n荷鲁斯§r%n宇宙中子素矿脉（中子、宇宙中子素、黑钚、基岩）%n%n§l§n马赫斯（注：塞赫美特的卫星）§r%n超能硅岩矿脉（硅岩、富集硅岩、超能硅岩、三元金属）%n%n§l§n迈罕带§r%n觉醒龙矿脉（龙、龙、觉醒龙、下界之星）%n%n§l§n奈佩里（注：巴里的卫星）§r%n双锂矿脉（双锂、双锂、神秘水晶、温特姆）%n%n§l§n赛特（注：塞赫美特的卫星）§r%n生镃矿脉（生镃、生镃、蓝石、钐）%n%n生镃大概是你最需要的矿脉，因为你可以把生镃处理成谐镃，它是磁化钐在UEV+时期的取代物。在荷鲁斯和奈佩里也会生成充能赛特斯石英矿脉（赛特斯石英、赛特斯石英、充能赛特斯石英、石英矿砂）。§m虽然我想不出来你为什么还会需要这个矿脉§r。
+betterquesting.quest.X1tb5rwVSVi5SR5rY7vQIw.desc=借助§1§l母舰§r（搭建方法详见“太空竞赛”章节），你可以到访最后一个（真的！）星系：阿蒙-拉星系。它有6个可造访的星球，每个星球都有至少一个独有的矿脉。%n%n§l§n阿努比斯§r%n无尽催化剂矿脉（中子素、精金、无尽催化剂、基岩）%n%n§l§n荷鲁斯§r%n宇宙中子素矿脉（中子素、宇宙中子素、黑钚、基岩）%n%n§l§n马赫斯（注：塞赫美特的卫星）§r%n超能硅岩矿脉（硅岩、富集硅岩、超能硅岩、三元金属）%n%n§l§n迈罕带§r%n觉醒龙矿脉（龙、龙、觉醒龙、下界之星）%n%n§l§n奈佩里（注：巴里的卫星）§r%n双锂矿脉（双锂、双锂、神秘水晶、温特姆）%n%n§l§n赛特（注：塞赫美特的卫星）§r%n生镃矿脉（生镃、生镃、蓝石、钐）%n%n生镃大概是你最需要的矿脉，因为你可以把生镃处理成谐镃，它是磁化钐在UEV+时期的取代物。在荷鲁斯和奈佩里也会生成充能赛特斯石英矿脉（赛特斯石英、赛特斯石英、充能赛特斯石英、石英矿砂）。§m虽然我想不出来你为什么还会需要这个矿脉§r。
 
 # Quest: Dimensional Breach Imminent
 betterquesting.quest._TtL1y6-SfCCNKRrWSvrNQ.name=§5§l§n维度超越近在咫尺
@@ -4368,7 +4368,7 @@ betterquesting.quest.iO7VxrxPTbutGjRtrcoAxw.desc=利用新的光学电路基板�
 
 # Quest: Tier 10 (UEV)
 betterquesting.quest.k9PA3buhTvK1EJpPfA8ZAg.name=§5§l§n第10阶段（UEV）
-betterquesting.quest.k9PA3buhTvK1EJpPfA8ZAg.desc=欢迎来到超极限压（UEV）！你已经开始了第一块无尽的制造，现在是时候扩张规模了。在这个阶段，所有的部件都需要无尽。做好制作成吨无尽的准备吧。你的主要目标是制作超维度等离子锻炉（DTPF）。这个巨大的多方块机器会解锁新的强力配方，用于制作无尽、中子和其他特殊材料。%n%n[note]中文wiki UEV阶段：  §1§n[url]https://gtnh.huijiwiki.com/p/94585[/url]§r[/note]
+betterquesting.quest.k9PA3buhTvK1EJpPfA8ZAg.desc=欢迎来到超极限压（UEV）！你已经开始了第一块无尽的制造，现在是时候扩张规模了。在这个阶段，所有的部件都需要无尽。做好制作成吨无尽的准备吧。你的主要目标是制作超维度等离子锻炉（DTPF）。这个巨大的多方块机器会解锁新的强力配方，用于制作无尽、中子素和其他特殊材料。%n%n[note]中文wiki UEV阶段：  §1§n[url]https://gtnh.huijiwiki.com/p/94585[/url]§r[/note]
 
 # Quest: NAC™: Automation Package
 betterquesting.quest.lonEUE4hRuWYuP3JKbeLaw.name=§5§l§n纳米芯片组装复合体§r§5§n™§r§5§n§l：自动化扩展包
@@ -4698,7 +4698,7 @@ betterquesting.quest.VYn4yi1TSiqJRhtK8YOjjQ.desc=你的鸿蒙之眼可能不需�
 
 # Quest: Convergence
 betterquesting.quest.XoEzTtuPQjyeHTyqp9eY8Q.name=§c§l§n维度收敛
-betterquesting.quest.XoEzTtuPQjyeHTyqp9eY8Q.desc=在长时间运行你的DTPF[note]（8小时）[/note]之后，可以让多维空间完美对齐。%n%n凭借你新获得的技术，你现在可以完美同步地利用这些空间，让你的等离子锻炉以难以置信的速度运行。%n%n超维校准矩阵可以让DTPF以无损超频的方式运行。要做到这一点，你需要让DTPF达到最大催化剂减免状态，而额外的电力成本可以通过使用更多与配方所需相同的催化剂来抵消。%n%n总的来说，它的效率更高，而且完全值得。%n%n这个过程极其耗费催化剂。确保生产足够的催化剂来维持其运转。%n%n对于没有催化剂的配方，必须在GUI中右击维度收敛按钮来指定催化剂，否则将默认为粗制超维度催化剂。[/note]%n%n[note]写给好奇者的数学计算：%n%n为了弄清楚后台到底发生了什么，下面以一个例子来解释额外催化剂消耗值是如何计算的：%n%n所选的示例配方是使用平凡超维度催化剂的熔融中子配方，以64安UMV（8,589,934,592EU/t）运行。%n%n在不使用超频或DTPF催化剂减免的情况下。每次配方运行会使用14,753L平凡超维度催化剂和36,484,545,600EU。有了催化剂减免，催化剂用量减半，即7,376.5L催化剂，取整后为7,376L。由于机器被供应了64安UMV，配方超频3次，即配方每次实际使用36,484,545,600*2^3=291,876,364,800EU。%n%n知道了超频次数和配方的基础电压，就可以计算出配方每次在有无损超频和没有无损超频的情况下所需EU的差值，本例中有损超频造成的额外EU是291,876,364,800-36,484,545,600=255,391,819,200EU。%n%n要得出所需的额外催化剂量，需要将这一额外的EU值除以对应催化剂（本例中为平凡超维度催化剂）的能量密度。%n%n商值等于255,391,819,200EU/66,768,460EU/L=3,825.037L，取整为配方每次额外需要3,825L平凡超维度催化剂。在最后一步中，该值需要乘以0.5,因为它会受到催化剂减免的影响。这意味着配方中额外添加的催化剂总量为3,825L*0.5=1,912.5L，取整为1,912L。%n%n用一个公式来概括：%n每个配方的额外催化剂数量=（B*（（2^x）-1））/2L%n其中：%nB是配方的基础EU消耗%nx是超频次数%nL是对应催化剂的EU/L[/note]
+betterquesting.quest.XoEzTtuPQjyeHTyqp9eY8Q.desc=在长时间运行你的DTPF[note]（8小时）[/note]之后，可以让多维空间完美对齐。%n%n凭借你新获得的技术，你现在可以完美同步地利用这些空间，让你的等离子锻炉以难以置信的速度运行。%n%n超维校准矩阵可以让DTPF以无损超频的方式运行。要做到这一点，你需要让DTPF达到最大催化剂减免状态，而额外的电力成本可以通过使用更多与配方所需相同的催化剂来抵消。%n%n总的来说，它的效率更高，而且完全值得。%n%n这个过程极其耗费催化剂。确保生产足够的催化剂来维持其运转。%n%n对于没有催化剂的配方，必须在GUI中右击维度收敛按钮来指定催化剂，否则将默认为粗制超维度催化剂。[/note]%n%n[note]写给好奇者的数学计算：%n%n为了弄清楚后台到底发生了什么，下面以一个例子来解释额外催化剂消耗值是如何计算的：%n%n所选的示例配方是使用平凡超维度催化剂的熔融中子素配方，以64安UMV（8,589,934,592EU/t）运行。%n%n在不使用超频或DTPF催化剂减免的情况下。每次配方运行会使用14,753L平凡超维度催化剂和36,484,545,600EU。有了催化剂减免，催化剂用量减半，即7,376.5L催化剂，取整后为7,376L。由于机器被供应了64安UMV，配方超频3次，即配方每次实际使用36,484,545,600*2^3=291,876,364,800EU。%n%n知道了超频次数和配方的基础电压，就可以计算出配方每次在有无损超频和没有无损超频的情况下所需EU的差值，本例中有损超频造成的额外EU是291,876,364,800-36,484,545,600=255,391,819,200EU。%n%n要得出所需的额外催化剂量，需要将这一额外的EU值除以对应催化剂（本例中为平凡超维度催化剂）的能量密度。%n%n商值等于255,391,819,200EU/66,768,460EU/L=3,825.037L，取整为配方每次额外需要3,825L平凡超维度催化剂。在最后一步中，该值需要乘以0.5,因为它会受到催化剂减免的影响。这意味着配方中额外添加的催化剂总量为3,825L*0.5=1,912.5L，取整为1,912L。%n%n用一个公式来概括：%n每个配方的额外催化剂数量=（B*（（2^x）-1））/2L%n其中：%nB是配方的基础EU消耗%nx是超频次数%nL是对应催化剂的EU/L[/note]
 
 # Quest: T7: Perfect
 betterquesting.quest.bKW2YJfES6yvbes8JQRb0g.name=§c§l§nT7：完美
@@ -7326,7 +7326,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALTA.desc=理论上你可以跳过这一�
 
 # Quest: Trinium Coil Upgrade
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALTQ.name=§6§l升级三元金属线圈
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALTQ.desc=要处理更先进的材料，比如中子、通流琥珀金，你需要超过8100K的温度。将你的工业高炉温度提高到9001K。（超过9000！！！）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALTQ.desc=要处理更先进的材料，比如中子素、通流琥珀金，你需要超过8100K的温度。将你的工业高炉温度提高到9001K。（超过9000！！！）
 
 # Quest: Neutron Activator
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALeA.name=§6§l中子活化器
@@ -7482,7 +7482,7 @@ betterquesting.quest.qnXgpGxbRc-nHbshgUs1jA.desc=下一阶硼玻璃需要超时�
 
 # Quest: UHV Glass
 betterquesting.quest.r9VceRoLQr-bpZq_EVu1Ig.name=§4§l§nUHV玻璃
-betterquesting.quest.r9VceRoLQr-bpZq_EVu1Ig.desc=下一阶硼玻璃需要中子。
+betterquesting.quest.r9VceRoLQr-bpZq_EVu1Ig.desc=下一阶硼玻璃需要中子素。
 
 # Quest: Draconic Development
 betterquesting.quest.rZCrzZ3QTni28BdPZf2-0w.name=§6§l龙之进化发展
@@ -7663,7 +7663,7 @@ betterquesting.quest.ECDllKcSQ4SONHHfkfO0yw.desc=当你进入LuV时，可用的�
 
 # Quest: Clean Implosions?!
 betterquesting.quest.IlCOpa8bR9WbOjSOPxZIlA.name=§4§l§n环保的聚爆？!
-betterquesting.quest.IlCOpa8bR9WbOjSOPxZIlA.desc=向你介绍更大（更好）的聚爆压缩机——电动聚爆压缩机！%n%n§5§l电动聚爆压缩机§r不需要任何爆炸物，只要电，是不是很好？%n%n此外，它还能根据中间使用的防护方块，额外获得§6§l4^（等级-1）§r的并行数。%n%n等级1：中子块%n等级2：无尽之块%n等级3：超时空金属块%n等级4：时空块%n等级5：宇宙素块%n%n[note]允许的最低能源仓等级比配方等级低一级，所以我们可以从至少两个UHV能源仓开始。[/note]
+betterquesting.quest.IlCOpa8bR9WbOjSOPxZIlA.desc=向你介绍更大（更好）的聚爆压缩机——电动聚爆压缩机！%n%n§5§l电动聚爆压缩机§r不需要任何爆炸物，只要电，是不是很好？%n%n此外，它还能根据中间使用的防护方块，额外获得§6§l4^（等级-1）§r的并行数。%n%n等级1：中子素块%n等级2：无尽之块%n等级3：超时空金属块%n等级4：时空块%n等级5：宇宙素块%n%n[note]允许的最低能源仓等级比配方等级低一级，所以我们可以从至少两个UHV能源仓开始。[/note]
 
 # Quest: Extraction Point
 betterquesting.quest.Itn1KOiISHSbXzoDd2BB8w.name=§8§l我们到撤离（提取）点了！
@@ -8220,7 +8220,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALkw.desc=每升出产9,511,000 EU/t，�
 
 # Quest: Naquadah Based Fuel MkIV
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALlA.name=硅岩基流体燃料 Mk-IV
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALlA.desc=每升出产88,540,000 EU/t，持续5秒。这个等级的硅岩燃料已经不错了。查看枯竭化钍基流体燃料（激发态）以获取所需的镨。%n%n高级配方会需要一台超维度等离子锻炉，不过能进一步简化产线。%n%n这个阶段也可以考虑用熔融中子来增加浓缩材料的产率了。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALlA.desc=每升出产88,540,000 EU/t，持续5秒。这个等级的硅岩燃料已经不错了。查看枯竭化钍基流体燃料（激发态）以获取所需的镨。%n%n高级配方会需要一台超维度等离子锻炉，不过能进一步简化产线。%n%n这个阶段也可以考虑用熔融中子素来增加浓缩材料的产率了。
 
 # Quest: Naquadah Based Fuel MkV
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALlQ.name=硅岩基流体燃料 Mk-V
@@ -10808,8 +10808,8 @@ betterquesting.quest.KM9gm3HCTa2OGPWlHHl4fw.name=超级加速！
 betterquesting.quest.KM9gm3HCTa2OGPWlHHl4fw.desc=超级加速卡是更快的普通加速卡。%n%n[note]超级加速卡可放置于：[/note]%n%n§cME IO接口(3)%nME流体输入总线(4)%nME流体输出总线(4)%nME输入/输出总线(4)%n%n§r在IO接口中，超级加速卡将以以下速度传输物品：%n%n§61张：4,096物品/tick%n2张：32,768物品/tick%n3张：262,144物品/tick%n%n§r在ME流体总线中，超级加速卡将以以下速度传输流体：%n%n§61张：4,096,000 mb/tick%n2张：32,768,000 mb/tick%n3张：262,144,000 mb/tick%n%n§r[note]译者注：你可以安全地使用这张卡，无需担心招来森林蝙蝠打击。[/note]
 
 # Quest: Advanced Neutronium Tech
-betterquesting.quest.LsZndSrhSAGSi60QlbnDtg.name=先进中子科技
-betterquesting.quest.LsZndSrhSAGSi60QlbnDtg.desc=既然你已经解锁了中子能源元件，你就可以将其和其余组件结合，为您的AE系统制造出强大的升级组件。%n%n与ME控制器合成：你将获得一个有无限能量的ME控制器。%n%n与线缆锚及石英纤维合成：你将获得一个有无限能量的石英纤维。%n%n与高级卡合成：你将获得无限能量升级卡，可为您无线终端赋予无限能量，无论你身处何方。%n%n[note]强烈建议在主网络与子网络中尽可能使用这些工具，它们能大幅缓解TPS压力。[/note]
+betterquesting.quest.LsZndSrhSAGSi60QlbnDtg.name=先进中子素科技
+betterquesting.quest.LsZndSrhSAGSi60QlbnDtg.desc=既然你已经解锁了中子素能源元件，你就可以将其和其余组件结合，为您的AE系统制造出强大的升级组件。%n%n与ME控制器合成：你将获得一个有无限能量的ME控制器。%n%n与线缆锚及石英纤维合成：你将获得一个有无限能量的石英纤维。%n%n与高级卡合成：你将获得无限能量升级卡，可为您无线终端赋予无限能量，无论你身处何方。%n%n[note]强烈建议在主网络与子网络中尽可能使用这些工具，它们能大幅缓解TPS压力。[/note]
 
 # Quest: 16384k Fluid Storage Cell
 betterquesting.quest.MJoHkNK0Ta-zKyJAvV_DBg.name=16384k-ME流体存储元件
@@ -11310,8 +11310,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABYg.name=末影蜂
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABYg.desc=一只末影蜂。最有趣的是它那几乎闪瞎眼的工作速度！
 
 # Quest: Neutronium
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABYw.name=中子蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABYw.desc=你终于成功走到中子蜂这一步了！太棒了！%n%n中子蜂窝不仅能够减轻你高炉的负担，也可以用来制作最终的高级诱变机。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABYw.name=中子素蜂
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABYw.desc=你终于成功走到中子素蜂这一步了！太棒了！%n%n中子素蜂窝不仅能够减轻你高炉的负担，也可以用来制作最终的高级诱变机。
 
 # Quest: Arid
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABZA.name=干旱蜂
@@ -14843,7 +14843,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIzQ.desc=一小时又一小时……一�
 
 # Quest: I'll Send Wireless Signals Where I Want, Thank You
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ4A.name=§4§l§n我可以随便用无线接入器了，谢谢
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ4A.desc=中子能源元件可以为你的网络提供无限的能量。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ4A.desc=中子素能源元件可以为你的网络提供无限的能量。
 
 # Quest: Wireless 3.0
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ7w.name=§4§l§n无线 3.0
@@ -14867,7 +14867,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJbw.desc=你也许找不到适合你的�
 
 # Quest: Unlimited LP
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJlw.name=§4§l§n无限的LP
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJlw.desc=这个终极气血宝珠，可以承载（几乎）无限的LP。放在背包里或者有血液的祭坛中时它会不断的，§o无消耗的§r充满自己。 但你仍然需要血液来进行合成，不是吗？ （查看§o永魂之泣§r（Cry-of-the-Eternal-soul）仪式）%n%n[note]译者注： 此宝珠LP上限为10亿，但注意需要手持此宝珠才能补充灵魂网络中的LP，机制类似的还有创造法杖或中子法杖。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJlw.desc=这个终极气血宝珠，可以承载（几乎）无限的LP。放在背包里或者有血液的祭坛中时它会不断的，§o无消耗的§r充满自己。 但你仍然需要血液来进行合成，不是吗？ （查看§o永魂之泣§r（Cry-of-the-Eternal-soul）仪式）%n%n[note]译者注： 此宝珠LP上限为10亿，但注意需要手持此宝珠才能补充灵魂网络中的LP，机制类似的还有创造法杖或中子素法杖。[/note]
 
 # Quest: Infinity Chest
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKEQ.name=§5§l§n无尽箱子
@@ -14911,11 +14911,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALUQ.desc=打不动有护甲的敌人？�
 
 # Quest: Nano Forge Tier 2
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAM0A.name=§4§l§n2阶纳米锻炉
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAM0A.desc=碳纳米蜂群作为初始工人很不错，但它们只有十分基础的蜂群网络，对更复杂的系统就有些力不从心了。所以想要生产更复杂的纳米蜂群，我们需要一种更加先进的新型纳米蜂群。%n%n中子纳米蜂群，是1阶和2阶蜂群之间的过渡蜂群，还有其他用途。%n%n[note]将中子纳米蜂群放入控制器的GUI后，你需要等待多方块机器再次检查结构，或者拆除控制器，重新放置后塞入中子纳米蜂群。允许纳米锻炉制造2阶纳米蜂群.[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAM0A.desc=碳纳米蜂群作为初始工人很不错，但它们只有十分基础的蜂群网络，对更复杂的系统就有些力不从心了。所以想要生产更复杂的纳米蜂群，我们需要一种更加先进的新型纳米蜂群。%n%n中子素纳米蜂群，是1阶和2阶蜂群之间的过渡蜂群，还有其他用途。%n%n[note]将中子素纳米蜂群放入控制器的GUI后，你需要等待多方块机器再次检查结构，或者拆除控制器，重新放置后塞入中子素纳米蜂群。允许纳米锻炉制造2阶纳米蜂群.[/note]
 
 # Quest: Nano Forge Tier 3
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAM0Q.name=§9§l§n3阶纳米锻炉
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAM0Q.desc=中子纳米蜂群移动比较缓慢，但拥有复杂的蜂群网络。如果有一种材料可以自行移动，一定能够以极快的速度，制造更加复杂的蜂群……感谢功能齐全的超维度等离子锻炉(DTPF)，让我们可以合成超时空金属。%n%n[note]使用方式与中子纳米蜂群类似，所不同的是，现在纳米锻炉可以制造3阶纳米蜂群了。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAM0Q.desc=中子素纳米蜂群移动比较缓慢，但拥有复杂的蜂群网络。如果有一种材料可以自行移动，一定能够以极快的速度，制造更加复杂的蜂群……感谢功能齐全的超维度等离子锻炉(DTPF)，让我们可以合成超时空金属。%n%n[note]使用方式与中子素纳米蜂群类似，所不同的是，现在纳米锻炉可以制造3阶纳米蜂群了。[/note]
 
 # Quest: Chemical Pseudo-Altercations
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAM1w.name=§5§l§n化学终结者
@@ -14939,7 +14939,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMRg.desc=§W欢迎来到我的TED演讲�
 
 # Quest: UV Power Per Turbine
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMXQ.name=§b§l单涡轮UV发电
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMXQ.desc=当你的进度推进到可以制造ZPM动力仓后，你可以将每台涡轮的输出功率提升至524,288 EU/t。在这么高的数值下，对涡轮材料选择的限制会少很多，并且单个聚变反应堆的输出总功率也能得到显著提升。只要选择合适的涡轮材料，你就可以用3台大型等离子涡轮消化掉单堆输出的所有氦离子，推荐材料如下：%n%n大型高耐久性复合钢涡轮：效率235%%，输出功率473,759 EU/t%n大型原子分离催化剂涡轮：效率206%%，输出功率409,663 EU/t%n大型精金涡轮：效率206%%，输出功率413,280 EU/t%n大型龙锭涡轮：效率175%%，输出功率220,500 EU/t（耐久高）%n大型中子涡轮：效率165%%，输出功率249,480 EU/t（耐久极高）%n%n根据你使用涡轮的不同，最终的效率与输出功率会有很大差异。一些涡轮（例如灵宝和中子涡轮）耐久极高，可近于永久使用，而另一些涡轮效率更高但需要时不时进行更换。如果你想要单涡轮输出尽可能高的功率，尽可能迫近动力仓的极限的话，可以提高等离子体的流量，但一定要小心！千万不要超出动力仓的极限，而且在超过最佳流量后，随着流量的增加，涡轮的效率会逐渐降低。更具体的效率损失值，可以在LuV任务章节中的“涡轮时间”任务内找到。%n%n[note]此外，还可以看看特大等离子涡轮。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMXQ.desc=当你的进度推进到可以制造ZPM动力仓后，你可以将每台涡轮的输出功率提升至524,288 EU/t。在这么高的数值下，对涡轮材料选择的限制会少很多，并且单个聚变反应堆的输出总功率也能得到显著提升。只要选择合适的涡轮材料，你就可以用3台大型等离子涡轮消化掉单堆输出的所有氦离子，推荐材料如下：%n%n大型高耐久性复合钢涡轮：效率235%%，输出功率473,759 EU/t%n大型原子分离催化剂涡轮：效率206%%，输出功率409,663 EU/t%n大型精金涡轮：效率206%%，输出功率413,280 EU/t%n大型龙锭涡轮：效率175%%，输出功率220,500 EU/t（耐久高）%n大型中子素涡轮：效率165%%，输出功率249,480 EU/t（耐久极高）%n%n根据你使用涡轮的不同，最终的效率与输出功率会有很大差异。一些涡轮（例如灵宝和中子素涡轮）耐久极高，可近于永久使用，而另一些涡轮效率更高但需要时不时进行更换。如果你想要单涡轮输出尽可能高的功率，尽可能迫近动力仓的极限的话，可以提高等离子体的流量，但一定要小心！千万不要超出动力仓的极限，而且在超过最佳流量后，随着流量的增加，涡轮的效率会逐渐降低。更具体的效率损失值，可以在LuV任务章节中的“涡轮时间”任务内找到。%n%n[note]此外，还可以看看特大等离子涡轮。[/note]
 
 # Quest: High Temperature Gas-cooled Reactor
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMbg.name=§6§l高温气冷反应堆

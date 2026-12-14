@@ -77,7 +77,7 @@ navigation:
 
 纠缠装置（或 BEC 发生器）是[BEC 生产线](./bose_einstein_condensate_line.md)的第一步，会消耗电力将流体转化为纠缠凝聚态物质。纠缠装置不会超频，但并行数无限，会根据供电量尽可能处理。
 
-通过结构正面的输入仓输入流体。纠缠装置可以同时纠缠不同流体，但处理时间始终等于所有活动配方中的最长时长。例如，同时输入熔融中子（20 tick）和熔融时空（60 tick），且电力足以支持两者时，处理时间为 60 tick，因为这是两者中的最长时间。如果电力不足以支持两者，则按标准多方块顺序确定优先级，包括仓的颜色、位置等。
+通过结构正面的输入仓输入流体。纠缠装置可以同时纠缠不同流体，但处理时间始终等于所有活动配方中的最长时长。例如，同时输入熔融中子素（20 tick）和熔融时空（60 tick），且电力足以支持两者时，处理时间为 60 tick，因为这是两者中的最长时间。如果电力不足以支持两者，则按标准多方块顺序确定优先级，包括仓的颜色、位置等。
 
 纠缠凝聚态物质通过结构背面的<ItemLink id="gregtech:gt.blockmachines:15476" showIcon="left" />输出，并储存在[<ItemLink id="gregtech:gt.blockmachines:15755" showIcon="left">约束场</ItemLink>](./bose_einstein_condensate_containment_field.md)中，直到[<ItemLink id="gregtech:gt.blockmachines:15756" showIcon="left">观测阵列</ItemLink>](./bose_einstein_condensate_observation_array.md)将其抽取至[<ItemLink id="gregtech:gt.blockmachines:15757" showIcon="left">IO 节点</ItemLink>](./bose_einstein_condensate_teleportation_node.md)用于配方。但纠缠装置开始处理前不会检查凝聚态物质是否有足够储存空间。若不注意，可能会导致网络储存溢出并销毁凝聚态物质。解决方法是在约束场上使用<ItemLink id="gregtech:gt.blockmachines:15761" showIcon="left" />，当凝聚态物质过多时暂时禁用纠缠装置；也可以通过 OpenComputers 动态调整约束场场强。
 
@@ -85,12 +85,12 @@ navigation:
 
 ### 配方
 
-每个配方都包含一种输入流体、用于纠缠的 EU 配额和固定时长。该配额表示每个并行所需的 EU/t，但每个并行实际消耗量仅为该数值的 5%。例如，中子的配额为 7,864,320 EU，意味着吞吐量每增加 7,864,320 EU/t，就能增加一个并行，但每个并行实际只消耗 393,216 EU/t。配方时长很长，鼓励被动生产凝聚态物质，之后再用[<ItemLink id="gregtech:gt.blockmachines:15760" showIcon="left">玻色-爱因斯坦凝聚态物质麦克斯韦门</ItemLink>](./bose_einstein_condensate_maxwell_gate.md)筛选出需要的种类。
+每个配方都包含一种输入流体、用于纠缠的 EU 配额和固定时长。该配额表示每个并行所需的 EU/t，但每个并行实际消耗量仅为该数值的 5%。例如，中子素的配额为 7,864,320 EU，意味着吞吐量每增加 7,864,320 EU/t，就能增加一个并行，但每个并行实际只消耗 393,216 EU/t。配方时长很长，鼓励被动生产凝聚态物质，之后再用[<ItemLink id="gregtech:gt.blockmachines:15760" showIcon="left">玻色-爱因斯坦凝聚态物质麦克斯韦门</ItemLink>](./bose_einstein_condensate_maxwell_gate.md)筛选出需要的种类。
 
 | 纠缠凝聚态物质 | 每并行产量 | 时长 | 电力 |||
 | --- | --- | --- | --- | --- | --- |
 | ^^ | ^^ | ^^ | 每并行所需 || 每并行消耗 |
-| <ItemLink id="NotEnoughItems:neiFluidDisplay:941" showIcon="left">中子</ItemLink> | 144 L | 30 s | 7,864,320 EU/t | 1A UEV | 393,216 EU/t |
+| <ItemLink id="NotEnoughItems:neiFluidDisplay:941" showIcon="left">中子素</ItemLink> | 144 L | 30 s | 7,864,320 EU/t | 1A UEV | 393,216 EU/t |
 | <ItemLink id="NotEnoughItems:neiFluidDisplay:942" showIcon="left">宇宙中子素</ItemLink> | 144 L | 30 s | 7,864,320 EU/t | 1A UEV | 393,216 EU/t |
 | <ItemLink id="NotEnoughItems:neiFluidDisplay:943" showIcon="left">基岩</ItemLink> | 144 L | 30 s | 7,864,320 EU/t | 1A UEV | 393,216 EU/t |
 | <ItemLink id="NotEnoughItems:neiFluidDisplay:944" showIcon="left">彩色玻璃</ItemLink> | 144 L | 30 s | 31,457,280 EU/t | 1A UIV | 1,572,864 EU/t |

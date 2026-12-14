@@ -125,7 +125,7 @@ BEC 配方在 NEI 中显示为[<ItemLink id="gregtech:gt.blockmachines:1170" sho
 | 等级 | 纳米蜂群 |
 | --- | --- |
 | 1 | <ItemLink id="gregtech:gt.metaitem.03:4010" showIcon="left" >碳</ItemLink>/<ItemLink id="gregtech:gt.metaitem.03:4811" showIcon="left" >荧石</ItemLink> |
-| 2 | <ItemLink id="gregtech:gt.metaitem.03:4054" showIcon="left" >银</ItemLink>/<ItemLink id="gregtech:gt.metaitem.03:4129" showIcon="left" >中子</ItemLink> |
+| 2 | <ItemLink id="gregtech:gt.metaitem.03:4054" showIcon="left" >银</ItemLink>/<ItemLink id="gregtech:gt.metaitem.03:4129" showIcon="left" >中子素</ItemLink> |
 | 3 | <ItemLink id="gregtech:gt.metaitem.03:4086" showIcon="left" >金</ItemLink> |
 | 4 | <ItemLink id="gregtech:gt.metaitem.03:4581" showIcon="left" >超时空金属</ItemLink> |
 | 5 | <ItemLink id="gregtech:gt.metaitem.03:4147" showIcon="left" >六相铜</ItemLink> |
