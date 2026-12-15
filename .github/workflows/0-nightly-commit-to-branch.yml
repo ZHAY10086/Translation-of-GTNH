@@ -7,6 +7,11 @@ on:
         description: "提交目标分支（留空则取仓库变量 NIGHTLY_COMMIT_BRANCH，再缺省为 Personal-Customization）"
         required: false
         type: string
+      force_build:
+        description: "即使今天没有新内容也强制构建并发布（用于验证发布链路；同日会覆盖已有个人构建）"
+        required: false
+        default: false
+        type: boolean
   schedule:
     # 中国时间每天凌晨 3 点，避开凌晨 2 点的 Nightly Build
     - cron: '0 19 * * *'
@@ -23,22 +28,36 @@ env:
   PARATRANZ_PROJECT_ID: ${{ secrets.PARATRANZ_PROJECT_ID }}
 
   REPO_PATH: .repo.local.d
+  ASSETS_PATH: .assets.local.d
 
 jobs:
   nightly-commit:
     name: Nightly Commit
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    # 导出约 10 分钟，7z -mx=9 打包另需数分钟，留足余量
+    timeout-minutes: 60
     steps:
       - name: Resolve Target Branch
         id: target
         env:
           INPUT_BRANCH: ${{ inputs.branch }}
           VAR_BRANCH: ${{ vars.NIGHTLY_COMMIT_BRANCH }}
+          FORCE_BUILD: ${{ inputs.force_build }}
         run: |
+          set -euo pipefail
           branch="${INPUT_BRANCH:-${VAR_BRANCH:-Personal-Customization}}"
-          echo "TARGET_BRANCH=${branch}" >> "$GITHUB_ENV"
+          # 构建包使用独立的 tag 序列，避免与 02:00 上游 nightly（0-nightly-build/<日期>）抢同一个 tag
+          date_cn="$(TZ=Asia/Shanghai date '+%F')"
+          {
+            echo "TARGET_BRANCH=${branch}"
+            echo "PB_DATE=${date_cn}"
+            echo "PB_TAG=0-personal-nightly/${date_cn}"
+            echo "PB_ARCHIVE=personal-nightly-${date_cn}.7z"
+          } >> "$GITHUB_ENV"
           echo "### 目标分支：\`${branch}\`" >> "$GITHUB_STEP_SUMMARY"
+          if [ "${FORCE_BUILD:-false}" = "true" ]; then
+            echo "### 已开启强制构建：即使今天没有新内容，也会按当前分支内容打包含发布" >> "$GITHUB_STEP_SUMMARY"
+          fi
 
       - name: Setup Compare Repo
         uses: Kiwi233/Translation-of-GTNH/.github/actions/setup-compare-repo@master
@@ -48,6 +67,8 @@ jobs:
         with:
           ref: ${{ env.TARGET_BRANCH }}
           path: ${{ env.REPO_PATH }}
+          # 需要完整历史：要定位上一次同步提交，并以其为三方合并基线
+          fetch-depth: 0
 
       - name: Setup Bun
         uses: Kiwi233/Translation-of-GTNH/.github/actions/setup-bun@master
@@ -70,35 +91,227 @@ jobs:
           bun run src/index.ts from-paratranz:gt-lang
           --repo-path='${{ env.REPO_PATH }}'
 
-      - name: Commit And Push
+      # 关键：导出结果是「ParaTranz 的整份文件」，直接 commit 会把分支上
+      # 只存在于 git、没上传到 ParaTranz 的本地修改覆盖掉。
+      # 因此这里把导出内容做成一个「以本次同步之前的状态为父提交」的提交，
+      # 再把它三方合并进目标分支：ParaTranz 的新译文会合进来，
+      # 本地改过而 ParaTranz 没跟进的条目则保留本地版本。
+      - name: Merge Export Into Branch
+        id: merge
         working-directory: ${{ env.REPO_PATH }}
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
 
+          # 只有真正推送了新提交，后续才构建并发布；无变化则整条发布链跳过
+          echo "pushed=false" >> "$GITHUB_OUTPUT"
+
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git remote set-url origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
 
-          if [ -z "$(git status --porcelain)" ]; then
-            echo "- 没有需要提交的更改，跳过" >> "$GITHUB_STEP_SUMMARY"
+          now="$(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M:%S')"
+
+          # 上一次同步提交作为合并基线（找不到时退化为以当前 HEAD 为基线）
+          # 注意三点：
+          # 1. awk 不能提前 exit —— 它会关闭管道，让仍在写出的 git log 收到 SIGPIPE（141），
+          #    在 set -o pipefail 下整个步骤会失败。这里读完所有输入，只记录第一条匹配。
+          # 2. 必须限定「单父提交」：导出提交只有一个父，而合并提交有两个。
+          #    若把 merge commit 当基线，它的树已含本地改动，base 与 ours 相同，
+          #    逐键合并会退化成「全部取远端」，反而把本地译名覆盖掉。
+          base="$(git log --date-order --format='%H%x09%P%x09%s' | awk -F'\t' '!found && split($2, ps, " ") == 1 && $3 ~ /^\[自动化\] 夜间同步/ { print $1; found = 1 }')"
+          if [ -z "$base" ]; then
+            base="$(git rev-parse HEAD)"
+            echo "- 未找到历史同步提交，本次以当前 HEAD 作为合并基线" >> "$GITHUB_STEP_SUMMARY"
+          fi
+          echo "- 合并基线：\`${base:0:8}\`" >> "$GITHUB_STEP_SUMMARY"
+
+          git add -A
+          tree="$(git write-tree)"
+          if [ "$tree" = "$(git rev-parse 'HEAD^{tree}')" ]; then
+            echo "- 导出内容与当前分支完全一致，无需提交" >> "$GITHUB_STEP_SUMMARY"
             exit 0
           fi
 
-          now="$(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M:%S')"
-          git add -A
-          git commit -m "[自动化] 夜间同步 ${now}"
-          echo "- 本地提交：${now}" >> "$GITHUB_STEP_SUMMARY"
+          export_commit="$(git commit-tree "$tree" -p "$base" -m "[自动化] 夜间同步 ${now}")"
+          git reset -q --hard HEAD
+
+          if ! git merge --no-ff --no-commit "$export_commit" > /tmp/merge.log 2>&1; then
+            # .lang 是 key=value 结构，逐键三方合并：本地改过且 ParaTranz 未跟进的键保留本地，
+            # 其余键（含 ParaTranz 新增的）按远端来。避免行级冲突把相邻的新条目一起丢掉。
+            cat > /tmp/merge-lang.awk <<'AWK'
+          BEGIN {
+            while ((getline line < ENVIRON["M_BASE"]) > 0) {
+              p = index(line, "=")
+              if (p > 1 && line !~ /^[ \t]*[#!]/)
+                B[substr(line, 1, p - 1)] = substr(line, p + 1)
+            }
+            close(ENVIRON["M_BASE"])
+            while ((getline line < ENVIRON["M_OURS"]) > 0) {
+              p = index(line, "=")
+              if (p > 1 && line !~ /^[ \t]*[#!]/) {
+                k = substr(line, 1, p - 1)
+                O[k] = substr(line, p + 1)
+                if (!(k in seen)) { seen[k] = 1; order[++n] = k }
+              }
+            }
+            close(ENVIRON["M_OURS"])
+          }
+          {
+            p = index($0, "=")
+            if (p == 0 || $0 ~ /^[ \t]*[#!]/) { print; next }
+            k = substr($0, 1, p - 1)
+            if (k in O && (!(k in B) || O[k] != B[k]))
+              print k "=" O[k]
+            else
+              print
+            used[k] = 1
+          }
+          END {
+            for (i = 1; i <= n; i++) {
+              k = order[i]
+              if (k in used) continue
+              if (k in B && O[k] == B[k]) continue
+              print k "=" O[k]
+            }
+          }
+          AWK
+
+            conflicted=""
+            merged_lang=""
+            while IFS= read -r -d '' f; do
+              case "$f" in
+                *.lang)
+                  git show "${base}:${f}" > /tmp/m-base.txt 2>/dev/null || : > /tmp/m-base.txt
+                  git show "HEAD:${f}" > /tmp/m-ours.txt 2>/dev/null || : > /tmp/m-ours.txt
+                  git show "${export_commit}:${f}" > /tmp/m-theirs.txt 2>/dev/null || : > /tmp/m-theirs.txt
+                  M_BASE=/tmp/m-base.txt M_OURS=/tmp/m-ours.txt \
+                    awk -f /tmp/merge-lang.awk /tmp/m-theirs.txt > "$f"
+                  git add -- "$f"
+                  merged_lang="${merged_lang}${f}"$'\n'
+                  ;;
+                *)
+                  git checkout --ours -- "$f"
+                  git add -- "$f"
+                  conflicted="${conflicted}${f}"$'\n'
+                  ;;
+              esac
+            done < <(git diff --name-only -z --diff-filter=U)
+
+            if [ -z "$merged_lang$conflicted" ]; then
+              echo "- 合并失败：$(tail -3 /tmp/merge.log | tr '\n' ' ')" >> "$GITHUB_STEP_SUMMARY"
+              git merge --abort || true
+              exit 1
+            fi
+
+            git add -A
+            {
+              if [ -n "$merged_lang" ]; then
+                echo "- 以下 .lang 文件已逐键合并（本地改动优先，同时保留 ParaTranz 新增条目）："
+                printf '%s' "$merged_lang" | sed 's/^/  - /'
+              fi
+              if [ -n "$conflicted" ]; then
+                echo "- 以下文件非键值结构，冲突处保留本地版本，请人工确认："
+                printf '%s' "$conflicted" | sed 's/^/  - /'
+              fi
+            } >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+          if git diff --cached --quiet; then
+            git merge --abort >/dev/null 2>&1 || git reset -q --hard HEAD
+            echo "- 除冲突条目外没有新内容，本次不产生提交" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+
+          # 合并提交用不同措辞，避免下次定位基线时被 ^\[自动化\] 夜间同步 误命中
+          git commit -q -m "[自动化] 合并夜间同步 ${now}"
+          echo "- 已合并 ParaTranz 更新：${now}" >> "$GITHUB_STEP_SUMMARY"
 
           for attempt in 1 2 3; do
             if git push origin "HEAD:${TARGET_BRANCH}"; then
               echo "- 已推送到 \`${TARGET_BRANCH}\`" >> "$GITHUB_STEP_SUMMARY"
+              echo "pushed=true" >> "$GITHUB_OUTPUT"
               exit 0
             fi
             echo "第 ${attempt} 次推送失败，拉取远端后重试..."
-            git pull --rebase origin "${TARGET_BRANCH}"
+            git fetch origin "${TARGET_BRANCH}"
+            git merge --no-edit -X ours "origin/${TARGET_BRANCH}"
           done
 
           echo "- 推送失败：重试 3 次仍未成功" >> "$GITHUB_STEP_SUMMARY"
           exit 1
+
+      # 打包内容直接取自刚合并完成的工作区：REPO_PATH 此刻已是合并提交的内容，
+      # release.ts 会复制 config / resources / GregTech.lang 等并按发行版目录结构重命名。
+      # IS_NIGHTLY_BUILD=true 时不打包 GregTech_US.lang、也不下载 NotEnoughCharacters。
+      - name: Build Assets
+        if: steps.merge.outputs.pushed == 'true' || inputs.force_build == true
+        uses: Kiwi233/Translation-of-GTNH/.github/actions/run-script@master
+        with:
+          script: release.ts
+        env:
+          IS_NIGHTLY_BUILD: 'true'
+          ARCHIVE_NAME: ${{ env.PB_ARCHIVE }}
+
+      # tag 指向合并后的提交，便于从 Release 反查具体内容。
+      # 同一天重复运行（手动触发）时先删掉旧 release 与 tag，避免同名冲突。
+      - name: Publish Release
+        if: steps.merge.outputs.pushed == 'true' || inputs.force_build == true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+
+          git -C "${REPO_PATH}" config user.name "github-actions[bot]"
+          git -C "${REPO_PATH}" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C "${REPO_PATH}" remote set-url origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+
+          commit="$(git -C "${REPO_PATH}" rev-parse --short HEAD)"
+
+          gh release delete "${PB_TAG}" --repo "${GITHUB_REPOSITORY}" --cleanup-tag --yes >/dev/null 2>&1 || true
+          git -C "${REPO_PATH}" tag -f "${PB_TAG}" HEAD
+          git -C "${REPO_PATH}" push -f origin "refs/tags/${PB_TAG}"
+
+          {
+            echo "基于 ${TARGET_BRANCH} 分支构建，包含该分支上的本地译名修改，与上游每日构建相互独立。"
+            echo
+            echo "- 分支：${TARGET_BRANCH}"
+            echo "- 提交：${commit}"
+            echo "- 构建日期：${PB_DATE}"
+            echo
+            echo "请阅读主页 ReadMe 以获知详细用法。"
+          } > /tmp/pb-notes.md
+
+          gh release create "${PB_TAG}" \
+            --repo "${GITHUB_REPOSITORY}" \
+            --title "个人构建 - ${PB_DATE}" \
+            --notes-file /tmp/pb-notes.md \
+            "${ASSETS_PATH}/"*
+
+          echo "- 已发布 Release：\`${PB_TAG}\`（提交 \`${commit}\`）" >> "$GITHUB_STEP_SUMMARY"
+
+      # 与上游 nightly 一致：各自保留最近 7 份，只清理本序列的 tag
+      - name: Cleanup Outdated Releases
+        if: steps.merge.outputs.pushed == 'true' || inputs.force_build == true
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+
+          mapfile -t stale < <(
+            gh release list --repo "${GITHUB_REPOSITORY}" --limit 200 --json tagName --jq '.[].tagName' \
+              | grep '^0-personal-nightly/' | sort | head -n -7 || true
+          )
+
+          if [ ${#stale[@]} -eq 0 ]; then
+            echo "- 无需清理旧的个人构建" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+
+          for tag in "${stale[@]}"; do
+            gh release delete "${tag}" --repo "${GITHUB_REPOSITORY}" --cleanup-tag --yes \
+              && echo "- 已清理 \`${tag}\`" >> "$GITHUB_STEP_SUMMARY" \
+              || echo "- 清理 \`${tag}\` 失败" >> "$GITHUB_STEP_SUMMARY"
+          done

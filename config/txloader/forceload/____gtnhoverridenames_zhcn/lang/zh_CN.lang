@@ -17,6 +17,20 @@ item.slimeball.name=黏液球
 tile.clay.name=黏土块
 tile.pistonStickyBase.name=黏性活塞
 
+death.attack.lava=%1$s 试图在熔岩里游泳
+death.attack.lava.player=%1$s 在逃离 %2$s 时试图在熔岩里游泳
+item.bucketLava.name=熔岩桶
+tile.lava.name=熔岩
+
+item.netherStalkSeeds.name=下界疣
+item.netherbrick.name=下界砖
+tile.hellrock.name=下界岩
+tile.netherBrick.name=下界砖块
+tile.netherFence.name=下界砖栅栏
+tile.netherStalk.name=下界疣
+tile.stairsNetherBrick.name=下界砖楼梯
+tile.stoneSlab.netherBrick.name=下界砖台阶
+
 # 模组内容
 
 item.fieryIngot.name=炽热的钢锭

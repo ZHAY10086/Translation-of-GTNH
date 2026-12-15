@@ -4,6 +4,9 @@ on:
   push:
     tags:
       - '*'
+      # 个人构建使用独立 tag 序列，由 0-nightly-commit-to-branch 自行发布，
+      # 不进入正式发布流程（否则两个 Release 会抢同一个 tag）。
+      - '!0-personal-nightly/**'
 
 env:
   REPO_PATH: .repo.local.d
