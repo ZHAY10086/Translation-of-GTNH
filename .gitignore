@@ -3,3 +3,6 @@
 
 ### VS Code ###
 .vscode/
+
+### 本地构建输出 ###
+dist/
