@@ -729,20 +729,20 @@ entity.witchery.witchhunter.name=狩巫人
 
 item.witchery:handbow.name=狩巫手弩
 item.witchery:hunterhat.name=狩巫帽
-item.witchery:hunterhat.tip={9套装加成：防护诅咒。{0|{9激活废弃弩箭。{0|{9无法使用娃娃。{0
+item.witchery:hunterhat.tip={9套装加成：防护诅咒。{0|{9激活破法弩箭。{0|{9无法使用娃娃。{0
 item.witchery:huntercoat.name=狩巫衣
-item.witchery:huntercoat.tip={9套装加成：防护诅咒。{0|{9激活废弃弩箭。{0|{9无法使用娃娃。{0
+item.witchery:huntercoat.tip={9套装加成：防护诅咒。{0|{9激活破法弩箭。{0|{9无法使用娃娃。{0
 item.witchery:hunterlegs.name=狩巫裤
-item.witchery:hunterlegs.tip={9套装加成：防护诅咒。{0|{9激活废弃弩箭。{0|{9无法使用娃娃。{0
+item.witchery:hunterlegs.tip={9套装加成：防护诅咒。{0|{9激活破法弩箭。{0|{9无法使用娃娃。{0
 item.witchery:hunterboots.name=狩巫靴
-item.witchery:hunterboots.tip={9套装加成：防护诅咒。{0|{9激活废弃弩箭。{0|{9无法使用娃娃。{0
+item.witchery:hunterboots.tip={9套装加成：防护诅咒。{0|{9激活破法弩箭。{0|{9无法使用娃娃。{0
 item.witchery:shelfcompass.name=娃娃架罗盘
 item.witchery:ingredient.boltStake.name=木制弩箭
-item.witchery:ingredient.boltAntiMagic.name=废弃弩箭
+item.witchery:ingredient.boltAntiMagic.name=破法弩箭
 item.witchery:ingredient.boltHoly.name=骨制弩箭
 item.witchery:ingredient.boltSplitting.name=爆裂弩箭
-item.witchery:ingredient.nullifiedleather.name=废弃皮革
-item.witchery:ingredient.nullcatalyst.name=枯竭水晶
+item.witchery:ingredient.nullifiedleather.name=破法皮革
+item.witchery:ingredient.nullcatalyst.name=破法催化剂
 item.witchery:ingredient.binkyhead.name=冰奇头骨
 item.witchery:potion.antidote.name=万能解毒药
 
@@ -1472,13 +1472,13 @@ witchery.werewolf.level10progress=响起了声音，“屠杀一名村民，或�
 witchery.werewolf.level10complete=响起了声音，“你已经完成了我的路径，现在传播我的恩赐！”
 
 item.witchery:hunterhatsilvered.name=狩巫帽（镀银）
-item.witchery:hunterhatsilvered.tip={9狼人保护。{0|{9套装：诅咒保护。{0|{9激活废弃弩箭。{0|{9不能使用娃娃。{0
+item.witchery:hunterhatsilvered.tip={9狼人保护。{0|{9套装：诅咒保护。{0|{9激活破法弩箭。{0|{9不能使用娃娃。{0
 item.witchery:huntercoatsilvered.name=狩巫衣（镀银）
-item.witchery:huntercoatsilvered.tip={9狼人保护。{0|{9套装：诅咒保护。{0|{9激活废弃弩箭。{0|{9不能使用娃娃。{0
+item.witchery:huntercoatsilvered.tip={9狼人保护。{0|{9套装：诅咒保护。{0|{9激活破法弩箭。{0|{9不能使用娃娃。{0
 item.witchery:hunterlegssilvered.name=狩巫裤（镀银）
-item.witchery:hunterlegssilvered.tip={9狼人保护。{0|{9套装：诅咒保护。{0|{9激活废弃弩箭。{0|{9不能使用娃娃。{0
+item.witchery:hunterlegssilvered.tip={9狼人保护。{0|{9套装：诅咒保护。{0|{9激活破法弩箭。{0|{9不能使用娃娃。{0
 item.witchery:hunterbootssilvered.name=狩巫靴（镀银）
-item.witchery:hunterbootssilvered.tip={9狼人保护。{0|{9套装：诅咒保护。{0|{9激活废弃弩箭。{0|{9不能使用娃娃。{0
+item.witchery:hunterbootssilvered.tip={9狼人保护。{0|{9套装：诅咒保护。{0|{9激活破法弩箭。{0|{9不能使用娃娃。{0
 
 entity.witchery.villageguard.name=守卫
 entity.witchery.vampire.name=吸血鬼
@@ -1636,13 +1636,13 @@ item.witchery:vampireboots.name=吸血鬼之靴
 item.witchery:vampireboots.tip=套装加成：|2件-吸血速度加快|3件-火抗|3件-催眠强化|4件-高级火抗
 
 item.witchery:hunterhatgarlicked.name=狩巫黎明之帽
-item.witchery:hunterhatgarlicked.tip={9吸血鬼防护。{0|{9狼人防护。{0|{9套装加成：防护诅咒。{0|{9激活废弃弩箭。{0|{9无法使用娃娃。{0
+item.witchery:hunterhatgarlicked.tip={9吸血鬼防护。{0|{9狼人防护。{0|{9套装加成：防护诅咒。{0|{9激活破法弩箭。{0|{9无法使用娃娃。{0
 item.witchery:huntercoatgarlicked.name=狩巫黎明之衣
-item.witchery:huntercoatgarlicked.tip={9吸血鬼防护。{0|{9狼人防护。{0|{9套装加成：防护诅咒。{0|{9激活废弃弩箭。{0|{9无法使用娃娃。{0
+item.witchery:huntercoatgarlicked.tip={9吸血鬼防护。{0|{9狼人防护。{0|{9套装加成：防护诅咒。{0|{9激活破法弩箭。{0|{9无法使用娃娃。{0
 item.witchery:hunterlegsgarlicked.name=狩巫黎明之裤
-item.witchery:hunterlegsgarlicked.tip={9吸血鬼防护。{0|{9狼人防护。{0|{9套装加成：防护诅咒。{0|{9激活废弃弩箭。{0|{9无法使用娃娃。{0
+item.witchery:hunterlegsgarlicked.tip={9吸血鬼防护。{0|{9狼人防护。{0|{9套装加成：防护诅咒。{0|{9激活破法弩箭。{0|{9无法使用娃娃。{0
 item.witchery:hunterbootsgarlicked.name=狩巫黎明之靴
-item.witchery:hunterbootsgarlicked.tip={9吸血鬼防护。{0|{9狼人防护。{0|{9套装加成：防护诅咒。{0|{9激活废弃弩箭。{0|{9无法使用娃娃。{0
+item.witchery:hunterbootsgarlicked.tip={9吸血鬼防护。{0|{9狼人防护。{0|{9套装加成：防护诅咒。{0|{9激活破法弩箭。{0|{9无法使用娃娃。{0
 
 
 tile.witchery:mirrorblock.name=魔镜

@@ -9661,7 +9661,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKpA.desc=极大型氧气罐是一个储�
 
 # Quest: NASA Workbench
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKuA.name=NASA工作台
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKuA.desc=NASA工作台用于装配火箭及其他相关载具。把它造出来，然后走向你的星辰大海吧。%n%n[note]提示：请查看使用枯竭水晶和世界盐制造下界之星的合成表。使用岩浆膏、烈焰粉和小撮下界之星粉即可复制枯竭水晶。[/note]%n%n[note]另外，如果你的凋灵骷髅头不足，可以试试制造劈刀或炽焰之啄颅剑。[/note]%n%n[warn]关于所有火箭任务：如果你忘记完成了某个部件的任务，你可以手持完整的火箭来自动完成这些任务，而无需重复制作部件。[/warn]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKuA.desc=NASA工作台用于装配火箭及其他相关载具。把它造出来，然后走向你的星辰大海吧。%n%n[note]提示：请查看使用破法催化剂和世界盐制造下界之星的合成表。使用岩浆膏、烈焰粉和小撮下界之星粉即可复制破法催化剂。[/note]%n%n[note]另外，如果你的凋灵骷髅头不足，可以试试制造劈刀或炽焰之啄颅剑。[/note]%n%n[warn]关于所有火箭任务：如果你忘记完成了某个部件的任务，你可以手持完整的火箭来自动完成这些任务，而无需重复制作部件。[/warn]
 
 # Quest: Proteus Dungeon
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKvg.name=海卫八地牢
