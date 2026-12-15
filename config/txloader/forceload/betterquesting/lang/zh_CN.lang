@@ -4215,11 +4215,11 @@ betterquesting.quest.4MzUrkH5QsWnE_4APuHhNg.name=§5§l§n好刺眼！ #2
 betterquesting.quest.4MzUrkH5QsWnE_4APuHhNg.desc=光学集群是第二级光学电路。它是UHV等级的电路。
 
 # Quest: NAC™: Advanced Routing Package
-betterquesting.quest.8PiGBrdnSHOVIA7tHinlOA.name=§5§l§n纳米芯片组装复合体§r§5§n™§r§5§n§l：进阶路由扩展包
+betterquesting.quest.8PiGBrdnSHOVIA7tHinlOA.name=§5§l§n纳米芯片组装综合体§r§5§n™§r§5§n§l：进阶路由扩展包
 betterquesting.quest.8PiGBrdnSHOVIA7tHinlOA.desc=有时候，基础的自动化并不够用。我们收到了您的反馈——隆重推出§5§n进阶路由扩展包§r，以允许您对电路组件的物流加以更复杂的自动化！%n%n纳米组件分流器允许在不同颜色的真空传送输入端口与真空传送输出端口间分流、归并与过滤您的组件。在GUI配置页面内，您可以设置路由规则，例如：%n- 将您选择的任意颜色的输入归并到一种颜色的输出中%n- 将一种颜色的输入均分到多种颜色的输出中%n- 将特定电路组件从某颜色输入过滤到另一颜色的输出中%n还有诸多规则等您探索！%n%n根据客户反馈，我们扩展了纳米组件分流器规则的功能，还加入了以下易用的特性：%n- 中键点击物品过滤器，将其设置为自定义重命名%n- 未选择输入颜色时，使用通配符输入颜色%n- 如果选择了多个输出颜色，则平均分配到这些输出颜色%n- 使用物品的普通形态进行过滤，而不要求使用组件封装形态%n%n此外，如果您购买了豪华扩展包，还可获得纳米芯片红石输入端口，从而对您的物流施加精细的红石控制。每个红石仓都有一个“频道”设置，可在规则内配置频道以使该规则使用对应红石仓的红石信号。该仓室也可用于其他一些模块，例如基板模块（单独出售）。
 
 # Quest: NAC™: Fundamentals Package
-betterquesting.quest.94ivNBMMTAC7qATq_uroGw.name=§5§l§n纳米芯片组装复合体§r§5§n™§r§5§n§l：基础扩展包
+betterquesting.quest.94ivNBMMTAC7qATq_uroGw.name=§5§l§n纳米芯片组装综合体§r§5§n™§r§5§n§l：基础扩展包
 betterquesting.quest.94ivNBMMTAC7qATq_uroGw.desc=我们知道这不是自动化最有意思的部分。然而，§5§n基础扩展包§r对整台机器的运作是必要的。%n%n该扩展包可以：%n- 预处理您的贴片电路元件%n- 切割您的先进硅晶圆等%n- 追踪您的所有细导线%n- 为您的最昂贵的电路分流超导体%n- 为您的所有主机制作机箱%n- 浸洗电路基板，以为您的电路板提供基础*%n%n要让模块以推荐的最大效率运行，一个关键细节是输入隔离规则。本包及其他包中的每个模块都提供输入隔离开关，可选择以下两种运行方式之一：%n1. §4禁用：§r§r输入原料将按颜色分别处理，并输出到同色的真空传送输出端口%n2. §2启用：§r输入原料将在不同颜色之间合并，并输出到配方第一个输入原料的颜色%n%n§o注*：全板浸没设备需要合理的配置以保证浸洗液纯净。阅读用户指南（tooltip）以进一步了解如何合理地使用该模块。§r
 
 # Quest: Awakened Core
@@ -4284,7 +4284,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMsA.desc=你需要龙血制造第一批�
 
 # Quest: Metastable Oganesson
 betterquesting.quest.AOBApHluTUurGwTeOzxj4g.name=§5§l§n亚稳态鿫
-betterquesting.quest.AOBApHluTUurGwTeOzxj4g.desc=亚稳态鿫是一种非常重要的末期材料，很多机器都会需要它，比如Mk5反应堆以及纳米芯片组装复合体。%n%n[note]注意：你现在还不能使用它，不过请记好：它在UIV时会有更便宜的配方！[/note]
+betterquesting.quest.AOBApHluTUurGwTeOzxj4g.desc=亚稳态鿫是一种非常重要的末期材料，很多机器都会需要它，比如Mk5反应堆以及纳米芯片组装综合体。%n%n[note]注意：你现在还不能使用它，不过请记好：它在UIV时会有更便宜的配方！[/note]
 
 # Quest: Infinity Boots
 betterquesting.quest.AzTPKiXuRWaBTOFhTeV83Q.name=§5§l§n无尽靴子
@@ -4299,8 +4299,8 @@ betterquesting.quest.E851J_UMQl6d9EwLLLg6AQ.name=§5§l§n无尽护腿
 betterquesting.quest.E851J_UMQl6d9EwLLLg6AQ.desc=配得上神的盔甲。这条护腿没有单独的效果，但是完整的套装效果需要它。%n%n一旦你穿戴了全套的装备，你将完全无法被杀死。
 
 # Quest: NAC™: Crystal Package
-betterquesting.quest.FlFle6Z7TZSkgpJjPi4ucA.name=§5§l§n纳米芯片组装复合体§r§5§n™§r§5§n§l：晶体电路扩展包
-betterquesting.quest.FlFle6Z7TZSkgpJjPi4ucA.desc=既然你已经集齐了纳米芯片组装复合体™平台的核心结构组件，是时候决定你想要制作哪种电路了。§5§n晶体电路扩展包§r可以比其他方法更高效地制作晶体电路。请参阅随附的用户指南获取安装说明。%n%n§o72小时内购买可享半价！拜托了······务必为晶体电路做一台纳米芯片组装复合体™，电路装配线可没它好，我们保证······§r%n%n%n§n§l超高能激光蚀刻阵列用户指南：§r%n%n纳米芯片组装复合体™会追踪记录最近制作的100,000个电路，当某种电路的制作量达到一个特定百分比时，机器就会校准到该电路类型。主机计为一个已制作电路，其下每一级只按上一级的一半计入。晶体电路的制作总量达到60%%（60,000）时，纳米芯片组装复合体™就会“完全校准”到晶体电路。%n%n一旦完全校准到晶体，蚀刻阵列上的激光源仓将提供以下两项增益：%n- §nEU消耗§r将除以电流超过256A的级数。例如：1,024A源仓将使EU消耗除以2，4,096A源仓则将使EU消耗除以3，以此类推。%n- §n配方耗时§r将除以（源仓等级-9）。例如：UIV源仓将使配方耗时除以2，UMV源仓将使配方耗时除以3，以此类推。
+betterquesting.quest.FlFle6Z7TZSkgpJjPi4ucA.name=§5§l§n纳米芯片组装综合体§r§5§n™§r§5§n§l：晶体电路扩展包
+betterquesting.quest.FlFle6Z7TZSkgpJjPi4ucA.desc=既然你已经集齐了纳米芯片组装综合体™平台的核心结构组件，是时候决定你想要制作哪种电路了。§5§n晶体电路扩展包§r可以比其他方法更高效地制作晶体电路。请参阅随附的用户指南获取安装说明。%n%n§o72小时内购买可享半价！拜托了······务必为晶体电路做一台纳米芯片组装综合体™，电路装配线可没它好，我们保证······§r%n%n%n§n§l超高能激光蚀刻阵列用户指南：§r%n%n纳米芯片组装综合体™会追踪记录最近制作的100,000个电路，当某种电路的制作量达到一个特定百分比时，机器就会校准到该电路类型。主机计为一个已制作电路，其下每一级只按上一级的一半计入。晶体电路的制作总量达到60%%（60,000）时，纳米芯片组装综合体™就会“完全校准”到晶体电路。%n%n一旦完全校准到晶体，蚀刻阵列上的激光源仓将提供以下两项增益：%n- §nEU消耗§r将除以电流超过256A的级数。例如：1,024A源仓将使EU消耗除以2，4,096A源仓则将使EU消耗除以3，以此类推。%n- §n配方耗时§r将除以（源仓等级-9）。例如：UIV源仓将使配方耗时除以2，UMV源仓将使配方耗时除以3，以此类推。
 
 # Quest: Dreams of Rainbow... Stargates?
 betterquesting.quest.H3Tvy4ZKSyiQGT16Og90bA.name=§5§l§n那如彩虹一般的……星门之梦？
@@ -4319,8 +4319,8 @@ betterquesting.quest.L88EN1-iS1CQbixJBH_arQ.name=§5§l§n利用光进行计算
 betterquesting.quest.L88EN1-iS1CQbixJBH_arQ.desc=用净化水精心处理粗制的计算元件，就能制造出光学增强芯片。这些芯片利用光波进行运算，其速度之快，是你先前无法想象的。不过，制备它们的流程相当复杂。
 
 # Quest: NAC™: Wetware and Bioware Package
-betterquesting.quest.NAUxWAKzTHifGrUSGPcb5w.name=§5§l§n纳米芯片组装复合体§r§5§n™§r§5§n§l：湿件/生物电路扩展包
-betterquesting.quest.NAUxWAKzTHifGrUSGPcb5w.desc=所以您为您新购买的纳米芯片组装复合体™选择了§5§n湿件/生物电路扩展包§r。明智的选择，因为这些是您将制作的最重要电路之一。阅读下附的用户指南以了解安装步骤。%n%n§o抓紧时间入手！电路系列买一送一！§r%n%n§n§l加速生物调谐器用户指南：§r%n%n纳米芯片组装复合体™将追踪并记录最近100,000个制作的电路，当某种电路的制作量达到一个特定百分比时，其将被校准到该电路类型。主机计为一个已制作电路，其下每一级只按上一级的一半计入。湿件电路的制作总量达到60%%（60,000）时，纳米芯片组装复合体™将被“完全校准”到湿件电路，生物电路同理。%n%n根据当前校准种类，生物调谐器会提供一或两种增益：%n- 若完全校准至§n湿件§r，无菌培养基的消耗降低至50%%%n- 若完全校准至§n生物§r，无菌培养基的消耗降低至0
+betterquesting.quest.NAUxWAKzTHifGrUSGPcb5w.name=§5§l§n纳米芯片组装综合体§r§5§n™§r§5§n§l：湿件/生物电路扩展包
+betterquesting.quest.NAUxWAKzTHifGrUSGPcb5w.desc=所以您为您新购买的纳米芯片组装综合体™选择了§5§n湿件/生物电路扩展包§r。明智的选择，因为这些是您将制作的最重要电路之一。阅读下附的用户指南以了解安装步骤。%n%n§o抓紧时间入手！电路系列买一送一！§r%n%n§n§l加速生物调谐器用户指南：§r%n%n纳米芯片组装综合体™将追踪并记录最近100,000个制作的电路，当某种电路的制作量达到一个特定百分比时，其将被校准到该电路类型。主机计为一个已制作电路，其下每一级只按上一级的一半计入。湿件电路的制作总量达到60%%（60,000）时，纳米芯片组装综合体™将被“完全校准”到湿件电路，生物电路同理。%n%n根据当前校准种类，生物调谐器会提供一或两种增益：%n- 若完全校准至§n湿件§r，无菌培养基的消耗降低至50%%%n- 若完全校准至§n生物§r，无菌培养基的消耗降低至0
 
 # Quest: My Eyes Hurt! #1
 betterquesting.quest.U4zxsdwqTUKsbTATYEJirg.name=§5§l§n好刺眼！ #1
@@ -4347,8 +4347,8 @@ betterquesting.quest._hHt1iRERrywJiRVFpOnxw.name=§5§l§nUEV能源仓
 betterquesting.quest._hHt1iRERrywJiRVFpOnxw.desc=又一个电压等级，又一个能源仓，你可以用它们把装配线超频到UIV来给它加加速，
 
 # Quest: Introducing the NAC™
-betterquesting.quest.c9yhGUSqSBKfUE-I0l_kbw.name=§5§l§n隆重介绍纳米芯片组装复合体§r§5§n™§r§5§n§l
-betterquesting.quest.c9yhGUSqSBKfUE-I0l_kbw.desc=你已经走到这一步了，规矩你懂的。你已经制作了数不清的电路，但如果这还不够呢？是时候放弃堆机器的老路子，开始像一个真正的后期工程师一样制造你的工厂了。%n%n纳米芯片组装复合体并不仅是一台更华丽的电路装配线或装配线——它将是你整个基地运作的核心。只需要让你的机器跑一个廉价的小订单*，你就能拥有这台电路制作科技的最新成果！%n%n有关详细操作信息，请查阅随附的操作手册，点击多方块结构 UI 中的公司标志即可打开。%n%n§o免责声明*：“小订单”可能并不能准确反映贵方的产能，对于诸如“怎么要这么多UHV超导”或者“我们昨天就该多堆些激光蚀刻机”之类的专业事故，本公司概不负责。§r%n%n§o纳米芯片组装复合体™一经售出，概不退换。另行制作模块以体验完整功能。
+betterquesting.quest.c9yhGUSqSBKfUE-I0l_kbw.name=§5§l§n隆重介绍纳米芯片组装综合体§r§5§n™§r§5§n§l
+betterquesting.quest.c9yhGUSqSBKfUE-I0l_kbw.desc=你已经走到这一步了，规矩你懂的。你已经制作了数不清的电路，但如果这还不够呢？是时候放弃堆机器的老路子，开始像一个真正的后期工程师一样制造你的工厂了。%n%n纳米芯片组装综合体并不仅是一台更华丽的电路装配线或装配线——它将是你整个基地运作的核心。只需要让你的机器跑一个廉价的小订单*，你就能拥有这台电路制作科技的最新成果！%n%n有关详细操作信息，请查阅随附的操作手册，点击多方块结构 UI 中的公司标志即可打开。%n%n§o免责声明*：“小订单”可能并不能准确反映贵方的产能，对于诸如“怎么要这么多UHV超导”或者“我们昨天就该多堆些激光蚀刻机”之类的专业事故，本公司概不负责。§r%n%n§o纳米芯片组装综合体™一经售出，概不退换。另行制作模块以体验完整功能。
 
 # Quest: Cheaper ZPM Circuits
 betterquesting.quest.dYvLkQ-xRnWL8Egy_MnoIg.name=§5§l§n更廉价的ZPM电路板
@@ -4371,8 +4371,8 @@ betterquesting.quest.k9PA3buhTvK1EJpPfA8ZAg.name=§5§l§n第10阶段（UEV）
 betterquesting.quest.k9PA3buhTvK1EJpPfA8ZAg.desc=欢迎来到超极限压（UEV）！你已经开始了第一块无尽的制造，现在是时候扩张规模了。在这个阶段，所有的部件都需要无尽。做好制作成吨无尽的准备吧。你的主要目标是制作超维度等离子锻炉（DTPF）。这个巨大的多方块机器会解锁新的强力配方，用于制作无尽、中子素和其他特殊材料。%n%n[note]中文wiki UEV阶段：  §1§n[url]https://gtnh.huijiwiki.com/p/94585[/url]§r[/note]
 
 # Quest: NAC™: Automation Package
-betterquesting.quest.lonEUE4hRuWYuP3JKbeLaw.name=§5§l§n纳米芯片组装复合体§r§5§n™§r§5§n§l：自动化扩展包
-betterquesting.quest.lonEUE4hRuWYuP3JKbeLaw.desc=我们最受欢迎的纳米芯片组装复合体™ 平台DLC——§5§n自动化扩展包§r，能让您轻松在各个模块*之间传送组件，满足所有加工需求！只需将真空传送输出端口连接到纳米芯片组装复合体核心，将其颜色设置得与输入总线相同，就能使用真空传送管道将组件传送至各个模块！%n%n§o*注：模块需单独购买§r
+betterquesting.quest.lonEUE4hRuWYuP3JKbeLaw.name=§5§l§n纳米芯片组装综合体§r§5§n™§r§5§n§l：自动化扩展包
+betterquesting.quest.lonEUE4hRuWYuP3JKbeLaw.desc=我们最受欢迎的纳米芯片组装综合体™ 平台DLC——§5§n自动化扩展包§r，能让您轻松在各个模块*之间传送组件，满足所有加工需求！只需将真空传送输出端口连接到纳米芯片组装综合体核心，将其颜色设置得与输入总线相同，就能使用真空传送管道将组件传送至各个模块！%n%n§o*注：模块需单独购买§r
 
 # Quest: Femto Power ICs
 betterquesting.quest.m0Xg_WY_ToWE8Mc-8J28vg.name=§5§l§n飞米功率IC
@@ -4391,16 +4391,16 @@ betterquesting.quest.omilMDAFTVWzvZwo0SmnMw.name=§5§l§n生物催化推进液
 betterquesting.quest.omilMDAFTVWzvZwo0SmnMw.desc=既然你抵达了马赫斯，也就是那颗环绕塞赫美特运行的卫星，你终于能开始制造§5§l生物催化推进液§r（BPF）了。%n%n生物催化推进液是§9离心中枢-2737§r所需的高级燃料，提供额外§2§l1.25倍§r的并行数，并且你终于能够处理需求§a§l重模式§r的配方了。%n%n[note]如果你正好在做不上天挑战，请查看§n卢米坡德树苗§r的配方或是使用含有Herba要素的蕴魔种子。[/note]
 
 # Quest: NAC™: Optical Package
-betterquesting.quest.oyyde6hbRUOyVcAf7IP5HA.name=§5§l§n纳米芯片组装复合体§r§5§n™§r§5§n§l：光学电路扩展包
-betterquesting.quest.oyyde6hbRUOyVcAf7IP5HA.desc=您可能已经注意到，如果像之前那样用电路装配线和装配线制作光学电路，它们将比其它所有电路系列都要贵得多。纳米芯片组装复合体™为您提供了解决方案！%n%n隆重推出最新的§5§n光学电路扩展包§r，允许您以高效得多的方式生产光学电路！阅读下附的用户指南以了解安装步骤。%n%n§o经外界人士审查，本公司对于光学电路的其它生产方式的产率变化§n概不负责§r§o。纳米芯片组装复合体™在光学电路制作上的优势完全是巧合。§r§r%n%n§l§n光学优化组织器用户指南：§r%n%n光学优化组织器需要两种不同等级的净化水以运行。然而它们不仅仅是额外运行成本！每种不低于3级的净化水都能够为模块的运行提供增益：%n- 3级净化水（1000L/s）：0.8x 水消耗（对两种净化水均生效）%n- 4级净化水（800L/s）：0.6x 水消耗（对两种净化水均生效）%n- 5级净化水（800L/s）：0.9x 配方耗时%n- 6级净化水（600L/s）：0.7x 配方耗时%n- 7级净化水（600L/s）：0.9x 配方EU消耗%n- 8级净化水（400L/s）：0.7x 配方EU消耗%n%n净化水仅会在模块运行时被消耗。相同类型的净化水增益（如5级水+6级水）可以叠乘。%n%n纳米芯片组装复合体™将追踪并记录最近100,000个制作的电路，当某种电路的制作量达到一个特定百分比时，其将被校准到该电路类型。主机计为一个已制作电路，其下每一级只按上一级的一半计入。光学电路的制作总量达到60%%（60,000）时，纳米芯片组装复合体™将被“完全校准”到光学电路。%n%n一旦完全校准到光学，净化水的增益将被计算两次（平方）。%n%n由组装矩阵产生的光学电路有§550%%§r的几率以未组织的形式产出，需要将它们重新传输到光学组织器中。
+betterquesting.quest.oyyde6hbRUOyVcAf7IP5HA.name=§5§l§n纳米芯片组装综合体§r§5§n™§r§5§n§l：光学电路扩展包
+betterquesting.quest.oyyde6hbRUOyVcAf7IP5HA.desc=您可能已经注意到，如果像之前那样用电路装配线和装配线制作光学电路，它们将比其它所有电路系列都要贵得多。纳米芯片组装综合体™为您提供了解决方案！%n%n隆重推出最新的§5§n光学电路扩展包§r，允许您以高效得多的方式生产光学电路！阅读下附的用户指南以了解安装步骤。%n%n§o经外界人士审查，本公司对于光学电路的其它生产方式的产率变化§n概不负责§r§o。纳米芯片组装综合体™在光学电路制作上的优势完全是巧合。§r§r%n%n§l§n光学优化组织器用户指南：§r%n%n光学优化组织器需要两种不同等级的净化水以运行。然而它们不仅仅是额外运行成本！每种不低于3级的净化水都能够为模块的运行提供增益：%n- 3级净化水（1000L/s）：0.8x 水消耗（对两种净化水均生效）%n- 4级净化水（800L/s）：0.6x 水消耗（对两种净化水均生效）%n- 5级净化水（800L/s）：0.9x 配方耗时%n- 6级净化水（600L/s）：0.7x 配方耗时%n- 7级净化水（600L/s）：0.9x 配方EU消耗%n- 8级净化水（400L/s）：0.7x 配方EU消耗%n%n净化水仅会在模块运行时被消耗。相同类型的净化水增益（如5级水+6级水）可以叠乘。%n%n纳米芯片组装综合体™将追踪并记录最近100,000个制作的电路，当某种电路的制作量达到一个特定百分比时，其将被校准到该电路类型。主机计为一个已制作电路，其下每一级只按上一级的一半计入。光学电路的制作总量达到60%%（60,000）时，纳米芯片组装综合体™将被“完全校准”到光学电路。%n%n一旦完全校准到光学，净化水的增益将被计算两次（平方）。%n%n由组装矩阵产生的光学电路有§550%%§r的几率以未组织的形式产出，需要将它们重新传输到光学组织器中。
 
 # Quest: Wireless Data for Your Assembly Lines!
 betterquesting.quest.pLB6Sb0FSZ65cjWJ_Q4IIg.name=§5§l§n为装配线提供无线数据！
 betterquesting.quest.pLB6Sb0FSZ65cjWJ_Q4IIg.desc=接下来你可能不得不建造一堆装配线，而数据库无线发送接口和装配线无线接收接口可以让你避免为它们建造，连接大量的数据库和光缆。%n%n要使用这个，你需要先用螺丝刀右击存储闪存的数据库，再在数据库上放一个数据库无线发送接口，最后在装配线上放一个装配线无线接收接口。%n%n[note]无线数据仓可以多对多。[/note]
 
 # Quest: NAC™: Assembling Package
-betterquesting.quest.qirJLnNZT6Wmb7oQJ1IOLg.name=§5§l§n纳米芯片组装复合体§r§5§n™§r§5§n§l：组装扩展包
-betterquesting.quest.qirJLnNZT6Wmb7oQJ1IOLg.desc=您可能会说：“我刚买了这东西，接下来该怎么办？”我们刚好为您提供了解决方案！%n%n§5§n组装扩展包§r是纳米芯片组装复合体™平台的最重要升级，允许使用您的那些处理过的电路组件制作电路。这不仅是又一台组装机——这是您所拥有的最重要的机器。 %n%n为纳米芯片组装矩阵提供一个装有必需电路组件的真空传送输入端口（另行购买），所有您梦寐以求的电路都将是你的！%n%n§o电力成本可能很高。纳米芯片组装复合体™对您的电网概不负责。
+betterquesting.quest.qirJLnNZT6Wmb7oQJ1IOLg.name=§5§l§n纳米芯片组装综合体§r§5§n™§r§5§n§l：组装扩展包
+betterquesting.quest.qirJLnNZT6Wmb7oQJ1IOLg.desc=您可能会说：“我刚买了这东西，接下来该怎么办？”我们刚好为您提供了解决方案！%n%n§5§n组装扩展包§r是纳米芯片组装综合体™平台的最重要升级，允许使用您的那些处理过的电路组件制作电路。这不仅是又一台组装机——这是您所拥有的最重要的机器。 %n%n为纳米芯片组装矩阵提供一个装有必需电路组件的真空传送输入端口（另行购买），所有您梦寐以求的电路都将是你的！%n%n§o电力成本可能很高。纳米芯片组装综合体™对您的电网概不负责。
 
 # Quest: UEV Superconductors
 betterquesting.quest.s6BLu9oMS86AXyR1FQ1imA.name=§5§l§nUEV超导
@@ -4650,7 +4650,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMqw.desc=还能再强一点。
 
 # Quest: UXV Circuits
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMrA.name=§c§l§nUXV电路板
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMrA.desc=量子电路，光学主机与皮米电路的再次升级。这些UXV级电路将成为未来大量合成配方中不可或缺的材料。%n%n[note]你需要先拥有皮米电路纳米芯片组装复合体才能开始制作。%n%n你知道吗，所有特殊电路都会为校准提供加成？[/note]%n%n[warn]传闻这些电路可能很快就会退出历史舞台……%n%n不过，传闻或许并不可信……[/warn]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMrA.desc=量子电路，光学主机与皮米电路的再次升级。这些UXV级电路将成为未来大量合成配方中不可或缺的材料。%n%n[note]你需要先拥有皮米电路纳米芯片组装综合体才能开始制作。%n%n你知道吗，所有特殊电路都会为校准提供加成？[/note]%n%n[warn]传闻这些电路可能很快就会退出历史舞台……%n%n不过，传闻或许并不可信……[/warn]
 
 # Quest: What is this, Tekxit?
 betterquesting.quest.C0erucWORuCA_neG7VCkvg.name=§c§l§n技术玄晶（Tekxit）？这啥？
@@ -4799,11 +4799,11 @@ betterquesting.quest.2QVk9gqBSWKWZQ2T0rXh8A.desc=AE存储总算跟得上你塞�
 
 # Quest: MAX Circuits
 betterquesting.quest.2rrP1wt_Qt2LlOqDppdjLQ.name=§4§l§nMAX电路
-betterquesting.quest.2rrP1wt_Qt2LlOqDppdjLQ.desc=普朗克尺度电路，本整合包的终极电路……暂时。这些MAX级电路是制作顶级UXV部件与星门所必需的。%n%n[note]你需要量子电路的纳米芯片组装复合体才能开始制作。%n%n你知道吗？卡拉比-丘流形虽然在内部被归类为电路，但它并不会参与纳米芯片组装复合体的校准。不过，普朗克尺度电路板可以。[/note]%n%n[warn]无论是谁告诉你“这些电路永远不会被移除”的传言，都是在骗你……不过，也许？[/warn]
+betterquesting.quest.2rrP1wt_Qt2LlOqDppdjLQ.desc=普朗克尺度电路，本整合包的终极电路……暂时。这些MAX级电路是制作顶级UXV部件与星门所必需的。%n%n[note]你需要量子电路的纳米芯片组装综合体才能开始制作。%n%n你知道吗？卡拉比-丘流形虽然在内部被归类为电路，但它并不会参与纳米芯片组装综合体的校准。不过，普朗克尺度电路板可以。[/note]%n%n[warn]无论是谁告诉你“这些电路永远不会被移除”的传言，都是在骗你……不过，也许？[/warn]
 
 # Quest: Strings Upon Strings Upon Strings Upon-
 betterquesting.quest.3jUq4tkmRty9x5vvnqtD9w.name=§4§l§n线缠着弦，弦缠着线……
-betterquesting.quest.3jUq4tkmRty9x5vvnqtD9w.desc=算力发展得太快了！我们已经到达了极其微观的尺度！这玩意儿怎么能这么酷炫！这些卡拉比-丘流形根本不是人脑能够理解的东西！%n好在我们有GREGOS替我们理解它们！%n%n要让这些流形真正成为电路的一部分，还需要将原始流形芽从纳米芯片组装复合体中取出，进行进一步加工。%n%n[note]原始流形芽是卡拉比-丘流形的前体，在纳米芯片组装复合体中制造。它们会被视为电路享受校准增益，但不会计入校准进度。[/note]%n%n[warn]严禁放入口中。[/warn]
+betterquesting.quest.3jUq4tkmRty9x5vvnqtD9w.desc=算力发展得太快了！我们已经到达了极其微观的尺度！这玩意儿怎么能这么酷炫！这些卡拉比-丘流形根本不是人脑能够理解的东西！%n好在我们有GREGOS替我们理解它们！%n%n要让这些流形真正成为电路的一部分，还需要将原始流形芽从纳米芯片组装综合体中取出，进行进一步加工。%n%n[note]原始流形芽是卡拉比-丘流形的前体，在纳米芯片组装综合体中制造。它们会被视为电路享受校准增益，但不会计入校准进度。[/note]%n%n[warn]严禁放入口中。[/warn]
 
 # Quest: Tier 13 (UXV)
 betterquesting.quest.7wI7VuLKRe6lqAJpuYKKJg.name=§4§l§n第13阶段（UXV）
@@ -4899,7 +4899,7 @@ betterquesting.quest.itcSYyc3Tdq9Q1qrP5RoEg.desc=MAX电路啊……真的要结�
 
 # Quest: UNLIMITED COMPUTATION
 betterquesting.quest.iu0rzCLcR_K7Oc2EDtQqgg.name=§6§l§n无限算力
-betterquesting.quest.iu0rzCLcR_K7Oc2EDtQqgg.desc=如此之多的电路板。或许那个组装复合体就应该停留在草稿阶段……
+betterquesting.quest.iu0rzCLcR_K7Oc2EDtQqgg.desc=如此之多的电路板。或许那个组装综合体就应该停留在草稿阶段……
 
 # Quest: Your Lord and Savior, UXV CoAL
 betterquesting.quest.smCKxKkMSeyIAUeFInS4hQ.name=§4§l§n你们的主和救世神，UXV部件装配线
@@ -4907,7 +4907,7 @@ betterquesting.quest.smCKxKkMSeyIAUeFInS4hQ.desc=你需要竭尽所能尽快做�
 
 # Quest: An Offering To The Gods
 betterquesting.quest.ztV-j35XSXaQ0OQ1TSyKew.name=§4§l§n祭祀诸神
-betterquesting.quest.ztV-j35XSXaQ0OQ1TSyKew.desc=又一个星门配方，又一个奖杯。你已经知道规矩了：提交相当于两座旧版星门所需的材料，获得一座可爱的小奖杯。%n%n[note]我们的旅程来到了最近的一站，进入了优化的时代。%n%n来到2025年，游戏变得比以往任何时候都更加完善。事实上，我们可能添加了太多便利性改进，以至于这座星门意外获得了“EZ Gate”（简单门）的绰号。当然，简单也是相对的；毕竟这仍然是一座星门。%n%n物质操纵者彻底改变了基地建设和基础设施扩张，让玩家能够规划、复制和移动整套结构，而NEI自动合成也显著加快了前期发展速度。Et Futurum Requiem模组为整合包带来了下界合金和海晶石，以及它们的全新产线。在游戏末期，T4纳米锻炉终于为无休止地堆砌T3纳米锻炉提供了急需的替代方案，而鸿蒙之眼保底机制也让那些脸黑到极点的时刻不再那么难熬。%n%n自动化手段也在不断改进，数年积累的知识让从前需要整个团队花费数月才能解决的问题，变成了如今已有成熟解决方案的生产难题。在整合包之外，社区还创造了无数的计算器、规划器、可视化工具，以及专为自动化、基地设计、产线优化，或是纯粹整活而开发的程序。%n%n这些变化带来的成果有目共睹。这个时代完成的星门数量超过了以往任何时代，Discord上记录的星门总数在2.9版本发布前便已突破1000座。%n%n2026年1月26日，一支由整合包中数位最富才华和经验的玩家组成的团队，仅用22天16小时45分钟就完成了一次完整的星门速通，创造了新的速通纪录。在同一次速通中，§aPxx500§r和§aAdam§r还达成了有记录以来首个“星门奥运冠军”（五门）成就。%n%n不过，这两项纪录都没能保持多久！速通玩家们卷土重来，于2026年10月5日再次完成了一次完整的星门速通，这次仅用了17天15小时28分钟。就在一天后，另一场独立进行的TeuTeuLand挑战也宣告完成，让§aAdam§r成为了世界上首位达成“职业戒网瘾大师”（六门）成就的玩家！%n%n在单人挑战方面，首个单人GTNH: Gods（三门）成由于2025年7月2日由§aSintken§r达成，第二个则在不久后的2025年7月24日由§aLordPeverell§r达成。%n%nP.S.：这是一如既往的更新名单：%n-物质操纵者%n-离心中枢%n-大型强子对撞机%n-LATEX%n-纳米芯片组装复合体%n-玻色-爱因斯坦凝聚态组装线%n-异星铸造塔%n-太阳能板制造厂%n-T4纳米锻炉%n-鸿蒙之眼保底机制%n-超级库存补充器[/note]%n%n§2P.S.：以防你好奇，2.7是最后一个需要制作两套星门才能认证完成挑战的版本。到了2.8版本，这项要求降低为一套星门。但为了完成这个任务，你仍然需要制作相当于两套星门的材料，因为这两个版本之间星门的配方并没有变化。%n%n抱歉啦，任务大师们 :P§r
+betterquesting.quest.ztV-j35XSXaQ0OQ1TSyKew.desc=又一个星门配方，又一个奖杯。你已经知道规矩了：提交相当于两座旧版星门所需的材料，获得一座可爱的小奖杯。%n%n[note]我们的旅程来到了最近的一站，进入了优化的时代。%n%n来到2025年，游戏变得比以往任何时候都更加完善。事实上，我们可能添加了太多便利性改进，以至于这座星门意外获得了“EZ Gate”（简单门）的绰号。当然，简单也是相对的；毕竟这仍然是一座星门。%n%n物质操纵者彻底改变了基地建设和基础设施扩张，让玩家能够规划、复制和移动整套结构，而NEI自动合成也显著加快了前期发展速度。Et Futurum Requiem模组为整合包带来了下界合金和海晶石，以及它们的全新产线。在游戏末期，T4纳米锻炉终于为无休止地堆砌T3纳米锻炉提供了急需的替代方案，而鸿蒙之眼保底机制也让那些脸黑到极点的时刻不再那么难熬。%n%n自动化手段也在不断改进，数年积累的知识让从前需要整个团队花费数月才能解决的问题，变成了如今已有成熟解决方案的生产难题。在整合包之外，社区还创造了无数的计算器、规划器、可视化工具，以及专为自动化、基地设计、产线优化，或是纯粹整活而开发的程序。%n%n这些变化带来的成果有目共睹。这个时代完成的星门数量超过了以往任何时代，Discord上记录的星门总数在2.9版本发布前便已突破1000座。%n%n2026年1月26日，一支由整合包中数位最富才华和经验的玩家组成的团队，仅用22天16小时45分钟就完成了一次完整的星门速通，创造了新的速通纪录。在同一次速通中，§aPxx500§r和§aAdam§r还达成了有记录以来首个“星门奥运冠军”（五门）成就。%n%n不过，这两项纪录都没能保持多久！速通玩家们卷土重来，于2026年10月5日再次完成了一次完整的星门速通，这次仅用了17天15小时28分钟。就在一天后，另一场独立进行的TeuTeuLand挑战也宣告完成，让§aAdam§r成为了世界上首位达成“职业戒网瘾大师”（六门）成就的玩家！%n%n在单人挑战方面，首个单人GTNH: Gods（三门）成由于2025年7月2日由§aSintken§r达成，第二个则在不久后的2025年7月24日由§aLordPeverell§r达成。%n%nP.S.：这是一如既往的更新名单：%n-物质操纵者%n-离心中枢%n-大型强子对撞机%n-LATEX%n-纳米芯片组装综合体%n-玻色-爱因斯坦凝聚态组装线%n-异星铸造塔%n-太阳能板制造厂%n-T4纳米锻炉%n-鸿蒙之眼保底机制%n-超级库存补充器[/note]%n%n§2P.S.：以防你好奇，2.7是最后一个需要制作两套星门才能认证完成挑战的版本。到了2.8版本，这项要求降低为一套星门。但为了完成这个任务，你仍然需要制作相当于两套星门的材料，因为这两个版本之间星门的配方并没有变化。%n%n抱歉啦，任务大师们 :P§r
 
 
 ## Quest Line: Feeding Yourself
