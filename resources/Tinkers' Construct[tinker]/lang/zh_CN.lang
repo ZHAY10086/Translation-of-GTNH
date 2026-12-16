@@ -91,7 +91,7 @@ block.brownstone.smooth.chiseled.slab.name=錾制褐岩砖块台阶
 tile.Decoration.Brick.name=砖
 tile.Decoration.BrickMetal.name=金属砖块
 block.brick.obsidian.name=黑曜石砖块
-block.brick.sandstone.name=沙石砖块
+block.brick.sandstone.name=砂岩砖块
 block.brick.netherrack.name=下界岩砖块
 block.brick.iron.name=铁砖块
 block.brick.gold.name=金砖块
@@ -111,7 +111,7 @@ block.brick.manyullyn.name=玛玉灵砖块
 
 tile.Decoration.BrickFancy.name=精致砖块
 block.fancybrick.obsidian.name=精致黑曜石砖块
-block.fancybrick.sandstone.name=精致沙石砖块
+block.fancybrick.sandstone.name=精致砂岩砖块
 block.fancybrick.netherrack.name=精致下界岩砖块
 block.fancybrick.iron.name=精致铁砖块
 block.fancybrick.gold.name=精致金砖块

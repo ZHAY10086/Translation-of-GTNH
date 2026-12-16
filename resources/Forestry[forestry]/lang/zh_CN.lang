@@ -524,7 +524,7 @@ item.cratedResin.name=装箱的黏性树脂
 item.cratedRoyalJelly.name=装箱的蜂王浆
 item.cratedRubber.name=装箱的橡胶
 item.cratedSand.name=装箱的沙子
-item.cratedSandstone.name=装箱的沙石
+item.cratedSandstone.name=装箱的砂岩
 item.cratedSaplings.name=装箱的橡树树苗
 item.cratedScrap.name=装箱的碎片
 item.cratedSeeds.name=装箱的种子
@@ -1031,7 +1031,7 @@ for.errors.noCircuitLayout.help=根据当前游戏设置无可用的农场设计
 
 # FARMS
 for.errors.noFarmland.desc=无农田
-for.errors.noFarmland.help=用光滑沙石，砖块，或者石砖来搭建一个用以建立农场的平台。
+for.errors.noFarmland.help=用光滑砂岩，砖块，或者石砖来搭建一个用以建立农场的平台。
 for.errors.noFertilizer.desc=无肥料
 for.errors.noFertilizer.help=农场需要使用肥料来驱动，靠堆肥不足以驱动。
 for.errors.noLiquid.desc=缺水
@@ -1555,7 +1555,7 @@ for.hints.circuitboard.desc=使用你的电烙铁来变换农场的类型！
 for.hints.circuitboard.tag=多功能农场！
 for.hints.farmgui.desc=土壤放入左边的格子里，而种子/树苗则放到一般位于右上方的合适格子中。
 for.hints.farmgui.tag=土壤向左，种子靠右！
-for.hints.farmland.desc=用光滑沙石，砖块，或者石砖来搭建一个用以建立农场的平台。
+for.hints.farmland.desc=用光滑砂岩，砖块，或者石砖来搭建一个用以建立农场的平台。
 for.hints.farmland.tag=搭建属于你的农场！
 for.hints.fertilizer.desc=除了果园各种农场都需要肥料，不能使用堆肥。
 for.hints.fertilizer.tag=需要肥料！

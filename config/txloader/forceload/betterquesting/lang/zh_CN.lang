@@ -2313,7 +2313,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHEw.desc=4000桶还不够？想存够烧
 
 # Quest: Teflon Don
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHFA.name=§5§l三不沾先生
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHFA.desc=你只需几步即可制造出聚四氟乙烯。%n%n第一步是制作氢氟酸。如果你还没能登上月球，最好的氟来源可能是电解冰晶石。其他的选项有在化工厂里处理沙子或沙石来获得氟石矿石；离心石粉或黑色花岗岩粉获得的黑云母粉也可电解出氟。你还能从锂云母（来自盐矿脉）或云母中获得少量氟。  将所得的氟与氢反应，你就会获得氢氟酸。%n%n如果你已经到访过月球，也可以直接处理氟碳镧铈矿。%n%n§6已经能自动化生产聚四氟乙烯了？手持128个聚四氟乙烯片来跳过该任务。%n%n[note]中文wiki 氟产线：  §1§n[url]https://gtnh.huijiwiki.com/p/808[/url]§r[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHFA.desc=你只需几步即可制造出聚四氟乙烯。%n%n第一步是制作氢氟酸。如果你还没能登上月球，最好的氟来源可能是电解冰晶石。其他的选项有在化工厂里处理沙子或砂岩来获得氟石矿石；离心石粉或黑色花岗岩粉获得的黑云母粉也可电解出氟。你还能从锂云母（来自盐矿脉）或云母中获得少量氟。  将所得的氟与氢反应，你就会获得氢氟酸。%n%n如果你已经到访过月球，也可以直接处理氟碳镧铈矿。%n%n§6已经能自动化生产聚四氟乙烯了？手持128个聚四氟乙烯片来跳过该任务。%n%n[note]中文wiki 氟产线：  §1§n[url]https://gtnh.huijiwiki.com/p/808[/url]§r[/note]
 
 # Quest: Chloroform
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHFQ.name=§5§l氯仿
@@ -6311,7 +6311,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAG9w.desc=你的马甲可以配备一些�
 
 # Quest: "Oh, Magic" Armor
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHLw.name=“噢，魔法”装甲
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHLw.desc=铁木盔甲是一种魔法盔甲，会附有一些特殊的附魔。头盔附有水下速掘I,靴子附有摔落保护I,胸甲和护腿附有保护I.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHLw.desc=铁木盔甲是一种魔法盔甲，会附有一些特殊的附魔。头盔附有水下速掘 I,靴子附有摔落保护 I,胸甲和护腿附有保护 I.
 
 # Quest: Armor of the Dead
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHOA.name=灵魂护甲
@@ -14063,7 +14063,7 @@ betterquesting.quest.FiNzfQEmSlOHb8fuC-FWBw.desc=最好的香灰%n%n§d紫香粉
 
 # Quest: Ritual of Gaia's Transformation
 betterquesting.quest.Lljg4YMJTmKDgqRzk2yrzw.name=盖亚仪式
-betterquesting.quest.Lljg4YMJTmKDgqRzk2yrzw.desc=§5盖亚仪式§r是血魔法的生态群系转换方法。它由116个仪式石组成，包含薄暮仪式石，并且需要§9[觉醒]激活水晶§r。%n%n要使用这个仪式，只需激活它，它便能转换最大§221x21§r区域内的群系。%n%n如果你想要改变仪式所转换的群系，需要使用奥术基柱。仪式以0.5湿度和0.5温度开始，随后消耗奥术基柱上的物品来增减以上数值。它初始也具有两个方向上各0.1的可接受范围。%n%n以下是可以调整这些数值的物品：%n- 沙子 -> 湿度 -0.1%n- 沙石 -> 湿度 -0.2%n- 下界岩 -> 湿度 -0.4%n- 青金石 -> 湿度 +0.1%n- 水桶 -> 湿度 +0.2%n- 青金石块 -> 湿度+0.4%n- 煤炭 -> 温度+0.1%n- 煤炭块 -> 温度+0.2%n- 熔岩桶 -> 温度 +0.4%n- 雪球 -> 温度-0.1%n- 雪块 -> 温度-0.2%n- 冰块 -> 温度-0.4%n%n使用以上物品达到你所需的环境后，仪式会据此转化出一个群系。如果有多个具有该温湿度数值的群系，你可以使用羊毛来指定具体群系，至多支持17个冲突的群系。如果群系找不到合适的群系，它会默认产生平原群系。%n%n一些炫酷的选项包括但不限于：%n- Sky （即末地） -> 橙色羊毛%n- Eldritch -> 青色羊毛%n- Eerie -> 浅灰色羊毛%n- TF Forest -> 粉色羊毛%n- Sacred Springs -> 黄色羊毛%n- Tainted Land -> 蓝色或紫色羊毛%n- Moon -> 0%% 湿度， 无羊毛%n- Mars Flat -> 0%% 湿度， 白色羊毛%n- Asteroids -> 0%% 湿度， 橙色羊毛%n- Space -> 0%% 湿度， 品红色羊毛%n- Toxic Everglades -> 70%% 湿度， 无羊毛%n%n[note]要在客户端正确显示群系改变，你可能需要重新登录。[/note]
+betterquesting.quest.Lljg4YMJTmKDgqRzk2yrzw.desc=§5盖亚仪式§r是血魔法的生态群系转换方法。它由116个仪式石组成，包含薄暮仪式石，并且需要§9[觉醒]激活水晶§r。%n%n要使用这个仪式，只需激活它，它便能转换最大§221x21§r区域内的群系。%n%n如果你想要改变仪式所转换的群系，需要使用奥术基柱。仪式以0.5湿度和0.5温度开始，随后消耗奥术基柱上的物品来增减以上数值。它初始也具有两个方向上各0.1的可接受范围。%n%n以下是可以调整这些数值的物品：%n- 沙子 -> 湿度 -0.1%n- 砂岩 -> 湿度 -0.2%n- 下界岩 -> 湿度 -0.4%n- 青金石 -> 湿度 +0.1%n- 水桶 -> 湿度 +0.2%n- 青金石块 -> 湿度+0.4%n- 煤炭 -> 温度+0.1%n- 煤炭块 -> 温度+0.2%n- 熔岩桶 -> 温度 +0.4%n- 雪球 -> 温度-0.1%n- 雪块 -> 温度-0.2%n- 冰块 -> 温度-0.4%n%n使用以上物品达到你所需的环境后，仪式会据此转化出一个群系。如果有多个具有该温湿度数值的群系，你可以使用羊毛来指定具体群系，至多支持17个冲突的群系。如果群系找不到合适的群系，它会默认产生平原群系。%n%n一些炫酷的选项包括但不限于：%n- Sky （即末地） -> 橙色羊毛%n- Eldritch -> 青色羊毛%n- Eerie -> 浅灰色羊毛%n- TF Forest -> 粉色羊毛%n- Sacred Springs -> 黄色羊毛%n- Tainted Land -> 蓝色或紫色羊毛%n- Moon -> 0%% 湿度， 无羊毛%n- Mars Flat -> 0%% 湿度， 白色羊毛%n- Asteroids -> 0%% 湿度， 橙色羊毛%n- Space -> 0%% 湿度， 品红色羊毛%n- Toxic Everglades -> 70%% 湿度， 无羊毛%n%n[note]要在客户端正确显示群系改变，你可能需要重新登录。[/note]
 
 # Quest: Smelling Even Better
 betterquesting.quest.MFGBdpO5TH6jRZXJSQistA.name=兄弟你好香

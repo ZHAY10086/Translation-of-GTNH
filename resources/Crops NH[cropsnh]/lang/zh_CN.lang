@@ -678,7 +678,7 @@ cropsnh_growthReq.maxLight.format=需要亮度等级为 %1$s 以下
 cropsnh_growthReq.maxLight.format.nei=需要亮度等级为 %1$s 以下
 # Vanilla Stone Lily Growth Requirements
 cropsnh_growthReq.subSoil.stone=需要在其下方放置石制方块才能生长
-cropsnh_growthReq.subSoil.sand=需要在其下方放置沙子或沙石才能生长
+cropsnh_growthReq.subSoil.sand=需要在其下方放置沙子或砂岩才能生长
 cropsnh_growthReq.subSoil.clay=需要在其下方放置黏土块或陶瓦才能生长
 cropsnh_growthReq.subSoil.soulSand=需要在其下方放置灵魂沙才能生长
 cropsnh_growthReq.subSoil.netherrack=需要在其下方放置下界岩才能生长

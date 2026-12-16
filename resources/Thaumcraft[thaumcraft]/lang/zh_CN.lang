@@ -1098,7 +1098,7 @@ tc.research_page.FOCUSSHOCK.1=这种法杖核心能够汇聚元素能量形成�
 #
 tc.research_name.FOCUSEXCAVATION=法杖核心：采掘
 tc.research_text.FOCUSEXCAVATION=大地惊骇
-tc.research_page.FOCUSEXCAVATION.1=这种法杖核心能够将法杖变成可以轻松移动泥土沙石的工具。<BR>将这种工具指向你想挖掘的地方，让魔法完成剩下的所有事情。更坚硬的材料将会花费更长的时间，除了泥土，石头和常见材料外的东西也会更花时间。
+tc.research_page.FOCUSEXCAVATION.1=这种法杖核心能够将法杖变成可以轻松移动泥土砂岩的工具。<BR>将这种工具指向你想挖掘的地方，让魔法完成剩下的所有事情。更坚硬的材料将会花费更长的时间，除了泥土，石头和常见材料外的东西也会更花时间。
 #
 tc.research_name.FOCUSTRADE=法杖核心：更替
 tc.research_text.FOCUSTRADE=这个换成那个

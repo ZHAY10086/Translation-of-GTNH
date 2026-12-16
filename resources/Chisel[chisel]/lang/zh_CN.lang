@@ -1261,7 +1261,7 @@ tile.diamond.14.desc=钻石矿石砖块
 tile.diamond.15.desc=錾制钻石矿石砖块
 
 #Snakestone
-tile.chisel.snakestoneSand.name=蛇纹沙石
+tile.chisel.snakestoneSand.name=蛇纹砂岩
 tile.chisel.snakestoneStone.name=蛇纹石头
 tile.chisel.obsidianSnakestone.name=蛇纹黑曜石
 
@@ -1288,35 +1288,35 @@ tile.glass2.0.desc=非对称式格栅铅框玻璃
 tile.glass2.1.desc=现代玻璃
 
 #Sandstone
-tile.chisel.sandstone.name=沙石
-tile.chisel.sandstone2.name=沙石
+tile.chisel.sandstone.name=砂岩
+tile.chisel.sandstone2.name=砂岩
 
-tile.sandstone.0.desc=雕文沙石
+tile.sandstone.0.desc=雕文砂岩
 tile.sandstone.1.desc=沙圆石
-tile.sandstone.2.desc=沙石苦力怕
+tile.sandstone.2.desc=砂岩苦力怕
 
-tile.sandstone.3.desc=褪色沙石
-tile.sandstone.4.desc=沙石柱
-tile.sandstone.5.desc=沙石柱顶石
-tile.sandstone.6.desc=矮式沙石柱
-tile.sandstone.7.desc=沙石柱基石
-tile.sandstone.8.desc=光滑又平整的沙石
-tile.sandstone.9.desc=抛光沙石柱顶石
-tile.sandstone.10.desc=抛光矮式沙石柱
-tile.sandstone.11.desc=抛光沙石柱基石
-tile.sandstone.12.desc=沙石块
-tile.sandstone.13.desc=方砖沙石
-tile.sandstone.14.desc=镶嵌图案沙石
-tile.sandstone.15.desc=层叠沙石瓷砖
-tile.sandstone.16.desc=沙石砖块
-tile.sandstone.17.desc=光滑平整的沙石
-tile.sandstone.18.desc=镶金沙石
-tile.sandstone.19.desc=镶金沙石柱
-tile.sandstone.20.desc=錾制镶金沙石
+tile.sandstone.3.desc=褪色砂岩
+tile.sandstone.4.desc=砂岩柱
+tile.sandstone.5.desc=砂岩柱顶石
+tile.sandstone.6.desc=矮式砂岩柱
+tile.sandstone.7.desc=砂岩柱基石
+tile.sandstone.8.desc=光滑又平整的砂岩
+tile.sandstone.9.desc=抛光砂岩柱顶石
+tile.sandstone.10.desc=抛光矮式砂岩柱
+tile.sandstone.11.desc=抛光砂岩柱基石
+tile.sandstone.12.desc=砂岩块
+tile.sandstone.13.desc=方砖砂岩
+tile.sandstone.14.desc=镶嵌图案砂岩
+tile.sandstone.15.desc=层叠砂岩瓷砖
+tile.sandstone.16.desc=砂岩砖块
+tile.sandstone.17.desc=光滑平整的砂岩
+tile.sandstone.18.desc=镶金砂岩
+tile.sandstone.19.desc=镶金砂岩柱
+tile.sandstone.20.desc=錾制镶金砂岩
 
 #Sandstone scribbles
-tile.chisel.sandstone_scribbles.name=刻文沙石
-tile.sandstoneScribbles.desc=刻文沙石
+tile.chisel.sandstone_scribbles.name=刻文砂岩
+tile.sandstoneScribbles.desc=刻文砂岩
 
 #Concrete
 tile.chisel.concrete.name=混凝土

@@ -629,7 +629,7 @@ witchery.infuse.nocharges=魔力不足无法使用该能力。
 item.witchery:ingredient.brewSolidStone.name=固化之酿（石头）
 item.witchery:ingredient.brewSolidDirt.name=固化之酿（泥土）
 item.witchery:ingredient.brewSolidSand.name=固化之酿（沙子）
-item.witchery:ingredient.brewSolidSandstone.name=固化之酿（沙石）
+item.witchery:ingredient.brewSolidSandstone.name=固化之酿（砂岩）
 item.witchery:ingredient.brewSolidErosion.name=固化之酿（侵蚀）
 item.witchery:ingredient.brewHollowTears.name=虚伪泪水之酿
 item.witchery:ingredient.brewSubstitution.name=置换之酿
@@ -647,7 +647,7 @@ item.witchery:spectralstone.name=幽魂石
 
 item.witchery:buckethollowtears.name=虚伪泪水桶
 
-witchery.brew.solidification=用石头，沙子，沙石或侵蚀之酿来替代泥土。
+witchery.brew.solidification=用石头，沙子，砂岩或侵蚀之酿来替代泥土。
 
 tile.witchery:wormwood.name=苦艾
 
