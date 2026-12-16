@@ -51,7 +51,7 @@ navigation:
 | 0(LV) | 铝 | <ItemLink id="TwilightForest:item.nagaScale" showIcon="left" /> | LV |
 | 1(MV) | 不锈钢 | <ItemLink id="dreamcraft:LichBone" showIcon="left" /> | MV |
 | 2(HV) | 充能合金 | <ItemLink id="dreamcraft:LichBone" showIcon="left" /> | MV |
-| 3(EV) | 脉冲合金 | <ItemLink id="TwilightForest:item.fieryBlood" showIcon="left" /> | HV |
+| 3(EV) | 振动合金 | <ItemLink id="TwilightForest:item.fieryBlood" showIcon="left" /> | HV |
 | 4(IV) | 钨钢 | <ItemLink id="TwilightForest:item.fieryTears" showIcon="left" /> | EV |
 | 5(LuV) | 末影(TE) | <ItemLink id="TwilightForest:item.carminite" showIcon="left" /> | EV |
 | 6(ZPM) | 奥利哈钢 | <ItemLink id="TwilightForest:item.carminite" showIcon="left" /> | EV |

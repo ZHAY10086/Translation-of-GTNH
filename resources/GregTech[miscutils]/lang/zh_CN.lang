@@ -97,11 +97,11 @@ item.frameUseless.name=无用框架
 # IC2 stuff
 item.itemEnergeticRotorBlade.name=充能合金扇叶
 item.itemTungstenSteelRotorBlade.name=钨钢扇叶
-item.itemVibrantRotorBlade.name=脉冲合金扇叶
+item.itemVibrantRotorBlade.name=振动合金扇叶
 item.itemIridiumRotorBlade.name=铱扇叶
 item.itemEnergeticShaft.name=充能合金轴
 item.itemTungstenSteelShaft.name=钨钢轴
-item.itemVibrantShaft.name=脉冲合金轴
+item.itemVibrantShaft.name=振动合金轴
 item.itemIridiumShaft.name=铱轴
 item.itemMagnaliumRotorBlade.name=镁铝合金扇叶
 item.itemUltimetRotorBlade.name=哈氏合金扇叶
@@ -114,7 +114,7 @@ ic2.itemArmorRubBootsEx.name=高级防化靴子
 ic2.itemEnergeticRotor.name=动能齿轮箱转子（充能合金）
 ic2.itemIridiumRotor.name=动能齿轮箱转子（铱）
 ic2.itemTungstenSteelRotor.name=动能齿轮箱转子（钨钢）
-ic2.itemVibrantRotor.name=动能齿轮箱转子（脉冲合金）
+ic2.itemVibrantRotor.name=动能齿轮箱转子（振动合金）
 
 
 # Misc Items
@@ -1821,9 +1821,9 @@ item.itemDustTinyPulsatingIron.name=小撮脉冲铁粉
 item.itemDustEnergeticAlloy.name=充能合金粉
 item.itemDustSmallEnergeticAlloy.name=小堆充能合金粉
 item.itemDustTinyEnergeticAlloy.name=小撮充能合金粉
-item.itemDustVibrantAlloy.name=脉冲合金粉
-item.itemDustSmallVibrantAlloy.name=小堆脉冲合金粉
-item.itemDustTinyVibrantAlloy.name=小撮脉冲合金粉
+item.itemDustVibrantAlloy.name=振动合金粉
+item.itemDustSmallVibrantAlloy.name=小堆振动合金粉
+item.itemDustTinyVibrantAlloy.name=小撮振动合金粉
 item.itemDustConductiveIron.name=导电铁粉
 item.itemDustSmallConductiveIron.name=小堆导电铁粉
 item.itemDustTinyConductiveIron.name=小撮导电铁粉
@@ -1832,7 +1832,7 @@ item.itemPlateRedstoneAlloy.name=红石合金板
 item.itemPlateElectricalSteel.name=磁钢板
 item.itemPlatePhasedIron.name=相移铁板
 item.itemPlateEnergeticAlloy.name=充能合金板
-item.itemPlateVibrantAlloy.name=脉冲合金板
+item.itemPlateVibrantAlloy.name=振动合金板
 item.itemPlateConductiveIron.name=导电铁板
 item.itemPlateBlutonium.name=蓝钚板
 item.itemPlateCyanite.name=蓝晶石板
