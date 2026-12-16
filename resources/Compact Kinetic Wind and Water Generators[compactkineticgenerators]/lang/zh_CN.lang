@@ -16,7 +16,7 @@ tile.ckg:BlockCkg10.name=高阶动能发电机
 tile.ckg:BlockCkg11.name=超高阶动能发电机
 
 # Item
-item.compactkineticgenerators:IridiumRotor.name=铱转子
+item.compactkineticgenerators:IridiumRotor.name=动能齿轮箱转子（铱）
 item.compactkineticgenerators:IridiumBlade.name=铱扇叶
 
 # tooltip

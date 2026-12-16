@@ -111,10 +111,10 @@ ic2.itemArmorHazmatChestplateEx.name=高级防化服
 ic2.itemArmorHazmatHelmetEx.name=高级防化头盔
 ic2.itemArmorHazmatLeggingsEx.name=高级防化护腿
 ic2.itemArmorRubBootsEx.name=高级防化靴子
-ic2.itemEnergeticRotor.name=充能合金转子
-ic2.itemIridiumRotor.name=铱转子
-ic2.itemTungstenSteelRotor.name=钨钢转子
-ic2.itemVibrantRotor.name=脉冲合金转子
+ic2.itemEnergeticRotor.name=动能齿轮箱转子（充能合金）
+ic2.itemIridiumRotor.name=动能齿轮箱转子（铱）
+ic2.itemTungstenSteelRotor.name=动能齿轮箱转子（钨钢）
+ic2.itemVibrantRotor.name=动能齿轮箱转子（脉冲合金）
 
 
 # Misc Items
