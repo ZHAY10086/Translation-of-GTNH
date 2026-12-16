@@ -6278,16 +6278,16 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFSA.name=护目镜 > 9000
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFSA.desc=这副特殊的护目镜在你于阳光下漫步时会自行充电。多么方便！
 
 # Quest: Compressed Steel Armor
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFog.name=航天钢护甲
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFog.desc=航天钢护甲比钢护甲更耐用。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFog.name=压缩钢护甲
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFog.desc=压缩钢护甲比钢护甲更耐用。
 
 # Quest: Compressed Desh Armor
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFow.name=航天戴斯护甲
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFow.desc=航天戴斯护甲比航天钢护甲更耐用。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFow.name=压缩戴斯护甲
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFow.desc=压缩戴斯护甲比压缩钢护甲更耐用。
 
 # Quest: Compressed Titanium Armor
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFpA.name=航天钛护甲
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFpA.desc=航天钛护甲比航天钢护甲更耐用。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFpA.name=压缩钛护甲
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFpA.desc=压缩钛护甲比压缩钢护甲更耐用。
 
 # Quest: Traveller's Wings Upgrades
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG-A.name=旅行者之翼升级
@@ -9201,7 +9201,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADKw.desc=每枚火箭都需要一台控�
 
 # Quest: Tier 1 Heavy Duty Plates
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADLA.name=1阶重型装甲板
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADLA.desc=火箭的主箭体需要使用重型装甲板来制作。让我们用航天铝板、航天钢板、航天青铜板这些材料来制作37个。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADLA.desc=火箭的主箭体需要使用重型装甲板来制作。让我们用压缩铝板、压缩钢板、压缩青铜板这些材料来制作37个。
 
 # Quest: Rocket Nose Cone
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADLQ.name=火箭鼻锥
@@ -9309,7 +9309,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFWw.desc=液态氧气罐是补充氧气�
 
 # Quest: Tier 4 Heavy Duty Plates
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAF_A.name=4阶重型装甲板
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAF_A.desc=火箭的主箭体需要重型装甲板。 让我们用3阶重型装甲板和航天冰板制作13个4阶重型装甲板。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAF_A.desc=火箭的主箭体需要重型装甲板。 让我们用3阶重型装甲板和压缩冰板制作13个4阶重型装甲板。
 
 # Quest: Rocket Tier 4
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAF_w.name=4阶火箭
@@ -9369,7 +9369,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFnw.desc=你决定在月球上停留更�
 
 # Quest: Oxygen Bubble Distributor
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFoA.name=氧气分配器
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFoA.desc=氧气分配器从氧气收集器中吸取氧气，并产生氧气气泡，提供一个安全呼吸的区域，无需供氧装备。 气泡是围绕分配器的球体，能穿过墙壁（或任何方块）。 或者，你可以使用氧气供给器（需要航天戴斯板）将氧气留在房间内。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFoA.desc=氧气分配器从氧气收集器中吸取氧气，并产生氧气气泡，提供一个安全呼吸的区域，无需供氧装备。 气泡是围绕分配器的球体，能穿过墙壁（或任何方块）。 或者，你可以使用氧气供给器（需要压缩戴斯板）将氧气留在房间内。
 
 # Quest: Space Torches
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFoQ.name=太空火把
@@ -9481,7 +9481,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAGuw.desc=前往木卫一地牢，获取5
 
 # Quest: Tier 5 Heavy Duty Plates
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGvA.name=5阶重型装甲板
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAGvA.desc=火箭的主箭体需要重型装甲板。 让我们用4阶重型装甲板和航天量子板制作61个5阶重型装甲板。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAGvA.desc=火箭的主箭体需要重型装甲板。 让我们用4阶重型装甲板和压缩量子板制作61个5阶重型装甲板。
 
 # Quest: Tier 5 Control Computer
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGvQ.name=5阶火箭控制电脑
@@ -9549,7 +9549,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJXA.desc=过氧化氢需在GT++化工厂
 
 # Quest: Tier 6 Heavy Duty Plates
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKTw.name=6阶重型装甲板
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKTw.desc=火箭的主箭体需要重型装甲板。 让我们用5阶板和航天奥利哈钢铅板制作13个6阶重型装甲板。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKTw.desc=火箭的主箭体需要重型装甲板。 让我们用5阶板和压缩奥利哈钢铅板制作13个6阶重型装甲板。
 
 # Quest: Rocket Tier 6
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKUA.name=6阶火箭
@@ -9557,7 +9557,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKUA.desc=有了6阶火箭，你就能登
 
 # Quest: Tier 7 Heavy Duty Plates
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKUQ.name=7阶重型装甲板
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKUQ.desc=火箭的主箭体需要重型装甲板。 让我们用6阶板和航天神秘水晶板制作79个7阶重型装甲板。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKUQ.desc=火箭的主箭体需要重型装甲板。 让我们用6阶板和压缩神秘水晶板制作79个7阶重型装甲板。
 
 # Quest: Rocket Tier 7
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKUg.name=7阶火箭
@@ -9565,7 +9565,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKUg.desc=有了7阶火箭，你现在能
 
 # Quest: Tier 8 Heavy Duty Plates
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKUw.name=8阶重型装甲板
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKUw.desc=火箭的主箭体需要重型装甲板。 让我们用7阶板和航天黑钚板制作19个8阶重型装甲板。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKUw.desc=火箭的主箭体需要重型装甲板。 让我们用7阶板和压缩黑钚板制作19个8阶重型装甲板。
 
 # Quest: Rocket Tier 8
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKVA.name=8阶火箭

@@ -150,7 +150,7 @@ tile.isotopeGeneratorAdvanced.name=进阶放射性同位素发电机
 tile.isotopeGenerator.description=利用核材料衰变产生的热量发电。能量产生效率取决于外部温度，温度越高，产生的能量越少。由于所用同位素的半衰期较长，可以认为这种发电机用之不竭。
 
 item.baseItem.name=资源
-item.baseItem.compressedGold.name=航天金板
+item.baseItem.compressedGold.name=压缩金板
 item.baseItem.goldFoil.name=金箔
 item.baseItem.transformer.name=变压器
 item.baseItem.waferEnder.name=末影晶圆
