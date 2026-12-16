@@ -167,7 +167,7 @@ enderio.binderComposite.name=黏合胚料
 enderio.phasedIronNugget.name=脉冲铁粒
 tile.blockDarkIronBars.name=玄钢栅栏
 tile.blockSoulariumBars.name=魂金栅栏
-tile.blockEndSteelBars.name=末影钢栅栏
+tile.blockEndSteelBars.name=末地钢栅栏
 tile.blockEndermanSkull.name=末影人头颅
 tile.blockEndermanSkull.base.name=末影人头
 tile.blockEndermanSkull.reanimated.name=复苏末影人头
@@ -241,7 +241,7 @@ item.itemMachinePart.name=机械零件
 enderio.machineChassi.name=机器框架
 enderio.basicGear.name=基础齿轮
 enderio.soulMachineChassi.name=灵魂机器框架
-enderio.endSteelMachineChassi.name=末影钢机器框架
+enderio.endSteelMachineChassi.name=末地钢机器框架
 enderio.pulsatingCrystal.name=脉冲晶体
 enderio.vibrantCrystal.name=振动晶体
 enderio.enderCrystal.name=末影晶体
@@ -257,7 +257,7 @@ enderio.redstoneGrindingBall.name=红石合金磨球
 enderio.conductiveGrindingBall.name=导电铁磨球
 enderio.pulsatingGrindingBall.name=脉冲铁磨球
 enderio.soulariumGrindingBall.name=魂金磨球
-enderio.endSteelGrindingBall.name=末影钢磨球
+enderio.endSteelGrindingBall.name=末地钢磨球
 
 enderio.darkGrindingBall.tooltip.detailed.line1=SAG磨粉机磨球
 enderio.darkGrindingBall.tooltip.detailed.line2=最大输出
@@ -292,8 +292,8 @@ enderio.phasedIron.name=脉冲铁锭
 enderio.vibrantNugget.name=振动合金粒
 enderio.darkSteel.name=玄钢锭
 enderio.soularium.name=魂金锭
-enderio.endSteel.name=末影钢锭
-enderio.endSteelNugget.name=末影钢粒
+enderio.endSteel.name=末地钢锭
+enderio.endSteelNugget.name=末地钢粒
 
 item.itemAlloyEndergy.name=合金
 enderio.crudeSteel.name=复合黏土
@@ -329,7 +329,7 @@ enderio.phasedIron_ball.name=脉冲铁磨球
 enderio.vibrantNugget_ball.name=振动合金磨球
 enderio.darkSteel_ball.name=玄钢磨球
 enderio.soularium_ball.name=魂金磨球
-enderio.endSteel_ball.name=末影钢磨球
+enderio.endSteel_ball.name=末地钢磨球
 
 tile.blockIngotStorage.name=金属块
 tile.enderio.electricalSteel.name=磁钢块
@@ -341,7 +341,7 @@ tile.enderio.phasedIron.name=脉冲铁块
 tile.enderio.vibrantNugget.name=振动合金粒块
 tile.enderio.darkSteel.name=玄钢块
 tile.enderio.soularium.name=魂金块
-tile.enderio.endSteel.name=末影钢块
+tile.enderio.endSteel.name=末地钢块
 
 tile.blockIngotStorageEndergy.name=合金块
 tile.enderio.crudeSteel.name=复合黏土块
@@ -877,13 +877,13 @@ item.darkSteel_axe.name=玄钢斧
 item.darkSteel_shears.name=玄钢剪
 
 #End Steel
-item.endSteel_helmet.name=末影钢头盔
-item.endSteel_chestplate.name=末影钢胸甲
-item.endSteel_leggings.name=末影钢护腿
-item.endSteel_boots.name=末影钢靴子
+item.endSteel_helmet.name=末地钢头盔
+item.endSteel_chestplate.name=末地钢胸甲
+item.endSteel_leggings.name=末地钢护腿
+item.endSteel_boots.name=末地钢靴子
 item.endSteel_sword.name=终结之剑 MK-II
-item.endSteel_pickaxe.name=末影钢镐
-item.endSteel_axe.name=末影钢斧
+item.endSteel_pickaxe.name=末地钢镐
+item.endSteel_axe.name=末地钢斧
 
 #Stellar
 item.stellar_helmet.name=恒星合金头盔
