@@ -31,6 +31,13 @@ tile.netherStalk.name=下界疣
 tile.stairsNetherBrick.name=下界砖楼梯
 tile.stoneSlab.netherBrick.name=下界砖台阶
 
+tile.sandStone.chiseled.name=錾制砂岩
+tile.sandStone.default.name=砂岩
+tile.sandStone.name=砂岩
+tile.sandStone.smooth.name=平滑砂岩
+tile.stairsSandStone.name=砂岩楼梯
+tile.stoneSlab.sand.name=砂岩台阶
+
 # 模组内容
 
 item.fieryIngot.name=炽热的钢锭
