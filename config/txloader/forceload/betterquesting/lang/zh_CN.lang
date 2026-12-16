@@ -1464,7 +1464,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAhg.desc=这可能是多种传输方式�
 
 # Quest: Yet Another Wrench
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAhw.name=§6§l另一种扳手
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAhw.desc=以太扳手不仅仅是一个普通的扳手。在握住它的同时，你可以在管道类型之间切换，允许你从许多渠道中移除一个特定类型的管道，按住Ctrl+滚动鼠标滚轮可以切换模式。即使你无法接触到管道的另一侧，Shift+左键也可以打开配置接口。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAhw.desc=耶塔扳手不仅仅是一个普通的扳手。在握住它的同时，你可以在管道类型之间切换，允许你从许多渠道中移除一个特定类型的管道，按住Ctrl+滚动鼠标滚轮可以切换模式。即使你无法接触到管道的另一侧，Shift+左键也可以打开配置接口。
 
 # Quest: Improving Conduits
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAiA.name=§6§l升级导管
@@ -1472,7 +1472,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAiA.desc=导管本身是非常棒的，�
 
 # Quest: Making Things Pretty
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAiQ.name=§6§l变得漂亮
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAiQ.desc=虽然导管本身已经很棒了，但如果你想的话，也可以隐藏它们。 有两种类型的导管框架，基础的和硬化的。 基础的简单易用，而硬化的能够抵御爆炸和工具的挖掘。 你得用以太扳手才能拆除它。%n%n你得先在喷涂机中对框架进行喷涂-在漆刷处放置你想要的外观方块，再在左侧放上框架。 当然，喷涂机需要供能。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAiQ.desc=虽然导管本身已经很棒了，但如果你想的话，也可以隐藏它们。 有两种类型的导管框架，基础的和硬化的。 基础的简单易用，而硬化的能够抵御爆炸和工具的挖掘。 你得用耶塔扳手才能拆除它。%n%n你得先在喷涂机中对框架进行喷涂-在漆刷处放置你想要的外观方块，再在左侧放上框架。 当然，喷涂机需要供能。
 
 # Quest: Come to the Dark Side...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAig.name=§6§l来到黑暗面……
@@ -1596,7 +1596,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACKQ.desc=当你能制造MV搅拌机之�
 
 # Quest: RF Batteries
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACXA.name=§6§l基础电容库
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACXA.desc=基础电容库是一种RF电池，可以存储RF能量。将多个电容库组成一个更大的结构可以存储更多的能量——它们将合并成一个电池。%n%n如果不想用GUI的话，你还可以用剪线钳或以太扳手修改电容库任意面的模式。其中一个模式可以显示输入/输出的RF,但这个模式要求电容库高宽比要高一点.(1:1时可能显示不完全)%n%n电容库非常适合与RF机器连接。虽然GT电线可以将EU转化为RF,但GT电线输电为每A整包输送.EIO的机器可以恰到好处地接收能量，但其他模组（比如基因工业）的机器却做不到，而是会浪费一包中的大部分电力，所以遇上非EIO机器需要用到RF,就用电容库来转换一下吧。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACXA.desc=基础电容库是一种RF电池，可以存储RF能量。将多个电容库组成一个更大的结构可以存储更多的能量——它们将合并成一个电池。%n%n如果不想用GUI的话，你还可以用剪线钳或耶塔扳手修改电容库任意面的模式。其中一个模式可以显示输入/输出的RF,但这个模式要求电容库高宽比要高一点.(1:1时可能显示不完全)%n%n电容库非常适合与RF机器连接。虽然GT电线可以将EU转化为RF,但GT电线输电为每A整包输送.EIO的机器可以恰到好处地接收能量，但其他模组（比如基因工业）的机器却做不到，而是会浪费一包中的大部分电力，所以遇上非EIO机器需要用到RF,就用电容库来转换一下吧。
 
 # Quest: Empty Plastic Board
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAD9w.name=§6§l塑料电路基板
@@ -2000,7 +2000,7 @@ betterquesting.quest.tXEXFIIvR42ZHpo6XIABkg.desc=MV车床并非项完全必要�
 
 # Quest: Conduit Probe
 betterquesting.quest.uNAVBi_eSNy8pRBGcjgHkg.name=§6§l导管探测器
-betterquesting.quest.uNAVBi_eSNy8pRBGcjgHkg.desc=导管探测器是末影接口导管网络管理和排障时的有力工具。%n%n它提供两种模式：%n%n• §l探测模式§r%n右击能量导管显示详细的网络信息%n右击物品导管以模拟你手中物品的运输%n右击红石导管以查看连接详情，包括接收和发送的红石信号强度%n%n• §l复制/粘贴模式§r%nShift+右键导管接口复制其设置%n右击另一根导管粘贴这些设置%n%n在需要管理使用统一设置的大量机器时非常有用，并能预防出错。%n%n切换模式的方式：Shift+滚轮，或者手拿探测器时按下§n以太扳手模式§r热键（默认未绑定）。
+betterquesting.quest.uNAVBi_eSNy8pRBGcjgHkg.desc=导管探测器是末影接口导管网络管理和排障时的有力工具。%n%n它提供两种模式：%n%n• §l探测模式§r%n右击能量导管显示详细的网络信息%n右击物品导管以模拟你手中物品的运输%n右击红石导管以查看连接详情，包括接收和发送的红石信号强度%n%n• §l复制/粘贴模式§r%nShift+右键导管接口复制其设置%n右击另一根导管粘贴这些设置%n%n在需要管理使用统一设置的大量机器时非常有用，并能预防出错。%n%n切换模式的方式：Shift+滚轮，或者手拿探测器时按下§n耶塔扳手模式§r热键（默认未绑定）。
 
 
 ## Quest Line: Tier 3 - HV

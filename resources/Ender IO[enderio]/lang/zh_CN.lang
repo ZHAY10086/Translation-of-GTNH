@@ -817,7 +817,7 @@ tile.blockPainter.tooltip.detailed.line5=玄钢压力板
 tile.blockPainter.tooltip.detailed.line6=旅行锚
 
 #Items
-item.itemYetaWrench.name=以太扳手
+item.itemYetaWrench.name=耶塔扳手
 item.itemYetaWrench.tooltip.detailed.line1=手持时隐藏导管框架
 item.itemYetaWrench.tooltip.detailed.line2=右击可立即
 item.itemYetaWrench.tooltip.detailed.line3=拆除机器与管道
@@ -1450,7 +1450,7 @@ enderio.keybind.soundlocator=声波定位
 enderio.keybind.speed=速度
 enderio.keybind.jump=跳跃
 enderio.keybind.stepassist=步行辅助
-enderio.keybind.yetawrenchmode=以太扳手模式
+enderio.keybind.yetawrenchmode=耶塔扳手模式
 enderio.keybind.magnet=电磁铁
 enderio.keybind.staffoftravelingtp=旅行权杖传送
 enderio.nei.alloysmelter=合金炉（Ender IO）
