@@ -243,7 +243,7 @@ enderio.basicGear.name=基础齿轮
 enderio.soulMachineChassi.name=灵魂机器框架
 enderio.endSteelMachineChassi.name=末影钢机器框架
 enderio.pulsatingCrystal.name=脉冲晶体
-enderio.vibrantCrystal.name=充能晶体
+enderio.vibrantCrystal.name=振动晶体
 enderio.enderCrystal.name=末影晶体
 enderio.attractorCrystal.name=诱引晶体
 enderio.weatherCrystal.name=天气晶体
@@ -315,7 +315,7 @@ enderio.vividAlloyGrindingBall.name=生动合金磨球
 
 enderio.precientCrystal.name=预知晶体
 enderio.pulsatingPowder.name=脉冲晶体粉
-enderio.vibrantPowder.name=充能晶体粉
+enderio.vibrantPowder.name=振动晶体粉
 enderio.enderCrystalPowder.name=末影晶体粉
 enderio.precientPowder.name=预知晶体粉
 

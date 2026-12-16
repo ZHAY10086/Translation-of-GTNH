@@ -2020,7 +2020,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAA2Q.name=§5§l私人维度
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA2Q.desc=厌倦了你基地里面的怪物？想在一些特别的地方来建造你的新家？比如一个私有维度？ 那么现在这就是你的机会！%n%n当你首次激活传送门时，你可以把这个私人维度设置成你想要的样子：可以是一个虚空世界，或是一个超平坦世界，可以由列表内的任意方块构成。%n%n请注意！ 完成世界的设置后，你就只能改变渲染设置了（Shift+右键传送门），比如天空颜色。%n%n只有服务器管理员为你解锁之后，你才可以再次编辑世界生成设置 （指令为/pspace allow-worldgen-change DIMID）。%n%n[note]PS：深渊世界也是一片虚空.[/note]%n%n§2如果你之前用的是UtilityWorlds这个mod的bug花园或bug虚空世界的话，现在这是个新mod，应该解决了大部分的已知问题（比如血魔法相关问题，等等）。
 
 # Quest: Vibrant Crystals
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAjQ.name=§5§l充能晶体
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAjQ.name=§5§l振动晶体
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAjQ.desc=制造谐振电容库需要这种神奇的晶体。同时升级玄钢制造的盔甲和工具也需要用到它。
 
 # Quest: Automated Crafting
@@ -2333,7 +2333,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHIA.desc=岩石切割机是一种自带�
 
 # Quest: Magnetic Personality
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHQg.name=§5§l私人磁铁
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHQg.desc=如果你没有从战利品袋里开到过电磁铁，那就用充能晶体做一个吧。在服务器中，如果你移动得太快，它就不能很好地工作，但它能使收获作物变得简单许多。%n%n[note]译者注：试试龙研的物品错位器吧，现在它的造价大幅度下调了。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHQg.desc=如果你没有从战利品袋里开到过电磁铁，那就用振动晶体做一个吧。在服务器中，如果你移动得太快，它就不能很好地工作，但它能使收获作物变得简单许多。%n%n[note]译者注：试试龙研的物品错位器吧，现在它的造价大幅度下调了。[/note]
 
 # Quest: LV Field Generator
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHTw.name=§5§lLV力场发生器
@@ -6203,7 +6203,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACtA.desc=将高级合金的强度与钢�
 
 # Quest: Dark Steel Armor Basic Upgrades
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAD3w.name=玄钢护甲基础升级
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAD3w.desc=为了升级玄钢护甲，你需要充能晶体和10级经验。 一些升级可以被直接应用，但更多高级升级需要先注能装甲。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAD3w.desc=为了升级玄钢护甲，你需要振动晶体和10级经验。 一些升级可以被直接应用，但更多高级升级需要先注能装甲。
 
 # Quest: Dark Steel Armor Advanced Upgrades
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAD5Q.name=玄钢护甲高级升级
@@ -14579,7 +14579,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACzg.desc=既然你已经制作了一些�
 
 # Quest: Dark Steel Tool and Weapon Basic Upgrades
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAD5g.name=§5§l玄钢工具和武器的基础升级
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAD5g.desc=为了升级一件玄钢工具或武器，你需要一个充能晶体和10级经验，还有你可靠的铁砧。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAD5g.desc=为了升级一件玄钢工具或武器，你需要一个振动晶体和10级经验，还有你可靠的铁砧。
 
 # Quest: Dark Steel Tool and Weapon Advanced Upgrades
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAD5w.name=§5§l玄钢工具和武器的高级升级
