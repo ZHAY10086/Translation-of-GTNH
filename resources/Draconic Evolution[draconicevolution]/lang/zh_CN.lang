@@ -151,7 +151,7 @@ msg.teleporterEntityDimensional.txt=§c你不能跨维度传送生物！
 msg.teleporterAlreadySet.txt=§c[错误]传送石只能被绑定到一个位置! 
 msg.teleporterOutOfFuel.txt=§c燃料耗尽! ! !
 msg.teleporterOutOfPearls.txt=§c末影珍珠耗尽! ! !
-msg.teleporterPlayerT1.txt=你需要一个更强大的传送符咒
+msg.teleporterPlayerT1.txt=你需要一个更强大的错位宝石
 msg.teleporterPlayerConsent.txt=玩家必须用潜行(Shift)同意他们
 msg.spawnerInfo1.txt=生物类型
 msg.spawnerInfo2.txt=需要玩家
@@ -563,7 +563,7 @@ gui.de.generator.main.title=发电机
 gui.de.dissEnchanter.main.title=祛魔台
 gui.de.draconiumChest.main.title=龙箱
 gui.de.upgradeModifier.main.title=升级调整器
-gui.de.dislocatorInhibitor.main.title=错位宝石抑制器
+gui.de.dislocatorInhibitor.main.title=错位器抑制器
 
 gui.de.playerDetector.whiteList=白名单
 gui.de.playerDetector.blackList=黑名单
