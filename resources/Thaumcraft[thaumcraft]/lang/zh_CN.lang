@@ -865,7 +865,7 @@ tc.aspect.help.corpus=肉块
 tc.research_category.BASICS=基本信息
 tc.research_category.THAUMATURGY=奇术
 tc.research_category.ALCHEMY=炼金术
-tc.research_category.ARTIFICE=炼化学
+tc.research_category.ARTIFICE=造物
 tc.research_category.GOLEMANCY=傀儡学
 tc.research_category.ELDRITCH=邪术学
 #  
@@ -1148,7 +1148,7 @@ tc.research_name.THAUMONOMICON=奇术秘典
 tc.research_text.THAUMONOMICON=知识的宝库
 tc.research_page.THAUMONOMICON.1=只需简单地对着放置下的书架轻轻挥舞你的法杖，就能制作出属于你的奇术秘典。<BR>奇术秘典将是奇术方面全面权威的参考秘典。它会列出你当前全部的研究发现，并且在大体上（但并不确保你完全了解仍然有多少未知可供探索寻觅）让你对仍然有多少可以研究的内容有一个总的印象。<BR>每当你阅读了记录新研究成果的卷轴，它会自动把相关内容添加记录到秘典中。建议在右键使用卷轴时适当留意下其研究需要的源质（正常情况下使用过的卷轴会消失），这些知识可能对你的朋友有所帮助。这样你就可以自由浏览这些研究发现相关的合成以及一些细致的信息。
 #
-tc.research_name.CRUCIBLE=坩埚
+tc.research_name.CRUCIBLE=炼金术
 tc.research_text.CRUCIBLE=沸腾并且冒着泡
 tc.research_page.CRUCIBLE.1=只需对着放置在地上的普通炼药锅使用你的法杖，你就能得到这种具有魔力的坩埚。<BR>坩埚对奇术使来说是重要的工具。它能够让你将常态的物品分解成其蕴含的源质并且如你所愿地组合。<BR>坩埚需要放置在一个长久热源的上方（用打火石点燃下界岩来构建）并且装满水。当水开始沸腾并冒着气泡的时候可以向其中投掷物品，这样物品就会分解破坏成基本源质。<BR>如果坩埚中源质组合符合特定搭配，
 tc.research_page.CRUCIBLE.2=你可以向坩埚内丢入催化剂这种特殊物品。催化剂将作为核心聚合源质，且转换成全新的物品后，会从坩埚中弹出。<BR>多余的源质会留存在坩埚中以备后用，但长期让源质残留在坩埚中无疑不是好主意。<BR>使用坩埚制作物品还会消耗坩埚中少量的水，因此你最终会需要重新添水。<BR>坩埚中的源质会持续降解。复合源质会降解成组成它的源质之一，而元始源质会蒸发消失。
@@ -1524,7 +1524,7 @@ tc.research_text.ARCANELAMP=大型光源
 tc.research_page.ARCANELAMP.1=这种神秘的灯具可以被安附在墙壁，地板以及天花板上用作强烈而稳定的光源。<BR>这种灯具会在16格范围内制造出额外的光源，保证亮度等级不低于可接受的安全亮度以下。记住，只有你才能阻止僵尸狂潮。<BR>这些伴生光源在拆卸掉神秘灯具后很快就会消失掉。<LINE>你确定这种灯具的应用将陆续呈现，因此拥有新的发现后请记得回来再查阅一遍这里。
 tc.research_page.ARCANELAMP.2=           §n奥术钻探机§r<BR>依附在奥术钻探机上时，奥术灯将额外具有以下功能： 它能够照亮钻探机挖通的隧道。
 #
-tc.research_name.BASICARTIFACE=基础炼化学
+tc.research_name.BASICARTIFACE=基础造物
 tc.research_text.BASICARTIFACE=必需之物
 tc.research_page.BASICARTIFACE.1=§n元始符咒§r<BR><BR>元始符咒是构筑许多奇术构造的基础材料。出去能够汇聚和引导元始源质和源质外它们本身并无固有的能量。<BR>坊间相传这些符咒还有其他的能力，但那不过是些道听途说。
 #
