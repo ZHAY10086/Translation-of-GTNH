@@ -401,7 +401,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHPA.desc=……可没空停下来看风�
 
 # Quest: No Self-Healing Tools Here...Yet
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHSA.name=§a§l这里没有自动修复的工具……暂时
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHSA.desc=在这个整合包中，你得先研究神秘时代，才能制造匠魂苔藓球。去成为一名危险的神秘使吧，等有了足够的力量，就能造出使工具自动修复的苔藓球了。当然，在此之前，你得先前往暮色森林，获取一些铝锭才行。苔藓球在魔导手册的GTNH栏，需要先研究“注魔”。魔导手册中还有很多其他好东西，但是得小心扭曲。%n%n喝杯啤酒，为你的长途旅行做好准备吧。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHSA.desc=在这个整合包中，你得先研究神秘时代，才能制造匠魂苔藓球。去成为一名危险的神秘使吧，等有了足够的力量，就能造出使工具自动修复的苔藓球了。当然，在此之前，你得先前往暮色森林，获取一些铝锭才行。苔藓球在奇术秘典的GTNH栏，需要先研究“注魔”。奇术秘典中还有很多其他好东西，但是得小心扭曲。%n%n喝杯啤酒，为你的长途旅行做好准备吧。
 
 # Quest: Options For Finding Zinc
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHSg.name=§a§l锌的来源
@@ -5962,7 +5962,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIDQ.desc=啊哈，这个更棒！  有�
 
 # Quest: Working While Flying?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIDg.name=飞行时工作？ 
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIDg.desc=有了这些设备，你现在可以在不被减速的情况下同时飞行和工作了。  你可以在魔导手册巫师宝具章节找到它们。你需要一些迅捷药水。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIDg.desc=有了这些设备，你现在可以在不被减速的情况下同时飞行和工作了。  你可以在奇术秘典巫师宝具章节找到它们。你需要一些迅捷药水。
 
 # Quest: Long Distance Power Delivery
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIDw.name=长距离能量输送
@@ -10577,7 +10577,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ9A.desc=有一些AE物品不是特别�
 
 # Quest: Magical Minions
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ9Q.name=魔法仆从
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ9Q.desc=当傀儡在无线范围内时，你就能通过无线傀儡背包将此傀儡与ME网络连接。 查阅魔导手册获取详细信息。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ9Q.desc=当傀儡在无线范围内时，你就能通过无线傀儡背包将此傀儡与ME网络连接。 查阅奇术秘典获取详细信息。
 
 # Quest: AE Tier 3 Item Storage
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJnw.name=3阶AE存储
@@ -12233,7 +12233,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAA4g.desc=万物都由6种基础要素构
 
 # Quest: A Table to Work On
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA4w.name=奥法工作台
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA4w.desc=现在你需要一个台子，可以在其上制造魔法物品。它可能也是一个小小的魔法物品。 让我们来看看书上是怎么说的。%n%n§3或许我需要趁此机会，好好研读一下魔导手册，了解那些未知的知识，而不是在Discord上东问西问显得像一个傻子。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA4w.desc=现在你需要一个台子，可以在其上制造魔法物品。它可能也是一个小小的魔法物品。 让我们来看看书上是怎么说的。%n%n§3或许我需要趁此机会，好好研读一下奇术秘典，了解那些未知的知识，而不是在Discord上东问西问显得像一个傻子。
 
 # Quest: Infused Stones
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA5Q.name=蕴魔石
@@ -12241,10 +12241,10 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAA5Q.desc=不管你在这个维度哪个�
 
 # Quest: Your First Wand
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA5g.name=你的第一根法杖
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA5g.desc=你确信此处就是一切答案的埋藏之地！为了继续奥法之旅，你需要一些道具来处理被称为“vis”的魔法能量。也许是时候制作你的第一根法杖了。%n%n如果你还没有开始讨伐暮色森林的BOSS们，那得抓紧了。所有的法杖都需要某种暮色BOSS的掉落物，更好的法杖需要更后期的BOSS掉落物。在首次击杀BOSS之后，你可以通过购买刷怪蛋（只能在暮色森林使用）或是战利品+世界盐的方式获取更多掉落物。%n%n§3你应当在NEI中查看法杖合成表。魔导手册中的合成表并不全都正确。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA5g.desc=你确信此处就是一切答案的埋藏之地！为了继续奥法之旅，你需要一些道具来处理被称为“vis”的魔法能量。也许是时候制作你的第一根法杖了。%n%n如果你还没有开始讨伐暮色森林的BOSS们，那得抓紧了。所有的法杖都需要某种暮色BOSS的掉落物，更好的法杖需要更后期的BOSS掉落物。在首次击杀BOSS之后，你可以通过购买刷怪蛋（只能在暮色森林使用）或是战利品+世界盐的方式获取更多掉落物。%n%n§3你应当在NEI中查看法杖合成表。奇术秘典中的合成表并不全都正确。
 
 # Quest: Tome of Knowledge
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA5w.name=魔导手册
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA5w.name=奇术秘典
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA5w.desc=你需要将到目前为止的所有发现记录下来，但是你很懒。 不过你有一根法杖，所以为什么不试着用一种很神奇的方式“写下”你的研究呢？ 你想知道你是否可以用你的法杖施展魔法来变化出一本魔法书，这样它就能记录你的所有发现…… 你可以拿着法杖对着书架施展魔法试一试。
 
 # Quest: Improving Your Wand
@@ -12333,15 +12333,15 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABAA.desc=一种更好的方式。说实�
 
 # Quest: Save the Squids, We Must
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABAQ.name=保护鱿鱼，人人有责
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABAQ.desc=有一个非常方便的办法获得墨水并且能让PETA（善待动物组织）的活动家们高兴。%n%n提示：那些玫瑰的源质可能会有用……（魔导手册伪经页面-暗影玫瑰）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABAQ.desc=有一个非常方便的办法获得墨水并且能让PETA（善待动物组织）的活动家们高兴。%n%n提示：那些玫瑰的源质可能会有用……（奇术秘典伪经页面-暗影玫瑰）
 
 # Quest: Infinite... Lava?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABAg.name=无限的……熔岩？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABAg.desc=好吧，它确实需要一点火之要素的Centivis。但是如果你将它做出来你就再也不需要考虑熔岩的问题了。 不过，这玩意可不便宜。（魔导手册秘术学）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABAg.desc=好吧，它确实需要一点火之要素的Centivis。但是如果你将它做出来你就再也不需要考虑熔岩的问题了。 不过，这玩意可不便宜。（奇术秘典秘术学）
 
 # Quest: Infinite Water!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABAw.name=无限的水源！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABAw.desc=你的努力终于迎来了结果！你再也不用为了水源而发愁了。通过魔法你终于找到了一种获得无限水源的方法！（魔导手册秘术学）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABAw.desc=你的努力终于迎来了结果！你再也不用为了水源而发愁了。通过魔法你终于找到了一种获得无限水源的方法！（奇术秘典秘术学）
 
 # Quest: Improved Armor: Samurai Style
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABIg.name=强化护甲：武士风格
@@ -12357,7 +12357,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACYg.desc=你无法在主世界或下界�
 
 # Quest: Enchanted Earth
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAD6g.name=魔法泥土
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAD6g.desc=魔法泥土可以让树苗或者作物在上面生长的更快。 多块魔法泥土堆叠在一起的时候会随机加速顶端的时间流逝。 变相随机让树苗或者作物的生长速度增加一点。 注：在魔导手册神秘养蜂学找到相关研究。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAD6g.desc=魔法泥土可以让树苗或者作物在上面生长的更快。 多块魔法泥土堆叠在一起的时候会随机加速顶端的时间流逝。 变相随机让树苗或者作物的生长速度增加一点。 注：在奇术秘典神秘养蜂学找到相关研究。
 
 # Quest: Iron Capped Greatwood Wand
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADHg.name=铁端宏伟之木法杖
@@ -12381,11 +12381,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAELw.desc=要制作魔法地图，你需�
 
 # Quest: Scribing Tool
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAESA.name=书写工具
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAESA.desc=需要笔和纸才可以解锁某项研究。 而想要进行研究，你需要在研究台中放入笔与墨、研究笔记进行连连看，所以你最好做两个。 哦别忘了你还需要一些墨水。%n%n注意：Thaumcraft-Research-Tweaks重做了研究台的GUI.现在，各要素之间的拖&放已经整合进了GUI.你还可以在拖动要素时右键，即可直接放下要素同时不影响继续拖动；在连连看的时候同样适用。 这些新特性都已经写入了魔导手册，请查看‘研究’、‘研究专长’、‘研究精通’和‘研究拷贝’页。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAESA.desc=需要笔和纸才可以解锁某项研究。 而想要进行研究，你需要在研究台中放入笔与墨、研究笔记进行连连看，所以你最好做两个。 哦别忘了你还需要一些墨水。%n%n注意：Thaumcraft-Research-Tweaks重做了研究台的GUI.现在，各要素之间的拖&放已经整合进了GUI.你还可以在拖动要素时右键，即可直接放下要素同时不影响继续拖动；在连连看的时候同样适用。 这些新特性都已经写入了奇术秘典，请查看‘研究’、‘研究专长’、‘研究精通’和‘研究拷贝’页。
 
 # Quest: Enchanting Table 1.0
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAETA.name=附魔台1.0
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAETA.desc=在你制造成功可以存储50点VIS的法杖之后，就可以用它来制作附魔台了。合成表可以在魔导手册的“GTNH”章节中找到。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAETA.desc=在你制造成功可以存储50点VIS的法杖之后，就可以用它来制作附魔台了。合成表可以在奇术秘典的“GTNH”章节中找到。
 
 # Quest: Division Sigil
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAETQ.name=分割徽章（激活）
@@ -12397,11 +12397,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAETw.desc=诅咒之土上会刷出强力�
 
 # Quest: Silky Jewel
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEUA.name=精致的珠宝
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEUA.desc=使用精致珠宝可以为你的匠魂工具上面附加精准采集的效果。这样你就可以获取原矿而不是粗矿了。你可以用它来获取一些诅咒土、草方块之类的物品。%n%n具体的合成表可以在魔导手册的“新视界”章节中找到（前置解锁附魔台）。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEUA.desc=使用精致珠宝可以为你的匠魂工具上面附加精准采集的效果。这样你就可以获取原矿而不是粗矿了。你可以用它来获取一些诅咒土、草方块之类的物品。%n%n具体的合成表可以在奇术秘典的“新视界”章节中找到（前置解锁附魔台）。
 
 # Quest: Blub Blub Blub.....
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEUg.name=咕噜……咕噜……咕噜……
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEUg.desc=酿造台可以酿造各种各样的药水，比如说夜视、治疗、急速以及跳跃。也可以制造一些攻击性药剂或者喷溅型药水。 酿造台同时还是机器酿造室的原材料之一。%n%n只要有最基础的法杖就可以制造出酿造台。%n%n具体的合成表可以在魔导手册中的GTNH页面找到。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEUg.desc=酿造台可以酿造各种各样的药水，比如说夜视、治疗、急速以及跳跃。也可以制造一些攻击性药剂或者喷溅型药水。 酿造台同时还是机器酿造室的原材料之一。%n%n只要有最基础的法杖就可以制造出酿造台。%n%n具体的合成表可以在奇术秘典中的GTNH页面找到。
 
 # Quest: Ironwood
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEhg.name=铁木
@@ -12505,7 +12505,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIYw.desc=贪婪珍珠是下一个你要�
 
 # Quest: It's Called the Thaumatorium, OK?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALRg.name=它叫神秘炼金塔，好不？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALRg.desc=这台设备相当于自动化坩埚。 请查看魔导手册中，坩埚右边远处的研究，以获取更多信息。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALRg.desc=这台设备相当于自动化坩埚。 请查看奇术秘典中，坩埚右边远处的研究，以获取更多信息。
 
 # Quest: Growing Auram
 betterquesting.quest.BiGj2-sBQ62nf0YtAKpGMw.name=生长的灵气
@@ -12537,11 +12537,11 @@ betterquesting.quest.LjblTeS1RdGLz6IeIq5oWw.desc=时光树的时钟是一种可�
 
 # Quest: Shadow Metal
 betterquesting.quest.NO4JlNzcR_-1gaQi-kb3JA.name=暗影金属
-betterquesting.quest.NO4JlNzcR_-1gaQi-kb3JA.desc=暗影金属是游戏初期极为有用的金属。它可以通过坩埚轻松制作，并在解锁真空冷冻机后进一步精炼。%n%n其高耐久性使其成为手持工具、探矿扫描仪、涡轮机乃至后期魔杖顶端的绝佳选择。%n%n建议先制作5块矿石，然后用粉碎机增产。%n%n[note]提示：你可以在魔导手册的“污秽魔法”章节早期找到相关研究[/note]
+betterquesting.quest.NO4JlNzcR_-1gaQi-kb3JA.desc=暗影金属是游戏初期极为有用的金属。它可以通过坩埚轻松制作，并在解锁真空冷冻机后进一步精炼。%n%n其高耐久性使其成为手持工具、探矿扫描仪、涡轮机乃至后期魔杖顶端的绝佳选择。%n%n建议先制作5块矿石，然后用粉碎机增产。%n%n[note]提示：你可以在奇术秘典的“污秽魔法”章节早期找到相关研究[/note]
 
 # Quest: Scanning Made Easy
 betterquesting.quest.PKOdH3D6SsG3LQN6-pFF_A.name=轻松扫描
-betterquesting.quest.PKOdH3D6SsG3LQN6-pFF_A.desc=我们懂的：神秘时代的前期体验需要一大堆研究，你也不想把你的一千件物品都扔到地上去扫描来获取研究点。所以我们加入了两个实用的生活质量改善功能，让这项繁琐的工作变得非常快速且简单。%n%n1. 你实际上不必把物品扔到地上，而是可以直接从物品栏扫描！只需把魔导透镜悬停在你想扫描的物品上，短时间后它就会被扫描。%n%n2. 你可能已经装满了几十个大箱子的垃圾，而你不想逐个扫描它们，所以我们添加了第二个功能：扫描整个箱子！只需在用魔导透镜框定箱子时按住shift右键，它就能扫描箱子里的*所有*物品。不过在这之前，你得先在魔导手册中学习一些关于解构的知识。%n%n[note]要解锁该研究，进入你的魔导手册，打开“基本信息”（第一个标签栏）并完成下述研究路径：研究 -> 研究专长 -> 解构工作台 -> 容器扫描[/note]
+betterquesting.quest.PKOdH3D6SsG3LQN6-pFF_A.desc=我们懂的：神秘时代的前期体验需要一大堆研究，你也不想把你的一千件物品都扔到地上去扫描来获取研究点。所以我们加入了两个实用的生活质量改善功能，让这项繁琐的工作变得非常快速且简单。%n%n1. 你实际上不必把物品扔到地上，而是可以直接从物品栏扫描！只需把魔导透镜悬停在你想扫描的物品上，短时间后它就会被扫描。%n%n2. 你可能已经装满了几十个大箱子的垃圾，而你不想逐个扫描它们，所以我们添加了第二个功能：扫描整个箱子！只需在用魔导透镜框定箱子时按住shift右键，它就能扫描箱子里的*所有*物品。不过在这之前，你得先在奇术秘典中学习一些关于解构的知识。%n%n[note]要解锁该研究，进入你的奇术秘典，打开“基本信息”（第一个标签栏）并完成下述研究路径：研究 -> 研究专长 -> 解构工作台 -> 容器扫描[/note]
 
 # Quest: More Health
 betterquesting.quest.TjJv9pSOSaW1kwzoTZ9qRw.name=更多生命值
@@ -12650,19 +12650,19 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABEg.desc=这个东西挺有趣……也�
 
 # Quest: Centi-vis
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABEw.name=Centivis
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABEw.desc=许多高级机器需要提供VIS才可以让它们正常运转。 但是使用法杖来为机器提供VIS并不能达到预期的效果。 如果你能将撕开另一个维度的入口，并通过节点从中抽取能量怎么样？ 这样干§o应该§r不会出问题的对吧？ （魔导手册神秘学页面-掌控魔力）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABEw.desc=许多高级机器需要提供VIS才可以让它们正常运转。 但是使用法杖来为机器提供VIS并不能达到预期的效果。 如果你能将撕开另一个维度的入口，并通过节点从中抽取能量怎么样？ 这样干§o应该§r不会出问题的对吧？ （奇术秘典神秘学页面-掌控魔力）
 
 # Quest: Bring it Home
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABFA.name=把它带回家
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABFA.desc=你的节点列表里面可能有许多的节点。但是四处奔波来给你的法杖充能不是一个熟练的神秘使所应该做的事情。移动节点不是什么很复杂的魔法，但是毫无疑问将节点带回家之后它们需要一些东西来保护它们脆弱的小身板。 （魔导手册神秘学页面-节点稳定器）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABFA.desc=你的节点列表里面可能有许多的节点。但是四处奔波来给你的法杖充能不是一个熟练的神秘使所应该做的事情。移动节点不是什么很复杂的魔法，但是毫无疑问将节点带回家之后它们需要一些东西来保护它们脆弱的小身板。 （奇术秘典神秘学页面-节点稳定器）
 
 # Quest: Automated Wand Recharging
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABFQ.name=法杖自动充能
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABFQ.desc=既然你找到了收集节点的方法。 那么再搞一个自动给法杖充能的装置怎么样？那不是很方便吗？ （魔导手册神秘学页面-法杖充能基座）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABFQ.desc=既然你找到了收集节点的方法。 那么再搞一个自动给法杖充能的装置怎么样？那不是很方便吗？ （奇术秘典神秘学页面-法杖充能基座）
 
 # Quest: Centi-vis Stuff
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABFg.name=Centivis中继
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABFg.desc=你应该研究一些Centivis装置来传输和使用充能节点中的vis. （魔导手册-神秘学）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABFg.desc=你应该研究一些Centivis装置来传输和使用充能节点中的vis. （奇术秘典-神秘学）
 
 # Quest: The Dark Realm
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABFw.name=黑暗的维度
@@ -12690,15 +12690,15 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABHQ.desc=由于某种原因，你决定�
 
 # Quest: "Armor"
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABHg.name=“护甲”
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABHg.desc=这种新金属是如此的……迷人。你在触摸它的时候感觉很舒服，既然这样为什么不用它们做一套新盔甲呢？ 什么，怕出问题？放心它一定会保护你的！ （魔导手册邪术学）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABHg.desc=这种新金属是如此的……迷人。你在触摸它的时候感觉很舒服，既然这样为什么不用它们做一套新盔甲呢？ 什么，怕出问题？放心它一定会保护你的！ （奇术秘典邪术学）
 
 # Quest: What Could Possibly Go Wrong?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABHw.name=还有哪里可能出问题？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABHw.desc=在一个方块内存储256点源质？这就是我所说的存储！ 我确实听到了一些奇怪的声音，但是我想那没什么特别的…… （魔导手册邪术学）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABHw.desc=在一个方块内存储256点源质？这就是我所说的存储！ 我确实听到了一些奇怪的声音，但是我想那没什么特别的…… （奇术秘典邪术学）
 
 # Quest: Let's Try This
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABIA.name=让我们试试这个
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABIA.desc=凡人。哼！ 他们对真正的力量能了解多少？ 那个声音告诉我，如果我想继续前进我需要关注异域（Alienis）和黑暗（Tenebrae）。 那么食物怎么样？ （详细信息参考魔导手册神秘扭曲学）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABIA.desc=凡人。哼！ 他们对真正的力量能了解多少？ 那个声音告诉我，如果我想继续前进我需要关注异域（Alienis）和黑暗（Tenebrae）。 那么食物怎么样？ （详细信息参考奇术秘典神秘扭曲学）
 
 # Quest: Little Helpers
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABIw.name=小帮手
@@ -12718,7 +12718,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABJg.desc=很高的耐久，能携带大�
 
 # Quest: Essentia Item Storage
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABJw.name=源质物品存储
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABJw.desc=当然你可以使用很多的罐子来存储大量的源质，但是用箱子或者桶来存储固态的源质不是更方便吗？（魔导手册炼金术）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABJw.desc=当然你可以使用很多的罐子来存储大量的源质，但是用箱子或者桶来存储固态的源质不是更方便吗？（奇术秘典炼金术）
 
 # Quest: The Basic Elements
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABKA.name=基础元素
@@ -12726,27 +12726,27 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABKA.desc=当然，你知道如何获得�
 
 # Quest: Magical Item Teleportation
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABKQ.name=魔法-物品传输
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABKQ.desc=它的合成很麻烦，但可用于传送物品。请查看魔导手册以获取更多信息。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABKQ.desc=它的合成很麻烦，但可用于传送物品。请查看奇术秘典以获取更多信息。
 
 # Quest: (Almost) Automated Essentia
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABKg.name=（几乎）自动化源质
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABKg.desc=结合源质监视和发射功能于一体。用一个镜子和一个聚合器你可以在任何地方来给注魔祭坛提供源质。（魔导手册自动化魔法）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABKg.desc=结合源质监视和发射功能于一体。用一个镜子和一个聚合器你可以在任何地方来给注魔祭坛提供源质。（奇术秘典自动化魔法）
 
 # Quest: Essentia Monitoring
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABKw.name=源质监测
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABKw.desc=一个一个去检查你的源质罐子是一个很麻烦的工作。在你想要连续进行多次注魔的时候这种问题更加突出。 幸运的是，源质聚合器可以帮助你来监视一个区域的罐子。用水晶之眼来绑定你想要监视区域的罐子。（魔导手册自动化魔法）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABKw.desc=一个一个去检查你的源质罐子是一个很麻烦的工作。在你想要连续进行多次注魔的时候这种问题更加突出。 幸运的是，源质聚合器可以帮助你来监视一个区域的罐子。用水晶之眼来绑定你想要监视区域的罐子。（奇术秘典自动化魔法）
 
 # Quest: Cleaning the Goo
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABLA.name=清理黏浆
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABLA.desc=如果你经常进行注魔，那么你肯定很讨厌注魔过程中产生的咒波黏浆。净化铲可以帮你清理这些咒波黏浆，所以在注魔过程中这可是一个必不可少的工具！（魔导手册-伪经）%n%n§3实际上，如果你对所做的注魔有充分的准备的话，可以让这东西完全无用武之地。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABLA.desc=如果你经常进行注魔，那么你肯定很讨厌注魔过程中产生的咒波黏浆。净化铲可以帮你清理这些咒波黏浆，所以在注魔过程中这可是一个必不可少的工具！（奇术秘典-伪经）%n%n§3实际上，如果你对所做的注魔有充分的准备的话，可以让这东西完全无用武之地。
 
 # Quest: One Does Not Simply...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABLQ.name=都不简单
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABLQ.desc=请注意！这些火焰都是十分危险的。但是你难道不想在下界拥有一片雪地嘛？%n%n[warn]可以在服务器上禁用火焰蔓延，以防止产生巨量的延迟进而导致服务器崩溃。[/warn] （译者注：几种火焰的详情参考魔导手册中魔法工匠部分）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABLQ.desc=请注意！这些火焰都是十分危险的。但是你难道不想在下界拥有一片雪地嘛？%n%n[warn]可以在服务器上禁用火焰蔓延，以防止产生巨量的延迟进而导致服务器崩溃。[/warn] （译者注：几种火焰的详情参考奇术秘典中魔法工匠部分）
 
 # Quest: Pushing the Limits
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABLw.name=挑战极限
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABLw.desc=普通附魔是有上限的，比如时运附魔最高只能到III级。借助魔法，你应当能够突破这一限制，哪怕只是一点点；从而最终打造出时运IV级的附魔。不过这也会带来相应的限制，具体细节请查阅魔导手册神秘基础学章节。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABLw.desc=普通附魔是有上限的，比如时运附魔最高只能到III级。借助魔法，你应当能够突破这一限制，哪怕只是一点点；从而最终打造出时运IV级的附魔。不过这也会带来相应的限制，具体细节请查阅奇术秘典神秘基础学章节。
 
 # Quest: Enchanting Like a Pro
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABMA.name=附魔专家
@@ -12754,7 +12754,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABMA.desc=终极附魔设备--你可以�
 
 # Quest: Crying Obsidian...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABMQ.name=尖叫黑曜石
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABMQ.desc=这个神奇的石头在你死后会找到你的灵魂，有些时候这很方便。把两个尖叫黑曜石垂直放置在一起，触摸它后你就可以把你的出生点设置到这个位置，而不需要一张床了。你可以想象一下如何使用它。（魔导手册神秘基础中的研究内容）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABMQ.desc=这个神奇的石头在你死后会找到你的灵魂，有些时候这很方便。把两个尖叫黑曜石垂直放置在一起，触摸它后你就可以把你的出生点设置到这个位置，而不需要一张床了。你可以想象一下如何使用它。（奇术秘典神秘基础中的研究内容）
 
 # Quest: Purge Your Warp
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADQQ.name=清除你的扭曲
@@ -12786,7 +12786,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAESw.desc=这种肥皂很特别。它会�
 
 # Quest: Beacon
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAETg.name=信标
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAETg.desc=你成为了一位熟练的神秘使，已经做好注魔合成信标的准备了！ 信标的合成表可以在魔导手册GTNH页面中找到。在你的基地激活信标，获得各种有用的BUFF吧！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAETg.desc=你成为了一位熟练的神秘使，已经做好注魔合成信标的准备了！ 信标的合成表可以在奇术秘典GTNH页面中找到。在你的基地激活信标，获得各种有用的BUFF吧！
 
 # Quest: Stable Division Sigil
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEUQ.name=伪逆徽章
@@ -12842,7 +12842,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAI2w.desc=感到孤单？箱子宝宝是�
 
 # Quest: Who Needs Friends?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI3A.name=谁需要朋友？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI3A.desc=行李箱总比笨重老旧的箱子宝宝好。它会自动拾取周围的掉落物，帮你在挖掘时节省时间。它近乎无懈可击，包括在熔岩中。它会像一只热切的小狗一样跟着你，直到世界的尽头-但在改换维度之前，你可能需要把它捡起来。雷击可提供更多空间。Shift+右键将会把它变成物品（携带内部物品）。在魔导手册，GTNH章节寻找它的相关研究。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI3A.desc=行李箱总比笨重老旧的箱子宝宝好。它会自动拾取周围的掉落物，帮你在挖掘时节省时间。它近乎无懈可击，包括在熔岩中。它会像一只热切的小狗一样跟着你，直到世界的尽头-但在改换维度之前，你可能需要把它捡起来。雷击可提供更多空间。Shift+右键将会把它变成物品（携带内部物品）。在奇术秘典，GTNH章节寻找它的相关研究。
 
 # Quest: Healing Your Nodes
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIEA.name=治疗你的节点
@@ -12862,11 +12862,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJbA.desc=是了！ 就是它！ 眼睛�
 
 # Quest: Purge...Some of Your Warp?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAK1Q.name=清除……你的部分扭曲？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAK1Q.desc=这种制作起来很麻烦，且只在你拥有50+扭曲时才生效的玩意，不过要是你为箱子里到处乱动的物品而大感头痛的话，它还是有点用的。请查看魔导手册中“神秘扭曲学”章节，其中详细介绍了它及相关物品。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAK1Q.desc=这种制作起来很麻烦，且只在你拥有50+扭曲时才生效的玩意，不过要是你为箱子里到处乱动的物品而大感头痛的话，它还是有点用的。请查看奇术秘典中“神秘扭曲学”章节，其中详细介绍了它及相关物品。
 
 # Quest: Essentia Transmission
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALJw.name=输送源质
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALJw.desc=这些镜子可以帮助你从不同的位置将源质传输到注魔祭坛里。这样的话你就可以把那些讨厌的源质管子从你的注魔祭坛上面拿下去了。此外，这些镜子可能还有一些其他的用途…… （详细信息参考魔导手册炼化学-源质之镜）%n%n你有一种直觉，拥有更强能量的金属会有非常有趣的用途。.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALJw.desc=这些镜子可以帮助你从不同的位置将源质传输到注魔祭坛里。这样的话你就可以把那些讨厌的源质管子从你的注魔祭坛上面拿下去了。此外，这些镜子可能还有一些其他的用途…… （详细信息参考奇术秘典炼化学-源质之镜）%n%n你有一种直觉，拥有更强能量的金属会有非常有趣的用途。.
 
 # Quest: Magic Mirror Glass?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALKQ.name=魔镜的玻璃？
@@ -13273,7 +13273,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMmg.desc=魔力钻石是注入了魔力�
 
 # Quest: A Glimpse Into A Watery Future
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMmw.name=窥见水之未来
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMmw.desc=下一步就是做催化器了。炼金催化器可以使用魔力，将物品或方块转变成相关的另一种物品或方块。%n%n把它放在充满的魔力池下面，做些海晶石试试。%n%n合成表需要魔导手册研究解锁。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMmw.desc=下一步就是做催化器了。炼金催化器可以使用魔力，将物品或方块转变成相关的另一种物品或方块。%n%n把它放在充满的魔力池下面，做些海晶石试试。%n%n合成表需要奇术秘典研究解锁。
 
 # Quest: Botanic Infusion
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMnA.name=植物魔法注魔
@@ -13506,7 +13506,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAGFw.desc=纯净之息是许多合成表�
 
 # Quest: Witchery Seeds
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGGA.name=巫术种子
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAGGA.desc=要获得巫术种子，你需要在远离水的草地上使用锄头。要打开剩余的任务线，你需要完成神秘时代的任务、研究魔导手册中巫术章节的条目。%n%n传说，当曼德拉草的根被挖出来时，它会尖叫并杀死所有听到它的人。这种说法只是部分正确。一个完全成长的曼德拉草可能会尖叫，给周围的人带来巨大的不适。这就是为什么最好在晚上收获曼德拉草根的原因，那时植物更可能处于休眠状态。 曼德拉草是用曼德拉草种子种植而出的，可以通过手持锄右键草地，或破坏部分（或完全）成长的曼德拉草来获得。%n%n破坏完全成长的曼德拉草将产生曼德拉草根和曼德拉草种子，还可能会唤醒曼德拉草并导致各种各样的麻烦（以及对耳朵的折磨！）。%n%n颠茄种子可以种植并最终成长为多阶段的颠茄。可以收获完全成长的颠茄以获得更多的颠茄种子和颠茄花。%n%n雪玲花种子可以种植并最终成长为多阶段的雪铃花。可以收获完全成熟的雪铃花以获得更多的雪玲花种子，雪球，偶尔会掉落冰针。%n%n水洋蓟种子可以种植并最终成长为多阶段的水洋蓟。可以收获完全成熟的水洋蓟，以获得更多的水洋蓟种子和水洋蓟球茎。水洋蓟种子只能种植在静水方块上。%n%n大蒜是一种可种植的作物，可用于制作美味的食物，并能克制吸血鬼。它可以种植在耕地上，并分五个阶段生长。当完全成长时，可以收获最多三个掉落的大蒜。收获的大蒜可以重新种植，也可以用于合成。%n%n大蒜还可以用来制作肉汤，特别的营养餐。它也是制作大蒜环的主要成分，大蒜环是防止吸血鬼的有效工具。最后，女巫可以使用大蒜在巫师炼药锅中的制作吸血鬼弱化药剂，狩巫人还可以用大蒜制作狩巫黎明套装。%n%n狼毒草种子可以种植并最终成长为两格高的狼毒草。可以收获完全成长的狼毒草，以获得更多的狼毒草种子和狼毒草。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAGGA.desc=要获得巫术种子，你需要在远离水的草地上使用锄头。要打开剩余的任务线，你需要完成神秘时代的任务、研究奇术秘典中巫术章节的条目。%n%n传说，当曼德拉草的根被挖出来时，它会尖叫并杀死所有听到它的人。这种说法只是部分正确。一个完全成长的曼德拉草可能会尖叫，给周围的人带来巨大的不适。这就是为什么最好在晚上收获曼德拉草根的原因，那时植物更可能处于休眠状态。 曼德拉草是用曼德拉草种子种植而出的，可以通过手持锄右键草地，或破坏部分（或完全）成长的曼德拉草来获得。%n%n破坏完全成长的曼德拉草将产生曼德拉草根和曼德拉草种子，还可能会唤醒曼德拉草并导致各种各样的麻烦（以及对耳朵的折磨！）。%n%n颠茄种子可以种植并最终成长为多阶段的颠茄。可以收获完全成长的颠茄以获得更多的颠茄种子和颠茄花。%n%n雪玲花种子可以种植并最终成长为多阶段的雪铃花。可以收获完全成熟的雪铃花以获得更多的雪玲花种子，雪球，偶尔会掉落冰针。%n%n水洋蓟种子可以种植并最终成长为多阶段的水洋蓟。可以收获完全成熟的水洋蓟，以获得更多的水洋蓟种子和水洋蓟球茎。水洋蓟种子只能种植在静水方块上。%n%n大蒜是一种可种植的作物，可用于制作美味的食物，并能克制吸血鬼。它可以种植在耕地上，并分五个阶段生长。当完全成长时，可以收获最多三个掉落的大蒜。收获的大蒜可以重新种植，也可以用于合成。%n%n大蒜还可以用来制作肉汤，特别的营养餐。它也是制作大蒜环的主要成分，大蒜环是防止吸血鬼的有效工具。最后，女巫可以使用大蒜在巫师炼药锅中的制作吸血鬼弱化药剂，狩巫人还可以用大蒜制作狩巫黎明套装。%n%n狼毒草种子可以种植并最终成长为两格高的狼毒草。可以收获完全成长的狼毒草，以获得更多的狼毒草种子和狼毒草。
 
 # Quest: Purified Milk
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGGQ.name=纯牛奶
@@ -14007,7 +14007,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADnw.desc=如果你想制作4阶石板，
 
 # Quest: Blood Altar Tier 5
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADoA.name=5阶血之祭坛
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADoA.desc=如果你想制作5阶石板，你需要一个五阶祭坛。它需要4个信标。信标需要通过注魔合成，你可以在魔导手册中的GTNH页面上找到相关研究。而相关任务在“熟练的神秘使”任务栏。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADoA.desc=如果你想制作5阶石板，你需要一个五阶祭坛。它需要4个信标。信标需要通过注魔合成，你可以在奇术秘典中的GTNH页面上找到相关研究。而相关任务在“熟练的神秘使”任务栏。
 
 # Quest: Blood Altar Tier 6
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADoQ.name=6阶血之祭坛
@@ -14687,7 +14687,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAEgg.desc=镁铝合金弩箭比你以前�
 
 # Quest: Wooden Bolts
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEhA.name=§c§l木质弩箭
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEhA.desc=光有弩还不够，我们还需要一些弹药。我们先做一些木质弩箭吧。现在你可以用冶炼炉熔炼铁、锌曜钢或者钢，做成箭头。更高阶的弩箭和箭头制造需要用到流体固化器，你需要将金属灌入流体固化器，并放入对应的工具手柄。%n%n[warn]升级[/warn]：%n§l下界（赛特斯）石英§r - 提高伤害%n§l苔藓球§r - 自我修复（在魔导手册GTNH栏解锁）%n%n[note]你可以把这些存放在饰品栏位中，以节省背包空间！[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEhA.desc=光有弩还不够，我们还需要一些弹药。我们先做一些木质弩箭吧。现在你可以用冶炼炉熔炼铁、锌曜钢或者钢，做成箭头。更高阶的弩箭和箭头制造需要用到流体固化器，你需要将金属灌入流体固化器，并放入对应的工具手柄。%n%n[warn]升级[/warn]：%n§l下界（赛特斯）石英§r - 提高伤害%n§l苔藓球§r - 自我修复（在奇术秘典GTNH栏解锁）%n%n[note]你可以把这些存放在饰品栏位中，以节省背包空间！[/note]
 
 # Quest: Making Power With Your Plasma
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEsA.name=§d§l利用等离子体发电
@@ -15003,7 +15003,7 @@ betterquesting.quest.E9atHD5uR9CC0G1qEeFDmQ.desc=想要更快地处理晶圆？�
 
 # Quest: A Portable Barrel?
 betterquesting.quest.EDtFbLVvQX2Y5mQp84W9bw.name=§2§l便携式木桶？
-betterquesting.quest.EDtFbLVvQX2Y5mQp84W9bw.desc=作为木桶的升级版，把未来带回现实[EFR]还加入了大家熟悉的潜影盒！潜影盒能让你方便地携带其中存放的物品。你可以在魔导手册的“新视界”标签页中找到相关研究内容。%n%n与木桶和箱子类似，潜影盒也拥有七个额外等级，可提供更多存储空间。%n%n你可以将任意等级的潜影盒与染料一起无序合成来染色，独自无序合成即可褪去颜色。它们§n会§r保留其中的内部物品。%n%n[note]有很多方式可以获取潜影壳：%n1. 在暮色森林巫妖与恶魂女王的高塔与潜影贝战斗。%n2. 通过售货机购买潜影贝蛋并与之战斗。%n3. 手动合成潜影壳。[/note]
+betterquesting.quest.EDtFbLVvQX2Y5mQp84W9bw.desc=作为木桶的升级版，把未来带回现实[EFR]还加入了大家熟悉的潜影盒！潜影盒能让你方便地携带其中存放的物品。你可以在奇术秘典的“新视界”标签页中找到相关研究内容。%n%n与木桶和箱子类似，潜影盒也拥有七个额外等级，可提供更多存储空间。%n%n你可以将任意等级的潜影盒与染料一起无序合成来染色，独自无序合成即可褪去颜色。它们§n会§r保留其中的内部物品。%n%n[note]有很多方式可以获取潜影壳：%n1. 在暮色森林巫妖与恶魂女王的高塔与潜影贝战斗。%n2. 通过售货机购买潜影贝蛋并与之战斗。%n3. 手动合成潜影壳。[/note]
 
 # Quest: Infinity Egg
 betterquesting.quest.EUgSnkUkT-6CHxpWCNWrbg.name=§4§l§n无限之蛋

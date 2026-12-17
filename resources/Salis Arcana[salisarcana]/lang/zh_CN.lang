@@ -71,7 +71,7 @@ salisarrcana:command.infusion-symmetry.not_found_nearby=附近没有找到符文
 salisarrcana:command.infusion-symmetry.found=§9这个符文矩阵可以稳定注魔不稳定度不超过§r%d§9的配方
 salisarrcana:command.infusion-symmetry.accessError=执行该命令时遇到错误，请向模组作者反馈该错误
 
-salisarcana:command.list-research.desc=按照魔导手册中的分组列出已注册的神秘时代4研究
+salisarcana:command.list-research.desc=按照奇术秘典中的分组列出已注册的神秘时代4研究
 salisarcana:command.list-research.usage=§7/salisarcana-list-research §7[--player §7<玩家名>] §7[--search §7<搜索词>]§r
 salisarcana:command.list-research.args.player=§7[--player §7<玩家名>]§r 将结果限定在该玩家获得的研究中
 salisarcana:command.list-research.args.search=§7[--search §7<搜索词>§r 将结果限定在名称或id中含有搜索词的研究中。如果搜索词中含有空格，需要以英文双引号括起（例如"wand craft"）
@@ -169,7 +169,7 @@ salisarcana:error_missing_research.infusion=你缺失启动该注魔的研究!�
 salisarcana:error_missing_research.crucible=你缺失在坩埚中合成该配方的研究!在制造该物品前,你必须先完成%2$s中的"%1$s"研究!
 salisarcana:error_missing_research.gui=缺失前置研究
 
-salisarcana:duplicate_research.extra_page=§l[Salis Arcana]§r<BR>此外,当鼠标悬停在魔导手册中任何已完成的研究上时,将显示一个新按钮.<BR>按住Shift键点击该按钮,将消耗纸张,书写工具中的墨水以及部分研究要素,生成一份该研究完成的研究报告.
+salisarcana:duplicate_research.extra_page=§l[Salis Arcana]§r<BR>此外,当鼠标悬停在奇术秘典中任何已完成的研究上时,将显示一个新按钮.<BR>按住Shift键点击该按钮,将消耗纸张,书写工具中的墨水以及部分研究要素,生成一份该研究完成的研究报告.
 salisarcana:duplicate_research.text="%s"副本
 salisarcana:duplicate_research.prompt=按住Shift键点击购买此项研究的副本
 salisarcana:duplicate_research.success=研究笔记副本已添加到库存

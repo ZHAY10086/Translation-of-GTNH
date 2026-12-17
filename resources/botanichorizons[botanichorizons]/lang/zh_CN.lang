@@ -133,10 +133,10 @@ botanichorizons.lexicon.preview.automatedAlchemyPool=构建设备
 
 botanichorizons.lexicon.entry.basicWrenches=扳手
 botanichorizons.lexicon.tagline.basicWrenches=窸窣如蛇
-botanichorizons.lexicon.text.basicWrenches.1=你可以用多种植物魔法材料制作&1扳手&0。只要你身上有魔力源，它们就不会损耗耐久，而是转而消耗一点点&4魔力&0。可惜，它们只善于破坏方块。查看你的&1魔导手册&0以了解相关研究和配方。
+botanichorizons.lexicon.text.basicWrenches.1=你可以用多种植物魔法材料制作&1扳手&0。只要你身上有魔力源，它们就不会损耗耐久，而是转而消耗一点点&4魔力&0。可惜，它们只善于破坏方块。查看你的&1奇术秘典&0以了解相关研究和配方。
 botanichorizons.lexicon.entry.multiblockWrenches=拆解用扳手
 botanichorizons.lexicon.tagline.multiblockWrenches=自然的力量
-botanichorizons.lexicon.text.multiblockWrenches.1=这类升级后的&1扳手&0作用与全息投影仪恰好相反。通过右键点击多方块机器的控制器，它能够拆解整个机器。这样做会消耗&4魔力&0，而扳手先充好能才能使用。这类扳手是通过为&1泰拉钢扳手&0或&1源质钢扳手&0添加一些升级制作的。其配方可在&1魔导手册&0中研究获得。
+botanichorizons.lexicon.text.multiblockWrenches.1=这类升级后的&1扳手&0作用与全息投影仪恰好相反。通过右键点击多方块机器的控制器，它能够拆解整个机器。这样做会消耗&4魔力&0，而扳手先充好能才能使用。这类扳手是通过为&1泰拉钢扳手&0或&1源质钢扳手&0添加一些升级制作的。其配方可在&1奇术秘典&0中研究获得。
 botanichorizons.lexicon.text.multiblockWrenches.2=你可以制作两种扳手。由&1泰拉钢扳手&0制成的&1侵蚀之扳手&0可以无差别地破坏方块；由&1源质钢扳手&0制成的&1进化之扳手&0每次只会拆卸一种方块。用&1进化之扳手&0Shift+右键点击，可以选定你想拆卸的方块。
 botanichorizons.lexicon.text.multiblockWrenches.3=这类扳手也有其局限性。它要求方块必须是可用扳手拆卸的，或是硬度低到可以用手拆除。被拆卸的方块会掉落在你的脚下，但它们的内容物可能不会。这些扳手拥有充能等级。充能等级每增加1级，可拆卸的方块数翻5倍，最高可达625倍。
 
