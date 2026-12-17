@@ -442,7 +442,7 @@ ttresearch.page.DISLOCATOR.0=通过研究Motion源质，你设法制造出一台
 # -- HELMET OF REVEALING
 ttresearch.name.REVEALING_HELM=揭示之头盔
 ttresearch.lore.REVEALING_HELM=这就是我不用PS的原因
-ttresearch.page.REVEALING_HELM.0=事实表明，揭示之护目镜没办法防御袭击而来的僵尸。你认为已经有了解决方案：将护目镜和奇术金属头盔合二为一。好吧，事实证明不是看上去那么简单。需要施加一点点魔法来避免反馈循环，还需要再施加一点点魔法来防止脱落，但总的来说，它基本可以投入使用了。
+ttresearch.page.REVEALING_HELM.0=事实表明，揭示之护目镜没办法防御袭击而来的僵尸。你认为已经有了解决方案：将护目镜和奇金头盔合二为一。好吧，事实证明不是看上去那么简单。需要施加一点点魔法来避免反馈循环，还需要再施加一点点魔法来防止脱落，但总的来说，它基本可以投入使用了。
 
 # -- THAUMIC REHABILITATOR
 ttresearch.name.REPAIRER=奥法修复台
@@ -484,7 +484,7 @@ ttresearch.page.ICHOR_CLOTH.0=你研究出一种方法，能够向魔力布匹�
 # -- ICHORIUM
 ttresearch.name.ICHORIUM=灵宝
 ttresearch.lore.ICHORIUM=并非来自第55层
-ttresearch.page.ICHORIUM.0=对灵液更加深入的研究揭示其具有与凡俗物质混合的能力。将灵液与多数凡俗物质混合通常得不到什么好的结果，但你曾经将它与钻石和布匹混合得出成功，而这一次，你尝试了奇术金属锭。<BR><BR>新得到的这种合金强度极高，韧性极佳，凡俗的材料从未达到过如此卓绝的指标。你目前尚未研究出它的具体应用，但你知道这应该花不了太长时间。
+ttresearch.page.ICHORIUM.0=对灵液更加深入的研究揭示其具有与凡俗物质混合的能力。将灵液与多数凡俗物质混合通常得不到什么好的结果，但你曾经将它与钻石和布匹混合得出成功，而这一次，你尝试了奇金锭。<BR><BR>新得到的这种合金强度极高，韧性极佳，凡俗的材料从未达到过如此卓绝的指标。你目前尚未研究出它的具体应用，但你知道这应该花不了太长时间。
 
 # -- ICHORCLOTH STRAPPED SILVERWOOD WAND CORE
 ttresearch.name.ROD_ICHORCLOTH=灵布包层银树杖柄

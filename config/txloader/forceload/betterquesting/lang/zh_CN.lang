@@ -1904,7 +1904,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHdg.desc=现在你有了一台MV压模�
 
 # Quest: Gut-Enough For You? Bet You Thought Newspapers Were Dead!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHeQ.name=§6§l你受够了？我打赌你觉得报纸早就死了！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHeQ.desc=你可以使用排版台和拓印机复制附魔书。这需要大量的经验，所以是时候造个刷怪塔或者种点地了。举个例子，将时运III附魔书制作成附魔片需要40级经验。%n%n要使用§l排版台§r，你需要在顶部槽位放入拓印槽（译者注：排版台和拓印机没有GUI，手持物品对准槽位右键即可放入），左下槽位放入附魔书。经验充足时，Shift右击附魔书即可消耗相应等级的经验将其转化为附魔片。%n%n要使用§l拓印机§r，你需要将附魔片放入中央，将墨囊放入顶部的金属板，再将书放在下侧桌板的左手边。放置完毕后，机器会立刻开始运行，无需输入能量或红石信号。%n%n佩戴老花镜、太阳镜或单片眼镜看向这些方块时会显示更多信息。%n%n每个附魔片可制作三本附魔书，次数消耗完后就会消失。但是你可以每次只做两本附魔书，然后使用奥法修复台来修复它，这样就可以一直使用它了。%n%n[note]你需要用到一些奇术金属锭。你可以开始推进奇术工艺，也可以在奖励箱中碰碰运气，或是尝试培育奇术金属矿梅这种杂交作物。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHeQ.desc=你可以使用排版台和拓印机复制附魔书。这需要大量的经验，所以是时候造个刷怪塔或者种点地了。举个例子，将时运III附魔书制作成附魔片需要40级经验。%n%n要使用§l排版台§r，你需要在顶部槽位放入拓印槽（译者注：排版台和拓印机没有GUI，手持物品对准槽位右键即可放入），左下槽位放入附魔书。经验充足时，Shift右击附魔书即可消耗相应等级的经验将其转化为附魔片。%n%n要使用§l拓印机§r，你需要将附魔片放入中央，将墨囊放入顶部的金属板，再将书放在下侧桌板的左手边。放置完毕后，机器会立刻开始运行，无需输入能量或红石信号。%n%n佩戴老花镜、太阳镜或单片眼镜看向这些方块时会显示更多信息。%n%n每个附魔片可制作三本附魔书，次数消耗完后就会消失。但是你可以每次只做两本附魔书，然后使用奥法修复台来修复它，这样就可以一直使用它了。%n%n[note]你需要用到一些奇金锭。你可以开始推进奇术工艺，也可以在奖励箱中碰碰运气，或是尝试培育奇金矿梅这种杂交作物。[/note]
 
 # Quest: Do You Feel Unlucky?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHeg.name=§6§l你觉得你是非酋？
@@ -5685,7 +5685,7 @@ betterquesting.quest.p8eOuc12RZaZUsz21zuOXw.desc=锇的来源。%n%n锇叶子能
 
 # Quest: Thaumium Berries
 betterquesting.quest.pShpNuYrTXGwFmlSMKOrqw.name=奇术之浆果
-betterquesting.quest.pShpNuYrTXGwFmlSMKOrqw.desc=奇术金属矿莓！再也不需要活板门配坩埚了。
+betterquesting.quest.pShpNuYrTXGwFmlSMKOrqw.desc=奇金矿莓！再也不需要活板门配坩埚了。
 
 # Quest: Your First Deterministic Cross
 betterquesting.quest.pTDi3ejJT0O0oXr7Mq5F_Q.name=你的第一次确定性杂交
@@ -5966,7 +5966,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIDg.desc=有了这些设备，你现在�
 
 # Quest: Long Distance Power Delivery
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIDw.name=长距离能量输送
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIDw.desc=没有法师想被限制在短时间飞行内。有了这个自动化魔法（Automagy）的奥法尖塔，你就可以将魔法能量直接传输到你的奥法缰绳中。  想要获得正确的奇术金属块，你需要把9个奇术金属锭压缩成GT奇术金属锭块，然后用凿子将其凿成正确的种类。%n%n这个多方块结构需要Centivis才能运行。你可以使用2-6个奥法能量柱，额外的能量柱用于扩展范围。给这个结构提供风之要素（Aer）的Centivis使其运行，它会接收能量（Potentia）源质并传输给飞行者。这个结构还接收风（Aer）和飞行（Volatus）源质，分别提升传输范围和传输速率。右键控制器的某一面来控制该面接收何种源质。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIDw.desc=没有法师想被限制在短时间飞行内。有了这个自动化魔法（Automagy）的奥法尖塔，你就可以将魔法能量直接传输到你的奥法缰绳中。  想要获得正确的奇金块，你需要把9个奇金锭压缩成GT奇金锭块，然后用凿子将其凿成正确的种类。%n%n这个多方块结构需要Centivis才能运行。你可以使用2-6个奥法能量柱，额外的能量柱用于扩展范围。给这个结构提供风之要素（Aer）的Centivis使其运行，它会接收能量（Potentia）源质并传输给飞行者。这个结构还接收风（Aer）和飞行（Volatus）源质，分别提升传输范围和传输速率。右键控制器的某一面来控制该面接收何种源质。
 
 # Quest: Flying Like a Eag - I Mean Raven
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIEg.name=像鹰……我是说乌鸦一样飞
@@ -5986,7 +5986,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAM3Q.desc=如果能用传送的，那为�
 
 # Quest: Let's Go Lava Surfing!
 betterquesting.quest.BC7LS6iHTYW_U0-SuIA4Sg.name=让我们在熔岩上冲浪吧！
-betterquesting.quest.BC7LS6iHTYW_U0-SuIA4Sg.desc=奇术金属船是宏伟之木船的升级版本。你从制造由魔法材料制成的船只中获得的经验使你能够建造一艘速度更快的船。此外，奇术涂层不仅允许它在河流中航行，还能在熔岩河流中航行！带上它在下界度假并享受吧。
+betterquesting.quest.BC7LS6iHTYW_U0-SuIA4Sg.desc=奇金船是宏伟之木船的升级版本。你从制造由魔法材料制成的船只中获得的经验使你能够建造一艘速度更快的船。此外，奇术涂层不仅允许它在河流中航行，还能在熔岩河流中航行！带上它在下界度假并享受吧。
 
 # Quest: Enhanced Charm of Dislocation
 betterquesting.quest.G7ACOCTJRi-bk6XQxZVtIQ.name=高级错位宝石
@@ -11359,7 +11359,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABbw.desc=产出炽热的血液。
 
 # Quest: Ur-Ghast
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABcA.name=暮色恶魂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABcA.desc=什么，你需要很多魔法木头？好吧，这种蜜蜂可以生产砷铅铁矿石。%n%n[note]杂交时蜂箱下方需要放置一个奇术4模组的奇术金属块，用凿子凿一下GT奇术金属块来获得正确的方块。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABcA.desc=什么，你需要很多魔法木头？好吧，这种蜜蜂可以生产砷铅铁矿石。%n%n[note]杂交时蜂箱下方需要放置一个奇术4模组的奇金块，用凿子凿一下GT奇金块来获得正确的方块。[/note]
 
 # Quest: Snow Queen
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABcQ.name=冰雪女王蜂
@@ -11838,8 +11838,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIvQ.name=异国蜂
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIvQ.desc=小心，就像它的父母，异国蜂会让你中毒。但它也是丝缕的另一来源。由苦行蜂和热带蜂杂交培育而来。
 
 # Quest: Thaumium Dust
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIvg.name=奇术金属尘蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIvg.desc=虽然奇术金属锭本就很好做，但这种蜜蜂可以让你自动化地获取大量奇术金属锭。杂交时蜂箱下方需要放置一个奇术金属锭块。由伊甸蜂和灼热蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIvg.name=奇金尘蜂
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIvg.desc=虽然奇金锭本就很好做，但这种蜜蜂可以让你自动化地获取大量奇金锭。杂交时蜂箱下方需要放置一个奇金锭块。由伊甸蜂和灼热蜂杂交培育而来。
 
 # Quest: Skulking
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIvw.name=诡隐蜂
@@ -11850,12 +11850,12 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIwA.name=蜘蛛蜂
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIwA.desc=小心，这种蜜蜂的特殊效果会吸引蜘蛛。但它有一种有用的特性： 拥有非常大的活动范围。所以非常适合用于大范围授粉或为你提供某些增益。由诡隐蜂和热带蜂杂交培育而来。
 
 # Quest: Thaumic Shards
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIwQ.name=奇术金属碎片蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIwQ.desc=奇术金属碎片蜂有几率为你生产任意碎片蜂胶。它需要魔法森林生物群系。由奇术金属尘蜂和流水蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIwQ.name=奇金碎片蜂
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIwQ.desc=奇金碎片蜂有几率为你生产任意碎片蜂胶。它需要魔法森林生物群系。由奇金尘蜂和流水蜂杂交培育而来。
 
 # Quest: Salis Mundus
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIwg.name=世界盐蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIwg.desc=厌倦了制作世界盐的繁琐过程？经过数小时的培育，你终于获得了这种能为你提供所需世界盐的蜜蜂。它需要魔法森林生物群系。由奇术金属尘蜂和奇术金属碎片蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIwg.desc=厌倦了制作世界盐的繁琐过程？经过数小时的培育，你终于获得了这种能为你提供所需世界盐的蜜蜂。它需要魔法森林生物群系。由奇金尘蜂和奇金碎片蜂杂交培育而来。
 
 # Quest: Heroic
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIww.name=英雄蜂
@@ -12413,7 +12413,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAEhw.desc=如果你找到了一个迷宫�
 
 # Quest: Thaumium Cooking
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEmQ.name=奇术烹饪
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEmQ.desc=现在是时候来制作奇术金属锭了。 你在进行了一番研究之后得知制作这种奇术的金属，需要将铁锭扔进包含魔法源质的大锅中。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEmQ.desc=现在是时候来制作奇金锭了。 你在进行了一番研究之后得知制作这种奇术的金属，需要将铁锭扔进包含魔法源质的大锅中。
 
 # Quest: Primal Shrooms
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFBg.name=始源蘑菇
@@ -12513,7 +12513,7 @@ betterquesting.quest.BiGj2-sBQ62nf0YtAKpGMw.desc=灵气可能是一种可能很�
 
 # Quest: Thauminite Helmet
 betterquesting.quest.CAqER5QVQg2Hq9lLZ9zDzg.name=秘晶头盔
-betterquesting.quest.CAqER5QVQg2Hq9lLZ9zDzg.desc=如果你想提升你的奇术金属到秘晶，你可以做这个非常时髦的头盔！装备时还提供5%%的Vis减免。%n%n也许这种新材料对法杖也有效果？
+betterquesting.quest.CAqER5QVQg2Hq9lLZ9zDzg.desc=如果你想提升你的奇金到秘晶，你可以做这个非常时髦的头盔！装备时还提供5%%的Vis减免。%n%n也许这种新材料对法杖也有效果？
 
 # Quest: The Burden of Knowledge
 betterquesting.quest.EL2z-VAzS9eVmQFpNnwimg.name=知识之重负
@@ -12638,7 +12638,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABCg.desc=由于这些杖柄可以容纳�
 
 # Quest: Best Wand Caps Ever...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABEA.name=史上最好的法杖杖端……
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABEA.desc=当然！奇术金属锭！ 还有什么东西能比这种神奇的金属能够更好地引导VIS呢？
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABEA.desc=当然！奇金锭！ 还有什么东西能比这种神奇的金属能够更好地引导VIS呢？
 
 # Quest: She Let Go
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABEQ.name=她放弃了
@@ -12714,7 +12714,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABJQ.desc=要打断你的骨头！这些�
 
 # Quest: The Best of All?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABJg.name=这是最好的？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABJg.desc=很高的耐久，能携带大量的物品。奇术金属魔像被认为是“顶级”的魔像。不过你确定还有更好的魔像……%n%n注意：直接使用压缩机生产的奇术金属锭块无法用于炼金制作魔像，你需要使用凿子处理一下。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABJg.desc=很高的耐久，能携带大量的物品。奇金魔像被认为是“顶级”的魔像。不过你确定还有更好的魔像……%n%n注意：直接使用压缩机生产的奇金锭块无法用于炼金制作魔像，你需要使用凿子处理一下。
 
 # Quest: Essentia Item Storage
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABJw.name=源质物品存储
@@ -12878,7 +12878,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALRQ.desc=如果你稍微涉入一点黑�
 
 # Quest: So many options for the core!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMiA.name=太多杖芯可选！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMiA.desc=下个杖芯有太多可选！六种可选的要素杖芯是寒霜，烈焰，白骨，黑曜石，甘蔗和石英。他们都十分相似。%n%n剩下两种可选的杖芯会更有趣一些。转化杖柄不仅有相同的要素容量，而且更容易制作！它还有一个令它更易充能的能力。%n%n最后，奇术金属杖芯有比其他几种稍高的要素容量。但也比其他的杖芯更难制作。考虑到你的材料支出，你也许并不能立马制作出它，而是要先去制作其他种类的杖芯。%n%n§3你只需要制作列出的其中一种杖芯来完成任务。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMiA.desc=下个杖芯有太多可选！六种可选的要素杖芯是寒霜，烈焰，白骨，黑曜石，甘蔗和石英。他们都十分相似。%n%n剩下两种可选的杖芯会更有趣一些。转化杖柄不仅有相同的要素容量，而且更容易制作！它还有一个令它更易充能的能力。%n%n最后，奇金杖芯有比其他几种稍高的要素容量。但也比其他的杖芯更难制作。考虑到你的材料支出，你也许并不能立马制作出它，而是要先去制作其他种类的杖芯。%n%n§3你只需要制作列出的其中一种杖芯来完成任务。
 
 # Quest: Ignore the Glint in Their Eyes
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMyA.name=无视它们眼中的光芒
@@ -12898,7 +12898,7 @@ betterquesting.quest.Jph4U5ZRTDifVbmAKCp1ug.desc=§5§l注魔种子§r 是生长
 
 # Quest: ...or are they?
 betterquesting.quest.LIZCdBLfQquQpULGmFDixw.name=……还是？
-betterquesting.quest.LIZCdBLfQquQpULGmFDixw.desc=这对杖端比奇术金属锭还要更好！
+betterquesting.quest.LIZCdBLfQquQpULGmFDixw.desc=这对杖端比奇金锭还要更好！
 
 # Quest: Dynamism Tablets
 betterquesting.quest.PFguzsBlTrKLXNv9miH-xg.name=活化工具台
@@ -13999,7 +13999,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACyw.desc=有了这些新的碎片，你�
 
 # Quest: Blood Altar Tier 3
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADng.name=3阶血之祭坛
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADng.desc=为了让你的祭坛更强大，你需要升级它。 你需要用血腥奇术金属块建造两格高的柱子，并在每个柱子的顶部放一块荧石。%n%n在NEI中可以查看祭坛结构，或者去[url]https://wiki.gtnewhorizons.com/wiki/Blood_Altar[/url]看看祭坛应该怎么搭建
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADng.desc=为了让你的祭坛更强大，你需要升级它。 你需要用血腥奇金块建造两格高的柱子，并在每个柱子的顶部放一块荧石。%n%n在NEI中可以查看祭坛结构，或者去[url]https://wiki.gtnewhorizons.com/wiki/Blood_Altar[/url]看看祭坛应该怎么搭建
 
 # Quest: Blood Altar Tier 4
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADnw.name=4阶血之祭坛

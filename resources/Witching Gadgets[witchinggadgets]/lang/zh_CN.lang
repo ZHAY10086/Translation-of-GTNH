@@ -47,7 +47,7 @@ tile.WG_CustomAir.name=微光
 item.WG_Material.name=原料
 item.WG_Material.threadSimple.name=纱线
 item.WG_Material.threadGold.name=金丝线
-item.WG_Material.threadThaumium.name=奇术金属丝线
+item.WG_Material.threadThaumium.name=奇金丝线
 item.WG_Material.clothSpace.name=宽纺布匹
 item.WG_Material.clothGolden.name=黄金布匹
 item.WG_Material.clothBewitched.name=秘法布匹
@@ -73,7 +73,7 @@ item.WG_Bag.void.name=虚空口袋
 item.WG_Bag.ender.name=末影口袋
 item.WG_Bag.hungry.name=饕餮口袋
 
-item.WG_ThaumiumShears.name=奇术金属剪刀
+item.WG_ThaumiumShears.name=奇金剪刀
 item.WG_MagicFood.name=奇术食物
 item.WG_MagicFood.sweetwart.name=糖渍下界疣
 item.WG_MagicFood.nethercake.name=下界蛋糕
@@ -273,7 +273,7 @@ witchinggadgets_research_page.SPINNINGWHEEL.1=有不少巫师会忽视纺织的�
 witchinggadgets_research_page.SPINNINGWHEEL.2=对每个初入纺织的实践者而言，都要先做出自己的§l纺车§r。你可以用它来纺出各种纱线，普通的，精致的或是赋予魔法的。然后再将它们织成布匹，做成各种装备或魔法制品-
 witchinggadgets_research_page.SPINNINGWHEEL.r1=<IMG>witchinggadgets:textures/gui/research/spinningRecipes1.png:0:0:255:255:0.5</IMG>§l纱线§r
 witchinggadgets_research_page.SPINNINGWHEEL.r2=<IMG>witchinggadgets:textures/gui/research/spinningRecipes2.png:0:0:255:255:0.5</IMG>§l金丝线§r
-witchinggadgets_research_page.SPINNINGWHEEL.r3=<IMG>witchinggadgets:textures/gui/research/spinningRecipes3.png:0:0:255:255:0.5</IMG>§l奇术金属丝线§r
+witchinggadgets_research_page.SPINNINGWHEEL.r3=<IMG>witchinggadgets:textures/gui/research/spinningRecipes3.png:0:0:255:255:0.5</IMG>§l奇金丝线§r
 #
 
 witchinggadgets_research_name.CALCULATOR=奥术计算器

@@ -312,7 +312,7 @@ boss房大门
 
 **虚空金属**
 
-邪术揭谛与奇术金属锭研究之后,可以继续研究虚空金属.<ItemLink id="Thaumcraft:ItemResource:17" showIcon="left" />参与制造<ItemLink id="Thaumcraft:ItemResource:16" showIcon="left" />,还会被用于邪术之眼、符文石板和多种附属设备.
+邪术揭谛与奇金锭研究之后,可以继续研究虚空金属.<ItemLink id="Thaumcraft:ItemResource:17" showIcon="left" />参与制造<ItemLink id="Thaumcraft:ItemResource:16" showIcon="left" />,还会被用于邪术之眼、符文石板和多种附属设备.
 
 虚空金属的发展方向包括：
 

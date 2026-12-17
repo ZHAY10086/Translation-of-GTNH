@@ -152,7 +152,7 @@ gadomancy.research_page.GROWING_GROWTHCLUE.2=节点除了会吞噬天域之华�
 
 tc.research_name.GADOMANCY.AURA_CORE=魔灵核心
 tc.research_text.GADOMANCY.AURA_CORE=你周围的物质！
-gadomancy.research_page.AURA_CORE.1=那元始魔力所拥有的奇怪性质已困扰你多时了。它奇异的性质在你的脑海中时刻挥之不去。那魔力的性质与众不同：它不停地迸出元始能量的火花，不停地改变着颜色，这一切都使得其难以利用。在将它封印在晶化的奇术金属中后，它那近乎暴怒的脾气被遏制了，同时也变成了相当有用的东西：魔灵核心。
+gadomancy.research_page.AURA_CORE.1=那元始魔力所拥有的奇怪性质已困扰你多时了。它奇异的性质在你的脑海中时刻挥之不去。那魔力的性质与众不同：它不停地迸出元始能量的火花，不停地改变着颜色，这一切都使得其难以利用。在将它封印在晶化的奇金中后，它那近乎暴怒的脾气被遏制了，同时也变成了相当有用的东西：魔灵核心。
 gadomancy.research_page.AURA_CORE.3=和一开始的元始魔力不同，合成魔灵核心时，大部分元始能量都被去掉了。这使得魔灵核心对于周围环境的灵气异常敏感。将一个魔灵核心丢在不同的魔晶附近并以法杖激活魔晶，即可将核心封装在一层水晶之中，使得核心只亲和于一种元始源质。一共有六种互不相同的核心可以制作。<BR> 想要知道各种魔灵核心的作用，你需要制造魔灵核心并扫描它。
 
 tc.research_name.GADOMANCY.CLEAN_AURA_CORE=核心清理

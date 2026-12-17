@@ -143,7 +143,7 @@ salisarcana:tcinventoryscan.thaumometerTooltipMore=将魔导透镜悬停在\n物
 
 tc.research_name.salisarcana:REPLACEWANDCAPS=杖端替换
 tc.research_text.salisarcana:REPLACEWANDCAPS=改进你的法杖
-tc.research_page.salisarcana:REPLACEWANDCAPS.0=通过正确的方法，你可以替换法杖的杖端。法杖原有的杖端会被摧毁，但杖柄会保留下来。<BR>替换杖端所需的vis与直接制作法杖消耗的vis相等。例如，将金杖端宏伟之木法杖升级为奇术金属杖端宏伟之木法杖的消耗与直接制作奇术金属杖端宏伟之木法杖的消耗相等。
+tc.research_page.salisarcana:REPLACEWANDCAPS.0=通过正确的方法，你可以替换法杖的杖端。法杖原有的杖端会被摧毁，但杖柄会保留下来。<BR>替换杖端所需的vis与直接制作法杖消耗的vis相等。例如，将金杖端宏伟之木法杖升级为奇金杖端宏伟之木法杖的消耗与直接制作奇金杖端宏伟之木法杖的消耗相等。
 
 tc.research_name.salisarcana:REPLACEWANDCORE=杖柄替换
 tc.research_text.salisarcana:REPLACEWANDCORE=改进你的法杖

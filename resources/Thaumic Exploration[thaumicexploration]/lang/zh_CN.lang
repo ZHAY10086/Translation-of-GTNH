@@ -197,7 +197,7 @@ te.text.TENTACLERING.1=你找到了一种方法利用从研究腐化之地所得
 --Discount Rings
 te.name.DISCOUNTRINGS=碎片指环
 te.tag.DISCOUNTRINGS=Vis减免
-te.text.DISCOUNTRINGS.1=你发现一种方法减免法杖合成所需的源质。只需将你在地下找到的奇术金属碎片雕琢为指环的形式，再给它们施予魔力。<BR><BR>可以制作六种初始源质对应的指环。如果你一次性装备两个指环。那么它们的减免效果就会叠加。
+te.text.DISCOUNTRINGS.1=你发现一种方法减免法杖合成所需的源质。只需将你在地下找到的奇金碎片雕琢为指环的形式，再给它们施予魔力。<BR><BR>可以制作六种初始源质对应的指环。如果你一次性装备两个指环。那么它们的减免效果就会叠加。
 
 --Thaumostatic Stabilizer
 te.name.STABILIZERBELT=奥法加护腰带
@@ -290,12 +290,12 @@ te.text.ROD_BREAD.1=Bonjour（法语你好）！昨天，你给我买了太多�
 --Sojourner's Wand Cap
 te.name.CAP_SOJOURNER=寄生杖端
 te.tag.CAP_SOJOURNER=灵性杖端
-te.text.CAP_SOJOURNER.1=即便有了法杖充能基座，充能仍然是个烦心事。需要经过安装充能基座和在附近放置节点的过程。你做出了个特别的杖端，被拿在手上时它会像法杖充能基座那样被动从周围的节点中抽取Vis。<BR><BR>这个杖端在传输Vis上能力介于金杖端和奇术金属杖端之间。
+te.text.CAP_SOJOURNER.1=即便有了法杖充能基座，充能仍然是个烦心事。需要经过安装充能基座和在附近放置节点的过程。你做出了个特别的杖端，被拿在手上时它会像法杖充能基座那样被动从周围的节点中抽取Vis。<BR><BR>这个杖端在传输Vis上能力介于金杖端和奇金杖端之间。
 
 --Mechanist's Wand Cap
 te.name.CAP_MECHANIST=机械杖端
 te.tag.CAP_MECHANIST=机械师的法杖端
-te.text.CAP_MECHANIST.1=广泛研究了节点，你意识到你已经到了除改良法杖本身提升传输速度外别无他法的地步。做出了一个能比普通杖端更快从节点解构并吸收Vis的杖端，结合了机械与魔法。<BR><BR>这个杖端在传输Vis上能力介于金杖端和奇术金属杖端之间。
+te.text.CAP_MECHANIST.1=广泛研究了节点，你意识到你已经到了除改良法杖本身提升传输速度外别无他法的地步。做出了一个能比普通杖端更快从节点解构并吸收Vis的杖端，结合了机械与魔法。<BR><BR>这个杖端在传输Vis上能力介于金杖端和奇金杖端之间。
 
 --Wispy Dreamcatcher
 te.name.DREAMCATCHER=纤细的捕梦网

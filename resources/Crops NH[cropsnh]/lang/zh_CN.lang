@@ -629,7 +629,7 @@ cropsnh_crops.goldOreBerry=金矿莓
 cropsnh_crops.ironOreBerry=铁矿莓
 cropsnh_crops.knightmetalOreBerry=骑士金属矿莓
 cropsnh_crops.thauminiteOreBerry=秘晶锭矿莓
-cropsnh_crops.thaumiumOreBerry=奇术金属矿莓
+cropsnh_crops.thaumiumOreBerry=奇金矿莓
 cropsnh_crops.tinOreBerry=锡矿莓
 cropsnh_crops.voidOreBerry=虚空金属矿莓
 # Stone Lily Crop Names (Modern)
@@ -737,7 +737,7 @@ cropsnh_growthReq.subSoil.cobalt=需要在其下方放置钴才能生长
 cropsnh_growthReq.subSoil.ardite=需要在其下方放置阿迪特才能生长
 # Magic Ore Growth Requirements
 cropsnh_growthReq.subSoil.void=需要在其下方放置虚空金属块才能生长
-cropsnh_growthReq.subSoil.thaumium=需要在其下方放置奇术金属块才能生长
+cropsnh_growthReq.subSoil.thaumium=需要在其下方放置奇金块才能生长
 cropsnh_growthReq.subSoil.thauminite=需要在其下方放置秘晶块才能生长
 cropsnh_growthReq.subSoil.shadowmetal=需要在其下方放置暗影金属才能生长
 # Misc Block Growth Requirement

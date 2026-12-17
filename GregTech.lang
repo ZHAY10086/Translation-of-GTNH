@@ -375,7 +375,7 @@ languagefile {
     S:Material.darkiron=玄铁
     S:Material.darksteel=玄钢
     S:Material.darkstone=黑石
-    S:Material.darkthaumium=奇术玄铁
+    S:Material.darkthaumium=玄奇金
     S:Material.data=数据
     S:Material.datolite=硅硼钙石
     S:Material.debris=远古残骸
@@ -1630,7 +1630,7 @@ languagefile {
     S:Material.tetranaquadahdiindiumhexaplatiumosminid=ZPM超导粗胚
     S:Material.tetranitromethane=四硝基甲烷
     S:Material.thallium=铊
-    S:Material.thaumium=奇术金属
+    S:Material.thaumium=奇金
     S:Material.thionylchloride=氯化亚砜
     S:Material.thorianite=方钍石
     S:Material.thorium=钍
@@ -1995,8 +1995,8 @@ languagefile {
     S:comb.tceti=鲸鱼座T星蜂窝
     S:comb.terrasteel=泰拉钢蜂窝
     S:comb.thauminite=秘晶蜂窝
-    S:comb.thaumium_dust=奇术金属尘蜂窝
-    S:comb.thaumium_shard=奇术金属碎片蜂窝
+    S:comb.thaumium_dust=奇金尘蜂窝
+    S:comb.thaumium_shard=奇金碎片蜂窝
     S:comb.thorium=钍蜂窝
     S:comb.tin=锡蜂窝
     S:comb.titanium=钛蜂窝
@@ -2318,7 +2318,7 @@ languagefile {
     S:gt.blockmachines.industrialelectrolyzer.controller.tier.single.tooltip_secondary=§f尺寸：§63§7x§63§7x§63§7（§6长§7x§6宽§7x§6高§7）§c（中空）\n§f结构：\n   §f控制器：§7正面中央\n   §66+ §f电解机机械方块\n§f   输入总线：§7任意机械方块\n§f   输出总线：§7任意机械方块\n§f   输入仓：  §7任意机械方块\n§f   输出仓：  §7任意机械方块\n§f   能源仓：  §7任意机械方块\n§f   维护仓：  §7任意机械方块\n§f   消声仓：  §7任意机械方块\n§7§m------------------------------\n§f使用多方块机器§9全息§1投影仪§f来预览或建造该结构！
     S:gt.blockmachines.industrialextruder.controller.tier.single.tooltip=机器类型：§e压模机，IEM§r\n§4已弃用，此控制器将在下次大更新时移除！\n§4请检查NEI，浏览新控制器及其转换配方\n并行：每§f电压§7增加§64§7\n运行速度：§a350%§7\n功率系数：§8100%§7\n§7每秒产生§51,000§7点污染\n§7§m-----------------------------------------\n按住§l[LSHIFT]§r§7以显示结构指导
     S:gt.blockmachines.industrialextruder.controller.tier.single.tooltip_secondary=§f尺寸：§65§7x§63§7x§63§7（§6长§7x§6宽§7x§6高§7）§c（中空）\n§f结构：\n   §f控制器：  §7正面中央\n   §614+ §f强化镍铬基合金机械方块\n§f   输入总线：§7任意机械方块\n§f   输出总线：§7任意机械方块\n§f   能源仓：  §7任意机械方块\n§f   维护仓：  §7任意机械方块\n§f   消声仓：  §7任意机械方块\n§7§m------------------------------\n§f使用多方块机器§9全息§1投影仪§f来预览或建造该结构！
-    S:gt.blockmachines.industrialhammer.controller.tier.single.tooltip=机器类型：§e锻造锤§r\n§4已弃用，此控制器将在下次大更新时移除！\n§4请检查NEI，浏览新控制器及其转换配方\n并行数：§68*铁砧等级*电压等级§7\n§a200%§7运行速度\n能量消耗：§8100%§7\nT1 - 原版铁砧\nT2 - 钢砧\nT3 - 玄钢砧\nT3 - 奇术金属铁砧\nT4 - 虚空金属砧\n每秒产生§7§5250§7点污染\n§7§m-----------------------------------------\n按住§l[LSHIFT]§r§7以显示结构指导
+    S:gt.blockmachines.industrialhammer.controller.tier.single.tooltip=机器类型：§e锻造锤§r\n§4已弃用，此控制器将在下次大更新时移除！\n§4请检查NEI，浏览新控制器及其转换配方\n并行数：§68*铁砧等级*电压等级§7\n§a200%§7运行速度\n能量消耗：§8100%§7\nT1 - 原版铁砧\nT2 - 钢砧\nT3 - 玄钢砧\nT3 - 奇金铁砧\nT4 - 虚空金属砧\n每秒产生§7§5250§7点污染\n§7§m-----------------------------------------\n按住§l[LSHIFT]§r§7以显示结构指导
     S:gt.blockmachines.industrialhammer.controller.tier.single.tooltip_secondary=§f尺寸：§65§7x§65§7x§69§7（§6长§7x§6宽§7x§6高§7）§c(中空)\n§f结构：\n   §f控制器：§7  正面中央\n   §66+ §f锻造机械方块\n§f   输入总线：§7任意机械方块\n§f   输出总线：§7任意机械方块\n§f   输入仓：§7  任意机械方块\n§f   输出仓：§7  任意机械方块\n§f   能源仓：§7  任意机械方块\n§f   维护仓：§7  任意机械方块\n§f   消声仓：§7  任意机械方块\n§f   铁砧：§7    3x3x3结构中心\n§7§m------------------------------\n§f使用多方块机器§9全息§1投影仪§f来查看或建造整体结构！
     S:gt.blockmachines.industrialmacerator.controller.tier.single.tooltip=机器类型：§e研磨机，IMS§r\n§4已弃用，此控制器将在下次大更新时移除！\n§4请检查NEI，浏览新控制器及其转换配方\n并行：§6电压等级*n§7\n初始n＝2，插入粉碎升级芯片后n＝8\n运行速度：§a160%§7\n§7每秒产生§5400§7点污染\n§7§m-----------------------------------------\n按住§l[LSHIFT]§r§7以显示结构指导
     S:gt.blockmachines.industrialmacerator.controller.tier.single.tooltip_secondary=§f尺寸：§63§7x§63§7x§66§7（§6长§7x§6宽§7x§6高§7）§c（中空）\n§f结构：\n   §f控制器：  §7正面底中\n   §626+ §f粉碎机机械方块（升级后）\n   §626+ §f加强钛机械方块（升级前）\n§f   输入总线：§7任意机械方块\n§f   输出总线：§7任意机械方块\n§f   能源仓：  §7任意机械方块\n§f   维护仓：  §7任意机械方块\n§f   消声仓：  §7任意机械方块\n§7§m------------------------------\n§f使用多方块机器§9全息§1投影仪§f来预览或建造该结构！

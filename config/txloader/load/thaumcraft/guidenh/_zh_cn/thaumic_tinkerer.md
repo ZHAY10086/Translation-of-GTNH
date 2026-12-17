@@ -56,7 +56,7 @@ NH 重写了许多研究前置和配方,具体材料以当前 NEI 为准.本页�
 - Vis 在加工中逐步吸收,总需求可以超过法杖当前储量.供能不足时可取出法杖补充魔力,再继续供能.
 - 工作期间物品会被锁定,无法取走或改变附魔选择.柱子失效会中断工作.
 
-渗透附魔台采用注魔配方,中心材料是普通附魔台,周围需要黑曜石图腾、奇术金属板和祛魔之布.<br>
+渗透附魔台采用注魔配方,中心材料是普通附魔台,周围需要黑曜石图腾、奇金板和祛魔之布.<br>
 配方不稳定度为 **12**,相关研究会增加 **3 点扭曲**.
 
 **祛魔之布**
@@ -151,7 +151,7 @@ NH 重写了许多研究前置和配方,具体材料以当前 NEI 为准.本页�
 - <ItemLink id="ThaumicTinkerer:focusFlight" showIcon="left" />消耗魔力使施法者升空,提供短距离移动与越过障碍的能力.
 - <ItemLink id="ThaumicTinkerer:focusEnderChest" showIcon="left" />可以远程访问末影存储.与 EnderStorage 联动时,还可以绑定对应颜色的末影箱.
 - <ItemLink id="ThaumicTinkerer:xpTalisman" showIcon="left" />佩戴并启用后收集附近经验球,可以借助背包中的玻璃瓶将经验转为附魔之瓶,用于储存和转移.
-- <ItemLink id="ThaumicTinkerer:revealingHelm" showIcon="left" />将奇术金属头盔的防护与揭示之护目镜的观察能力结合,适合保留头部防护时使用.
+- <ItemLink id="ThaumicTinkerer:revealingHelm" showIcon="left" />将奇金头盔的防护与揭示之护目镜的观察能力结合,适合保留头部防护时使用.
 
 ## 元素之焰
 

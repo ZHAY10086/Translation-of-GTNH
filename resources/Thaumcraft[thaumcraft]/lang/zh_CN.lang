@@ -134,7 +134,7 @@ tile.blockCosmeticSolid.0.name=黑曜石图腾
 tile.blockCosmeticSolid.1.name=黑曜石瓦块
 tile.blockCosmeticSolid.2.name=旅行者铺路石
 tile.blockCosmeticSolid.3.name=守卫者铺路石
-tile.blockCosmeticSolid.4.name=奇术金属块
+tile.blockCosmeticSolid.4.name=奇金块
 tile.blockCosmeticSolid.5.name=油脂方块
 tile.blockCosmeticSolid.6.name=奥术石块
 tile.blockCosmeticSolid.7.name=奥术石砖
@@ -322,11 +322,11 @@ item.FocusWarding.name=法杖核心：守护
 item.FocusPrimal.name=法杖核心：元始
 item.WandCap.0.name=铁杖端
 item.WandCap.1.name=金杖端
-item.WandCap.2.name=充能奇术金属杖端
+item.WandCap.2.name=充能奇金杖端
 item.WandCap.3.name=铜杖端
 item.WandCap.4.name=充能银杖端
 item.WandCap.5.name=惰性银杖端
-item.WandCap.6.name=惰性奇术金属杖端
+item.WandCap.6.name=惰性奇金杖端
 item.WandCap.7.name=充能虚空金属杖端
 item.WandCap.8.name=惰性虚空金属杖端
 item.WandRod.0.name=宏伟之木杖柄
@@ -367,12 +367,12 @@ item.Wand.iron.cap=铁杖端
 item.Wand.gold.cap=金杖端
 item.Wand.copper.cap=铜杖端
 item.Wand.silver.cap=银杖端
-item.Wand.thaumium.cap=奇术金属杖端
+item.Wand.thaumium.cap=奇金杖端
 item.Wand.void.cap=虚空杖端
 #
 item.ItemResource.0.name=源动之焰
 item.ItemResource.1.name=闪耀之光
-item.ItemResource.2.name=奇术金属锭
+item.ItemResource.2.name=奇金锭
 item.ItemResource.3.name=水银
 item.ItemResource.4.name=魔力油脂
 item.ItemResource.5.name=僵尸之脑（死亡）
@@ -410,7 +410,7 @@ item.ItemNugget.2.name=锡粒
 item.ItemNugget.3.name=银粒
 item.ItemNugget.4.name=铅粒
 item.ItemNugget.5.name=水银液滴
-item.ItemNugget.6.name=奇术金属粒
+item.ItemNugget.6.name=奇金粒
 item.ItemNugget.7.name=虚空金属粒
 item.ItemNugget.16.name=铁原矿簇
 item.ItemNugget.17.name=铜原矿簇
@@ -443,15 +443,15 @@ item.ItemInkwell.name=笔与墨
 item.ItemThaumometer.name=魔导透镜
 item.ItemThaumonomicon.name=奇术秘典
 item.ItemGoggles.name=揭示之护目镜
-item.ItemHelmetThaumium.name=奇术金属头盔
-item.ItemChestplateThaumium.name=奇术金属胸甲
-item.ItemLeggingsThaumium.name=奇术金属护腿
-item.ItemBootsThaumium.name=奇术金属靴子
-item.ItemShovelThaumium.name=奇术金属铲
-item.ItemAxeThaumium.name=奇术金属斧
-item.ItemSwordThaumium.name=奇术金属剑
-item.ItemPickThaumium.name=奇术金属镐
-item.ItemHoeThaumium.name=奇术金属锄
+item.ItemHelmetThaumium.name=奇金头盔
+item.ItemChestplateThaumium.name=奇金胸甲
+item.ItemLeggingsThaumium.name=奇金护腿
+item.ItemBootsThaumium.name=奇金靴子
+item.ItemShovelThaumium.name=奇金铲
+item.ItemAxeThaumium.name=奇金斧
+item.ItemSwordThaumium.name=奇金剑
+item.ItemPickThaumium.name=奇金镐
+item.ItemHoeThaumium.name=奇金锄
 item.researchnotes.name=研究笔记
 item.researchnotes.unknown.1=未知知识
 item.researchnotes.unknown.2=<右击以揭晓> 
@@ -481,7 +481,7 @@ item.ItemGolemPlacer.3.name=黏土魔像
 item.ItemGolemPlacer.4.name=血肉魔像
 item.ItemGolemPlacer.5.name=石头魔像
 item.ItemGolemPlacer.6.name=铁卫魔像
-item.ItemGolemPlacer.7.name=奇术金属魔像
+item.ItemGolemPlacer.7.name=奇金魔像
 item.ItemGolemDecoration.name=饰件
 item.ItemGolemDecoration.0.name=礼帽
 item.ItemGolemDecoration.1.name=眼镜
@@ -530,9 +530,9 @@ item.ItemGirdleHover.name=奥法腰带
 item.ItemBathSalts.name=净化浴盐
 item.ItemBucketDeath.name=桶装死亡之水
 item.ItemBucketPure.name=桶装净化之水
-item.ItemHelmetFortress.name=奇术金属要塞兜鍪
-item.ItemChestplateFortress.name=奇术金属要塞胸铠
-item.ItemLeggingsFortress.name=奇术金属要塞护胫
+item.ItemHelmetFortress.name=奇金要塞兜鍪
+item.ItemChestplateFortress.name=奇金要塞胸铠
+item.ItemLeggingsFortress.name=奇金要塞护胫
 item.HelmetFortress.mask.0=狞笑恶魔面具
 item.HelmetFortress.mask.1=暴怒幽魂面具
 item.HelmetFortress.mask.2=嗜血邪妖面具
@@ -980,7 +980,7 @@ tc.research_page.GOGGLES.1=基于魔导透镜的原理，你将它的功能优�
 #
 tc.research_name.THAUMIUM=魔法冶金
 tc.research_text.THAUMIUM=当金属遇见魔法
-tc.research_page.THAUMIUM.1=人们已经证实应用奇术的理论能够轻易地处理金属材料。你首次的相关实验就发现了奇术金属锭。<BR>奇术金属锭是向普通的金属材料灌注天然魔力得到的产物。相比铁，它更坚硬，也更具附魔亲和力。<BR>这种金属广泛用于制造更高级的魔导设备。<BR>也可以用它使用惯常的合成方法制作出相应的工具，武器和装备。
+tc.research_page.THAUMIUM.1=人们已经证实应用奇术的理论能够轻易地处理金属材料。你首次的相关实验就发现了奇金锭。<BR>奇金锭是向普通的金属材料灌注天然魔力得到的产物。相比铁，它更坚硬，也更具附魔亲和力。<BR>这种金属广泛用于制造更高级的魔导设备。<BR>也可以用它使用惯常的合成方法制作出相应的工具，武器和装备。
 #
 tc.research_name.NITOR=闪耀之光
 tc.research_text.NITOR=永恒的花火
@@ -998,9 +998,9 @@ tc.research_name.CAP_gold=金杖端
 tc.research_text.CAP_gold=高调做事
 tc.research_page.CAP_gold.1=金是比铁更好的魔导介质，使用金杖端的法杖在引导Vis时不会有损失。
 #
-tc.research_name.CAP_thaumium=奇术金属杖端
-tc.research_text.CAP_thaumium=奇术法杖核心
-tc.research_page.CAP_thaumium.1=奇术金属锭以其优良的法力吸纳能力而著称，因此使用它来制作杖端是非常明智的选择。它在汇聚各种种类的魔力时都非常高效。<BR>仅仅在奥术工作台中制做出的法杖杖端还不能马上投入使用 - 还需要灌注额外的Vis使其激活。
+tc.research_name.CAP_thaumium=奇金杖端
+tc.research_text.CAP_thaumium=奇金法杖核心
+tc.research_page.CAP_thaumium.1=奇金锭以其优良的法力吸纳能力而著称，因此使用它来制作杖端是非常明智的选择。它在汇聚各种种类的魔力时都非常高效。<BR>仅仅在奥术工作台中制做出的法杖杖端还不能马上投入使用 - 还需要灌注额外的Vis使其激活。
 #
 tc.research_name.CAP_silver=银杖端
 tc.research_text.CAP_silver=低调做事
@@ -1168,26 +1168,26 @@ tc.research_page.ENCHANT.2=附魔等级越高，修复速度越快。这种附�
 #
 tc.research_name.ELEMENTALAXE=奔流斧
 tc.research_text.ELEMENTALAXE=木材的河流
-tc.research_page.ELEMENTALAXE.1=将水之碎片与奇术金属锭制作的斧融合，你打造出一柄拥有流水特性的魔斧。<BR>这把斧头除了对木材和原木使用外，与普通斧头相比无甚特殊之处。当用它来采伐木头的时候，它会首先将与这个方块相连最远的方块采掘并吸收过来。<BR>因此你可以用这柄斧头砍掉整颗树，即使你敲击的是树干最低端的位置。
+tc.research_page.ELEMENTALAXE.1=将水之碎片与奇金锭制作的斧融合，你打造出一柄拥有流水特性的魔斧。<BR>这把斧头除了对木材和原木使用外，与普通斧头相比无甚特殊之处。当用它来采伐木头的时候，它会首先将与这个方块相连最远的方块采掘并吸收过来。<BR>因此你可以用这柄斧头砍掉整颗树，即使你敲击的是树干最低端的位置。
 tc.research_page.ELEMENTALAXE.2=如此砍下的原木都会自动地流向你。<BR>而按住右键时，附近所有的可拾取物品，包括但不限于你砍伐的木头，都会自动流向你。<BR>当你按住潜行键则可以抑制其特效，将其作为普通斧头使用，
 #
 tc.research_name.ELEMENTALPICK=炽心镐
 tc.research_text.ELEMENTALPICK=熔岩之心
-tc.research_page.ELEMENTALPICK.1=将火之碎片与奇术金属锭制作的镐融合，你打造出一柄冒着熊熊火光的魔镐。<BR>使用炽心镐采掘矿物时有一定几率掉落原矿簇而非矿石。冶炼原矿簇能得到双倍的产出。<BR>持有炽心镐右击任意方块表面，能够探测并显示附近的水，熔岩或者最有价值的矿物。
+tc.research_page.ELEMENTALPICK.1=将火之碎片与奇金锭制作的镐融合，你打造出一柄冒着熊熊火光的魔镐。<BR>使用炽心镐采掘矿物时有一定几率掉落原矿簇而非矿石。冶炼原矿簇能得到双倍的产出。<BR>持有炽心镐右击任意方块表面，能够探测并显示附近的水，熔岩或者最有价值的矿物。
 tc.research_page.ELEMENTALPICK.2=按住潜行则可以抑制其特效，将其作为普通镐子使用。
 #
 tc.research_name.ELEMENTALSWORD=风雷剑
 tc.research_text.ELEMENTALSWORD=一朝鼓角鸣地中
-tc.research_page.ELEMENTALSWORD.1=将风之碎片与奇术金属锭制作的剑融合，你打造出一柄蕴含风雷之力的魔剑。<BR>用这柄魔剑攻击敌人时可以触发连锁闪电特性，弹射的电弧将会波及次要目标。<BR>右键格挡的时候则会召唤出一道缠绕你自身的旋风，将你的敌人以及任何实体目标吹开。<BR>格挡时持有者也会缓慢腾升至空中。
+tc.research_page.ELEMENTALSWORD.1=将风之碎片与奇金锭制作的剑融合，你打造出一柄蕴含风雷之力的魔剑。<BR>用这柄魔剑攻击敌人时可以触发连锁闪电特性，弹射的电弧将会波及次要目标。<BR>右键格挡的时候则会召唤出一道缠绕你自身的旋风，将你的敌人以及任何实体目标吹开。<BR>格挡时持有者也会缓慢腾升至空中。
 #
 tc.research_name.ELEMENTALSHOVEL=后土铲
 tc.research_text.ELEMENTALSHOVEL=中央土，其神后土
-tc.research_page.ELEMENTALSHOVEL.1=将地之碎片与奇术金属锭制作的铲融合，你打造出一柄洋溢着大地气息的魔铲。<BR>当你用来它挖掘沙子，泥土以及类似物品的时候能够一次性挖掘3x3范围内的相同方块。<BR>如果你右击某方块时，它会试图放置3x3的相同方块。当然你的物品栏中必须有足够的同种方块。<BR>它的挖掘和放置方向取决于你所挖或点击的面。
+tc.research_page.ELEMENTALSHOVEL.1=将地之碎片与奇金锭制作的铲融合，你打造出一柄洋溢着大地气息的魔铲。<BR>当你用来它挖掘沙子，泥土以及类似物品的时候能够一次性挖掘3x3范围内的相同方块。<BR>如果你右击某方块时，它会试图放置3x3的相同方块。当然你的物品栏中必须有足够的同种方块。<BR>它的挖掘和放置方向取决于你所挖或点击的面。
 tc.research_page.ELEMENTALSHOVEL.2=在游戏中，你可以通过按下键盘上的‘G’键来改变方块的放置方向。方块既可以平行于所选的面放置，也可以垂直于该面水平或竖直延伸。  <BR>当你按住潜行则可以抑制其特效，将其作为普通铲子使用。
 #
 tc.research_name.ELEMENTALHOE=句芒锄
 tc.research_text.ELEMENTALHOE=盛放玫瑰不胜娇
-tc.research_page.ELEMENTALHOE.1=将秩序碎片与奇术金属锭制作的锄融合，你打造出一柄农业方面近乎全能的锄头。<BR>使用它可以一次开垦3x3的田地而不像普通锄头那样一次只能开垦一块地。<BR>手持句芒镐对作物或者其他植物右键，将发挥类似使用骨粉的效果，尽管这种功能会更快消耗其耐久。即使对一些普通骨粉不能催化的植物句芒锄也可能能够进行催发。<BR>当你按住潜行则可以抑制其特效，将其作为普通锄头使用。
+tc.research_page.ELEMENTALHOE.1=将秩序碎片与奇金锭制作的锄融合，你打造出一柄农业方面近乎全能的锄头。<BR>使用它可以一次开垦3x3的田地而不像普通锄头那样一次只能开垦一块地。<BR>手持句芒镐对作物或者其他植物右键，将发挥类似使用骨粉的效果，尽管这种功能会更快消耗其耐久。即使对一些普通骨粉不能催化的植物句芒锄也可能能够进行催发。<BR>当你按住潜行则可以抑制其特效，将其作为普通锄头使用。
 #
 tc.research_name.ALCHEMICALDUPLICATION=炼金复制
 tc.research_text.ALCHEMICALDUPLICATION=好东西不可能拥有太多
@@ -1283,9 +1283,9 @@ tc.research_name.GOLEMIRON=铁卫魔像
 tc.research_text.GOLEMIRON=肖似村庄铁傀儡，但更小也更好
 tc.research_page.GOLEMIRON.1=铁卫魔像极其坚韧强壮，且能够荷载巨大的负重，但受累于体重，它移动起来相当缓慢迟钝。<BR>§l§n铁卫魔像属性§r<BR>§l耐久：§r 高<BR>§l力量§r 高<BR>§l回复：§r 非常低<BR>§l运载量：§r 32<BR>§l速度：§r 非常缓慢<BR>§l升级：§r 1
 #
-tc.research_name.GOLEMTHAUMIUM=奇术金属魔像
+tc.research_name.GOLEMTHAUMIUM=奇金魔像
 tc.research_text.GOLEMTHAUMIUM=魔力工人
-tc.research_page.GOLEMTHAUMIUM.1=奇术金属魔像尤胜于铁卫魔像，且能够进行两次升级。且这种魔像对魔法伤害同样具有高抗性。<BR>§l§n奇术金属魔像属性§r<BR>§l耐久：§r 极高<BR>§l力量：§r 高<BR>§l回复：§r 缓慢<BR>§l运载量：§r 32<BR>§l速度：§r 缓慢<BR>§l升级：§r 2
+tc.research_page.GOLEMTHAUMIUM.1=奇金魔像尤胜于铁卫魔像，且能够进行两次升级。且这种魔像对魔法伤害同样具有高抗性。<BR>§l§n奇金魔像属性§r<BR>§l耐久：§r 极高<BR>§l力量：§r 高<BR>§l回复：§r 缓慢<BR>§l运载量：§r 32<BR>§l速度：§r 缓慢<BR>§l升级：§r 2
 #
 tc.research_name.GOLEMBELL=魔像使铃铛
 tc.research_text.GOLEMBELL=投以目光
@@ -1597,7 +1597,7 @@ tc.research_page.RUNICARMOR.2=<BR>这种自动回复需要护盾从穿戴者携�
 #
 tc.research_name.RUNICAUGMENTATION=增广符文护盾
 tc.research_text.RUNICAUGMENTATION=护盾全开
-tc.research_page.RUNICAUGMENTATION.1=嵌有符文护盾的指环，护身符，腰带都非常好用，但你是否确定能将这只防护附魔应用于其他物品呢？<BR>当然你可以的！利用奇术魔法(c)（专利申请中），你将能够将符文护盾镶入多数魔力稳定的装备。<BR>魔力稳定的装备指用奇术金属锭，魔力布匹或相似魔法材料制成的那些。<BR>只有单次充能的符文护盾能够镶嵌到物品上，但你可以对其进行多次附魔。
+tc.research_page.RUNICAUGMENTATION.1=嵌有符文护盾的指环，护身符，腰带都非常好用，但你是否确定能将这只防护附魔应用于其他物品呢？<BR>当然你可以的！利用奇术魔法(c)（专利申请中），你将能够将符文护盾镶入多数魔力稳定的装备。<BR>魔力稳定的装备指用奇金锭，魔力布匹或相似魔法材料制成的那些。<BR>只有单次充能的符文护盾能够镶嵌到物品上，但你可以对其进行多次附魔。
 tc.research_page.RUNICAUGMENTATION.2=每提升一级所需的材料和源质数量都会随之增加。其中，所需的世界盐数量与目标护盾等级相等，而源质成本则会呈现指数级增长。<BR>此外，你还可以对已有的符文物品进行附魔，例如护盾指环，但由于成本是基于其现有符文充能来计算的，这一过程将变得极为昂贵。
 #
 tc.research_name.RUNICCHARGED=充能护盾指环
@@ -1667,26 +1667,26 @@ tc.research_name.LIQUIDDEATH=死亡之水
 tc.research_text.LIQUIDDEATH=仅限外敷
 tc.research_page.LIQUIDDEATH.1=这种液体是一直极其危险的试剂，销肉融骨，甚至能融化更坚固的物质。没有任何生命或者表现为生命的东西能够与之共存。<BR>除去非常明显的应用外，这种邪恶的物质还拥有一种奇妙的特性： 被消融的生物种蕴含的源质会以可采集的水晶的形式留存下来。<BR>至于这些水晶究竟有何妙用就有待读者自己大开脑洞了。
 #
-tc.research_name.ARMORFORTRESS=奇术金属要塞甲胄
+tc.research_name.ARMORFORTRESS=奇金要塞甲胄
 tc.research_text.ARMORFORTRESS=百害莫侵
-tc.research_page.ARMORFORTRESS.1=奇术金属要塞甲胄优点虽多，但基础的构材等级却逊于钻石护甲。在提升其构材性能以及复杂性的同时，你逐渐发展出一门额外提升护甲的工艺，耐久和强度的技术。<BR>每个独立的奇术金属要塞甲胄部件都有和钻石护甲同等程度的防护能力，不仅如此，它们还具有更加卓绝的耐久值，并且对火焰和魔法伤害有特别的额外防护效果。<BR>但它们最不可思议的奇妙之处在于独立的护甲部件如果同时穿戴将会激活套装效果：
-tc.research_page.ARMORFORTRESS.2=每多穿戴一件部件，都会提升其他部件的防护效果，外观造型也会变得更加炫酷。<BR>由于构材中使用的大量奇术金属锭，这种护甲很容易附魔。
+tc.research_page.ARMORFORTRESS.1=奇金要塞甲胄优点虽多，但基础的构材等级却逊于钻石护甲。在提升其构材性能以及复杂性的同时，你逐渐发展出一门额外提升护甲的工艺，耐久和强度的技术。<BR>每个独立的奇金要塞甲胄部件都有和钻石护甲同等程度的防护能力，不仅如此，它们还具有更加卓绝的耐久值，并且对火焰和魔法伤害有特别的额外防护效果。<BR>但它们最不可思议的奇妙之处在于独立的护甲部件如果同时穿戴将会激活套装效果：
+tc.research_page.ARMORFORTRESS.2=每多穿戴一件部件，都会提升其他部件的防护效果，外观造型也会变得更加炫酷。<BR>由于构材中使用的大量奇金锭，这种护甲很容易附魔。
 #
 tc.research_name.HELMGOGGLES=揭示之盔
-tc.research_text.HELMGOGGLES=奇术金属要塞兜鍪改装
-tc.research_page.HELMGOGGLES.1=通常来说，奇术使需要在防护性与实用性间艰难地做出选择。再也不必如此了。！<BR>这顶改装后的奇术金属要塞兜鍪虽然并不具有护目镜的Vis减免功能，但却能够为你提供揭示之护目镜所具有的其他所有功能。<BR>这顶头盔也能加装面具。
+tc.research_text.HELMGOGGLES=奇金要塞兜鍪改装
+tc.research_page.HELMGOGGLES.1=通常来说，奇术使需要在防护性与实用性间艰难地做出选择。再也不必如此了。！<BR>这顶改装后的奇金要塞兜鍪虽然并不具有护目镜的Vis减免功能，但却能够为你提供揭示之护目镜所具有的其他所有功能。<BR>这顶头盔也能加装面具。
 #
 tc.research_name.MASKGRINNINGDEVIL=狞笑恶魔面具
-tc.research_text.MASKGRINNINGDEVIL=奇术金属要塞兜鍪升级
-tc.research_page.MASKGRINNINGDEVIL.1=此面具乃是奇术金属要塞兜鍪的专属附件。<BR>戴上这幅面具会获得奇妙的阻滞扭曲效果的能力。虽说无法阻止扭曲发生，但却能够让它的效果一定程度上被削弱。<BR>看来笑对人生之峥嵘，的确能够有所收获。
+tc.research_text.MASKGRINNINGDEVIL=奇金要塞兜鍪升级
+tc.research_page.MASKGRINNINGDEVIL.1=此面具乃是奇金要塞兜鍪的专属附件。<BR>戴上这幅面具会获得奇妙的阻滞扭曲效果的能力。虽说无法阻止扭曲发生，但却能够让它的效果一定程度上被削弱。<BR>看来笑对人生之峥嵘，的确能够有所收获。
 #
 tc.research_name.MASKANGRYGHOST=暴怒幽魂面具
-tc.research_text.MASKANGRYGHOST=奇术金属要塞兜鍪升级
-tc.research_page.MASKANGRYGHOST.1=此面具乃是奇术金属要塞兜鍪的专属附件。<BR>当身处战场，那些攻击戴上这幅冷酷面具后的你的生物，都会有一定几率染上凋零效果。<BR>真是自己作死！
+tc.research_text.MASKANGRYGHOST=奇金要塞兜鍪升级
+tc.research_page.MASKANGRYGHOST.1=此面具乃是奇金要塞兜鍪的专属附件。<BR>当身处战场，那些攻击戴上这幅冷酷面具后的你的生物，都会有一定几率染上凋零效果。<BR>真是自己作死！
 #
 tc.research_name.MASKSIPPINGFIEND=嗜血邪妖面具
-tc.research_text.MASKSIPPINGFIEND=奇术金属要塞兜鍪升级
-tc.research_page.MASKSIPPINGFIEND.1=此面具乃是奇术金属要塞兜鍪的专属附件。<BR>戴上这幅面具后的你如果攻击其他生物，有时候会窃取它们的生命力用来强化自己。<BR>你吸它们血的事情实际上似乎并没有像你以为那样让你觉得有什么异样。但你疑惑的是你该不该对此忧心呢？
+tc.research_text.MASKSIPPINGFIEND=奇金要塞兜鍪升级
+tc.research_page.MASKSIPPINGFIEND.1=此面具乃是奇金要塞兜鍪的专属附件。<BR>戴上这幅面具后的你如果攻击其他生物，有时候会窃取它们的生命力用来强化自己。<BR>你吸它们血的事情实际上似乎并没有像你以为那样让你觉得有什么异样。但你疑惑的是你该不该对此忧心呢？
 #
 tc.research_name.ELDRITCHMINOR=邪术揭谛
 tc.research_text.ELDRITCHMINOR=迈入未知的第一步
@@ -1699,8 +1699,8 @@ tc.research_page.ELDRITCHMAJOR.2=<IMG>thaumcraft:textures/misc/eldritchajor2.png
 #
 tc.research_name.VOIDMETAL=虚空金属
 tc.research_text.VOIDMETAL=奇怪，它摸起来应该是凉的……
-tc.research_page.VOIDMETAL.1=通过向金属灌入魔力你曾制造出奇术金属锭，还算是了不得的发现吧，不过今后就把它们留给那些浅尝辄止的业余爱好人士吧。<BR>那依稀能回想起内容的怪诞梦境让你产生了去尝试一些更加与众不同的事物的冲动。假如你向金属灌入的并非魔力，而是那些产生魔力的源泉，那些存在于群星之间的黑暗和虚空源质，又会怎样呢？<BR>如此所得的金属摸起来令人不安地光滑而温暖。它软如黄金，因此易于加工，但一旦被加工成型，便会变得犹如奇术金属锭一般坚硬，有时甚至犹有过之。
-tc.research_page.VOIDMETAL.2=令人印象更加深刻的是，哪怕是毁灭性的损坏它也能够很快地自动复原，金属会自动流向它原本所在的位置。<BR>唯一的劣势是它不再像奇术金属锭那样易被附魔，但即使如此它的附魔性能也胜过铁这样的世俗材料。<BR>使用这种金属时你发现有一点必须加以关注 - 被它伤害到似乎会暂时性地陷入疲弱无力的状态。
+tc.research_page.VOIDMETAL.1=通过向金属灌入魔力你曾制造出奇金锭，还算是了不得的发现吧，不过今后就把它们留给那些浅尝辄止的业余爱好人士吧。<BR>那依稀能回想起内容的怪诞梦境让你产生了去尝试一些更加与众不同的事物的冲动。假如你向金属灌入的并非魔力，而是那些产生魔力的源泉，那些存在于群星之间的黑暗和虚空源质，又会怎样呢？<BR>如此所得的金属摸起来令人不安地光滑而温暖。它软如黄金，因此易于加工，但一旦被加工成型，便会变得犹如奇金锭一般坚硬，有时甚至犹有过之。
+tc.research_page.VOIDMETAL.2=令人印象更加深刻的是，哪怕是毁灭性的损坏它也能够很快地自动复原，金属会自动流向它原本所在的位置。<BR>唯一的劣势是它不再像奇金锭那样易被附魔，但即使如此它的附魔性能也胜过铁这样的世俗材料。<BR>使用这种金属时你发现有一点必须加以关注 - 被它伤害到似乎会暂时性地陷入疲弱无力的状态。
 #
 tc.research_name.ARMORVOIDFORTRESS=虚空奇术使法袍
 tc.research_text.ARMORVOIDFORTRESS=外域风情
