@@ -9950,48 +9950,26 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5Q.name=在线购物-第一阶
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5Q.desc=嘿，用比特币！
 
 # Quest: Purchase Network Card
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5g.name=购买网卡
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5g.desc=我会卖给你一个6比特币的网卡。
 
 # Quest: Purchase Tier 1 Wireless Network Card
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5w.name=购买第一阶无线网卡
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5w.desc=我会卖给你一个12比特币的一阶无线网卡。
 
 # Quest: Purchase Tier 1 Memory
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6A.name=购买第一阶内存
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6A.desc=我会卖给你一对4比特币的一阶内存。
 
 # Quest: Purchase Tier 1 Graphics Card
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6Q.name=购买第一阶显卡
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6Q.desc=我会卖给你一个4比特币的一阶显卡。
 
 # Quest: Purchase Cables
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6w.name=购买线缆
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6w.desc=我会卖给你2比特币的16根线缆。
 
 # Quest: Purchase Tier 1 Screen
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7A.name=购买第一阶显示屏
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7A.desc=我会卖给你一个3比特币的一阶显示屏。
 
 # Quest: Purchase Tier 1 Hard Drive
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7Q.name=购买第一阶硬盘
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7Q.desc=我会卖给你一个8比特币的一阶硬盘。
 
 # Quest: Purchase Floppy Disk
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7g.name=购买软盘
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7g.desc=我会卖给你一个1比特币的软盘。
 
 # Quest: Purchase Keyboard
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7w.name=购买键盘
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7w.desc=我会卖给你一个2比特币的键盘。
 
 # Quest: Purchase Tier 1 Microchip
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG8A.name=购买第一阶简易微芯片
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG8A.desc=我会卖给你一个2比特币的第一阶简易微芯片。
 
 # Quest: Coin Conversion
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG8Q.name=硬币转换
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG8Q.desc=用32个Doge币换1个比特币。
 
 # Quest: Cable Camouflage
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAH0A.name=伪装方块
