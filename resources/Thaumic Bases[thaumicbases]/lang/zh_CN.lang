@@ -82,7 +82,7 @@ tile.tb.crystalslab.entropy.name=混沌魔晶台阶
 tile.tb.crystalslab.mixed.name=复相魔晶台阶
 tile.tb.crystalslab.tainted.name=腐化魔晶台阶
 
-tile.thaumicRelocator.name=扩展奥术悬浮台
+tile.thaumicRelocator.name=奇术移位器
 tile.tb.voidblock.name=虚空金属块
 tile.thaumicAnvil.name=奇金铁砧
 tile.thaumicAnvil.intact.name=奇金铁砧
@@ -501,7 +501,7 @@ tb.rec.eDeca.page.1=每一个晶簇块都会增加设备10格的知识传输距�
 
 
 
-tc.research_name.TB.Relocator=扩展奥术悬浮台
+tc.research_name.TB.Relocator=奇术移位器
 tc.research_text.TB.Relocator=向前和向后
 tb.rec.relocator.page.0=自从你发明了奥术悬浮台，你一直在思考，为什么不能把它放在墙里？然后你发现了一个稍稍改进奥术悬浮台的方法，因此现在你可以把它放在墙上或者天花板上了。而且，通过轻微改变配方，使用源动之炎代替闪耀之光，你得到了一个与之前功能相反的设备，它将会把所有东西拉向它而不是推开。这两个设备由于与奥术悬浮台使用相同的工作原理，因此它们也具有同样的特性，并且遵循同样的限制。
 

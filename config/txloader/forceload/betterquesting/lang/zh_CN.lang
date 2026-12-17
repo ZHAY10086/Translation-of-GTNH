@@ -1904,7 +1904,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHdg.desc=现在你有了一台MV压模�
 
 # Quest: Gut-Enough For You? Bet You Thought Newspapers Were Dead!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHeQ.name=§6§l你受够了？我打赌你觉得报纸早就死了！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHeQ.desc=你可以使用排版台和拓印机复制附魔书。这需要大量的经验，所以是时候造个刷怪塔或者种点地了。举个例子，将时运III附魔书制作成附魔片需要40级经验。%n%n要使用§l排版台§r，你需要在顶部槽位放入拓印槽（译者注：排版台和拓印机没有GUI，手持物品对准槽位右键即可放入），左下槽位放入附魔书。经验充足时，Shift右击附魔书即可消耗相应等级的经验将其转化为附魔片。%n%n要使用§l拓印机§r，你需要将附魔片放入中央，将墨囊放入顶部的金属板，再将书放在下侧桌板的左手边。放置完毕后，机器会立刻开始运行，无需输入能量或红石信号。%n%n佩戴老花镜、太阳镜或单片眼镜看向这些方块时会显示更多信息。%n%n每个附魔片可制作三本附魔书，次数消耗完后就会消失。但是你可以每次只做两本附魔书，然后使用奥法修复台来修复它，这样就可以一直使用它了。%n%n[note]你需要用到一些奇金锭。你可以开始推进奇术工艺，也可以在奖励箱中碰碰运气，或是尝试培育奇金矿梅这种杂交作物。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHeQ.desc=你可以使用排版台和拓印机复制附魔书。这需要大量的经验，所以是时候造个刷怪塔或者种点地了。举个例子，将时运III附魔书制作成附魔片需要40级经验。%n%n要使用§l排版台§r，你需要在顶部槽位放入拓印槽（译者注：排版台和拓印机没有GUI，手持物品对准槽位右键即可放入），左下槽位放入附魔书。经验充足时，Shift右击附魔书即可消耗相应等级的经验将其转化为附魔片。%n%n要使用§l拓印机§r，你需要将附魔片放入中央，将墨囊放入顶部的金属板，再将书放在下侧桌板的左手边。放置完毕后，机器会立刻开始运行，无需输入能量或红石信号。%n%n佩戴老花镜、太阳镜或单片眼镜看向这些方块时会显示更多信息。%n%n每个附魔片可制作三本附魔书，次数消耗完后就会消失。但是你可以每次只做两本附魔书，然后使用奇术修复台来修复它，这样就可以一直使用它了。%n%n[note]你需要用到一些奇金锭。你可以开始推进奇术工艺，也可以在奖励箱中碰碰运气，或是尝试培育奇金矿梅这种杂交作物。[/note]
 
 # Quest: Do You Feel Unlucky?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHeg.name=§6§l你觉得你是非酋？
@@ -3681,7 +3681,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABgQ.desc=好，我觉得我应该有造�
 
 # Quest: Energy Infuser
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAByQ.name=§b§l能量注入仪
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAByQ.desc=能量注入仪，是科技版的奥法修复台，可以修复物品，也可以为物品充能。%n%n给能量注入仪供能，即可为其输入总线中的物品充能。充能完毕的物品将被移至输出总线。物品将由使用的能源仓提供相应数量的能量。%n%n当同时提供UU物质和能量时，能量注入仪可基于其充能功能，延伸出修复物品的能力。但是无法修复GT工具。修复模式下，每修复1点耐久，消耗1升UU物质以及1000EU。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAByQ.desc=能量注入仪，是科技版的奇术修复台，可以修复物品，也可以为物品充能。%n%n给能量注入仪供能，即可为其输入总线中的物品充能。充能完毕的物品将被移至输出总线。物品将由使用的能源仓提供相应数量的能量。%n%n当同时提供UU物质和能量时，能量注入仪可基于其充能功能，延伸出修复物品的能力。但是无法修复GT工具。修复模式下，每修复1点耐久，消耗1升UU物质以及1000EU。
 
 # Quest: Quantum Anomaly
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAByg.name=§b§l量子反常
@@ -5994,7 +5994,7 @@ betterquesting.quest.G7ACOCTJRi-bk6XQxZVtIQ.desc=非常强力。
 
 # Quest: Charm of Dislocation
 betterquesting.quest.SxCNz5_RSym0Q-uKaG2JRA.name=错位宝石
-betterquesting.quest.SxCNz5_RSym0Q-uKaG2JRA.desc=它们的耐久有限。因此可以选择将它们放在基座上以避免损失耐久，或使用奥法修复台进行修复。
+betterquesting.quest.SxCNz5_RSym0Q-uKaG2JRA.desc=它们的耐久有限。因此可以选择将它们放在基座上以避免损失耐久，或使用奇术修复台进行修复。
 
 # Quest: Planar Gateways
 betterquesting.quest.U6wfKJSxTiyYvcz-f-76EA.name=异界之门
@@ -10950,7 +10950,7 @@ betterquesting.questline.AAAAAAAAAAAAAAAAAAAAFA.desc=一套在游戏中不分阶
 
 # Quest: The Truth About Serum
 betterquesting.quest.9UmsrQkNSbutaMzTgYMcsA.name=关于血清的真相
-betterquesting.quest.9UmsrQkNSbutaMzTgYMcsA.desc=基因工程mod有他自己的小小玻璃瓶来将选定的基因运送到幼体中。血清瓶能让你将一种基因转入 幼体。这有点太弱了，所以最好把它们几个一起组合起来做成血清阵列。然后你就有了一整套自助餐，能让你每种性状选择一个。%n%n你需要在PCR反应器中为血清“充能”。然后你可以将其提供给基因注射器或者基因拼接器来修改幼体。查看血清剩余的使用次数来了解你还能这么做多少次。你可以将其放回PCR反应器中再次充能。所以如果你获得了一种魔法配方，你可以直接将其留在血清阵列中，按需再充能。%n%n[note]你不能用奥法修复台来充能血清。[/note]
+betterquesting.quest.9UmsrQkNSbutaMzTgYMcsA.desc=基因工程mod有他自己的小小玻璃瓶来将选定的基因运送到幼体中。血清瓶能让你将一种基因转入 幼体。这有点太弱了，所以最好把它们几个一起组合起来做成血清阵列。然后你就有了一整套自助餐，能让你每种性状选择一个。%n%n你需要在PCR反应器中为血清“充能”。然后你可以将其提供给基因注射器或者基因拼接器来修改幼体。查看血清剩余的使用次数来了解你还能这么做多少次。你可以将其放回PCR反应器中再次充能。所以如果你获得了一种魔法配方，你可以直接将其留在血清阵列中，按需再充能。%n%n[note]你不能用奇术修复台来充能血清。[/note]
 
 # Quest: To Scan or Not to Scan
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAB-A.name=扫描还是不扫描--这并非一个问题
@@ -11126,7 +11126,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAF6w.desc=这些框架会使突变的发�
 
 # Quest: Breeding Bees Into Oblivion
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAF7A.name=以湮灭培育蜜蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAF7A.desc=如果养蜂是一场赌博，那么你想获胜需要控制的最大因素就是：%n%n1. 生育能力：每回合你能掷多少次骰子。%n2. 突变率：你需要多好的一掷才能成功。%n3. 寿命：你能玩这个游戏的频率。%n%n湮灭框架能显著帮助三号因素，通过将蜜蜂的寿命减少到你能够在27.5秒的一“蜜蜂刻”内玩完繁殖骰子游戏的程度。拥有“早夭”寿命性状的蜜蜂一轮生命是10蜜蜂刻（275秒），因此你至少可以将周期缩短整整一个数量级！%n%n你可以在要塞的图书馆中找到湮灭框架。这是你在游戏早期进行非常激进的蜜蜂育种时获得它的方法。之后，你可以用龙蛋制作它们。这些框架非常珍贵，你当然不会希望它们的耐用度耗尽。一种典型的修复方法是使用奥法修复台。%n%n§o等等，为了可靠地找到要塞，我需要一些末影之眼，而那可是HV等级的化学反应釜配方！§r如果你恰巧有一台大型化学反应釜，记住它可以无损超频，所以你可以用一堆MV能源仓来超频它。%n%n§n湮灭蜜蜂流派%n§r%n湮灭蜜蜂流派足以快速培育出大多数蜜蜂。你可以用它来完成整个蜜蜂繁殖任务线，不过随后你可以通过蜂箱组和基因编辑来优化。这个流派需要：%n%n1. 一个蜂箱%n2. 一个湮灭框架%n3. 一种修复框架的方法（通常是奥法修复台）%n4. 一台蜜蜂分析仪和大量蜂蜜%n%n这是一个需要亲自动手的过程。你不能自动将公主蜂和雄蜂送回去，因为你需要监视湮灭框架的耐久度。每个周期后，你都要检查所有的后代蜜蜂，并通过蜜蜂分析仪亲手挑选出接下来要尝试的蜜蜂。%n%n你可以使用世界加速器来加速蜂箱。[warn]务必保证世界加速器及其配套设备不会淋雨！[/warn]你可以使用玻璃或可破坏的通透玻璃，来在保护世界加速器的同时保证蜂箱露天。如果你需要使用电池，可以使用状态单元为世界加速器输出一个红石脉冲，使其运行时间刚刚好等于一个加速后的周期。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAF7A.desc=如果养蜂是一场赌博，那么你想获胜需要控制的最大因素就是：%n%n1. 生育能力：每回合你能掷多少次骰子。%n2. 突变率：你需要多好的一掷才能成功。%n3. 寿命：你能玩这个游戏的频率。%n%n湮灭框架能显著帮助三号因素，通过将蜜蜂的寿命减少到你能够在27.5秒的一“蜜蜂刻”内玩完繁殖骰子游戏的程度。拥有“早夭”寿命性状的蜜蜂一轮生命是10蜜蜂刻（275秒），因此你至少可以将周期缩短整整一个数量级！%n%n你可以在要塞的图书馆中找到湮灭框架。这是你在游戏早期进行非常激进的蜜蜂育种时获得它的方法。之后，你可以用龙蛋制作它们。这些框架非常珍贵，你当然不会希望它们的耐用度耗尽。一种典型的修复方法是使用奇术修复台。%n%n§o等等，为了可靠地找到要塞，我需要一些末影之眼，而那可是HV等级的化学反应釜配方！§r如果你恰巧有一台大型化学反应釜，记住它可以无损超频，所以你可以用一堆MV能源仓来超频它。%n%n§n湮灭蜜蜂流派%n§r%n湮灭蜜蜂流派足以快速培育出大多数蜜蜂。你可以用它来完成整个蜜蜂繁殖任务线，不过随后你可以通过蜂箱组和基因编辑来优化。这个流派需要：%n%n1. 一个蜂箱%n2. 一个湮灭框架%n3. 一种修复框架的方法（通常是奇术修复台）%n4. 一台蜜蜂分析仪和大量蜂蜜%n%n这是一个需要亲自动手的过程。你不能自动将公主蜂和雄蜂送回去，因为你需要监视湮灭框架的耐久度。每个周期后，你都要检查所有的后代蜜蜂，并通过蜜蜂分析仪亲手挑选出接下来要尝试的蜜蜂。%n%n你可以使用世界加速器来加速蜂箱。[warn]务必保证世界加速器及其配套设备不会淋雨！[/warn]你可以使用玻璃或可破坏的通透玻璃，来在保护世界加速器的同时保证蜂箱露天。如果你需要使用电池，可以使用状态单元为世界加速器输出一个红石脉冲，使其运行时间刚刚好等于一个加速后的周期。
 
 # Quest: Upgrade Your Forestry Backpack
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFVw.name=升级你的林业背包
