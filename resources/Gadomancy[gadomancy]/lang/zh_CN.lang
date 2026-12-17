@@ -25,7 +25,7 @@ gadomancy.research_page.GOLEMRUNICSHIELD.1=经过进一步对守护魔法的测�
 
 tc.research_name.GADOMANCY.STICKYJAR=黏性罐子
 tc.research_text.GADOMANCY.STICKYJAR=把它们粘起来！
-gadomancy.research_page.STICKYJAR.1=源质罐子之于神秘使，有如黄油之于面包一样重要，但如果还要考虑大量潜在的源质管道，情况就又不一样了。你决定给罐子底部加一些黏合剂来缓解管道布线压力。底部涂过黏合剂的罐子被放下时会粘在表面上，即使是方块的侧面，甚至是底面。破坏罐子并不会影响这种黏性，这样黏性罐子就可以回收使用了。另外，很多其它类型的源质罐子也可以加这种黏合剂。
+gadomancy.research_page.STICKYJAR.1=源质罐子之于奇术使，有如黄油之于面包一样重要，但如果还要考虑大量潜在的源质管道，情况就又不一样了。你决定给罐子底部加一些黏合剂来缓解管道布线压力。底部涂过黏合剂的罐子被放下时会粘在表面上，即使是方块的侧面，甚至是底面。破坏罐子并不会影响这种黏性，这样黏性罐子就可以回收使用了。另外，很多其它类型的源质罐子也可以加这种黏合剂。
 
 tc.research_name.GADOMANCY.ARCANEDROPPER=奥术投掷器
 tc.research_text.GADOMANCY.ARCANEDROPPER=淫秽之物终被捕获
@@ -37,7 +37,7 @@ gadomancy.research_page.GOLEMCOREBREAK.1=挂载了这个核心的傀儡会监视
 
 tc.research_name.GADOMANCY.GOLEMCOREBODYGUARD=傀儡核心：护法
 tc.research_text.GADOMANCY.GOLEMCOREBODYGUARD=绝不攻击主人
-gadomancy.research_page.GOLEMCOREBODYGUARD.1=守护傀儡本身兢兢业业，但即便是有升级，他们也不能完全懂得如何集中保护主人。给傀儡运转核心：护卫做出一些修改后，这个问题得到了改善。挂载有傀儡运转核心：护法的傀儡会时刻追随其主人，犹如被驯化的野狼一般保护秘术使。
+gadomancy.research_page.GOLEMCOREBODYGUARD.1=守护傀儡本身兢兢业业，但即便是有升级，他们也不能完全懂得如何集中保护主人。给傀儡运转核心：护卫做出一些修改后，这个问题得到了改善。挂载有傀儡运转核心：护法的傀儡会时刻追随其主人，犹如被驯化的野狼一般保护奇术使。
 
 tc.research_name.GADOMANCY.INFUSIONCLAW=自动注魔
 tc.research_text.GADOMANCY.INFUSIONCLAW=悬浮的玩意！
@@ -89,7 +89,7 @@ gadomancy.research_page.FAMILIAR_SPEED.1=某些使魔在同时面对大量敌人
 
 tc.research_name.GADOMANCY.KNOWLEDGE_BOOK=知识之书
 tc.research_text.GADOMANCY.KNOWLEDGE_BOOK=知识又是力量
-gadomancy.research_page.KNOWLEDGE_BOOK.1=研究并发现秘术的本质，这种枯燥无味的对于知识的探求足够让那些新人秘术使结束他们渺小的一生。这个问题解决起来应该是相对简单的。 如果有一本书帮助你自动写东西应该会有所帮助吧？……好吧，并没有。<BR>想要制作一本能够自动研究知识的书是相对简单的，在那种情况下它就是一本书（显然）。 而使这些知识成为有用的与可被理解的研究就完全是另一回事了。
+gadomancy.research_page.KNOWLEDGE_BOOK.1=研究并发现秘术的本质，这种枯燥无味的对于知识的探求足够让那些新人奇术使结束他们渺小的一生。这个问题解决起来应该是相对简单的。 如果有一本书帮助你自动写东西应该会有所帮助吧？……好吧，并没有。<BR>想要制作一本能够自动研究知识的书是相对简单的，在那种情况下它就是一本书（显然）。 而使这些知识成为有用的与可被理解的研究就完全是另一回事了。
 gadomancy.research_page.KNOWLEDGE_BOOK.3=为了能让这本书做任何事情，他必须能够自动打开，关闭，并且翻到自己所在的页面。 在制作好知识之书后， 它应当被放置在一个奥术基座之上，荣耀它的名，研究开始之时它便沦为知识的奴隶。<BR>一旦它被放置在基座之上， 这本书将会获得奇术秘典般的能力。将一页研究笔记投向书本上方，那妖异的光芒一边吸收周围的思维源质一边进行研究 。无聊的等待游戏就此开始。
 gadomancy.research_page.KNOWLEDGE_BOOK.4=你发现任何一种记录在案的源质帮助都会加快法术台的研究进程，尽管这种方式并没有什么意义。<BR> 知识之书比起其他书还有一个特点，它能够像奇术秘典一样使用，从此你的背包里少了一本厚重的典籍。
 
@@ -124,7 +124,7 @@ gadomancy.research_page.BLOCK_PROTECTOR.4=发射器覆盖的范围可由红石�
 
 tc.research_name.GADOMANCY.ANCIENT_STONES=荒古之石
 tc.research_text.GADOMANCY.ANCIENT_STONES=邪术装饰
-gadomancy.research_page.ANCIENT_STONES.1=进入邪术迷宫，对于和你一样阅历丰厚的神秘使来说，并非是唯一的目标;那些恶魔可能不是优秀的室内设计师，但他们用的石材却已被证明有极强的魔法潜力。<BR>将你每天使用的奥术石材暴露于邪术能量之下，也许就会使其的魔法属性发生改变，更趋近于邪术世界的那种石头。
+gadomancy.research_page.ANCIENT_STONES.1=进入邪术迷宫，对于和你一样阅历丰厚的奇术使来说，并非是唯一的目标;那些恶魔可能不是优秀的室内设计师，但他们用的石材却已被证明有极强的魔法潜力。<BR>将你每天使用的奥术石材暴露于邪术能量之下，也许就会使其的魔法属性发生改变，更趋近于邪术世界的那种石头。
 gadomancy.research_page.E_DECO_BLOCKS.1=其中一些石头具有独特的性质，也许我们可以利用它们，或者也可以用它们来装饰……
 
 tc.research_name.GADOMANCY.GROWING=生长中的节点

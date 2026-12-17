@@ -169,8 +169,8 @@ Automagy.research_page.SLIVERS_WARDING.1=魔力裂片可用于代替碎片合成
 
 Automagy.research_name.REDSTONETHEORY=红石学
 Automagy.research_text.REDSTONETHEORY=魔法还是科技？
-Automagy.research_page.REDSTONETHEORY.1=红石拥有许多不寻常的特性。它传输信号和构建电路的能力让人们认为它是某种平凡的科技。实际上，红石的力量正是各种科技所依赖的基础。然而，精通奥术魔法的人深知它的特性对各种魔法来说都是极其重要的，活塞可能就是个最知名的例子。<BR>因为这些原因，红石常被看做为魔法与科技之间的天然桥梁。它确实是，但神秘使们知道远不止这些：从最基础的层面来讲，红石完全不能算作平凡的材料。
-Automagy.research_page.REDSTONETHEORY.2=即使其作为复杂电路或是机器设备的一部分而运作时，进一步的研究说明它的特性更接近于魔法。<BR>你打算充分利用这种奇妙的物质。至此，你设计了些助你在日常中更好地运用“红石逻辑”的简单设备。<BR>你确定进一步的研究能产生更大的发现。实际上，这或许是完整的新神秘学科的基础，它能让神秘使们实现更智能的自动化。你觉得应该称它为§5自动化魔法§r。
+Automagy.research_page.REDSTONETHEORY.1=红石拥有许多不寻常的特性。它传输信号和构建电路的能力让人们认为它是某种平凡的科技。实际上，红石的力量正是各种科技所依赖的基础。然而，精通奥术魔法的人深知它的特性对各种魔法来说都是极其重要的，活塞可能就是个最知名的例子。<BR>因为这些原因，红石常被看做为魔法与科技之间的天然桥梁。它确实是，但奇术使们知道远不止这些：从最基础的层面来讲，红石完全不能算作平凡的材料。
+Automagy.research_page.REDSTONETHEORY.2=即使其作为复杂电路或是机器设备的一部分而运作时，进一步的研究说明它的特性更接近于魔法。<BR>你打算充分利用这种奇妙的物质。至此，你设计了些助你在日常中更好地运用“红石逻辑”的简单设备。<BR>你确定进一步的研究能产生更大的发现。实际上，这或许是完整的新神秘学科的基础，它能让奇术使们实现更智能的自动化。你觉得应该称它为§5自动化魔法§r。
 Automagy.research_page.REDSTONETHEORY.3=§l  §n红石转换火把§r<BR>红石火把对红石信号的转化能力很有用，但你发现它会在两态之间转变。即便最弱的信号输入了火把附着的方块也会使其熄灭，并且当其亮着时总会发出满强度的红石信号。但若你想要的是真正意义上的转化信号又怎么样？不仅仅是15转为0，也包括10转为5，3转为12，以此类推？<BR>你利用基础的神秘原理做出了个更加有序的，不仅仅是15和0强度之间变换的红石火把。
 Automagy.research_page.REDSTONETHEORY.4=§l         §n沙漏§r<BR>红石沙漏是个简单实用的装置，让你能调节红石信号传递的时间。<BR>当其被激活时（通过右击或者红石信号），沙漏就会颠倒使得沙子漏下。当其完全漏完时就会输出一个红石脉冲。如果红石比较器的后侧贴着沙漏，它就会在沙子下落时输出一个强度持续增大的信号。<BR>沙漏从左右两侧输出信号。其他面接收信号。<BR>用法杖或木棍右击沙漏即可调节时长。
 Automagy.research_page.REDSTONETHEORY.5=尽管计时十分精确但只能以5秒为增量调节，最高不能超过60秒，但你知道这个设备将成为更好发明的基石。
@@ -204,7 +204,7 @@ Automagy.research_page.REDCRYSTAL_RES.1=在你制作各种红晶的初始阶段�
 Automagy.research_page.REDCRYSTAL_RES.2=另一个就必须附着在方块顶端并且位于其下方)。<BR>信号最多可以跨越15格传输。强度在这过程中没有衰减，就好像两个水晶相邻放置的一样。
 
 Automagy.research_name.REDCRYSTAL_MIRRORBOUND=镜像红晶
-Automagy.research_text.REDCRYSTAL_MIRRORBOUND=神秘使的发信器
+Automagy.research_text.REDCRYSTAL_MIRRORBOUND=奇术使的发信器
 Automagy.research_page.REDCRYSTAL_MIRRORBOUND.1=现在你终于能踏足通过魔镜发现的奇妙领域，创造远距离传输的网络，你需要能有效控制那些特性各异的元素。为何要将资源浪费在制造和用镜子传送物品上，明知这会堆满箱子和减缓传输速度？<BR>通过改进共鸣红晶，使其振动接近于世界间那虚空的飘忽不定的状态，你就做出了镜像红晶。它能通过绑定邻近的镜子向镜子另一侧的镜像红晶传输红石信号。
 Automagy.research_page.REDCRYSTAL_MIRRORBOUND.2=为了输送或接收信号，它必须连接到一个镜子。手持它右击镜子即可。之后将它放在距离镜子8格以内的一处。当然，你也需要在另一边将另一个红晶绑定到对应的镜子。
 Automagy.research_page.REDCRYSTAL_MIRRORBOUND.MIRRORESSENTIA=§l      §n源质魔镜§r<BR>除了标准的魔镜以外，镜像红晶也能连接到一面源质魔镜。当普通魔镜在使用时这应该算是更好的选择了。
@@ -331,7 +331,7 @@ Automagy.research_page.ENTITYSIGNAL.3=<BR>它也能做成用于观察人类（�
 
 Automagy.research_name.THAUMOSTATICREFUELER=奥法尖塔
 Automagy.research_text.THAUMOSTATICREFUELER=飞行补给站
-Automagy.research_page.THAUMOSTATICREFUELER.1=作为一名在各地间忙于飞行的神秘使，漫长的路途也需要给奥法缰绳提供充足的补给，这太麻烦了。现在，你有了更好的方法。<BR>通过结合你在神秘学领域与产能节点的知识，你可以将其运用到通过隔空传输Potentia源质上。在源质源头与目标对象之间建立并维持连接会让你疲惫不堪，但注入了风源质的水晶之脑更能胜任这项工作。<BR>用其搭建的§l奥法尖塔§r在建造时也需要满足一些条件才能生效。
+Automagy.research_page.THAUMOSTATICREFUELER.1=作为一名在各地间忙于飞行的奇术使，漫长的路途也需要给奥法缰绳提供充足的补给，这太麻烦了。现在，你有了更好的方法。<BR>通过结合你在神秘学领域与产能节点的知识，你可以将其运用到通过隔空传输Potentia源质上。在源质源头与目标对象之间建立并维持连接会让你疲惫不堪，但注入了风源质的水晶之脑更能胜任这项工作。<BR>用其搭建的§l奥法尖塔§r在建造时也需要满足一些条件才能生效。
 Automagy.research_page.THAUMOSTATICREFUELER.2=<BR>首先需要制作2个§l奥法能量柱§r方块和1个§l奥法控制器§r。还需要1个錾制石英块和1个神秘块。<BR>然后，各个部件必须正确放置。錾制石英块在底部，神秘块在顶部，能量柱和控制器在两者之间随意顺序摆放（无间隔）。神秘块上方必须有空间使其能直视天空。所有的部分都摆放完毕后，用你的法杖右击控制器。
 Automagy.research_page.THAUMOSTATICREFUELER.3=尖塔可以作用在很大一片区域内。只要尖塔有足够的源质并且有§6Aer§0魔力的驱动，范围内任何装备着且装有罐子的奥法缰绳都会有稳定供应的Potentia源质。用源质管道连接到§l控制器§r来提供Potentia源质。<LINE>有效范围可通过向控制器稳定供应Aer源质来扩大。补充Potentia源质的速率则可以通过给其输入Volatus源质来提升。结构中的添加能量柱可以同时增大范围与速率。（最多6个能量柱，多余的不会有增益效果。）
 Automagy.research_page.THAUMOSTATICREFUELER.4=<BR>用法杖右击控制器的一侧即可改变该侧可接收的源质类型。

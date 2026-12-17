@@ -219,9 +219,9 @@ moon.new=新月
 #moon.alt.new=
 
 #Backpack
-item.backpack.thaumaturgeT1.name=神秘使背包
-item.backpack.thaumaturgeT2.name=神秘使编织背包
-backpack.thaumaturge=神秘使背包
+item.backpack.thaumaturgeT1.name=奇术使背包
+item.backpack.thaumaturgeT2.name=奇术使编织背包
+backpack.thaumaturge=奇术使背包
 
 #Itemgroups
 itemGroup.magicBees=魔法蜜蜂
@@ -277,7 +277,7 @@ magicbees.speciesEsoteric.description=罕见的杂交品种，具有魔力特性
 magicbees.speciesMysterious=奥秘
 magicbees.speciesMysterious.description=这些蜜蜂曾经去过世界的尽头并凯旋归来,它们的能力得到了长足增强.|Apinomicon
 magicbees.speciesArcane=奥能
-magicbees.speciesArcane.description=“它们的产物充满了魔力！”|大神秘使Azanor
+magicbees.speciesArcane.description=“它们的产物充满了魔力！”|大奇术使Azanor
 
 magicbees.speciesCharmed=魅惑
 magicbees.speciesCharmed.description=你的神秘学养蜂试验终于结出了硕果：一种会嗡嗡叫名为蜜蜂的硕果。|Apinomicon
@@ -415,7 +415,7 @@ magicbees.speciesTCAir.description=“它们的工作速度快到令人屏息！
 magicbees.speciesTCFire=灼热
 magicbees.speciesTCFire.description=当心：蜂房的内容物相当灼热。|Azanor的蜂房上的警告牌
 magicbees.speciesTCWater=流水
-magicbees.speciesTCWater.description=“我曾试图养育它们，结果是竹篮打水一场空！”|神秘使学徒MysteriousAges
+magicbees.speciesTCWater.description=“我曾试图养育它们，结果是竹篮打水一场空！”|奇术使学徒MysteriousAges
 magicbees.speciesTCEarth=泥土
 magicbees.speciesTCEarth.description=“你绝对很想钻研这些蜜蜂，但是请注意，它们比你更会钻。”|喜剧学徒MysteriousAges
 magicbees.speciesTCOrder=奇术
@@ -433,9 +433,9 @@ magicbees.speciesTCEmpowering.description=灌注以光环节点的能量，这�
 magicbees.speciesTCNexus=联结
 magicbees.speciesTCNexus.description=只能小声赶紧告诉你，这帮蜜蜂穿过节点到另一边的能力被当作是虚构和幻想而嘲笑。|Apinomicon
 magicbees.speciesTCFlux=咒波
-magicbees.speciesTCFlux.description=“我以为能解决咒波问题呢，结果情况更糟糕了！”|神秘使学徒Kreicus
+magicbees.speciesTCFlux.description=“我以为能解决咒波问题呢，结果情况更糟糕了！”|奇术使学徒Kreicus
 magicbees.speciesTCPure=纯净
-magicbees.speciesTCPure.description=“蜜蜂中的卫士！”|神秘使MysteriousAges
+magicbees.speciesTCPure.description=“蜜蜂中的卫士！”|奇术使MysteriousAges
 magicbees.speciesTCHungry=饕餮
 magicbees.speciesTCHungry.description=至今人们仍然无从得知这群蜜蜂是怎么从节点中提取到纯粹的元始精华的，也无人知晓它们究竟做了什么，人们只知道，这种处理的结果是可怕的漩涡。|Apinomicon
 magicbees.speciesTCVoid=虚空
@@ -690,7 +690,7 @@ tc.research_page.MB_EssenceUnstable.1=自然造就了它的不稳定， 变换�
 
 tc.research_name.MB_EssenceTime=迷失之时源质
 tc.research_text.MB_EssenceTime=[MB] 没有须臾喜欢永远
-tc.research_page.MB_EssenceTime.1=时间，无常物也。它来，它去，但它究竟去哪？ 然而作为一个可敬的神秘使，捕获那些流逝的光阴并转存以魔力形式对你来说似乎是可能的。所以，现在从这个世界里回收多余时间不再是天方夜谭，似乎只需要在合适的地方以合适地方式使用它就可以了。若是你自己亲自去获取这些瞬间的话会相当危险， 但若是让你的蜜蜂去获取这些额外的时间块话或许会很简单。<BR> 像往常一样魔法框架和此种源质结合在一起，就将足以延长你饲养的蜜蜂以一段时间的寿命。
+tc.research_page.MB_EssenceTime.1=时间，无常物也。它来，它去，但它究竟去哪？ 然而作为一个可敬的奇术使，捕获那些流逝的光阴并转存以魔力形式对你来说似乎是可能的。所以，现在从这个世界里回收多余时间不再是天方夜谭，似乎只需要在合适的地方以合适地方式使用它就可以了。若是你自己亲自去获取这些瞬间的话会相当危险， 但若是让你的蜜蜂去获取这些额外的时间块话或许会很简单。<BR> 像往常一样魔法框架和此种源质结合在一起，就将足以延长你饲养的蜜蜂以一段时间的寿命。
 
 tc.research_name.MB_DimensionalSingularity=奇异维度
 tc.research_text.MB_DimensionalSingularity=[MB] 量子之变幻，予汝以无尽之可能

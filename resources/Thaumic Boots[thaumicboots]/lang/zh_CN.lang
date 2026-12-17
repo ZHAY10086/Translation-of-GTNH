@@ -54,11 +54,11 @@ item.ItemSlowBoots.name=懒惰之靴
 #Research things
 tc.research_category.THAUMICBOOTS=神秘之靴
 tc.research_name.TB_Core_Research=神秘鞋匠
-tc.research_text.TB_Core_Research=神秘使的奥术组合学入门
+tc.research_text.TB_Core_Research=奇术使的奥术组合学入门
 tc.research_name.TB_Tainted_Core=虚空之术法
 tc.research_text.TB_Tainted_Core=人类心灵中的虚空之神秘
 tc.research_name.TB_Explorations_Core=天体之术法
-tc.research_text.TB_Explorations_Core=神秘使的星系入门
+tc.research_text.TB_Explorations_Core=奇术使的星系入门
 tc.research_name.TB_EMT_Core=人造之术法
 tc.research_text.TB_EMT_Core=电力魔法工具的神秘学应用
 tc.research_name.TB_Explorations_Compat=结合天体之术法

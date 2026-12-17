@@ -193,7 +193,7 @@ tile.EMT.Octuple_Compressed_Terra_Solar.name=地注魔八重压缩太阳能
 #=============Thaumonomicon Texts=============
 emt.rsname.Electric Magic Tools=电力魔法工具
 emt.tag.Electric Magic Tools=谁说科技和魔法不能互相结合?
-emt.text.Electric Magic Tools=谁说魔法和科技不能共同工作?我们的研究者们集合了魔法学院顶尖的神秘使们带来了魔法与电子工具的组合.
+emt.text.Electric Magic Tools=谁说魔法和科技不能共同工作?我们的研究者们集合了魔法学院顶尖的奇术使们带来了魔法与电子工具的组合.
 
 emt.rsname.Energy Ball Focus=法杖核心：能量球
 emt.tag.Energy Ball Focus=这可不是玩具
@@ -201,7 +201,7 @@ emt.text.Energy Ball Focus=要使用此法杖核心必须装备电池背包或�
 
 emt.rsname.Electric Cloud=雷云之光
 emt.tag.Electric Cloud=闪耀之光?
-emt.text.Electric Cloud.1=所有神秘使(除了血腥邪徒,我猜)享受着魔法火焰：闪耀之光的光明和温暖,不是么? 你决定将其变得更...有活力.很好,你成功了.<BR><BR>你创造了一种新的魔法火焰—雷云之光.它与普通闪耀之光类似,但它是紫色的并且在它周围生成淡紫色的闪电.要使其电子化,你需要手持强化充电电池(或更高级的)右键闪耀之光.
+emt.text.Electric Cloud.1=所有奇术使(除了血腥邪徒,我猜)享受着魔法火焰：闪耀之光的光明和温暖,不是么? 你决定将其变得更...有活力.很好,你成功了.<BR><BR>你创造了一种新的魔法火焰—雷云之光.它与普通闪耀之光类似,但它是紫色的并且在它周围生成淡紫色的闪电.要使其电子化,你需要手持强化充电电池(或更高级的)右键闪耀之光.
 emt.text.Electric Cloud.2=<IMG>emt:textures/researches/electric_cloud.png:0:0:255:255:0.6</IMG>
 
 emt.rsname.Thaumium Drill=神秘钻头
@@ -398,7 +398,7 @@ emt.text.Wand Focus: Wand Charging=你发现了一种方法利用工业充能站
 
 emt.rsname.Inventory Charging Ring=物品充能指环
 emt.tag.Inventory Charging Ring=被动充电
-emt.text.Inventory Charging Ring=尽管其他神秘使使用指环给符文护盾充能,你觉得它们还有更好的应用.给凡人指环注入能量源,你就能对物品栏里的耗电物品使用它的充电效果.它的发电效率仅有32EU/t,但那不就说明还有提升的空间么.
+emt.text.Inventory Charging Ring=尽管其他奇术使使用指环给符文护盾充能,你觉得它们还有更好的应用.给凡人指环注入能量源,你就能对物品栏里的耗电物品使用它的充电效果.它的发电效率仅有32EU/t,但那不就说明还有提升的空间么.
 
 item.EMT.bauble.name=装备充电指环
 emt.rsname.Armor Charging Ring=装备充电指环

@@ -165,7 +165,7 @@ betterquesting.questline.AAAAAAAAAAAAAAAAAAAAAQ.desc=本章节将继续引导你
 
 # Quest: Do You Really Need Them All?
 betterquesting.quest.4g20EVdxSWyOUMhZXkcIWQ.name=§a§l真就全都要吗？
-betterquesting.quest.4g20EVdxSWyOUMhZXkcIWQ.desc=还有更多背包：守财奴、神秘使、铁路工……%n%n[note]提示：滚到最底下看看呢[/note]
+betterquesting.quest.4g20EVdxSWyOUMhZXkcIWQ.desc=还有更多背包：守财奴、奇术使、铁路工……%n%n[note]提示：滚到最底下看看呢[/note]
 
 # Quest: A Better Furnace!
 betterquesting.quest.5EdKBIyDTYa7xhnSCUZmiQ.name=§a§l更好的熔炉！
@@ -401,7 +401,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHPA.desc=……可没空停下来看风�
 
 # Quest: No Self-Healing Tools Here...Yet
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHSA.name=§a§l这里没有自动修复的工具……暂时
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHSA.desc=在这个整合包中，你得先研究奇术工艺，才能制造匠魂苔藓球。去成为一名危险的神秘使吧，等有了足够的力量，就能造出使工具自动修复的苔藓球了。当然，在此之前，你得先前往暮色森林，获取一些铝锭才行。苔藓球在奇术秘典的GTNH栏，需要先研究“注魔”。奇术秘典中还有很多其他好东西，但是得小心扭曲。%n%n喝杯啤酒，为你的长途旅行做好准备吧。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHSA.desc=在这个整合包中，你得先研究奇术工艺，才能制造匠魂苔藓球。去成为一名危险的奇术使吧，等有了足够的力量，就能造出使工具自动修复的苔藓球了。当然，在此之前，你得先前往暮色森林，获取一些铝锭才行。苔藓球在奇术秘典的GTNH栏，需要先研究“注魔”。奇术秘典中还有很多其他好东西，但是得小心扭曲。%n%n喝杯啤酒，为你的长途旅行做好准备吧。
 
 # Quest: Options For Finding Zinc
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHSg.name=§a§l锌的来源
@@ -5237,7 +5237,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAGRA.desc=……烧着你用油菜生产�
 
 # Quest: Warts!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGRQ.name=疣！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAGRQ.desc=我最近感觉不舒服。帮我种点盖亚疣吧？它们比牛奶更好，因为它们只会消除负面状态，且一组可堆叠到64个。这在与可怕的炼金术士精英怪战斗、以及搬运超级缸时真的很好用！%n%n其中还含有一些相当稀有的源质，这对神秘使们很有用。%n%n[note]要获得盖亚疣，你需要使用雪右击下界疣直到它转变。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAGRQ.desc=我最近感觉不舒服。帮我种点盖亚疣吧？它们比牛奶更好，因为它们只会消除负面状态，且一组可堆叠到64个。这在与可怕的炼金术士精英怪战斗、以及搬运超级缸时真的很好用！%n%n其中还含有一些相当稀有的源质，这对奇术使们很有用。%n%n[note]要获得盖亚疣，你需要使用雪右击下界疣直到它转变。[/note]
 
 # Quest: Sweet Tooth
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGRg.name=甜到牙了
@@ -11735,7 +11735,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIoA.desc=当心点，这些蜜蜂不只�
 
 # Quest: Arcane
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIpA.name=奥能蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIpA.desc=奥能蜂产出的蕴魔液滴用于制造芬芳块，用于蜂箱组克隆盒，它比普通的蜂王浆有更高的成功率。这种蜜蜂也是神秘类蜜蜂培育线的基石之一。由玄奥蜂和奥秘蜂杂交培育而来。%n%n[note]神秘使手记：%n%n如果你在关闭了神秘研究、而是直接用要素解锁研究的模式下游玩，可以看看这条线下面的后续品种。你可以将其与僧侣蜂杂交，前往学徒蜂，随后继续抵达专家蜂。专家蜂后会产出卷章碎片，可以合成为知识碎片。这能帮助你囤积足够的要素，尤其是这个变体模式的研究所需的大量混沌要素。%n%n它并没有自己的任务，因为这个用处实在边缘。不过，这些……学术型蜜蜂还能产出能离心出纸的纸质蜂窝。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIpA.desc=奥能蜂产出的蕴魔液滴用于制造芬芳块，用于蜂箱组克隆盒，它比普通的蜂王浆有更高的成功率。这种蜜蜂也是神秘类蜜蜂培育线的基石之一。由玄奥蜂和奥秘蜂杂交培育而来。%n%n[note]奇术使手记：%n%n如果你在关闭了神秘研究、而是直接用要素解锁研究的模式下游玩，可以看看这条线下面的后续品种。你可以将其与僧侣蜂杂交，前往学徒蜂，随后继续抵达专家蜂。专家蜂后会产出卷章碎片，可以合成为知识碎片。这能帮助你囤积足够的要素，尤其是这个变体模式的研究所需的大量混沌要素。%n%n它并没有自己的任务，因为这个用处实在边缘。不过，这些……学术型蜜蜂还能产出能离心出纸的纸质蜂窝。[/note]
 
 # Quest: Eldritch
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIpQ.name=怪异蜂
@@ -12293,7 +12293,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAA8g.desc=在神秘坩埚中把6中基本
 
 # Quest: Crystal Clusters
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA8w.name=魔晶
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA8w.desc=作为一名神秘使，你喜欢一些闪亮的东西。还有什么东西能比元素碎片组成的魔晶更有光泽呢？你想要得到所有种类的魔晶！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA8w.desc=作为一名奇术使，你喜欢一些闪亮的东西。还有什么东西能比元素碎片组成的魔晶更有光泽呢？你想要得到所有种类的魔晶！
 
 # Quest: The Choice: Ignis
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9A.name=选择：火
@@ -12465,7 +12465,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHyw.desc=魔力布匹是制作华丽长�
 
 # Quest: K-Mart Special
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHzA.name=专供凯马特（K-Mart）（大型百货连锁店）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHzA.desc=每一点vis都很重要，所以为你自己制作神秘使套装吧，这可以帮助你降低消耗。稍后你可以制作更好的法袍。  这些法袍之类的装备无法提供太多的护甲，所以记得在狩猎前更换装备！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHzA.desc=每一点vis都很重要，所以为你自己制作奇术使套装吧，这可以帮助你降低消耗。稍后你可以制作更好的法袍。  这些法袍之类的装备无法提供太多的护甲，所以记得在狩猎前更换装备！
 
 # Quest: Boots Are Made For Walking
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHzQ.name=靴子是用来走路的
@@ -12481,7 +12481,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAI0w.desc=厌倦了扭曲招来的成千�
 
 # Quest: Greedy Chest
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIAg.name=贪婪箱子
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIAg.desc=自动化魔法（Automagy）的贪婪箱子看起来有些有趣的用法。对神秘使来说，这也是非常重要的设备。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIAg.desc=自动化魔法（Automagy）的贪婪箱子看起来有些有趣的用法。对奇术使来说，这也是非常重要的设备。
 
 # Quest: Knightmetal
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAICw.name=骑士金属
@@ -12517,7 +12517,7 @@ betterquesting.quest.CAqER5QVQg2Hq9lLZ9zDzg.desc=如果你想提升你的神秘�
 
 # Quest: The Burden of Knowledge
 betterquesting.quest.EL2z-VAzS9eVmQFpNnwimg.name=知识之重负
-betterquesting.quest.EL2z-VAzS9eVmQFpNnwimg.desc=你是否曾经犯下许多错误，然后因为沉迷研究把自己彻底逼上了扭曲的死路？你有没有渴望着重新做人？[warn]极乐遗忘药水[/warn]就是解决你问题的答案。%n%n你将以所有[warn]研究知识、发现的要素、研究台上的全部研究点和所有曾用魔导透镜了解的物品要素构成知识[/warn]为代价，移除全部扭曲。它并不会解除你装备上的扭曲，所以如果你穿着带扭曲的装备还是会受到扭曲效果。在你喝下它前，请确保自己真正理解自己在干什么。%n%n请记住，对付扭曲还有更好的办法（详情请见熟练的神秘使章节），这只是最廉价的手段而已。%n%n[note]它也是个不错的愚蠢要素来源。[/note]
+betterquesting.quest.EL2z-VAzS9eVmQFpNnwimg.desc=你是否曾经犯下许多错误，然后因为沉迷研究把自己彻底逼上了扭曲的死路？你有没有渴望着重新做人？[warn]极乐遗忘药水[/warn]就是解决你问题的答案。%n%n你将以所有[warn]研究知识、发现的要素、研究台上的全部研究点和所有曾用魔导透镜了解的物品要素构成知识[/warn]为代价，移除全部扭曲。它并不会解除你装备上的扭曲，所以如果你穿着带扭曲的装备还是会受到扭曲效果。在你喝下它前，请确保自己真正理解自己在干什么。%n%n请记住，对付扭曲还有更好的办法（详情请见熟练的奇术使章节），这只是最廉价的手段而已。%n%n[note]它也是个不错的愚蠢要素来源。[/note]
 
 # Quest: Comparing at a Distance
 betterquesting.quest.HF-prjNuRP-RUOYzn170cQ.name=远程比较器
@@ -12525,7 +12525,7 @@ betterquesting.quest.HF-prjNuRP-RUOYzn170cQ.desc=比较器是非常有用的设�
 
 # Quest: Taint Warnings
 betterquesting.quest.JyVKlIbSSiaXjYfQ2FFLhQ.name=腐化警告
-betterquesting.quest.JyVKlIbSSiaXjYfQ2FFLhQ.desc=现在你已经能够以源质的形式使用魔力，这里是关于腐化的警告。%n%n如果存储的方法不正确，在源质状态下的魔力是不稳定的。如果放置太久，或者清空坩锅时，源质会分解。但它不是分解为魔力，而是分解为咒波。%n%n咒波可能是液态或者气态，但无论怎样，它的存在只会是个麻烦。 身处于在咒波环境下的神秘使可能会染上咒流，这种状态下引导魔力会更加困难，不过只是暂时的。%n%n更大浓度的咒波会固化成为神秘史莱姆，这些奇异的生物会试图相互融合以变得更大。它们虽然有点危险，但对和大多数怪物一样，他们也无法抵抗弩箭的攻击力。%n%n然而，如果让过多的咒波停留太久，它将腐蚀土地并形成触手。这是所谓的腐化。触手（以及其形成的腐化草丛）会传播并形成腐化之地，扭曲魔法并吞噬之。而节点尤其脆弱，如果节点处于在这种被扭曲的魔法中，它们会变为腐化节点。%n%n摧毁触手可以阻止传播，但除非§o所有§r的触手都被摧毁，否则这只是暂时的。更有效的解决方法是摧毁腐化之地本身，因为在这个特定生物群系之外，触手会迅速衰竭并死亡。%n%n如果你在用你的坩埚时§o极其§r粗心，实际上你是可以创造出腐化之地的。因此，你最好尽量减少浪费源质，并清理任何你所浪费的东西。
+betterquesting.quest.JyVKlIbSSiaXjYfQ2FFLhQ.desc=现在你已经能够以源质的形式使用魔力，这里是关于腐化的警告。%n%n如果存储的方法不正确，在源质状态下的魔力是不稳定的。如果放置太久，或者清空坩锅时，源质会分解。但它不是分解为魔力，而是分解为咒波。%n%n咒波可能是液态或者气态，但无论怎样，它的存在只会是个麻烦。 身处于在咒波环境下的奇术使可能会染上咒流，这种状态下引导魔力会更加困难，不过只是暂时的。%n%n更大浓度的咒波会固化成为神秘史莱姆，这些奇异的生物会试图相互融合以变得更大。它们虽然有点危险，但对和大多数怪物一样，他们也无法抵抗弩箭的攻击力。%n%n然而，如果让过多的咒波停留太久，它将腐蚀土地并形成触手。这是所谓的腐化。触手（以及其形成的腐化草丛）会传播并形成腐化之地，扭曲魔法并吞噬之。而节点尤其脆弱，如果节点处于在这种被扭曲的魔法中，它们会变为腐化节点。%n%n摧毁触手可以阻止传播，但除非§o所有§r的触手都被摧毁，否则这只是暂时的。更有效的解决方法是摧毁腐化之地本身，因为在这个特定生物群系之外，触手会迅速衰竭并死亡。%n%n如果你在用你的坩埚时§o极其§r粗心，实际上你是可以创造出腐化之地的。因此，你最好尽量减少浪费源质，并清理任何你所浪费的东西。
 
 # Quest: Growing Glowstone the Magical Way
 betterquesting.quest.LUwrS4RnQGilkbdPQ_DrBg.name=用魔法的方式种植荧石
@@ -12609,7 +12609,7 @@ betterquesting.quest.yT18iStZRzKem7FYnZoRzw.desc=给这家伙泵入一点Instrum
 
 
 ## Quest Line: Adept Thaumaturgy
-betterquesting.questline.AAAAAAAAAAAAAAAAAAAAFw.name=熟练的神秘使
+betterquesting.questline.AAAAAAAAAAAAAAAAAAAAFw.name=熟练的奇术使
 betterquesting.questline.AAAAAAAAAAAAAAAAAAAAFw.desc=囊括扭曲。
 
 # Quest: Smoke Your Normal Warp Away
@@ -12617,7 +12617,7 @@ betterquesting.quest.6pH9sRoUSbCDG8eWqXS_ow.name=抽掉你的一般扭曲
 betterquesting.quest.6pH9sRoUSbCDG8eWqXS_ow.desc=一般扭曲值太高了？祛邪肥皂对你来说太贵了？%n%n好吧，算你走运，你可以用银树烟斗和一些心净烟草来消除扭曲值。这是个相当便宜且可持续的消除一般扭曲值的方法（前提是你能稳定获取大量魔力）。%n%n它还有几率降低你的临时扭曲值。%n%n[note]每份心净烟草有10%%的几率减少普通扭曲值，所以你需要准备不少。[/note]
 
 # Quest: Adept Thaumaturgy
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABBA.name=熟练的神秘使
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABBA.name=熟练的奇术使
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABBA.desc=我已经掌握了基本的魔法知识。师傅给我讲过一些关于禁忌魔法的事情。但是这个听起来挺有前途的。我认为稍微研究一些禁忌的事物不会产生什么问题……
 
 # Quest: An Awesome Magic Conductor
@@ -12654,7 +12654,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABEw.desc=许多高级机器需要提供V
 
 # Quest: Bring it Home
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABFA.name=把它带回家
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABFA.desc=你的节点列表里面可能有许多的节点。但是四处奔波来给你的法杖充能不是一个熟练的神秘使所应该做的事情。移动节点不是什么很复杂的魔法，但是毫无疑问将节点带回家之后它们需要一些东西来保护它们脆弱的小身板。 （奇术秘典神秘学页面-节点稳定器）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABFA.desc=你的节点列表里面可能有许多的节点。但是四处奔波来给你的法杖充能不是一个熟练的奇术使所应该做的事情。移动节点不是什么很复杂的魔法，但是毫无疑问将节点带回家之后它们需要一些东西来保护它们脆弱的小身板。 （奇术秘典神秘学页面-节点稳定器）
 
 # Quest: Automated Wand Recharging
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABFQ.name=法杖自动充能
@@ -12702,7 +12702,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABIA.desc=凡人。哼！ 他们对真正
 
 # Quest: Little Helpers
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABIw.name=小帮手
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABIw.desc=一个优雅的神秘使从来不会亲自干那些粗重的活计。他们一般都有小帮手。在你的指挥下傀儡可以帮助你做任何简单的工作。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABIw.desc=一个优雅的奇术使从来不会亲自干那些粗重的活计。他们一般都有小帮手。在你的指挥下傀儡可以帮助你做任何简单的工作。
 
 # Quest: Slightly Better
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABJA.name=略胜一筹
@@ -12786,7 +12786,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAESw.desc=这种肥皂很特别。它会�
 
 # Quest: Beacon
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAETg.name=信标
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAETg.desc=你成为了一位熟练的神秘使，已经做好注魔合成信标的准备了！ 信标的合成表可以在奇术秘典GTNH页面中找到。在你的基地激活信标，获得各种有用的BUFF吧！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAETg.desc=你成为了一位熟练的奇术使，已经做好注魔合成信标的准备了！ 信标的合成表可以在奇术秘典GTNH页面中找到。在你的基地激活信标，获得各种有用的BUFF吧！
 
 # Quest: Stable Division Sigil
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEUQ.name=伪逆徽章
@@ -13054,8 +13054,8 @@ betterquesting.quest.GoTATpPcQAuqGyfJG_dI-Q.name=大型源质冶炼厂
 betterquesting.quest.GoTATpPcQAuqGyfJG_dI-Q.desc=§5§l大型源质冶炼厂§r是GT版本的炼金炉，作为荒古炼金炉的继任者，在将物品冶炼为源质上速度极快。%n%n不像它的前一版本只需要centi-vis作为能源，它还需要电能。所需的电量取决于源质扩散单元的等级和机器的并行数。%n%n新手 -> EV%n学徒 -> IV%n大师 -> LuV%n宗师 -> ZPM%n%n机器的可用并行数同时取决于源质扩散单元的等级和长度：%n§3并行数 = (2^等级 * (长度-1))§r
 
 # Quest: Runeforged Thaumaturge's Ring
-betterquesting.quest.LEdLGZmUQRajQVkXPr9HgQ.name=符文锻造的神秘使指环
-betterquesting.quest.LEdLGZmUQRajQVkXPr9HgQ.desc=终于……见证符文锻造神秘使指环的力量吧。%n%n它为所有基础要素提供难以置信的 §5§l10%%§r 减免，并附带额外的符文护盾。只有最强大的神秘使才有希望驾驭它。%n%n其护盾之强，足以自然抵御中毒和凋零效果。%n%n[warn]与之前不同，制作这些指环时会消耗元始珍珠。[/warn]
+betterquesting.quest.LEdLGZmUQRajQVkXPr9HgQ.name=符文锻造的奇术使指环
+betterquesting.quest.LEdLGZmUQRajQVkXPr9HgQ.desc=终于……见证符文锻造奇术使指环的力量吧。%n%n它为所有基础要素提供难以置信的 §5§l10%%§r 减免，并附带额外的符文护盾。只有最强大的奇术使才有希望驾驭它。%n%n其护盾之强，足以自然抵御中毒和凋零效果。%n%n[warn]与之前不同，制作这些指环时会消耗元始珍珠。[/warn]
 
 # Quest: Master Earth Rings
 betterquesting.quest.lff8G4UaSBqDMNDUmQBkFQ.name=宗师地之指环
@@ -13224,7 +13224,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFeA.desc=法杖核心：闪烁是一个�
 
 # Quest: Scrub, Scrub, Scrub...
 betterquesting.quest.bGdFghCeQfuBhAeMWxJJ8A.name=洗刷刷洗刷刷
-betterquesting.quest.bGdFghCeQfuBhAeMWxJJ8A.desc=法杖核心：咒波净化是那些粗心大意和疯狂的神秘使们的趁手法杖核心。它能产生一道光束，清除咒波黏浆和咒波瓦斯。%n%n[note]该核心可以在核心镶饰台上进行以下升级：[/note]%n§5朴素§r：每级减少vis消耗10%%%n§5潜能§r：加速咒波净化%n§5结晶§r：1级时清除咒波时掉落结晶Potentia源质，2级时掉落随机要素的结晶源质。与§5扭曲§r和§5平静§r冲突%n§5扭曲§r：清除咒波时给予使用者临时扭曲。与§5结晶§r冲突%n§5平静§r（等级5，需要§5扭曲§r）：取消§5扭曲§r的效果。清除咒波时移除少量临时或黏性扭曲。与§5结晶§r冲突
+betterquesting.quest.bGdFghCeQfuBhAeMWxJJ8A.desc=法杖核心：咒波净化是那些粗心大意和疯狂的奇术使们的趁手法杖核心。它能产生一道光束，清除咒波黏浆和咒波瓦斯。%n%n[note]该核心可以在核心镶饰台上进行以下升级：[/note]%n§5朴素§r：每级减少vis消耗10%%%n§5潜能§r：加速咒波净化%n§5结晶§r：1级时清除咒波时掉落结晶Potentia源质，2级时掉落随机要素的结晶源质。与§5扭曲§r和§5平静§r冲突%n§5扭曲§r：清除咒波时给予使用者临时扭曲。与§5结晶§r冲突%n§5平静§r（等级5，需要§5扭曲§r）：取消§5扭曲§r的效果。清除咒波时移除少量临时或黏性扭曲。与§5结晶§r冲突
 
 # Quest: But Duct Tape Already is Magical!
 betterquesting.quest.l4q7oG79RfCZjnE_Ys57DA.name=胶带本身就已经够魔法了！
@@ -14007,7 +14007,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADnw.desc=如果你想制作4阶石板，
 
 # Quest: Blood Altar Tier 5
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADoA.name=5阶血之祭坛
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADoA.desc=如果你想制作5阶石板，你需要一个五阶祭坛。它需要4个信标。信标需要通过注魔合成，你可以在奇术秘典中的GTNH页面上找到相关研究。而相关任务在“熟练的神秘使”任务栏。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADoA.desc=如果你想制作5阶石板，你需要一个五阶祭坛。它需要4个信标。信标需要通过注魔合成，你可以在奇术秘典中的GTNH页面上找到相关研究。而相关任务在“熟练的奇术使”任务栏。
 
 # Quest: Blood Altar Tier 6
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADoQ.name=6阶血之祭坛
@@ -14519,7 +14519,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABgw.desc=需要大量的凿制方块？%
 
 # Quest: Draconic Evolution
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABhA.name=§4§l§n§6§l龙之进化
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABhA.desc=你反反复复摆弄了很久，试图将魔法和科技结合起来。看来你终于找到了方法！你将神秘使和血魔法师的力量与UHV科技结合，找到了一种将龙的力量精炼成一个小核心的方式。你确信这台机器就可以做这件事--只要你知道如何准确地组装这个核心。%n%n%n[note]使用多方块机器全息投影仪了解其搭建方式。你也可以升级龙芯，不过这需要更高等级的图纸，同时还得升级多方块机器。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABhA.desc=你反反复复摆弄了很久，试图将魔法和科技结合起来。看来你终于找到了方法！你将奇术使和血魔法师的力量与UHV科技结合，找到了一种将龙的力量精炼成一个小核心的方式。你确信这台机器就可以做这件事--只要你知道如何准确地组装这个核心。%n%n%n[note]使用多方块机器全息投影仪了解其搭建方式。你也可以升级龙芯，不过这需要更高等级的图纸，同时还得升级多方块机器。[/note]
 
 # Quest: Shields UP
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABvg.name=§9§l举盾！
@@ -15197,7 +15197,7 @@ betterquesting.quest.5RrDJZBfTligyX8_wR-EDA.name=触发：跳过纳米旅行者�
 betterquesting.quest.5RrDJZBfTligyX8_wR-EDA.desc=
 
 # Quest: Trigger: Runeforged Thaumaturge's Ring
-betterquesting.quest.5_Le4M2pQqGWfQcGHWXE0g.name=触发：符文锻造的神秘使指环
+betterquesting.quest.5_Le4M2pQqGWfQcGHWXE0g.name=触发：符文锻造的奇术使指环
 betterquesting.quest.5_Le4M2pQqGWfQcGHWXE0g.desc=没有描述
 
 # Quest: Trigger: Nightvision Goggle Skip

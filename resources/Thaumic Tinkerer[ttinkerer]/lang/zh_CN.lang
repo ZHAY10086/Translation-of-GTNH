@@ -277,7 +277,7 @@ ttresearch.page.GAS_REMOVER.0=在制作出光明气瓶和暗影气瓶后，你�
 
 # -- SPELLBINDING CLOTH
 ttresearch.name.SPELL_CLOTH=祛魔之布
-ttresearch.lore.SPELL_CLOTH=悲伤的掌心神秘使
+ttresearch.lore.SPELL_CLOTH=悲伤的掌心奇术使
 ttresearch.page.SPELL_CLOTH.0=通过在一块附魔的织物上融合原始的魔力，你制作了一块能够在工作台中擦除物品附魔的神奇之布。
 
 # -- DYNAMISM TABLET
@@ -479,7 +479,7 @@ ttresearch.page.ICHOR.0=涉猎神秘学的全部科类，进行广泛的研究�
 # -- ICHORCLOTH
 ttresearch.name.ICHOR_CLOTH=灵布
 ttresearch.lore.ICHOR_CLOTH=战维同步
-ttresearch.page.ICHOR_CLOTH.0=你研究出一种方法，能够向魔力布匹灌入你新近的研究品灵液。有趣的是，灌注过程无需传统的注魔台，只需让灵液吸收掉钻石，浸入布匹即可。<BR><BR>然而，要想顺利完成该步骤，你不仅需要手持完全充能的你之前研究出的最好的法杖，并且还必须身着全套神秘使法袍，只有如此才能提高足够的能量完成注魔。<BR><BR>你觉得是时候考虑设计新的法杖了。
+ttresearch.page.ICHOR_CLOTH.0=你研究出一种方法，能够向魔力布匹灌入你新近的研究品灵液。有趣的是，灌注过程无需传统的注魔台，只需让灵液吸收掉钻石，浸入布匹即可。<BR><BR>然而，要想顺利完成该步骤，你不仅需要手持完全充能的你之前研究出的最好的法杖，并且还必须身着全套奇术使法袍，只有如此才能提高足够的能量完成注魔。<BR><BR>你觉得是时候考虑设计新的法杖了。
 
 # -- ICHORIUM
 ttresearch.name.ICHORIUM=灵宝

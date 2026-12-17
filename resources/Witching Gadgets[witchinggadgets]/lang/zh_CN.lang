@@ -265,11 +265,11 @@ witchinggadgets_research_page.ICESOLIDIFIER.1=通过操纵和反转神秘造石�
 #
 witchinggadgets_research_name.AGEINGSTONE=生长之石
 witchinggadgets_research_text.AGEINGSTONE=[WG]时光流逝
-witchinggadgets_research_page.AGEINGSTONE.1=每一个年轻的神秘使都想要快点长大！但那也会让你错失许多宝贵的经验和阅历。因此你将影响时间的魔法用在了另一种奥术石块上。<BR>生长之石会加速大部分常见生物的成长，让幼年阶段的羊，牛和猪在其魔法能量的影响下长得更快。<BR>加速生长效果的作用范围是它周边7x7x5的区域，石块越多效果也会越强。
+witchinggadgets_research_page.AGEINGSTONE.1=每一个年轻的奇术使都想要快点长大！但那也会让你错失许多宝贵的经验和阅历。因此你将影响时间的魔法用在了另一种奥术石块上。<BR>生长之石会加速大部分常见生物的成长，让幼年阶段的羊，牛和猪在其魔法能量的影响下长得更快。<BR>加速生长效果的作用范围是它周边7x7x5的区域，石块越多效果也会越强。
 #
 witchinggadgets_research_name.SPINNINGWHEEL=纺织工艺
 witchinggadgets_research_text.SPINNINGWHEEL=[WG]别戳到自己
-witchinggadgets_research_page.SPINNINGWHEEL.1=有不少巫师会忽视纺织的重要性，但那也只是因为他们低估了它的实力。魔法制品中不乏纺织产物，比如每个神秘使的法袍。一些巫师将会证明在法袍上印刻符文与纺织有着极为相似之处，两者都需要谨慎对待所用的原料，不管是纯生的源质还是纤细的丝线。
+witchinggadgets_research_page.SPINNINGWHEEL.1=有不少巫师会忽视纺织的重要性，但那也只是因为他们低估了它的实力。魔法制品中不乏纺织产物，比如每个奇术使的法袍。一些巫师将会证明在法袍上印刻符文与纺织有着极为相似之处，两者都需要谨慎对待所用的原料，不管是纯生的源质还是纤细的丝线。
 witchinggadgets_research_page.SPINNINGWHEEL.2=对每个初入纺织的实践者而言，都要先做出自己的§l纺车§r。你可以用它来纺出各种纱线，普通的，精致的或是赋予魔法的。然后再将它们织成布匹，做成各种装备或魔法制品-
 witchinggadgets_research_page.SPINNINGWHEEL.r1=<IMG>witchinggadgets:textures/gui/research/spinningRecipes1.png:0:0:255:255:0.5</IMG>§l纱线§r
 witchinggadgets_research_page.SPINNINGWHEEL.r2=<IMG>witchinggadgets:textures/gui/research/spinningRecipes2.png:0:0:255:255:0.5</IMG>§l金丝线§r
@@ -278,7 +278,7 @@ witchinggadgets_research_page.SPINNINGWHEEL.r3=<IMG>witchinggadgets:textures/gui
 
 witchinggadgets_research_name.CALCULATOR=奥术计算器
 witchinggadgets_research_text.CALCULATOR=[WG] 3-4 = 扭曲？
-witchinggadgets_research_page.CALCULATOR.1=作为一名杰出的神秘使，那些邪术知识可谓唾手可得，你也算是研究混沌的专家了……或许也是因为你缺乏数学方面的知识。但是既然有魔法能为你解决，又有谁会去自找麻烦地研究科学呢？<BR>奥术计算器能帮你解决诸多常见的计算问题。对一个有复合源质的节点使用，它就会计算其所含有的元始源质值。用在注魔矩阵上则可以获取稳定性，稳定物位置，当前注魔风险以及源质额外消耗的相关信息……
+witchinggadgets_research_page.CALCULATOR.1=作为一名杰出的奇术使，那些邪术知识可谓唾手可得，你也算是研究混沌的专家了……或许也是因为你缺乏数学方面的知识。但是既然有魔法能为你解决，又有谁会去自找麻烦地研究科学呢？<BR>奥术计算器能帮你解决诸多常见的计算问题。对一个有复合源质的节点使用，它就会计算其所含有的元始源质值。用在注魔矩阵上则可以获取稳定性，稳定物位置，当前注魔风险以及源质额外消耗的相关信息……
 witchinggadgets_research_page.CALCULATOR.2=§o已知最高的注魔风险来自*咳*神秘工匠*咳*，不稳定性高达15。将你的祭坛稳定性控制在那之上将会显得毫无意义。
 #
 witchinggadgets_research_name.LABYRINTHSTRING=引路线卷
@@ -330,7 +330,7 @@ witchinggadgets_research_page.WGBAUBLES.0=这几页看上去是从巫术装备�
 witchinggadgets_research_page.WGBAUBLES.1=§l皮革护腕：§r<BR>这些基础护腕已准备好接受进一步的改进。
 witchinggadgets_research_page.WGBAUBLES.2=§l磐石护符：§r<BR>这些肩铠并没有设计得多么好看，保护作用也可以忽略不计。然而其中所蕴含的魔法能让你扎根于地面，从而不会被敌人的攻击所击退，§o赋予你60%的击退抗性。§r
 witchinggadgets_research_page.WGBAUBLES.3=§l狂战士护腕：§r<BR>这些覆盖着狼皮的护腕禁不住刀刃的攻击。但有了注入其中的魔力，就能让使用者如狼般的凶猛。另外，它们也是毛茸茸的。<BR>§o会让你的攻击伤害提升2点。§r
-witchinggadgets_research_page.WGBAUBLES.4=§l迅捷护腕：§r<BR>这些护腕由矮人中的神秘使所设计，能赋予你快速挖掘的能力。它们的效果随工作环境而变化，提升水下，空中以及对坚硬材料的挖掘速度。<BR>它们也会提升爬梯子的速度，以便你能快速从地下脱离。
+witchinggadgets_research_page.WGBAUBLES.4=§l迅捷护腕：§r<BR>这些护腕由矮人中的奇术使所设计，能赋予你快速挖掘的能力。它们的效果随工作环境而变化，提升水下，空中以及对坚硬材料的挖掘速度。<BR>它们也会提升爬梯子的速度，以便你能快速从地下脱离。
 witchinggadgets_research_page.WGBAUBLES.5=§l炽天使护符：§r<BR>飞行是许多人渴望拥有的能力，那是一种太过高级的魔法。不过你能在空中小跳一下。<BR>这个魔咒会召唤出一对强大的魔法翅膀，让你在空中进行第二次跳跃。
 witchinggadgets_research_page.WGBAUBLES.6=§l狙击指环：§r<BR>有些黑暗生物由于太过强大而最好不要和它们肉搏，因此和它们保持一定距离是一个明智的选择。使用狙击指环会使得这个任务更加容易。<BR>戴上这个指环的时候，你会提升拉开弓时候的移动速度。潜行时可以让你更容易瞄准一个目标。
 witchinggadgets_research_page.WGBAUBLES.7=§l贪婪指环：§r<BR>幸运万岁！但没人能一直保持好运气。你想出了一个办法来增加自己的运气，给戒指镶上一枚金币然后施以魔法。<BR>§o戴着这个指环时你的时运和抢夺等级就会提升2级。<BR>制作金币的附魔书所带的附魔种类不限。§r
@@ -352,7 +352,7 @@ witchinggadgets_research_page.CLOAK_RAVEN.1=在穿过暮色森林的旅行中，
 witchinggadgets_research_name.CLOAK_SPECTRAL=幽灵斗篷
 witchinggadgets_research_text.CLOAK_SPECTRAL=[WG]现在你看到我了……
 witchinggadgets_research_page.CLOAK_SPECTRAL.1=对于大多数普通人来说，幽灵生物位面是个谜，幸运的是，你不是这大多数人。在为斗篷灌注邪术与幽灵能量后，它将使你能够“转移”自己到那个位面。在那个位面中行走，相对于那些正常位面的普通生物，你将是隐形的。敌人不会看到或瞄准你，除非他们是邪术生物，豁免者或戴着揭示护目镜。<BR>这种能力是以无法与物质世界互动为代价的。你不能攻击，使用物品，破坏或激活方块。此外，它会每隔5秒从你的库存中消耗1点风vis。
-witchinggadgets_research_page.CLOAK_SPECTRAL.2=§o免责声明： 仍然可以看到你的生物包括：邪术守卫，邪术典狱官，邪术魔像，血腥主教，以及boss怪比如凋灵或末影龙。由于即使是最狡猾的神秘使也不知道的原因，蜘蛛和史莱姆似乎能够以不同的方式探测到你。任何使用相同斗篷的人也能看见你。§r
+witchinggadgets_research_page.CLOAK_SPECTRAL.2=§o免责声明： 仍然可以看到你的生物包括：邪术守卫，邪术典狱官，邪术魔像，血腥主教，以及boss怪比如凋灵或末影龙。由于即使是最狡猾的奇术使也不知道的原因，蜘蛛和史莱姆似乎能够以不同的方式探测到你。任何使用相同斗篷的人也能看见你。§r
 #
 witchinggadgets_research_name.CLOAK_WOLF=野狼斗篷
 witchinggadgets_research_text.CLOAK_WOLF=[WG]你有这么大一个嘴！
@@ -412,9 +412,9 @@ witchinggadgets_research_page.TRANSALUMINUM.1=你发现了一种增殖铝的方�
 #INFERNALBLASTFURNACE
 witchinggadgets_research_name.INFERNALBLASTFURNACE=炼狱高炉
 witchinggadgets_research_text.INFERNALBLASTFURNACE=[WG]火焰跃动……
-witchinggadgets_research_page.INFERNALBLASTFURNACE.1.GT5u=这种熔炉燃烧着炽热无比的魔法火焰，是神秘使对工程师繁琐矿石净化步骤的回应。任何投入其中的金属团块都会被熔炼成三块锭，偶尔还会额外产出少许金属粒。<BR>与地狱熔炉相同，可通过相同方式提升该装置的熔炼速度。
-witchinggadgets_research_page.INFERNALBLASTFURNACE.1.External=燃烧着炽热魔法火焰的熔炉，是神秘使对工程师繁琐矿石提纯步骤的回应。任何投入其中的金属簇都将被熔炼为三块金属锭，偶尔还会额外产出些许金属粒。<BR>此外，若您需要钢铁进行其他操作，这件恶魔造物不纯的火焰正是获取钢铁的可靠途径。只需投入铁锭或铁块并静候即可。<BR>与地狱熔炉同理，可通过相同方式提升此装置的熔炼速度。
-witchinggadgets_research_page.INFERNALBLASTFURNACE.2=对于普通的烧制而言，它的火焰温度实在是太高了，因此请不要将鸡肉投入炼狱高炉。<BR>免责声明：尽管炉子中的熔岩经过了魔法的增强，危险性依然存在。任何不该投入的物品在炉中都会被气化，包括那些蠢到掉进炉子的神秘使。
+witchinggadgets_research_page.INFERNALBLASTFURNACE.1.GT5u=这种熔炉燃烧着炽热无比的魔法火焰，是奇术使对工程师繁琐矿石净化步骤的回应。任何投入其中的金属团块都会被熔炼成三块锭，偶尔还会额外产出少许金属粒。<BR>与地狱熔炉相同，可通过相同方式提升该装置的熔炼速度。
+witchinggadgets_research_page.INFERNALBLASTFURNACE.1.External=燃烧着炽热魔法火焰的熔炉，是奇术使对工程师繁琐矿石提纯步骤的回应。任何投入其中的金属簇都将被熔炼为三块金属锭，偶尔还会额外产出些许金属粒。<BR>此外，若您需要钢铁进行其他操作，这件恶魔造物不纯的火焰正是获取钢铁的可靠途径。只需投入铁锭或铁块并静候即可。<BR>与地狱熔炉同理，可通过相同方式提升此装置的熔炼速度。
+witchinggadgets_research_page.INFERNALBLASTFURNACE.2=对于普通的烧制而言，它的火焰温度实在是太高了，因此请不要将鸡肉投入炼狱高炉。<BR>免责声明：尽管炉子中的熔岩经过了魔法的增强，危险性依然存在。任何不该投入的物品在炉中都会被气化，包括那些蠢到掉进炉子的奇术使。
 witchinggadgets_research_page.INFERNALBLASTFURNACE.3=§o奇术秘典中对于建造结构的显示不太准确。该结构顶部的楼梯方块需要对着中心放置，四角的则与其相适。§r
 
 
@@ -426,17 +426,17 @@ witchinggadgets_research_page.MIRRORPUMP.1=源质魔镜能让注魔祭坛远距�
 
 witchinggadgets_research_name.ROSEVINE=玫瑰藤
 witchinggadgets_research_text.ROSEVINE=[WG]尖刺！
-witchinggadgets_research_page.ROSEVINE.1=这些带刺的植物来自某位研究植物学的神秘使。尽管算不上什么装饰物，但它们有着锋利的尖刺，生长迅猛，对于任何藏有§m沉睡§r宝藏的§m城堡§r而言都可以提供天然的保护。蔓延的藤蔓可以用剪刀采集。
+witchinggadgets_research_page.ROSEVINE.1=这些带刺的植物来自某位研究植物学的奇术使。尽管算不上什么装饰物，但它们有着锋利的尖刺，生长迅猛，对于任何藏有§m沉睡§r宝藏的§m城堡§r而言都可以提供天然的保护。蔓延的藤蔓可以用剪刀采集。
 #
 witchinggadgets_research_name.SCANCAMERA=神秘相机
 witchinggadgets_research_text.SCANCAMERA=[WG]里面并没有小淘气！
-witchinggadgets_research_page.SCANCAMERA.1=镜面玻璃的研究显示，在特定情况下它不会映射图像而是储存它们。利用这一原理，你就能将旅途中所见之物的扫描信息存入玻璃板中。之后，再将这些信息转移到纸上，就能与其他神秘使分享了。
+witchinggadgets_research_page.SCANCAMERA.1=镜面玻璃的研究显示，在特定情况下它不会映射图像而是储存它们。利用这一原理，你就能将旅途中所见之物的扫描信息存入玻璃板中。之后，再将这些信息转移到纸上，就能与其他奇术使分享了。
 witchinggadgets_research_page.SCANCAMERA.2=§l神秘相机§r的用法和魔导透镜类似。你可以用它来扫描物体，消耗背包中的§l镜面玻璃§r以获取§l成像底片§r。即便是先前扫描过的物体也能再次成像，但只有使用§l成像洗片§r才能获取研究点数。通过这种方式获取的点数会受到和透镜扫描相同的限制。增加所用的纸墨数量可以制作更多的成像副本。
 #
 #SAUNASTOVE
 witchinggadgets_research_name.SAUNASTOVE=神秘桑拿炉
 witchinggadgets_research_text.SAUNASTOVE=[WG]芬兰的魔法！
-witchinggadgets_research_page.SAUNASTOVE.1=清洁卫生以及浴场似乎成为了神秘使们的新潮流。在此之下就有了神秘桑拿炉，它会向周围的空间释放出洁净而怡人的蒸汽。<BR>沉浸在这蒸汽中时，你可以免受扭曲效果的影响，同时也有小几率减少临时扭曲值。然而这伴随着轻微的副作用，一次桑拿过后你也会倍感饥饿！<BR>炉子本身只需要水就能运行，你可以用流体容器或是管道来输入。一桶水就能让它持续运行10分钟！
+witchinggadgets_research_page.SAUNASTOVE.1=清洁卫生以及浴场似乎成为了奇术使们的新潮流。在此之下就有了神秘桑拿炉，它会向周围的空间释放出洁净而怡人的蒸汽。<BR>沉浸在这蒸汽中时，你可以免受扭曲效果的影响，同时也有小几率减少临时扭曲值。然而这伴随着轻微的副作用，一次桑拿过后你也会倍感饥饿！<BR>炉子本身只需要水就能运行，你可以用流体容器或是管道来输入。一桶水就能让它持续运行10分钟！
 witchinggadgets_research_page.SAUNASTOVE.2=如果你安装了EnviroMine，桑拿会使你口渴以及轻微的过热，但它也有助于保持神智清醒！
 
 #CRYSTALCAPSULE
@@ -451,11 +451,11 @@ witchinggadgets_research_page.CRYSTALCAPSULE.1=谁都能用桶！……然而，
 #-----------------------#
 witchinggadgets_research_name.ENCH_INVISIBLEGEAR=附魔：幻影
 witchinggadgets_research_text.ENCH_INVISIBLEGEAR=[WG]透明装甲！
-witchinggadgets_research_page.ENCH_INVISIBLEGEAR.1=每个人都会认同护甲的重要性。在大多数战斗中它们都能救你一命。但若你想要隐蔽自己，这些护甲也会成为累赘。<BR>哪怕你喝下了隐身药水变得隐形，这些笨重的盔甲仍然不受影响。但聪明的神秘使轻松解决了这个问题，只要给这些护甲施以魔法就能让它们变得透明！
+witchinggadgets_research_page.ENCH_INVISIBLEGEAR.1=每个人都会认同护甲的重要性。在大多数战斗中它们都能救你一命。但若你想要隐蔽自己，这些护甲也会成为累赘。<BR>哪怕你喝下了隐身药水变得隐形，这些笨重的盔甲仍然不受影响。但聪明的奇术使轻松解决了这个问题，只要给这些护甲施以魔法就能让它们变得透明！
 #
 witchinggadgets_research_name.ENCH_UNVEILING=附魔：揭示
 witchinggadgets_research_text.ENCH_UNVEILING=[WG]X光眼镜
-witchinggadgets_research_page.ENCH_UNVEILING.1=每个神秘使都有过这样的经历：总感觉有人或什么东西在盯着自己。但四下张望却又什么都没有。有了正确的眼镜，你就能看见这些家伙，然后盯回去！<BR>这个附魔能用于揭示之护目镜或其他拥有相同功能的头部装备。穿戴着附魔的装备时你就能看见隐身的生物。其次，被其他人使用时会失效，装备了幽灵斗篷的人则会显示得更清晰。
+witchinggadgets_research_page.ENCH_UNVEILING.1=每个奇术使都有过这样的经历：总感觉有人或什么东西在盯着自己。但四下张望却又什么都没有。有了正确的眼镜，你就能看见这些家伙，然后盯回去！<BR>这个附魔能用于揭示之护目镜或其他拥有相同功能的头部装备。穿戴着附魔的装备时你就能看见隐身的生物。其次，被其他人使用时会失效，装备了幽灵斗篷的人则会显示得更清晰。
 #
 witchinggadgets_research_name.ENCH_STEALTH=附魔：潜行
 witchinggadgets_research_text.ENCH_STEALTH=[WG]潜伏！
@@ -521,7 +521,7 @@ witchinggadgets_research_page.PRIMORDIALGLOVE.2=接口会稳定其中的宝石�
 #PRIMORDIALGEARSET
 witchinggadgets_research_name.PRIMORDIALGEARSET=元始启示录
 witchinggadgets_research_text.PRIMORDIALGEARSET=[WG]异域战争！
-witchinggadgets_research_page.PRIMORDIALGEARSET.1=就像一道闪电划过，之前所见的笔迹突然变得如水晶一般澄澈。你修复的页面所记载的是元始锻造术，一种高能的注魔工艺。有了它你应该就能制作出更卓越的装备了。它的设计表明这些物品并不适合旅行的神秘使。它们是为了与虚空生物间不可避免的冲突而准备的。与它们战斗的话，以其人之道还至其人之身不是最好的么？<BR>为了武装并保护自己，你需要使用虚空金属块和含有元始之力的物品。
+witchinggadgets_research_page.PRIMORDIALGEARSET.1=就像一道闪电划过，之前所见的笔迹突然变得如水晶一般澄澈。你修复的页面所记载的是元始锻造术，一种高能的注魔工艺。有了它你应该就能制作出更卓越的装备了。它的设计表明这些物品并不适合旅行的奇术使。它们是为了与虚空生物间不可避免的冲突而准备的。与它们战斗的话，以其人之道还至其人之身不是最好的么？<BR>为了武装并保护自己，你需要使用虚空金属块和含有元始之力的物品。
 witchinggadgets_research_page.PRIMORDIALGEARSET.2=还没有结束！这些装备上的符文和槽位表明它们还能进一步强化。每一件都能被注入元素之力，极大地发掘其潜能！
 
 #PRIMORDIALWEAPONRY
@@ -584,7 +584,7 @@ witchinggadgets_research_text.TERRAFORMFOCUS_DESERT=[WG]不是你喜欢的甜点
 witchinggadgets_research_page.TERRAFORMFOCUS_DESERT.1=炎热的太阳，滚烫的沙子，没有水，还有一堆尖刺仙人掌。即便是邪术学也没法解释为什么会有人想要生活在这样的环境里。<BR>……<BR>对于那些疯狂的家伙们，给这个核心供应§cIgnis§0源质就能实现了。
 witchinggadgets_research_name.TERRAFORMFOCUS_JUNGLE=群系核心：雨林
 witchinggadgets_research_text.TERRAFORMFOCUS_JUNGLE=[WG]欢迎！
-witchinggadgets_research_page.TERRAFORMFOCUS_JUNGLE.1=这位热爱动物的神秘使竭尽全力让他的猫咪们开心。住在丛林中虽然极其容易出汗，但应该能让它们回想起自己曾是灌木丛中凶猛捕食者的过去……在它们变成挡箱子的烦人家伙之前。<BR>……<BR>为了让此核心生效，需要§6Arbor§0源质。
+witchinggadgets_research_page.TERRAFORMFOCUS_JUNGLE.1=这位热爱动物的奇术使竭尽全力让他的猫咪们开心。住在丛林中虽然极其容易出汗，但应该能让它们回想起自己曾是灌木丛中凶猛捕食者的过去……在它们变成挡箱子的烦人家伙之前。<BR>……<BR>为了让此核心生效，需要§6Arbor§0源质。
 witchinggadgets_research_name.TERRAFORMFOCUS_HELL=群系核心：地狱
 witchinggadgets_research_text.TERRAFORMFOCUS_HELL=[WG]钻穿下界
 witchinggadgets_research_page.TERRAFORMFOCUS_HELL.1=实话说，就算这些神智被扭曲的家伙们都不会想要住在熔岩和硫磺环绕的地方。<BR>……<BR>什么？！你想？！好吧，随你了。给这个核心供应Tenebrae源质，然后享受你的人间地狱吧。
@@ -599,7 +599,7 @@ witchinggadgets_research_text.TERRAFORMFOCUS_END=[WG]末地降临
 witchinggadgets_research_page.TERRAFORMFOCUS_END.1=不知何故我突然觉得已经习惯了末地冰冷的气息以及末影人们。<BR>……<BR>给这个核心供应§5Alienis§0源质然后生活在冰冷孤寂的末地吧。
 witchinggadgets_research_name.TERRAFORMFOCUS_RIVER=群系核心：河流
 witchinggadgets_research_text.TERRAFORMFOCUS_RIVER=[WG]如生命一般的河流
-witchinggadgets_research_page.TERRAFORMFOCUS_RIVER.1=钓鱼是每个神秘使最喜欢的事情。这就是为什么他们通常喜欢住在河边。<BR>……<BR>给这个核心供应§bAqua§0源质。
+witchinggadgets_research_page.TERRAFORMFOCUS_RIVER.1=钓鱼是每个奇术使最喜欢的事情。这就是为什么他们通常喜欢住在河边。<BR>……<BR>给这个核心供应§bAqua§0源质。
 witchinggadgets_research_name.TERRAFORMFOCUS_OCEAN=群系核心：海洋
 witchinggadgets_research_text.TERRAFORMFOCUS_OCEAN=[WG]漂流
 witchinggadgets_research_page.TERRAFORMFOCUS_OCEAN.1=你为什么想要在你的房子里看到比河流更多的水呢？ 海上的空阔是如此浪漫？ 将你的河流核心升级至海洋等级然后享受水之苦力怕们的热情招待吧。<BR>……<BR>只需供给此群系核心§bAqua§0源质你就能和你的苦力怕新朋友愉快地玩耍了，顺便欣赏下这浪漫的景色吧。
@@ -610,7 +610,7 @@ witchinggadgets_research_page.TERRAFORMFOCUS_MAGIC.1=这个世界充斥着魔法
 # ADVANCED SCRIBING TOOLS
 witchinggadgets_research_name.ADVANCEDSCRIBINGTOOLS=进阶笔与墨
 witchinggadgets_research_text.ADVANCEDSCRIBINGTOOLS=[WG]比剑更有效
-witchinggadgets_research_page.ADVANCEDSCRIBINGTOOLS.1=每个神秘使都知道获取进一步研究所必需的墨水的痛苦。他经常不得不自己寻找鱿鱼！为了避免将来遇到这些麻烦，你已经想到了一套更有效的笔与墨。它们的制作成本可能很高，但它们神奇的墨水池是普通笔与墨的十倍。最重要的是，它不能由墨囊填充，而是从最纯净的光和少量的金子中重新填充。
+witchinggadgets_research_page.ADVANCEDSCRIBINGTOOLS.1=每个奇术使都知道获取进一步研究所必需的墨水的痛苦。他经常不得不自己寻找鱿鱼！为了避免将来遇到这些麻烦，你已经想到了一套更有效的笔与墨。它们的制作成本可能很高，但它们神奇的墨水池是普通笔与墨的十倍。最重要的是，它不能由墨囊填充，而是从最纯净的光和少量的金子中重新填充。
 
 
 #-----------------------#
@@ -627,7 +627,7 @@ witchinggadgets_research_page.LOOM.1=为了进一步处理纺出的纱线，巫�
 #
 witchinggadgets_research_name.ARCANEAUTOCRAFTER=奥术合成器
 witchinggadgets_research_text.ARCANEAUTOCRAFTER=[WG]奥术自动合成！
-witchinggadgets_research_page.ARCANEAUTOCRAFTER.1=那些发现了永生秘密的法师拥有无尽的时间（你可以通过那些长长的白胡子认出他们）。但像你这样平凡的神秘使们又如何呢？为了尽可能的节省时间，为何不让其他人代替你进行枯燥无味的合成工作呢？当然，没人敢将法杖这样危险的东西交付给傀儡，但这个有着半意识的木桌却可以胜任。
+witchinggadgets_research_page.ARCANEAUTOCRAFTER.1=那些发现了永生秘密的法师拥有无尽的时间（你可以通过那些长长的白胡子认出他们）。但像你这样平凡的奇术使们又如何呢？为了尽可能的节省时间，为何不让其他人代替你进行枯燥无味的合成工作呢？当然，没人敢将法杖这样危险的东西交付给傀儡，但这个有着半意识的木桌却可以胜任。
 witchinggadgets_research_page.ARCANEAUTOCRAFTER.2=只需要设定好想要的配方（普通配方或奥术合成），提供原料，必要的话还要一根充能的法杖，然后就可以让它为你工作了。要注意的是，合成的研究知识需求受限于放置方块的那个玩家。
 #
 witchinggadgets_research_name.VORPALBLADE=斩首刀
@@ -670,11 +670,11 @@ witchinggadgets_research_page.ANGELIC_HELM.1=就算在最深邃的黑暗中，�
 #
 witchinggadgets_research_name.ANGELIC_CHEST=炽天使胸铠
 witchinggadgets_research_text.ANGELIC_CHEST=[WG]圣光致盲！
-witchinggadgets_research_page.ANGELIC_CHEST.1=穿上这件胸甲，神秘使被光的力量所强化。他们被赋予了飞翔的能力，并获得更多力量。所站在的位置越亮，有更高的机会再生一些生命值。最后，这个胸甲包含一个异世界的口袋，可以让你在里面存放物品。用绑定的斗篷快捷键打开它们（默认：'G'）。
+witchinggadgets_research_page.ANGELIC_CHEST.1=穿上这件胸甲，奇术使被光的力量所强化。他们被赋予了飞翔的能力，并获得更多力量。所站在的位置越亮，有更高的机会再生一些生命值。最后，这个胸甲包含一个异世界的口袋，可以让你在里面存放物品。用绑定的斗篷快捷键打开它们（默认：'G'）。
 #
 witchinggadgets_research_name.ANGELIC_LEGS=智天使护胫
 witchinggadgets_research_text.ANGELIC_LEGS=[WG]绿……膝盖骨？
-witchinggadgets_research_page.ANGELIC_LEGS.1=当你在某位神秘使自力更生的田地周围潜行时，泥土将被耕种，耕地将被湿润。此外，如果不巧遇到危机，试着蹲下然后跳跃。你会跳到高空中，周围的生物会被暂时瘫痪。
+witchinggadgets_research_page.ANGELIC_LEGS.1=当你在某位奇术使自力更生的田地周围潜行时，泥土将被耕种，耕地将被湿润。此外，如果不巧遇到危机，试着蹲下然后跳跃。你会跳到高空中，周围的生物会被暂时瘫痪。
 #
 witchinggadgets_research_name.ANGELIC_BOOTS=女武神的安息日
 witchinggadgets_research_text.ANGELIC_BOOTS=[WG]羽毛般轻灵的脚步
