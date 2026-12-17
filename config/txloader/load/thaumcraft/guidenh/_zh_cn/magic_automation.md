@@ -18,7 +18,7 @@ navigation:
   <FloatingImage src="/assets/images/thaumcraft_logo.png" x="50" y="132" width="2078" height="445" displayWidth="300" wrap="inline" title="Thaumcraft" />
 </Column>
 
-神秘时代与**自动化魔法(Automagy)**提供了物品收集、库存检测、远距离运输和流体供给等设施.<br>
+奇术工艺与**自动化魔法(Automagy)**提供了物品收集、库存检测、远距离运输和流体供给等设施.<br>
 它们可以接入已有的管道、ME 网络与红石控制,用于处理生产系统中的特定环节.
 
 这些设备的用途主要集中在<Color color="#B7A0D6">收集与分流、库存条件、空间传输和生产辅助</Color>.

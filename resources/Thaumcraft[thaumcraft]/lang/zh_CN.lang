@@ -667,7 +667,7 @@ wandtable.text2=经验消耗
 wandtable.text3=开始升级
 #
 # Other
-itemGroup.thaumcraft=神秘时代4
+itemGroup.thaumcraft=奇术工艺4
 nodetype.NORMAL.name=标准
 nodetype.UNSTABLE.name=震荡
 nodetype.DARK.name=凶险

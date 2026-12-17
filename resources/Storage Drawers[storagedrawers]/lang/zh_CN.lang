@@ -243,7 +243,7 @@ storageDrawers.config.integration.tooltip=配置与其它模组之间的联动�
 
 storageDrawers.config.integration.enableAE2=允许关联应用能源2
 storageDrawers.config.integration.enableWaila=允许关联高亮显示增强(WAILA)
-storageDrawers.config.integration.enableThaumcraft=允许关联神秘时代
+storageDrawers.config.integration.enableThaumcraft=允许关联奇术工艺
 storageDrawers.config.integration.enableMineTweaker=允许关联MineTweaker
 storageDrawers.config.integration.enableRefinedRelocation=允许关联简单分类
 storageDrawers.config.integration.enableThermalExpansion=允许关联热力膨胀
@@ -254,4 +254,4 @@ storageDrawers.config.packs.enableNatura=启用Natura扩展包
 storageDrawers.config.packs.enableBop=启用BOP扩展包
 storageDrawers.config.packs.enableForestry=启用林业扩展包
 storageDrawers.config.packs.enableErebus=启用混沌之地扩展包
-storageDrawers.config.packs.enableMisc=启用杂项扩展包（植物魔法、更多生态群系、高地、神秘时代、巫术）
+storageDrawers.config.packs.enableMisc=启用杂项扩展包（植物魔法、更多生态群系、高地、奇术工艺、巫术）

@@ -21,7 +21,7 @@ navigation:
   <FloatingImage src="/assets/images/thaumcraft_logo.png" x="50" y="132" width="2078" height="445" displayWidth="300" wrap="inline" title="Thaumcraft" />
 </Column>
 
-**神秘工匠(Thaumic Tinkerer,简称 TT)**为神秘时代增加了定制附魔、耐久修复、方块搬运、蕴魔作物和大量功能器具.<br>
+**神秘工匠(Thaumic Tinkerer,简称 TT)**为奇术工艺增加了定制附魔、耐久修复、方块搬运、蕴魔作物和大量功能器具.<br>
 后续还可以研究<Color color="#B7A0D6">KAMI</Color>相关,以灵液为核心的灵布装备、灵宝工具、传送设施等.
 
 它的内容可以分别服务于装备强化、材料生产和基地建设.渗透附魔台与奥法修复台适合接入已有装备与源质系统；<br>
@@ -210,7 +210,7 @@ NH 重写了许多研究前置和配方,具体材料以当前 NEI 为准.本页�
 
 ## KAMI 的研究入口
 
-<Color color="#B7A0D6">KAMI</Color> 的核心入口是**灵液(Ichor)**研究,前置覆盖原版神秘时代的主要分类与神秘工匠中的相关研究.补全前置后,才能继续发展灵布、灵宝及其高级器具.
+<Color color="#B7A0D6">KAMI</Color> 的核心入口是**灵液(Ichor)**研究,前置覆盖原版奇术工艺的主要分类与神秘工匠中的相关研究.补全前置后,才能继续发展灵布、灵宝及其高级器具.
 
 解锁灵液研究非常困难,往往意味着研究者的扭曲已经达到了300+,所以建议做好扭曲防护措施.
 

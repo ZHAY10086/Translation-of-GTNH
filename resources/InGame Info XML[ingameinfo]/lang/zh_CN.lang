@@ -56,7 +56,7 @@ ingameinfoxml.tag.category.world.name=世界名称
 ingameinfoxml.tag.category.bloodmagic.name=血魔法
 ingameinfoxml.tag.category.simplyjetpacks.name=简易喷气背包
 ingameinfoxml.tag.category.terrafirmacraft.name=群峦传说
-ingameinfoxml.tag.category.thaumcraft.name=神秘时代
+ingameinfoxml.tag.category.thaumcraft.name=奇术工艺
 ingameinfoxml.tag.category.gregtech.name=GregTech
 
 # gui - tag list - formatting tags

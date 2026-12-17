@@ -18,7 +18,7 @@ navigation:
   <FloatingImage src="/assets/images/thaumcraft_logo.png" x="50" y="132" width="2078" height="445" displayWidth="300" wrap="inline" title="Thaumcraft" />
 </Column>
 
-神秘时代的研究从认识事物开始.扫描让你发现物品、生物与节点所包含的<Color color="#B7A0D6">要素</Color>,取得研究点和线索；<br>研究台则把这些收获用于要素组合与研究笔记,最终成为奇术秘典中的知识.
+奇术工艺的研究从认识事物开始.扫描让你发现物品、生物与节点所包含的<Color color="#B7A0D6">要素</Color>,取得研究点和线索；<br>研究台则把这些收获用于要素组合与研究笔记,最终成为奇术秘典中的知识.
 
 研究中最容易混淆的是**认识要素、获得研究点和完成研究**.本页分别介绍这些条件,以及 NH 提供的扫描与研究便利功能.
 

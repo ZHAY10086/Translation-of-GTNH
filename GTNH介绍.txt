@@ -23,7 +23,7 @@
 0级: 最基础的Minecraft，潘马斯农场，格雷科技的燧石工具
 1级: 格雷科技-青铜时代，匠魂，凿子，暮色森林
 2级: 格雷科技-低压时代，铁路工艺-RailCraft，林业-Forestry，更多实用工具-Extra Utilities，背包-Backpacks
-3级: 格雷科技-中压时代，神秘时代及其扩展，林业，高级太阳能，应用能源2
+3级: 格雷科技-中压时代，奇术工艺及其扩展，林业，高级太阳能，应用能源2
 4级: 格雷科技-高压时代，星系及其扩展，AFSU，巫术
 5级: 格雷科技-超高压时代，基因工业，血魔法
 6x级: 格雷科技-Max电压时代
@@ -34,10 +34,10 @@
 你做的每件事，你所合成的每一个物品，都是与格雷科技有关的。我用我自己制作的GT New Horizons Core和GTTweaker Mod两个Mod魔改了各种GT机器。你也可以游玩TiC, Railcraft, Forestry, Extra Utilities, Openblocks, AE2, Buildcraft, Galacticraft with many addons, Gendustry, Steve's Carts, Open Computers和其他Mod。
 
 魔法
-许多Mod都与神秘时代Mod进行了紧密联动。它的扩展，如禁忌魔法，自动化魔法，神秘工匠，神秘能源和神秘视野等神秘时代扩展我全部进行了魔改。如果你已经游玩了一段时间的话，如果你的魔力足够的话，那么你完全可以体验到巫术,甚至血魔法Mod的游戏内容。
+许多Mod都与奇术工艺Mod进行了紧密联动。它的扩展，如禁忌魔法，自动化魔法，神秘工匠，神秘能源和神秘视野等奇术工艺扩展我全部进行了魔改。如果你已经游玩了一段时间的话，如果你的魔力足够的话，那么你完全可以体验到巫术,甚至血魔法Mod的游戏内容。
 
 探索
-你可以使用超多生物群系，真实地形生成来创建一个及其真实的地形。暮色森林(通关它才代表着神秘时代的通关),星系Mod和其他Mod添加了超过八个维度。
+你可以使用超多生物群系，真实地形生成来创建一个及其真实的地形。暮色森林(通关它才代表着奇术工艺的通关),星系Mod和其他Mod添加了超过八个维度。
 
 生存
 Hunger Overhaul, Pam's Harvestcraft, Special Mobs, HEE, Infernal Mobs, Lava Monsters, Zombie Awareness.你能生存下去吗?你想建造自己的庄园并且轻松地击杀眼前的一切生物,建立高度发达的科魔基地和地下城吗？你做得到！在GTNH中，你有很长的路要走。

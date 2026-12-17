@@ -401,7 +401,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHPA.desc=……可没空停下来看风�
 
 # Quest: No Self-Healing Tools Here...Yet
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHSA.name=§a§l这里没有自动修复的工具……暂时
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHSA.desc=在这个整合包中，你得先研究神秘时代，才能制造匠魂苔藓球。去成为一名危险的神秘使吧，等有了足够的力量，就能造出使工具自动修复的苔藓球了。当然，在此之前，你得先前往暮色森林，获取一些铝锭才行。苔藓球在奇术秘典的GTNH栏，需要先研究“注魔”。奇术秘典中还有很多其他好东西，但是得小心扭曲。%n%n喝杯啤酒，为你的长途旅行做好准备吧。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHSA.desc=在这个整合包中，你得先研究奇术工艺，才能制造匠魂苔藓球。去成为一名危险的神秘使吧，等有了足够的力量，就能造出使工具自动修复的苔藓球了。当然，在此之前，你得先前往暮色森林，获取一些铝锭才行。苔藓球在奇术秘典的GTNH栏，需要先研究“注魔”。奇术秘典中还有很多其他好东西，但是得小心扭曲。%n%n喝杯啤酒，为你的长途旅行做好准备吧。
 
 # Quest: Options For Finding Zinc
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHSg.name=§a§l锌的来源
@@ -437,7 +437,7 @@ betterquesting.quest.XABK1llCToa6KKcF5Z69GA.desc=既然你现在能制作青铜�
 
 # Quest: The power of prospecting!
 betterquesting.quest.bMKIeFhNQluRks9YzpqEGQ.name=§a§l勘探之力！
-betterquesting.quest.bMKIeFhNQluRks9YzpqEGQ.desc=在你的地图界面（默认按J）的顶上有多个标签页，其中一些十分有用，可以节省你大量的搜索时间！%n%nGT矿脉-此标签页会为你追踪矿脉，要保存矿脉到地图，右键一个自然生成的矿石（有些工具不能右键）%nGT地下流体-这会在之后（MV）帮助你%nTC节点-此标签页会为你追踪神秘时代节点（你得先扫描它们）%n%n[note]贫瘠矿石不是矿脉的一部份，因此无法在地图上显示为矿脉。然而矿脉会在它们的区块里生成额外的贫瘠矿石，因此它们对你的搜索仍然很有用（不是所有贫瘠矿石都生成在矿脉旁，不要被骗了）[/note]%n%n[note]另一个超棒的功能是，你可以在NEI搜索栏中使用高亮模式（双击它），然后转到地图界面，就可以突出显示匹配的未开采矿脉！[/note]
+betterquesting.quest.bMKIeFhNQluRks9YzpqEGQ.desc=在你的地图界面（默认按J）的顶上有多个标签页，其中一些十分有用，可以节省你大量的搜索时间！%n%nGT矿脉-此标签页会为你追踪矿脉，要保存矿脉到地图，右键一个自然生成的矿石（有些工具不能右键）%nGT地下流体-这会在之后（MV）帮助你%nTC节点-此标签页会为你追踪奇术工艺节点（你得先扫描它们）%n%n[note]贫瘠矿石不是矿脉的一部份，因此无法在地图上显示为矿脉。然而矿脉会在它们的区块里生成额外的贫瘠矿石，因此它们对你的搜索仍然很有用（不是所有贫瘠矿石都生成在矿脉旁，不要被骗了）[/note]%n%n[note]另一个超棒的功能是，你可以在NEI搜索栏中使用高亮模式（双击它），然后转到地图界面，就可以突出显示匹配的未开采矿脉！[/note]
 
 # Quest: Sustainable Paper
 betterquesting.quest.bbaqMVmnQFyjDT-CHJKqQQ.name=§a§l可再生纸
@@ -1203,7 +1203,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADwg.desc=受够了整天站在钻石锥�
 
 # Quest: Brewing, the Industrial Way
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAE-Q.name=§2§l工业化酿造
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAE-Q.desc=如果你想要啤酒或酒精，我建议你建造其中一种。你可能已经注意到，如果不发展神秘时代的话，你就造不出酿造台。但不要害怕，你仍然可以在地牢或高塔中的秘密房间内的箱子里找到它们。快去找找吧……
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAE-Q.desc=如果你想要啤酒或酒精，我建议你建造其中一种。你可能已经注意到，如果不发展奇术工艺的话，你就造不出酿造台。但不要害怕，你仍然可以在地牢或高塔中的秘密房间内的箱子里找到它们。快去找找吧……
 
 # Quest: Ferment Your Brew!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAE-g.name=§2§l发酵酿酒！
@@ -1215,7 +1215,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAEPA.desc=在切割机中使用润滑油�
 
 # Quest: Time to Dry Out the Nether
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEQg.name=§2§l是时候抽干下界了
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEQg.desc=泵能做的不只是抽取石油和水。你还可以去下界，从巨大的熔岩湖中抽取熔岩。%n%n当你达到HV后，可以离心熔岩获得二氧化硅、氧化镁、生石灰、金、蓝宝石粉和钽铁矿粉，从中可以提取出硅、镁、钙、金、铝、锰、钽和氧。%n%n当你升级到MV泵来抽石油后，你的LV泵正好可以用来抽熔岩。如果你涉足了神秘时代或者血魔法，还有办法无限且便捷地生产熔岩。%n%n[note]你得用超低压流体储罐加单元，或BC储罐加手推车来搬运熔岩。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEQg.desc=泵能做的不只是抽取石油和水。你还可以去下界，从巨大的熔岩湖中抽取熔岩。%n%n当你达到HV后，可以离心熔岩获得二氧化硅、氧化镁、生石灰、金、蓝宝石粉和钽铁矿粉，从中可以提取出硅、镁、钙、金、铝、锰、钽和氧。%n%n当你升级到MV泵来抽石油后，你的LV泵正好可以用来抽熔岩。如果你涉足了奇术工艺或者血魔法，还有办法无限且便捷地生产熔岩。%n%n[note]你得用超低压流体储罐加单元，或BC储罐加手推车来搬运熔岩。[/note]
 
 # Quest: Diamond Tanks... Ooo, Shiny
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEQw.name=§2§l钻石储罐……哦，闪闪发亮
@@ -1544,7 +1544,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAC3Q.desc=植物团块必须经过离心�
 
 # Quest: Way One: Brewery
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC3w.name=§6§l方法一：酿造
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC3w.desc=如果你比较走运，找到了一个酿造台；或者已经开始探索神秘时代mod，有能力制作一个酿造台的话，就可以用1000mB水加上一个糠得到1000mB生物质。换用蒸馏水后，产率更高且速度更快。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC3w.desc=如果你比较走运，找到了一个酿造台；或者已经开始探索奇术工艺mod，有能力制作一个酿造台的话，就可以用1000mB水加上一个糠得到1000mB生物质。换用蒸馏水后，产率更高且速度更快。
 
 # Quest: Fermented Biomass
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC4A.name=§6§l发酵生物质
@@ -1904,7 +1904,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHdg.desc=现在你有了一台MV压模�
 
 # Quest: Gut-Enough For You? Bet You Thought Newspapers Were Dead!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHeQ.name=§6§l你受够了？我打赌你觉得报纸早就死了！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHeQ.desc=你可以使用排版台和拓印机复制附魔书。这需要大量的经验，所以是时候造个刷怪塔或者种点地了。举个例子，将时运III附魔书制作成附魔片需要40级经验。%n%n要使用§l排版台§r，你需要在顶部槽位放入拓印槽（译者注：排版台和拓印机没有GUI，手持物品对准槽位右键即可放入），左下槽位放入附魔书。经验充足时，Shift右击附魔书即可消耗相应等级的经验将其转化为附魔片。%n%n要使用§l拓印机§r，你需要将附魔片放入中央，将墨囊放入顶部的金属板，再将书放在下侧桌板的左手边。放置完毕后，机器会立刻开始运行，无需输入能量或红石信号。%n%n佩戴老花镜、太阳镜或单片眼镜看向这些方块时会显示更多信息。%n%n每个附魔片可制作三本附魔书，次数消耗完后就会消失。但是你可以每次只做两本附魔书，然后使用奥法修复台来修复它，这样就可以一直使用它了。%n%n[note]你需要用到一些神秘锭。你可以开始推进神秘时代，也可以在奖励箱中碰碰运气，或是尝试培育神秘矿梅这种杂交作物。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHeQ.desc=你可以使用排版台和拓印机复制附魔书。这需要大量的经验，所以是时候造个刷怪塔或者种点地了。举个例子，将时运III附魔书制作成附魔片需要40级经验。%n%n要使用§l排版台§r，你需要在顶部槽位放入拓印槽（译者注：排版台和拓印机没有GUI，手持物品对准槽位右键即可放入），左下槽位放入附魔书。经验充足时，Shift右击附魔书即可消耗相应等级的经验将其转化为附魔片。%n%n要使用§l拓印机§r，你需要将附魔片放入中央，将墨囊放入顶部的金属板，再将书放在下侧桌板的左手边。放置完毕后，机器会立刻开始运行，无需输入能量或红石信号。%n%n佩戴老花镜、太阳镜或单片眼镜看向这些方块时会显示更多信息。%n%n每个附魔片可制作三本附魔书，次数消耗完后就会消失。但是你可以每次只做两本附魔书，然后使用奥法修复台来修复它，这样就可以一直使用它了。%n%n[note]你需要用到一些神秘锭。你可以开始推进奇术工艺，也可以在奖励箱中碰碰运气，或是尝试培育神秘矿梅这种杂交作物。[/note]
 
 # Quest: Do You Feel Unlucky?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHeg.name=§6§l你觉得你是非酋？
@@ -2778,7 +2778,7 @@ betterquesting.quest.Jna1jgAySNSs8nS0YMXpLw.desc=有了力场发生器，就可�
 
 # Quest: HV Field Generator
 betterquesting.quest.R1fjb3jrS1-qPPNcQrRJBg.name=§8§lHV力场发生器
-betterquesting.quest.R1fjb3jrS1-qPPNcQrRJBg.desc=HV力场发生器并不常用，不过对于那些喜欢升级超级箱和超级缸的人来说，它确实有点用处。如果你对于神秘时代颇有造诣，你还需要用它来制造宗师魔法能源吸收器。%n%n[note]选择配方时记得仔细看看NEI。[/note]
+betterquesting.quest.R1fjb3jrS1-qPPNcQrRJBg.desc=HV力场发生器并不常用，不过对于那些喜欢升级超级箱和超级缸的人来说，它确实有点用处。如果你对于奇术工艺颇有造诣，你还需要用它来制造宗师魔法能源吸收器。%n%n[note]选择配方时记得仔细看看NEI。[/note]
 
 # Quest: EXTREME MIXING
 betterquesting.quest.kQL8JceoSMSLDU_2AFjoqw.name=§8§l极限搅拌
@@ -10136,7 +10136,7 @@ betterquesting.quest.Ix6qrScZQPGnl3jEm9P2Ag.desc=有时候一个配方会有额�
 
 # Quest: Remote requests
 betterquesting.quest.MwRByyNxQt-LfGgUqm8QDQ.name=远程请求
-betterquesting.quest.MwRByyNxQt-LfGgUqm8QDQ.desc=远程请求并不总是那么方便。只要您在请求物流管道的范围内，远程请求器就可以接受请求并将其发送到与之绑定的请求物流管道。%n%n如果你有末影箱和末影袋子，组合使用它们非常有用……%n%n[note]注：可惜末影箱和末影袋子被IV等级和神秘时代所限制…… 而在这个阶段为什么有人会使用物流管道系统，实在是让我费解……[/note]
+betterquesting.quest.MwRByyNxQt-LfGgUqm8QDQ.desc=远程请求并不总是那么方便。只要您在请求物流管道的范围内，远程请求器就可以接受请求并将其发送到与之绑定的请求物流管道。%n%n如果你有末影箱和末影袋子，组合使用它们非常有用……%n%n[note]注：可惜末影箱和末影袋子被IV等级和奇术工艺所限制…… 而在这个阶段为什么有人会使用物流管道系统，实在是让我费解……[/note]
 
 # Quest: Get Those Machines to Work
 betterquesting.quest.N8isBrjBRNe-3f-IHVymDg.name=让这些机器工作起来
@@ -11791,7 +11791,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIsQ.desc=你需要在蜂箱下方放个�
 
 # Quest: Ignis
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIsg.name=灼热蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIsg.desc=你需要在蜂箱下方放个火之魔晶才能培育出它，它可以生产火之尘。但是小心点，它们会点燃附近的实体！由两个烈焰蜂杂交培育而来。（译者注：火之魔晶请使用神秘时代的Fire Crystal Cluster，而不是GT的火之魔晶块）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIsg.desc=你需要在蜂箱下方放个火之魔晶才能培育出它，它可以生产火之尘。但是小心点，它们会点燃附近的实体！由两个烈焰蜂杂交培育而来。（译者注：火之魔晶请使用奇术工艺的Fire Crystal Cluster，而不是GT的火之魔晶块）
 
 # Quest: Watery
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIsw.name=潮涌蜂
@@ -11859,7 +11859,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIwg.desc=厌倦了制作世界盐的繁�
 
 # Quest: Heroic
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIww.name=英雄蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIww.desc=这种蜜蜂需要一点运气。你必须在被归类为地牢宝箱的箱子中找到坚定雄蜂。请注意，这并不意味着箱子本身必须位于地牢之中！你甚至有可能在主世界地表的神秘时代黑曜石柱群中找到这样一个箱子。%n%n英雄蜂具备一种令人愉悦的效果：能对敌对生物造成伤害。英雄蜂由坚定蜂和勇者蜂杂交培育而来。%n%n[note]育种员笔记：%n%n具体而言，你只能在箱子里找到坚定雄蜂。§n不会有公主蜂。§r如果你需要储备它们，就必须通过转化获得一只公主蜂。英雄蜂是它们唯一的用处，但如果你手头不止几只雄蜂，整个流程会顺利得多。因此，如果策略运用得当，并使用一只高生育能力的初始公主蜂，你完全可以在尝试突变之前，安全地将一两只坚定雄蜂进行增殖。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIww.desc=这种蜜蜂需要一点运气。你必须在被归类为地牢宝箱的箱子中找到坚定雄蜂。请注意，这并不意味着箱子本身必须位于地牢之中！你甚至有可能在主世界地表的奇术工艺黑曜石柱群中找到这样一个箱子。%n%n英雄蜂具备一种令人愉悦的效果：能对敌对生物造成伤害。英雄蜂由坚定蜂和勇者蜂杂交培育而来。%n%n[note]育种员笔记：%n%n具体而言，你只能在箱子里找到坚定雄蜂。§n不会有公主蜂。§r如果你需要储备它们，就必须通过转化获得一只公主蜂。英雄蜂是它们唯一的用处，但如果你手头不止几只雄蜂，整个流程会顺利得多。因此，如果策略运用得当，并使用一只高生育能力的初始公主蜂，你完全可以在尝试突变之前，安全地将一两只坚定雄蜂进行增殖。[/note]
 
 # Quest: Nameless
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIxA.name=无名蜂
@@ -12433,7 +12433,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFtQ.desc=不想再猜测什么物品含�
 
 # Quest: Warp Warnings
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG8g.name=扭曲警报
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG8g.desc=神秘时代的设备与工具可以带来强大的力量。但力量是需要付出代价的……这种代价表现为扭曲：一种对角色思想与灵魂的侵蚀，逐渐对他们造成更多可怕的影响。%n%n虽然扭曲的效果小则烦人，大则致命，但积累足够多的扭曲也可以让你获得更大的力量……代价就是越发疯狂，也越发吸引黑暗力量。至少，在别人看来是疯狂……但是，当你头脑中的声音赐予你有用的知识时，这真的算是疯狂吗？神秘扭曲学（Warp Theory）添加了一系列扭曲效果。要万分当心，因为你肯定不想在你的基地里生成一只凋灵。%n%n[note]如果你还处于神秘时代旅程的早期，无需被扭曲吓跑。只有在你进行了大量研究之后，才会遇到危险的扭曲效果。如果你仍想规避所有风险，请务必避免研究那些标记为“§5禁忌知识§r”的内容。[/note]%n%n扭曲效果与扭曲值相关。%n%n5扭曲：讯息%n10扭曲：假爆炸%n15扭曲：硬币、南瓜%n20扭曲：下蛋、生成幻影%n25扭曲：假苦力怕、假雨%n30扭曲：假GT音效、生成蝙蝠%n35扭曲：流血、假末影人%n40扭曲：生成友善苦力怕%n45扭曲：跳跃提升、反胃%n50扭曲：失眠、Vis流失、怪异噪声%n55扭曲：雷雨%n60扭曲：生成九狱焱蝠%n65扭曲：失明、中毒%n70扭曲：牲畜之雨%n75扭曲：生成分身%n80扭曲：生成末影人、凋零效果%n85扭曲：怪风%n90扭曲：末影珍珠%n95扭曲：烈焰人火球%n100扭曲：奥术石蕊试纸、垃圾、深渊的呼唤%n110扭曲：黑曜石%n120扭曲：闪电%n125扭曲：物品栏换位%n130扭曲：随机传送%n140扭曲：加速%n150扭曲：假凋灵、物品栏打乱%n160扭曲：倒计时爆炸%n170扭曲：蘑菇%n175扭曲：下雪%n180扭曲：装备腐蚀%n190扭曲：生机勃勃%n200扭曲：生成凋灵
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAG8g.desc=奇术工艺的设备与工具可以带来强大的力量。但力量是需要付出代价的……这种代价表现为扭曲：一种对角色思想与灵魂的侵蚀，逐渐对他们造成更多可怕的影响。%n%n虽然扭曲的效果小则烦人，大则致命，但积累足够多的扭曲也可以让你获得更大的力量……代价就是越发疯狂，也越发吸引黑暗力量。至少，在别人看来是疯狂……但是，当你头脑中的声音赐予你有用的知识时，这真的算是疯狂吗？神秘扭曲学（Warp Theory）添加了一系列扭曲效果。要万分当心，因为你肯定不想在你的基地里生成一只凋灵。%n%n[note]如果你还处于奇术工艺旅程的早期，无需被扭曲吓跑。只有在你进行了大量研究之后，才会遇到危险的扭曲效果。如果你仍想规避所有风险，请务必避免研究那些标记为“§5禁忌知识§r”的内容。[/note]%n%n扭曲效果与扭曲值相关。%n%n5扭曲：讯息%n10扭曲：假爆炸%n15扭曲：硬币、南瓜%n20扭曲：下蛋、生成幻影%n25扭曲：假苦力怕、假雨%n30扭曲：假GT音效、生成蝙蝠%n35扭曲：流血、假末影人%n40扭曲：生成友善苦力怕%n45扭曲：跳跃提升、反胃%n50扭曲：失眠、Vis流失、怪异噪声%n55扭曲：雷雨%n60扭曲：生成九狱焱蝠%n65扭曲：失明、中毒%n70扭曲：牲畜之雨%n75扭曲：生成分身%n80扭曲：生成末影人、凋零效果%n85扭曲：怪风%n90扭曲：末影珍珠%n95扭曲：烈焰人火球%n100扭曲：奥术石蕊试纸、垃圾、深渊的呼唤%n110扭曲：黑曜石%n120扭曲：闪电%n125扭曲：物品栏换位%n130扭曲：随机传送%n140扭曲：加速%n150扭曲：假凋灵、物品栏打乱%n160扭曲：倒计时爆炸%n170扭曲：蘑菇%n175扭曲：下雪%n180扭曲：装备腐蚀%n190扭曲：生机勃勃%n200扭曲：生成凋灵
 
 # Quest: The Night's Not Dark Anymore
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGHQ.name=夜晚不再漆黑
@@ -12509,7 +12509,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALRg.desc=这台设备相当于自动化�
 
 # Quest: Growing Auram
 betterquesting.quest.BiGj2-sBQ62nf0YtAKpGMw.name=生长的灵气
-betterquesting.quest.BiGj2-sBQ62nf0YtAKpGMw.desc=灵气可能是一种可能很难获得的源质。可能你已经从天域之华中得到了一些，天域之华是下界中少见的飞行球体（译注：神秘时代的精灵）所掉落的，或者是破坏灵气节点。这显然不是一个好的获取方式。%n%n当满月出现在头顶时，灵气花会张开花瓣，大概是为了吸收月华。对你的意义是，它们偶尔会脱落花瓣，这些花瓣可以从地上收集起来作为优秀的灵气源质来源。%n%n你应该保证灵气花附近地面没有其他花草，便于你稍后收集灵气花花瓣。灵气花本身只需要种在草方块上，而不是耕地方块上，所以附近也不需要有水源。%n%n[note]盖亚疣也是一个可再生的灵气源质来源。它在绿色革命任务选项卡中有一个任务。[/note]
+betterquesting.quest.BiGj2-sBQ62nf0YtAKpGMw.desc=灵气可能是一种可能很难获得的源质。可能你已经从天域之华中得到了一些，天域之华是下界中少见的飞行球体（译注：奇术工艺的精灵）所掉落的，或者是破坏灵气节点。这显然不是一个好的获取方式。%n%n当满月出现在头顶时，灵气花会张开花瓣，大概是为了吸收月华。对你的意义是，它们偶尔会脱落花瓣，这些花瓣可以从地上收集起来作为优秀的灵气源质来源。%n%n你应该保证灵气花附近地面没有其他花草，便于你稍后收集灵气花花瓣。灵气花本身只需要种在草方块上，而不是耕地方块上，所以附近也不需要有水源。%n%n[note]盖亚疣也是一个可再生的灵气源质来源。它在绿色革命任务选项卡中有一个任务。[/note]
 
 # Quest: Thauminite Helmet
 betterquesting.quest.CAqER5QVQg2Hq9lLZ9zDzg.name=秘晶头盔
@@ -12541,7 +12541,7 @@ betterquesting.quest.NO4JlNzcR_-1gaQi-kb3JA.desc=暗影金属是游戏初期极�
 
 # Quest: Scanning Made Easy
 betterquesting.quest.PKOdH3D6SsG3LQN6-pFF_A.name=轻松扫描
-betterquesting.quest.PKOdH3D6SsG3LQN6-pFF_A.desc=我们懂的：神秘时代的前期体验需要一大堆研究，你也不想把你的一千件物品都扔到地上去扫描来获取研究点。所以我们加入了两个实用的生活质量改善功能，让这项繁琐的工作变得非常快速且简单。%n%n1. 你实际上不必把物品扔到地上，而是可以直接从物品栏扫描！只需把魔导透镜悬停在你想扫描的物品上，短时间后它就会被扫描。%n%n2. 你可能已经装满了几十个大箱子的垃圾，而你不想逐个扫描它们，所以我们添加了第二个功能：扫描整个箱子！只需在用魔导透镜框定箱子时按住shift右键，它就能扫描箱子里的*所有*物品。不过在这之前，你得先在奇术秘典中学习一些关于解构的知识。%n%n[note]要解锁该研究，进入你的奇术秘典，打开“基本信息”（第一个标签栏）并完成下述研究路径：研究 -> 研究专长 -> 解构工作台 -> 容器扫描[/note]
+betterquesting.quest.PKOdH3D6SsG3LQN6-pFF_A.desc=我们懂的：奇术工艺的前期体验需要一大堆研究，你也不想把你的一千件物品都扔到地上去扫描来获取研究点。所以我们加入了两个实用的生活质量改善功能，让这项繁琐的工作变得非常快速且简单。%n%n1. 你实际上不必把物品扔到地上，而是可以直接从物品栏扫描！只需把魔导透镜悬停在你想扫描的物品上，短时间后它就会被扫描。%n%n2. 你可能已经装满了几十个大箱子的垃圾，而你不想逐个扫描它们，所以我们添加了第二个功能：扫描整个箱子！只需在用魔导透镜框定箱子时按住shift右键，它就能扫描箱子里的*所有*物品。不过在这之前，你得先在奇术秘典中学习一些关于解构的知识。%n%n[note]要解锁该研究，进入你的奇术秘典，打开“基本信息”（第一个标签栏）并完成下述研究路径：研究 -> 研究专长 -> 解构工作台 -> 容器扫描[/note]
 
 # Quest: More Health
 betterquesting.quest.TjJv9pSOSaW1kwzoTZ9qRw.name=更多生命值
@@ -12573,7 +12573,7 @@ betterquesting.quest.ad_fPxg-ThqyyuppTrG1gQ.desc=其中一种改进就是钝化�
 
 # Quest: Understanding Wand Progression
 betterquesting.quest.bfrxXr1iSpGQS8iV95nJeA.name=理解法杖进阶
-betterquesting.quest.bfrxXr1iSpGQS8iV95nJeA.desc=越高级的神秘时代配方需要越多的vis，而你最初的法杖无法满足这些需求。你需要逐步提升你的合成能力。提升包括两个方面：%n%n首先，你需要制作更高级的法杖——下一级是宏伟之木法杖。其次，你需要提高减免值。它可以减少合成所需的vis，从而让你能够合成需要更多vis的配方。%n%n在推进进度时，你需要同时关注这两方面：更好的法杖和更高的减免。不过，随着进度的推进，会有许多不同的路线供你选择。一些路线更侧重于减免，而另一些则更侧重于法杖升级。因此，任务书只能给你一些一般性的建议。%n%n例如，在制作新型法杖时，先用最便宜的铁杖端制作，然后再尝试升级它。升级法杖的方法之一是为现有法杖替换更高级的杖芯和杖端§3（参见“替换”研究）§r。然而，如果你能获得足够的减免，你可以直接用金杖端或更好的杖端制作法杖，跳过铁杖端的法杖。%n%n但在这些选项之真的可供选择之前，让我们先来制作宏伟之木法杖吧！
+betterquesting.quest.bfrxXr1iSpGQS8iV95nJeA.desc=越高级的奇术工艺配方需要越多的vis，而你最初的法杖无法满足这些需求。你需要逐步提升你的合成能力。提升包括两个方面：%n%n首先，你需要制作更高级的法杖——下一级是宏伟之木法杖。其次，你需要提高减免值。它可以减少合成所需的vis，从而让你能够合成需要更多vis的配方。%n%n在推进进度时，你需要同时关注这两方面：更好的法杖和更高的减免。不过，随着进度的推进，会有许多不同的路线供你选择。一些路线更侧重于减免，而另一些则更侧重于法杖升级。因此，任务书只能给你一些一般性的建议。%n%n例如，在制作新型法杖时，先用最便宜的铁杖端制作，然后再尝试升级它。升级法杖的方法之一是为现有法杖替换更高级的杖芯和杖端§3（参见“替换”研究）§r。然而，如果你能获得足够的减免，你可以直接用金杖端或更好的杖端制作法杖，跳过铁杖端的法杖。%n%n但在这些选项之真的可供选择之前，让我们先来制作宏伟之木法杖吧！
 
 # Quest: Essentia Storage
 betterquesting.quest.cbv93MoJQESfsccTQMCwUA.name=源质存储
@@ -12597,11 +12597,11 @@ betterquesting.quest.jvbdUzcgTfGX820wUPhxCQ.desc=远程比较器使得从你想�
 
 # Quest: Magical Plants
 betterquesting.quest.oNdPEYVuQc2t0oqunOovUg.name=魔法植物
-betterquesting.quest.oNdPEYVuQc2t0oqunOovUg.desc=既然你做出了坩埚，你就能制造一堆独特的神秘时代植物了。其中有一些相当有用，所以你会需要仔细看看的。%n%n其中大部分植物所需的研究可以在“神秘基础学”页面找到，从“神秘自然”开始。%n%n[note]除了这些以外，随着你推进进度，未来还会解锁更多种类的植物。[/note]
+betterquesting.quest.oNdPEYVuQc2t0oqunOovUg.desc=既然你做出了坩埚，你就能制造一堆独特的奇术工艺植物了。其中有一些相当有用，所以你会需要仔细看看的。%n%n其中大部分植物所需的研究可以在“神秘基础学”页面找到，从“神秘自然”开始。%n%n[note]除了这些以外，随着你推进进度，未来还会解锁更多种类的植物。[/note]
 
 # Quest: Tube Madness
 betterquesting.quest.xoH_knd-RV-22QEfLUtuDA.name=我为管道狂
-betterquesting.quest.xoH_knd-RV-22QEfLUtuDA.desc=你把各种源质从炼金炉弄到到源质罐子的时候，不想让它们黏成一团？%n%n那你就来对地方了。使用源质缓存器和法杖，你不需要反复敲掉重放就能让管道里的源质乖乖装满罐子。%n%n一个简单的用法就是，把源质缓存器贴到你的奥术蒸馏器上组成一条缓存器链，用普通源质管道连出来，然后直接进入源质罐子。为了让源质在缓存器里正确流动，用法杖shift右键将缓存器的输出口调成红色。这个红圈会把此方向对源质的吸力调整到最小%n%n源质会从缓存器中被吸入普通管道然后进入源质罐子。根据你需要放置的源质罐子数量延长缓存器链条。%n§4%n注意：这个系统仍然会在某一个罐子装满之后堵住！%n%n§r如果你需要更多信息，可以查看由xlstadal制作的教程‘A Thaumaturge Guide to Laying Pipe’，它提供了更多关于神秘时代4管道系统的进阶知识。%n%n§9§n[url]https://docs.google.com/document/d/1fMvJ5HbeOdy4UgBMe47cggis02idxWoMDgK81SgowEo[/url]§r
+betterquesting.quest.xoH_knd-RV-22QEfLUtuDA.desc=你把各种源质从炼金炉弄到到源质罐子的时候，不想让它们黏成一团？%n%n那你就来对地方了。使用源质缓存器和法杖，你不需要反复敲掉重放就能让管道里的源质乖乖装满罐子。%n%n一个简单的用法就是，把源质缓存器贴到你的奥术蒸馏器上组成一条缓存器链，用普通源质管道连出来，然后直接进入源质罐子。为了让源质在缓存器里正确流动，用法杖shift右键将缓存器的输出口调成红色。这个红圈会把此方向对源质的吸力调整到最小%n%n源质会从缓存器中被吸入普通管道然后进入源质罐子。根据你需要放置的源质罐子数量延长缓存器链条。%n§4%n注意：这个系统仍然会在某一个罐子装满之后堵住！%n%n§r如果你需要更多信息，可以查看由xlstadal制作的教程‘A Thaumaturge Guide to Laying Pipe’，它提供了更多关于奇术工艺4管道系统的进阶知识。%n%n§9§n[url]https://docs.google.com/document/d/1fMvJ5HbeOdy4UgBMe47cggis02idxWoMDgK81SgowEo[/url]§r
 
 # Quest: Infinite Durability
 betterquesting.quest.yT18iStZRzKem7FYnZoRzw.name=无限耐久
@@ -12894,7 +12894,7 @@ betterquesting.quest.Jl453zbkSfC4pl9kglgy6A.desc=总算，你现在可以减少�
 
 # Quest: Infused Seeds
 betterquesting.quest.Jph4U5ZRTDifVbmAKCp1ug.name=注魔种子
-betterquesting.quest.Jph4U5ZRTDifVbmAKCp1ug.desc=§5§l注魔种子§r 是生长极为缓慢的魔法作物。每种种子都与神秘时代的一种要素相关联，完全成熟的植株可以产出与该要素相关的资源。其中一些产出出乎意料地有用。例如，完全成熟的Venenum注魔种子会掉落 16 个流沙，Iter注魔种子会掉落奥术砖块，而Herba注魔种子则会给予你随机树苗。%n%n你可以使用 NEI 查看不同种子的产物。%n%n需要注意：注魔祭坛只能直接创造六种基础要素的种子。要创造复合要素的种子，你需要通过耕作来组合其组成要素。%n%n让我们以 §cVenenum注魔种子§r 为例。§cVenenum§r 由 §3Aqua§r + §dPerditio§r 构成，所以首先需要制作一颗 §3Aqua注魔种子§r 和一颗 §dPerditio注魔种子§r。%n%n将 §3Aqua注魔种子§r 种植在普通的原版耕地上，让其生长。当种子生长时，它会在耕地中留下部分其所含的要素。一旦耕地被注入了 §3Aqua§r 要素，移除 §3Aqua§r 种子，并在同一格耕地上种植你的 §dPerditio注魔种子§r。%n%n种子中的 §dPerditio§r 要素会与耕地中已有的 §3Aqua§r 要素结合，生成 §cVenenum§r。耕地和种子将被注入新要素，一旦 §cVenenum§r 种子成熟，就可以收获了。%n%n当然，等待这些作物生长并不是特别有趣。句芒锄对注魔种子有效，可以大幅加速这一过程，但每次使用会消耗 25 点耐久。如果拥有一把足够耐久或可修复的句芒锄，你甚至可能找到一些有趣的自动化方式。%n%n[warn]在你深入魔法农业之前，有一个警告：接触和研究注魔种子会带来大量扭曲。在你觉得“无限魔法小麦”听起来无害之前，最好先掂量掂量。[/warn]
+betterquesting.quest.Jph4U5ZRTDifVbmAKCp1ug.desc=§5§l注魔种子§r 是生长极为缓慢的魔法作物。每种种子都与奇术工艺的一种要素相关联，完全成熟的植株可以产出与该要素相关的资源。其中一些产出出乎意料地有用。例如，完全成熟的Venenum注魔种子会掉落 16 个流沙，Iter注魔种子会掉落奥术砖块，而Herba注魔种子则会给予你随机树苗。%n%n你可以使用 NEI 查看不同种子的产物。%n%n需要注意：注魔祭坛只能直接创造六种基础要素的种子。要创造复合要素的种子，你需要通过耕作来组合其组成要素。%n%n让我们以 §cVenenum注魔种子§r 为例。§cVenenum§r 由 §3Aqua§r + §dPerditio§r 构成，所以首先需要制作一颗 §3Aqua注魔种子§r 和一颗 §dPerditio注魔种子§r。%n%n将 §3Aqua注魔种子§r 种植在普通的原版耕地上，让其生长。当种子生长时，它会在耕地中留下部分其所含的要素。一旦耕地被注入了 §3Aqua§r 要素，移除 §3Aqua§r 种子，并在同一格耕地上种植你的 §dPerditio注魔种子§r。%n%n种子中的 §dPerditio§r 要素会与耕地中已有的 §3Aqua§r 要素结合，生成 §cVenenum§r。耕地和种子将被注入新要素，一旦 §cVenenum§r 种子成熟，就可以收获了。%n%n当然，等待这些作物生长并不是特别有趣。句芒锄对注魔种子有效，可以大幅加速这一过程，但每次使用会消耗 25 点耐久。如果拥有一把足够耐久或可修复的句芒锄，你甚至可能找到一些有趣的自动化方式。%n%n[warn]在你深入魔法农业之前，有一个警告：接触和研究注魔种子会带来大量扭曲。在你觉得“无限魔法小麦”听起来无害之前，最好先掂量掂量。[/warn]
 
 # Quest: ...or are they?
 betterquesting.quest.LIZCdBLfQquQpULGmFDixw.name=……还是？
@@ -13124,7 +13124,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXA.desc=法杖核心：火焰是一个�
 
 # Quest: Diggy Diggy Hole
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXQ.name=挖呀挖呀挖
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXQ.desc=法杖核心：采掘可以发出一束绿光，从远处开采任何硬度的方块（除了像基岩等不可破坏方块）。%n%n这个核心亦是操作奥术钻探机的必备工具。强烈建议为奥术钻探机中的法杖核心附加§5增广§r升级（每级增加1格作用范围）。%n%n[note]这个法杖核心可以在核心镶饰台中附加以下升级：[/note]%n§5朴素§r：每级降低10%%vis消耗%n§5潜能§r：每级提升挖掘速度%n§5瑰宝§r：效果等同原版时运附魔%n§5增广§r（偶数等级）：每级额外挖掘相邻1格方块%n§5勘探§r（3级）：矿石可能掉落神秘时代原生矿簇（对GT矿石不适用）%n§5丝绸之触§r（5级）效果等同原版精准采集附魔
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXQ.desc=法杖核心：采掘可以发出一束绿光，从远处开采任何硬度的方块（除了像基岩等不可破坏方块）。%n%n这个核心亦是操作奥术钻探机的必备工具。强烈建议为奥术钻探机中的法杖核心附加§5增广§r升级（每级增加1格作用范围）。%n%n[note]这个法杖核心可以在核心镶饰台中附加以下升级：[/note]%n§5朴素§r：每级降低10%%vis消耗%n§5潜能§r：每级提升挖掘速度%n§5瑰宝§r：效果等同原版时运附魔%n§5增广§r（偶数等级）：每级额外挖掘相邻1格方块%n§5勘探§r（3级）：矿石可能掉落奇术工艺原生矿簇（对GT矿石不适用）%n§5丝绸之触§r（5级）效果等同原版精准采集附魔
 
 # Quest: Bzzap!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXg.name=霹雳嗡！
@@ -13506,7 +13506,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAGFw.desc=纯净之息是许多合成表�
 
 # Quest: Witchery Seeds
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGGA.name=巫术种子
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAGGA.desc=要获得巫术种子，你需要在远离水的草地上使用锄头。要打开剩余的任务线，你需要完成神秘时代的任务、研究奇术秘典中巫术章节的条目。%n%n传说，当曼德拉草的根被挖出来时，它会尖叫并杀死所有听到它的人。这种说法只是部分正确。一个完全成长的曼德拉草可能会尖叫，给周围的人带来巨大的不适。这就是为什么最好在晚上收获曼德拉草根的原因，那时植物更可能处于休眠状态。 曼德拉草是用曼德拉草种子种植而出的，可以通过手持锄右键草地，或破坏部分（或完全）成长的曼德拉草来获得。%n%n破坏完全成长的曼德拉草将产生曼德拉草根和曼德拉草种子，还可能会唤醒曼德拉草并导致各种各样的麻烦（以及对耳朵的折磨！）。%n%n颠茄种子可以种植并最终成长为多阶段的颠茄。可以收获完全成长的颠茄以获得更多的颠茄种子和颠茄花。%n%n雪玲花种子可以种植并最终成长为多阶段的雪铃花。可以收获完全成熟的雪铃花以获得更多的雪玲花种子，雪球，偶尔会掉落冰针。%n%n水洋蓟种子可以种植并最终成长为多阶段的水洋蓟。可以收获完全成熟的水洋蓟，以获得更多的水洋蓟种子和水洋蓟球茎。水洋蓟种子只能种植在静水方块上。%n%n大蒜是一种可种植的作物，可用于制作美味的食物，并能克制吸血鬼。它可以种植在耕地上，并分五个阶段生长。当完全成长时，可以收获最多三个掉落的大蒜。收获的大蒜可以重新种植，也可以用于合成。%n%n大蒜还可以用来制作肉汤，特别的营养餐。它也是制作大蒜环的主要成分，大蒜环是防止吸血鬼的有效工具。最后，女巫可以使用大蒜在巫师炼药锅中的制作吸血鬼弱化药剂，狩巫人还可以用大蒜制作狩巫黎明套装。%n%n狼毒草种子可以种植并最终成长为两格高的狼毒草。可以收获完全成长的狼毒草，以获得更多的狼毒草种子和狼毒草。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAGGA.desc=要获得巫术种子，你需要在远离水的草地上使用锄头。要打开剩余的任务线，你需要完成奇术工艺的任务、研究奇术秘典中巫术章节的条目。%n%n传说，当曼德拉草的根被挖出来时，它会尖叫并杀死所有听到它的人。这种说法只是部分正确。一个完全成长的曼德拉草可能会尖叫，给周围的人带来巨大的不适。这就是为什么最好在晚上收获曼德拉草根的原因，那时植物更可能处于休眠状态。 曼德拉草是用曼德拉草种子种植而出的，可以通过手持锄右键草地，或破坏部分（或完全）成长的曼德拉草来获得。%n%n破坏完全成长的曼德拉草将产生曼德拉草根和曼德拉草种子，还可能会唤醒曼德拉草并导致各种各样的麻烦（以及对耳朵的折磨！）。%n%n颠茄种子可以种植并最终成长为多阶段的颠茄。可以收获完全成长的颠茄以获得更多的颠茄种子和颠茄花。%n%n雪玲花种子可以种植并最终成长为多阶段的雪铃花。可以收获完全成熟的雪铃花以获得更多的雪玲花种子，雪球，偶尔会掉落冰针。%n%n水洋蓟种子可以种植并最终成长为多阶段的水洋蓟。可以收获完全成熟的水洋蓟，以获得更多的水洋蓟种子和水洋蓟球茎。水洋蓟种子只能种植在静水方块上。%n%n大蒜是一种可种植的作物，可用于制作美味的食物，并能克制吸血鬼。它可以种植在耕地上，并分五个阶段生长。当完全成长时，可以收获最多三个掉落的大蒜。收获的大蒜可以重新种植，也可以用于合成。%n%n大蒜还可以用来制作肉汤，特别的营养餐。它也是制作大蒜环的主要成分，大蒜环是防止吸血鬼的有效工具。最后，女巫可以使用大蒜在巫师炼药锅中的制作吸血鬼弱化药剂，狩巫人还可以用大蒜制作狩巫黎明套装。%n%n狼毒草种子可以种植并最终成长为两格高的狼毒草。可以收获完全成长的狼毒草，以获得更多的狼毒草种子和狼毒草。
 
 # Quest: Purified Milk
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGGQ.name=纯牛奶
@@ -13927,7 +13927,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABtA.desc=在被右击激活后，这个�
 
 # Quest: A true blood-mage
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABtQ.name=真正的血魔法
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABtQ.desc=血魔法很好，神秘时代也是。为什么不把两个世界结合起来呢？
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABtQ.desc=血魔法很好，奇术工艺也是。为什么不把两个世界结合起来呢？
 
 # Quest: Complex Spell System
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABtg.name=复杂的法术系统
@@ -14715,7 +14715,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAF3A.desc=如果任务书出了什么问�
 
 # Quest: Backup Your Stuff...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAF3Q.name=§9§l备份你的存档……
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAF3Q.desc=整合包加入了ServerUtilities模组用于备份你的存档。你可以在它的配置文件“.minecraft\serverutilities\serverutilities.cfg”中调整备份文件路径、备份频率、保留的备份数量等等。%n%n如果你需要还原备份，请到“.minecraft\backups”目录下寻找备份文件。%n%n自动备份除了存档文件夹之外，还会带上其他几个文件夹，包含了JourneyMap（旅行地图）、VisualProspecting（可视化勘探）和Thaumcraft Node Tracker（神秘时代节点追踪器）的数据。%n%n如果你要把游戏迁移到另一个磁盘或者另一台电脑，不要忘记迁移所有的文件，而不只是World文件夹。%n%n更多详情，请参阅wiki：%n[url]https://wiki.gtnewhorizons.com/wiki/Backups_and_Recovery[/url]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAF3Q.desc=整合包加入了ServerUtilities模组用于备份你的存档。你可以在它的配置文件“.minecraft\serverutilities\serverutilities.cfg”中调整备份文件路径、备份频率、保留的备份数量等等。%n%n如果你需要还原备份，请到“.minecraft\backups”目录下寻找备份文件。%n%n自动备份除了存档文件夹之外，还会带上其他几个文件夹，包含了JourneyMap（旅行地图）、VisualProspecting（可视化勘探）和Thaumcraft Node Tracker（奇术工艺节点追踪器）的数据。%n%n如果你要把游戏迁移到另一个磁盘或者另一台电脑，不要忘记迁移所有的文件，而不只是World文件夹。%n%n更多详情，请参阅wiki：%n[url]https://wiki.gtnewhorizons.com/wiki/Backups_and_Recovery[/url]
 
 # Quest: Nobody Wants an Explosion...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAF3w.name=§6§l没有人想爆炸……
@@ -14727,7 +14727,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAF4Q.desc=比起物品不足（not enough
 
 # Quest: NEI is More Powerful Than You Imagine
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAF4g.name=§a§lNEI比你想象的更强大
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAF4g.desc=NEI还有一些非常棒的高级功能。%n%n对一个物品左键或者按R可以查看制作它的配方。右键或者按U可以查看用到它的配方。按退格键（Backspace）回到上一个查看的配方。%n%n按住Shift可以停止同矿典物品自动循环切换，并显示光标下当前物品的矿典条目。%n%n使用“@”进行搜索可以找到对应mod的所有物品；例如，“§o@thaumcraft§r”将列出所有神秘时代的物品和方块。%n%n你可以用空格组合多个搜索条件。例如，“§o@thaumcraft 台§r”可以搜索神秘时代mod中所有名称或描述里带“台”的物品和方块。%n%nNEI还有更多这里没有提到的高级功能和配置选项，你可以翻翻物品栏界面下方的NEI选项菜单。在那里，你可以更改更多有关搜索的设置（比如启用正则表达式），启用/禁用可折叠的物品或物品大图展示面板，以及根据自己的喜好配置历史记录面板。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAF4g.desc=NEI还有一些非常棒的高级功能。%n%n对一个物品左键或者按R可以查看制作它的配方。右键或者按U可以查看用到它的配方。按退格键（Backspace）回到上一个查看的配方。%n%n按住Shift可以停止同矿典物品自动循环切换，并显示光标下当前物品的矿典条目。%n%n使用“@”进行搜索可以找到对应mod的所有物品；例如，“§o@thaumcraft§r”将列出所有奇术工艺的物品和方块。%n%n你可以用空格组合多个搜索条件。例如，“§o@thaumcraft 台§r”可以搜索奇术工艺mod中所有名称或描述里带“台”的物品和方块。%n%nNEI还有更多这里没有提到的高级功能和配置选项，你可以翻翻物品栏界面下方的NEI选项菜单。在那里，你可以更改更多有关搜索的设置（比如启用正则表达式），启用/禁用可折叠的物品或物品大图展示面板，以及根据自己的喜好配置历史记录面板。
 
 # Quest: Need a Place For All Those Ores?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAF7Q.name=§5§l需要一个地方来存放所有这些矿石？
@@ -14783,7 +14783,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHMQ.desc=可能你还没注意，这个�
 
 # Quest: Moron's Manual for Effective EBFing
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHPQ.name=§6§l高效工业高炉傻瓜指南
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHPQ.desc=欢迎阅读最新一期傻瓜指南——高效工业高炉篇！本指南解答了使用格雷科技1000型工业高炉时常见的一些问题。%n%n搭建%n搭建工业高炉时，请务必把它放在会受污染影响的设施（如农田）几个区块之外。没有人会喜欢污染的！%n%n请确保工业高炉内部是中空的。有些东西可能会偷偷溜进去，比如神秘时代的光球！%n%n确保你的消声仓位于顶层中央。如果工业高炉不能释放它那迷人的气味，它就无法工作！%n%n在放置能源仓时，应尽可能减少发电机到工业高炉的距离。尤其是在LV电压时，短短几米就能产生很大影响！每安电流经过一格线缆都会损失一小点能量，而你需要尽可能多的能量！最佳方案是在每个能源仓旁边放置两台发电机，并用2A线缆相连。如果你比较穷，可以使用两个各有两颗电池的电池箱直供能源仓。记得让为电池箱充电的发电机维持运转。如果你使用9格的电池箱，你可以逐步在里面塞满电池，以获得更长的持续运行时间，直到有了稳定的电力供应。%n%n输出仓和输出总线会自动向相邻的储罐（比如BC储罐）或储物空间（比如箱子）输出流体或物品（译者注：仅输出口方向）。%n%n建造多个高炉时，它们可以共用机械方块、线圈、仓室、总线。这么做也能省下几个输入、输出和维护仓。但不建议共用能源仓！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHPQ.desc=欢迎阅读最新一期傻瓜指南——高效工业高炉篇！本指南解答了使用格雷科技1000型工业高炉时常见的一些问题。%n%n搭建%n搭建工业高炉时，请务必把它放在会受污染影响的设施（如农田）几个区块之外。没有人会喜欢污染的！%n%n请确保工业高炉内部是中空的。有些东西可能会偷偷溜进去，比如奇术工艺的光球！%n%n确保你的消声仓位于顶层中央。如果工业高炉不能释放它那迷人的气味，它就无法工作！%n%n在放置能源仓时，应尽可能减少发电机到工业高炉的距离。尤其是在LV电压时，短短几米就能产生很大影响！每安电流经过一格线缆都会损失一小点能量，而你需要尽可能多的能量！最佳方案是在每个能源仓旁边放置两台发电机，并用2A线缆相连。如果你比较穷，可以使用两个各有两颗电池的电池箱直供能源仓。记得让为电池箱充电的发电机维持运转。如果你使用9格的电池箱，你可以逐步在里面塞满电池，以获得更长的持续运行时间，直到有了稳定的电力供应。%n%n输出仓和输出总线会自动向相邻的储罐（比如BC储罐）或储物空间（比如箱子）输出流体或物品（译者注：仅输出口方向）。%n%n建造多个高炉时，它们可以共用机械方块、线圈、仓室、总线。这么做也能省下几个输入、输出和维护仓。但不建议共用能源仓！
 
 # Quest: Circuit Programming
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAH_w.name=§2§l电路编程
@@ -15083,7 +15083,7 @@ betterquesting.quest.XKKP2E5ORG-ju42dSDd3sw.desc=为了压缩出无尽催化剂�
 
 # Quest: Matter Manipulator MKI
 betterquesting.quest.Y4bRCOWFTgyxdTJXWXjFfA.name=§9§l物质操纵者 MK-I
-betterquesting.quest.Y4bRCOWFTgyxdTJXWXjFfA.desc=MKI版本是你真正开始利用物质操纵者潜能的起点。它具有§264格§r的方块作用范围和§264方块/秒§r的速度限制。%n%n与其原型机不同，它有§5§l3种模式§r供你使用：%n%n- §5§l几何模式§r：以可选且可配置的形状放置标准方块。%n%n- §5§l线缆模式§r：允许你以直线方式放置AE与GT的线缆及管道（并自动连接它们）。%n%n- §5§l替换模式§r：允许你大面积替换方块，其功能类似于神秘时代的法杖核心：更替。%n%n此外，MK-I版本现在可以连接到你的AE网络，以实现物品与液体的自动传输。你可在安全终端中链接该工具，并在无线信号范围内使用它。%n%n当方块等被放置进世界中时，工具将按以下顺序从库存中§l提取§r：%n1 - ME系统%n2 - 玩家物品栏%n3 - 上行链路§r%n%n当方块等从世界中被移除时，工具将按以下顺序将物品§l存入§r库存：%n1 - ME系统%n2 - 上行链路%n3 - 玩家物品栏%n4 - 直接扔出（仅物品）%n%n[note]该型号默认已具备移除方块的能力，因此无需再安装额外的挖掘升级。[/note]
+betterquesting.quest.Y4bRCOWFTgyxdTJXWXjFfA.desc=MKI版本是你真正开始利用物质操纵者潜能的起点。它具有§264格§r的方块作用范围和§264方块/秒§r的速度限制。%n%n与其原型机不同，它有§5§l3种模式§r供你使用：%n%n- §5§l几何模式§r：以可选且可配置的形状放置标准方块。%n%n- §5§l线缆模式§r：允许你以直线方式放置AE与GT的线缆及管道（并自动连接它们）。%n%n- §5§l替换模式§r：允许你大面积替换方块，其功能类似于奇术工艺的法杖核心：更替。%n%n此外，MK-I版本现在可以连接到你的AE网络，以实现物品与液体的自动传输。你可在安全终端中链接该工具，并在无线信号范围内使用它。%n%n当方块等被放置进世界中时，工具将按以下顺序从库存中§l提取§r：%n1 - ME系统%n2 - 玩家物品栏%n3 - 上行链路§r%n%n当方块等从世界中被移除时，工具将按以下顺序将物品§l存入§r库存：%n1 - ME系统%n2 - 上行链路%n3 - 玩家物品栏%n4 - 直接扔出（仅物品）%n%n[note]该型号默认已具备移除方块的能力，因此无需再安装额外的挖掘升级。[/note]
 
 # Quest: Universal Collapser
 betterquesting.quest.ZUdnzN4GSxmaxY7xZIgNTg.name=§4§l§n宇宙坍缩者

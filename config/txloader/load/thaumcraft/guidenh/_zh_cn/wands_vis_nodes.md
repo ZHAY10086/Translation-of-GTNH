@@ -17,12 +17,12 @@ navigation:
   <FloatingImage src="/assets/images/thaumcraft_logo.png" x="50" y="132" width="2078" height="445" displayWidth="300" wrap="inline" title="Thaumcraft" />
 </Column>
 
-**<ItemImage id='Thaumcraft:WandCasting:0:{rod:"wood",cap:"iron"}' />法杖**是神秘时代储存和使用 <Color color="#B7A0D6">Vis</Color> 的工具,用于奥术合成、激活魔法设施,以及使用法杖核心.<br>随着研究展开,你需要同时升级法杖容量、魔力减免与供能,才能让新的配方和设施运转起来.
+**<ItemImage id='Thaumcraft:WandCasting:0:{rod:"wood",cap:"iron"}' />法杖**是奇术工艺储存和使用 <Color color="#B7A0D6">Vis</Color> 的工具,用于奥术合成、激活魔法设施,以及使用法杖核心.<br>随着研究展开,你需要同时升级法杖容量、魔力减免与供能,才能让新的配方和设施运转起来.
 
 在 GTNH 中,法杖制作还与**暮色森林战利品和科技材料**有关.<br>
 合成高级法杖可以提升法杖的最大容量,因此升级并不只是更换材料,也需要考虑如何降低制作它所需的魔力.
 
-本页介绍法杖的性质与制作门槛,以及节点、要素球和厘魔等供能方式.要素与研究点的概念可参阅[神秘时代基础](./thaumcraft_basics.md).
+本页介绍法杖的性质与制作门槛,以及节点、要素球和厘魔等供能方式.要素与研究点的概念可参阅[奇术工艺基础](./thaumcraft_basics.md).
 
 ## 法杖的组成与用途
 
@@ -136,7 +136,7 @@ Salis Arcana 提供了**杖端与杖柄／杖芯替换**研究,NEI 中可以查�
 
 ## 纤毛菇、始源蘑菇与要素球
 
-<ItemLink id="Thaumcraft:blockCustomPlant:5" showIcon="left" />是神秘时代的纤毛菇,也是制作<ItemLink id="thaumicbases:ashroom" showIcon="left" />的原料.**能够在成熟收获时产出 Vis 球的是始源蘑菇**,需要区分这两种植物.
+<ItemLink id="Thaumcraft:blockCustomPlant:5" showIcon="left" />是奇术工艺的纤毛菇,也是制作<ItemLink id="thaumicbases:ashroom" showIcon="left" />的原料.**能够在成熟收获时产出 Vis 球的是始源蘑菇**,需要区分这两种植物.
 
 始源蘑菇的炼金配方以纤毛菇为催化物,使用<ItemImage id='aspectrecipeindex:aspect:1:{Aspect:"perditio"}' scale="0.75" />混沌与<ItemImage id='aspectrecipeindex:aspect:1:{Aspect:"messis"}' scale="0.75" />作物要素；<br>
 具体数量可在 NEI 和对应研究中查看.成熟后左键打破植株,会掉落植株本身与 8～20 个随机元始要素的要素球,每个球提供 1 Vis,植株可以重新种植.

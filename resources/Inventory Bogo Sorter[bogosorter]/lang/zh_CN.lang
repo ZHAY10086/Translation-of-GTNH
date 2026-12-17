@@ -124,7 +124,7 @@ bogosort.sortrules.nbt.enchantment.name=附魔
 bogosort.sortrules.nbt.enchantment_book.name=附魔书
 bogosort.sortrules.nbt.gt_circ_config.name=GT编程电路
 bogosort.sortrules.nbt.gt_item_damage.name=GT耐久消耗
-bogosort.sortrules.nbt.tc_essentia.name=神秘时代源质
+bogosort.sortrules.nbt.tc_essentia.name=奇术工艺源质
 bogosort.sortrules.nbt.forestry_genome.name=林业物种
 
 bogosort.sortrules.nbt.potion.description=按效果和等级分类药水
@@ -132,7 +132,7 @@ bogosort.sortrules.nbt.enchantment.description=按效果和等级对附魔物品
 bogosort.sortrules.nbt.enchantment_book.description=将附魔书按效果和等级排序
 bogosort.sortrules.nbt.gt_circ_config.description=将GregTech可编程电路按其配置排序
 bogosort.sortrules.nbt.gt_item_damage.description=将GregTech工具按其耐久排序
-bogosort.sortrules.nbt.tc_essentia.description=将神秘时代源质以要素顺序排序
+bogosort.sortrules.nbt.tc_essentia.description=将奇术工艺源质以要素顺序排序
 bogosort.sortrules.nbt.forestry_genome.description=将林业蜜蜂、幼虫、树木和蝴蝶根据显性基因排序
 
 bogosorter.config.dropoff=卸货设置
@@ -180,7 +180,7 @@ bogosorter.config.button.color=排序按钮颜色
 bogosorter.config.button.enable=启用排序按钮
 bogosorter.config.ae2=AE2集成
 bogosorter.config.ae2.amount_tooltips=AE2数量tooltip
-bogosorter.config.ae2.thaumic_essentia=神秘时代源质数量tooltip
+bogosorter.config.ae2.thaumic_essentia=奇术工艺源质数量tooltip
 bogosorter.config.ae2.terminal_search=AE2终端悬停搜索
 bogosorter.config.ae2.debug_logging=AE2集成调试日志
 

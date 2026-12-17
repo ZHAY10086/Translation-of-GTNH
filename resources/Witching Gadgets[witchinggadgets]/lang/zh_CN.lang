@@ -253,7 +253,7 @@ witchinggadgets_research_page.WGPOTIONS.2=<IMG>witchinggadgets:textures/gui/poti
 witchinggadgets_research_name.ETHEREALWALL=虚无砖块
 witchinggadgets_research_text.ETHEREALWALL=[WG]隐藏在视野中
 witchinggadgets_research_page.ETHEREALWALL.1=对奥术石块的附魔稍加改动就有了一个有趣的发现。只要给这种新石块提供红石信号，就会让它§o无形化§r，让你能直接穿墙而过。<BR>这也会影响到与它相连的其他虚无砖块。
-witchinggadgets_research_page.ETHEREALWALL.2=其次，你能将它伪装成大部分常见的方块。只手持方块右击，它就会被替换成那个方块的材质。空手潜行右击则会移除伪装。（它只能接受普通渲染的方块。原版的透明度有效，但神秘时代的琥珀无效，因为后者是彩色透明的，方向型贴图如原木和石英柱并不能完全支持。）
+witchinggadgets_research_page.ETHEREALWALL.2=其次，你能将它伪装成大部分常见的方块。只手持方块右击，它就会被替换成那个方块的材质。空手潜行右击则会移除伪装。（它只能接受普通渲染的方块。原版的透明度有效，但奇术工艺的琥珀无效，因为后者是彩色透明的，方向型贴图如原木和石英柱并不能完全支持。）
 #
 witchinggadgets_research_name.STONEEXTRUDER=神秘造石机
 witchinggadgets_research_text.STONEEXTRUDER=[WG]圆石不嫌多

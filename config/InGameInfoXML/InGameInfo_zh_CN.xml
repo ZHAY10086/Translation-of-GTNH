@@ -903,7 +903,7 @@
                 <str>Thaumcraft:ItemResource</str>
                 <num>4</num>
             </icon>
-            <str> 神秘时代: </str>
+            <str> 奇术工艺: </str>
             <str>扭曲: $4{tcwarptotal}$f </str>
             <str>(永久: $4{tcwarpperm}$f </str>
             <str>一般: $4{tcwarpsticky}$f </str>

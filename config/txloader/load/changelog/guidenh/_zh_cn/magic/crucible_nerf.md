@@ -10,7 +10,7 @@ date: 2026-06-10
 
 # 过量坩埚削弱
 
-神秘时代的 <ItemLink id="Thaumcraft:blockMetalDevice"/> <ItemImage id="Thaumcraft:blockMetalDevice"/> 现在在 <Color id="RED">越是过量填充</Color> 时，会以更快速度 <Color id="RED">分解源质</Color>。
+奇术工艺的 <ItemLink id="Thaumcraft:blockMetalDevice"/> <ItemImage id="Thaumcraft:blockMetalDevice"/> 现在在 <Color id="RED">越是过量填充</Color> 时，会以更快速度 <Color id="RED">分解源质</Color>。
 
 从总源质达到 <Color id="BLUE">200</Color> 开始，它不再是固定速度衰减，而是会按 <Color id="RED">总源质量的一定百分比</Color> 进行分解，并且会优先拆解复合要素。这个比例会随内容量缓慢升高，在总源质达到 <Color id="BLUE">1000</Color> 时变为每秒 <Color id="RED">4.2%</Color>，相当于原本 <Color id="BLUE">100</Color> 这一软上限的 10 倍。
 
