@@ -436,7 +436,7 @@ Automagy.research_page.DIMENSIONLURE.2=倘若不指定目标，就只会随机�
 Automagy.research_page.DIMENSIONLURE.3=如前一页所示的那样。生成的生物会出项在该平台与下界之核的结构之间。<BR>搭建完毕后，先用法杖右击饵石，之后再右击下界之核就会开始吸引生物出现。<LINE>不幸的是，该过程不是那么稳定。有几率产生各种负面效果，甚至会影响到召唤的生物。为了解决这个问题，你可以在圆的四个角上放置§l黑曜石图腾§r柱。柱子越高，越稳定。
 Automagy.research_page.DIMENSIONLURE.4=（每个柱子做多四格高。）为了起到最好的效果，四根柱子要高度相同。<BR>在柱顶或下界之核结构的四臂下方放上§l闪耀之光§r也能提升稳定性。<IMG>automagy:textures/gui/dimensional-lure.png:0:0:255:235:.5</IMG>
 Automagy.research_page.DIMENSIONLURE.5=§l   §n符文黑曜石（烈焰人）§r<BR>既然灰烬之心已经注入了下界之核，那么或许最容易吸引的就是烈焰人了。事实上，有时候也会§o制造§r出额外的烈焰人(无消耗那种情况下也会有些不稳定。<BR>下界之核与异界之饵都会消耗源质，具体信息如下。<BR>§l下界之核§r - 每次生成消耗： %s。<BR>§l异界之饵§r - 每%s次生成消耗： %s。<BR>§l不稳定性§r： §9微量§0。
-Automagy.research_page.DIMENSIONLURE.6=<LINE>你确信自己还能做出其他一些符文黑曜石来吸引下界的各种生物。这只需要一点点的研究即可。<BR>用你的魔导透镜扫描目标生物，然后在战斗中将其击败。你应该就会知道你所要了解的。<LINE>
+Automagy.research_page.DIMENSIONLURE.6=<LINE>你确信自己还能做出其他一些符文黑曜石来吸引下界的各种生物。这只需要一点点的研究即可。<BR>用你的奇术测量仪扫描目标生物，然后在战斗中将其击败。你应该就会知道你所要了解的。<LINE>
 
 Automagy.research_name.NETHERRUNE_ZOMBIE=符文黑曜石：僵尸
 Automagy.research_text.NETHERRUNE_ZOMBIE=我喜欢金子！

@@ -12517,7 +12517,7 @@ betterquesting.quest.CAqER5QVQg2Hq9lLZ9zDzg.desc=如果你想提升你的奇金�
 
 # Quest: The Burden of Knowledge
 betterquesting.quest.EL2z-VAzS9eVmQFpNnwimg.name=知识之重负
-betterquesting.quest.EL2z-VAzS9eVmQFpNnwimg.desc=你是否曾经犯下许多错误，然后因为沉迷研究把自己彻底逼上了扭曲的死路？你有没有渴望着重新做人？[warn]极乐遗忘药水[/warn]就是解决你问题的答案。%n%n你将以所有[warn]研究知识、发现的要素、研究台上的全部研究点和所有曾用魔导透镜了解的物品要素构成知识[/warn]为代价，移除全部扭曲。它并不会解除你装备上的扭曲，所以如果你穿着带扭曲的装备还是会受到扭曲效果。在你喝下它前，请确保自己真正理解自己在干什么。%n%n请记住，对付扭曲还有更好的办法（详情请见熟练的奇术使章节），这只是最廉价的手段而已。%n%n[note]它也是个不错的愚蠢要素来源。[/note]
+betterquesting.quest.EL2z-VAzS9eVmQFpNnwimg.desc=你是否曾经犯下许多错误，然后因为沉迷研究把自己彻底逼上了扭曲的死路？你有没有渴望着重新做人？[warn]极乐遗忘药水[/warn]就是解决你问题的答案。%n%n你将以所有[warn]研究知识、发现的要素、研究台上的全部研究点和所有曾用奇术测量仪了解的物品要素构成知识[/warn]为代价，移除全部扭曲。它并不会解除你装备上的扭曲，所以如果你穿着带扭曲的装备还是会受到扭曲效果。在你喝下它前，请确保自己真正理解自己在干什么。%n%n请记住，对付扭曲还有更好的办法（详情请见熟练的奇术使章节），这只是最廉价的手段而已。%n%n[note]它也是个不错的愚蠢要素来源。[/note]
 
 # Quest: Comparing at a Distance
 betterquesting.quest.HF-prjNuRP-RUOYzn170cQ.name=远程比较器
@@ -12541,7 +12541,7 @@ betterquesting.quest.NO4JlNzcR_-1gaQi-kb3JA.desc=暗影金属是游戏初期极�
 
 # Quest: Scanning Made Easy
 betterquesting.quest.PKOdH3D6SsG3LQN6-pFF_A.name=轻松扫描
-betterquesting.quest.PKOdH3D6SsG3LQN6-pFF_A.desc=我们懂的：奇术工艺的前期体验需要一大堆研究，你也不想把你的一千件物品都扔到地上去扫描来获取研究点。所以我们加入了两个实用的生活质量改善功能，让这项繁琐的工作变得非常快速且简单。%n%n1. 你实际上不必把物品扔到地上，而是可以直接从物品栏扫描！只需把魔导透镜悬停在你想扫描的物品上，短时间后它就会被扫描。%n%n2. 你可能已经装满了几十个大箱子的垃圾，而你不想逐个扫描它们，所以我们添加了第二个功能：扫描整个箱子！只需在用魔导透镜框定箱子时按住shift右键，它就能扫描箱子里的*所有*物品。不过在这之前，你得先在奇术秘典中学习一些关于解构的知识。%n%n[note]要解锁该研究，进入你的奇术秘典，打开“基本信息”（第一个标签栏）并完成下述研究路径：研究 -> 研究专长 -> 解构工作台 -> 容器扫描[/note]
+betterquesting.quest.PKOdH3D6SsG3LQN6-pFF_A.desc=我们懂的：奇术工艺的前期体验需要一大堆研究，你也不想把你的一千件物品都扔到地上去扫描来获取研究点。所以我们加入了两个实用的生活质量改善功能，让这项繁琐的工作变得非常快速且简单。%n%n1. 你实际上不必把物品扔到地上，而是可以直接从物品栏扫描！只需把奇术测量仪悬停在你想扫描的物品上，短时间后它就会被扫描。%n%n2. 你可能已经装满了几十个大箱子的垃圾，而你不想逐个扫描它们，所以我们添加了第二个功能：扫描整个箱子！只需在用奇术测量仪框定箱子时按住shift右键，它就能扫描箱子里的*所有*物品。不过在这之前，你得先在奇术秘典中学习一些关于解构的知识。%n%n[note]要解锁该研究，进入你的奇术秘典，打开“基本信息”（第一个标签栏）并完成下述研究路径：研究 -> 研究专长 -> 解构工作台 -> 容器扫描[/note]
 
 # Quest: More Health
 betterquesting.quest.TjJv9pSOSaW1kwzoTZ9qRw.name=更多生命值

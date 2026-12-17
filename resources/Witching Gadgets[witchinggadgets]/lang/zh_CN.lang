@@ -431,7 +431,7 @@ witchinggadgets_research_page.ROSEVINE.1=这些带刺的植物来自某位研究
 witchinggadgets_research_name.SCANCAMERA=奇术相机
 witchinggadgets_research_text.SCANCAMERA=[WG]里面并没有小淘气！
 witchinggadgets_research_page.SCANCAMERA.1=镜面玻璃的研究显示，在特定情况下它不会映射图像而是储存它们。利用这一原理，你就能将旅途中所见之物的扫描信息存入玻璃板中。之后，再将这些信息转移到纸上，就能与其他奇术使分享了。
-witchinggadgets_research_page.SCANCAMERA.2=§l奇术相机§r的用法和魔导透镜类似。你可以用它来扫描物体，消耗背包中的§l镜面玻璃§r以获取§l成像底片§r。即便是先前扫描过的物体也能再次成像，但只有使用§l成像洗片§r才能获取研究点数。通过这种方式获取的点数会受到和透镜扫描相同的限制。增加所用的纸墨数量可以制作更多的成像副本。
+witchinggadgets_research_page.SCANCAMERA.2=§l奇术相机§r的用法和奇术测量仪类似。你可以用它来扫描物体，消耗背包中的§l镜面玻璃§r以获取§l成像底片§r。即便是先前扫描过的物体也能再次成像，但只有使用§l成像洗片§r才能获取研究点数。通过这种方式获取的点数会受到和透镜扫描相同的限制。增加所用的纸墨数量可以制作更多的成像副本。
 #
 #SAUNASTOVE
 witchinggadgets_research_name.SAUNASTOVE=奇术桑拿炉

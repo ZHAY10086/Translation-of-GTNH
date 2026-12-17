@@ -199,7 +199,7 @@ thaumicenergistics.research_page.TEESSVIBCMBR.3=打开GUI后，其GUI会显示�
 # Research Distillation Pattern Encoder
 tc.research_name.thaumicenergistics.TEDISTILLATIONPATTERNENCODER=蒸馏编码台
 tc.research_text.thaumicenergistics.TEDISTILLATIONPATTERNENCODER=买买买
-thaumicenergistics.research_page.TEDISTILLATIONPATTERNENCODER.1=将AE自动合成的原理进行推广后，你找到了将源质蒸馏过程写入§l编码样板§r的方法。<BR>将物品放入魔导透镜的格子中后会揭示其源质组成。选中你想要的源质后，其数据就可以写入样板中了。
+thaumicenergistics.research_page.TEDISTILLATIONPATTERNENCODER.1=将AE自动合成的原理进行推广后，你找到了将源质蒸馏过程写入§l编码样板§r的方法。<BR>将物品放入奇术测量仪的格子中后会揭示其源质组成。选中你想要的源质后，其数据就可以写入样板中了。
 
 # Research Golem Wifi Backpack
 tc.research_name.thaumicenergistics.TEGOLEMWIFIBACKPACK=无线魔像背包
@@ -217,4 +217,4 @@ thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.ADVANCEDGOLEM=§n高级魔�
 # Research Cell Microscope
 tc.research_name.thaumicenergistics.TECELLMICROSCOPE=元件显微学
 tc.research_text.thaumicenergistics.TECELLMICROSCOPE=风夸克与地夸克
-thaumicenergistics.research_page.TECELLMICROSCOPE.1=经过仔细的研究与实验，你发明了一种显微扫描设备，可以生成存储元件中所包含能量的详细图像。 这个过程十分复杂，在此过程中元件需要处于地面上。<LINE>元件中包含的所有物品都将被扫描，就像使用§l魔导透镜§r扫描一样。
+thaumicenergistics.research_page.TECELLMICROSCOPE.1=经过仔细的研究与实验，你发明了一种显微扫描设备，可以生成存储元件中所包含能量的详细图像。 这个过程十分复杂，在此过程中元件需要处于地面上。<LINE>元件中包含的所有物品都将被扫描，就像使用§l奇术测量仪§r扫描一样。
