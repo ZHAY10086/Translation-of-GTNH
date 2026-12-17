@@ -152,7 +152,7 @@ gadomancy.research_page.GROWING_GROWTHCLUE.2=节点除了会吞噬天域之华�
 
 tc.research_name.GADOMANCY.AURA_CORE=魔灵核心
 tc.research_text.GADOMANCY.AURA_CORE=你周围的物质！
-gadomancy.research_page.AURA_CORE.1=那元始魔力所拥有的奇怪性质已困扰你多时了。它奇异的性质在你的脑海中时刻挥之不去。那魔力的性质与众不同：它不停地迸出元始能量的火花，不停地改变着颜色，这一切都使得其难以利用。在将它封印在晶化的神秘金属中后，它那近乎暴怒的脾气被遏制了，同时也变成了相当有用的东西：魔灵核心。
+gadomancy.research_page.AURA_CORE.1=那元始魔力所拥有的奇怪性质已困扰你多时了。它奇异的性质在你的脑海中时刻挥之不去。那魔力的性质与众不同：它不停地迸出元始能量的火花，不停地改变着颜色，这一切都使得其难以利用。在将它封印在晶化的奇术金属中后，它那近乎暴怒的脾气被遏制了，同时也变成了相当有用的东西：魔灵核心。
 gadomancy.research_page.AURA_CORE.3=和一开始的元始魔力不同，合成魔灵核心时，大部分元始能量都被去掉了。这使得魔灵核心对于周围环境的灵气异常敏感。将一个魔灵核心丢在不同的魔晶附近并以法杖激活魔晶，即可将核心封装在一层水晶之中，使得核心只亲和于一种元始源质。一共有六种互不相同的核心可以制作。<BR> 想要知道各种魔灵核心的作用，你需要制造魔灵核心并扫描它。
 
 tc.research_name.GADOMANCY.CLEAN_AURA_CORE=核心清理
@@ -174,7 +174,7 @@ gadomancy.research_page.ARCANE_PACKAGER.1=在各种地牢，神庙和废墟中�
 gadomancy.research_page.ARCANE_PACKAGER.3=不仅如此，这些源质组成的纤维在有风之魔灵核心的压力影响下，会自发地与其它纤维织在一起，从而更好地贴合在一起，变得更加紧密。<BR>奥法封包器便是一台模仿Pannus源质自发织成布料的过程而设计出的机械。它可以织出一种小包裹，其外观与普通战利品袋子近乎一致。它们甚至可以伪装为普通的战利品袋。当然这个过程也可以用皮革和线还原，但这样还原出的产物看起来并不是很精美。
 gadomancy.research_page.ARCANE_PACKAGER.4=一个包裹最多能装九组物品，打开时包裹会自动解体，其中物品也会自动进入打开它的人的物品栏中。袋子甚至还可以装进别的袋子中。然而，风之魔灵核心对袋子的支撑有一定极限。袋子若做得太大，也许会压坏里面的袋子。为了避免这种情况，你需要调整封包器，让里面的物品掉出来，以释放压力。奥法封包器可接受红石信号控制。
 
-tc.research_name.GADOMANCY.REVEALER=神秘视觉
+tc.research_name.GADOMANCY.REVEALER=奇术视觉
 tc.research_text.GADOMANCY.REVEALER=看着那已经看到的东西
 gadomancy.research_page.REVEALER.1=在进一步研究揭示护目镜后，你最终创造出了一种新附魔，可以为任何头盔赋予与揭示护目镜相同的效果。<BR>佩戴有此附魔的头盔的玩家可直接看到灵气节点以及源质罐子中的源质数量。但这个附魔并不能带来vis减免。
 
@@ -334,4 +334,4 @@ potion.achromatic=大惊失色
 potion.eldritch=邪术
 potion.visdiscount=Vis亲和
 
-gadomancy.enchantment.revealer=神秘视觉
+gadomancy.enchantment.revealer=奇术视觉

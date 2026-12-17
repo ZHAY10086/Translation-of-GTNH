@@ -1,4 +1,4 @@
-tc.research_category.THAUMICBASES=神秘基础学
+tc.research_category.THAUMICBASES=奇术基础学
 
 #enchantments
 enchantment.elderKnowledge=睿智
@@ -31,7 +31,7 @@ tile.aurelia.name=灵气花
 tile.aureliaPetal.name=灵气花瓣
 tile.metalleat.name=金属草作物
 tile.lucrite.name=炼金草作物
-tile.knose.name=神秘玫瑰
+tile.knose.name=奇术玫瑰
 tile.sweed.name=芦苇作物
 tile.lazullia.name=青金草作物
 tile.rainbowCactus.name=彩虹仙人掌
@@ -44,7 +44,7 @@ tile.tobacco.name=烟草作物
 tile.voidPlant.name=虚空植物作物
 tile.spike.name=钉
 tile.spikeiron.name=铁钉
-tile.spikethaumic.name=神秘钉
+tile.spikethaumic.name=奇术钉
 tile.spikevoid.name=虚空钉
 tile.goldenOakSapling.name=黄金橡树树苗
 tile.goldenOakLeaves.name=黄金橡树树叶
@@ -53,7 +53,7 @@ tile.overchanter.name=超吟附魔台
 tile.TBoldCobblestone.name=远古圆石
 tile.TBoldGravel.name=远古沙砾
 tile.TBoldCobblestoneMossy.name=远古苔石
-tile.advAlchFurnace.name=神秘炼金炉
+tile.advAlchFurnace.name=奇术炼金炉
 tile.entityDeconstructor.name=实体解构器
 tile.TBoldIron.name=远古铁块
 tile.TBoldDiamond.name=远古钻石块
@@ -84,10 +84,10 @@ tile.tb.crystalslab.tainted.name=腐化魔晶台阶
 
 tile.thaumicRelocator.name=扩展奥术悬浮台
 tile.tb.voidblock.name=虚空金属块
-tile.thaumicAnvil.name=神秘铁砧
-tile.thaumicAnvil.intact.name=神秘铁砧
-tile.thaumicAnvil.slightlyDamaged.name=轻微损坏的神秘铁砧
-tile.thaumicAnvil.veryDamaged.name=严重损坏的神秘铁砧
+tile.thaumicAnvil.name=奇术金属铁砧
+tile.thaumicAnvil.intact.name=奇术金属铁砧
+tile.thaumicAnvil.slightlyDamaged.name=轻微损坏的奇术金属铁砧
+tile.thaumicAnvil.veryDamaged.name=严重损坏的奇术金属铁砧
 tile.voidAnvil.name=虚空金属砧
 tile.voidAnvil.intact.name=虚空金属砧
 tile.voidAnvil.slightlyDamaged.name=轻微损坏的虚空金属砧
@@ -108,7 +108,7 @@ tile.enderPlanks.name=末影树木板
 item.resource.name=资源
 item.resourcenuggetthauminite.name=秘晶粒
 item.resourcethauminite.thauminite_ingot.name=秘晶锭
-item.resourcethaumium_wand_core.name=神秘杖柄
+item.resourcethaumium_wand_core.name=奇术杖柄
 item.resourcevoid_wand_core.name=虚空杖柄
 item.resourceaurelia_petal.name=灵气花瓣
 
@@ -128,13 +128,13 @@ item.resourcebriar_seedbag.name=治愈花种子囊
 item.resourcetobacco_leaves.name=烟草叶堆
 item.pyrofluidBucket.name=桶装魔力熔岩
 item.Wand.thauminite.cap=秘晶杖端
-item.Wand.tbthaumium.rod=神秘
+item.Wand.tbthaumium.rod=奇术金属杖柄
 item.Wand.tbvoid.rod=虚空
 
 item.plaxSeeds.name=纤化种子
 item.metalleatSeeds.name=金属种子
 item.lucriteSeeds.name=炼金种子
-item.knoseSeed.name=神秘玫瑰芽
+item.knoseSeed.name=奇术玫瑰芽
 item.knoseFragment..name=知识
 item.knoseFragment.fire.name=火之知识
 item.knoseFragment.aqua.name=水之知识
@@ -253,19 +253,19 @@ tb.rec.smb.page.0=在学会如何复制世界盐之后，下一步就是如何�
 
 tc.research_name.TB.Thauminite=秘晶锭
 tc.research_text.TB.Thauminite=更好的冶金
-tb.rec.thauminite.page.0=奇术使总是寻找一种更好的金属替代品。你现在一直在应用神秘锭……或许是时候进行进一步研究了。神秘锭可以使用更多的要素和Vitreus要素进一步加工。然而这种方法效率太低而且会造成一些神秘锭的损失——你也并不能找到解决这个问题的方法。但是这仍然让你找到了一种比神秘锭更好的金属锭。它几乎与钻石一般坚硬而且比神秘锭具有更好的魔法亲和力。它也更具魔力，能用于许多神秘锭无法应用的地方……
+tb.rec.thauminite.page.0=奇术使总是寻找一种更好的金属替代品。你现在一直在应用奇术金属锭……或许是时候进行进一步研究了。奇术金属锭可以使用更多的要素和Vitreus要素进一步加工。然而这种方法效率太低而且会造成一些奇术金属锭的损失——你也并不能找到解决这个问题的方法。但是这仍然让你找到了一种比奇术金属锭更好的金属锭。它几乎与钻石一般坚硬而且比奇术金属锭具有更好的魔法亲和力。它也更具魔力，能用于许多奇术金属锭无法应用的地方……
 
 tc.research_name.CAP_thauminite=秘晶杖端
 tc.research_text.CAP_thauminite=这里不需要注魔！
-tb.rec.capthauminite.page.0=奇术使总是在尽可能简单的方法内寻找最优解。你刚刚发现的秘晶金属功能性上与神秘金属类似，那么为什么不使用它制作一个法杖端呢？好吧，结果非常奇怪，这个杖端惰性太强而不能使用注魔的手段进行激活。然而，在制作杖端的时候加入额外的世界盐可以解决这一个问题。为此它需要更多的源质来合成。它们似乎比神秘杖端更为优秀，但你感觉它们的能力不仅仅如此……或许还有你未知的力量沉睡在其中？
+tb.rec.capthauminite.page.0=奇术使总是在尽可能简单的方法内寻找最优解。你刚刚发现的秘晶金属功能性上与奇术金属类似，那么为什么不使用它制作一个法杖端呢？好吧，结果非常奇怪，这个杖端惰性太强而不能使用注魔的手段进行激活。然而，在制作杖端的时候加入额外的世界盐可以解决这一个问题。为此它需要更多的源质来合成。它们似乎比奇术金属杖端更为优秀，但你感觉它们的能力不仅仅如此……或许还有你未知的力量沉睡在其中？
 
 tc.research_name.TB.Pyrofluid=魔力熔岩
 tc.research_text.TB.Pyrofluid=仅仅是一次快速的下界旅行
 tb.rec.pyrofluid.page.0=有时候奇术使仅仅想要一些下界的精华——烈焰粉。然而，下界十分炎热而且危险，因此许多奇术使不愿意进入下界。你发现了一种不进入下界而获得烈焰粉的方法——向一桶熔岩中注入Ignis源质与Praecantatio源质。这种注魔得到的魔法液体会失去它的流动能力并且会在世界中缓慢的结晶化。它完全结晶化之后，你可以收获一定随机数量的烈焰粉。值得注意的是，它仍和熔岩一样危险，你最好不要在其中游泳……
 
-tc.research_name.ROD_tbthaumium=神秘杖柄
+tc.research_name.ROD_tbthaumium=奇术杖柄
 tc.research_text.ROD_tbthaumium=当魔法遇到更多魔法！
-tb.rec.thaumRod.page.0=很长一段时间里，奇术使根本没想过使用神秘金属作为他们的魔杖。但你与他们不同，你使用你的知识制作了一个使用神秘金属做成的杖芯，这种金属就是神秘锭。然而，神秘金属的魔法惰性十分强烈，加入一些世界盐正好可以解决这个问题！这种杖芯是相当不错的，可以储存每种Vis80点。你似乎看见一两个闪电偶尔出现在你的法杖表面，但这只是你的想象，不是吗？
+tb.rec.thaumRod.page.0=很长一段时间里，奇术使根本没想过使用奇术金属作为他们的魔杖。但你与他们不同，你使用你的知识制作了一个使用奇术金属做成的杖芯，这种金属就是奇术金属锭。然而，奇术金属的魔法惰性十分强烈，加入一些世界盐正好可以解决这个问题！这种杖芯是相当不错的，可以储存每种Vis80点。你似乎看见一两个闪电偶尔出现在你的法杖表面，但这只是你的想象，不是吗？
 
 tc.research_name.ROD_tbvoid=虚空杖柄
 tc.research_text.ROD_tbvoid=一条危险的道路
@@ -275,18 +275,18 @@ tc.research_name.TB.Plax=纤化麦
 tc.research_text.TB.Plax=魔法丝线
 tb.rec.plax.page.0=有时一个奇术使仅仅是需要一些线来制作魔法蜡烛或者魔法衣物，如何使用这些线这并不重要。而且有时候奇术使仅仅是不愿意在无尽的夜晚与蜘蛛缠斗，或者不停的剪羊毛。应用你刚刚学会的植物和自然知识能够为你解决这个问题。最终你得到了一种奇怪的作物，名叫纤化麦，它有8个生长阶段，而且一旦成熟你就能获得3根线！它的特性与普通小麦相同，它也需要光，而且只能生长在耕地上。
 
-tc.research_name.TB.BasicPlants=神秘自然
+tc.research_name.TB.BasicPlants=奇术自然
 tc.research_text.TB.BasicPlants=当魔法遇到生命
-tb.rec.basicPlants.page.0=奇术拥有各种分支方向。炼金术，奥术注魔，附魔……奇术似乎可以做任何事……然而，大多数奇术使忽略了一个重要的方面——那就是植物和植物生命。然而，你并不是“超级奇术使”。这个研究方向拥有光明的前景，你已经可以看到它的可能性。哦，它的研究是如此丰富，甚至你已经创造出了第一种神秘植物——神秘草。这是一种看起来像杂草一般的物种，然而你应该让它长大一点——等待它成长完全，然后你就可以收获糖与甘蔗（十分类似）了。但是，你应该十分小心的控制它们，它们蔓延的速度实在是太快了！
+tb.rec.basicPlants.page.0=奇术拥有各种分支方向。炼金术，奥术注魔，附魔……奇术似乎可以做任何事……然而，大多数奇术使忽略了一个重要的方面——那就是植物和植物生命。然而，你并不是“超级奇术使”。这个研究方向拥有光明的前景，你已经可以看到它的可能性。哦，它的研究是如此丰富，甚至你已经创造出了第一种奇术植物——奇术草。这是一种看起来像杂草一般的物种，然而你应该让它长大一点——等待它成长完全，然后你就可以收获糖与甘蔗（十分类似）了。但是，你应该十分小心的控制它们，它们蔓延的速度实在是太快了！
 
-tc.research_name.TB.Knose=神秘玫瑰
+tc.research_name.TB.Knose=奇术玫瑰
 tc.research_text.TB.Knose=失落世界的遗忘之物
 tb.rec.knose.page.0=聪明的奇术使会小心保存知识书籍和论文，这就是为什么有如此多的知识碎片分散在世界各地。然而，每一个生物都有它的记忆与知识——动物和人类使用脑子，僵尸使用其他脑子……那么植物呢？它们也应该有类似的记忆，不是吗？哦，在你向一株植物注入Cognitio源质时发生了什么？结果是有趣的。只有一种植物在源质注入时存活了下来——那就是玫瑰。你尝试过种植它让它生长，然而并没有成功……奇术使
-tb.rec.knose.page.1=一株新生的神秘玫瑰太脆弱了，常规的土壤中并没有让它生长的源质。你也尝试过将它种植在世界盐上，虽然这并没有什么卵用。最后，你终于找到这些源质方块能够支持这种植物的生长。当它需要吸收它下方方块中的源质进行生长。当它成熟的时候，你将会收获对应方块生长源质种类的调和知识碎片。这些知识碎片可以在坩埚中清洗来清除源质调和，但是这样会使碎片损失大部分内容。在复相晶簇块上种植的神秘玫瑰会生成复相碎片。在污染晶簇块上种植的神秘玫瑰会产出什么样的知识碎片呢？这取决于你，然而你感觉并不会有什么好事发生。
+tb.rec.knose.page.1=一株新生的奇术玫瑰太脆弱了，常规的土壤中并没有让它生长的源质。你也尝试过将它种植在世界盐上，虽然这并没有什么卵用。最后，你终于找到这些源质方块能够支持这种植物的生长。当它需要吸收它下方方块中的源质进行生长。当它成熟的时候，你将会收获对应方块生长源质种类的调和知识碎片。这些知识碎片可以在坩埚中清洗来清除源质调和，但是这样会使碎片损失大部分内容。在复相晶簇块上种植的奇术玫瑰会生成复相碎片。在污染晶簇块上种植的奇术玫瑰会产出什么样的知识碎片呢？这取决于你，然而你感觉并不会有什么好事发生。
 
 tc.research_name.TB.Lazullia=青金草
 tc.research_text.TB.Lazullia=当魔法与美人相遇
-tb.rec.lazullia.page.0_ec3=有时候奇术使会需要一点青金石来进行魔法研究，而且他们十分懒惰而不愿意花15个小时到洞穴中去寻找这种蓝色的矿石。你再次使用植物来帮助你面对这个难题。青金草会缓慢生长直到成熟收获。当青金草被收获时奇术使会得到一些青金石与一粒种子。<LINE>十分有趣的是，这种作物遵循着神秘的\“末影之星的脉冲\”，因此如果满足了要求之后，它能使Mythriline结晶化。
+tb.rec.lazullia.page.0_ec3=有时候奇术使会需要一点青金石来进行魔法研究，而且他们十分懒惰而不愿意花15个小时到洞穴中去寻找这种蓝色的矿石。你再次使用植物来帮助你面对这个难题。青金草会缓慢生长直到成熟收获。当青金草被收获时奇术使会得到一些青金石与一粒种子。<LINE>十分有趣的是，这种作物遵循着奇术的\“末影之星的脉冲\”，因此如果满足了要求之后，它能使Mythriline结晶化。
 tb.rec.lazullia.page.0=有时候奇术使会需要一点青金石来进行魔法研究，而且他们十分懒惰而不愿意花15个小时到洞穴中去寻找这种蓝色的矿石。你再次使用植物来帮助你面对这个难题。青金草会缓慢生长直到成熟收获。当青金草被收获时奇术使会得到一些青金石与一粒种子。
 
 tc.research_name.TB.RainbowCacti=彩虹仙人掌
@@ -296,7 +296,7 @@ tb.rec.rainCacti.page.0.gt=魔法不总是严格而且富有逻辑性的，毕�
 
 tc.research_name.TB.Metalleat=金属草
 tc.research_text.TB.Metalleat=铁有利于你的健康
-tb.rec.metalleat.page.0=有时候奇术使在处理矿石的时候需要Metallum源质，他会使用一个铁锭。有时候奇术使在制作物品的时候需要Metallum源质，他需要更多的铁锭。你终于找到了一个避免这个噩梦的方法。在坩埚中将一些Metallum源质，Victus源质注入小麦种子中，你终于创造出了一种新的植物。它会像普通小麦一样生长，但是在最后的阶段会变得粗糙和金属化。收获它们将会获得铁粒。然而，这个研究向你提出了更多的问题，你需要更加深入的研究……直到你意识到你不能用相同的方法获得神秘金属。
+tb.rec.metalleat.page.0=有时候奇术使在处理矿石的时候需要Metallum源质，他会使用一个铁锭。有时候奇术使在制作物品的时候需要Metallum源质，他需要更多的铁锭。你终于找到了一个避免这个噩梦的方法。在坩埚中将一些Metallum源质，Victus源质注入小麦种子中，你终于创造出了一种新的植物。它会像普通小麦一样生长，但是在最后的阶段会变得粗糙和金属化。收获它们将会获得铁粒。然而，这个研究向你提出了更多的问题，你需要更加深入的研究……直到你意识到你不能用相同的方法获得奇术金属。
 
 tc.research_name.TB.Lucrite=炼金草
 tc.research_text.TB.Lucrite=贪婪是好事吗？
@@ -304,7 +304,7 @@ tb.rec.lucrite.page.0=你进一步研究了金属草，然后用类似的方法�
 
 tc.research_name.TB.Aurelia=灵气花
 tc.research_text.TB.Aurelia=植物的长者
-tb.rec.aurelia.page.0=在所有的神秘研究中，你一定为一种源质的缺乏而恼怒不已，那就是Auram源质。在神秘物品的制作和使用中，它都是一种极其重要的源质，但是为了获得灵气源质奇术使往往需要破坏珍贵的灵气节点或者冒着危险去下界猎杀小精灵。然而你使用你的植物知识找到了一种方法获得Auram源质而不用做这些令人难过的事。
+tb.rec.aurelia.page.0=在所有的奇术研究中，你一定为一种源质的缺乏而恼怒不已，那就是Auram源质。在奇术物品的制作和使用中，它都是一种极其重要的源质，但是为了获得灵气源质奇术使往往需要破坏珍贵的灵气节点或者冒着危险去下界猎杀小精灵。然而你使用你的植物知识找到了一种方法获得Auram源质而不用做这些令人难过的事。
 tb.rec.aurelia.page.1=当这种植物沐浴在月光之下的时候，它会打开它的花瓣让月光进入，就像被月光所供养一样。然而由于世界中的空气，这样的事情仅仅会在满月发生。它会偶尔掉落它富含Auram源质的花瓣，让奇术使得以在它附近的地面上找到。但是，这种植物仅仅能用月光使之成长。
 
 tc.research_name.TB.Redlon=红石瓜
@@ -377,13 +377,13 @@ tc.research_name.TB.Spike.Iron=铁钉
 tc.research_text.TB.Spike.Iron=疼！
 tb.rec.spikeIron.page.0=大多数时候奇术使只是想安静地独自进行研究，然而僵尸们并不这么听话。当然，门有时候已经足够了，但是有些奇术使还想给它们一些教训。很遗憾奇术并没有提供一种被动的方法杀死敌人……然而你成功的创造出了一种方块，它能够伤害任何站在它上方的生物，但是它同样会撕碎生物的掉落物。也许以后会有解决这个问题的方法……奇术使会发现当钉子杀死生物之后，会被它们的血污所覆盖，要清除这些血污你需要使用魔力布匹来擦拭钉子。当然，魔力布匹会被血污弄脏，但是你可以把它放进坩埚进行清洁。
 
-tc.research_name.TB.Spike.Thaumic=神秘钉
+tc.research_name.TB.Spike.Thaumic=奇术钉
 tc.research_text.TB.Spike.Thaumic=魔法分解
 tb.rec.spikeThaumic.page.0=你已经成功使用充满魔力的金属改进了你的钉子。这些新钉子更加锋利，会更快的杀死站在它上方的蠢蛋。它们摧毁敌人时也会更加小心，并不会摧毁敌人的掉落物。它们也会对红石信号产生反应，因此它们在有红石信号时并不会伤害任何人。
 
 tc.research_name.TB.Spike.Void=虚空钉
 tc.research_text.TB.Spike.Void=它们冷酷而且残忍
-tb.rec.spikeVoid.page.0=你成功的将那从黑暗中制作出的奇怪金属应用到了你的钉子上。这些钉子变得极度危险，甚至可以瞬间杀死任何它们上方的生物。它们也像神秘钉一样不会摧毁掉落物，相同的红石信号敏感性。但是钉子会更加精准的摧毁它们的敌人，因此会像你亲手杀死它们一样掉落经验和要素球。由于钉子是由虚空金属制成，因此它们并不会伤害被虚空金属所保护的生物。
+tb.rec.spikeVoid.page.0=你成功的将那从黑暗中制作出的奇怪金属应用到了你的钉子上。这些钉子变得极度危险，甚至可以瞬间杀死任何它们上方的生物。它们也像奇术钉一样不会摧毁掉落物，相同的红石信号敏感性。但是钉子会更加精准的摧毁它们的敌人，因此会像你亲手杀死它们一样掉落经验和要素球。由于钉子是由虚空金属制成，因此它们并不会伤害被虚空金属所保护的生物。
 
 tc.research_name.TB.BloodyRobes=血腥奇术使法袍
 tc.research_text.TB.BloodyRobes=血玫瑰正在绽放
@@ -413,9 +413,9 @@ tc.research_text.TB.Foci.Activation=远程连接
 tb.rec.actFoci.page.0=当你研究了镜子传送物品的能力之后，你通过逻辑向前推进——如果镜子能够传送简单的力量和图像呢？然而，这并不简单，因此你需要制作一个法杖核心来解决这个问题。这个法杖核心的工作原理十分简单——奇术使需要使用它潜行右击需要的方块位置，然后这个坐标会被记录在核心中。之后你只需要简单右击储存的坐标你就会回到那里了！然而这个距离限制在32以内。一些不寻常的物品也会因为太重而并不能产生互动，因此并不能让它们离开奇术使太远。
 tb.rec.actFoci.page.1=<LINE>§l           能效升级 §r<LINE>所有等级可用。这个升级会增加核心10距离的限制。但是并不会在未加载的区块中生效！
 
-tc.research_name.TB.AdvAlc=神秘炼金炉
+tc.research_name.TB.AdvAlc=奇术炼金炉
 tc.research_text.TB.AdvAlc=让火焰更旺盛一些吧
-tb.rec.advAlc.page.0=你对炼金炉的速度已经忍无可忍了。你相信一定有一种方法可以让这该死的东西提高效率！当然，接上更多的风箱可能有帮助，但是那也只是杯水车薪。如果你能用风之魔力来操控炉火边的风箱会怎么样呢？结果炉子急剧升温，很快就熔成了一堆没用的破烂。但是你成功使用神秘金属提高了炉子的抗热性！结果你得到了一个功能和普通炼金炉一样的炉子，但它有2倍的速度！不过，加速仅在炉子使用源动之焰作为燃料时才能实现。它还可以接上风箱来进一步提升它的速度。
+tb.rec.advAlc.page.0=你对炼金炉的速度已经忍无可忍了。你相信一定有一种方法可以让这该死的东西提高效率！当然，接上更多的风箱可能有帮助，但是那也只是杯水车薪。如果你能用风之魔力来操控炉火边的风箱会怎么样呢？结果炉子急剧升温，很快就熔成了一堆没用的破烂。但是你成功使用奇术金属提高了炉子的抗热性！结果你得到了一个功能和普通炼金炉一样的炉子，但它有2倍的速度！不过，加速仅在炉子使用源动之焰作为燃料时才能实现。它还可以接上风箱来进一步提升它的速度。
 
 tc.research_name.TB.CryingObs=尖叫黑曜石
 tc.research_text.TB.CryingObs=永远不会实现
@@ -432,7 +432,7 @@ tc.research_name.TB.EntityDec=实体解构器
 tc.research_text.TB.EntityDec=活生生的知识
 tb.rec.eDec.page.0=有时候奇术使会需要更多的知识来继续他的研究。当然，它可以探索这个世界或者使用解构工作台，但是还有其他方法吗？你已经成功创造了一个设备，它能够缓慢杀死它上面的生物，然后把得到的知识直接送入你的脑子中。成为它的'拥有者'也十分简单，只需要将他放入世界中然后点击它。然而知识传输是有距离限制的，如果距离太远，这些传送功率过大的知识有可能会损害你的心理健康。
 
-tc.research_name.TB.GoldenOak=神秘树木学
+tc.research_name.TB.GoldenOak=奇术树木学
 tc.research_text.TB.GoldenOak=啃食树皮的知识
 tb.rec.goldenOak.page.0=除了芦苇和花朵之外。还有许多植物也能被赋予魔力从而产生新的奇迹。树木蕴含着巨大的潜力，但其兼任的本质使他们对普通的魔力注入具有抗性。不过，注魔的力量足以突破这个限制！为了验证这个猜想，你创造了一颗黄金橡树，这种树能够像普通橡树一样生长，但若是结出苹果，但是这些苹果会金光闪闪！遗憾的是，附魔金苹果过于沉重，它的树枝承受不了。
 tb.rec.goldenOak.page.1=这棵树被贪婪源质所浸染，自私地紧抓着生命不放。它掉落的树苗比普通树木少，将阳光和水分都据为己有。由于魔法异常（注：这是GTNH独有的特性），它的树叶在被剪刀采集时不会正常掉落。使用带有精准采集附魔的工具可以正常收集树叶，但你会失去收获金苹果的机会。
@@ -505,22 +505,22 @@ tc.research_name.TB.Relocator=扩展奥术悬浮台
 tc.research_text.TB.Relocator=向前和向后
 tb.rec.relocator.page.0=自从你发明了奥术悬浮台，你一直在思考，为什么不能把它放在墙里？然后你发现了一个稍稍改进奥术悬浮台的方法，因此现在你可以把它放在墙上或者天花板上了。而且，通过轻微改变配方，使用源动之炎代替闪耀之光，你得到了一个与之前功能相反的设备，它将会把所有东西拉向它而不是推开。这两个设备由于与奥术悬浮台使用相同的工作原理，因此它们也具有同样的特性，并且遵循同样的限制。
 
-tc.research_name.TB.ThaumicAnvil=神秘铁砧
+tc.research_name.TB.ThaumicAnvil=奇术金属铁砧
 tc.research_text.TB.ThaumicAnvil=为什么他们从没想过？
-tb.rec.thaumicAnvil.page.0=你已经烦透了那些铁砧，它们仅仅在敲击几下之后就碎了并且像黑洞一样吸收你的经验！因此你使用了神秘金属的知识制作了一个更好的神秘铁砧，它的耐久性大大改善了并且能够保持完整的功能！<BR>神秘铁砧当然不是一个普通的铁砧，它能够比普通铁砧吸收更多的生命力量，能把铁砧能够进行加工的等级上限提升到60。你在它上面进行物品修复时，并不会受到消耗惩罚，每一次修复的消耗都像第一次修复那样！
+tb.rec.thaumicAnvil.page.0=你已经烦透了那些铁砧，它们仅仅在敲击几下之后就碎了并且像黑洞一样吸收你的经验！因此你使用了奇术金属的知识制作了一个更好的奇术金属铁砧，它的耐久性大大改善了并且能够保持完整的功能！<BR>奇术金属铁砧当然不是一个普通的铁砧，它能够比普通铁砧吸收更多的生命力量，能把铁砧能够进行加工的等级上限提升到60。你在它上面进行物品修复时，并不会受到消耗惩罚，每一次修复的消耗都像第一次修复那样！
 
 tc.research_name.TB.VoidAnvil=虚空金属砧
 tc.research_text.TB.VoidAnvil=修复乘以修复
-tb.rec.voidAnvil.page.0=尽管神秘铁砧已经十分优秀了，但是它也会损坏。可能不会损坏的非常快，但是它终究还是会坏的。然而当你解锁了虚空金属之后得到了一个想法，为什么不用它们来制作一个铁砧呢？这个结果是……十分有趣的。<BR>首先，你所制作的这个铁砧保持了虚空金属的基本特性——自我修复，因此铁砧会自动的修复自己的损伤。但是虚空金属砧也具有不同的特性，不论你在它上面进行何种工作，不论是修复，改名或者使用附魔书，它都只吸取7级的经验。
-tb.rec.voidAnvil.page.1=虚空金属砧像神秘铁砧一样也不会有多次修复惩罚。<BR>当你修复你的工具时，你发现了一些虚空金属流入了你的工具裂缝之中，但是那并没有什么可担心的，不是吗？
+tb.rec.voidAnvil.page.0=尽管奇术金属铁砧已经十分优秀了，但是它也会损坏。可能不会损坏的非常快，但是它终究还是会坏的。然而当你解锁了虚空金属之后得到了一个想法，为什么不用它们来制作一个铁砧呢？这个结果是……十分有趣的。<BR>首先，你所制作的这个铁砧保持了虚空金属的基本特性——自我修复，因此铁砧会自动的修复自己的损伤。但是虚空金属砧也具有不同的特性，不论你在它上面进行何种工作，不论是修复，改名或者使用附魔书，它都只吸取7级的经验。
+tb.rec.voidAnvil.page.1=虚空金属砧像奇术金属铁砧一样也不会有多次修复惩罚。<BR>当你修复你的工具时，你发现了一些虚空金属流入了你的工具裂缝之中，但是那并没有什么可担心的，不是吗？
 
 tc.research_name.TB.EnderSapling=末影树
 tc.research_text.TB.EnderSapling=末地的记忆
-tb.rec.enderTree.page.0=你成功的将末地的知识与神秘自然中的树知识结合在一起。这棵注入了末地能量的树会把它脚下的普通方块变为末地之物——末地石与黑曜石。末影人你会被吸引至其树冠下聚集，或许是把它当作逃离默地的理想通道了。其他末地生物也可能会出现，但不用担心——末影龙不会来的。用它的原木做的木板非常稳定，拥有极高的爆炸抗性。
+tb.rec.enderTree.page.0=你成功的将末地的知识与奇术自然中的树知识结合在一起。这棵注入了末地能量的树会把它脚下的普通方块变为末地之物——末地石与黑曜石。末影人你会被吸引至其树冠下聚集，或许是把它当作逃离默地的理想通道了。其他末地生物也可能会出现，但不用担心——末影龙不会来的。用它的原木做的木板非常稳定，拥有极高的爆炸抗性。
 
 tc.research_name.TB.NetherSapling=下界树
 tc.research_text.TB.NetherSapling=烈焰升起！
-tb.rec.netherTree.page.0=你成功的将地狱门的知识与神秘树结合在了一起。结果你得到了一种新的树木，它能在它脚下打开一个微小的地狱门——这些裂隙足以将周围的方块腐化为对应的下界变种。偶尔还会有些下届生物从这些隐蔽的传送门中溜出。该树木的原木和树叶具有下界岩特性：既不会被烧毁也不会引燃周围，且一旦被点燃，火焰将永不熄灭。
+tb.rec.netherTree.page.0=你成功的将地狱门的知识与奇术树结合在了一起。结果你得到了一种新的树木，它能在它脚下打开一个微小的地狱门——这些裂隙足以将周围的方块腐化为对应的下界变种。偶尔还会有些下届生物从这些隐蔽的传送门中溜出。该树木的原木和树叶具有下界岩特性：既不会被烧毁也不会引燃周围，且一旦被点燃，火焰将永不熄灭。
 
 tc.research_name.TB.PeacefulSapling=和平树
 tc.research_text.TB.PeacefulSapling=更多生命
@@ -581,7 +581,7 @@ item.tb.bracelet.name=手镯
 item.tb.bracelet.iron=铁手镯
 item.tb.bracelet.gold=金手镯
 item.tb.bracelet.greatwood=宏伟之木手镯
-item.tb.bracelet.thaumium=神秘手镯
+item.tb.bracelet.thaumium=奇术金属手镯
 item.tb.bracelet.silverwood=银树手镯
 item.tb.bracelet.reed=甘蔗手镯
 item.tb.bracelet.bone=白骨手镯
@@ -705,9 +705,9 @@ tc.research_name.TB.Bracelet.Greatwood=宏伟之木手镯
 tc.research_text.TB.Bracelet.Greatwood=这是一个存根
 tb.rec.bracelet.greatwood.page.0=就像可以做成一根魔杖一样，宏伟之木也可以用来制作手镯。它可以轻易的得到比金手镯更高的Vis容限并且具有和金手镯相同的Vis减免。
 
-tc.research_name.TB.Bracelet.Thaumium=神秘手镯
+tc.research_name.TB.Bracelet.Thaumium=奇术金属手镯
 tc.research_text.TB.Bracelet.Thaumium=香奈儿的魔法
-tb.rec.bracelet.thaumium.page.0=就像可以做成一根魔杖一样，神秘金属也可以用来制作手镯。并且神秘手镯具有比金手镯更高的Vis容限并且具有更高的Vis减免。
+tb.rec.bracelet.thaumium.page.0=就像可以做成一根魔杖一样，奇术金属也可以用来制作手镯。并且奇术金属手镯具有比金手镯更高的Vis容限并且具有更高的Vis减免。
 
 tc.research_name.TB.Bracelet.Silverwood=银树手镯
 tc.research_text.TB.Bracelet.Silverwood=神奇而且纯净

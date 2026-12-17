@@ -56,7 +56,7 @@ item.EMT.crushedOreAmber.name=粉碎琥珀矿
 item.EMT.purifiedOreAmber.name=纯净的粉碎琥珀矿
 item.EMT.crushedOreCinnabar.name=粉碎朱砂矿
 item.EMT.purifiedOreCinnabar.name=纯净的粉碎朱砂矿
-item.EMT.thaumiumPlate.name=神秘板
+item.EMT.thaumiumPlate.name=奇术金属板
 item.EMT.lightningSummoner.name=雷电碎片
 item.EMT.featherMesh.name=织羽
 item.EMT.glue.name=黏合剂
@@ -66,7 +66,7 @@ item.EMT.cardboard.name=硬纸板
 item.EMT.featherGluedCardboardWing.name=纸板羽翼
 item.EMT.denseIronSheet.name=致密铁片
 item.EMT.taintedFeather.name=腐化羽毛
-item.EMT.thaumiumWing.name=神秘强化羽翼
+item.EMT.thaumiumWing.name=奇术金属强化羽翼
 item.EMT.uumatterDrop.name=结晶UU物质液滴
 item.EMT.draconicSchematic.name=[弃用]龙芯图纸
 item.EMT.wyvernSchematic.name=[弃用]双足飞龙核心图纸
@@ -84,7 +84,7 @@ item.EMT.boots.traveller.nano.name=纳米旅行者之靴
 item.EMT.boots.traveller.quantum.name=量子旅行者之靴
 item.EMT.scribingtools.electric.name=电子笔与墨
 item.EMT.wing.feather.name=黏合纸板羽翼
-item.EMT.wing.thaumium.name=神秘强化羽翼
+item.EMT.wing.thaumium.name=奇术金属强化羽翼
 item.EMT.wing.nano.name=纳米羽翼
 item.EMT.wing.quantum.name=量子羽翼
 ic2.EMT.quantum.name=注魔量子胸甲
@@ -92,12 +92,12 @@ item.EMT.chestplates.infusedQuantum.name=注魔量子胸甲
 item.EMT.hammer.broken.name=破损的雷神之锤
 item.EMT.hammer.name=雷神之锤
 item.EMT.hammer.electric.name=高压雷神之锤
-item.EMT.drill.thaumium.name=神秘钻头
+item.EMT.drill.thaumium.name=奇术金属钻头
 item.EMT.chainsaw.diamond.name=钻石链锯
-item.EMT.chainsaw.thaumium.name=神秘链锯
+item.EMT.chainsaw.thaumium.name=奇术金属链锯
 item.EMT.omnitool.iron.name=铁制钻锯
 item.EMT.omnitool.diamond.name=钻石钻锯
-item.EMT.omnitool.thaumium.name=神秘钻锯
+item.EMT.omnitool.thaumium.name=奇术金属钻锯
 item.EMT.chainsaw.stream.name=奔雷电锯
 item.EMT.drill.rockbreaker.name=岩石粉碎者
 item.EMT.hoeofgrowth.electric.name=电子句芒锄
@@ -204,17 +204,17 @@ emt.tag.Electric Cloud=闪耀之光?
 emt.text.Electric Cloud.1=所有奇术使(除了血腥邪徒,我猜)享受着魔法火焰：闪耀之光的光明和温暖,不是么? 你决定将其变得更...有活力.很好,你成功了.<BR><BR>你创造了一种新的魔法火焰—雷云之光.它与普通闪耀之光类似,但它是紫色的并且在它周围生成淡紫色的闪电.要使其电子化,你需要手持强化充电电池(或更高级的)右键闪耀之光.
 emt.text.Electric Cloud.2=<IMG>emt:textures/researches/electric_cloud.png:0:0:255:255:0.6</IMG>
 
-emt.rsname.Thaumium Drill=神秘钻头
+emt.rsname.Thaumium Drill=奇术金属钻头
 emt.tag.Thaumium Drill=魔法式采矿
-emt.text.Thaumium Drill=你已发现了一种向神秘力量注入普通电子的方法.将神秘材料融入钻石产生了一个能快速采集石头的高性能工具<BR><BR>尽管神秘板是十分有用并强力的材料,它还不能与铱相比.它更像是一个过渡工具.<BR><BR>这个工具不是最强的,但你觉得你未来能升级它.
+emt.text.Thaumium Drill=你已发现了一种向奇术力量注入普通电子的方法.将奇术材料融入钻石产生了一个能快速采集石头的高性能工具<BR><BR>尽管奇术金属板是十分有用并强力的材料,它还不能与铱相比.它更像是一个过渡工具.<BR><BR>这个工具不是最强的,但你觉得你未来能升级它.
 
-emt.rsname.Thaumium Chainsaw=神秘链锯
+emt.rsname.Thaumium Chainsaw=奇术金属链锯
 emt.tag.Thaumium Chainsaw=以魔法之力来砍树木和御敌
-emt.text.Thaumium Chainsaw=你发现了一个将神秘力量融入钻石电锯的方法,使得它能更快的砍伐树并储存更多电力.然而这种改良并不是没有缺陷的:在加入这些材料的过程中,电锯失去了处理树叶,草堆和伤害动物的能力.<BR><BR>你觉得不远的未来你还能升级这个工具.
+emt.text.Thaumium Chainsaw=你发现了一个将奇术力量融入钻石电锯的方法,使得它能更快的砍伐树并储存更多电力.然而这种改良并不是没有缺陷的:在加入这些材料的过程中,电锯失去了处理树叶,草堆和伤害动物的能力.<BR><BR>你觉得不远的未来你还能升级这个工具.
 
 emt.rsname.Electric Goggles=电子揭示护目镜
 emt.tag.Electric Goggles=两侧的顶尖技术
-emt.text.Electric Goggles=你已发现了一种用纯电子设备观测灵气的方法,这意味着你不必再消耗神秘的能量.你现在可以制作出一副能被充电的揭示护目镜,你能像之前那样用它观测节点.为了给电路提供空间并保护敏感的vis感知电路你需要一个钻石头盔,这也提供了额外的护甲保护.
+emt.text.Electric Goggles=你已发现了一种用纯电子设备观测灵气的方法,这意味着你不必再消耗奇术的能量.你现在可以制作出一副能被充电的揭示护目镜,你能像之前那样用它观测节点.为了给电路提供空间并保护敏感的vis感知电路你需要一个钻石头盔,这也提供了额外的护甲保护.
 
 emt.rsname.Nanosuit Goggles of Revealing=纳米揭示护目镜
 emt.tag.Nanosuit Goggles of Revealing=高级眼部防护
@@ -232,9 +232,9 @@ emt.rsname.Diamond Omnitool=钻石钻锯
 emt.tag.Diamond Omnitool=万能的工具
 emt.text.Diamond Omnitool=铁制钻锯的发现让你试着将同样的结合用在一些更强力的设备上.你已发现了一种结合钻石电锯和电钻的方法,结果得到了一个拥有砍树和挖矿并御敌的工具,同时保持着钻石工具的特性.由于钻石在被制成电钻电锯这样的工具后很难被重塑,所以你将需要一点魔法的力量来融合它们.
 
-emt.rsname.Thaumium Omnitool=神秘钻锯
-emt.tag.Thaumium Omnitool=神秘的复合工具
-emt.text.Thaumium Omnitool=在创作了钻石钻锯和铁钻锯之后,下一步就是用在神秘材料上了.不幸的是,这不是一个容易事,你发现了一种结合神秘电钻和神秘电锯的方法,而得到了一个有挖矿和砍树能力的工具.这些工具已被注入魔力.你不确定下次注入时将会发生什么.
+emt.rsname.Thaumium Omnitool=奇术金属钻锯
+emt.tag.Thaumium Omnitool=奇术金属复合工具
+emt.text.Thaumium Omnitool=在创作了钻石钻锯和铁钻锯之后,下一步就是用在奇术材料上了.不幸的是,这不是一个容易事,你发现了一种结合奇术金属电钻和奇术金属电锯的方法,而得到了一个有挖矿和砍树能力的工具.这些工具已被注入魔力.你不确定下次注入时将会发生什么.
 
 emt.rsname.Explosion Focus=法杖核心：爆炸
 emt.tag.Explosion Focus=请在开阔处使用
@@ -248,7 +248,7 @@ emt.rsname.Shield Focus=法杖核心：护盾
 emt.tag.Shield Focus=结界张开
 emt.text.Shield Focus=通过对便携式洞穴的试验,你已发现了更多关于在多次元空间移动物体的方法.你相信你能反过来使用,从异次元召唤出一些方块来在各种危险情况下保护你.注意在使用这个核心将这些方块带入我们的次元时,将会从次元出现的地方转置任何方块,不会再返还.而且在盾牌方块存在时你将无法移动.
 
-emt.rsname.Wand Focus: Maintenance=神秘维护
+emt.rsname.Wand Focus: Maintenance=奇术维护
 emt.tag.Wand Focus: Maintenance=有了魔法谁还需要工具箱？
 emt.text.Wand Focus: Maintenance=在深入研究了设备的机械特性之后,你终于做到了,发现了一种可以在修理中使用vis的方法.<BR>在纯粹的进步面前,几座爆炸的超净间算什么?现在你可以摆脱那些卑鄙的世俗工具了...
 
@@ -278,11 +278,11 @@ emt.text.Aer Generator=你已经发现了蕴藏在风中的巨大能量,并试�
 
 emt.rsname.Chainsaw of the Stream=奔雷电锯
 emt.tag.Chainsaw of the Stream=你只需要一个劲的砍树
-emt.text.Chainsaw of the Stream=在研究了奔雷斧和神秘电锯后,你试着将它们两者的能力结合,得到了一个能轻松砍完一棵树的电子工具.
+emt.text.Chainsaw of the Stream=在研究了奔雷斧和奇术金属电锯后,你试着将它们两者的能力结合,得到了一个能轻松砍完一棵树的电子工具.
 
 emt.rsname.Drill of the Rockbreaker=岩石粉碎者
 emt.tag.Drill of the Rockbreaker=疯狂挖矿
-emt.text.Drill of the Rockbreaker=在研究了炽心镐,后土铲和神秘电钻后,你试着将他们的能力结合而得到一个能开采3X3X1区域材料的电子工具,开采十分迅速.<BR><BR>这个非凡的设备能通过右击找出最近的矿物,当然那会消耗一些电力.
+emt.text.Drill of the Rockbreaker=在研究了炽心镐,后土铲和奇术金属电钻后,你试着将他们的能力结合而得到一个能开采3X3X1区域材料的电子工具,开采十分迅速.<BR><BR>这个非凡的设备能通过右击找出最近的矿物,当然那会消耗一些电力.
 
 emt.rsname.Shield Block=护盾方块
 emt.tag.Shield Block=魔法保护
@@ -324,9 +324,9 @@ emt.rsname.Diamond Chainsaw=钻石链锯
 emt.tag.Diamond Chainsaw=更硬，更好，更快，更强
 emt.text.Diamond Chainsaw=你不知道为何用钻石升级电锯就像钻石升级电钻那样的想法从未出现在脑海中.这个升级使得电锯能储存更多的电力并且更快的破坏方块.
 
-emt.rsname.Thaumium Plate=神秘板
-emt.tag.Thaumium Plate=神秘锭的工业处理
-emt.text.Thaumium Plate=就如每个电子工程师所知道的，板材是许多设备的基础。我们知道把神秘锭压制成板材将会是把魔法方便地融入工具的必要途径，但这让魔法学院的魔法师们十分心烦。他们不愿意让我们对珍贵的金属材料瞎捣鼓。你可以像所示的那样制作出这些贵重的板材，或是在金属成型机内制作，只需要一个神秘锭，但别让那些恼火的魔法师们看见。
+emt.rsname.Thaumium Plate=奇术金属板
+emt.tag.Thaumium Plate=奇术金属锭的工业处理
+emt.text.Thaumium Plate=就如每个电子工程师所知道的，板材是许多设备的基础。我们知道把奇术金属锭压制成板材将会是把魔法方便地融入工具的必要途径，但这让魔法学院的魔法师们十分心烦。他们不愿意让我们对珍贵的金属材料瞎捣鼓。你可以像所示的那样制作出这些贵重的板材，或是在金属成型机内制作，只需要一个奇术金属锭，但别让那些恼火的魔法师们看见。
 
 emt.rsname.Macerating Native Ore Clusters=矿簇粉碎工艺
 emt.tag.Macerating Native Ore Clusters=增加你的矿物产量
@@ -350,7 +350,7 @@ emt.text.Electric Scribing Tools=你不想再杀墨鱼了.因此你研究出了�
 
 emt.rsname.Etheral Processor=天域加工机
 emt.tag.Etheral Processor=天空如此湛蓝...
-emt.text.Etheral Processor=在你为了处理众多矿物而开发炼狱熔炉的地狱能量后，你脑子中出现了一些完全不同的想法。现在你使用名为"古德"的力量，来自天空和叫做天堂的这些。这个天域加工机使得每个冶炼的产物双倍，并且有10%的几率产生一个神秘粒作为奖励。你知道他有两个缺点：尽管它使冶炼产物双倍，但这也要双倍于一个物品的冶炼时间。并且由于它是高级魔法的发明，一些普通的冶炼合成会失效。你相信圆石不能在这个奇妙的机器里被烧成石头。
+emt.text.Etheral Processor=在你为了处理众多矿物而开发炼狱熔炉的地狱能量后，你脑子中出现了一些完全不同的想法。现在你使用名为"古德"的力量，来自天空和叫做天堂的这些。这个天域加工机使得每个冶炼的产物双倍，并且有10%的几率产生一个奇术金属粒作为奖励。你知道他有两个缺点：尽管它使冶炼产物双倍，但这也要双倍于一个物品的冶炼时间。并且由于它是高级魔法的发明，一些普通的冶炼合成会失效。你相信圆石不能在这个奇妙的机器里被烧成石头。
 
 emt.rsname.Water Infused Solar Panels=水注魔太阳能
 emt.tag.Water Infused Solar Panels=该死又下雨了!
@@ -414,13 +414,13 @@ emt.rsname.Feather Wings=羽毛羽翼
 emt.tag.Feather Wings=在动漫里才会起效...
 emt.text.Feather Wings=把羽毛黏上硬纸板再做成翅膀的形状听着是个好主意.至少,你可以按住空格键在空中推动自己.虽然不是太明显但会起效.但在水下和下雨天使用翅膀听起来可不好.摔落伤害减免:25%.
 
-emt.rsname.Thaumium Reinforced Wings=神秘强化羽翼
+emt.rsname.Thaumium Reinforced Wings=奇术金属强化羽翼
 emt.tag.Thaumium Reinforced Wings=好多了
-emt.text.Thaumium Reinforced Wings=注入魔力的神秘锭是众所周知的.因此,用神秘锭来强化你的纸板翼是个好主意.按住空格键会将你推得更高,如果一直按住则会缓慢下降.潜行则会快速下降.摔落伤害减免:50%.
+emt.text.Thaumium Reinforced Wings=注入魔力的奇术金属锭是众所周知的.因此,用奇术金属锭来强化你的纸板翼是个好主意.按住空格键会将你推得更高,如果一直按住则会缓慢下降.潜行则会快速下降.摔落伤害减免:50%.
 
 emt.rsname.Nanosuit Wings=纳米羽翼
 emt.tag.Nanosuit Wings=纳米大法好!
-emt.text.Nanosuit Wings=利用神秘锭将魔法与纳米科技结合到你的飞行翼上..听着很符合逻辑.现在你可以推的比之前还要高,按住空格下落的也比之前要慢.摔落伤害减免:75%.
+emt.text.Nanosuit Wings=利用奇术金属锭将魔法与纳米科技结合到你的飞行翼上..听着很符合逻辑.现在你可以推的比之前还要高,按住空格下落的也比之前要慢.摔落伤害减免:75%.
 
 emt.rsname.Quantum Wings=量子羽翼
 emt.tag.Quantum Wings=量子科技

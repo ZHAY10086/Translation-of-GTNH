@@ -26,10 +26,10 @@ tm.command.thaumicmachina.error.is_present=所持法杖已安装该强化。
 tm.command.thaumicmachina.error.is_absent=所持法杖未安装该强化。
 
 # Creative tab
-itemGroup.thaumicMachina=神秘力学
+itemGroup.thaumicMachina=奇术力学
 
 # Thaumonomicon tab
-tc.research_category.THAUMIC_MACHINA_CAT=神秘力学
+tc.research_category.THAUMIC_MACHINA_CAT=奇术力学
 
 # Thaumonomicon entry description prefix
 tm.research.prefix.concept=概念
@@ -96,7 +96,7 @@ tm.research.page.ESS_STUDIES.2=通过研究源质的基本构成，你发现源�
 # Wand Studies
 tm.research.name.WAND_STUDIES=法杖研究
 tm.research.desc.WAND_STUDIES=重新定义'技术突破'一词
-tm.research.page.WAND_STUDIES.1=法杖是你在神秘世界跋山涉水过程中所仰赖的技术。考虑到法杖如此的强大与可靠，你开始深入研究它。<BR>通过研究你的法杖，它们如何运作，它们是如何被创造出来的，以及主要是如何强化它们，你得出的结论是这种你至今一直依赖的技术似乎在基础上就未完成。你认为通过进一步研究，你可以找到升级并最终完善你的法杖的方法。
+tm.research.page.WAND_STUDIES.1=法杖是你在奇术世界跋山涉水过程中所仰赖的技术。考虑到法杖如此的强大与可靠，你开始深入研究它。<BR>通过研究你的法杖，它们如何运作，它们是如何被创造出来的，以及主要是如何强化它们，你得出的结论是这种你至今一直依赖的技术似乎在基础上就未完成。你认为通过进一步研究，你可以找到升级并最终完善你的法杖的方法。
 
 # Wand Augmentation
 tm.research.name.WAND_AUGMENTATION=法杖强化基础
@@ -112,8 +112,8 @@ tm.research.page.WAND_AUGMENTATION_CHARGE_BUFFER.1=对法杖存储实际vis方�
 # Wand Augmentation: Vis Channel
 tm.research.name.WAND_AUGMENTATION_VIS_CHANNEL=法杖强化：Vis隧道
 tm.research.desc.WAND_AUGMENTATION_VIS_CHANNEL=条条大路通罗马
-tm.research.page.WAND_AUGMENTATION_VIS_CHANNEL.1=你对法杖的研究表明，使用更好的杖端材料可以提高引导vis的效率。为此你花了大量时间和心思来寻找合适的新材料，但如果你能从现有材料中榨取更多效率呢？你最新的发现表明，大部分损耗都来自杖芯与杖端之间的传输。加入专门的神秘锭-水银通道来连接两者，可以形成低阻通路，从而有效降低法杖使用时的vis消耗。
-tm.research.page.WAND_AUGMENTATION_VIS_CHANNEL.3=在法杖上安装此强化后，杖端的vis消耗将在基础上乘以90%。例如，神秘杖端的vis消耗倍率为90%，安装此强化后将变为81%。来自装备、饰品和权杖的额外vis减免会在此效果之后正常计算。
+tm.research.page.WAND_AUGMENTATION_VIS_CHANNEL.1=你对法杖的研究表明，使用更好的杖端材料可以提高引导vis的效率。为此你花了大量时间和心思来寻找合适的新材料，但如果你能从现有材料中榨取更多效率呢？你最新的发现表明，大部分损耗都来自杖芯与杖端之间的传输。加入专门的奇术金属锭-水银通道来连接两者，可以形成低阻通路，从而有效降低法杖使用时的vis消耗。
+tm.research.page.WAND_AUGMENTATION_VIS_CHANNEL.3=在法杖上安装此强化后，杖端的vis消耗将在基础上乘以90%。例如，奇术金属杖端的vis消耗倍率为90%，安装此强化后将变为81%。来自装备、饰品和权杖的额外vis减免会在此效果之后正常计算。
 
 # Wand Augmentation: Tainted Core
 tm.research.name.WAND_AUGMENTATION_TAINTED_CORE=法杖强化：腐化核心
@@ -130,7 +130,7 @@ tm.research.page.WAND_AUGMENTATION_TAINT_CAPPING.3=将这个强化应用到法�
 tm.research.name.WAND_AUGMENTATION_CONTACT_DISCHARGE=法杖强化：接触放能
 tm.research.desc.WAND_AUGMENTATION_CONTACT_DISCHARGE=Vis武器化
 tm.research.page.WAND_AUGMENTATION_CONTACT_DISCHARGE.1=你对血腥教徒们的发现进行的研究获得了一定的收获。当物体被vis穿过原子晶格时，vis在晶格中感应出魔子。这不是什么新鲜事，但随之而来的是，如果vis穿过的速度足够快并且足够致密，那么就会造成vis变异成为热动能，从而剧烈振动晶格。在生物体内，这会引起一些痛苦。
-tm.research.page.WAND_AUGMENTATION_CONTACT_DISCHARGE.3=将这个强化应用到法杖中将使其在击中实体时造成2心伤害，同时消耗法杖中所有种类vis0.15点。此伤害可以穿过通常护甲，但某些神秘类保护和附魔可能可以抵消此伤害。
+tm.research.page.WAND_AUGMENTATION_CONTACT_DISCHARGE.3=将这个强化应用到法杖中将使其在击中实体时造成2心伤害，同时消耗法杖中所有种类vis0.15点。此伤害可以穿过通常护甲，但某些奇术类保护和附魔可能可以抵消此伤害。
 
 # Life and Living
 tm.research.name.LIFE=生命与生物

@@ -4,8 +4,8 @@ language.code=zh_CN
 
 # Miscellaneous strings
 # -- Updater strings. Please try to keep these to one line if possible.
-thaumicinsurgence.versioning.newVersion=有新版本神秘革命可用: %s
-thaumicinsurgence.versioning.critical=神秘革命已准备好关键更新: %s - 请更新!
+thaumicinsurgence.versioning.newVersion=有新版本奇术革命可用: %s
+thaumicinsurgence.versioning.critical=奇术革命已准备好关键更新: %s - 请更新!
 thaumicinsurgence.versioning.clickDownload=点击打开下载页面. 悬停获取更新信息.
 thaumicinsurgence.config.category.general=常规
 thaumicinsurgence.config.category.general.tooltip=常规mod配置
@@ -13,7 +13,7 @@ thaumicinsurgence.config.category.debug=Debug
 thaumicinsurgence.config.category.debug.tooltip=启用debug和/或信息性消息的选项
 thaumicinsurgence.config.category.modules=模组
 thaumicinsurgence.config.category.modules.tooltip=启用或禁用整合的选项
-tc.research_category.THAUMICINSURGENCE=神秘革命
+tc.research_category.THAUMICINSURGENCE=奇术革命
 
 tc.research_name.TI_InfusionIntercepter=注魔截流者
 tc.research_text.TI_InfusionIntercepter=太哈人了，我[搞成]了什么？
@@ -66,4 +66,4 @@ item.ItemThaumicInterfacer.name=狂人透镜
 
 
 
-itemGroup.Thaumic Insurgence=神秘革命
+itemGroup.Thaumic Insurgence=奇术革命

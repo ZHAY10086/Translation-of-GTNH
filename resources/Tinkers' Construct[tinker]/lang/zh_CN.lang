@@ -1003,8 +1003,8 @@ material.slime.ability=黏滑
 material.steel=钢
 material.stone=石
 material.stone.ability=石缚
-material.thaumium=神秘
-material.thaumium.ability=神秘
+material.thaumium=奇术金属
+material.thaumium.ability=奇术
 material.wood=木
 material.wood.display=木
 
@@ -1155,9 +1155,9 @@ modifier.toolstation.SilkTouch=精准采集
 modifier.toolstation.SlimySoles=黏滑鞋子
 modifier.toolstation.Smite=亡灵杀手
 modifier.toolstation.Stealth=隐身
-modifier.toolstation.ThaumicSenses=神秘感知
+modifier.toolstation.ThaumicSenses=奇术感知
 modifier.toolstation.Triple-Jump=三重跳
-modifier.toolstation.ThaumicVision=神秘视觉
+modifier.toolstation.ThaumicVision=奇术视觉
 modifier.toolstation.WaterWalk=水上行走
 
 modifier.tooltip.Main=工具强化槽：
@@ -1180,9 +1180,9 @@ modifier.tooltip.Silky=精准采集
 modifier.tooltip.SlimySoles=黏滑鞋子
 modifier.tooltip.Smite=亡灵杀手
 modifier.tooltip.Stealth=隐身
-modifier.tooltip.ThaumicSenses=神秘感知
+modifier.tooltip.ThaumicSenses=奇术感知
 modifier.tooltip.Triple-Jump=三重跳
-modifier.tooltip.ThaumicVision=神秘视觉
+modifier.tooltip.ThaumicVision=奇术视觉
 modifier.tooltip.Water-Walking=水上行走
 
 tile.LavaTank.name=焦黑储罐

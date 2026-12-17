@@ -53,7 +53,7 @@ tile.enchantedEarth.name=魔法泥土
 item.comb.name=蜂窝
 comb.mundane=平凡蜂窝
 comb.molten=熔融蜂窝
-comb.occult=神秘蜂窝
+comb.occult=奇术蜂窝
 comb.otherworldly=异域蜂窝
 comb.transmuted=蜕变蜂窝
 comb.paper=纸质蜂窝
@@ -635,8 +635,8 @@ classification.gem=宝石
 classification.gem.description=汇聚宝石于蜂窝中的蜜蜂.|Apinomicon
 classification.transmuting=多变
 classification.transmuting.description=对于这个大家族的蜜蜂来说,真实,似乎是一个并不稳定的存在.|Apinomicon
-classification.thaumic=神秘
-classification.thaumic.description=和很多神秘力量亲和的蜜蜂.|Apinomicon
+classification.thaumic=奇术
+classification.thaumic.description=和很多奇术力量亲和的蜜蜂.|Apinomicon
 classification.fleshy=肉块
 classification.fleshy.description=透过不明机制,这种蜜蜂可以大量产出动物的肉.而且,它们看起来也是食用肉|Apinomicon
 classification.alchemical=炼金
@@ -648,12 +648,12 @@ classification.botanical.description=作为那些平凡的蜜蜂的一支变种,
 
 tc.aspect.tempus=时间，须臾，永远
 tc.aspect.help.tempus=时间流逝
-tc.research_category.MAGICBEES=神秘养蜂学
+tc.research_category.MAGICBEES=奇术养蜂学
 
 
-tc.research_name.MB_Root=神秘养蜂学
+tc.research_name.MB_Root=奇术养蜂学
 tc.research_text.MB_Root=[MB] 向蜂群中加一点活力。
-tc.research_page.MB_Root.1=欢迎来到神秘养蜂学的世界！作为一个饲养魔法蜜蜂的新人，在跳进这个大坑前还是要了解些注意事项。正如你的神秘养蜂使修行学园录取通知书所提到的那样， 有几种新的可用工具在等待你的发现。这些工具包括一些林业工具的增强版，每种工具都有其特别的性质，此外还有几种新的蜂箱框架。<LINE> 你或许会发现还有一些新的可用蜜蜂等待你的发现---如果你能哄它们在特定环境下定居的话。林业的写字台会帮你找出那些蜜蜂，然后你就成为了
+tc.research_page.MB_Root.1=欢迎来到奇术养蜂学的世界！作为一个饲养魔法蜜蜂的新人，在跳进这个大坑前还是要了解些注意事项。正如你的奇术养蜂使修行学园录取通知书所提到的那样， 有几种新的可用工具在等待你的发现。这些工具包括一些林业工具的增强版，每种工具都有其特别的性质，此外还有几种新的蜂箱框架。<LINE> 你或许会发现还有一些新的可用蜜蜂等待你的发现---如果你能哄它们在特定环境下定居的话。林业的写字台会帮你找出那些蜜蜂，然后你就成为了
 tc.research_page.MB_Root.2=你的前辈羡慕嫉妒恨的对象，准确的说，那些不会使用魔法的同行羡慕嫉妒恨的对象。另外别忘了给野外出现的新蜜蜂品种记笔记：这些笔记将会帮助你发现这些小蜜蜂的新的血统。
 
 tc.research_name.MB_LoreFragment=知识碎片
@@ -666,11 +666,11 @@ tc.research_page.MB_FrameMagic.1=这魔法框架是你平时所使用的普通�
 
 tc.research_name.MB_Scoop=奥法捕虫网
 tc.research_text.MB_Scoop=[MB] 轻拿轻放。
-tc.research_page.MB_Scoop.1=普通的捕虫网很不耐用，而且易碎。作为神秘养蜂学的权威，你完全可以做得更好。以神秘锭打造手柄，再以一定量秩序源质织网，你的新捕虫网从此拥有了三倍耐久！<BR> 另外，这个设备中的神秘锭成分使它可以接受修复附魔。
+tc.research_page.MB_Scoop.1=普通的捕虫网很不耐用，而且易碎。作为奇术养蜂学的权威，你完全可以做得更好。以奇术金属锭打造手柄，再以一定量秩序源质织网，你的新捕虫网从此拥有了三倍耐久！<BR> 另外，这个设备中的奇术金属锭成分使它可以接受修复附魔。
 
 tc.research_name.MB_Grafter=奥法剪枝器
 tc.research_text.MB_Grafter=[MB] 每次都会有树苗哦。
-tc.research_page.MB_Grafter.1=简易的剪枝工具不仅无用还很脆弱，虽然定型剪枝工具确实好用，但绿宝石的稀有程度让它的获取相当令人恼火。那么解决方案是什么？ 自己动手做！<BR> 由神秘锭打造的奥法剪枝工具，和神秘锭打造的奥法捕虫网一样，更坚固，还可附魔，绝对是基础林业员工具的不二选择。但还是有一条使用警告，尽管它可以被附以修复附魔，它不寻常的性质决定了它依旧不是一个耐用的工具。
+tc.research_page.MB_Grafter.1=简易的剪枝工具不仅无用还很脆弱，虽然定型剪枝工具确实好用，但绿宝石的稀有程度让它的获取相当令人恼火。那么解决方案是什么？ 自己动手做！<BR> 由奇术金属锭打造的奥法剪枝工具，和奇术金属锭打造的奥法捕虫网一样，更坚固，还可附魔，绝对是基础林业员工具的不二选择。但还是有一条使用警告，尽管它可以被附以修复附魔，它不寻常的性质决定了它依旧不是一个耐用的工具。
 
 tc.research_name.MB_EssenceLife=虚假之命源质
 tc.research_text.MB_EssenceLife=[MB] 冠以他名的玫瑰……
@@ -686,7 +686,7 @@ tc.research_page.MB_EssenceArmor.1=由护甲源质蒸馏而来， 加以永久�
 
 tc.research_name.MB_EssenceUnstable=变换不定源质
 tc.research_text.MB_EssenceUnstable=[MB] 不定之中的确定
-tc.research_page.MB_EssenceUnstable.1=自然造就了它的不稳定， 变换不定源质可以只影响那些平时稳定的生物的系统，让那些系统不再那么可靠。尽管大多数时候这的确不怎么好，神秘养蜂使们却已经发现，将蜂箱暴露在这种源质下会有双重效果：一方面蜜蜂工作速度加快，另一方面后代发生突变的概率也有了一定提高。
+tc.research_page.MB_EssenceUnstable.1=自然造就了它的不稳定， 变换不定源质可以只影响那些平时稳定的生物的系统，让那些系统不再那么可靠。尽管大多数时候这的确不怎么好，奇术养蜂使们却已经发现，将蜂箱暴露在这种源质下会有双重效果：一方面蜜蜂工作速度加快，另一方面后代发生突变的概率也有了一定提高。
 
 tc.research_name.MB_EssenceTime=迷失之时源质
 tc.research_text.MB_EssenceTime=[MB] 没有须臾喜欢永远
@@ -704,7 +704,7 @@ tc.research_name.MB_VisAuraProvider=灵气蜂箱增幅器
 tc.research_text.MB_VisAuraProvider=[MB] Vis?Bis如何？
 tc.research_page.MB_VisAuraProvider.1=向罕见花粉中注以灵气，并与黄金结合，便可制造出一种不寻常的晶体，若给这种晶体提供一些节点里的Vis，它就可以创造出一个充能灵气场，籍此调节魔法蜂箱周围的环境，并自然地把蜜蜂吸引过来。<LINE>§3水§0 CV将使突变率翻倍<BR>§8火§0 CV将使寿命减半<BR>§6风§0 CV将使产量翻倍
 
-tc.research_name.MB_ApimancersDrainer=神秘养蜂人的沥水器
+tc.research_name.MB_ApimancersDrainer=奇术养蜂人的沥水器
 tc.research_text.MB_ApimancersDrainer=你的皇后能用多久？
 tc.research_page.MB_ApimancersDrainer.1=养蜂人的沥水器是养蜂领域的创新装置，旨在从蜜蜂的生命力中提取源质。 它被放置在养蜂场的下方，与上方的养蜂场建立直接连接。<BR>要确定它所产生的源质类型，需要用所需的源质对沥水器进行调谐。<BR>一旦调谐好，沥水器就会将蜂后的生命能量转化为所选的源质……
 
@@ -714,7 +714,7 @@ tc.research_page.MB_ScoopVoid.1=虚空金属是种奇怪的东西，现在该看
 
 tc.research_name.MB_GrafterVoid=虚空剪枝器
 tc.research_text.MB_GrafterVoid=扭曲的杨柳
-tc.research_page.MB_GrafterVoid.1=毫无疑问，神秘锭是一种极好的材料，但你最近发现的虚空金属，在随后的实验中显示出了在工具材料方面的巨大前景。 纤巧的剪枝器与拥有自我修复能力的虚空金属，看起来是一对最佳拍档。 <BR>与奥法剪枝器类似，虚空剪枝器同样脆弱。
+tc.research_page.MB_GrafterVoid.1=毫无疑问，奇术金属锭是一种极好的材料，但你最近发现的虚空金属，在随后的实验中显示出了在工具材料方面的巨大前景。 纤巧的剪枝器与拥有自我修复能力的虚空金属，看起来是一对最佳拍档。 <BR>与奥法剪枝器类似，虚空剪枝器同样脆弱。
 
 
 

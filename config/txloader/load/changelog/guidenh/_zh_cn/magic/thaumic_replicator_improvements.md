@@ -1,6 +1,6 @@
 ---
 navigation:
-  title: 神秘复制器改进
+  title: 奇术复制器改进
   parent: magic.md
   icon: ThaumicExploration:replicator
 categories:
@@ -9,7 +9,7 @@ author: koolkrafter5
 date: 2026-06-09
 ---
 
-# 神秘复制器改进
+# 奇术复制器改进
 
 <ItemLink id="ThaumicExploration:replicator"/> <ItemImage id="ThaumicExploration:replicator"/> 获得了大量改进：
 

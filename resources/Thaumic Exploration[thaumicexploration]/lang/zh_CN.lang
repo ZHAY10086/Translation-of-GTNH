@@ -46,7 +46,7 @@ item.thaumicexploration:discountRing:5.name=混沌指环
 tc.aspect.Necromantic Energy=亡灵的力量
 
 ----Creative Tab----
-itemGroup.thaumicExploration=神秘探险
+itemGroup.thaumicExploration=奇术探险
 
 ----Death Messages----
 death.attack.witherMask=%1$s因%2$s枯萎了
@@ -147,7 +147,7 @@ tile.thaumicexploration:thinkTankJar.name=冥想之缸
 tile.thaumicexploration:everfullUrn.name=无尽之壶
 tile.thaumicexploration:everburnUrn.name=炼狱之壶
 tile.thaumicexploration:crucibleSouls.name=灵魂坩埚
-tile.thaumicexploration:replicator.name=神秘复制器
+tile.thaumicexploration:replicator.name=奇术复制器
 tile.thaumicexploration:trashJar.name=泯灭之罐
 tile.thaumicexploration:soulBrazier.name=灵魂火盆
 tile.boundJar.name=绑定罐子
@@ -197,7 +197,7 @@ te.text.TENTACLERING.1=你找到了一种方法利用从研究腐化之地所得
 --Discount Rings
 te.name.DISCOUNTRINGS=碎片指环
 te.tag.DISCOUNTRINGS=Vis减免
-te.text.DISCOUNTRINGS.1=你发现一种方法减免法杖合成所需的源质。只需将你在地下找到的神秘碎片雕琢为指环的形式，再给它们施予魔力。<BR><BR>可以制作六种初始源质对应的指环。如果你一次性装备两个指环。那么它们的减免效果就会叠加。
+te.text.DISCOUNTRINGS.1=你发现一种方法减免法杖合成所需的源质。只需将你在地下找到的奇术金属碎片雕琢为指环的形式，再给它们施予魔力。<BR><BR>可以制作六种初始源质对应的指环。如果你一次性装备两个指环。那么它们的减免效果就会叠加。
 
 --Thaumostatic Stabilizer
 te.name.STABILIZERBELT=奥法加护腰带
@@ -207,7 +207,7 @@ te.text.STABILIZERBELT.1=利用类似奥法缰绳中发现的技术，你做出�
 --Floating Candles
 te.name.FLOATCANDLE=浮空蜡烛
 te.tag.FLOATCANDLE=羽加迪姆 勒维奥萨
-te.text.FLOATCANDLE.1=你总觉得油脂蜡烛还缺点什么……<BR>利用在魔法学校所学，配合风之碎片，施上一点魔法，让它们看着更舒服些。<BR>浮空蜡烛能直接放置在半空中，无需支撑。这些蜡烛缓慢上下浮动，让空间变得更为神秘。<BR><BR>不幸的是，这些蜡烛对注魔似乎毫无作用。你确信在不远的将来可以解决这个问题。
+te.text.FLOATCANDLE.1=你总觉得油脂蜡烛还缺点什么……<BR>利用在魔法学校所学，配合风之碎片，施上一点魔法，让它们看着更舒服些。<BR>浮空蜡烛能直接放置在半空中，无需支撑。这些蜡烛缓慢上下浮动，让空间变得更为奇术。<BR><BR>不幸的是，这些蜡烛对注魔似乎毫无作用。你确信在不远的将来可以解决这个问题。
 
 --Flesh Curing
 te.name.FLESHCURE=腐肉炼制
@@ -223,7 +223,7 @@ TO BE IMPLEMENTED: The brains also serve as a bait for zombified creatures, when
 --Think Tank
 te.name.THINKTANK=冥想之缸
 te.tag.THINKTANK=书是人类进步的阶梯
-te.text.THINKTANK.1=自动化研究的探索最终结束了。你发现净化的僵尸之脑能提供极好的研究协助。把几个连同一些神秘设备放入罐子中提供充足的书就能产生一定量的知识碎片。这个系统并不完美，并且所提供的书也在过程中消耗掉了。
+te.text.THINKTANK.1=自动化研究的探索最终结束了。你发现净化的僵尸之脑能提供极好的研究协助。把几个连同一些奇术设备放入罐子中提供充足的书就能产生一定量的知识碎片。这个系统并不完美，并且所提供的书也在过程中消耗掉了。
 te.text.THINKTANK.2=冥想之缸有着很特别的放置要求。要创建一个工作的冥想之缸，你必须将它放在书架上，以它为中心3x3x3范围内没有其它占位的东西除了书架。注意安装冥想之缸的时候不需要用到法杖。
 
 --Chest Sealing
@@ -234,13 +234,13 @@ te.text.CHESTSEAL.1=将普通的油脂制成的封蜡浸泡在各种源质的混
 --Jar Sealing
 te.name.JARSEAL=罐子封蜡
 te.tag.JARSEAL=源质，无处不在的源质
-te.text.JARSEAL.1=通过调整油脂封蜡浸泡的源质混合来探究源质的神秘性，使你能绑定源质容器，尤其是，源质罐子。就像之前的封蜡一样，罐子封蜡也能染色并且有无限制的网络数量。<BR><BR>如何创建网络参见箱子封蜡绑定相关页面。注意只有空的罐子才能绑定。你无法绑定虚空罐子或是标签罐子。<BR><BR>封蜡罐子有比未贴标签的罐子强，比标签罐子弱的吸力。
+te.text.JARSEAL.1=通过调整油脂封蜡浸泡的源质混合来探究源质的奇术性质，使你能绑定源质容器，尤其是，源质罐子。就像之前的封蜡一样，罐子封蜡也能染色并且有无限制的网络数量。<BR><BR>如何创建网络参见箱子封蜡绑定相关页面。注意只有空的罐子才能绑定。你无法绑定虚空罐子或是标签罐子。<BR><BR>封蜡罐子有比未贴标签的罐子强，比标签罐子弱的吸力。
 
 --Everfull Urn
 te.name.URN=无尽之壶
 te.tag.URN=似曾相识……
-te.text.URN.1=你在研究中读到了许多关于'无尽之壶'的东西，一个由伟大的奇术使Azanor创作的神秘装置，作为一个无限水源而工作。你终于做出了一个能那样工作并有其他功能的装置。<BR><BR>你的无尽之壶不仅可以装满无限桶水，它也能从顶部用管道导出水到外部容器。你的壶也能主动填满附近的坩埚，给着火的玩家灭火。
-te.text.URN.1B=你在研究中读到了许多关于'无尽之壶'的东西，一个由伟大的奇术使Azanor创作的神秘装置，作为一个无限水源而工作。你终于做出了一个能那样工作并有其他功能的装置。<BR><BR>你的无尽之壶不仅可以装满无限桶水，它也能从顶部用管道导出水到外部容器。你的壶也能主动填满附近的坩埚，给着火的玩家灭火。<BR><BR>若是你选择涉猎植物魔法的话，这个壶也能主动填满附近的花药台。
+te.text.URN.1=你在研究中读到了许多关于'无尽之壶'的东西，一个由伟大的奇术使Azanor创作的奇术装置，作为一个无限水源而工作。你终于做出了一个能那样工作并有其他功能的装置。<BR><BR>你的无尽之壶不仅可以装满无限桶水，它也能从顶部用管道导出水到外部容器。你的壶也能主动填满附近的坩埚，给着火的玩家灭火。
+te.text.URN.1B=你在研究中读到了许多关于'无尽之壶'的东西，一个由伟大的奇术使Azanor创作的奇术装置，作为一个无限水源而工作。你终于做出了一个能那样工作并有其他功能的装置。<BR><BR>你的无尽之壶不仅可以装满无限桶水，它也能从顶部用管道导出水到外部容器。你的壶也能主动填满附近的坩埚，给着火的玩家灭火。<BR><BR>若是你选择涉猎植物魔法的话，这个壶也能主动填满附近的花药台。
 
 
 
@@ -253,13 +253,13 @@ te.text.BURN.1=在研究无尽之壶之后，你找到一种生成熔岩的方�
 --Crucible of Souls
 te.name.CRUCSOULS=灵魂坩埚
 te.tag.CRUCSOULS=注意：远离儿童。
-te.text.CRUCSOULS.1=你已发现了一种方法利用从未开发过的源质来源-活的生物。给炼金炉注入多种神秘药剂和精确数量的源质，就做出了一个灵魂坩埚，一个会搜寻附近的生物并缓慢抽取它们生命力的装置，最后一击时抽取出源质。这个过程的代价就是消除了生物正常的掉落物。产生的源质能用管道在除了顶部以外的面导出。
+te.text.CRUCSOULS.1=你已发现了一种方法利用从未开发过的源质来源-活的生物。给炼金炉注入多种奇术药剂和精确数量的源质，就做出了一个灵魂坩埚，一个会搜寻附近的生物并缓慢抽取它们生命力的装置，最后一击时抽取出源质。这个过程的代价就是消除了生物正常的掉落物。产生的源质能用管道在除了顶部以外的面导出。
 te.text.CRUCSOULS.2=灵魂坩埚十分不稳定，且有很大的概率将一些源质转为咒波或是分解为低级源质。你得在出现问题前做些处理咒波的准备。<BR><BR>你给它装上了基础的保护措施使得这个装置不会攻击人类，但请让你的宠物远离。魔法魔像也应不。
 
 --Replicator
-te.name.REPLICATOR=神秘复制器
+te.name.REPLICATOR=奇术复制器
 te.tag.REPLICATOR=等价交换
-te.text.REPLICATOR.1=你能用炼金炉把方块分解为源质，现在你找到了一种方法反其道而行。你做出了一个用源质就能复制简单建筑方块的装置。<BR><BR>手持方块右击神秘复制器，就能设定模板。再用法杖右击启动复制器。带上揭示之护目镜就能看到复制器需要哪些源质，就像注魔那样由附近的罐子提供源质。
+te.text.REPLICATOR.1=你能用炼金炉把方块分解为源质，现在你找到了一种方法反其道而行。你做出了一个用源质就能复制简单建筑方块的装置。<BR><BR>手持方块右击奇术复制器，就能设定模板。再用法杖右击启动复制器。带上揭示之护目镜就能看到复制器需要哪些源质，就像注魔那样由附近的罐子提供源质。
 te.text.REPLICATOR.2=这些源质就会将模板设定的方块塑造出来。再次启动复制前需要取下造出的方块。右击会取下复制器上的任何方块，再次右击将会重置模板。<BR><BR>这个过程也能自动进行，用红石信号开启复制和漏斗导出方块。
 
 --Amber Wand Core
@@ -290,12 +290,12 @@ te.text.ROD_BREAD.1=Bonjour（法语你好）！昨天，你给我买了太多�
 --Sojourner's Wand Cap
 te.name.CAP_SOJOURNER=寄生杖端
 te.tag.CAP_SOJOURNER=灵性杖端
-te.text.CAP_SOJOURNER.1=即便有了法杖充能基座，充能仍然是个烦心事。需要经过安装充能基座和在附近放置节点的过程。你做出了个特别的杖端，被拿在手上时它会像法杖充能基座那样被动从周围的节点中抽取Vis。<BR><BR>这个杖端在传输Vis上能力介于金杖端和神秘杖端之间。
+te.text.CAP_SOJOURNER.1=即便有了法杖充能基座，充能仍然是个烦心事。需要经过安装充能基座和在附近放置节点的过程。你做出了个特别的杖端，被拿在手上时它会像法杖充能基座那样被动从周围的节点中抽取Vis。<BR><BR>这个杖端在传输Vis上能力介于金杖端和奇术金属杖端之间。
 
 --Mechanist's Wand Cap
 te.name.CAP_MECHANIST=机械杖端
 te.tag.CAP_MECHANIST=机械师的法杖端
-te.text.CAP_MECHANIST.1=广泛研究了节点，你意识到你已经到了除改良法杖本身提升传输速度外别无他法的地步。做出了一个能比普通杖端更快从节点解构并吸收Vis的杖端，结合了机械与魔法。<BR><BR>这个杖端在传输Vis上能力介于金杖端和神秘杖端之间。
+te.text.CAP_MECHANIST.1=广泛研究了节点，你意识到你已经到了除改良法杖本身提升传输速度外别无他法的地步。做出了一个能比普通杖端更快从节点解构并吸收Vis的杖端，结合了机械与魔法。<BR><BR>这个杖端在传输Vis上能力介于金杖端和奇术金属杖端之间。
 
 --Wispy Dreamcatcher
 te.name.DREAMCATCHER=纤细的捕梦网
@@ -335,7 +335,7 @@ te.text.COMETBOOTS.1=旅行者之靴很快，不过你认为它还有提升的�
 --Runic Boots
 te.name.RUNICBOOTS=符文元素之靴
 te.tag.RUNICBOOTS=保护和机动，一个都不能少
-te.text.RUNICBOOTS.1=想办法将旅行者之靴与符文护甲融合很简单，现在你准备在它的升级版上做些同样的事情。那就是终极版的靴子，提供了机动性与保护力的融合。<BR>只要将符文的魔力加上一点神秘的能量赋予流星之靴或者彗星之靴，你就做出了一个有着符文护甲强度和你所选靴子的机动性的升级版。
+te.text.RUNICBOOTS.1=想办法将旅行者之靴与符文护甲融合很简单，现在你准备在它的升级版上做些同样的事情。那就是终极版的靴子，提供了机动性与保护力的融合。<BR>只要将符文的魔力加上一点奇术的能量赋予流星之靴或者彗星之靴，你就做出了一个有着符文护甲强度和你所选靴子的机动性的升级版。
 
 --Enhanced Runic Armor
 te.name.ENHANCEDRUNICARMOR=增强符文护甲
@@ -360,4 +360,4 @@ te.text.TAINTBASICS.1=有时候，奇术会变得糟糕可怖。奇迹变成了�
 te.text.TAINTBASICS.2=腐化之地能在自然界发现，但也会因糊涂的奇术使放着咒波污染淤塞太久而生成。可以通过紫色的纤维和亮紫色的茎辨别。放着不管的话，腐化之地就会一点点向外扩张卷须污染越来越多的周边地区。泥土变为黏稠，泥泞的腐化土壤同时树木和其它自然材料被纤维缓慢覆盖，变为随时可能瓦解或溶解为黏浆的不完全的硬壳包裹物。
 
 # NEI
-te.nei.replicator=神秘复制
+te.nei.replicator=奇术复制

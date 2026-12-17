@@ -28,7 +28,7 @@ navigation:
 它带来的耳语、幻觉与身体异变,也可能成为发现<Color color="#B7A0D6">邪术学</Color>的契机.
 
 邪术学涉及虚空金属、元始魔力与外域探索,并与荒古炼金炉、元始杖芯及后续灵宝研究相联系.
-GTNH 中的**神秘扭曲学(Warp Theory)**扩展了扭曲事件,也提供了处理永久扭曲的手段.
+GTNH 中的**奇术扭曲学(Warp Theory)**扩展了扭曲事件,也提供了处理永久扭曲的手段.
 
 ## 扭曲的来源与类型
 
@@ -113,9 +113,9 @@ GTNH 的igi提供了直接查看扭曲的方法,当然你也可以用以下方�
 
 肥皂需要持续使用到动作结束.批量处理粘性扭曲时,在净化之水中使用更节省材料.
 
-**神秘革命的肥皂**
+**奇术革命的肥皂**
 
-神秘革命(Thaumic Insurgence)提供了进一步的净化手段：
+奇术革命(Thaumic Insurgence)提供了进一步的净化手段：
 
 - <ItemLink id="thaumicinsurgence:item.ItemSanitySoapAlpha" showIcon="left" />(祛邪肥皂 α)：同样清除临时扭曲并有概率减少 1 点粘性扭曲,基础成功率提高到 50%；配合扭曲守护与净化之水可达到 100%.
 
@@ -312,7 +312,7 @@ boss房大门
 
 **虚空金属**
 
-邪术揭谛与神秘锭研究之后,可以继续研究虚空金属.<ItemLink id="Thaumcraft:ItemResource:17" showIcon="left" />参与制造<ItemLink id="Thaumcraft:ItemResource:16" showIcon="left" />,还会被用于邪术之眼、符文石板和多种附属设备.
+邪术揭谛与奇术金属锭研究之后,可以继续研究虚空金属.<ItemLink id="Thaumcraft:ItemResource:17" showIcon="left" />参与制造<ItemLink id="Thaumcraft:ItemResource:16" showIcon="left" />,还会被用于邪术之眼、符文石板和多种附属设备.
 
 虚空金属的发展方向包括：
 
@@ -350,7 +350,7 @@ boss房大门
 
 巫术学的<ItemLink id="WitchingGadgets:item.WG_PrimordialGlove" showIcon="left" />能够容纳节点,并利用节点为镶嵌的蕴魔宝石补充能量.其插槽会稳定宝石,使用后通过回充继续利用宝石能力.
 
-珍珠还参与高级指环、元始装备,以及神秘视界、污秽魔法等附属内容.<br>
+珍珠还参与高级指环、元始装备,以及奇术视界、污秽魔法等附属内容.<br>
 不同路线会消耗相当多的源质和高级材料,持续取得珍珠之后可以分别发展生产设备、工具与防护.
 
 ### 元始节点操纵

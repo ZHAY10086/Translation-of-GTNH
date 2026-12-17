@@ -260,13 +260,13 @@ tile.arcane.10.desc=优秀奇术使的象征石
 tile.arcane.11.desc=邪术裂隙石
 
 #Thaumium
-tile.chisel.thaumium.name=神秘方块
-tile.thaumium.0.desc=錾制神秘方块
+tile.chisel.thaumium.name=奇术金属块
+tile.thaumium.0.desc=錾制奇术金属块
 tile.thaumium.1.desc=图腾刻纹
-tile.thaumium.2.desc=神秘砖块
-tile.thaumium.3.desc=小方砖神秘方块
-tile.thaumium.4.desc=晶格式神秘方块
-tile.thaumium.5.desc=木镶板神秘方块
+tile.thaumium.2.desc=奇术金属砖块
+tile.thaumium.3.desc=小方砖奇术金属块
+tile.thaumium.4.desc=晶格式奇术金属块
+tile.thaumium.5.desc=木镶板奇术金属块
 
 #Tallow
 tile.chisel.tallow.name=油脂方块

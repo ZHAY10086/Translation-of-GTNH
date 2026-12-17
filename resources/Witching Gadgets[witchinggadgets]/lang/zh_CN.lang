@@ -15,12 +15,12 @@ tile.WG_StoneDevice.blastFurnace.name=炼狱高炉
 tile.WG_WoodenDevice.name=木制设备
 tile.WG_WoodenDevice.spinningWheel.name=纺车
 tile.WG_WoodenDevice.loom.name=织机
-tile.WG_WoodenDevice.snowGen.name=神秘造雪机
-tile.WG_WoodenDevice.iceGen.name=神秘制冰机
-tile.WG_WoodenDevice.cobbleGen.name=神秘造石机
+tile.WG_WoodenDevice.snowGen.name=奇术造雪机
+tile.WG_WoodenDevice.iceGen.name=奇术制冰机
+tile.WG_WoodenDevice.cobbleGen.name=奇术造石机
 tile.WG_WoodenDevice.armorStand.name=衣架
 tile.WG_WoodenDevice.cuttingTable.name=切割台
-tile.WG_WoodenDevice.saunaStove.name=神秘桑拿炉
+tile.WG_WoodenDevice.saunaStove.name=奇术桑拿炉
 tile.WG_WoodenDevice.labelLibrary.name=要素标记库
 
 tile.WG_MetalDevice.name=金属设备
@@ -47,7 +47,7 @@ tile.WG_CustomAir.name=微光
 item.WG_Material.name=原料
 item.WG_Material.threadSimple.name=纱线
 item.WG_Material.threadGold.name=金丝线
-item.WG_Material.threadThaumium.name=神秘丝线
+item.WG_Material.threadThaumium.name=奇术金属丝线
 item.WG_Material.clothSpace.name=宽纺布匹
 item.WG_Material.clothGolden.name=黄金布匹
 item.WG_Material.clothBewitched.name=秘法布匹
@@ -73,8 +73,8 @@ item.WG_Bag.void.name=虚空口袋
 item.WG_Bag.ender.name=末影口袋
 item.WG_Bag.hungry.name=饕餮口袋
 
-item.WG_ThaumiumShears.name=神秘剪刀
-item.WG_MagicFood.name=神秘食物
+item.WG_ThaumiumShears.name=奇术金属剪刀
+item.WG_MagicFood.name=奇术食物
 item.WG_MagicFood.sweetwart.name=糖渍下界疣
 item.WG_MagicFood.nethercake.name=下界蛋糕
 item.WG_MagicFood.brainjerky.name=僵脑肉干
@@ -139,7 +139,7 @@ wg.title.crimsonPraetor=§6血腥主教
 item.WG_Baubles.ringLuck.name=贪婪指环
 item.WG_Baubles.ringSniper.name=狙击指环
 
-item.WG_ScanCamera.name=神秘相机
+item.WG_ScanCamera.name=奇术相机
 
 item.WG_CrystalFlask.name=水晶容器
 
@@ -255,13 +255,13 @@ witchinggadgets_research_text.ETHEREALWALL=[WG]隐藏在视野中
 witchinggadgets_research_page.ETHEREALWALL.1=对奥术石块的附魔稍加改动就有了一个有趣的发现。只要给这种新石块提供红石信号，就会让它§o无形化§r，让你能直接穿墙而过。<BR>这也会影响到与它相连的其他虚无砖块。
 witchinggadgets_research_page.ETHEREALWALL.2=其次，你能将它伪装成大部分常见的方块。只手持方块右击，它就会被替换成那个方块的材质。空手潜行右击则会移除伪装。（它只能接受普通渲染的方块。原版的透明度有效，但奇术工艺的琥珀无效，因为后者是彩色透明的，方向型贴图如原木和石英柱并不能完全支持。）
 #
-witchinggadgets_research_name.STONEEXTRUDER=神秘造石机
+witchinggadgets_research_name.STONEEXTRUDER=奇术造石机
 witchinggadgets_research_text.STONEEXTRUDER=[WG]圆石不嫌多
 witchinggadgets_research_page.STONEEXTRUDER.1=即便是奇术麻瓜也知道流动的熔岩被水冷却时会凝固成圆石。而精于魔法的家伙们可不想将时间浪费在挖石头上，因此他们想出了自动化的方法。<BR>这台机器会在内部生成圆石，破坏它并将其抛在一边或输入到相连的容器中。当容器已满或有红石信号时则会停止运行。你也可以用法杖来旋转它。
 #
-witchinggadgets_research_name.ICESOLIDIFIER=神秘造雪机
+witchinggadgets_research_name.ICESOLIDIFIER=奇术造雪机
 witchinggadgets_research_text.ICESOLIDIFIER=[WG]雪永远不嫌多
-witchinggadgets_research_page.ICESOLIDIFIER.1=通过操纵和反转神秘造石机，你发现了神秘造雪机，它基本上是相同的装置，但它确实产生了雪而不是圆石。现在去建造一个冰屋吧！<BR>你还可以用略微不同的配方制作雪球。
+witchinggadgets_research_page.ICESOLIDIFIER.1=通过操纵和反转奇术造石机，你发现了奇术造雪机，它基本上是相同的装置，但它确实产生了雪而不是圆石。现在去建造一个冰屋吧！<BR>你还可以用略微不同的配方制作雪球。
 #
 witchinggadgets_research_name.AGEINGSTONE=生长之石
 witchinggadgets_research_text.AGEINGSTONE=[WG]时光流逝
@@ -273,13 +273,13 @@ witchinggadgets_research_page.SPINNINGWHEEL.1=有不少巫师会忽视纺织的�
 witchinggadgets_research_page.SPINNINGWHEEL.2=对每个初入纺织的实践者而言，都要先做出自己的§l纺车§r。你可以用它来纺出各种纱线，普通的，精致的或是赋予魔法的。然后再将它们织成布匹，做成各种装备或魔法制品-
 witchinggadgets_research_page.SPINNINGWHEEL.r1=<IMG>witchinggadgets:textures/gui/research/spinningRecipes1.png:0:0:255:255:0.5</IMG>§l纱线§r
 witchinggadgets_research_page.SPINNINGWHEEL.r2=<IMG>witchinggadgets:textures/gui/research/spinningRecipes2.png:0:0:255:255:0.5</IMG>§l金丝线§r
-witchinggadgets_research_page.SPINNINGWHEEL.r3=<IMG>witchinggadgets:textures/gui/research/spinningRecipes3.png:0:0:255:255:0.5</IMG>§l神秘丝线§r
+witchinggadgets_research_page.SPINNINGWHEEL.r3=<IMG>witchinggadgets:textures/gui/research/spinningRecipes3.png:0:0:255:255:0.5</IMG>§l奇术金属丝线§r
 #
 
 witchinggadgets_research_name.CALCULATOR=奥术计算器
 witchinggadgets_research_text.CALCULATOR=[WG] 3-4 = 扭曲？
 witchinggadgets_research_page.CALCULATOR.1=作为一名杰出的奇术使，那些邪术知识可谓唾手可得，你也算是研究混沌的专家了……或许也是因为你缺乏数学方面的知识。但是既然有魔法能为你解决，又有谁会去自找麻烦地研究科学呢？<BR>奥术计算器能帮你解决诸多常见的计算问题。对一个有复合源质的节点使用，它就会计算其所含有的元始源质值。用在注魔矩阵上则可以获取稳定性，稳定物位置，当前注魔风险以及源质额外消耗的相关信息……
-witchinggadgets_research_page.CALCULATOR.2=§o已知最高的注魔风险来自*咳*神秘工匠*咳*，不稳定性高达15。将你的祭坛稳定性控制在那之上将会显得毫无意义。
+witchinggadgets_research_page.CALCULATOR.2=§o已知最高的注魔风险来自*咳*奇术工匠*咳*，不稳定性高达15。将你的祭坛稳定性控制在那之上将会显得毫无意义。
 #
 witchinggadgets_research_name.LABYRINTHSTRING=引路线卷
 witchinggadgets_research_text.LABYRINTHSTRING=[WG]阿里阿德涅的骄傲（希腊神话中给爱人线团帮其走出迷宫）
@@ -315,7 +315,7 @@ witchinggadgets_research_page.VOIDBAG.1=你难道不讨厌那些没用的圆石�
 
 witchinggadgets_research_name.ADVANCEDROBES=秘法布匹
 witchinggadgets_research_text.ADVANCEDROBES=[WG]魔法的反面
-witchinggadgets_research_page.ADVANCEDROBES.1=神秘§m之力§r的黑暗面蕴含着巨大的力量。稍稍使用一点那种力量，你就能织出魔法力量更强的布匹。有了这些，你就能做出更富魔力的装备了。
+witchinggadgets_research_page.ADVANCEDROBES.1=奇术的黑暗面蕴含着巨大的力量。稍稍使用一点那种力量，你就能织出魔法力量更强的布匹。有了这些，你就能做出更富魔力的装备了。
 witchinggadgets_research_page.ADVANCEDROBES.r1=<IMG>witchinggadgets:textures/gui/research/weavingRecipes4.png:0:0:255:255:0.5</IMG>§l秘法布匹§r
 #
 
@@ -428,15 +428,15 @@ witchinggadgets_research_name.ROSEVINE=玫瑰藤
 witchinggadgets_research_text.ROSEVINE=[WG]尖刺！
 witchinggadgets_research_page.ROSEVINE.1=这些带刺的植物来自某位研究植物学的奇术使。尽管算不上什么装饰物，但它们有着锋利的尖刺，生长迅猛，对于任何藏有§m沉睡§r宝藏的§m城堡§r而言都可以提供天然的保护。蔓延的藤蔓可以用剪刀采集。
 #
-witchinggadgets_research_name.SCANCAMERA=神秘相机
+witchinggadgets_research_name.SCANCAMERA=奇术相机
 witchinggadgets_research_text.SCANCAMERA=[WG]里面并没有小淘气！
 witchinggadgets_research_page.SCANCAMERA.1=镜面玻璃的研究显示，在特定情况下它不会映射图像而是储存它们。利用这一原理，你就能将旅途中所见之物的扫描信息存入玻璃板中。之后，再将这些信息转移到纸上，就能与其他奇术使分享了。
-witchinggadgets_research_page.SCANCAMERA.2=§l神秘相机§r的用法和魔导透镜类似。你可以用它来扫描物体，消耗背包中的§l镜面玻璃§r以获取§l成像底片§r。即便是先前扫描过的物体也能再次成像，但只有使用§l成像洗片§r才能获取研究点数。通过这种方式获取的点数会受到和透镜扫描相同的限制。增加所用的纸墨数量可以制作更多的成像副本。
+witchinggadgets_research_page.SCANCAMERA.2=§l奇术相机§r的用法和魔导透镜类似。你可以用它来扫描物体，消耗背包中的§l镜面玻璃§r以获取§l成像底片§r。即便是先前扫描过的物体也能再次成像，但只有使用§l成像洗片§r才能获取研究点数。通过这种方式获取的点数会受到和透镜扫描相同的限制。增加所用的纸墨数量可以制作更多的成像副本。
 #
 #SAUNASTOVE
-witchinggadgets_research_name.SAUNASTOVE=神秘桑拿炉
+witchinggadgets_research_name.SAUNASTOVE=奇术桑拿炉
 witchinggadgets_research_text.SAUNASTOVE=[WG]芬兰的魔法！
-witchinggadgets_research_page.SAUNASTOVE.1=清洁卫生以及浴场似乎成为了奇术使们的新潮流。在此之下就有了神秘桑拿炉，它会向周围的空间释放出洁净而怡人的蒸汽。<BR>沉浸在这蒸汽中时，你可以免受扭曲效果的影响，同时也有小几率减少临时扭曲值。然而这伴随着轻微的副作用，一次桑拿过后你也会倍感饥饿！<BR>炉子本身只需要水就能运行，你可以用流体容器或是管道来输入。一桶水就能让它持续运行10分钟！
+witchinggadgets_research_page.SAUNASTOVE.1=清洁卫生以及浴场似乎成为了奇术使们的新潮流。在此之下就有了奇术桑拿炉，它会向周围的空间释放出洁净而怡人的蒸汽。<BR>沉浸在这蒸汽中时，你可以免受扭曲效果的影响，同时也有小几率减少临时扭曲值。然而这伴随着轻微的副作用，一次桑拿过后你也会倍感饥饿！<BR>炉子本身只需要水就能运行，你可以用流体容器或是管道来输入。一桶水就能让它持续运行10分钟！
 witchinggadgets_research_page.SAUNASTOVE.2=如果你安装了EnviroMine，桑拿会使你口渴以及轻微的过热，但它也有助于保持神智清醒！
 
 #CRYSTALCAPSULE
@@ -687,4 +687,4 @@ witchinggadgets_research_page.THAUMICAPPLICATOR.1=
 
 tc.research_page.PRIMORDRIALPEARL.1=你开始理解如何使用元始珍珠，还发现了一种复制的方法以便日后使用。将元始珍珠锤成3枚碎片，你发现它们正在快速流失能量。应该有办法把这些碎片重新变回元始珍珠。
 tc.research_name.PRIMORDRIALPEARL=元始珍珠
-tc.research_text.PRIMORDRIALPEARL=[GT:NH]你发现一种神秘的复制方法;
+tc.research_text.PRIMORDRIALPEARL=[GT:NH]你发现了一种魔法侧的复制方法;

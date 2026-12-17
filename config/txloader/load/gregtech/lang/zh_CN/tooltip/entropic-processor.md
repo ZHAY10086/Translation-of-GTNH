@@ -6,4 +6,4 @@
 将流体或固体与魔法催化剂混合
 催化剂会被配方消耗，并在完成时返还
 {hr}
-每级{color_name:机械方块}进行{color_mechanic:一次4/4无损超频}（{color_name:神秘} = 1次无损超频）
+每级{color_name:机械方块}进行{color_mechanic:一次4/4无损超频}（{color_name:奇术金属} = 1次无损超频）

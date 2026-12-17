@@ -192,12 +192,12 @@ forbidden.research_page.FOCUSBLINK.1=啊哈。<BR><BR>有一件事情比起床�
 #
 forbidden.research_name.TAINTSHOVEL=净化铲
 forbidden.research_text.TAINTSHOVEL=犹如火热的刀子划过真正的黄油
-forbidden.research_page.TAINTSHOVEL.1=有时，清理腐化区域的最简单途径无非直接挖走它们。<BR><BR>使用银树和秩序碎片强化神秘铲，你制造出这柄能够对抗腐化的工具。净化铲能够像挖开普通泥土那样捣稀泥一般地挖开腐化后的大地。<BR><BR>手持它右击，铲子就会消耗一些耐久，净化小范围内所有的咒波黏浆和瓦斯。你就不必再用圆石来一点点处理注魔的灾难了！
+forbidden.research_page.TAINTSHOVEL.1=有时，清理腐化区域的最简单途径无非直接挖走它们。<BR><BR>使用银树和秩序碎片强化奇术金属铲，你制造出这柄能够对抗腐化的工具。净化铲能够像挖开普通泥土那样捣稀泥一般地挖开腐化后的大地。<BR><BR>手持它右击，铲子就会消耗一些耐久，净化小范围内所有的咒波黏浆和瓦斯。你就不必再用圆石来一点点处理注魔的灾难了！
 forbidden.research_page.TAINTSHOVEL.2=用这柄铲子挖开腐化的大地有几率释放出的扭曲能量，会结晶成腐化碎片。不像其余的腐化材料，水晶的形态让这种碎片稳定到能够随身携带。
 #
 forbidden.research_name.TAINTPICK=畸变镐
 forbidden.research_text.TAINTPICK=黑曜石粉碎机
-forbidden.research_page.TAINTPICK.1=向神秘镐中注入腐化的力量，你制造出一柄能凿开坚固材料的工具。<BR><BR>畸变镐能用腐化的力量侵染材料以削弱它们。材料越坚固，镐子挖走它们的效率最高。不幸的是，腐化的力量对那些较为柔软的材料影响微乎其微，换言之用它来挖软和的东西还不如徒手快。
+forbidden.research_page.TAINTPICK.1=向奇术金属镐中注入腐化的力量，你制造出一柄能凿开坚固材料的工具。<BR><BR>畸变镐能用腐化的力量侵染材料以削弱它们。材料越坚固，镐子挖走它们的效率最高。不幸的是，腐化的力量对那些较为柔软的材料影响微乎其微，换言之用它来挖软和的东西还不如徒手快。
 #
 forbidden.research_name.ROD_tainted=腐化杖柄
 forbidden.research_text.ROD_tainted=扭曲Vis容器
@@ -288,7 +288,7 @@ forbidden.research_page.WRATHCAGE.2=然而，你无法复制天然刷怪笼无�
 forbidden.research_page.WRATHCAGE.3=要使暴怒之笼与某种指定生物绑定，可以使用留影水晶右击笼子。携带空白留影水晶用妖魔之叉杀死生物能够将生物的信息烙印到水晶之中。
 #
 forbidden.research_name.FORK=妖魔之叉
-forbidden.research_text.FORK=神秘匠人之工具
+forbidden.research_text.FORK=奇术匠人之工具
 forbidden.research_page.FORK.1=你制造出一柄工具用以捣鼓数种炼狱装置。石英支撑的叉尖让妖魔之叉能够同奥术能量相谐振。<BR><BR>除了能用以调整设备，妖魔之叉用来做实用武器亦不错。<BR><BR>当你解锁了更多研究后下面几页会出现更重要的信息。
 forbidden.research_page.FORK.wc=如果用妖魔之叉杀死支持的生物类型时物品栏内有空白留影水晶，那么这种生物就会被烙印到水晶中。留影水晶可以用于暴怒之笼，以绑定某种怪物。<BR><BR>这柄叉子还能用来设置暴怒之笼使用哪种源质作为燃料。只需拿着妖魔之叉右键暴怒之笼，就能在三种不同的燃料类型中切换。
 #
@@ -402,7 +402,7 @@ forbidden.lexicon.whisperweed.0=&1细语草&0是种不开心的植物,它 总是
 forbidden.lexicon.tainthistle=腐化蓟
 forbidden.lexicon.tainthistle.0=那令人厌恶的&1腐化蓟&0原本是 生长于魔法实验后产生的腐化 物质中的植物.它会消灭掉它 能找到的一切物质,并试图 转化为Mana.因为植物学是 一项环境友好型的业务,所以 这里也没什么可以多说的.<br>&o比Spirit Vine更具有入侵性&r
 forbidden.lexicon.bloodthorn=血荆棘
-forbidden.lexicon.bloodthorn.0=源自一些令人作呕并且极度 扭曲的血魔法师的实验,  &1血荆棘&0是一种神秘红色花朵,  长期浸泡于血液之中,直到它 发展出了吞噬一切生命力的 特性.它会消耗魔力并对周围 的所有与炼金术不相配的生物 施加以极高级别的虚弱.<br>&o崖昆(Yakone)的遗产&r
+forbidden.lexicon.bloodthorn.0=源自一些令人作呕并且极度 扭曲的血魔法师的实验,  &1血荆棘&0是一种奇术红色花朵,  长期浸泡于血液之中,直到它 发展出了吞噬一切生命力的 特性.它会消耗魔力并对周围 的所有与炼金术不相配的生物 施加以极高级别的虚弱.<br>&o崖昆(Yakone)的遗产&r
 
 # Rituals
 ritual.SpiteSanity.name=暂抑扭曲

@@ -3253,7 +3253,7 @@ botania.entry.platform=奥秘平台
 botania.tagline.platform=可以穿过的伪装平台
 botania.page.platform0=将&1活木&0摆成一个十分特殊的形式能做出一种平台，对它上方未潜行的人来说才有碰撞箱。而对于其他人，就好像不在那儿一样。&4魔力脉冲&0总能无阻碍的穿过它。<br>也可以通过右击将它伪装成其他方块。
 botania.page.platform2=用&1森林法杖&0右击一个已设定的平台会将与其相连的平台都变为所点平台的设定方块，shift右击则会移除所有的设定。
-botania.page.platform1=本因叫虚无平台的但名字被取过了（神秘工匠）
+botania.page.platform1=本因叫虚无平台的但名字被取过了（奇术工匠）
 
 # -- CONJURING WITH MANA
 botania.entry.manaConjuration=魔力炼造

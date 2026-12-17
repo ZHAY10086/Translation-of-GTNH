@@ -54,7 +54,7 @@ item.ItemMaterial.4.name=咒波碎片
 item.ItemMaterial.5.name=创世碎片
 text.shard=这种神奇魔力布匹能在你的意志下弯曲
 
-item.ItemMaterial.6.name=神秘合金
+item.ItemMaterial.6.name=奇术金属合金
 item.ItemMaterial.7.name=瓶装结晶血液
 item.ItemMaterial.8.name=血腥装甲片
 
@@ -75,7 +75,7 @@ item.ItemWarpedGoggles.name=暗影揭示之护目镜
 item.ItemVoidmetalGoggles.name=虚空暗影揭示之护目镜
 
 item.ItemKatana.name=要塞之刃
-item.ItemKatana.0.name=神秘要塞之刃
+item.ItemKatana.0.name=奇术金属要塞之刃
 item.ItemKatana.1.name=虚空要塞之刃
 item.ItemKatana.2.name=暗影要塞之刃
 text.katana.inscription.0=火焰铭刻
@@ -191,7 +191,7 @@ tm.text.CRIMSONROBES.1=在对结晶血滴进行了很长一段时间的研究后
 
 tm.name.VOIDFORTRESS=虚空要塞套装
 tm.tag.VOIDFORTRESS=一切尽在掌控之中。
-tm.text.VOIDFORTRESS.1=以神秘要塞套装的发现作为基础，你对之做出了一点小小的改进。通过使用虚空锭而非神秘锭作为原材料，你不仅提升了装甲的防护能力，而且也增强了它的耐用性。<BR>当然，有的人认为将大量的虚空金属装备在身上或许会有什么不好的影响，但是世界上总有这种唧唧歪歪的阴谋主义者，无需在意。你发觉当你穿上这套衣服时，你全身都隐隐作痛，甚至深入骨髓。<BR>与神秘要塞套装相同，这种装甲也可以被各种手段增强。
+tm.text.VOIDFORTRESS.1=以奇术金属要塞套装的发现作为基础，你对之做出了一点小小的改进。通过使用虚空锭而非奇术金属锭作为原材料，你不仅提升了装甲的防护能力，而且也增强了它的耐用性。<BR>当然，有的人认为将大量的虚空金属装备在身上或许会有什么不好的影响，但是世界上总有这种唧唧歪歪的阴谋主义者，无需在意。你发觉当你穿上这套衣服时，你全身都隐隐作痛，甚至深入骨髓。<BR>与奇术金属要塞套装相同，这种装甲也可以被各种手段增强。
 
 #WARPEDGOGGLES
 
@@ -267,7 +267,7 @@ tm.text.CREATION.5=为了保护珍珠，他们创造了守卫，这保证了弱�
 tm.name.THAUMICDISASSEMBLER=奥术分解机
 tm.tag.THAUMICDISASSEMBLER=稍等片刻……
 tm.text.THAUMICDISASSEMBLER.1=据说，一个名为Aidan_Brady的人创造了一件完美的工具——原子分解机。<BR>然而，你是一个奇术使，使用魔法而非科技，但你仍然想获得这个工具。<BR>根据原子分解机遵行的世界基本法则，你能制作一种新工具——奥术分解机。<BR>(Continued)
-tm.text.THAUMICDISASSEMBLER.2=奥术分解机与原子分解机异常相似——包括外观。不过与此同时，它也有一些变化之处。<BR>奥术分解机不再具有矿脉采集功能，也没有锄头的功能。<BR>但是，因为奥术分解机由虚空金属供能，它永不磨损，并会快速自我修复。由于有神秘锭作为材料，修复耐久时需要一些混沌(Perditio)魔力。<BR>Shift+右键点击可以切换模式。
+tm.text.THAUMICDISASSEMBLER.2=奥术分解机与原子分解机异常相似——包括外观。不过与此同时，它也有一些变化之处。<BR>奥术分解机不再具有矿脉采集功能，也没有锄头的功能。<BR>但是，因为奥术分解机由虚空金属供能，它永不磨损，并会快速自我修复。由于有奇术金属锭作为材料，修复耐久时需要一些混沌(Perditio)魔力。<BR>Shift+右键点击可以切换模式。
 
 #FOCUSTIME
 
@@ -317,7 +317,7 @@ tm.text.CRIMSONBLADE.1=经过对血腥邪徒的广泛研究和结晶血滴的发
 
 tm.name.SHADOWFORTRESSARMOR=暗影要塞套装
 tm.tag.SHADOWFORTRESSARMOR=着长袍者，弱
-tm.text.SHADOWFORTRESSARMOR.1=在发现了神秘要塞套装和虚空要塞套装之后，你自觉暗影金属是要塞套装的最好材料。<BR>它工作状态良好。通过更换暗影金属，你已经创造了一个非常强大的要塞套装，其将大大减少你所受到的伤害。并且，在夜间，装甲将被月亮充能，并变得更加强大，减少更多的伤害。<BR>这套装甲可以如同正常的要塞套装一般加入各种面具或者被修改。
+tm.text.SHADOWFORTRESSARMOR.1=在发现了奇术金属要塞套装和虚空要塞套装之后，你自觉暗影金属是要塞套装的最好材料。<BR>它工作状态良好。通过更换暗影金属，你已经创造了一个非常强大的要塞套装，其将大大减少你所受到的伤害。并且，在夜间，装甲将被月亮充能，并变得更加强大，减少更多的伤害。<BR>这套装甲可以如同正常的要塞套装一般加入各种面具或者被修改。
 
 #CAP_cloth
 
@@ -363,15 +363,15 @@ tm.text.VOIDSENTBLOOD.1=当你喜欢上这些红色的邪术长袍时，却发�
 
 #THAUMIUMKATANA
 
-tm.name.THAUMIUMKATANA=神秘要塞之刃
+tm.name.THAUMIUMKATANA=奇术金属要塞之刃
 tm.tag.THAUMIUMKATANA=挡者披靡
-tm.text.THAUMIUMKATANA.1=使用与神秘要塞盔甲相似的设计，你打造出了一把与该套装完美契合的剑刃。  <BR>通过改进神秘剑的制造工艺，你提升了它的伤害，且这把剑刃永远不会因使用而损耗。  <BR>此外，你可以通过长按右键为剑刃充能。释放时，将根据充能程度造成更高伤害的斩击。完全充能时，剑刃最多可造成其基础攻击伤害的两倍。闲置时，剑刃将收鞘于腰间。
+tm.text.THAUMIUMKATANA.1=使用与奇术金属要塞盔甲相似的设计，你打造出了一把与该套装完美契合的剑刃。  <BR>通过改进奇术金属剑的制造工艺，你提升了它的伤害，且这把剑刃永远不会因使用而损耗。  <BR>此外，你可以通过长按右键为剑刃充能。释放时，将根据充能程度造成更高伤害的斩击。完全充能时，剑刃最多可造成其基础攻击伤害的两倍。闲置时，剑刃将收鞘于腰间。
 
 #VOIDMETALKATANA
 
 tm.name.VOIDMETALKATANA=虚空要塞之刃
 tm.tag.VOIDMETALKATANA=虚空武士
-tm.text.VOIDMETALKATANA.1=在使用神秘要塞之刃的过程中，你试图将刀刃的材料换为虚空金属， 于是你做出来了这种更强大的刀刃。<BR>虚空要塞之刃不仅比原来的那破刀威力更大，而且能对你的敌人变得更虚弱。<BR>那些平凡的奇术使们说虚空金属不利于身心健康，但你对此表示毫不在意。<BR>像普通的要塞之刃一样，它们也能被铭刻。
+tm.text.VOIDMETALKATANA.1=在使用奇术金属要塞之刃的过程中，你试图将刀刃的材料换为虚空金属， 于是你做出来了这种更强大的刀刃。<BR>虚空要塞之刃不仅比原来的那破刀威力更大，而且能对你的敌人变得更虚弱。<BR>那些平凡的奇术使们说虚空金属不利于身心健康，但你对此表示毫不在意。<BR>像普通的要塞之刃一样，它们也能被铭刻。
 
 #SHADOWMETALKATANA
 

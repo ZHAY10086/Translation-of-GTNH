@@ -1,6 +1,6 @@
 
 # << creative tab name >>
-itemGroup.warptheory.tab=神秘扭曲学
+itemGroup.warptheory.tab=奇术扭曲学
 
 # << chat item effects >>
 chat.warptheory.purgeminor=你感觉好些了
@@ -73,7 +73,7 @@ research.warptheory.paper=你已经决定, 你需要更精确的东西来衡量�
 # << Oblivion Potion >>
 tc.research_name.warptheory.oblivionpotion=极乐遗忘药水
 tc.research_text.warptheory.oblivionpotion=紧急时开启
-research.warptheory.oblivionpotion.1=知识或许是力量，但有人说无知便是福。若你发现自己陷入了真正的绝境，头脑因扭曲而负担过重，无法恢复，你便设计出了一套终极应急方案：极乐遗忘药水。<BR>饮用此药水后，你身上的扭曲将被彻底清除。然而，这份安宁会带来可怕的代价：你所有研究的知识、所有用神秘视镜扫描过的物品，以及发现的所有要素，都将被遗忘。
+research.warptheory.oblivionpotion.1=知识或许是力量，但有人说无知便是福。若你发现自己陷入了真正的绝境，头脑因扭曲而负担过重，无法恢复，你便设计出了一套终极应急方案：极乐遗忘药水。<BR>饮用此药水后，你身上的扭曲将被彻底清除。然而，这份安宁会带来可怕的代价：你所有研究的知识、所有用奇术视镜扫描过的物品，以及发现的所有要素，都将被遗忘。
 research.warptheory.oblivionpotion.2=这种损失是绝对且不可逆转的。你将被迫从头开始你的求知之路。尽管可能存在更精妙的净化心灵的方法，但这种药水仍然是一种绝望但可靠的最后手段。
 
 # << chat warp effects >>
@@ -150,4 +150,4 @@ commands.warptheory.notfound=无法找到扭曲事件：%s
 commands.warptheory.triggered=已触发扭曲事件：%s
 
 # << Research stuff >>
-tc.research_category.WT_Category=神秘扭曲学
+tc.research_category.WT_Category=奇术扭曲学
