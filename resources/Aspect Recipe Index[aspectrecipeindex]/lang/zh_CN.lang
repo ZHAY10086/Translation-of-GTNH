@@ -25,5 +25,5 @@ aspectrecipeindex.gui.nei.seeAll=查看全部
 
 aspectrecipeindex.aspect.undiscovered=%s（未发现）
 
-tc.research_name.CAP_iron=基础神秘学
-tc.research_name.ROD_wood=基础神秘学
+tc.research_name.CAP_iron=基础奇术
+tc.research_name.ROD_wood=基础奇术

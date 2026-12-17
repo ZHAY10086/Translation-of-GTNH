@@ -863,7 +863,7 @@ tc.aspect.help.corpus=肉块
 #  
 # Research categories
 tc.research_category.BASICS=基本信息
-tc.research_category.THAUMATURGY=神秘学
+tc.research_category.THAUMATURGY=奇术
 tc.research_category.ALCHEMY=炼金术
 tc.research_category.ARTIFICE=炼化学
 tc.research_category.GOLEMANCY=傀儡学
@@ -887,7 +887,7 @@ tc.research_category.ELDRITCH=邪术学
 # Research entries
 tc.research_name.RESEARCH=研究
 tc.research_text.RESEARCH=如何发现物品
-tc.research_page.RESEARCH.1=在开始创建神秘学的物品及方块前，你首先需要学会如何进行研究。请遵循以下步骤：<BR>(1)探索世界，使用 §5魔导透镜§0扫描方块，物品以及生物。<BR><BR>(2)在§5研究台§0中使用前述步骤中积累到的研究点来扩充你的源质知识。<BR><BR>(3)在§5研究台§0中使用你研究出的源质来发现实际的知识及物品的合成配方。<LINE>
+tc.research_page.RESEARCH.1=在开始创建奇术的物品及方块前，你首先需要学会如何进行研究。请遵循以下步骤：<BR>(1)探索世界，使用 §5魔导透镜§0扫描方块，物品以及生物。<BR><BR>(2)在§5研究台§0中使用前述步骤中积累到的研究点来扩充你的源质知识。<BR><BR>(3)在§5研究台§0中使用你研究出的源质来发现实际的知识及物品的合成配方。<LINE>
 tc.research_page.RESEARCH.2=§l      §n(1)探索§r<BR><BR>没有研究点你便无法进行研究，而获得研究点的最佳途径便是探索世界并研究旅途中所遇见的一切事物。<BR>首先你需要先制作出§5魔导透镜§0（见下页）。将§5魔导透镜§0对准物品或生物，并按住右键，你便能开始扫描它们。这个过程持续时间并不会很长，但扫描动作会让持有透镜者减速。<BR>扫描完成后§5魔导透镜§0会显示出研究对象蕴含的源质。在屏幕右下角你还能看到所含源质的统计以及你早研究过程中获得了多少研究点。
 tc.research_page.RESEARCH.3=<IMG>thaumcraft:textures/misc/research1.png:0:0:255:208:.5</IMG>一开始，由于你并未研究出复合源质，因此并不能探查出物品蕴含的所有源质。例如，研究对象蕴含Lux源质。此时仅当你已经研究出了该复合源质才能通过探查物品获得Lux源质，否则你只能通过复合其他两种源质来得到它。
 tc.research_page.RESEARCH.4=<BR>在扫描目标时首次发现某种源质将会比平素多获得2个研究点。<BR>同一物品和生物通常只能被扫描一次。<BR>有时扫描物品也会启发你思索出新的线索并增进你对神秘研究的理解，从而解锁一些你能够进一步研究的项目。
@@ -919,13 +919,13 @@ tc.research_page.NODES.3=<BR>如果其蕴含的Vis都消失了那么节点本身
 tc.research_name.ORE=矿石
 tc.research_text.ORE=深度发掘
 tc.research_page.ORE.1=§l       §n蕴魔石§r<BR><IMG>thaumcraft:textures/misc/research4.png:0:0:128:128:.6</IMG><BR>有时，当一个灵气场内的魔力能量过高，魔力会渗入岩石并形成结晶状的蕴魔矿物。这种魔力晶矿能够被采掘。
-tc.research_page.ORE.2=这些晶矿按蕴含要素分为多种类型，在神秘学中应用广泛。<BR>计有六种蕴魔石，分别对应不同的元始要素。<BR><BR><IMG>thaumcraft:textures/misc/research3.png:0:104:96:16:1</IMG><BR>魔力晶矿能够被聚合成晶簇，晶簇除了能够为家居增添一些典雅气质外别无他用，而破坏晶簇能够取回魔力水晶。
+tc.research_page.ORE.2=这些晶矿按蕴含要素分为多种类型，在奇术中应用广泛。<BR>计有六种蕴魔石，分别对应不同的元始要素。<BR><BR><IMG>thaumcraft:textures/misc/research3.png:0:104:96:16:1</IMG><BR>魔力晶矿能够被聚合成晶簇，晶簇除了能够为家居增添一些典雅气质外别无他用，而破坏晶簇能够取回魔力水晶。
 tc.research_page.ORE.3=§l       §n朱砂§r<BR><IMG>thaumcraft:textures/misc/research3.png:128:128:128:128:.6</IMG><BR>这种泛红的矿石分布于地底深处，能够冶炼成水银。<BR><BR><IMG>thaumcraft:textures/items/quicksilver.png:0:0:255:255:0.0625</IMG>
 tc.research_page.ORE.4=§l       §n琥珀§r<BR><IMG>thaumcraft:textures/misc/research3.png:0:128:128:128:.6</IMG><BR>这种矿石分布于地表附近，采掘时会掉落琥珀块。<BR><BR><IMG>thaumcraft:textures/items/amber.png:0:0:255:255:0.0625</IMG>
 #
 tc.research_name.PLANTS=植物&树木
 tc.research_text.PLANTS=神奇植物
-tc.research_page.PLANTS.1=§l    §n宏伟之木§r<BR><IMG>thaumcraft:textures/misc/research4.png:128:128:128:128:.6</IMG><BR>这种枝繁叶茂的大树广泛分布于郊外。<BR>由于其木材吸纳了大量的魔力能量，因此可谓搭建神秘学建筑设备的最佳材料之一。
+tc.research_page.PLANTS.1=§l    §n宏伟之木§r<BR><IMG>thaumcraft:textures/misc/research4.png:128:128:128:128:.6</IMG><BR>这种枝繁叶茂的大树广泛分布于郊外。<BR>由于其木材吸纳了大量的魔力能量，因此可谓搭建奇术建筑设备的最佳材料之一。
 tc.research_page.PLANTS.2=§l    §n银树§r<BR><IMG>thaumcraft:textures/misc/research4.png:0:128:128:128:.6</IMG><BR>这种罕见的神奇树木算得上奇妙的景观。它的枝叶散发出蕴含着魔力能量的柔和光芒，而它那柔韧白皙的干部则因净化咒波的能力而颇具价值。<BR>这种神秘的树木的树心还经常孕育出灵气节点，这一特性让银树树苗的价值足以胜过珍宝。
 tc.research_page.PLANTS.3=§l    §n水银花§r<BR><IMG>thaumcraft:textures/misc/research4.png:128:0:128:128:.6</IMG><BR>这种奇怪的发光的小花只生长在银树的树荫下。收获并打浆后能得到水银。<BR><BR><IMG>thaumcraft:textures/items/quicksilver.png:0:0:255:255:0.0625</IMG>
 tc.research_page.PLANTS.4=§l    §n火焰草§r<BR><IMG>thaumcraft:textures/misc/research5.png:0:0:128:128:.6</IMG><BR>这些植物伴随熊熊的元素烈火生长，只分布于炎热气候的地区。采摘并研磨它们可以得到重要的炼金材料烈焰粉。
@@ -980,7 +980,7 @@ tc.research_page.GOGGLES.1=基于魔导透镜的原理，你将它的功能优�
 #
 tc.research_name.THAUMIUM=魔法冶金
 tc.research_text.THAUMIUM=当金属遇见魔法
-tc.research_page.THAUMIUM.1=人们已经证实应用神秘学的理论能够轻易地处理金属材料。你首次的相关实验就发现了神秘锭。<BR>神秘锭是向普通的金属材料灌注天然魔力得到的产物。相比铁，它更坚硬，也更具附魔亲和力。<BR>这种金属广泛用于制造更高级的魔导设备。<BR>也可以用它使用惯常的合成方法制作出相应的工具，武器和装备。
+tc.research_page.THAUMIUM.1=人们已经证实应用奇术的理论能够轻易地处理金属材料。你首次的相关实验就发现了神秘锭。<BR>神秘锭是向普通的金属材料灌注天然魔力得到的产物。相比铁，它更坚硬，也更具附魔亲和力。<BR>这种金属广泛用于制造更高级的魔导设备。<BR>也可以用它使用惯常的合成方法制作出相应的工具，武器和装备。
 #
 tc.research_name.NITOR=闪耀之光
 tc.research_text.NITOR=永恒的花火
@@ -1138,7 +1138,7 @@ tc.research_page.TABLE.1=台桌并非仅仅是个装饰性的方块 - 比如在�
 #
 tc.research_name.ARCTABLE=奥术工作台
 tc.research_text.ARCTABLE=魔力合成
-tc.research_page.ARCTABLE.1=对着放置好的台桌使用法杖（右键）就能创建一个奥术工作台奥术工作台囊括了普通的木制工作台的功能。<BR>除去普通的合成，这个工作台还能用于制作一些神秘学上独有的道具。合成这种物品时你需要将你的法杖放置在工作台右上角的位置，这样制作过程中需要的vis就可以由这个法杖来供给。<BR>合成所需何种vis会显示在合成网格周围的六角徽记中。
+tc.research_page.ARCTABLE.1=对着放置好的台桌使用法杖（右键）就能创建一个奥术工作台奥术工作台囊括了普通的木制工作台的功能。<BR>除去普通的合成，这个工作台还能用于制作一些奇术上独有的道具。合成这种物品时你需要将你的法杖放置在工作台右上角的位置，这样制作过程中需要的vis就可以由这个法杖来供给。<BR>合成所需何种vis会显示在合成网格周围的六角徽记中。
 #
 tc.research_name.RESTABLE=研究台
 tc.research_text.RESTABLE=汇焦知识
@@ -1146,7 +1146,7 @@ tc.research_page.RESTABLE.1=将两个台桌比邻而放，然后将笔与墨搁�
 #
 tc.research_name.THAUMONOMICON=奇术秘典
 tc.research_text.THAUMONOMICON=知识的宝库
-tc.research_page.THAUMONOMICON.1=只需简单地对着放置下的书架轻轻挥舞你的法杖，就能制作出属于你的奇术秘典。<BR>奇术秘典将是神秘学方面全面权威的参考秘典。它会列出你当前全部的研究发现，并且在大体上（但并不确保你完全了解仍然有多少未知可供探索寻觅）让你对仍然有多少可以研究的内容有一个总的印象。<BR>每当你阅读了记录新研究成果的卷轴，它会自动把相关内容添加记录到秘典中。建议在右键使用卷轴时适当留意下其研究需要的源质（正常情况下使用过的卷轴会消失），这些知识可能对你的朋友有所帮助。这样你就可以自由浏览这些研究发现相关的合成以及一些细致的信息。
+tc.research_page.THAUMONOMICON.1=只需简单地对着放置下的书架轻轻挥舞你的法杖，就能制作出属于你的奇术秘典。<BR>奇术秘典将是奇术方面全面权威的参考秘典。它会列出你当前全部的研究发现，并且在大体上（但并不确保你完全了解仍然有多少未知可供探索寻觅）让你对仍然有多少可以研究的内容有一个总的印象。<BR>每当你阅读了记录新研究成果的卷轴，它会自动把相关内容添加记录到秘典中。建议在右键使用卷轴时适当留意下其研究需要的源质（正常情况下使用过的卷轴会消失），这些知识可能对你的朋友有所帮助。这样你就可以自由浏览这些研究发现相关的合成以及一些细致的信息。
 #
 tc.research_name.CRUCIBLE=坩埚
 tc.research_text.CRUCIBLE=沸腾并且冒着泡
@@ -1434,7 +1434,7 @@ tc.research_page.ARCANESTONE.1=奥术石材是多种复杂的神秘构造的建�
 #
 tc.research_name.INFUSION=注魔
 tc.research_text.INFUSION=魔力聚变
-tc.research_page.INFUSION.1=奥术合成和炼金术能达到的层度也就到此为止了。为了获得更好的东西你需要创造出更强大的魔导设备。<BR>注魔合成能够向单件物品中灌注魔力和来自其他物品的特性。比方说，你能够将风之Vis以及羽毛灌注入普通石头来得到一种非常轻盈的石材。<BR>神秘学中通常很难有既轻松又简单的内容。搭建注魔台前你需要做如下准备：符文矩阵，奥术基座，以及足够数量的源质。
+tc.research_page.INFUSION.1=奥术合成和炼金术能达到的层度也就到此为止了。为了获得更好的东西你需要创造出更强大的魔导设备。<BR>注魔合成能够向单件物品中灌注魔力和来自其他物品的特性。比方说，你能够将风之Vis以及羽毛灌注入普通石头来得到一种非常轻盈的石材。<BR>奇术中通常很难有既轻松又简单的内容。搭建注魔台前你需要做如下准备：符文矩阵，奥术基座，以及足够数量的源质。
 tc.research_page.INFUSION.2=当你将符文矩阵正确地放置在一个名为注魔祭坛的神秘构造上后，便能够开始进行注魔合成。<BR>符文矩阵下方，坐落于正中的基座是你用于放置被注魔物品的地方。你还需要环绕祭坛放置一些基座来放置被灌注的材料。最后你还需要在附近放置一些盛放了源质的罐子或者其他类似的Vis存储容器。<BR>当一切就绪，你需要使用法杖点击符文矩阵来开始注魔过程。<BR>在这个过程的第一阶段，注魔祭坛将会从附近吸取所需的源质。
 tc.research_page.INFUSION.3=若没有足够的源质供应，注魔过程会中断 - 后文将会对这种你不希望发生的情况做进一步的阐释。<BR>当所有需求的源质被灌入目标物品后，才能开始吸收被灌注的其他物品的源质。仅当这些都完成后注魔才能顺利完成。<LINE>注魔合成并非毫无风险。其完整的过程实质上是把庞杂的魔法能量强制集中到单独的物品中，在这种情况下往往会发生一些不可预知的事情：<BR>
 tc.research_page.INFUSION.4=比较常见的意外包括注魔过载被基座中断掉，产生咒波等，但也可能遭遇一些闻所未闻的灾难事件。<BR>由于魔力缺乏，物品掉落等未解决的问题导致而的注魔时间延迟越久，就越发有可能发生糟糕的事情。<BR>可以有多种途径来减少这些意外的影响。首先你应该尽可能对称地布置注魔祭坛 - 一定要确保你放置的基座对侧有以祭坛为原点对称的基座与之平衡。当放置被灌注材料时，也需要尽可能保证放置位置对称与平衡。
@@ -1526,7 +1526,7 @@ tc.research_page.ARCANELAMP.2=           §n奥术钻探机§r<BR>依附在奥�
 #
 tc.research_name.BASICARTIFACE=基础炼化学
 tc.research_text.BASICARTIFACE=必需之物
-tc.research_page.BASICARTIFACE.1=§n元始符咒§r<BR><BR>元始符咒是构筑许多神秘学构造的基础材料。出去能够汇聚和引导元始源质和源质外它们本身并无固有的能量。<BR>坊间相传这些符咒还有其他的能力，但那不过是些道听途说。
+tc.research_page.BASICARTIFACE.1=§n元始符咒§r<BR><BR>元始符咒是构筑许多奇术构造的基础材料。出去能够汇聚和引导元始源质和源质外它们本身并无固有的能量。<BR>坊间相传这些符咒还有其他的能力，但那不过是些道听途说。
 #
 tc.research_name.TUBES=源质管道
 tc.research_text.TUBES=运输源质
@@ -1597,7 +1597,7 @@ tc.research_page.RUNICARMOR.2=<BR>这种自动回复需要护盾从穿戴者携�
 #
 tc.research_name.RUNICAUGMENTATION=增广符文护盾
 tc.research_text.RUNICAUGMENTATION=护盾全开
-tc.research_page.RUNICAUGMENTATION.1=嵌有符文护盾的指环，护身符，腰带都非常好用，但你是否确定能将这只防护附魔应用于其他物品呢？<BR>当然你可以的！利用神秘学法术(c)（专利申请中），你将能够将符文护盾镶入多数魔力稳定的装备。<BR>魔力稳定的装备指用神秘锭，魔力布匹或相似魔法材料制成的那些。<BR>只有单次充能的符文护盾能够镶嵌到物品上，但你可以对其进行多次附魔。
+tc.research_page.RUNICAUGMENTATION.1=嵌有符文护盾的指环，护身符，腰带都非常好用，但你是否确定能将这只防护附魔应用于其他物品呢？<BR>当然你可以的！利用奇术魔法(c)（专利申请中），你将能够将符文护盾镶入多数魔力稳定的装备。<BR>魔力稳定的装备指用神秘锭，魔力布匹或相似魔法材料制成的那些。<BR>只有单次充能的符文护盾能够镶嵌到物品上，但你可以对其进行多次附魔。
 tc.research_page.RUNICAUGMENTATION.2=每提升一级所需的材料和源质数量都会随之增加。其中，所需的世界盐数量与目标护盾等级相等，而源质成本则会呈现指数级增长。<BR>此外，你还可以对已有的符文物品进行附魔，例如护盾指环，但由于成本是基于其现有符文充能来计算的，这一过程将变得极为昂贵。
 #
 tc.research_name.RUNICCHARGED=充能护盾指环
@@ -1724,7 +1724,7 @@ tc.research_page.SANITYCHECK.1=近来你的脑海中一片纷繁。似乎你应�
 #
 tc.research_name.CRIMSON=血腥崇拜
 tc.research_text.CRIMSON=一部警示录
-tc.research_page.CRIMSON.1=书册内容多以密如蛛网，不知所云的字符写成，但你明确读懂的部分让你对那些血腥邪徒的目的隐隐约约有了奇怪的了解。<BR>它们的起源之因仍笼罩在谜雾中，但似乎它们正致力于完成一种被它们称为"Apertis Oculis"的开眼仪式。这仪式究竟是做什么的尚不清楚，但你怀疑那并不是什么好事。<BR>蛮有趣的是，你认为你的神秘学知识恰好能够补完它们长久以来一直在寻找的仪式所残缺的部分。很明显开展这类研究纯属疯子行径……
+tc.research_page.CRIMSON.1=书册内容多以密如蛛网，不知所云的字符写成，但你明确读懂的部分让你对那些血腥邪徒的目的隐隐约约有了奇怪的了解。<BR>它们的起源之因仍笼罩在谜雾中，但似乎它们正致力于完成一种被它们称为"Apertis Oculis"的开眼仪式。这仪式究竟是做什么的尚不清楚，但你怀疑那并不是什么好事。<BR>蛮有趣的是，你认为你的奇术知识恰好能够补完它们长久以来一直在寻找的仪式所残缺的部分。很明显开展这类研究纯属疯子行径……
 #
 tc.research_name.OCULUS=开眼仪式
 tc.research_text.OCULUS=向他们展示你的发现，向他们所有人。
@@ -1742,7 +1742,7 @@ tc.research_page.ESSENTIACRYSTAL.1=你差不多已经掌握了如何将凝聚的
 #
 tc.research_name.BANNERS=旗帜
 tc.research_text.BANNERS=警告：仅用于装饰
-tc.research_page.BANNERS.1=有时候，奇术使也不并需要创造出那些撼动现实根基的东西，他们只不过想做出一些赏心悦目的装饰品。<BR>你发明出一种能够在旗帜上描绘神秘学符文的便捷附魔方法。只需要拿着源质安瓿点击旗帜就能将相应的符文镌写在旗面上。按住shift右击则可以擦除旗帜上的符文图案。
+tc.research_page.BANNERS.1=有时候，奇术使也不并需要创造出那些撼动现实根基的东西，他们只不过想做出一些赏心悦目的装饰品。<BR>你发明出一种能够在旗帜上描绘奇术符文的便捷附魔方法。只需要拿着源质安瓿点击旗帜就能将相应的符文镌写在旗面上。按住shift右击则可以擦除旗帜上的符文图案。
 #
 tc.research_name.BOTTLETAINT=腐化瓶
 tc.research_text.BOTTLETAINT=为什么你会想要这个？

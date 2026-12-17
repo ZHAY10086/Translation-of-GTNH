@@ -257,7 +257,7 @@ witchinggadgets_research_page.ETHEREALWALL.2=其次，你能将它伪装成大�
 #
 witchinggadgets_research_name.STONEEXTRUDER=神秘造石机
 witchinggadgets_research_text.STONEEXTRUDER=[WG]圆石不嫌多
-witchinggadgets_research_page.STONEEXTRUDER.1=即便是神秘学的麻瓜也知道流动的熔岩被水冷却时会凝固成圆石。而精于魔法的家伙们可不想将时间浪费在挖石头上，因此他们想出了自动化的方法。<BR>这台机器会在内部生成圆石，破坏它并将其抛在一边或输入到相连的容器中。当容器已满或有红石信号时则会停止运行。你也可以用法杖来旋转它。
+witchinggadgets_research_page.STONEEXTRUDER.1=即便是奇术麻瓜也知道流动的熔岩被水冷却时会凝固成圆石。而精于魔法的家伙们可不想将时间浪费在挖石头上，因此他们想出了自动化的方法。<BR>这台机器会在内部生成圆石，破坏它并将其抛在一边或输入到相连的容器中。当容器已满或有红石信号时则会停止运行。你也可以用法杖来旋转它。
 #
 witchinggadgets_research_name.ICESOLIDIFIER=神秘造雪机
 witchinggadgets_research_text.ICESOLIDIFIER=[WG]雪永远不嫌多
@@ -479,7 +479,7 @@ witchinggadgets_research_page.ENCH_SOULBOUND.1=死亡总有点不方便。除了
 #-----------------------#
 witchinggadgets_research_name.GEMCUTTING=宝石雕琢
 witchinggadgets_research_text.GEMCUTTING=[WG]一切都晶莹剔透！
-witchinggadgets_research_page.GEMCUTTING.1=在各种通过物理形式赋予魔法的方法中，宝石雕琢算是较为古老的了。如果将魔法注入宝石中，那么它的使用就不再受限于持有者了。谁都能使用雕琢过的宝石中所存的力量。即便是不精于神秘学的人，也能通过这些宝石获取力量。<BR>宝石的功能取决于它们的琢型和注入的魔法源质。
+witchinggadgets_research_page.GEMCUTTING.1=在各种通过物理形式赋予魔法的方法中，宝石雕琢算是较为古老的了。如果将魔法注入宝石中，那么它的使用就不再受限于持有者了。谁都能使用雕琢过的宝石中所存的力量。即便是不精于奇术的人，也能通过这些宝石获取力量。<BR>宝石的功能取决于它们的琢型和注入的魔法源质。
 
 witchinggadgets_research_page.GEMCUTTING.2=你可以用新造的切割台来制作这些宝石，并向其中注入源质。<BR>在左侧放入一颗有效的宝石，另外三个槽放入天域之华或源质安瓿。它们所含的源质必须是同种类型的，源质类型也会决定蕴魔宝石最终的强度。通过箭头可以选择雕刻的琢型，然后就可以在右侧取出制作完成的宝石。宝石一旦被加工出来，就无法重新加工了。
 witchinggadgets_research_page.GEMCUTTING.3=§l自然亲和§r<BR>一些石头与生俱来就对特定的源质有自然亲和，这会增强它们的效果。如果亲和属性与注入的源质匹配，宝石就会被附魔“闪耀”，附魔等级取决于制作时所用的源质量。<BR>§l自然疏离§r<BR>类似的，一些宝石对特定源质也会有自然疏离，如果向宝石注入了这些源质就会使其变得脆弱，削弱它们的效果，并且会让可反复使用的宝石的损坏几率增大。<BR>按住shift就可以查看宝石的自然亲和与自然疏离属性。

@@ -54,7 +54,7 @@ tc.research_name.BH_VIRUS=增生
 tc.research_text.BH_VIRUS=一次醉酒后
 
 botanichorizons.BH_FLOWERS.body=你在故纸堆中翻到了魔法之花的只言片语，但看起来它们在野外已经灭绝。同时你注意到，岩穴中的蘑菇与这些传说中的花有许多类似的特征。随着炼金术的发展，你认为可以先从普通的地表植物中提取出某些源质，再将蘑菇孢子浸泡在其中，就可以得到那些传说中的花了。
-botanichorizons.BH_FLOWERDUPE.body=实践表明，这些花在野外很难繁殖，而且采集十分困难。不过好在你在神秘学方面的冒险尝试获得了成功，开发了一系列植物魔法相关的合成表。现在你可以分离一些花枝，将其浸入调配好的源质中，就可以繁殖出它的根部。
+botanichorizons.BH_FLOWERDUPE.body=实践表明，这些花在野外很难繁殖，而且采集十分困难。不过好在你在奇术方面的冒险尝试获得了成功，开发了一系列植物魔法相关的合成表。现在你可以分离一些花枝，将其浸入调配好的源质中，就可以繁殖出它的根部。
 botanichorizons.BH_FLOWERCOLOUR.body=迄今为止，你的所有炼金尝试得到的都是与父本一样的花。这种新方法可以让你将某些植物的颜色印到花上。
 botanichorizons.BH_BLACKLOTUS.body=研究时，你注意到黑色神秘花似乎特别容易吸收魔力。简直就像它还不够完整一样？只要提供足够的魔力和催化剂材料，就有可能将其转化为黑莲花。<BR><BR>虽然可以将部分魔力溶解到魔力池中回收，但看来大部分魔力似乎……就这样消失了？<BR><BR>即便注入了海量的魔力，黑莲花依然在不断吸收更多。让人不禁好奇它究竟能变得多黑。
 botanichorizons.BH_MUSHROOMS.body=有时候倒退是件好事。你将制造魔法之花的方法逆转，成功实现了花转化回蘑菇的操作。
@@ -66,7 +66,7 @@ botanichorizons.BH_ALCHEMY_CATALYST.body=用各种材料进行炼金是很棒，
 botanichorizons.BH_CONJURATION_CATALYST.body=你已设法改进了早期的催化器，用mana替换了所有的炼金材料。缺点是它只能制造简单材料的复制品。
 botanichorizons.BH_MANA_PYLON.body=用书架来为附魔过程充能已经过时了。你发现了一种替代方法，可以通过富mana设备的聚焦光环被动注入附魔。魔法水晶似乎也可以作为注魔的稳定物。
 botanichorizons.BH_NATURA_PYLON.body=你需要更强大的水晶。它有能力聚焦足够的能量，击穿维度壁垒。不过目前只能击穿一个小洞。
-botanichorizons.BH_GAIA_PYLON.body=你在光环聚焦方面的研究已经抵达了神秘学知识的巅峰。其他奇术使都认为你对涉及能量方面的研究太过痴狂，并想让你停止继续实验，更有甚者避之如蛇蝎，但他们都不了解你。毕竟，在维度壁垒上撕裂出一个足够巨大的空洞恰恰就是你的目的。
+botanichorizons.BH_GAIA_PYLON.body=你在光环聚焦方面的研究已经抵达了奇术知识的巅峰。其他奇术使都认为你对涉及能量方面的研究太过痴狂，并想让你停止继续实验，更有甚者避之如蛇蝎，但他们都不了解你。毕竟，在维度壁垒上撕裂出一个足够巨大的空洞恰恰就是你的目的。
 botanichorizons.BH_BREWERY.body=你的最新研究带来了药剂酿造学的突破。改进后的处理可以得到更少杂质、产量更高的药剂。你甚至可以将酿造好的药剂存放在瓶中，偶尔喝一口，而不会让外界空气破坏药性。
 botanichorizons.BH_ALFGLASS_FLASK.body=这种异世界玻璃是一种非常优秀的药剂容器。由于玻璃本身已高度魔法化，所以烧瓶从药剂吸收的更少，留下的药性更多。
 botanichorizons.BH_TERRASTEEL_SWORD.body=泰拉钢是一种比神秘锭更加强大的材料，所以你打算用它将自己的风雷剑升级一下。

@@ -919,7 +919,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAZw.desc=想要进一步发展，你需�
 
 # Quest: Your Magic Progression
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAaA.name=§2§l你的魔法之路
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAaA.desc=既然你已经能够生产铝，就可以开始深入研究魔法了。如果你还没解锁基础神秘学，试着去找找银树树苗跟宏伟之木树苗。%n%n你还可以使用硬币购买这些树苗。如果你仍未找到的话，不妨去看看吧！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAaA.desc=既然你已经能够生产铝，就可以开始深入研究魔法了。如果你还没解锁基础奇术，试着去找找银树树苗跟宏伟之木树苗。%n%n你还可以使用硬币购买这些树苗。如果你仍未找到的话，不妨去看看吧！
 
 # Quest: Saving Metal With Bending
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAaQ.name=§2§l靠卷板节约金属
@@ -12650,19 +12650,19 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABEg.desc=这个东西挺有趣……也�
 
 # Quest: Centi-vis
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABEw.name=Centivis
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABEw.desc=许多高级机器需要提供VIS才可以让它们正常运转。 但是使用法杖来为机器提供VIS并不能达到预期的效果。 如果你能将撕开另一个维度的入口，并通过节点从中抽取能量怎么样？ 这样干§o应该§r不会出问题的对吧？ （奇术秘典神秘学页面-掌控魔力）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABEw.desc=许多高级机器需要提供VIS才可以让它们正常运转。 但是使用法杖来为机器提供VIS并不能达到预期的效果。 如果你能将撕开另一个维度的入口，并通过节点从中抽取能量怎么样？ 这样干§o应该§r不会出问题的对吧？ （奇术秘典奇术页面-掌控魔力）
 
 # Quest: Bring it Home
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABFA.name=把它带回家
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABFA.desc=你的节点列表里面可能有许多的节点。但是四处奔波来给你的法杖充能不是一个熟练的奇术使所应该做的事情。移动节点不是什么很复杂的魔法，但是毫无疑问将节点带回家之后它们需要一些东西来保护它们脆弱的小身板。 （奇术秘典神秘学页面-节点稳定器）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABFA.desc=你的节点列表里面可能有许多的节点。但是四处奔波来给你的法杖充能不是一个熟练的奇术使所应该做的事情。移动节点不是什么很复杂的魔法，但是毫无疑问将节点带回家之后它们需要一些东西来保护它们脆弱的小身板。 （奇术秘典奇术页面-节点稳定器）
 
 # Quest: Automated Wand Recharging
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABFQ.name=法杖自动充能
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABFQ.desc=既然你找到了收集节点的方法。 那么再搞一个自动给法杖充能的装置怎么样？那不是很方便吗？ （奇术秘典神秘学页面-法杖充能基座）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABFQ.desc=既然你找到了收集节点的方法。 那么再搞一个自动给法杖充能的装置怎么样？那不是很方便吗？ （奇术秘典奇术页面-法杖充能基座）
 
 # Quest: Centi-vis Stuff
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABFg.name=Centivis中继
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABFg.desc=你应该研究一些Centivis装置来传输和使用充能节点中的vis. （奇术秘典-神秘学）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABFg.desc=你应该研究一些Centivis装置来传输和使用充能节点中的vis. （奇术秘典-奇术）
 
 # Quest: The Dark Realm
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABFw.name=黑暗的维度

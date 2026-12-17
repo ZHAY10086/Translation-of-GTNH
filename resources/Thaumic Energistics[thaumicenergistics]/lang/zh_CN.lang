@@ -107,7 +107,7 @@ tc.research_category.thaumicenergistics=神秘能源
 # Research basics
 tc.research_name.thaumicenergistics.TERESEARCH=神秘能源
 tc.research_text.thaumicenergistics.TERESEARCH=数字化时代也是可以用些魔法的
-thaumicenergistics.research_page.TERESEARCH.1=同时作为科学家和奥术学者，你设想有方法能将科技与魔法稳定有效地结合起来。<BR>你需要先细致研究物质与能量相互转换的法则。似乎神秘学中有源质可以做到，科技中也有方法做到同样的事。<BR>这可能需要大量的研究，但你确信这样投入时间是值得的。
+thaumicenergistics.research_page.TERESEARCH.1=同时作为科学家和奥术学者，你设想有方法能将科技与魔法稳定有效地结合起来。<BR>你需要先细致研究物质与能量相互转换的法则。似乎奇术中有源质可以做到，科技中也有方法做到同样的事。<BR>这可能需要大量的研究，但你确信这样投入时间是值得的。
 
 # Research conversion cores
 tc.research_name.thaumicenergistics.TECORES=源质数位化

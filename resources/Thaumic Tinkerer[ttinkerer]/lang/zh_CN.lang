@@ -474,7 +474,7 @@ ttresearch.page.DIMENSION_SHARDS.0=类似主世界，下界和末地同样也有
 # -- ICHOR
 ttresearch.name.ICHOR=灵液
 ttresearch.lore.ICHOR=神之血
-ttresearch.page.ICHOR.0=涉猎神秘学的全部科类，进行广泛的研究，你发现了一种物质，你认为它将是你今后竭力研究的对象。<BR><BR>这种极端强大的物质，你名之为“灵液”，蕴含着来自下界之星的天然觉醒之力。你确信今后它将会被广泛应用于不计其数的设备。
+ttresearch.page.ICHOR.0=涉猎奇术的全部科类，进行广泛的研究，你发现了一种物质，你认为它将是你今后竭力研究的对象。<BR><BR>这种极端强大的物质，你名之为“灵液”，蕴含着来自下界之星的天然觉醒之力。你确信今后它将会被广泛应用于不计其数的设备。
 
 # -- ICHORCLOTH
 ttresearch.name.ICHOR_CLOTH=灵布
