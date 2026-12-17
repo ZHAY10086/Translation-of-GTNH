@@ -10,8 +10,8 @@ ttmisc.connector.notpresent=该矢量变换接口已经不存在了
 ttmisc.connector.toofar=原来的矢量变换接口太远了
 ttmisc.golemconnector.set=链接已设定!
 ttmisc.golemconnector.complete=绑定已完成!
-ttmisc.golemconnector.notinterf=链接器未与傀儡链接方块绑定.
-ttmisc.golemconnector.notpresent=傀儡链接方块当前损坏.
+ttmisc.golemconnector.notinterf=链接器未与魔像链接方块绑定.
+ttmisc.golemconnector.notpresent=魔像链接方块当前损坏.
 ttmisc.leftClick=左击
 ttmisc.rightClick=右击
 ttmisc.redstoneControl=红石控制
@@ -185,7 +185,7 @@ tile.spawner.name=死灵祭坛
 tile.bedrockPortal.name=基岩传送门
 tile.Levitational Locomotive.name=悬浮平台
 tile.Levitational Locomotive Relay.name=悬浮平台中继
-tile.golemConnector.name=傀儡连接器
+tile.golemConnector.name=魔像连接器
 tile.remotePlacer.name=远程放置器
 
 # KAMI BLOCK NAMES
@@ -250,10 +250,10 @@ ttresearch.page.INTERFACE.1=为了将接口与其他方块绑定，你需要制�
 ttresearch.page.INTERFACE.2=也可以手持另一个方块右击将其伪装成那个方块。要移除伪装，只需要再次用空手右击即可。
 
 # -- GOLEM CONNECTOR
-ttresearch.name.GOLEM_CONNECTOR=傀儡连接器
-ttresearch.lore.GOLEM_CONNECTOR=老实说，无关傀儡心灵控制！
-ttresearch.page.GOLEM_CONNECTOR.0=运动，工具，以及一点点秩序源质能够做些什么呢？经过你的一番研究，你发现你能够利用它们让傀儡变得更加驯服一点！你研究出一种方块，当连接电脑以后，它将能够读出附近傀儡的意识，并“说服”傀儡们按照电脑的命令行事。
-ttresearch.page.GOLEM_CONNECTOR.1=为了让连接器绑定傀儡，你需要制造一种特殊的工具。你称其为矢量变换绑定器。<BR><BR>手持该工具右击连接器，跟着按住shift右击目标傀儡，两者就会相互绑定，能够进行接下来的操作。傀儡受到控制的范围相当远，足有三十格！
+ttresearch.name.GOLEM_CONNECTOR=魔像连接器
+ttresearch.lore.GOLEM_CONNECTOR=老实说，无关魔像心灵控制！
+ttresearch.page.GOLEM_CONNECTOR.0=运动，工具，以及一点点秩序源质能够做些什么呢？经过你的一番研究，你发现你能够利用它们让魔像变得更加驯服一点！你研究出一种方块，当连接电脑以后，它将能够读出附近魔像的意识，并“说服”魔像们按照电脑的命令行事。
+ttresearch.page.GOLEM_CONNECTOR.1=为了让连接器绑定魔像，你需要制造一种特殊的工具。你称其为矢量变换绑定器。<BR><BR>手持该工具右击连接器，跟着按住shift右击目标魔像，两者就会相互绑定，能够进行接下来的操作。魔像受到控制的范围相当远，足有三十格！
 ttresearch.page.GOLEM_CONNECTOR.2=如拿着其他方块右击连接器，则会将它伪装成所持方块的样子。空手再次右击就能移除伪装。
 ttresearch.page.GOLEM_CONNECTOR.3=<BR><BR>以方便故，该方块所涉及之电脑模组操作函数皆列诸外置网页。按下回车即可带你进入相关页面。<BR><BR>不幸的是，某些操作系统下超链接功能可能失效。若是，则请在浏览器中键入"vazkii.us/tt/docs.php"来进行访问相关页面。
 # Note: For people who localize the mod. If you have custom documentation, feel free to include in your PR a
@@ -283,7 +283,7 @@ ttresearch.page.SPELL_CLOTH.0=通过在一块附魔的织物上融合原始的�
 # -- DYNAMISM TABLET
 ttresearch.name.ANIMATION_TABLET=活化工具台
 ttresearch.lore.ANIMATION_TABLET=我已78级……
-ttresearch.page.ANIMATION_TABLET.0=你决定进一步研究傀儡活化核心，这便是研究的成果。<BR><BR>这个工具台能够使用神秘的能量驱动其内的物品，它能够根据设置模拟玩家使用其内物品左击或者右击。其设置界面下方的按钮还能设置其工作模式是持续有效还是接受红石脉冲时起效。<BR><BR>任何玩家可以持有的物品，包括方块均可放入活化工具台。正如你想的那样，活化工具台使用工具挖掘时效率只取决于工具本身，就像一名玩家在使用这个工具一样。
+ttresearch.page.ANIMATION_TABLET.0=你决定进一步研究魔像活化核心，这便是研究的成果。<BR><BR>这个工具台能够使用神秘的能量驱动其内的物品，它能够根据设置模拟玩家使用其内物品左击或者右击。其设置界面下方的按钮还能设置其工作模式是持续有效还是接受红石脉冲时起效。<BR><BR>任何玩家可以持有的物品，包括方块均可放入活化工具台。正如你想的那样，活化工具台使用工具挖掘时效率只取决于工具本身，就像一名玩家在使用这个工具一样。
 
 # -- WAND FOCUS: UPRISING
 ttresearch.name.FOCUS_FLIGHT=法杖核心：升腾

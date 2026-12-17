@@ -1,5 +1,5 @@
-item.ItemGolemPlacer.silverwood.name=银树傀儡
-item.ItemGolemPlacer.obsidian.name=黑曜石傀儡
+item.ItemGolemPlacer.silverwood.name=银树魔像
+item.ItemGolemPlacer.obsidian.name=黑曜石魔像
 item.ItemTransformationFocus.name=[WIP]法杖核心：变形
 item.ItemFamiliar.name=天域使魔
 item.ItemEtherealFamiliar.name=天域使魔
@@ -15,13 +15,13 @@ gadomancy.lore.deprecation.back=放进合成栏, 你就能拿回你的东西!
 itemGroup.gadomancy=魔像密经
 tc.research_category.gadomancy=魔像密经
 
-tc.research_name.GADOMANCY.GOLEMSILVERWOOD=银树傀儡
+tc.research_name.GADOMANCY.GOLEMSILVERWOOD=银树魔像
 tc.research_text.GADOMANCY.GOLEMSILVERWOOD=只是一点点化学物质X
-gadomancy.research_page.GOLEMSILVERWOOD.1=这种傀儡由银树雕刻而就，继承了银树对魔法亲和的本性，由此可携带更多升级。<BR>§l§n银树傀儡属性：§r<BR>§l耐久：§r一般<BR>§l力量：§r低<BR>§l回复：§r一般<BR>§l运载量：§r8<BR>§l速度：§r快捷<BR>§l升级：§r3
+gadomancy.research_page.GOLEMSILVERWOOD.1=这种魔像由银树雕刻而就，继承了银树对魔法亲和的本性，由此可携带更多升级。<BR>§l§n银树魔像属性：§r<BR>§l耐久：§r一般<BR>§l力量：§r低<BR>§l回复：§r一般<BR>§l运载量：§r8<BR>§l速度：§r快捷<BR>§l升级：§r3
 
-tc.research_name.GADOMANCY.GOLEMRUNICSHIELD=傀儡守护符文
+tc.research_name.GADOMANCY.GOLEMRUNICSHIELD=魔像守护符文
 tc.research_text.GADOMANCY.GOLEMRUNICSHIELD=现已支持你的小朋友！
-gadomancy.research_page.GOLEMRUNICSHIELD.1=经过进一步对守护魔法的测验，你已发现了为傀儡附加符文护盾的方法。<BR>如同力量在你身上凝聚成防卫盾一般，符文护盾会在傀儡身上形成一道魔法壁垒，可以免疫绝大多数类型的伤害。<BR>然而它并不能免疫溺水以及一些自然伤害。
+gadomancy.research_page.GOLEMRUNICSHIELD.1=经过进一步对守护魔法的测验，你已发现了为魔像附加符文护盾的方法。<BR>如同力量在你身上凝聚成防卫盾一般，符文护盾会在魔像身上形成一道魔法壁垒，可以免疫绝大多数类型的伤害。<BR>然而它并不能免疫溺水以及一些自然伤害。
 
 tc.research_name.GADOMANCY.STICKYJAR=黏性罐子
 tc.research_text.GADOMANCY.STICKYJAR=把它们粘起来！
@@ -31,13 +31,13 @@ tc.research_name.GADOMANCY.ARCANEDROPPER=奥术投掷器
 tc.research_text.GADOMANCY.ARCANEDROPPER=淫秽之物终被捕获
 gadomancy.research_page.ARCANEDROPPER.1=考量过投掷器的性质以及可能的拓展方式后，你对你的投掷器做出了一些修改。<LINE>利用奥术投掷器，你可以在3x3x3的范围内吸收，置入并监视物品，就像它们在内置物品栏里一样。<BR>手持那些没有被你加之以秘术核心的法杖能够看到投掷器的影响范围。<BR>奥术投掷器只有平整的那一面可以进行交互。
 
-tc.research_name.GADOMANCY.GOLEMCOREBREAK=傀儡核心：破坏
+tc.research_name.GADOMANCY.GOLEMCOREBREAK=魔像核心：破坏
 tc.research_text.GADOMANCY.GOLEMCOREBREAK=爆炸性新闻！
-gadomancy.research_page.GOLEMCOREBREAK.1=挂载了这个核心的傀儡会监视并破坏标记过的方块。<BR>你可以于其物品栏中指定其所用工具之种类。<BR>你还可以在其物品栏里放置方块，以指定它所允许破坏的方块之种类。破坏的速度将取决于工具本身的强度和采掘速度。<BR>你可以为其安装傀儡升级：秩序，以指定使用何种工具来采集被标记方块。<BR>你还可以安装傀儡升级：混沌，这样可以忽略工具的附加值。
+gadomancy.research_page.GOLEMCOREBREAK.1=挂载了这个核心的魔像会监视并破坏标记过的方块。<BR>你可以于其物品栏中指定其所用工具之种类。<BR>你还可以在其物品栏里放置方块，以指定它所允许破坏的方块之种类。破坏的速度将取决于工具本身的强度和采掘速度。<BR>你可以为其安装魔像升级：秩序，以指定使用何种工具来采集被标记方块。<BR>你还可以安装魔像升级：混沌，这样可以忽略工具的附加值。
 
-tc.research_name.GADOMANCY.GOLEMCOREBODYGUARD=傀儡核心：护法
+tc.research_name.GADOMANCY.GOLEMCOREBODYGUARD=魔像核心：护法
 tc.research_text.GADOMANCY.GOLEMCOREBODYGUARD=绝不攻击主人
-gadomancy.research_page.GOLEMCOREBODYGUARD.1=守护傀儡本身兢兢业业，但即便是有升级，他们也不能完全懂得如何集中保护主人。给傀儡运转核心：护卫做出一些修改后，这个问题得到了改善。挂载有傀儡运转核心：护法的傀儡会时刻追随其主人，犹如被驯化的野狼一般保护奇术使。
+gadomancy.research_page.GOLEMCOREBODYGUARD.1=守护魔像本身兢兢业业，但即便是有升级，他们也不能完全懂得如何集中保护主人。给魔像运转核心：护卫做出一些修改后，这个问题得到了改善。挂载有魔像运转核心：护法的魔像会时刻追随其主人，犹如被驯化的野狼一般保护奇术使。
 
 tc.research_name.GADOMANCY.INFUSIONCLAW=自动注魔
 tc.research_text.GADOMANCY.INFUSIONCLAW=悬浮的玩意！
@@ -98,7 +98,7 @@ tc.research_text.GADOMANCY.ESSENTIA_COMPRESSOR=不再烦躁的源质贮存
 gadomancy.research_page.ESSENTIA_COMPRESSOR.1=当你在实验虚空类材料时，虚空种子与液体源质间发生了一个奇怪的反应。当虚空种子长时间靠近罐子时，它释放的能量会产生一种奇特的倾向，使罐中的源质凝结成略为密集的状态，从而在罐中腾出少量空间，而实际并没有破坏任何源质。进行了进一步的测试之后，你发现虚空种子自身并没有足够的力量去造就这种奇异的现象，但是随着提高这枚异界虚空之物的能量，或许源质能被压缩至一个极度致密的状态。
 gadomancy.research_page.ESSENTIA_COMPRESSOR.2=通过压缩大量虚空物质，将所得产物注入虚空种子中制造一个微小的跨维度裂隙，再将由此产生的异常冻结在晶体外壳内，就可以将虚空种子的力量释放几千倍。尽管这个崭新的“暗影元素”看上去十分稳定，但是它所造成的影响绝不是一个普通的罐子所能完成的。自然，它也有不幸的副作用，空间中所有的光线都将被它吞噬，只要从包裹中掏出它亦或是它不小心掉在了地上……
 gadomancy.research_page.ESSENTIA_COMPRESSOR.4=通过把暗影元素装配在稳定的魔灵法柱之上，该设备便能贮存大量的源质。为了完成这一多方块结构，需要将三块共同放在它们彼此之上，并且摇动你的魔杖。源质冷凝器可以在其内部存储任何类型的源质，但是就像只能储存200多点源质的源质库一样，这台设备确实也受到一些限制。
-gadomancy.research_page.ESSENTIA_COMPRESSOR.6=难以置信的能量盘旋在该储存器的核心，所以管道无法与其安全相连，其中储存的源质也并不会直接被供应至设备之中。傀儡必须与第一个源质冷凝器绑定才能开始转移。然而，源质冷凝器将会平均地将内中源质分摊给每个罐子，源质库或是源质之镜，它们在该网络中最多存在五个，但是它们所能接受到的源质总是会比冷凝器中现存源质少。虽然物理层面上只能借助傀儡来对其中的源质进行操作，但是在用于注魔时，它们也能通过源质之镜传输。
+gadomancy.research_page.ESSENTIA_COMPRESSOR.6=难以置信的能量盘旋在该储存器的核心，所以管道无法与其安全相连，其中储存的源质也并不会直接被供应至设备之中。魔像必须与第一个源质冷凝器绑定才能开始转移。然而，源质冷凝器将会平均地将内中源质分摊给每个罐子，源质库或是源质之镜，它们在该网络中最多存在五个，但是它们所能接受到的源质总是会比冷凝器中现存源质少。虽然物理层面上只能借助魔像来对其中的源质进行操作，但是在用于注魔时，它们也能通过源质之镜传输。
 gadomancy.research_page.ESSENTIA_COMPRESSOR.8=源质冷凝器，就像是你先前接触过的诸多源质设备一样，一旦大量的液体源质出现问题，对于你的身体……任何对于该结构的更改（如果该结构中仍含有源质的话）将会导致一次魔力喷涌，咒波将会留下它来过的痕迹。与那些更加温和的情况不同，在它冷凝源质之时，它将会立即释放足以毁灭土地的污染。
 gadomancy.research_page.ESSENTIA_COMPRESSOR.9=如果暗影元素被放置在荒古基座附近的冷凝器中，冷凝器器内部的核心将会被消耗并让其内部 的容量升至一个合适的位置，通过此方法最高可以让其容纳每种源质3000点。<LINE>你注意到身处设备附近时，暗影元素中的虚空之力能将你缓慢拉向它，它可以变得更加巨大吗？你不这么认为……希望如此……
 
@@ -185,8 +185,8 @@ gadomancy.research_page.ARMORDISGUISE.4=在思考了数秒后，你觉得如果�
 
 gadomancy.golemblurb.default=??
 gadomancy.golemblurb.breakcore=吾主,吾应粉碎万物,又或仅何种方块？
-gadomancy.golem.breakcore=傀儡核心：破坏
-gadomancy.golem.bodyguardcore=傀儡核心：护法
+gadomancy.golem.breakcore=魔像核心：破坏
+gadomancy.golem.bodyguardcore=魔像核心：护法
 
 gadomancy.upgrades.runicshield=符文护盾
 
@@ -249,7 +249,7 @@ gadomancy.aura.effect.bestia=召唤野兽
 gadomancy.aura.effect.cognitio_0=授予更多有关
 gadomancy.aura.effect.cognitio_1=元始源质之知识
 gadomancy.aura.effect.exanimis=支援不死族
-gadomancy.aura.effect.fabrico=增强傀儡
+gadomancy.aura.effect.fabrico=增强魔像
 gadomancy.aura.effect.gelum_0=冷却周围
 gadomancy.aura.effect.gelum_1=灵气
 gadomancy.aura.effect.herba_0=大幅提升
@@ -329,7 +329,7 @@ familiar.augment.speed.name=使魔升级：超速攻击
 familiar.augment.range.name=使魔升级：范围提升
 
 potion.luck=幸运提升
-potion.buffGolem=傀儡增益
+potion.buffGolem=魔像增益
 potion.achromatic=大惊失色
 potion.eldritch=邪术
 potion.visdiscount=Vis亲和

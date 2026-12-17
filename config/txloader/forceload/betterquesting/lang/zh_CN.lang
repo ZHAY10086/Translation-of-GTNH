@@ -10481,7 +10481,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ0Q.desc=照上面说的做吧。 但是
 
 # Quest: Pulling Essentia Into the Network
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ0g.name=向网络中导入源质
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ0g.desc=贴到奥术蒸馏器或者高级炼金炉的输出口。 如果无法正常工作的话，请连接管道到源质罐子，然后将源质输入总线贴到罐子上。 你终于可以摆脱那些眼神诡异的傀儡了。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ0g.desc=贴到奥术蒸馏器或者高级炼金炉的输出口。 如果无法正常工作的话，请连接管道到源质罐子，然后将源质输入总线贴到罐子上。 你终于可以摆脱那些眼神诡异的魔像了。
 
 # Quest: Centi-vis in your network
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ0w.name=你网络里的Centivis
@@ -10577,7 +10577,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ9A.desc=有一些AE物品不是特别�
 
 # Quest: Magical Minions
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ9Q.name=魔法仆从
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ9Q.desc=当傀儡在无线范围内时，你就能通过无线傀儡背包将此傀儡与ME网络连接。 查阅奇术秘典获取详细信息。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ9Q.desc=当魔像在无线范围内时，你就能通过无线魔像背包将此魔像与ME网络连接。 查阅奇术秘典获取详细信息。
 
 # Quest: AE Tier 3 Item Storage
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJnw.name=3阶AE存储
@@ -12702,11 +12702,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABIA.desc=凡人。哼！ 他们对真正
 
 # Quest: Little Helpers
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABIw.name=小帮手
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABIw.desc=一个优雅的奇术使从来不会亲自干那些粗重的活计。他们一般都有小帮手。在你的指挥下傀儡可以帮助你做任何简单的工作。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABIw.desc=一个优雅的奇术使从来不会亲自干那些粗重的活计。他们一般都有小帮手。在你的指挥下魔像可以帮助你做任何简单的工作。
 
 # Quest: Slightly Better
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABJA.name=略胜一筹
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABJA.desc=木头傀儡会比稻草傀儡稍好一点，但还是很弱。不过这些小东西还是蛮适合农场的工作的。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABJA.desc=木头魔像会比稻草魔像稍好一点，但还是很弱。不过这些小东西还是蛮适合农场的工作的。
 
 # Quest: Sticks and Stones...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABJQ.name=棍棒和石头
@@ -12714,7 +12714,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABJQ.desc=要打断你的骨头！这些�
 
 # Quest: The Best of All?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABJg.name=这是最好的？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABJg.desc=很高的耐久，能携带大量的物品。神秘傀儡被认为是“顶级”的傀儡。不过你确定还有更好的傀儡……%n%n注意：直接使用压缩机生产的神秘锭块无法用于炼金制作傀儡，你需要使用凿子处理一下。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABJg.desc=很高的耐久，能携带大量的物品。神秘魔像被认为是“顶级”的魔像。不过你确定还有更好的魔像……%n%n注意：直接使用压缩机生产的神秘锭块无法用于炼金制作魔像，你需要使用凿子处理一下。
 
 # Quest: Essentia Item Storage
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABJw.name=源质物品存储
@@ -12838,7 +12838,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHyg.desc=将这个强化应用到法杖�
 
 # Quest: A Travel Companion
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI2w.name=旅行伴侣
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI2w.desc=感到孤单？箱子宝宝是一种简单的旅行伴侣，为你提供额外的空间。升级后（每个箱子）它可以为你提供一些不错的增益。与其他傀儡类似，你可以用傀儡铃铛将其重新变成掉落物捡起。它的脑子不太好用，所以很容易卡住。你可以通过GUI命令它在原地停留。只要区块在加载，即使被卡住它也会传送回你身边。它还能跟随你到其他维度。%n%n它会缓慢治疗自己，如果你手持食物（任何食物，甚至腐肉也可以）右键它，它就能更快地恢复。远离熔岩。%n%n傀儡升级效果：%n风：更快移动。%n地：多一行物品栏。%n火：攻击敌对生物，点燃它们。%n水：几乎无懈可击。只能由放置它的玩家打开或捡起。%n混沌：内部有空间时，拾取附近掉落物。%n秩序：捡起时可携带内部物品，并可嵌套进其他存储物（如箱子）。别犯傻。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI2w.desc=感到孤单？箱子宝宝是一种简单的旅行伴侣，为你提供额外的空间。升级后（每个箱子）它可以为你提供一些不错的增益。与其他魔像类似，你可以用魔像铃铛将其重新变成掉落物捡起。它的脑子不太好用，所以很容易卡住。你可以通过GUI命令它在原地停留。只要区块在加载，即使被卡住它也会传送回你身边。它还能跟随你到其他维度。%n%n它会缓慢治疗自己，如果你手持食物（任何食物，甚至腐肉也可以）右键它，它就能更快地恢复。远离熔岩。%n%n魔像升级效果：%n风：更快移动。%n地：多一行物品栏。%n火：攻击敌对生物，点燃它们。%n水：几乎无懈可击。只能由放置它的玩家打开或捡起。%n混沌：内部有空间时，拾取附近掉落物。%n秩序：捡起时可携带内部物品，并可嵌套进其他存储物（如箱子）。别犯傻。
 
 # Quest: Who Needs Friends?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI3A.name=谁需要朋友？
@@ -12882,7 +12882,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMiA.desc=下个杖芯有太多可选！�
 
 # Quest: Ignore the Glint in Their Eyes
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMyA.name=无视它们眼中的光芒
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMyA.desc=这不是个好主意，但你何时在意过这些了？不过是有脑子的傀儡罢了，能出什么问题？%n%n§3你只需要制作其中一种傀儡。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMyA.desc=这不是个好主意，但你何时在意过这些了？不过是有脑子的魔像罢了，能出什么问题？%n%n§3你只需要制作其中一种魔像。
 
 # Quest: Primordial Armor
 betterquesting.quest.IU6FR1ikR2iDES8JOyklMg.name=元始护甲

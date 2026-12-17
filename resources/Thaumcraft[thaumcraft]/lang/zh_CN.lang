@@ -37,9 +37,9 @@ warp.text.14=有那么一瞬间你感到头脑无比清晰.
 warp.text.15=你的胃突然发出异常古怪的咕咕声.
 #
 # Entities
-entity.Thaumcraft.Golem.name=傀儡
+entity.Thaumcraft.Golem.name=魔像
 entity.Thaumcraft.ThaumSlime.name=神秘史莱姆
-entity.Thaumcraft.Dart.name=傀儡飞镖
+entity.Thaumcraft.Dart.name=魔像飞镖
 entity.Thaumcraft.FrostShard.name=霜星
 entity.Thaumcraft.ExplosiveOrb.name=爆炎
 entity.Thaumcraft.ShockOrb.name=电球
@@ -86,7 +86,7 @@ entity.Thaumcraft.CultistLeader.name=%d血腥主教%s
 entity.Thaumcraft.CultistPortal.name=血腥传送门
 entity.Thaumcraft.EldritchCrab.name=邪术爪牙
 entity.Thaumcraft.InhabitedZombie.name=行尸走肉
-entity.Thaumcraft.GolemBobber.name=傀儡垂钓浮子
+entity.Thaumcraft.GolemBobber.name=魔像垂钓浮子
 #
 champion.mod.bold=悍勇无畏的
 champion.mod.spine=张牙舞爪的
@@ -139,8 +139,8 @@ tile.blockCosmeticSolid.5.name=油脂方块
 tile.blockCosmeticSolid.6.name=奥术石块
 tile.blockCosmeticSolid.7.name=奥术石砖
 tile.blockCosmeticSolid.8.name=蕴灵黑曜石图腾
-tile.blockCosmeticSolid.9.name=傀儡脚镣
-tile.blockCosmeticSolid.10.name=激活傀儡脚镣
+tile.blockCosmeticSolid.9.name=魔像脚镣
+tile.blockCosmeticSolid.10.name=激活魔像脚镣
 tile.blockCosmeticSolid.11.name=荒古石头
 tile.blockCosmeticSolid.12.name=荒古岩石
 tile.blockCosmeticSolid.13.name=荒古石头
@@ -305,7 +305,7 @@ tile.blockLootUrn.name=古旧之瓮
 tile.blockLootCrate.name=废弃箱子
 #
 # Items
-item.GolemBell.name=傀儡使铃铛
+item.GolemBell.name=魔像使铃铛
 item.HoverHarness.name=奥法缰绳
 item.Focus.cost1=Vis/每次施法
 item.Focus.cost2=每tick消耗的Vis
@@ -460,7 +460,7 @@ item.ItemWispEssence.name=天域之华
 item.ItemCrystalEssence.name=晶化源质
 item.ItemEssence.0.name=玻璃安瓿
 item.ItemEssence.1.name=源质安瓿
-item.ItemGolemCore.name=傀儡运转核心
+item.ItemGolemCore.name=魔像运转核心
 item.ItemGolemCore.0.name=填充
 item.ItemGolemCore.1.name=空置
 item.ItemGolemCore.2.name=聚集
@@ -474,14 +474,14 @@ item.ItemGolemCore.9.name=屠夫
 item.ItemGolemCore.10.name=排序
 item.ItemGolemCore.11.name=垂钓
 item.ItemGolemCore.100.name=空白
-item.ItemGolemPlacer.0.name=稻草傀儡
-item.ItemGolemPlacer.1.name=木头傀儡
-item.ItemGolemPlacer.2.name=油脂傀儡
-item.ItemGolemPlacer.3.name=黏土傀儡
-item.ItemGolemPlacer.4.name=血肉傀儡
-item.ItemGolemPlacer.5.name=石头傀儡
-item.ItemGolemPlacer.6.name=铁卫傀儡
-item.ItemGolemPlacer.7.name=神秘傀儡
+item.ItemGolemPlacer.0.name=稻草魔像
+item.ItemGolemPlacer.1.name=木头魔像
+item.ItemGolemPlacer.2.name=油脂魔像
+item.ItemGolemPlacer.3.name=黏土魔像
+item.ItemGolemPlacer.4.name=血肉魔像
+item.ItemGolemPlacer.5.name=石头魔像
+item.ItemGolemPlacer.6.name=铁卫魔像
+item.ItemGolemPlacer.7.name=神秘魔像
 item.ItemGolemDecoration.name=饰件
 item.ItemGolemDecoration.0.name=礼帽
 item.ItemGolemDecoration.1.name=眼镜
@@ -491,12 +491,12 @@ item.ItemGolemDecoration.4.name=飞镖发射器
 item.ItemGolemDecoration.5.name=面甲
 item.ItemGolemDecoration.6.name=铁甲
 item.ItemGolemDecoration.7.name=锏臂
-item.ItemGolemUpgrade.0.name=傀儡升级：风
-item.ItemGolemUpgrade.1.name=傀儡升级：地
-item.ItemGolemUpgrade.2.name=傀儡升级：火
-item.ItemGolemUpgrade.3.name=傀儡升级：水
-item.ItemGolemUpgrade.4.name=傀儡升级：秩序
-item.ItemGolemUpgrade.5.name=傀儡升级：混沌
+item.ItemGolemUpgrade.0.name=魔像升级：风
+item.ItemGolemUpgrade.1.name=魔像升级：地
+item.ItemGolemUpgrade.2.name=魔像升级：火
+item.ItemGolemUpgrade.3.name=魔像升级：水
+item.ItemGolemUpgrade.4.name=魔像升级：秩序
+item.ItemGolemUpgrade.5.name=魔像升级：混沌
 item.ItemGolemUpgrade.0.desc=迅捷如风：速度提升
 item.ItemGolemUpgrade.1.desc=壮硕拟地：力量提升
 item.ItemGolemUpgrade.2.desc=威猛似火：伤害、容量提升
@@ -643,7 +643,7 @@ golemblurb.6.text=??
 golemblurb.7.text=??
 golemblurb.8.text=您希望吾在方块上还是仅仅在空置的位置上使用该物品呢?
 golemblurb.10.text=将我放在合适的方位,吾主啊,然后我便能让一切都井井有条.
-golemthreat.0.text=傀儡起义?对这个我什么都不清楚.
+golemthreat.0.text=魔像起义?对这个我什么都不清楚.
 golemthreat.1.text=让我猜猜,你指望我给你搬东西?
 golemthreat.2.text=唔哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈!
 golemthreat.3.text=无须担忧,我并无阴谋.
@@ -866,7 +866,7 @@ tc.research_category.BASICS=基本信息
 tc.research_category.THAUMATURGY=奇术
 tc.research_category.ALCHEMY=炼金术
 tc.research_category.ARTIFICE=造物
-tc.research_category.GOLEMANCY=傀儡学
+tc.research_category.GOLEMANCY=魔像术
 tc.research_category.ELDRITCH=邪术学
 #  
 # Special formatting codes:
@@ -1253,159 +1253,159 @@ tc.research_name.TALLOW=魔力油脂
 tc.research_text.TALLOW=魔力熬制的油脂
 tc.research_page.TALLOW.1=在坩埚中熬炼肉块，你制作出一种具有多种奥术用途的魔力油脂。<BR>这种油脂可以用作制作蜡烛。在奥术工作台中可以使用颜料为蜡烛染色。
 #
-tc.research_name.GOLEMSTRAW=稻草傀儡
+tc.research_name.GOLEMSTRAW=稻草魔像
 tc.research_text.GOLEMSTRAW=简易魔法仆从
-tc.research_page.GOLEMSTRAW.1=你已发现制作傀儡仆从的奥秘。尽管铁傀儡令人印象深刻，但其应用有限，难以控制。你需要设法解决这些弊端。<BR>你的傀儡工人们具备足够的意志和自我意识来成为有用的工具，却又不至于使得他们难以掌控。对其使用法杖能够将其回收。<LINE>你同样学会了如何制作 §5傀儡使铃铛§0以及§5傀儡运转核心§0（参阅各自条目查看更详细的内容）。
-tc.research_page.GOLEMSTRAW.2=傀儡可以被放置到世界之中，但如果未安装运转核心，它们将不会被激活。<BR>放置傀儡时需要仔细考虑相关问题 - 如果你想将它与某物品栏绑定，则需要手持它右击（或左击）对应的容器方块的对应一端。<BR>大部分类型的傀儡能够在以放置位置为中心16格范围内活动和工作。
-tc.research_page.GOLEMSTRAW.3=你能够制作的第一个傀儡使用干草垛以及稻草为材料。这种傀儡身体孱弱，易受伤害，但非常轻便灵魂。<BR>§l§n稻草傀儡属性§r<BR>§l耐久：§r 极低 <BR>§l力量：§r 极低<BR>§l回复：§r一般<BR>§l运载量：§r 1<BR>§l速度：§r 快捷<BR>§l升级：§r 1
+tc.research_page.GOLEMSTRAW.1=你已发现制作魔像仆从的奥秘。尽管铁傀儡令人印象深刻，但其应用有限，难以控制。你需要设法解决这些弊端。<BR>你的魔像工人们具备足够的意志和自我意识来成为有用的工具，却又不至于使得他们难以掌控。对其使用法杖能够将其回收。<LINE>你同样学会了如何制作 §5魔像使铃铛§0以及§5魔像运转核心§0（参阅各自条目查看更详细的内容）。
+tc.research_page.GOLEMSTRAW.2=魔像可以被放置到世界之中，但如果未安装运转核心，它们将不会被激活。<BR>放置魔像时需要仔细考虑相关问题 - 如果你想将它与某物品栏绑定，则需要手持它右击（或左击）对应的容器方块的对应一端。<BR>大部分类型的魔像能够在以放置位置为中心16格范围内活动和工作。
+tc.research_page.GOLEMSTRAW.3=你能够制作的第一个魔像使用干草垛以及稻草为材料。这种魔像身体孱弱，易受伤害，但非常轻便灵魂。<BR>§l§n稻草魔像属性§r<BR>§l耐久：§r 极低 <BR>§l力量：§r 极低<BR>§l回复：§r一般<BR>§l运载量：§r 1<BR>§l速度：§r 快捷<BR>§l升级：§r 1
 #
-tc.research_name.GOLEMWOOD=木头傀儡
-tc.research_text.GOLEMWOOD=如果木头傀儡能砍树，那么它们会砍多少树呢？
-tc.research_page.GOLEMWOOD.1=这种傀儡由宏伟之木的原木雕刻而成。相比稻草傀儡有适度提升。<BR>§l§n木头傀儡属性§r<BR>§l耐久：§r 低于均值<BR>§l力量：§r 低<BR>§l回复：§r 一般<BR>§l运载量：§r 4<BR>§l速度：§r 高于均值<BR>§l升级：§r 1
+tc.research_name.GOLEMWOOD=木头魔像
+tc.research_text.GOLEMWOOD=如果木头魔像能砍树，那么它们会砍多少树呢？
+tc.research_page.GOLEMWOOD.1=这种魔像由宏伟之木的原木雕刻而成。相比稻草魔像有适度提升。<BR>§l§n木头魔像属性§r<BR>§l耐久：§r 低于均值<BR>§l力量：§r 低<BR>§l回复：§r 一般<BR>§l运载量：§r 4<BR>§l速度：§r 高于均值<BR>§l升级：§r 1
 #
-tc.research_name.GOLEMTALLOW=油脂傀儡
+tc.research_name.GOLEMTALLOW=油脂魔像
 tc.research_text.GOLEMTALLOW=远离明火
-tc.research_page.GOLEMTALLOW.1=这种更高级的傀儡略胜过黏土傀儡，能够进行两次升级。<BR>§l§n油脂傀儡属性§r<BR>§l耐久：§r 一般<BR>§l力量：§r 低<BR>§l回复：§r 一般<BR>§l运载量：§r 8<BR>§l速度：§r 一般<BR>§l升级：§r 2
+tc.research_page.GOLEMTALLOW.1=这种更高级的魔像略胜过黏土魔像，能够进行两次升级。<BR>§l§n油脂魔像属性§r<BR>§l耐久：§r 一般<BR>§l力量：§r 低<BR>§l回复：§r 一般<BR>§l运载量：§r 8<BR>§l速度：§r 一般<BR>§l升级：§r 2
 #
-tc.research_name.GOLEMCLAY=黏土傀儡
+tc.research_name.GOLEMCLAY=黏土魔像
 tc.research_text.GOLEMCLAY=坚韧耐用
-tc.research_page.GOLEMCLAY.1=耐火的黏土被证明是一种卓越的傀儡制作材料。它不仅防火而且赋予傀儡远胜要求的机动能力。<BR>§l§n黏土傀儡属性§r<BR>§l耐久：§r 一般<BR>§l力量：§r 一般<BR>§l回复：§r 缓慢<BR>§l运载量：§r 8<BR>§l速度：§r 一般<BR>§l升级：§r 1
+tc.research_page.GOLEMCLAY.1=耐火的黏土被证明是一种卓越的魔像制作材料。它不仅防火而且赋予魔像远胜要求的机动能力。<BR>§l§n黏土魔像属性§r<BR>§l耐久：§r 一般<BR>§l力量：§r 一般<BR>§l回复：§r 缓慢<BR>§l运载量：§r 8<BR>§l速度：§r 一般<BR>§l升级：§r 1
 #
-tc.research_name.GOLEMFLESH=血肉傀儡
+tc.research_name.GOLEMFLESH=血肉魔像
 tc.research_text.GOLEMFLESH=它是活的
-tc.research_page.GOLEMFLESH.1=尽管听上去可怕极了，但僵尸腐肉制作的傀儡却拥有若干让它们值得推荐的特性。它们不但能够快速地自我修复，还能够进行两次升级。<BR>§l§n血肉傀儡属性§r<BR>§l耐久：§r 低<BR>§l力量§r 低<BR>§l回复：§r 非常迅速<BR>§l运载量：§r 4<BR>§l速度：§r 高于均值<BR>§l升级：§r 2
+tc.research_page.GOLEMFLESH.1=尽管听上去可怕极了，但僵尸腐肉制作的魔像却拥有若干让它们值得推荐的特性。它们不但能够快速地自我修复，还能够进行两次升级。<BR>§l§n血肉魔像属性§r<BR>§l耐久：§r 低<BR>§l力量§r 低<BR>§l回复：§r 非常迅速<BR>§l运载量：§r 4<BR>§l速度：§r 高于均值<BR>§l升级：§r 2
 #
-tc.research_name.GOLEMSTONE=石头傀儡
+tc.research_name.GOLEMSTONE=石头魔像
 tc.research_text.GOLEMSTONE=壮硕而迟钝
-tc.research_page.GOLEMSTONE.1=石头傀儡结实抗用，还能高负重，但相比大多数其他类型的傀儡要更加迟钝缓慢。<BR>§l§n石头傀儡属性§r<BR>§l耐久：§r 高于均值<BR>§l力量：§r 高于均值<BR>§l回复：§r 缓慢<BR>§l运载量：§r 16<BR>§l速度：§r 缓慢<BR>§l升级：§r 1
+tc.research_page.GOLEMSTONE.1=石头魔像结实抗用，还能高负重，但相比大多数其他类型的魔像要更加迟钝缓慢。<BR>§l§n石头魔像属性§r<BR>§l耐久：§r 高于均值<BR>§l力量：§r 高于均值<BR>§l回复：§r 缓慢<BR>§l运载量：§r 16<BR>§l速度：§r 缓慢<BR>§l升级：§r 1
 #
-tc.research_name.GOLEMIRON=铁质傀儡
+tc.research_name.GOLEMIRON=铁卫魔像
 tc.research_text.GOLEMIRON=肖似村庄铁傀儡，但更小也更好
-tc.research_page.GOLEMIRON.1=铁质傀儡极其坚韧强壮，且能够荷载巨大的负重，但受累于体重，它移动起来相当缓慢迟钝。<BR>§l§n铁质傀儡属性§r<BR>§l耐久：§r 高<BR>§l力量§r 高<BR>§l回复：§r 非常低<BR>§l运载量：§r 32<BR>§l速度：§r 非常缓慢<BR>§l升级：§r 1
+tc.research_page.GOLEMIRON.1=铁卫魔像极其坚韧强壮，且能够荷载巨大的负重，但受累于体重，它移动起来相当缓慢迟钝。<BR>§l§n铁卫魔像属性§r<BR>§l耐久：§r 高<BR>§l力量§r 高<BR>§l回复：§r 非常低<BR>§l运载量：§r 32<BR>§l速度：§r 非常缓慢<BR>§l升级：§r 1
 #
-tc.research_name.GOLEMTHAUMIUM=神秘傀儡
+tc.research_name.GOLEMTHAUMIUM=神秘魔像
 tc.research_text.GOLEMTHAUMIUM=魔力工人
-tc.research_page.GOLEMTHAUMIUM.1=神秘傀儡尤胜于铁质傀儡，且能够进行两次升级。且这种傀儡对魔法伤害同样具有高抗性。<BR>§l§n神秘傀儡属性§r<BR>§l耐久：§r 极高<BR>§l力量：§r 高<BR>§l回复：§r 缓慢<BR>§l运载量：§r 32<BR>§l速度：§r 缓慢<BR>§l升级：§r 2
+tc.research_page.GOLEMTHAUMIUM.1=神秘魔像尤胜于铁卫魔像，且能够进行两次升级。且这种魔像对魔法伤害同样具有高抗性。<BR>§l§n神秘魔像属性§r<BR>§l耐久：§r 极高<BR>§l力量：§r 高<BR>§l回复：§r 缓慢<BR>§l运载量：§r 32<BR>§l速度：§r 缓慢<BR>§l升级：§r 2
 #
-tc.research_name.GOLEMBELL=傀儡使铃铛
+tc.research_name.GOLEMBELL=魔像使铃铛
 tc.research_text.GOLEMBELL=投以目光
-tc.research_page.GOLEMBELL.1=傀儡难以服从口头指令的劣习广为人知，而这个铃铛可以帮助你避免这种窘况。<BR>使用铃铛右击傀儡就能选择它。之后傀儡的放置位置以及绑定位置会亮起一道齿轮状的光环。<BR>然后你便可以使用铃铛右击世界上的任意位置来将傀儡链接到某方块，某位置或者某个将与之交互的容器上。再次点击相同位置会解除链接，如果傀儡能够同多种颜色的标记互动也可能会出现在不同颜色中循环切换的情况。
-tc.research_page.GOLEMBELL.2=<BR>在标记位置潜行(Shift)右键会清除标记，而按下F键则会清除所有标记位置。<LINE>左击傀儡则会完好无损地卸载当前安装的全部升级。潜行(Shift )左键能够拾取傀儡，但其傀儡运转核心以及升级会分别独立掉落。然后这样做有很大几率丢失掉升级。
+tc.research_page.GOLEMBELL.1=魔像难以服从口头指令的劣习广为人知，而这个铃铛可以帮助你避免这种窘况。<BR>使用铃铛右击魔像就能选择它。之后魔像的放置位置以及绑定位置会亮起一道齿轮状的光环。<BR>然后你便可以使用铃铛右击世界上的任意位置来将魔像链接到某方块，某位置或者某个将与之交互的容器上。再次点击相同位置会解除链接，如果魔像能够同多种颜色的标记互动也可能会出现在不同颜色中循环切换的情况。
+tc.research_page.GOLEMBELL.2=<BR>在标记位置潜行(Shift)右键会清除标记，而按下F键则会清除所有标记位置。<LINE>左击魔像则会完好无损地卸载当前安装的全部升级。潜行(Shift )左键能够拾取魔像，但其魔像运转核心以及升级会分别独立掉落。然后这样做有很大几率丢失掉升级。
 #
-tc.research_name.COREGATHER=傀儡核心：聚集
+tc.research_name.COREGATHER=魔像核心：聚集
 tc.research_text.COREGATHER=拾取你放下的物品
-tc.research_page.COREGATHER.1=傀儡核心用以赋予傀儡使命 - 没有核心它们便不会运动。<BR>你首先可以制作的核心是§5聚集§0核心。<BR>安装这种核心的傀儡会搜寻16格内的掉落物，并拾取它们，存入绑定的容器中。如果傀儡未和容器绑定，那么它们会仅仅尝试拿起这些物品。<BR>右击傀儡你能让傀儡只拾取特定的物品，而忽略其他物品。
-tc.research_page.COREGATHER.2=手持傀儡核心右击傀儡即可安装核心。
+tc.research_page.COREGATHER.1=魔像核心用以赋予魔像使命 - 没有核心它们便不会运动。<BR>你首先可以制作的核心是§5聚集§0核心。<BR>安装这种核心的魔像会搜寻16格内的掉落物，并拾取它们，存入绑定的容器中。如果魔像未和容器绑定，那么它们会仅仅尝试拿起这些物品。<BR>右击魔像你能让魔像只拾取特定的物品，而忽略其他物品。
+tc.research_page.COREGATHER.2=手持魔像核心右击魔像即可安装核心。
 #
-tc.research_name.COREEMPTY=傀儡核心：空置
+tc.research_name.COREEMPTY=魔像核心：空置
 tc.research_text.COREEMPTY=将物品挪动至别处
-tc.research_page.COREEMPTY.1=安装这种核心的傀儡能够从绑定容器中取出物品，并放置到指示位置。如果指示位置有容器，傀儡会将物品放置到其中。<BR>你可以打开傀儡的界面，如愿地指定傀儡只取走你指定的物品而忽略其他物品。
+tc.research_page.COREEMPTY.1=安装这种核心的魔像能够从绑定容器中取出物品，并放置到指示位置。如果指示位置有容器，魔像会将物品放置到其中。<BR>你可以打开魔像的界面，如愿地指定魔像只取走你指定的物品而忽略其他物品。
 #
-tc.research_name.COREUSE=傀儡核心：使用
+tc.research_name.COREUSE=魔像核心：使用
 tc.research_text.COREUSE=嗒嗒点击
-tc.research_page.COREUSE.1=正如空置核心，安装这种核心的傀儡也能够从绑定容器中取出物品，但当它们到达目标位置后会尝试使用该物品而非将其放下。<BR>他们将类似玩家左击/右击那样对指定的位置/方块使用物品—你可以指定是何种物品。<BR>你可以打开傀儡的界面，如愿地指定傀儡只取走你指定的物品而忽略其他物品。
-tc.research_page.COREUSE.2=如果该傀儡并未与任何容器绑定，它会试图模仿玩家空手点击对应目标的效果。<LINE>你可以在潜行时设定它使用左击还是右击。<BR>你还可以设定它仅仅对空气方块点击而非对方块。
-tc.research_page.COREUSE.3=      §n风之升级解锁§r<IMG>thaumcraft:textures/items/golem_upgrade_air.png:0:0:255:255:0.0625</IMG>该升级会提示傀儡执行点击的速率。
+tc.research_page.COREUSE.1=正如空置核心，安装这种核心的魔像也能够从绑定容器中取出物品，但当它们到达目标位置后会尝试使用该物品而非将其放下。<BR>他们将类似玩家左击/右击那样对指定的位置/方块使用物品—你可以指定是何种物品。<BR>你可以打开魔像的界面，如愿地指定魔像只取走你指定的物品而忽略其他物品。
+tc.research_page.COREUSE.2=如果该魔像并未与任何容器绑定，它会试图模仿玩家空手点击对应目标的效果。<LINE>你可以在潜行时设定它使用左击还是右击。<BR>你还可以设定它仅仅对空气方块点击而非对方块。
+tc.research_page.COREUSE.3=      §n风之升级解锁§r<IMG>thaumcraft:textures/items/golem_upgrade_air.png:0:0:255:255:0.0625</IMG>该升级会提示魔像执行点击的速率。
 #
-tc.research_name.COREFILL=傀儡核心：填充
+tc.research_name.COREFILL=魔像核心：填充
 tc.research_text.COREFILL=肥水不流外人田
-tc.research_page.COREFILL.1=安装这种核心的傀儡能够在标记的容器中取出物品，并放置回绑定的容器。<BR>该核心具有两种工作模式：<BR>§5精准数量§0模式下当绑定容器内指定物品达到设定数量（在界面中可设置）后傀儡将不再尝试从其他容器搬运物品。<BR>§5任意数量§0模式下傀儡将会持续搬运指定物品填充绑定容器，直到没有可搬运的物品或者没有可容纳的空间。
+tc.research_page.COREFILL.1=安装这种核心的魔像能够在标记的容器中取出物品，并放置回绑定的容器。<BR>该核心具有两种工作模式：<BR>§5精准数量§0模式下当绑定容器内指定物品达到设定数量（在界面中可设置）后魔像将不再尝试从其他容器搬运物品。<BR>§5任意数量§0模式下魔像将会持续搬运指定物品填充绑定容器，直到没有可搬运的物品或者没有可容纳的空间。
 #
-tc.research_name.COREHARVEST=傀儡核心：收获
-tc.research_text.COREHARVEST=傀儡农夫
-tc.research_page.COREHARVEST.1=安装这种核心的傀儡并不需要与容器绑定。他们会搜寻可收获的小麦，甘蔗或者其他常见农作物并收获它们。收获后的作物会被扔在地上，因此必须使用其他方式收回这些收获后的作物。<BR>不幸的是它们还没聪明到学会自动冲洗播种收获过的作物，但你相信再经过一点儿调试工作，你最终能够修复这个bug。
-tc.research_page.COREHARVEST.2=     §n秩序升级解锁特性§r<IMG>thaumcraft:textures/items/golem_upgrade_order.png:0:0:255:255:0.0625</IMG>安装秩序升级的收获傀儡将学会如何自动重新播种收获过的作物。如果收获作物时没有掉落可以播种的种子或者幼苗，则会播种失败。
+tc.research_name.COREHARVEST=魔像核心：收获
+tc.research_text.COREHARVEST=魔像农夫
+tc.research_page.COREHARVEST.1=安装这种核心的魔像并不需要与容器绑定。他们会搜寻可收获的小麦，甘蔗或者其他常见农作物并收获它们。收获后的作物会被扔在地上，因此必须使用其他方式收回这些收获后的作物。<BR>不幸的是它们还没聪明到学会自动冲洗播种收获过的作物，但你相信再经过一点儿调试工作，你最终能够修复这个bug。
+tc.research_page.COREHARVEST.2=     §n秩序升级解锁特性§r<IMG>thaumcraft:textures/items/golem_upgrade_order.png:0:0:255:255:0.0625</IMG>安装秩序升级的收获魔像将学会如何自动重新播种收获过的作物。如果收获作物时没有掉落可以播种的种子或者幼苗，则会播种失败。
 #
-tc.research_name.CORELUMBER=傀儡核心：砍伐
-tc.research_text.CORELUMBER=傀儡樵夫
-tc.research_page.CORELUMBER.1=类似收获傀儡，伐木傀儡也不需要与容器绑定，能够放置在任何位置。它们会搜寻并砍伐附近的树木。傀儡越强，砍伐速度越快。<BR>伐木傀儡不会自动重新种植树木的幼苗。
+tc.research_name.CORELUMBER=魔像核心：砍伐
+tc.research_text.CORELUMBER=魔像樵夫
+tc.research_page.CORELUMBER.1=类似收获魔像，伐木魔像也不需要与容器绑定，能够放置在任何位置。它们会搜寻并砍伐附近的树木。魔像越强，砍伐速度越快。<BR>伐木魔像不会自动重新种植树木的幼苗。
 #
-tc.research_name.COREGUARD=傀儡核心：守卫
+tc.research_name.COREGUARD=魔像核心：守卫
 tc.research_text.COREGUARD=守卫主人的财富
-tc.research_page.COREGUARD.1=安装这种核心的傀儡就像守卫一样会攻击范围内的任何敌对生物。<BR>你认为再经过一些小的调修你就能够让这种傀儡能够对攻击目标更具选择性，但现在它会攻击除了苦力怕外的一切敌对生物。
-tc.research_page.COREGUARD.2=     §n秩序升级解锁特性§r<IMG>thaumcraft:textures/items/golem_upgrade_order.png:0:0:255:255:0.0625</IMG>安装这种升级的守卫傀儡能够设定特定的攻击目标。这种傀儡不仅仅只能攻击敌对生物，还能在更大类型范围的生物里更灵活地设定目标。
+tc.research_page.COREGUARD.1=安装这种核心的魔像就像守卫一样会攻击范围内的任何敌对生物。<BR>你认为再经过一些小的调修你就能够让这种魔像能够对攻击目标更具选择性，但现在它会攻击除了苦力怕外的一切敌对生物。
+tc.research_page.COREGUARD.2=     §n秩序升级解锁特性§r<IMG>thaumcraft:textures/items/golem_upgrade_order.png:0:0:255:255:0.0625</IMG>安装这种升级的守卫魔像能够设定特定的攻击目标。这种魔像不仅仅只能攻击敌对生物，还能在更大类型范围的生物里更灵活地设定目标。
 #
-tc.research_name.COREBUTCHER=傀儡核心：屠宰
+tc.research_name.COREBUTCHER=魔像核心：屠宰
 tc.research_text.COREBUTCHER=血腥旮旯
-tc.research_page.COREBUTCHER.1=这种核心是标准的守卫核心的强化版本。<BR>安装这种核心的傀儡仅仅会攻击动物。但它非常聪明，知道只宰掉那些最老的完全长大了的家伙，并且总会留下一对用来繁殖后代。
+tc.research_page.COREBUTCHER.1=这种核心是标准的守卫核心的强化版本。<BR>安装这种核心的魔像仅仅会攻击动物。但它非常聪明，知道只宰掉那些最老的完全长大了的家伙，并且总会留下一对用来繁殖后代。
 #
-tc.research_name.CORELIQUID=傀儡核心：移液
+tc.research_name.CORELIQUID=魔像核心：移液
 tc.research_text.CORELIQUID=向蓄水槽里填充液体
-tc.research_page.CORELIQUID.1=安装了这种核心的傀儡会努力保证与其绑定的液体容器内存满指定的液体。<BR>你可以打开傀儡的界面，如愿设定傀儡蓄水槽中应该存入的特定液体类型，并为傀儡提供一个液体容器（比如水桶）。其他类型的液体将会被忽略。<BR>管傀儡在拾取世界中液体方块时会始终携带满桶量(1000mb)，但受限于材料，每样物品，它们仅仅能携带100mb的液体。
-tc.research_page.CORELIQUID.2=    §n傀儡升级：混沌解锁§r<IMG>thaumcraft:textures/items/golem_upgrade_entropy.png:0:0:255:255:0.0625</IMG>若安装此升级，傀儡将优先尝试拾取范围内最远的您标记的流体方块。这将使其能够清空整个液体池子，而不仅仅是您标记的那个方块。<BR>其搜索范围仅限于视野范围内，且距离是根据实际搜索到目标方块所经过的方块数量计算，而非直线距离。
+tc.research_page.CORELIQUID.1=安装了这种核心的魔像会努力保证与其绑定的液体容器内存满指定的液体。<BR>你可以打开魔像的界面，如愿设定魔像蓄水槽中应该存入的特定液体类型，并为魔像提供一个液体容器（比如水桶）。其他类型的液体将会被忽略。<BR>管魔像在拾取世界中液体方块时会始终携带满桶量(1000mb)，但受限于材料，每样物品，它们仅仅能携带100mb的液体。
+tc.research_page.CORELIQUID.2=    §n魔像升级：混沌解锁§r<IMG>thaumcraft:textures/items/golem_upgrade_entropy.png:0:0:255:255:0.0625</IMG>若安装此升级，魔像将优先尝试拾取范围内最远的您标记的流体方块。这将使其能够清空整个液体池子，而不仅仅是您标记的那个方块。<BR>其搜索范围仅限于视野范围内，且距离是根据实际搜索到目标方块所经过的方块数量计算，而非直线距离。
 #
-tc.research_name.CORESORTING=傀儡核心：排序
+tc.research_name.CORESORTING=魔像核心：排序
 tc.research_text.CORESORTING=让一切都井井有条
-tc.research_page.CORESORTING.1=这种核心的效果类似空白核心，但有一个关键性区别：只有当某物品已经存在于某个和傀儡绑定的了的容器中时，它才会从目标容器中取出物品放入该容器。这使得它们在将某容器中未分类的物品整理到合适位置时显得非常有用。<BR>但你无法指定包含何种特定物品，除非你使用普通的空白核心。
+tc.research_page.CORESORTING.1=这种核心的效果类似空白核心，但有一个关键性区别：只有当某物品已经存在于某个和魔像绑定的了的容器中时，它才会从目标容器中取出物品放入该容器。这使得它们在将某容器中未分类的物品整理到合适位置时显得非常有用。<BR>但你无法指定包含何种特定物品，除非你使用普通的空白核心。
 #
-tc.research_name.COREFISHING=傀儡核心：垂钓
+tc.research_name.COREFISHING=魔像核心：垂钓
 tc.research_text.COREFISHING=海屋独家销售
-tc.research_page.COREFISHING.1=这种核心让傀儡为你的晚餐而垂钓。<BR>为发挥最佳效果傀儡需要放在露天的深水边。<BR>傀儡的力量决定垂钓速度。<BR>
-tc.research_page.COREFISHING.2=      §n傀儡升级：风解锁§r<IMG>thaumcraft:textures/items/golem_upgrade_air.png:0:0:255:255:0.0625</IMG>装有这种升级的傀儡有小几率能一次抓到不止一条鱼。
-tc.research_page.COREFISHING.3=      §n傀儡升级：火解锁§r<IMG>thaumcraft:textures/items/golem_upgrade_fire.png:0:0:255:255:0.0625</IMG>安装这种升级的傀儡会自动烹饪它抓住的鱼。
-tc.research_page.COREFISHING.4=     §n傀儡升级：秩序解锁§r<IMG>thaumcraft:textures/items/golem_upgrade_order.png:0:0:255:255:0.0625</IMG>秩序升级会提高钓到大鱼的概率。
-tc.research_page.COREFISHING.5=    §n傀儡升级：混沌解锁§r<IMG>thaumcraft:textures/items/golem_upgrade_entropy.png:0:0:255:255:0.0625</IMG>混沌升级会减少钓到廉价物品的概率。
+tc.research_page.COREFISHING.1=这种核心让魔像为你的晚餐而垂钓。<BR>为发挥最佳效果魔像需要放在露天的深水边。<BR>魔像的力量决定垂钓速度。<BR>
+tc.research_page.COREFISHING.2=      §n魔像升级：风解锁§r<IMG>thaumcraft:textures/items/golem_upgrade_air.png:0:0:255:255:0.0625</IMG>装有这种升级的魔像有小几率能一次抓到不止一条鱼。
+tc.research_page.COREFISHING.3=      §n魔像升级：火解锁§r<IMG>thaumcraft:textures/items/golem_upgrade_fire.png:0:0:255:255:0.0625</IMG>安装这种升级的魔像会自动烹饪它抓住的鱼。
+tc.research_page.COREFISHING.4=     §n魔像升级：秩序解锁§r<IMG>thaumcraft:textures/items/golem_upgrade_order.png:0:0:255:255:0.0625</IMG>秩序升级会提高钓到大鱼的概率。
+tc.research_page.COREFISHING.5=    §n魔像升级：混沌解锁§r<IMG>thaumcraft:textures/items/golem_upgrade_entropy.png:0:0:255:255:0.0625</IMG>混沌升级会减少钓到廉价物品的概率。
 #
-tc.research_name.COREALCHEMY=傀儡核心：炼金
+tc.research_name.COREALCHEMY=魔像核心：炼金
 tc.research_text.COREALCHEMY=移动源质
-tc.research_page.COREALCHEMY.1=这种核心可谓移液傀儡核心的特殊版本，专为运输源质而设计。<BR>炼金傀儡通常与炼金炉或者奥术蒸馏器绑定，它们会抽取蒸馏器中的源质并将其运输到源质罐子中。并不需要一一对罐子进行标注，炼金傀儡能够自动填充与被标记罐子连成一片的所有罐子。<BR>炼金傀儡会优先填充较近的罐子，且在一个罐子被填满前，不会将同类源质填充进其他罐子中。
-tc.research_page.COREALCHEMY.2=炼金傀儡处理标签罐子的优先级比未贴标签的要高。而虚空罐子的优先级则比普通罐子低，除非你往虚空罐子上贴标签。因此虚空罐子总是最后才填满。<BR>炼金傀儡还能够在其他可容纳源质的容器和方块之间运输源质。
+tc.research_page.COREALCHEMY.1=这种核心可谓移液魔像核心的特殊版本，专为运输源质而设计。<BR>炼金魔像通常与炼金炉或者奥术蒸馏器绑定，它们会抽取蒸馏器中的源质并将其运输到源质罐子中。并不需要一一对罐子进行标注，炼金魔像能够自动填充与被标记罐子连成一片的所有罐子。<BR>炼金魔像会优先填充较近的罐子，且在一个罐子被填满前，不会将同类源质填充进其他罐子中。
+tc.research_page.COREALCHEMY.2=炼金魔像处理标签罐子的优先级比未贴标签的要高。而虚空罐子的优先级则比普通罐子低，除非你往虚空罐子上贴标签。因此虚空罐子总是最后才填满。<BR>炼金魔像还能够在其他可容纳源质的容器和方块之间运输源质。
 #
-tc.research_name.UPGRADEAIR=傀儡升级：风
+tc.research_name.UPGRADEAIR=魔像升级：风
 tc.research_text.UPGRADEAIR=迅捷如风
-tc.research_page.UPGRADEAIR.1=安装这种升级的傀儡能够提升移动速度以及远程攻击速度。<BR>特定的傀儡核心配合这种核心还有更多好处，如果希望了解可以参阅其它傀儡核心条目的页面。
+tc.research_page.UPGRADEAIR.1=安装这种升级的魔像能够提升移动速度以及远程攻击速度。<BR>特定的魔像核心配合这种核心还有更多好处，如果希望了解可以参阅其它魔像核心条目的页面。
 #
-tc.research_name.UPGRADEEARTH=傀儡升级：地
+tc.research_name.UPGRADEEARTH=魔像升级：地
 tc.research_text.UPGRADEEARTH=强壮如地
-tc.research_page.UPGRADEEARTH.1=安装这种升级后傀儡一次能够携带更多物品。根据傀儡本身的基本运载能力每次升级能够提升运载量4~16不等。<BR>这种升级还能提升傀儡的物理伤害能力和采集材料的速度 - 一些需要蛮力的任务都会表现得更好。<BR>特定的傀儡核心配合这种核心还有更多好处，如果希望了解可以参阅其它傀儡核心条目的页面。
+tc.research_page.UPGRADEEARTH.1=安装这种升级后魔像一次能够携带更多物品。根据魔像本身的基本运载能力每次升级能够提升运载量4~16不等。<BR>这种升级还能提升魔像的物理伤害能力和采集材料的速度 - 一些需要蛮力的任务都会表现得更好。<BR>特定的魔像核心配合这种核心还有更多好处，如果希望了解可以参阅其它魔像核心条目的页面。
 #
-tc.research_name.UPGRADEFIRE=傀儡升级：火
+tc.research_name.UPGRADEFIRE=魔像升级：火
 tc.research_text.UPGRADEFIRE=威猛似火
-tc.research_page.UPGRADEFIRE.1=这种升级会为傀儡增加两个格子的物品栏空间，使得能够设定它们忽略以及整理更多类型的物品。<BR>且升级后的傀儡的近战伤害会造成灼烧效果。<BR>特定的傀儡核心配合这种核心还有更多好处，如果希望了解可以参阅其它傀儡核心条目的页面。
+tc.research_page.UPGRADEFIRE.1=这种升级会为魔像增加两个格子的物品栏空间，使得能够设定它们忽略以及整理更多类型的物品。<BR>且升级后的魔像的近战伤害会造成灼烧效果。<BR>特定的魔像核心配合这种核心还有更多好处，如果希望了解可以参阅其它魔像核心条目的页面。
 #
-tc.research_name.UPGRADEWATER=傀儡升级：水
+tc.research_name.UPGRADEWATER=魔像升级：水
 tc.research_text.UPGRADEWATER=灵动若水
-tc.research_page.UPGRADEWATER.1=这种升级增加了大多数傀儡的视野范围使其能够前去更远的地方执行任务。<BR>它还提升了傀儡远程伤害的范围和精度。<BR>特定的傀儡核心配合这种核心还有更多好处，如果希望了解可以参阅其它傀儡核心条目的页面。
+tc.research_page.UPGRADEWATER.1=这种升级增加了大多数魔像的视野范围使其能够前去更远的地方执行任务。<BR>它还提升了魔像远程伤害的范围和精度。<BR>特定的魔像核心配合这种核心还有更多好处，如果希望了解可以参阅其它魔像核心条目的页面。
 #
-tc.research_name.UPGRADEORDER=傀儡升级：秩序
+tc.research_name.UPGRADEORDER=魔像升级：秩序
 tc.research_text.UPGRADEORDER=秩序井然
-tc.research_page.UPGRADEORDER.1=这种升级会使得傀儡能够识别使用傀儡使铃铛标记的不同颜色的方块。这使得更加容易控制它们进行什么任务以及让它们到哪里做。<BR>这种升级同时还解锁了某些傀儡核心的隐藏特性，使它们具有更广泛的应用。<BR>特定的傀儡核心配合这种核心还有更多好处，如果希望了解可以参阅其它傀儡核心条目的页面。
+tc.research_page.UPGRADEORDER.1=这种升级会使得魔像能够识别使用魔像使铃铛标记的不同颜色的方块。这使得更加容易控制它们进行什么任务以及让它们到哪里做。<BR>这种升级同时还解锁了某些魔像核心的隐藏特性，使它们具有更广泛的应用。<BR>特定的魔像核心配合这种核心还有更多好处，如果希望了解可以参阅其它魔像核心条目的页面。
 #
-tc.research_name.UPGRADEENTROPY=傀儡升级：混沌
+tc.research_name.UPGRADEENTROPY=魔像升级：混沌
 tc.research_text.UPGRADEENTROPY=混沌智慧
-tc.research_page.UPGRADEENTROPY.1=安装这种升级的傀儡能够自动对伤害进行反击。<BR>安装这种升级后还能增强傀儡寻找物品的控制力，它将能够忽略物品的伤害值，NBT数据，甚至可以通过检查矿物辞典搜寻到同类物品。<BR>特定的傀儡核心配合这种核心还有更多好处，如果希望了解可以参阅其它傀儡核心条目的页面。
+tc.research_page.UPGRADEENTROPY.1=安装这种升级的魔像能够自动对伤害进行反击。<BR>安装这种升级后还能增强魔像寻找物品的控制力，它将能够忽略物品的伤害值，NBT数据，甚至可以通过检查矿物辞典搜寻到同类物品。<BR>特定的魔像核心配合这种核心还有更多好处，如果希望了解可以参阅其它魔像核心条目的页面。
 #
 tc.research_name.TINYHAT=礼帽
 tc.research_text.TINYHAT=晒不着，淋不到
-tc.research_page.TINYHAT.1=这顶漂亮的帽子对所有的傀儡来说都是完美的饰品。它不仅能让傀儡们显得时髦，还能提高其生命力和活跃度。
+tc.research_page.TINYHAT.1=这顶漂亮的帽子对所有的魔像来说都是完美的饰品。它不仅能让魔像们显得时髦，还能提高其生命力和活跃度。
 #
 tc.research_name.TINYFEZ=毡帽
 tc.research_text.TINYFEZ=……依然这么酷！
-tc.research_page.TINYFEZ.1=这顶奇怪的帽子似乎给戴上它的傀儡带来了非同一般的活力，这让它能够以很快的速度恢复受到的伤害。
+tc.research_page.TINYFEZ.1=这顶奇怪的帽子似乎给戴上它的魔像带来了非同一般的活力，这让它能够以很快的速度恢复受到的伤害。
 #
 tc.research_name.TINYBOWTIE=蝴蝶结
 tc.research_text.TINYBOWTIE=……真酷！
-tc.research_page.TINYBOWTIE.1=让任何傀儡都能忙个不停所必须的饰品，这个蝴蝶结能为其补充能量，加快工作节奏。
+tc.research_page.TINYBOWTIE.1=让任何魔像都能忙个不停所必须的饰品，这个蝴蝶结能为其补充能量，加快工作节奏。
 #
 tc.research_name.TINYGLASSES=眼镜
 tc.research_text.TINYGLASSES=看得更好
-tc.research_page.TINYGLASSES.1=傀儡们都是出了名的近视眼，戴上这副眼镜来减少点度数吧。
+tc.research_page.TINYGLASSES.1=魔像们都是出了名的近视眼，戴上这副眼镜来减少点度数吧。
 #
-tc.research_name.TINYDART=傀儡飞镖发射器
+tc.research_name.TINYDART=魔像飞镖发射器
 tc.research_text.TINYDART=细小而尖锐
-tc.research_page.TINYDART.1=飞镖发射器只能装备给战斗用傀儡。虽说与直接攻击相比威力稍弱，但近身肉搏的傀儡却因此也有了远程制敌的可能。
+tc.research_page.TINYDART.1=飞镖发射器只能装备给战斗用魔像。虽说与直接攻击相比威力稍弱，但近身肉搏的魔像却因此也有了远程制敌的可能。
 #
 tc.research_name.TINYVISOR=面甲
 tc.research_text.TINYVISOR=谢谢合作
-tc.research_page.TINYVISOR.1=这种面甲能够提高傀儡的防御力，并使得被傀儡杀死的敌人能够掉落经验值。
+tc.research_page.TINYVISOR.1=这种面甲能够提高魔像的防御力，并使得被魔像杀死的敌人能够掉落经验值。
 #
 tc.research_name.TINYARMOR=铁甲
 tc.research_text.TINYARMOR=难啃的硬骨头
-tc.research_page.TINYARMOR.1=这件铁甲能够显著提高傀儡的防御力，但是会降低傀儡的速度。
+tc.research_page.TINYARMOR.1=这件铁甲能够显著提高魔像的防御力，但是会降低魔像的速度。
 #
 tc.research_name.TINYHAMMER=锏臂
 tc.research_text.TINYHAMMER=战斗时间
-tc.research_page.TINYHAMMER.1=这柄武器能够提升傀儡在近战时造成的伤害。
+tc.research_page.TINYHAMMER.1=这柄武器能够提升魔像在近战时造成的伤害。
 #
 tc.research_name.DISTILESSENTIA=源质蒸馏
 tc.research_text.DISTILESSENTIA=收获源质
@@ -1453,9 +1453,9 @@ tc.research_name.HOVERGIRDLE=奥法腰带
 tc.research_text.HOVERGIRDLE=它是只灰机？
 tc.research_page.HOVERGIRDLE.1=这种腰带的设计旨在配合奥法缰绳来使用。就自身而言，其浮空力非常小 - 仅够让穿戴者免受大部分的掉落伤害。<BR>但配合奥法缰绳一起使用时，它能够显著提升飞行速度。唯一的坏处是会让奥法缰绳消耗的燃料比平时稍多。
 #
-tc.research_name.ADVANCEDGOLEM=高级傀儡
+tc.research_name.ADVANCEDGOLEM=高级魔像
 tc.research_text.ADVANCEDGOLEM=也许我应该考虑考虑尽管……
-tc.research_page.ADVANCEDGOLEM.1=你已经发现了一些在微小而重要的方面改进傀儡的方法。<BR>首先，改进后傀儡能够额外安装一个升级，尽管它们不能重复安装两次同类型的升级。<BR>其次，改进后他们移动速度会稍微快些。<BR>再次，这也能够稍微加大它们的视野范围。<BR>当然，你非常确定它们眼中偶尔流露出的狡诈与恶意不过是你的妄想而已。
+tc.research_page.ADVANCEDGOLEM.1=你已经发现了一些在微小而重要的方面改进魔像的方法。<BR>首先，改进后魔像能够额外安装一个升级，尽管它们不能重复安装两次同类型的升级。<BR>其次，改进后他们移动速度会稍微快些。<BR>再次，这也能够稍微加大它们的视野范围。<BR>当然，你非常确定它们眼中偶尔流露出的狡诈与恶意不过是你的妄想而已。
 #
 tc.research_name.ARCANEBORE=奥术钻探机
 tc.research_text.ARCANEBORE=采矿业的进化
@@ -1492,7 +1492,7 @@ tc.research_page.PAVETRAVEL.1=你学会了如何向石英方块灌注大地源�
 #
 tc.research_name.PAVEWARD=守卫者铺路石
 tc.research_text.PAVEWARD=御守于外
-tc.research_page.PAVEWARD.1=你发现一种方法能够将奥术石材转换成一种能够有效阻绝大多数生物入侵的守卫铺路石。<BR>注意这种警卫作用并不能提供百分百的防护，例如，它们并不阻止玩家进去它们圈定的区域，但它们确实能防护住大部分常见威胁。它们还会阻止傀儡穿过。<BR>使用它们时最好围成一个不间断的完整的圈，将你想守护的区域与外面的世界相对隔绝。<BR>激活的红石信号会使得该方块的特殊效果暂时失效。
+tc.research_page.PAVEWARD.1=你发现一种方法能够将奥术石材转换成一种能够有效阻绝大多数生物入侵的守卫铺路石。<BR>注意这种警卫作用并不能提供百分百的防护，例如，它们并不阻止玩家进去它们圈定的区域，但它们确实能防护住大部分常见威胁。它们还会阻止魔像穿过。<BR>使用它们时最好围成一个不间断的完整的圈，将你想守护的区域与外面的世界相对隔绝。<BR>激活的红石信号会使得该方块的特殊效果暂时失效。
 tc.research_page.PAVEWARD.2=铺路石上的符文颜色标识了它当前的状态。<BR>紫色表示它当前在阻止什么通过。<BR>蓝色表示它已经被红石信号关闭了。<BR>红色表示防御有缺陷，可能被突破。
 #
 tc.research_name.WANDPED=法杖充能基座
@@ -1543,14 +1543,14 @@ tc.research_page.CENTRIFUGE.3=此外，类似普通的管道，你还能独立�
 #
 tc.research_name.TRAVELTRUNK=箱子宝宝
 tc.research_text.TRAVELTRUNK=会走路的行李
-tc.research_page.TRAVELTRUNK.1=这是一项对所有四处奔忙的奇术使来说都非常有用的傀儡学研究衍生产品：箱子宝宝。<BR>这个木头做的箱子会开开心心，蹦蹦跳跳跟在主人身后，充当一个便携的储物空间，装下你拾取的任意物品。<BR>箱子宝宝做得非常结实坚韧，能够承受大量的攻击，而且不畏火焰，也不会受到掉落伤害。<BR>箱子宝宝将追随它的主人前往任何地方——哪怕是跨位面的旅行。
-tc.research_page.TRAVELTRUNK.2=但是如果你希望它不再跟着你，在它的界面里也有个很方便的按钮来让它留在原地。<BR>随着时间流逝箱子宝宝能够自己回复它受到的伤害，但你也可以喂给它任意食物来加快这个过程。<BR>用傀儡使铃铛能够像回收傀儡那样回收箱子宝宝。但这样做会让箱子宝宝装着的所有物品掉落在地上。按住潜行点击它会取下安装在它身上的升级，但有一定几率遗失。<BR>像普通的傀儡那样箱子宝宝能安装升级，但升级将对箱子宝宝起到独特的效果。如果你已经发现了相关升级可以阅读后面几页来查看详细信息。
-tc.research_page.TRAVELTRUNK.UAI=      §n傀儡升级：风§r<BR>安装该升级让箱子宝宝移动更加迅捷。
-tc.research_page.TRAVELTRUNK.UEA=     §n傀儡升级：地§r<BR>安装该升级将会为箱子宝宝额外增加一行物品空间来携运更多物品。
-tc.research_page.TRAVELTRUNK.UFI=     §n傀儡升级：火§r<BR>安装该升级后箱子宝宝会在主人遭受攻击时挺身而出。
-tc.research_page.TRAVELTRUNK.UWA=     §n傀儡升级：水§r<BR>安装该升级后箱子宝宝将不能被主人外的任何人开启。<BR>并且它还会对各种毁灭性的伤害具有更高的抵御能力。
-tc.research_page.TRAVELTRUNK.UOR=     §n傀儡升级：秩序§r<BR>安装该升级后即使用用傀儡使铃铛回收，箱子宝宝也能保留住装在它体内的物品。当按住潜行键点击时它还会和平时一样掉落出物品。
-tc.research_page.TRAVELTRUNK.UEN=    §n傀儡升级：混沌§r<BR>安装该升级后只要箱子宝宝没装满就会自己捡取附近的掉落物品。
+tc.research_page.TRAVELTRUNK.1=这是一项对所有四处奔忙的奇术使来说都非常有用的魔像术研究衍生产品：箱子宝宝。<BR>这个木头做的箱子会开开心心，蹦蹦跳跳跟在主人身后，充当一个便携的储物空间，装下你拾取的任意物品。<BR>箱子宝宝做得非常结实坚韧，能够承受大量的攻击，而且不畏火焰，也不会受到掉落伤害。<BR>箱子宝宝将追随它的主人前往任何地方——哪怕是跨位面的旅行。
+tc.research_page.TRAVELTRUNK.2=但是如果你希望它不再跟着你，在它的界面里也有个很方便的按钮来让它留在原地。<BR>随着时间流逝箱子宝宝能够自己回复它受到的伤害，但你也可以喂给它任意食物来加快这个过程。<BR>用魔像使铃铛能够像回收魔像那样回收箱子宝宝。但这样做会让箱子宝宝装着的所有物品掉落在地上。按住潜行点击它会取下安装在它身上的升级，但有一定几率遗失。<BR>像普通的魔像那样箱子宝宝能安装升级，但升级将对箱子宝宝起到独特的效果。如果你已经发现了相关升级可以阅读后面几页来查看详细信息。
+tc.research_page.TRAVELTRUNK.UAI=      §n魔像升级：风§r<BR>安装该升级让箱子宝宝移动更加迅捷。
+tc.research_page.TRAVELTRUNK.UEA=     §n魔像升级：地§r<BR>安装该升级将会为箱子宝宝额外增加一行物品空间来携运更多物品。
+tc.research_page.TRAVELTRUNK.UFI=     §n魔像升级：火§r<BR>安装该升级后箱子宝宝会在主人遭受攻击时挺身而出。
+tc.research_page.TRAVELTRUNK.UWA=     §n魔像升级：水§r<BR>安装该升级后箱子宝宝将不能被主人外的任何人开启。<BR>并且它还会对各种毁灭性的伤害具有更高的抵御能力。
+tc.research_page.TRAVELTRUNK.UOR=     §n魔像升级：秩序§r<BR>安装该升级后即使用用魔像使铃铛回收，箱子宝宝也能保留住装在它体内的物品。当按住潜行键点击时它还会和平时一样掉落出物品。
+tc.research_page.TRAVELTRUNK.UEN=    §n魔像升级：混沌§r<BR>安装该升级后只要箱子宝宝没装满就会自己捡取附近的掉落物品。
 #
 tc.research_name.LAMPGROWTH=催生灯
 tc.research_text.LAMPGROWTH=催熟作物
@@ -1637,9 +1637,9 @@ tc.research_name.NODESTABILIZERADV=高级节点稳定器
 tc.research_text.NODESTABILIZERADV=有选择的稳定
 tc.research_page.NODESTABILIZERADV.1=高级节点稳定器拥有普通节点稳定器的全部特性，但有几点主要的不同之处。<BR>首先，它的确会保护节点魔力不被抽取，但它允许稳定后的节点从那些相比更不稳定的节点中抽取魔力。<BR>其次，它有更大的几率能够改变不稳定和凋零的特性。<BR>不幸的是，它比节点稳定器消耗的能量多得多—尽管依然不足以让节点的魔力减少，但即使是最明亮的节点的魔力回复也几乎被抑止了。
 #
-tc.research_name.GOLEMFETTER=傀儡脚镣
+tc.research_name.GOLEMFETTER=魔像脚镣
 tc.research_text.GOLEMFETTER=教他们守规矩
-tc.research_page.GOLEMFETTER.1=这台小设备能够帮助傀儡师让他们的傀儡暂时停下脚步。<BR>当任何傀儡经过用红石信号激活后的傀儡脚镣时，会完全立定，中断当前进行的任务。<BR>当设备被关闭时傀儡会继续动起来做未完成的工作。
+tc.research_page.GOLEMFETTER.1=这台小设备能够帮助魔像师让他们的魔像暂时停下脚步。<BR>当任何魔像经过用红石信号激活后的魔像脚镣时，会完全立定，中断当前进行的任务。<BR>当设备被关闭时魔像会继续动起来做未完成的工作。
 #
 tc.research_name.VISPOWER=掌控魔力
 tc.research_text.VISPOWER=魔力归于人民
@@ -1734,7 +1734,7 @@ tc.research_page.OCULUS.2=如果所有步骤均正确，那么仪式将被完成
 tc.research_name.ESSENTIARESERVOIR=高级源质存储
 tc.research_text.ESSENTIARESERVOIR=别磕着它
 tc.research_page.ESSENTIARESERVOIR.1=多数类型的源质相当容易挥发，需要小心储存 - 这也是普通奇术使会选择使用密闭罐子的原因所在。可是你并非那些普通的奇术使。<BR>通过使用一种名为虚空金属的神奇新物质，你发现一种显著提升源质存储能力的方法。源质库能够容纳256点任意类型组合的源质。<BR>这种新型金属构筑的动态隔间都够有效隔绝不同类型的源质从而弥除异种源质混合可能会造成的潜在危险。
-tc.research_page.ESSENTIARESERVOIR.2=类似罐子，源质库也只有一面能够参与源质物流系统，尽管你可以指定这一面的朝向。不幸的是，这种容器无法手动清空或者手动填装，你必须借助于傀儡或者源质管道。<BR>不推荐挖掉盛有内容的源质库。<BR>这项发现让你喜悦万分，因此你向一些奇术使伙伴展示了它。奇怪的是，他们多数都一副避之不及的样子，即使你已经向他们保证经过极端高压处理后这种金属的安全性值得信任。
+tc.research_page.ESSENTIARESERVOIR.2=类似罐子，源质库也只有一面能够参与源质物流系统，尽管你可以指定这一面的朝向。不幸的是，这种容器无法手动清空或者手动填装，你必须借助于魔像或者源质管道。<BR>不推荐挖掉盛有内容的源质库。<BR>这项发现让你喜悦万分，因此你向一些奇术使伙伴展示了它。奇怪的是，他们多数都一副避之不及的样子，即使你已经向他们保证经过极端高压处理后这种金属的安全性值得信任。
 #
 tc.research_name.ESSENTIACRYSTAL=源质结晶器 
 tc.research_text.ESSENTIACRYSTAL=要硬通货，还是要流动资产？
