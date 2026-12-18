@@ -5954,7 +5954,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAI1g.desc=量子旅行者之靴，让你�
 
 # Quest: Flying Like....Mary Poppins?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIDA.name=像……玛丽·波平斯一样飞？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIDA.desc=奥法缰绳使你能够飞翔，消耗源质罐子中的能量（Potentia）源质。可惜速度不快，或许更深入的研究能解决这个问题吧。%n%n译者注：玛丽·波平斯（Mary Poppins），是英国作家P·L·特拉弗斯的儿童文学系列《玛丽·波平斯》的主角，其形象是一位仙女保姆。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIDA.desc=奇术静力束具使你能够飞翔，消耗源质罐子中的能量（Potentia）源质。可惜速度不快，或许更深入的研究能解决这个问题吧。
 
 # Quest: Flying With the Greatest of Ease
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIDQ.name=无忧无虑地飞翔
@@ -5966,7 +5966,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIDg.desc=有了这些设备，你现在�
 
 # Quest: Long Distance Power Delivery
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIDw.name=长距离能量输送
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIDw.desc=没有法师想被限制在短时间飞行内。有了这个自动化魔法（Automagy）的奥法尖塔，你就可以将魔法能量直接传输到你的奥法缰绳中。  想要获得正确的奇金块，你需要把9个奇金锭压缩成GT奇金锭块，然后用凿子将其凿成正确的种类。%n%n这个多方块结构需要Centivis才能运行。你可以使用2-6个奥法能量柱，额外的能量柱用于扩展范围。给这个结构提供风之要素（Aer）的Centivis使其运行，它会接收能量（Potentia）源质并传输给飞行者。这个结构还接收风（Aer）和飞行（Volatus）源质，分别提升传输范围和传输速率。右键控制器的某一面来控制该面接收何种源质。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIDw.desc=没有法师想被限制在短时间飞行内。有了这个自动化魔法（Automagy）的尖塔，你就可以将魔法能量直接传输到你的奇术静力束具中。  想要获得正确的奇金块，你需要把9个奇金锭压缩成GT奇金块，然后用凿子将其凿成正确的种类。%n%n这个多方块结构需要Centivis才能运行。你可以使用2-6个奇术静力柱，额外的柱子用于扩展范围。给这个结构提供风之要素（Aer）的Centivis使其运行，它会接收能量（Potentia）源质并传输给飞行者。这个结构还接收风（Aer）和飞行（Volatus）源质，分别提升传输范围和传输速率。右键控制器的某一面来控制该面接收何种源质。
 
 # Quest: Flying Like a Eag - I Mean Raven
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIEg.name=像鹰……我是说乌鸦一样飞

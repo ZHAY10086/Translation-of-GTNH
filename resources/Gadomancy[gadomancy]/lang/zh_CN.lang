@@ -4,7 +4,7 @@ item.ItemTransformationFocus.name=[WIP]法杖核心：变形
 item.ItemFamiliar.name=天域使魔
 item.ItemEtherealFamiliar.name=天域使魔
 item.ItemAuraCore.name=魔灵核心
-item.ItemArcanePackage.name=奥法包裹
+item.ItemArcanePackage.name=奥术包裹
 item.ItemElement.name=元素
 item.ItemElement.0.name=黑暗元素
 item.ItemElement.1.name=[WIP]光明元素
@@ -89,7 +89,7 @@ gadomancy.research_page.FAMILIAR_SPEED.1=某些使魔在同时面对大量敌人
 
 tc.research_name.GADOMANCY.KNOWLEDGE_BOOK=知识之书
 tc.research_text.GADOMANCY.KNOWLEDGE_BOOK=知识又是力量
-gadomancy.research_page.KNOWLEDGE_BOOK.1=研究并发现秘术的本质，这种枯燥无味的对于知识的探求足够让那些新人奇术使结束他们渺小的一生。这个问题解决起来应该是相对简单的。 如果有一本书帮助你自动写东西应该会有所帮助吧？……好吧，并没有。<BR>想要制作一本能够自动研究知识的书是相对简单的，在那种情况下它就是一本书（显然）。 而使这些知识成为有用的与可被理解的研究就完全是另一回事了。
+gadomancy.research_page.KNOWLEDGE_BOOK.1=研究与发现构成了奇术的核心本质，但有时繁重的文书工作，足以让最坚韧的奇术使在没有奇术静力束具的情况下从悬崖上一跃而下。这个问题的解决方案似乎相对简单。让一本书自己动起来替你写字应该很容易，对吧？……好吧，没这么简单。<BR>让一本书能够储存知识相对容易，因为那本来就是书的默认功能（显然）。让它能够将知识汇编成可用且易于理解的研究成果，则完全是另一回事了。
 gadomancy.research_page.KNOWLEDGE_BOOK.3=为了能让这本书做任何事情，他必须能够自动打开，关闭，并且翻到自己所在的页面。 在制作好知识之书后， 它应当被放置在一个奥术基座之上，荣耀它的名，研究开始之时它便沦为知识的奴隶。<BR>一旦它被放置在基座之上， 这本书将会获得奇术秘典般的能力。将一页研究笔记投向书本上方，那妖异的光芒一边吸收周围的思维源质一边进行研究 。无聊的等待游戏就此开始。
 gadomancy.research_page.KNOWLEDGE_BOOK.4=你发现任何一种记录在案的源质帮助都会加快法术台的研究进程，尽管这种方式并没有什么意义。<BR> 知识之书比起其他书还有一个特点，它能够像奇术秘典一样使用，从此你的背包里少了一本厚重的典籍。
 
@@ -119,7 +119,7 @@ gadomancy.research_page.E_PORTAL_CREATOR.8=第一眼望去，你认为它和邪�
 tc.research_name.GADOMANCY.BLOCK_PROTECTOR=虚弱力场发射器
 tc.research_text.GADOMANCY.BLOCK_PROTECTOR=我！受！够！那！帮！该！死！的！爬！行！者！了！
 gadomancy.research_page.BLOCK_PROTECTOR.1=所有人——痛恨——苦力怕。毫无例外，在那些建筑师们的生涯中，总有那么几次，这些难以名状的满怀怒火的诡异生物，从各种方向，甚至是正前方，瞬间爆炸，将他们的杰作瞬间毁于一旦。<LINE>几乎是偶然的机遇，你找到了一种彻底解决这个问题的有趣方法：一种源质气体。将火药于少量秩序源质混合，你发现这种混合物点燃后可以令它们无法爆炸。
-gadomancy.research_page.BLOCK_PROTECTOR.3=将源质直接转化为气体，并避免它们溶解为咒波，这绝对是不可能的事情。但，若是对那些炼金机械元件进行谨慎修改，并辅以红石的帮助，也可以另辟蹊径，利用液体源质达成一样的效果。<BR>奥法弱化力场发射器会在有限的范围内散布明亮的秩序灵气场。任何苦力怕，在这个灵气场的影响下都无法爆炸。发射器启动是个缓慢的过程。它会吸收秩序源质，在被红石信号激活的情况下，缓慢地扩大其灵气场的覆盖范围，直到其极限。
+gadomancy.research_page.BLOCK_PROTECTOR.3=将源质直接转化为气体，并避免它们溶解为咒波，这绝对是不可能的事情。但，若是对那些炼金机械元件进行谨慎修改，并辅以红石的帮助，也可以另辟蹊径，利用液体源质达成一样的效果。<BR>奥术弱化力场发射器会在有限的范围内散布明亮的秩序灵气场。任何苦力怕，在这个灵气场的影响下都无法爆炸。发射器启动是个缓慢的过程。它会吸收秩序源质，在被红石信号激活的情况下，缓慢地扩大其灵气场的覆盖范围，直到其极限。
 gadomancy.research_page.BLOCK_PROTECTOR.4=发射器覆盖的范围可由红石信号强度控制，还可以由比较器检测。<BR>使用过一段时间后，你注意到一些令你喜出望外的事情：发射器产生的灵气场已经变强了，不仅阻止了苦力怕的爆炸，还阻止了其它生物破坏方块。当然，这灵气场的强度还不足以阻止玩家……
 
 tc.research_name.GADOMANCY.ANCIENT_STONES=荒古之石
@@ -168,11 +168,11 @@ tc.research_name.GADOMANCY.AURA_EFFECTS=魔灵之影响
 tc.research_text.GADOMANCY.AURA_EFFECTS=那些扩散的源质究竟有何效果
 gadomancy.research_page.AURA_EFFECTS.1=大多数源质都有其独特的效果，但有些没有。不论如何，时刻保持一份源质各种效果的记录是个不错的主意。
 
-tc.research_name.GADOMANCY.ARCANE_PACKAGER=奥法封包器
+tc.research_name.GADOMANCY.ARCANE_PACKAGER=奥术封包器
 tc.research_text.GADOMANCY.ARCANE_PACKAGER=把它们包起来！
 gadomancy.research_page.ARCANE_PACKAGER.1=在各种地牢，神庙和废墟中散布着大量被人称作战利品袋子的奇异物品。它们看上去坚实而轻盈，但打开后它的布衣会即刻消散，并留下大量珍贵的物品。甚至，有些从中掉落的物品看上去根本不可能装进去。<BR>进一步的研究揭开了这个谜团：这些袋子根本就不是布匹或者纤维材料制成的，而是用更稳定的Pannus源质编织而成的。
-gadomancy.research_page.ARCANE_PACKAGER.3=不仅如此，这些源质组成的纤维在有风之魔灵核心的压力影响下，会自发地与其它纤维织在一起，从而更好地贴合在一起，变得更加紧密。<BR>奥法封包器便是一台模仿Pannus源质自发织成布料的过程而设计出的机械。它可以织出一种小包裹，其外观与普通战利品袋子近乎一致。它们甚至可以伪装为普通的战利品袋。当然这个过程也可以用皮革和线还原，但这样还原出的产物看起来并不是很精美。
-gadomancy.research_page.ARCANE_PACKAGER.4=一个包裹最多能装九组物品，打开时包裹会自动解体，其中物品也会自动进入打开它的人的物品栏中。袋子甚至还可以装进别的袋子中。然而，风之魔灵核心对袋子的支撑有一定极限。袋子若做得太大，也许会压坏里面的袋子。为了避免这种情况，你需要调整封包器，让里面的物品掉出来，以释放压力。奥法封包器可接受红石信号控制。
+gadomancy.research_page.ARCANE_PACKAGER.3=不仅如此，这些源质组成的纤维在有风之魔灵核心的压力影响下，会自发地与其它纤维织在一起，从而更好地贴合在一起，变得更加紧密。<BR>奥术封包器便是一台模仿Pannus源质自发织成布料的过程而设计出的机械。它可以织出一种小包裹，其外观与普通战利品袋子近乎一致。它们甚至可以伪装为普通的战利品袋。当然这个过程也可以用皮革和线还原，但这样还原出的产物看起来并不是很精美。
+gadomancy.research_page.ARCANE_PACKAGER.4=一个包裹最多能装九组物品，打开时包裹会自动解体，其中物品也会自动进入打开它的人的物品栏中。袋子甚至还可以装进别的袋子中。然而，风之魔灵核心对袋子的支撑有一定极限。袋子若做得太大，也许会压坏里面的袋子。为了避免这种情况，你需要调整封包器，让里面的物品掉出来，以释放压力。奥术封包器可接受红石信号控制。
 
 tc.research_name.GADOMANCY.REVEALER=奇术视觉
 tc.research_text.GADOMANCY.REVEALER=看着那已经看到的东西
@@ -218,9 +218,9 @@ tile.BlockNodeManipulator.name=节点调节器
 tile.BlockNodeManipulator.5.name=节点操纵仪
 tile.BlockStoneMachine.0.name=随机化核心
 tile.BlockStoneMachine.1.name=荒古基座
-tile.BlockStoneMachine.2.name=奥法弱化力场发射器
+tile.BlockStoneMachine.2.name=奥术弱化力场发射器
 tile.BlockStoneMachine.3.name=重定向核心
-tile.BlockStoneMachine.4.name=奥法封包器
+tile.BlockStoneMachine.4.name=奥术封包器
 tile.BlockStoneMachine.5.name=关闭AI（WIP）
 tile.BlockStoneMachine.11.name=魔法柱
 tile.BlockStoneMachine.15.name=魔法柱

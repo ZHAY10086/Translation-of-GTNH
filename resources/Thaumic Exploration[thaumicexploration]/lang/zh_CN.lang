@@ -1,6 +1,6 @@
 ----Item Names----
 item.thaumicexploration:tentacleRing.name=腐化指环
-item.thaumicexploration:stabilizerBelt.name=奥法加护腰带
+item.thaumicexploration:stabilizerBelt.name=奇术静力稳定腰带
 item.thaumicexploration:pureZombieBrain.name=净化僵尸之脑
 item.thaumicexploration:transmutationCore.name=转化杖柄
 item.thaumicexploration:transmutationStaffCore.name=转化杖芯
@@ -200,9 +200,9 @@ te.tag.DISCOUNTRINGS=Vis减免
 te.text.DISCOUNTRINGS.1=你发现一种方法减免法杖合成所需的源质。只需将你在地下找到的奇金碎片雕琢为指环的形式，再给它们施予魔力。<BR><BR>可以制作六种初始源质对应的指环。如果你一次性装备两个指环。那么它们的减免效果就会叠加。
 
 --Thaumostatic Stabilizer
-te.name.STABILIZERBELT=奥法加护腰带
+te.name.STABILIZERBELT=奇术静力稳定腰带
 te.tag.STABILIZERBELT=击退无效
-te.text.STABILIZERBELT.1=利用类似奥法缰绳中发现的技术，你做出了一条能无视击退的特殊腰带。每当受伤害时，你将停在原地而不是被击退。这个装备不管是在战斗，夜间旅行还是穿戴缰绳飞行时都很实用。<BR><BR>每次受到伤害时，你不会被击飞，而是留在原地。你发现这个装置不仅对利用装具飞行极为有用，在夜间旅行时也同样实用。
+te.text.STABILIZERBELT.1=利用类似奇术静力束具中发现的技术，你做出了一条能无视击退的特殊腰带。每当受伤害时，你将停在原地而不是被击退。这个装备不管是在战斗，夜间旅行还是穿戴束具飞行时都很实用。<BR><BR>每次受到伤害时，你不会被击飞，而是留在原地。你发现这个装置不仅对利用装具飞行极为有用，在夜间旅行时也同样实用。
 
 --Floating Candles
 te.name.FLOATCANDLE=浮空蜡烛

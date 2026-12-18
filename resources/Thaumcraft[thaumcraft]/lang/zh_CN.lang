@@ -306,7 +306,7 @@ tile.blockLootCrate.name=废弃箱子
 #
 # Items
 item.GolemBell.name=魔像使铃铛
-item.HoverHarness.name=奥法缰绳
+item.HoverHarness.name=奇术静力束具
 item.Focus.cost1=Vis/每次施法
 item.Focus.cost2=每tick消耗的Vis
 item.FocusPouch.name=法杖核心手袋
@@ -526,7 +526,7 @@ item.capacity.text=容量
 item.ItemAmuletVis.text=缓慢为所持法杖充能
 item.ItemAmuletVis.0.name=魔力石
 item.ItemAmuletVis.1.name=魔力存储护身符
-item.ItemGirdleHover.name=奥法腰带
+item.ItemGirdleHover.name=奇术静力腰带
 item.ItemBathSalts.name=净化浴盐
 item.ItemBucketDeath.name=桶装死亡之水
 item.ItemBucketPure.name=桶装净化之水
@@ -1444,14 +1444,14 @@ tc.research_name.JARBRAIN=缸中之脑
 tc.research_text.JARBRAIN=密封的纠缠
 tc.research_page.JARBRAIN.1= -  向罐子丢一个僵尸之脑。<BR> -  添加蜘蛛眼和水。<BR> -  回想那些邪恶的念头，然后对着它挥舞你的法杖。<BR>若你能遵循上述步骤就能得到一个会动的邪恶的缸中之脑。<BR>它保留了作为僵尸的饥饿欲望却无力享用那些“美味”的脑子。但它仍然会试图收集那些在其附近死亡的生灵的思想和经验（以经验球的实体形式出现）。当你摇一摇容纳它的罐子，它会放弃部分不义之财将其交予你。<BR>罐子盛满后它的上方将显示粒子效果。
 #
-tc.research_name.HOVERHARNESS=奥法缰绳
+tc.research_name.HOVERHARNESS=奇术静力束具
 tc.research_text.HOVERHARNESS=它是一只鸟？
-tc.research_page.HOVERHARNESS.1=最终你揭开了飞行的奥秘。你创造出一种可穿戴的缰绳，它能够利用奥法能量将穿戴者锚定在奇术力场中，从而使其摆脱重力的束缚。你认为某种程度上这一过程还涉及到了量子和夸克的玄奥性质。<BR>缰绳需要的魔力在创造的时候就已经全部加入进去，它消耗的燃料是原生的源质：Potentia（潜能）。当穿戴着缰绳的时候右击盛满的罐子来灌注源质。<BR>当穿戴有奥法缰绳时按下"F"激活或关闭其功能。
+tc.research_page.HOVERHARNESS.1=你终于成功揭开了飞行的奥秘。你创造出一种利用奇术静力能量将自身锚定在奇术场中的束具，从而使你能够违抗重力。你认为某种程度上这一过程还涉及到了量子和夸克的玄奥性质。<BR>不同寻常的是，制作过程中用到的就是这个束具唯一需要的Vis了。相反，它飞行所需的燃料是原生的源质：Potentia（潜能）。手持束具时，右键点击盛满的罐子即可灌注源质。<BR>佩戴束具时，按下"H"激活或关闭其功能。
 tc.research_page.HOVERHARNESS.2=激活后奥法缰绳会持续消耗Potentia源质。<BR>急迫附魔能够加快奥法缰绳的飞行速度。
 #
-tc.research_name.HOVERGIRDLE=奥法腰带
+tc.research_name.HOVERGIRDLE=奇术静力腰带
 tc.research_text.HOVERGIRDLE=它是只灰机？
-tc.research_page.HOVERGIRDLE.1=这种腰带的设计旨在配合奥法缰绳来使用。就自身而言，其浮空力非常小 - 仅够让穿戴者免受大部分的掉落伤害。<BR>但配合奥法缰绳一起使用时，它能够显著提升飞行速度。唯一的坏处是会让奥法缰绳消耗的燃料比平时稍多。
+tc.research_page.HOVERGIRDLE.1=这种腰带的设计旨在配合奇术静力束具来使用。就自身而言，其浮空力非常小 - 仅够让穿戴者免受大部分的掉落伤害。<BR>但配合束具一起使用时，它能够显著提升飞行速度。唯一的坏处是会让束具消耗的燃料比平时稍多。
 #
 tc.research_name.ADVANCEDGOLEM=高级魔像
 tc.research_text.ADVANCEDGOLEM=也许我应该考虑考虑尽管……
@@ -1460,7 +1460,7 @@ tc.research_page.ADVANCEDGOLEM.1=你已经发现了一些在微小而重要的�
 tc.research_name.ARCANEBORE=奥术钻探机
 tc.research_text.ARCANEBORE=采矿业的进化
 tc.research_page.ARCANEBORE.1=你已经发现一种拥有采掘核心能力，且具有更大的工作范围的奥术设备，不仅如此，这台机器还可以无人监控地自动运行。只需要将它安装在特别的基座上，将其方向调校正确后，再提供一个法杖供能，并用红石信号激活即可。<BR>奥术钻探机需要两件东西才能正常工作。首先你需要将采掘核心放在物品栏左侧格子中，法杖核心的附魔效果也会被加成到钻探机上。
-tc.research_page.ARCANEBORE.2=其次，你需要在右边格子里放置一个任意类型的镐子。镐的材料对钻探机运行效果影响很小，但其耐久直接决定钻探机的运行时间。此外，类似核心，镐子上的附魔效果也能够被加成到钻探机上。<BR>奥法钻头只能安附在奥法钻探基座的上方或下方。挖掘到的物品都会从钻探基座的喷嘴所朝方向弹出来。<BR>如果有箱子则会自动进入其物品栏。你可以用法杖改变奥术钻探机的朝向。
+tc.research_page.ARCANEBORE.2=其次，你需要在右边格子里放置一个任意类型的镐子。镐的材料对钻探机运行效果影响很小，但其耐久直接决定钻探机的运行时间。此外，类似核心，镐子上的附魔效果也能够被加成到钻探机上。<BR>奥术钻头只能安附在奥法钻探基座的上方或下方。挖掘到的物品都会从钻探基座的喷嘴所朝方向弹出来。<BR>如果有箱子则会自动进入其物品栏。你可以用法杖改变奥术钻探机的朝向。
 tc.research_page.ARCANEBORE.3=倘若向钻探机供应§8Perditio§0源质或Vis其钻探效率将大大提升。既可以使用管道供应Vis或源质，也可以使用节点中继器供应厘魔（CV）。<BR>一点§8Perditio§0源质能够让钻探机以更快的速度挖掘接下来的20个方块。而作为另外一种选择的中继器系统的效率则是，每加速挖掘一个方块消耗5点CV，而钻探机每刻最多能够输入100CV。
 #
 tc.research_name.LEVITATOR=奥术悬浮台
@@ -1650,7 +1650,7 @@ tc.research_page.VISPOWER.4=为任何需要它的设备供能，比如炼狱熔�
 tc.research_page.VISPOWER.5=因此如果连接的设备过多会出现供不应求的局面。<LINE>充能节点亦可恢复成普通节点。只需切断通入换能器的红石信号，它就开始慢慢恢复。需要注意的是由于节点会被抽干魔力，因此有罹遇永久性损伤的危险。
 #
 tc.research_name.VISCHARGERELAY=Vis充能中继器
-tc.research_text.VISCHARGERELAY=奥法合成简化
+tc.research_text.VISCHARGERELAY=奥术合成简化
 tc.research_page.VISCHARGERELAY.1=但凡奇术使都曾有过进行常规奥术合成后总要不耐其烦地为法杖充能的烦恼。<BR>如今你已能够制造Vis充能中继器，它能够让设备直接从节点中抽取能量。其功能类似普通Vis中继器，但它被设计成可以安置在奥术工作台的上方。它将从中继器或者放在合成台里的法杖抽取魔力。<BR>唯一的劣势是，相比法杖充能基座或者手持进行充能，它进行充能的速度要慢得多。
 #
 tc.research_name.WARP=扭曲，咒波，所有那些坏东西
