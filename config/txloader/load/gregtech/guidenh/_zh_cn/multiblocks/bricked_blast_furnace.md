@@ -107,7 +107,7 @@ BBF 运行时会向空气中释放 200 gibbl/s 污染。若不加控制，污染
 - 将 BBF 放在下界，把污染集中到另一个维度。污染不会通过下界传送门传播。
 - 在 .minecraft\config\GregTech\Pollution.cfg 中禁用污染。
 
-后期可使用污染清除器和/或[<ItemImage id="gregtech:gt.blockmachines:12020" />大型空气过滤机](./electric_air_filter.md)清除区块中的污染。更高等级的护甲（如纳米套装）也可提供完整的防化保护。
+后期可使用污染清除器和/或[<ItemImage id="gregtech:gt.blockmachines:12020" />大型空气过滤器](./electric_air_filter.md)清除区块中的污染。更高等级的护甲（如纳米套装）也可提供完整的防化保护。
 
 ## 参考资料
 
