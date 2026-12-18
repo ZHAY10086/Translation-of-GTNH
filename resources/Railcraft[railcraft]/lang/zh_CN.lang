@@ -250,7 +250,7 @@ item.railcraft.routing.table.name=列车时刻表
 item.railcraft.routing.ticket.gold.name=黄金车票
 item.railcraft.routing.ticket.name=火车票
 
-item.railcraft.tool.crowbar.magic.name=奥法撬棍
+item.railcraft.tool.crowbar.magic.name=奇金撬棍
 item.railcraft.tool.crowbar.name=撬棍
 item.railcraft.tool.crowbar.reinforced.name=强化撬棍
 item.railcraft.tool.crowbar.tip=§o潜行时右键可链接车厢

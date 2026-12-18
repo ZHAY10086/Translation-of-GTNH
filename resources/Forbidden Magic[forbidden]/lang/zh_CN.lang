@@ -28,7 +28,7 @@ item.NetherShard.greed.name=贪婪碎片
 item.NetherShard.taint.name=腐化碎片
 item.NetherShard.despair.name=绝望碎片
 item.SkullAxe.name=啄颅斧
-item.ArcaneCake.name=奥法蛋糕
+item.ArcaneCake.name=奇术蛋糕
 item.TaintShovel.name=净化铲
 item.TaintPickaxe.name=畸变镐
 item.MorphPickaxe.name=避役镐
@@ -106,7 +106,7 @@ item.WandCaps.terrasteel.name=泰拉钢杖端
 item.BlinkFocus.name=法杖核心：闪烁
 #
 # Blocks
-tile.ArcaneCake.name=奥法蛋糕
+tile.ArcaneCake.name=奇术蛋糕
 tile.InkFlower.name=暗影玫瑰
 tile.WrathCage.name=暴怒之笼
 tile.StarBlock.name=下界之星方块
@@ -182,9 +182,9 @@ forbidden.research_name.RINGFOOD=滋养指环
 forbidden.research_text.RINGFOOD=奶酪泡芙可以预防坏血病，对吧？
 forbidden.research_page.RINGFOOD.1=人们一直在责备你。他们坚持认为你不可能终日以曲奇为食，或者说“营养不是那样补充的。”好吧，但是你现在可以拿这个来回应那些反对者了。<BR><BR>当你手指上戴着滋养指环时，它就可以给你绝大多数的食物提供额外的饱和度加成。<BR><BR>（副作用可能包括反胃，头痛，痉挛，眩晕，糖尿病，以及对顺势疗法的突发兴趣。）
 #
-forbidden.research_name.ARCANECAKE=奥法蛋糕
+forbidden.research_name.ARCANECAKE=奇术蛋糕
 forbidden.research_text.ARCANECAKE=让他们吃掉蛋糕。
-forbidden.research_page.ARCANECAKE.1=若问有哪样事物为你所钟爱，那必定是指蛋糕了。愿意的话你可以一整天品尝它的美味，但也总有吃光的时候。<BR><BR>为了补救这种遗憾，你开发出一种新的配方，将长寿魔法注入到蛋糕之中。奥法蛋糕明显比普通蛋糕耐吃，且只要剩下一点点，就能随着时间推移自己复原。然而这种附魔并不稳定，放下后的蛋糕将无法用寻常手段移除。
+forbidden.research_page.ARCANECAKE.1=若问有哪样事物为你所钟爱，那必定是指蛋糕了。愿意的话你可以一整天品尝它的美味，但也总有吃光的时候。<BR><BR>为了补救这种遗憾，你开发出一种新的配方，将长寿魔法注入到蛋糕之中。奇术蛋糕明显比普通蛋糕耐吃，且只要剩下一点点，就能随着时间推移自己复原。然而这种魔咒并不稳定，放下后的蛋糕将无法用寻常手段移除。
 #
 forbidden.research_name.FOCUSBLINK=法杖核心：闪烁
 forbidden.research_text.FOCUSBLINK=比那愚蠢的末影珍珠要好

@@ -50,7 +50,7 @@ gadomancy.research_page.REMOTEJAR.1=源质镜子可谓是注魔时极好的源�
 gadomancy.research_page.REMOTEJAR.2=若已有既存网络，罐子将会加入这个网络中。和源质魔镜不同，镜像罐子网络可以容纳多个罐子。各个罐子彼此共享并平摊其空间，简单来说就是一个有两个罐子的网络会有两个罐子共同持有源质，若有三个罐子那就是三个，以此类推。另外，若镜像罐子满了，它就会试图将源质分摊到同网络中的别的罐子中去。
 
 tc.research_name.GADOMANCY.ETHEREAL_FAMILIAR=天域使魔
-tc.research_text.GADOMANCY.ETHEREAL_FAMILIAR=一位奥法追随者
+tc.research_text.GADOMANCY.ETHEREAL_FAMILIAR=一位奥术追随者
 gadomancy.research_page.ETHEREAL_FAMILIAR.1=那些飞舞的鬼火已经吸引你好久了。一般来说这样的永恒魔力都应该是被动存在的，但这些小精灵受到攻击时却会以惊人的速度和效率发起反击。不仅如此，甚至仅仅是快速接近小精灵都会惹怒她们。<LINE>这种行为给了你一个意想不到的灵感。通过开发小精灵这种异常敏捷的天性，你也许可以将其防御本能转化为个人护卫。不幸的是，野生的小精灵行踪过于诡异，极难捕捉。
 gadomancy.research_page.ETHEREAL_FAMILIAR.3=向天域之华注以大量魔力以及少量魔力物质，你成功得到了人造天域精灵。天域“使魔”将会自动跟随主人的灵气，并在装备于护符栏时以类似浮游炮台的方式向靠近其主人的敌对生物发射火花。很明显，人造的小精灵相比于天然的小精灵来说还是很虚弱，并且移动速度也不快，但你确信有办法可以增强她。
 gadomancy.research_page.ETHEREAL_FAMILIAR.4=制作天域使魔时，可以使用任意要素的天域之华，只要两者相匹配即可。同时还需要10点对应要素的源质。所选要素会影响使魔的颜色，同时使魔的升级配方也需要相同要素的天域之华与源质。所有使魔配方默认显示选用地要素时地源质的消耗量（注意：除了地要素使魔，升级配方也默认不需要地源质）

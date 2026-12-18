@@ -10259,7 +10259,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAB1A.desc=什么？你装满了量子存�
 
 # Quest: Insurgence
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABbQ.name=革命
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABbQ.desc=你觉得注魔太慢了？唉，你要用世界加速器才能解决这个问题——但这会导致大量的卡顿。%n%n好在你再也不用担心了！试试全新的注魔截流者吧。将其直接放在你现有的注魔祭坛中央的奥数基座下面，通过源质供应器向其底面供应源质，即可让注魔直接消耗网络中的源质，显著加快你的注魔速度。%n%n[note]你可能还需要保留世界加速器，来加速注魔过程的吸收物品阶段。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABbQ.desc=你觉得注魔太慢了？唉，你要用世界加速器才能解决这个问题——但这会导致大量的卡顿。%n%n好在你再也不用担心了！试试全新的注魔截流者吧。将其直接放在你现有的注魔祭坛中央的奥术基座下面，通过源质供应器向其底面供应源质，即可让注魔直接消耗网络中的源质，显著加快你的注魔速度。%n%n[note]你可能还需要保留世界加速器，来加速注魔过程的吸收物品阶段。[/note]
 
 # Quest: Item Void Cell
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABdg.name=物品虚空元件
@@ -12219,7 +12219,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAA5Q.desc=不管你在这个维度哪个�
 
 # Quest: Your First Wand
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA5g.name=你的第一根法杖
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA5g.desc=你确信此处就是一切答案的埋藏之地！为了继续奥法之旅，你需要一些道具来处理被称为“vis”的魔法能量。也许是时候制作你的第一根法杖了。%n%n如果你还没有开始讨伐暮色森林的BOSS们，那得抓紧了。所有的法杖都需要某种暮色BOSS的掉落物，更好的法杖需要更后期的BOSS掉落物。在首次击杀BOSS之后，你可以通过购买刷怪蛋（只能在暮色森林使用）或是战利品+世界盐的方式获取更多掉落物。%n%n§3你应当在NEI中查看法杖合成表。奇术秘典中的合成表并不全都正确。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA5g.desc=你确信此处就是一切答案的埋藏之地！为了继续探索，你需要一些道具来处理被称为“vis”的魔法能量。也许是时候制作你的第一根法杖了。%n%n如果你还没有开始讨伐暮色森林的BOSS们，那得抓紧了。所有的法杖都需要某种暮色BOSS的掉落物，更好的法杖需要更后期的BOSS掉落物。在首次击杀BOSS之后，你可以通过购买刷怪蛋（只能在暮色森林使用）或是战利品+世界盐的方式获取更多掉落物。%n%n§3你应当在NEI中查看法杖合成表。奇术秘典中的合成表并不全都正确。
 
 # Quest: Tome of Knowledge
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA5w.name=奇术秘典
@@ -12901,7 +12901,7 @@ betterquesting.quest.u2VAsYrLRE-JvHOMy132lQ.desc=维护多方块机器会相当�
 
 ## Quest Line: Kaaami, Haaaami, ... HA!
 betterquesting.questline.AAAAAAAAAAAAAAAAAAAAGA.name=龟……派……气……功波！
-betterquesting.questline.AAAAAAAAAAAAAAAAAAAAGA.desc=终极的奥法力量！！！
+betterquesting.questline.AAAAAAAAAAAAAAAAAAAAGA.desc=终极（魔法）力量！！！
 
 # Quest: Lord of the Rings?
 betterquesting.quest.775_Z_nVQ0mk_ez5HJ15eg.name=指环王？
