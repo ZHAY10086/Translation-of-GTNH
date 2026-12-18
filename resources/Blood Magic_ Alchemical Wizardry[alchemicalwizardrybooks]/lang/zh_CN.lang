@@ -412,3 +412,5 @@ guide.BloodMagic.book.title=Sanguine Scientiem
 guide.BloodMagic.book.name=Sanguine Scientiem
 guide.BloodMagic.authorName= 
 
+aw.entries.architect.quicknessRune=当我自动向祭坛放入物品时，它在转化之间会停顿。我将速度符文和促进符文组合，制作了快反符文。每个符文都会使剩余延迟缩短20%。
+guide.BloodMagic.entryName.architect.quicknessRune=快反符文

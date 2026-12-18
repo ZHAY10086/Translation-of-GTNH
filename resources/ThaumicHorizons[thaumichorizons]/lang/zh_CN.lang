@@ -547,3 +547,4 @@ tc.research_name.test1=测试
 tc.research_name.alternateGolemBell=魔像使铃铛
 tc.research_text.alternateGolemBell=注意了！
 alternateGolemBell1=在mod冲突的情况下，这个魔像使铃铛可以作为替代。
+tile.ThaumicHorizons_portal.name=异界传送门

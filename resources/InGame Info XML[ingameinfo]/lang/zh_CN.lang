@@ -319,3 +319,5 @@ commands.ingameinfoxml.success=完成!
 commands.ingameinfoxml.failure=出现了错误!
 commands.ingameinfoxml.enable=InGame Info XML界面现在已启用.
 commands.ingameinfoxml.disable=InGame Info XML界面现在已禁用.
+ingameinfoxml.tag.biomeprecipitation.desc=若当前生物群系可以发生降水，则为§etrue§r，否则为§efalse§r。
+ingameinfoxml.tag.tcwarpequipped.desc=手持物品、穿戴的盔甲及饰品所产生的扭曲值。

@@ -1892,3 +1892,5 @@ dreamcraft.customdrops.debug.on=死亡调试模式现已启用
 dreamcraft.customdrops.debug.off=死亡调试现已禁用
 
 fluid.Concrete=混凝土
+dreamcraft.tooltip.deprecated=§c已弃用 - 将在下一个主要更新中移除。
+dreamcraft.tooltip.deprecated.mechanical_armor=§c已弃用 - 将在下一个主要更新中移除。请参阅GT机械装甲。

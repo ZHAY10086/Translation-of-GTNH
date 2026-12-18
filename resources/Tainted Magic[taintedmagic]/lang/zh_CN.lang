@@ -407,3 +407,4 @@ tm.text.VOIDGOGGLES.1=在你向扭曲揭示之护目镜中注入了虚空金属�
 tm.name.FOCUSSHARD=法杖核心：魔力碎片
 tm.tag.FOCUSSHARD=短暂的噪音
 tm.text.FOCUSSHARD.1=随着对各种碎片的研究，一个不可思议的想法出现在你的脑海中--如果能在战斗中用Vis产生一个用于攻击敌人的碎片会怎么样？<BR>当你看见一个敌人时你就可以用这个核心向敌人释放一个魔力碎片。这个碎片会浮在空中，接着去追逐你的目标。<BR>看起来这个碎片也能在方块上弹射。
+text.rangeddamage=远程伤害

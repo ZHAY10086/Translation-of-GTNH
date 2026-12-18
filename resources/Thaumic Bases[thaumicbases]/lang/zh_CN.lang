@@ -750,3 +750,6 @@ tb.rec.bracelet.primal.page.0=使用始源杖芯的知识你制作出了一个�
 #Chat notifications
 tb.txt.linkStarted=连接开始
 tb.txt.linkEstablished=连接已建立
+tile.spikeiron_bloody.name=血腥铁钉
+tile.spikethaumic_bloody.name=血腥神秘钉
+tile.spikevoid_bloody.name=血腥虚空钉

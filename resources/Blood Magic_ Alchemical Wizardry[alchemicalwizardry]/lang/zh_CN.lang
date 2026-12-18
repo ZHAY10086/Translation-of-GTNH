@@ -676,12 +676,9 @@ bm.versioning.downloadingAlready=正在下载! 耐心点!
 bm.versioning.disabled=此功能已禁用.
 
 # WAILA localizations
-tooltip.waila.currentFluid=生命源质：%,d
-tooltip.waila.noFluid=生命源质
 tooltip.waila.tier=祭坛等级：%d
 tooltip.waila.altarProgress=祭坛进度：%d%%
 tooltip.waila.crafting=正在合成：%s
-tooltip.waila.altarCapacity=祭坛容量：%,d
 tooltip.waila.chemistrySetProgress=项目进度：%d%%
 tooltip.waila.owner=所有者:
 tooltip.waila.ritualString=目前仪式:
@@ -756,3 +753,5 @@ nei.infopage.reagents.3=炼金通递杖用于传输AR。右键可容纳AR的方�
 nei.infopage.reagents.3b=建立连接后，源点会被清除，但试剂类型会保留，这样你就可以快速为同种试剂建立多个连接。在建立连接前，按住潜行键并右键任意位置可以清除已保存的源点。再次潜行并右键可以清除已保存的试剂。空手右键点击中续器，会在聊天栏显示其当前的传出路由连接。
 nei.infopage.reagents.4=炼金清通器用于清除炼金通递杖的连接——右键中续器可抹除其输出链接，潜行右键则可清除输入链接。炼金分配杖则用于限制单一试剂可占据的内部AR储罐数量。手持已存储试剂的容器潜行右键进行调谐，随后右键方块即可循环调整该试剂可填充的储量。
 nei.infopage.reagents.5=AR链接的范围仅限于几个方块。要延长传输距离，请使用炼金中继器。可放置玻璃钟罩来存储AR，且破坏后其中内容物会得以保留。
+fluid.LifeEssence=生命本质
+text.recipe.altar.missingOutput=缺少配方输出

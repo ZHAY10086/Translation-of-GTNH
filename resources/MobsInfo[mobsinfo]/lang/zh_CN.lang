@@ -128,3 +128,6 @@ mobsinfo.extras.minefantasy2_original_item=仅当替代 %s 的普通掉落时。
 mobsinfo.extras.minefantasy2_tagged_sack=仅来自 MineFantasy II 的强化僵尸。
 mobsinfo.extras.lootplusplus_player_credit=需要计入玩家击杀。
 mobsinfo.extras.lootplusplus_skeleton_kill=仅当被骷髅击杀时。
+mobsinfo.mobhandler.recipe_name=怪物信息
+mobsinfo.villagertradeshandler.recipe_name=村民交易
+mobsinfo.mobhandlerinfernal.recipe_name=精英掉落

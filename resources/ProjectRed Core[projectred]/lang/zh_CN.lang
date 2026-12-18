@@ -606,3 +606,4 @@ item.projectred.fabrication.icblueprint.name=IC蓝图
 item.projectred.fabrication.icchip.name=IC芯片
 item.projectred.fabrication.icchip|0.name=IC芯片
 item.projectred.fabrication.icchip|1.name=创造模式IC芯片
+gui.projectred.integration.icblock|0.rename=重命名

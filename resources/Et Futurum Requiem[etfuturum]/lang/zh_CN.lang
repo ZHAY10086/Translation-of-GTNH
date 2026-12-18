@@ -2270,3 +2270,15 @@ item.etfuturum.tipped_arrow.potion.confusion.name=反胃之箭
 item.etfuturum.tipped_arrow.potion.wither.name=凋零之箭
 
 # PATRIOTS IN CONTROL  😎 🇺🇸 🦅 #
+commands.etfuturum.locate.monument.disabled=海底神殿生成已禁用。
+commands.etfuturum.locate.monument.overworldOnly=当前维度不会生成海底神殿。
+commands.etfuturum.locate.monument.searching=正在搜索海底神殿……
+commands.etfuturum.locate.monument.notFound=在%d格范围内未找到海底神殿。
+commands.etfuturum.locate.monument.found=海底神殿位于%s
+commands.etfuturum.locate.mineshaft_mesa.disabled=恶地废弃矿井生成已禁用。
+commands.etfuturum.locate.mineshaft_mesa.overworldOnly=请在主世界中搜索恶地废弃矿井。
+commands.etfuturum.locate.mineshaft_mesa.searching=正在搜索恶地废弃矿井……
+commands.etfuturum.locate.mineshaft_mesa.notFound=在%d格范围内未找到恶地废弃矿井。
+commands.etfuturum.locate.mineshaft_mesa.found=恶地废弃矿井位于%s
+tile.etfuturum.blast_furnace.tooltip=仅可熔炼矿石及金属，速度翻倍
+tile.etfuturum.smoker.tooltip=仅可烹饪食物，速度翻倍
