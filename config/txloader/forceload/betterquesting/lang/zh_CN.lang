@@ -13029,7 +13029,7 @@ betterquesting.quest.B8wl-jDeRKurSwRIOFwxWA.desc=还记得我之前提过，这�
 
 # Quest: Large Essentia Smeltery
 betterquesting.quest.GoTATpPcQAuqGyfJG_dI-Q.name=大型源质冶炼厂
-betterquesting.quest.GoTATpPcQAuqGyfJG_dI-Q.desc=§5§l大型源质冶炼厂§r是GT版本的炼金炉，作为荒古炼金炉的继任者，在将物品冶炼为源质上速度极快。%n%n不像它的前一版本只需要centi-vis作为能源，它还需要电能。所需的电量取决于源质扩散单元的等级和机器的并行数。%n%n新手 -> EV%n学徒 -> IV%n大师 -> LuV%n宗师 -> ZPM%n%n机器的可用并行数同时取决于源质扩散单元的等级和长度：%n§3并行数 = (2^等级 * (长度-1))§r
+betterquesting.quest.GoTATpPcQAuqGyfJG_dI-Q.desc=§5§l大型源质冶炼厂§r是GT版本的炼金炉，作为荒古炼金炉的继任者，在将物品冶炼为源质上速度极快。%n%n不像它的前一版本只需要centi-vis作为能源，它还需要电能。所需的电量取决于源质扩散单元的等级和机器的并行数。%n%n新手 -> EV%n达人 -> IV%n大师 -> LuV%n宗师 -> ZPM%n%n机器的可用并行数同时取决于源质扩散单元的等级和长度：%n§3并行数 = (2^等级 * (长度-1))§r
 
 # Quest: Runeforged Thaumaturge's Ring
 betterquesting.quest.LEdLGZmUQRajQVkXPr9HgQ.name=符文锻造的奇术使指环

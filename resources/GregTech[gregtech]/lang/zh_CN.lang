@@ -3793,7 +3793,7 @@ GT5U.gui.text.nac.info.nac_basics.body.3=纳米组件分流器模块允许玩家
 GT5U.gui.text.nac.info.module_basics.header=模块基本原理
 GT5U.gui.text.nac.info.module_basics.body.1=模块也依赖颜色进行工作。模块会从染色的真空传送输入端口（VCI）获取输入，并将产物输出至其结构上相同颜色的真空传送输出端口（VCO）。禁用§a输入隔离§r时，多个输入可以来自不同颜色的真空传送输入端口，产物则会被送入与配方中第一个输入所对应颜色相同的真空传送输出端口。启用§a输入隔离§r时，模块只会从同一种颜色的端口中查找配方所需的全部输入。这样便可分别处理不同颜色的真空传送输入端口中相似的电路组件（CC），而不会将其合并到同一种颜色中，无论这些组件是否经过重命名。此外，某些模块还有额外的特殊机制，需要妥善处理才能确保最佳加工效果。
 GT5U.gui.text.nac.info.module_basics.body.2=模块输入电路组件并输出处理电路组件（PC）。纳米芯片组装矩阵使用这些电路组件与电路组件制作成品电路组件。成品电路组件可被路由到其它模块，或是运输回纳米芯片组装综合体以被转换为真实的电路。
-GT5U.gui.text.nac.info.module_basics.body.3=模块按手动设置的“比率”从纳米芯片组装综合体获取能量。在纳米芯片组装综合体的UI中，有一个滑块用于设定分配给组装矩阵的能量百分比，范围从1到99。除不消耗能量的分流器外，所有其他模块将平均分配非矩阵部分的功率。如果存在多个矩阵，所有矩阵也将平均分配各自所占的功率份额。
+GT5U.gui.text.nac.info.module_basics.body.3=制作电路板需要电路组件（CC）和处理电路组件（PC）的组合。利用纳米组件分流器和其他模块，建立从纳米芯片综合体转换到纳米芯片组装矩阵的完整配方链。将组装矩阵的输出送回纳米芯片组装综合体，即可获得成品电路板。
 GT5U.gui.text.nac.info.module_basics.body.4=模块按手动设置的“比率”从纳米芯片组装综合体获取能量。在纳米芯片组装综合体的UI中，有一个滑块用于设定分配给组装矩阵的能量百分比，范围从1到99。除不消耗能量的分流器外，所有其他模块将平均分配非矩阵部分的功率。如果存在多个矩阵，所有矩阵也将平均分配各自所占的功率份额。
 GT5U.gui.text.nac.info.module_basics.body.5=模块天生具有无限的并行，但可以通过模块特有的机制和纳米芯片组装综合体的“校准”获得速度、EU消耗和运行成本上的额外增益。
 GT5U.gui.text.nac.info.module_basics.body.6=模块具有受限于纳米芯片组装综合体能源仓等级的2/2超频（优先于并行计算）。这意味着，若某个配方的基础电压为UEV而你使用了UMV级别的能源仓，模块将最多超频两次。组装矩阵模块使用部件装配线外壳等级决定超频，而非电压等级。配方耗时不能超频至5秒以下。
@@ -10337,13 +10337,13 @@ gt.blockmachines.basicgenerator.plasmagenerator.tooltip=将等离子体转化为
 
 # Basic Generators - Magic Energy Converter
 gt.blockmachines.basicgenerator.magicenergyconverter.tier.01.name=新手魔法能源转换器 
-gt.blockmachines.basicgenerator.magicenergyconverter.tier.02.name=学徒魔法能源转换器 
+gt.blockmachines.basicgenerator.magicenergyconverter.tier.02.name=达人魔法能源转换器 
 gt.blockmachines.basicgenerator.magicenergyconverter.tier.03.name=大师魔法能源转换器 
 gt.blockmachines.basicgenerator.magicenergyconverter.tooltip=放入那些奇怪的东西
 
 # Basic Generators - Magic Energy Absorber
 gt.blockmachines.basicgenerator.magicenergyabsorber.tier.01.name=新手魔法能源吸收器
-gt.blockmachines.basicgenerator.magicenergyabsorber.tier.02.name=学徒魔法能源吸收器
+gt.blockmachines.basicgenerator.magicenergyabsorber.tier.02.name=达人魔法能源吸收器
 gt.blockmachines.basicgenerator.magicenergyabsorber.tier.03.name=大师魔法能源吸收器
 gt.blockmachines.basicgenerator.magicenergyabsorber.tier.04.name=宗师魔法能源吸收器
 gt.blockmachines.basicgenerator.magicenergyabsorber.tooltip=§n摄取附近的§d§n魔力§7§n：\n- %s\n- 每个范围内的§d末影水晶§7 %sEU\n§r\n§n 搜索范围（使用螺丝刀调整）：\n默认：§a%s\n最大：§a%s\n§r\n§n输入§d§n附魔§7§n作为燃料：\n- 物品：每个§d附魔§7质量×等级/最大 %sEU\n- 物品：每个§d附魔§7质量×等级/最大 10000EU\n§r\n效率：§a%s%%

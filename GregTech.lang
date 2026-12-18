@@ -2381,7 +2381,7 @@ languagefile {
     S:tc.research_name.GT_MAGICABSORB=魔法能源吸收
     S:tc.research_name.GT_MAGICABSORB2=进阶魔法能源吸收
     S:tc.research_name.GT_MAGICENERGY=魔法能源转换
-    S:tc.research_name.GT_MAGICENERGY2=学徒级魔法能源转换
+    S:tc.research_name.GT_MAGICENERGY2=达人级魔法能源转换
     S:tc.research_name.GT_MAGICENERGY3=大师级魔法能源转换
     S:tc.research_name.GT_TRANSALUMINIUM=嬗变术：炼铝术
     S:tc.research_name.GT_TRANSANTIMONY=嬗变术：炼锑术

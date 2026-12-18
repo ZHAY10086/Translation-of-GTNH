@@ -865,11 +865,11 @@ cropsnh_soilList.oil.tooltip=可在沙子、砂砾、灵魂沙或油砂上生长
 cropsnh_soilList.oil.wrongSoil=这个种子只能种植在沙子、砂砾、灵魂沙或油砂上！
 
 # Crop machine tooltips
-cropsnh_tooltip.cropBreeder.tooltip=机器类型：§e作物培育机§r\n可确定地培育作物\n每级§c等级§7需要消耗%1$s§a富集肥料§7\n每点§c属性§7需要消耗%2$s§a富集肥料§7\n输出的种子属性会是亲本的平均值\n成功率：%3$s\n可存储%4$s流体
-cropsnh_tooltip.cropManager.tooltip=自动收获并管理大片区域内的作物\n机器类型：§e作物管理器§r\n补水、施肥和除草模块可独立开关\n每次收获消耗%1$s EU\n其余操作每次消耗%2$s EU\n可收获机器上下§f%3$s§7格范围内的作物\n范围：§f%4$s§7x§f%5$s§7x§f%4$s§7格\n收获作物时有§b%6$s§7的概率额外掉落\n可储存%7$s水\n可储存%8$s肥料\n可储存%9$s除草剂
-cropsnh_tooltip.seedGenerator.tooltip=机器类型：§e种子生成器§r\n从现有种子生成更多种子\n每点§c属性§7需要消耗%1$s§a富集肥料§7\n并非所有作物可以通过这台机器复制\n可存储%2$s流体
+cropsnh_tooltip.cropBreeder.tooltip=机器类型：§e作物培育机§r\n可确定地培育作物\n产出种子的每级§c等级§7需要消耗%1$s§a富集肥料§7\n产出种子的每点§c属性§7需要消耗%2$s§a富集肥料§7\n输出的种子属性会是亲本的平均值\n成功率：%3$s\n可存储%4$s流体
+cropsnh_tooltip.cropManager.tooltip=自动收获并管理大片区域内的作物\n机器类型：§e作物管理器§r\n灌溉、施肥和除草功能可以分别开关\n每收获一次作物消耗%1$s EU\n每次养护操作消耗%2$s EU\n可收获机器上下§f%3$s§7格范围内的作物\n范围：§f%4$s§7x§f%5$s§7x§f%4$s§7格\n有§b%6$s§7的概率额外产出\n可储存%7$s水\n可储存%8$s肥料\n可储存%9$s除草剂
+cropsnh_tooltip.seedGenerator.tooltip=机器类型：§e种子生成器§r\n通过已有种子产生更多种子\n种子每点§c属性§7需要消耗%1$s§a富集肥料§7\n并非所有作物可以通过这台机器复制\n可存储%2$s流体
 cropsnh_tooltip.cropGeneExtractor.tooltip=机器类型：§e作物基因提取器§r\n它可以提取作物的基因\n使用编程电路指定要提取哪个基因\n1：物种，2：生长速度，3：产量，4：抗性
-cropsnh_tooltip.cropSynthesizer.tooltip=机器类型：§e作物合成器§r\n它可以通过数据球的数据合成作物\n每级§c等级§7需要消耗%1$s§dUUM§7\n每点§c属性§7需要消耗%2$s§dUUM§7\n消耗%3$s电流
+cropsnh_tooltip.cropSynthesizer.tooltip=机器类型：§e作物合成器§r\n它可以通过数据球的数据合成作物\n产出种子的每级§c等级§7需要消耗%1$s§dUUM§7\n产出种子的每点§c属性§7需要消耗%2$s§dUUM§7\n输入电流为%3$sA
 
 # Crop machines
 gt.blockmachines.basicmachine.cropbreeder.tier.01.name=基础作物培育机
