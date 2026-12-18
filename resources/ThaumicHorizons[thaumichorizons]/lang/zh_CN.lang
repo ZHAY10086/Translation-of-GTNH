@@ -34,7 +34,7 @@ focus.upgrade.escape.name=逃逸
 focus.upgrade.escape.text=这块要石可以创造一个来自外域的传送门。
 
 critterInfusions.quicksilver=水银之肢
-critterInfusions.thaumClaws=奇术之爪
+critterInfusions.thaumClaws=奇金之爪
 critterInfusions.awakeBlood=苏醒之血
 critterInfusions.diamondSkin=金刚之躯
 critterInfusions.enderHeart=末影之心
@@ -469,7 +469,7 @@ tc.research_text.spiderClimb=放射性奇术使的轻击……
 spiderClimb1=是否嫉妒过蜘蛛翻过高墙并向恐惧中的矿工喷射汁液的能力？ 至少，现在你可以实现第一个能力了。<BR>你的§5飞檐走壁§0注魔可将一种特殊纤维植入你的手中，这种可以黏着在墙壁上的材料可以让你攀爬任何垂直墙壁，就像有梯子一样。此能力通过按下C键进行切换。<BR>同时，和蜘蛛一样，你爬墙的进程会被一块突出所阻挡，这将阻止你向恐惧中的矿工身上喷射汁液。<BR>其实你永远都不会那样做。
 tc.research_name.fistAugment=增幅之拳
 tc.research_text.fistAugment=新的重量级拳击锦标赛冠军是……
-fistAugment1=奇术之拳相比于自然所赐予你的东西来说，确实是一个大幅度的强化，但它们仍无法与奔雷剑或元始杵抗衡-而且这里讨论的是没有附魔的版本。尽管传统附魔无法应用于躯体，但你已经发现了数种改进你新躯体的体术的方法。<BR>你可以进行下列全部的注魔，尽管每次消费的源质数量都是前一个注魔消费的两倍。<BR>§5冲击之拳§0会在击中的一瞬间大幅提升自身质量，籍此施加以巨大伤害。
+fistAugment1=奇金之拳相比于自然所赐予你的东西来说，确实是一个大幅度的强化，但它们仍无法与奔雷剑或元始杵抗衡-而且这里讨论的是没有附魔的版本。尽管传统魔咒无法应用于躯体，但你已经发现了数种改进你新躯体的体术的方法。<BR>你可以进行下列全部的注魔，尽管每次消费的源质数量都是前一个注魔消费的两倍。<BR>§5冲击之拳§0会在击中的一瞬间大幅提升自身质量，籍此施加以巨大伤害。
 fistAugment2=§5炽热之拳§0将点燃被击中的生物。使用数种安全防护措施，可以确保你的拳头只会于格斗时引发大火 - 否则你的日常活动将会化身为一场困难的交易。
 fistAugment3=§5动力之拳§0将在奇术场中投射涟波直到发生撞击，并将敌人击退。
 fistAugment4=§5嗜血之拳§0将从被攻击的活体目标中分流出生命源质，这将治愈你的一些小规模损伤。

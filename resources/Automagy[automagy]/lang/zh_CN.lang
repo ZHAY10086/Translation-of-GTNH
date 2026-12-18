@@ -218,7 +218,7 @@ Automagy.research_page.GREEDYCHEST.ENCHANTEDPAPER=§l      §n附魔纸§r<BR>�
 
 Automagy.research_name.ENCHANTEDPAPER=附魔纸
 Automagy.research_text.ENCHANTEDPAPER=规章条文
-Automagy.research_page.ENCHANTEDPAPER.1=有时手写的指令并不能完全表达你想的东西……尤其是在你需要魔法时。<BR>通过向普通的纸中注入Vis并印上金色的符文，你就能做出让你的设备按你所想而执行工作的附魔纸。<BR>最平常的用途就是用来制作白名单和黑名单，它们用于指示奥术设备如贪婪箱子所能“看见”的物品。
+Automagy.research_page.ENCHANTEDPAPER.1=有时手写的指令并不能完全表达你想的东西……尤其是在你需要魔法时。<BR>通过向普通的纸中注入Vis并印上金色的符文，你就能做出让你的设备按你所想而执行工作的附魔纸。<BR>最平常的用途就是用来制作白名单和黑名单，它们用于指示奇术设备如贪婪箱子所能“看见”的物品。
 Automagy.research_page.ENCHANTEDPAPER.2=你能在保持已写入配置不变的条件下将白名单变为黑名单（或者反过来）。<BR>你也能从一张名单中将过滤配置复制到另一张名单上（种类不限），只需将它们俩放入奥术工作台即可。配置信息就会拷入另一张名单（当然这个过程不会消耗第一张名单）。
 Automagy.research_page.ENCHANTEDPAPER.3=§l        §n附魔§r<BR>附魔纸也能装订成书。用这些书所制成的书架能提供四倍于原版书架的附魔加成（对附魔台而言），因此只需4个这样的书架就可以在附魔台进行30级的附魔了。
 
@@ -240,7 +240,7 @@ Automagy.research_page.THIRSTYTANK_GLYPH_BOVINE.1=对于生物检测方面的进
 
 Automagy.research_name.AVARICIOUS=贪婪之物
 Automagy.research_text.AVARICIOUS=为了乐趣和利益
-Automagy.research_page.AVARICIOUS.1=在试验了贪婪珍珠之后，你记录两条重要的观测结果。第一，珍珠有着吸引附近的物品并将它们送回投掷它的人或机器。第二，当被用于允许的范围之外时，它是不稳定的。它转移的物品越多，就越可能伤害到它的使用者或者碎裂。<BR>进行了一些研究后，你发现了方法强化这个珍珠。另一方面，你知道即便是这些碎片也有使用的潜力，所以你想出了种更有效获取它们的方法。
+Automagy.research_page.AVARICIOUS.1=在对贪婪珍珠进行实验后，你得出了两个重要的观察结果。首先，这颗珍珠具有一种不可思议的能力，能够将附近的物品吸引向自身以及投掷它的人（或机器）。其次，当在未经正确校准的奇术装置范围之外使用时，它会变得不稳定。它移动的物品越多，就越可能伤害到它的使用者或者碎裂。<BR>经过一些研究，你发现了一种强化珍珠的方法。另一方面，你知道即便是这些碎片也有使用的潜力，所以你想出了种更有效获取它们的方法。
 Automagy.research_page.AVARICIOUS.2=贪婪珍珠碎片一个有趣的性质就是当你带着它时，末影人似乎更易出现在你的附近。或许它们是在潜意识里被碎片散发到空中的末影魔力所吸引了。
 Automagy.research_page.AVARICIOUS.3=§l       §n吝物珍珠§r<BR>吝物珍珠在拾取散落的物品上比贪婪珍珠更胜一筹。它不仅不会因使用次数过多而碎裂或伤害使用者，而且能使物品像飞向你一样移动。<BR>你需要清楚它的一些缺点。首先，每次投掷最多移动10组物品，但这个限制比起末影珍珠和其他材料的节省来说还是值得的。<BR>其次，手动使用时珍珠会消耗少量§8Ordo§0Vis。需要随身带着能提供Vis的东西-但你总是带着根法杖不是么？
 
@@ -405,7 +405,7 @@ Automagy.research_page.NETHERRUNE_CELERITY.DIMENSIONLURE=§l      §n异界之�
 Automagy.research_name.GOLEMWORKBENCH=魔像工作台
 Automagy.research_text.GOLEMWORKBENCH=需要装配么？
 Automagy.research_page.GOLEMWORKBENCH.1=魔像工作台让你能摆出合成配方，加上一些魔法的协助，即便是魔像也能照着合成。<BR>对你蠢萌的魔像来说还有许多配方太过复杂。除非合成是2x2的或者所有的原料都是一样的，不然你就需要§l高级魔像§r了。<BR>首先在9个格子中设定好合成配方，底部的格子中提供所需的材料。然后对着工作台放置一个装有§l空置§r魔像运转核心的魔像，命令魔像从中容器取出合成产物（右击魔像设置）。用魔像使铃铛告诉魔像应在何处放置新的物品。
-Automagy.research_page.GOLEMWORKBENCH.2=<BR>注意在这里只有原版工作台可合成的才有效。即便是你最高级的魔像也无法了解奥术合成使用魔力的原理。但你觉得这样也足够了。<BR>若要让魔像专心工作提升效率，你可以在附近放置一个装有§8Fabrico§0源质的罐子。这将会起到很大帮助，尤其是魔像在很长时间内持续合成物品，它们可能会有些'瞌睡'的情况下。真够懒的。
+Automagy.research_page.GOLEMWORKBENCH.2=<BR>注意在这里只有原版工作台可合成的才有效。你的魔像无法掌握驾驭Vis所需的奇术基础。但你觉得这样也足够了。<BR>若要让魔像专心工作提升效率，你可以在附近放置一个装有§8Fabrico§0源质的罐子。这将会起到很大帮助，尤其是魔像在很长时间内持续合成物品，它们可能会有些'瞌睡'的情况下。真够懒的。
 Automagy.research_page.GOLEMWORKBENCH.UPGRADEORDER=     §n秩序升级解锁特性§r<IMG>thaumcraft:textures/items/golem_upgrade_order.png:0:0:255:255:0.0625</IMG>当合成中产生了残留物品并且无法当做合成原料（比如合成蛋糕中的空桶），通常物品就会被合成魔像扔到一边。如果魔像安装了这项升级，它就会将残留的物品放入工作台（如果空间允许的话）
 Automagy.research_page.GOLEMWORKBENCH.UPGRADEENTROPY=    §n混沌升级解锁特性§r<IMG>thaumcraft:textures/items/golem_upgrade_entropy.png:0:0:255:255:0.0625</IMG>如果相连的魔像安装了混沌升级，那就意味着它会忽略物品的损伤，NBT数据以及检测矿物辞典来判断它所合成的东西。（这取决于魔像是否能移动物品。）<BR>只会影响到合成产物，而不会影响到合成使用的原料。或许进一步的研究能解决这个问题。
 Automagy.research_page.GOLEMWORKBENCH.ADVANCEDGOLEM=§l      §n高级魔像§r<BR>如你所愿，高级魔像能进行更复杂的合成。它们能使用3x3的配方以及不止一种原料。
@@ -487,7 +487,7 @@ Automagy.research_page.ALCHEMYBOILER.1=在源质蒸馏方面的成功让你决�
 
 Automagy.research_name.ENCHANT_FISHING=垂钓附魔
 Automagy.research_text.ENCHANT_FISHING=充满了鱼腥味
-Automagy.research_page.ENCHANT_FISHING.1=很久以来，魔法的实践家们都尝试着用魔法给伙伴带来便利。而在钓鱼这方面，渔夫们都爱吹嘘附魔。<BR>但不可靠的附魔结果让人难以满意。为什么不试试魔法呢？将你所发现的注魔法附魔运用到垂钓之中，说不定就能让他们眼前一亮呢。
+Automagy.research_page.ENCHANT_FISHING.1=长久以来，施法者们在共同的消遣活动中，一直试图通过给自己施加一点魔法优势来让伙伴们刮目相看。尤其是钓鱼——鉴于渔夫们爱吹牛的习性——一直是魔法强化的对象。<BR>然而，不稳定的魔咒效果可谈不上令人印象深刻。何不将你新学到的注魔附魔知识应用于这些尝试呢？谁知道呢，你甚至可能发现它除了充当吹嘘资本之外的用途。
 
 Automagy.research_name.ENTROPICREFINING=精炼蕴魔石
 Automagy.research_text.ENTROPICREFINING=变成十一个

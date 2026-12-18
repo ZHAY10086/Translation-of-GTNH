@@ -175,7 +175,7 @@ tile.thaumicexploration:autoSorter.name=自动分拣器
 te.researchPrefix=[TX]
 tc.research_category.TAINT=腐化学
 tc.research_category.NECROMANCY=死灵学
-tc.research_category.TX=秘术学
+tc.research_category.TX=奇术探险
 
 --Oblivion Jar
 te.name.TRASHJAR=泯灭之罐
@@ -308,17 +308,17 @@ te.tag.TALISMANFOOD=填饱肚子
 te.text.TALISMANFOOD.1=在马拉松式的研究过程中，你常常需要停下来吃东西来充饥。终于，你找到了一种可以摆脱食物需求的方法。<BR><BR>通过将饥饿之精华注入红宝石，你制作出了一个能够从快捷栏中的各种食物中汲取营养能量并储存在内部的物品。当饥饿值不足时，它会自动为你补充。<BR><BR>该装置只对普通食物有效，而那些会带来特殊效果的食物（如腐肉和金苹果）仍需正常食用。
 
 --Disarming Enchantment
-te.name.ENCHDISARM=附魔： 缴械
+te.name.ENCHDISARM=魔咒： 缴械
 te.tag.ENCHDISARM=卑劣手段
 te.text.ENCHDISARM.1=你做出了一个有小几率从生物手中打落武器的附魔。<BR><BR>该附魔能用于剑。附魔后，击打生物时有几率掉落它们所持的武器。这个附魔对其他玩家无效。附魔等级越高武器掉落几率越大。
 
 --Binding Enchantment
-te.name.ENCHBINDING=附魔： 束缚
+te.name.ENCHBINDING=魔咒： 束缚
 te.tag.ENCHBINDING=还想跑？
 te.text.ENCHBINDING.1=你做出了一个能封锁生物行动的附魔。<BR><BR>该附魔能用于剑。附魔1级的剑击打生物会暂时减缓它们的行动。用附魔2级的剑攻击末影人将会阻止它们的瞬间移动。击打苦力怕则会暂时使它们无法爆炸。
 
 --Night Vision Enchantment
-te.name.ENCHNIGHTVISION=附魔： 夜视
+te.name.ENCHNIGHTVISION=魔咒： 夜视
 te.tag.ENCHNIGHTVISION=微光视力
 te.text.ENCHNIGHTVISION.1=你做出了一个能让你在黑暗中看见的附魔。<BR><BR>该附魔能用于头部装备。附魔后，穿戴者将能在微光条件下保有视力，就像使用了夜视药水一样。<BR><BR>§o 如果安装了§lEnderIO§r§o模组，就可以使用 “玄钢护甲夜视 ”热键来切换此功能。
 

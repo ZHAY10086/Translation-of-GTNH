@@ -335,73 +335,73 @@ ttresearch.lore.FUNNEL=纵已转移
 ttresearch.page.FUNNEL.0=你对用安瓿来倒腾罐子里的源质烦透了，因此你最终制造出一种新设备，能够将罐子里的源质转移到其他罐子中。<BR><BR>将此方块置于漏斗上方，用含有源质的罐子右击，如果漏斗对接的是一个空罐子或者装有相同源质的未满罐子，那么你手持罐子中的源质会向其转移。
 
 # -- ENCHANTMENT: ASCENT BOOST
-ttresearch.name.TTENCH_ASCENT_BOOST=附魔：腾迅
+ttresearch.name.TTENCH_ASCENT_BOOST=魔咒：腾迅
 ttresearch.lore.TTENCH_ASCENT_BOOST=高过玛利亚之墙
 ttresearch.page.TTENCH_ASCENT_BOOST.0=你研究出一种能够赋予你卓越弹跳能力的附魔。<BR><BR>这种附魔能够被施加在腿部装备上，穿戴该装备后你就能够比一般情况跳得高得多了。
 
 # -- ENCHANTMENT: SLOW FALL
-ttresearch.name.TTENCH_SLOW_FALL=附魔：落雪
+ttresearch.name.TTENCH_SLOW_FALL=魔咒：落雪
 ttresearch.lore.TTENCH_SLOW_FALL=M.A.G.E.
 ttresearch.page.TTENCH_SLOW_FALL.0=你研究出一种让自己可以像雪花那样缓落的附魔。<BR><BR>这种附魔能够被施加在靴子上，穿戴后，在下落的时候按住shift就能缓慢掉落，如果不在乎掉落伤害，则可以不主动激活该功能。
 
 # -- ENCHANTMENT: FLAMING TOUCH
-ttresearch.name.TTENCH_AUTO_SMELT=附魔：燃烧之触
+ttresearch.name.TTENCH_AUTO_SMELT=魔咒：燃烧之触
 ttresearch.lore.TTENCH_AUTO_SMELT=烈火神焰！
 ttresearch.page.TTENCH_AUTO_SMELT.0=你研究出一种凭空召唤火焰的附魔。<BR><BR>工具被施加该附魔后，能够通过火焰的力量软化木材结果从而轻易采伐任何木质品，且不会将其摧毁。然后，附魔后的工具将难以采集其他方块，且耐久会双倍地减少。
 
 # -- ENCHANTMENT: DISINTEGRATE
-ttresearch.name.TTENCH_DESINTEGRATE=附魔：解离
+ttresearch.name.TTENCH_DESINTEGRATE=魔咒：解离
 ttresearch.lore.TTENCH_DESINTEGRATE=异界型时崎狂三
 ttresearch.page.TTENCH_DESINTEGRATE.0=你研究出一种能够快速采集柔软材料方块的附魔。<BR><BR>附魔后的工具能够非常轻易地采集泥土，石头，下界岩这种常见的不是非常硬的材料，然后，该工具会变得难以采集其他方块，且耐久双倍减少。
 
 # -- ENCHANTMENT: QUICK DRAW
-ttresearch.name.TTENCH_QUICK_DRAW=附魔：即时战备
+ttresearch.name.TTENCH_QUICK_DRAW=魔咒：即时战备
 ttresearch.lore.TTENCH_QUICK_DRAW=愿好运永远眷顾你
 ttresearch.page.TTENCH_QUICK_DRAW.0=你研究出一种让你能够更快地拉弓射箭的附魔。<BR><BR>附魔后的弓能够比普通弓更快地发射箭矢。
 
 # -- ENCHANTMENT: VAMPIRISM
-ttresearch.name.TTENCH_VAMPIRISM=附魔：吸血
+ttresearch.name.TTENCH_VAMPIRISM=魔咒：吸血
 ttresearch.lore.TTENCH_VAMPIRISM=我将夺走那些
 ttresearch.page.TTENCH_VAMPIRISM.0=你研究出一种能够吸取敌人生命值为己用的附魔。<BR><BR>这种附魔能够被施加在剑上。当附魔后的剑对敌人造成伤害时，会将伤害数值的一部分作为生命值返回给使用者。
 
 # -- ENCHANTMENT: DISPERSED_STRIKES
-ttresearch.name.TTENCH_DISPERSED=附魔：群战
+ttresearch.name.TTENCH_DISPERSED=魔咒：群战
 ttresearch.lore.TTENCH_DISPERSED=大杀四方
 ttresearch.page.TTENCH_DISPERSED.0=你研究出一种能让你同时挑战许多怪物的附魔。<BR><BR>这种附魔能够被施加在剑上。附魔后的剑在首次命中敌人时威力会翻倍，但命中击打过的目标威力会下降。
 
 # -- ENCHANTMENT: FOCUSED_STRIKES
-ttresearch.name.TTENCH_FOCUSED=附魔：单杀
+ttresearch.name.TTENCH_FOCUSED=魔咒：单杀
 ttresearch.lore.TTENCH_FOCUSED=杀死他们中的一个
 ttresearch.page.TTENCH_FOCUSED.0=你研究出一种能让你变得擅长猎杀单个怪物的附魔。<BR><BR>这种附魔能够被施加在剑上。附魔后的剑首次命中敌人威力会下降，但多次攻击同一目标威力会上升。
 
 # -- ENCHANTMENT: FINAL_STRIKE
-ttresearch.name.TTENCH_FINAL=附魔：致命一击
+ttresearch.name.TTENCH_FINAL=魔咒：致命一击
 ttresearch.lore.TTENCH_FINAL=断头之斩！
 ttresearch.page.TTENCH_FINAL.0=你研究出一种能让你偶尔打出暴击的附魔。<BR><BR>这种附魔能够被施加在剑上。附魔后的剑有几率打出三倍伤害。
 
 # -- ENCHANTMENT: VALIANCE
-ttresearch.name.TTENCH_VALIANCE=附魔：英勇
+ttresearch.name.TTENCH_VALIANCE=魔咒：英勇
 ttresearch.lore.TTENCH_VALIANCE=临渊而退
 ttresearch.page.TTENCH_VALIANCE.0=你研究出一种能让你在生命濒危时爆发出更强战力的附魔。<BR><BR>这种附魔能够被施加在剑上。附魔后的剑在佩戴者生命垂危时威力会上升。
 
 
 # -- ENCHANTMENT: TUNNEL
-ttresearch.name.TTENCH_TUNNEL=附魔：隧道
+ttresearch.name.TTENCH_TUNNEL=魔咒：隧道
 ttresearch.lore.TTENCH_TUNNEL=挖啊挖的真烦人
 ttresearch.page.TTENCH_TUNNEL.0=你研究出一种能让你更轻松地沿着直线挖掘的附魔。<BR><BR>这种附魔能够被施加在工具上。附魔后的工具，沿着直线挖掘多个方块效率会加快。
 
 # -- ENCHANTMENT: SHATTER
-ttresearch.name.TTENCH_SHATTER=附魔：碎裂
+ttresearch.name.TTENCH_SHATTER=魔咒：碎裂
 ttresearch.lore.TTENCH_SHATTER=谁还需要黑曜石
 ttresearch.page.TTENCH_SHATTER.0=你研究出一种能让你更高效地挖掘坚硬方块的附魔。<BR><BR>这种附魔能够被施加在工具上。附魔后的工具在挖掘坚硬方块时速度会显著提升。
 
 # -- ENCHANTMENT: SHOCKWAVE
-ttresearch.name.TTENCH_SHOCKWAVE=附魔：震荡波
+ttresearch.name.TTENCH_SHOCKWAVE=魔咒：震荡波
 ttresearch.lore.TTENCH_SHOCKWAVE=迷你地震
 ttresearch.page.TTENCH_SHOCKWAVE.0=你研究出一种能让你利用落地的振荡杀敌的附魔。<BR><BR>这种附魔能够被施加在靴子上。穿上附魔后的靴子落地时，会发出震荡波杀死附近的怪物或玩家。<BR><BR>不幸的是各种类型的魔法都会让玩家变得更加轻盈，这会削弱震荡波的伤害效果。你觉得今后当你更加了解魔法你应该能找到解决这个问题的方法。
 
 # -- ENCHANTMENT: POUNCE
-ttresearch.name.TTENCH_POUNCE=附魔：猫爪
+ttresearch.name.TTENCH_POUNCE=魔咒：猫爪
 ttresearch.lore.TTENCH_POUNCE=像只凯蒂猫
 ttresearch.page.TTENCH_POUNCE.0=你研究出一种能让你骑到敌人身上的附魔。<BR><BR>这种附魔能够被施加在护腿上。穿戴上附魔的护腿后，处于空中时你的攻击会变得更加强大。
 
@@ -479,7 +479,7 @@ ttresearch.page.ICHOR.0=涉猎奇术的全部科类，进行广泛的研究，�
 # -- ICHORCLOTH
 ttresearch.name.ICHOR_CLOTH=灵布
 ttresearch.lore.ICHOR_CLOTH=战维同步
-ttresearch.page.ICHOR_CLOTH.0=你研究出一种方法，能够向魔力布匹灌入你新近的研究品灵液。有趣的是，灌注过程无需传统的注魔台，只需让灵液吸收掉钻石，浸入布匹即可。<BR><BR>然而，要想顺利完成该步骤，你不仅需要手持完全充能的你之前研究出的最好的法杖，并且还必须身着全套奇术使法袍，只有如此才能提高足够的能量完成注魔。<BR><BR>你觉得是时候考虑设计新的法杖了。
+ttresearch.page.ICHOR_CLOTH.0=你研究出一种方法，能够向附魔布匹灌入你新近的研究品灵液。有趣的是，灌注过程无需传统的注魔程序，因为灵液很容易吸收钻石并与布匹融合。<BR><BR>然而，要想顺利完成该步骤，你不仅需要手持完全充能的你之前研究出的最好的法杖，并且还必须身着全套奇术使法袍，只有如此才能提高足够的能量完成注魔。<BR><BR>你觉得是时候考虑设计新的法杖了。
 
 # -- ICHORIUM
 ttresearch.name.ICHORIUM=灵宝

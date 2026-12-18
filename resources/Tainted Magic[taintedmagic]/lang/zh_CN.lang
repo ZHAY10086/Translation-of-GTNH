@@ -39,22 +39,22 @@ tile.BlockShadowOre.name=暗影矿石
 tile.BlockWarpwoodLog.name=扭曲之木
 tile.BlockWarpwoodSapling.name=扭曲树苗
 tile.BlockWarpwoodLeaves.name=扭曲树叶
-tile.BlockShadowmetal.name=暗影方块
+tile.BlockShadowmetal.name=暗影金属块
 tile.BlockWarpwoodPlanks.name=扭曲木板
 
 #=========ITEM NAMES===================
 
 item.ItemMaterial.name=资源
-item.ItemMaterial.0.name=暗影锭
-item.ItemMaterial.1.name=暗影布匹
-item.ItemMaterial.2.name=血腥布匹
+item.ItemMaterial.0.name=暗影金属锭
+item.ItemMaterial.1.name=暗影灌注布匹
+item.ItemMaterial.2.name=血腥浸染布匹
 item.ItemMaterial.3.name=扭曲碎片
 item.ItemMaterial.4.name=咒波碎片
 
 item.ItemMaterial.5.name=创世碎片
-text.shard=这种神奇魔力布匹能在你的意志下弯曲
+text.shard=这种神奇魔法布匹能在你的意志下弯曲
 
-item.ItemMaterial.6.name=奇金合金
+item.ItemMaterial.6.name=奇术合金
 item.ItemMaterial.7.name=瓶装结晶血液
 item.ItemMaterial.8.name=血腥装甲片
 
@@ -71,13 +71,13 @@ text.sash.mode=速度提升:
 
 item.ItemVoidwalkerBoots.name=虚空旅行者之靴
 
-item.ItemWarpedGoggles.name=暗影揭示之护目镜
-item.ItemVoidmetalGoggles.name=虚空暗影揭示之护目镜
+item.ItemWarpedGoggles.name=扭曲揭示之护目镜
+item.ItemVoidmetalGoggles.name=虚空金属揭示之护目镜
 
 item.ItemKatana.name=要塞之刃
 item.ItemKatana.0.name=奇金要塞之刃
-item.ItemKatana.1.name=虚空要塞之刃
-item.ItemKatana.2.name=暗影要塞之刃
+item.ItemKatana.1.name=虚空金属要塞之刃
+item.ItemKatana.2.name=暗影金属要塞之刃
 text.katana.inscription.0=火焰铭刻
 text.katana.inscription.1=腐化铭刻
 text.katana.inscription.2=凋零铭刻
@@ -95,11 +95,11 @@ text.disassembler.slow=慢速
 text.disassembler.off=关闭
 text.modeToggle=模式切换为
 
-item.ItemShadowmetalPick.name=暗影之镐
-item.ItemShadowmetalAxe.name=暗影之斧
-item.ItemShadowmetalHoe.name=暗影之锄
-item.ItemShadowmetalSpade.name=暗影之铲
-item.ItemShadowmetalSword.name=暗影之剑
+item.ItemShadowmetalPick.name=暗影金属镐
+item.ItemShadowmetalAxe.name=暗影金属手斧
+item.ItemShadowmetalHoe.name=暗影金属锄
+item.ItemShadowmetalSpade.name=暗影金属铲
+item.ItemShadowmetalSword.name=暗影金属剑
 
 item.ItemPrimordialEdge.name=元始之刃
 
@@ -122,17 +122,17 @@ item.ItemWandRod.0.name=扭曲之木杖柄
 item.ItemWandRod.1.name=扭曲之木杖芯
 
 item.ItemWandCap.name=杖端
-item.ItemWandCap.0.name=暗影杖端
-item.ItemWandCap.1.name=魔力布匹杖端
-item.ItemWandCap.2.name=血腥布匹杖端
-item.ItemWandCap.3.name=暗影布匹杖端
+item.ItemWandCap.0.name=暗影金属杖端
+item.ItemWandCap.1.name=附魔布匹杖端
+item.ItemWandCap.2.name=血腥浸染布匹杖端
+item.ItemWandCap.3.name=暗影灌注布匹杖端
 
 item.Wand.warpwood.rod=扭曲之木
 
-item.Wand.shadowmetal.cap=暗影杖端
-item.Wand.cloth.cap=魔力布匹杖端
-item.Wand.crimsoncloth.cap=血腥布匹杖端
-item.Wand.shadowcloth.cap=暗影布匹杖端
+item.Wand.shadowmetal.cap=暗影金属调谐
+item.Wand.cloth.cap=锦缎缠绕
+item.Wand.crimsoncloth.cap=血腥浸染
+item.Wand.shadowcloth.cap=暗影纠缠
 
 item.Focus.cost3=Vis每次攻击
 
@@ -157,9 +157,9 @@ tm.text.SHADOWMETAL.1=曾几何时，你用坩埚进行你的工作。在将错�
 
 #CAP_shadowmetal
 
-tm.name.CAP_shadowmetal=暗影杖端
+tm.name.CAP_shadowmetal=暗影金属杖端
 tm.tag.CAP_shadowmetal=真没劲！
-tm.text.CAP_shadowmetal.1=根据你在虚空金属杖端上的探索心得，进一步提升这种杖端会怎么样？你尝试将更多的暗影锭，一些虚空锭和一颗元始珍珠注入虚空金属杖端，事实证明你的想法非常成功。<BR>暗影杖端似乎能十分有效地节省魔力，对所有Vis都有30%的减免。<BR>元始珍珠不会在合成中被消耗。
+tm.text.CAP_shadowmetal.1=随着虚空金属杖端上的发现，你想知道是否能进一步提升它们的性能。你尝试将一些暗影金属和一颗元始珍珠注入虚空金属杖端来验证这一猜想，结果证明非常成功。<BR>暗影金属杖端似乎在引导Vis方面极其高效，能够为所有基础要素提供30%的大幅减免。<BR>元始珍珠不会在合成中被消耗。
 
 #ROD_warpwood
 
@@ -185,7 +185,7 @@ tm.text.EVILSHARDS.1=平衡碎片某方面的应用产生了一些有趣的效�
 
 tm.name.CRIMSONROBES=血腥工艺
 tm.tag.CRIMSONROBES=永不褪色
-tm.text.CRIMSONROBES.1=在对结晶血滴进行了很长一段时间的研究后，你意识到其与血腥邪徒长袍具有相似的特性。<BR>使用魔力布匹和一点血滴，你就可以制造出一种名为血腥布匹的物质。<LINE>使用血腥布匹（详见右图）作为原材料，你可以制作全套长袍，它们的合成表在后面几页。
+tm.text.CRIMSONROBES.1=在对结晶血液进行了很长一段时间的研究后，你意识到其与血腥邪徒长袍具有相似的特性。<BR>通过用结晶血液浸染附魔布匹，你能够完美复制血腥邪徒用于其服饰的材料。<BR>使用血腥浸染布匹（详见右图）作为原材料，你可以制作全套长袍，它们的配方铭刻在接下来的页面中。
 
 #VOIDFORTRESS
 
@@ -195,9 +195,9 @@ tm.text.VOIDFORTRESS.1=以奇金要塞套装的发现作为基础，你对之做
 
 #WARPEDGOGGLES
 
-tm.name.WARPEDGOGGLES=暗影揭示之护目镜
+tm.name.WARPEDGOGGLES=扭曲揭示之护目镜
 tm.tag.WARPEDGOGGLES=泄密之心
-tm.text.WARPEDGOGGLES.1=将暗影锭注入揭示之护目镜之后，你终于解决了长久以来一直困扰你的问题……<BR>你这样的奇术使往往必须在装甲的特殊功能和保护能力之间做一个艰难的决定。通过用暗影锭来加强你的护目镜，你已经获得了额外的防护能力。但是，这种提升并非毫无代价的……<BR>一个镜片看起来被扭曲和咒波变得模糊，并导致你有时候会出现一些奇怪的幻象。不过没关系，这玩意还能变得更糟，对吧？
+tm.text.WARPEDGOGGLES.1=将暗影金属注入揭示之护目镜后，你终于解决了长久以来一直困扰你的问题……<BR>像你这样的奇术使，往往必须在功能与防护之间做出选择。通过用暗影金属强化你的护目镜，你获得了几点额外的护甲值——但代价不菲。<BR>其中一片镜片似乎扭曲所笼罩，导致你时不时产生奇怪的幻象。但没问题，情况本可能更糟，对吧？
 
 #TAINTFOCUS
 
@@ -222,7 +222,7 @@ tm.text.KNIGHTROBES.1=有了想法，便有了方法……<BR>看来创造血腥
 
 tm.name.PRAETORARMOR=血腥主教套装
 tm.tag.PRAETORARMOR=带我去见你的领袖！
-tm.text.PRAETORARMOR.1=最近，有不少关于你的奇怪流言在传播着。他们还谈到了血腥主教……你希望有一天可以击败祂。其他的奇术使向你展示了他的装备设计草图。<BR>在你发现了血腥布匹和血腥甲片之后，你觉得你不需要费多大劲就可以制造一套血腥主教套装；但是你错了。你觉得这很简单，然而事实并不会因人的意志而转移。你用了远远超过预算的甲片和布匹，但最终你还是成功制造了血腥主教套装。
+tm.text.PRAETORARMOR.1=奇怪的耳语比平时更频繁地对你说话。它们谈到了血腥邪徒的领袖——而你希望成为击败他们的人。你一直看到幻象，你以为凭借发现的血腥浸染布匹和血腥装甲片，复制主教的盔甲不会太难。<BR>但你错了。你以为这很简单，但事实并非如此。你不得不用比预期更多的装甲片和布匹，但最终你还是成功打造出了这套盔甲。
 
 #WARPTREE
 
@@ -232,9 +232,9 @@ tm.text.WARPTREE.1=在研究腐化之地的奇特树木的时候，你已经意�
 
 #SHADOWCLOTH
 
-tm.name.SHADOWCLOTH=暗影布匹
+tm.name.SHADOWCLOTH=暗影灌注布匹
 tm.tag.SHADOWCLOTH=黑衣披身，忧郁缠心
-tm.text.SHADOWCLOTH.1=当你发现了暗影锭之后你用其做了几个实验。这是诸多研究成果之一。<BR>一种看似无用却富含魔力的暗色布匹。<BR>暗影布匹是一个简单的发明，除了它是在暗影锭暗影锭的基础上加强的之外，它就是一种布匹。<BR>你不知道它有什么用途。
+tm.text.SHADOWCLOTH.1=当发现暗影金属时，你用它进行了几次实验。暗影灌注布匹就是众多结果之一。<BR>暗影灌注布匹具有与附魔布匹相似的特性，尽管它的颜色相当深，并且具有一些有趣的魔法特性……它柔软、轻薄、轻盈，而且极其坚韧。你确信它会有很多用途。
 
 #VOIDWALKERBOOTS
 
@@ -264,10 +264,10 @@ tm.text.CREATION.5=为了保护珍珠，他们创造了守卫，这保证了弱�
 
 #THAUMICDISASSEMBLER
 
-tm.name.THAUMICDISASSEMBLER=奥术分解机
+tm.name.THAUMICDISASSEMBLER=奇术分解器
 tm.tag.THAUMICDISASSEMBLER=稍等片刻……
-tm.text.THAUMICDISASSEMBLER.1=据说，一个名为Aidan_Brady的人创造了一件完美的工具——原子分解机。<BR>然而，你是一个奇术使，使用魔法而非科技，但你仍然想获得这个工具。<BR>根据原子分解机遵行的世界基本法则，你能制作一种新工具——奥术分解机。<BR>(Continued)
-tm.text.THAUMICDISASSEMBLER.2=奥术分解机与原子分解机异常相似——包括外观。不过与此同时，它也有一些变化之处。<BR>奥术分解机不再具有矿脉采集功能，也没有锄头的功能。<BR>但是，因为奥术分解机由虚空金属供能，它永不磨损，并会快速自我修复。由于有奇金锭作为材料，修复耐久时需要一些混沌(Perditio)魔力。<BR>Shift+右键点击可以切换模式。
+tm.text.THAUMICDISASSEMBLER.1=据传，在现代科技的世界中，存在一种名为“原子分解机”的工具。<BR>据说这种工具完美无缺——你可以按自己想要的速度破坏任何方块。它所需的代价不过是一点点能量。<BR>听到这些技术进步，你心生嫉妒，老实说，你也想要这些科技工具。<BR>但是，你是一名奇术使。你绝不会涉足科技。你必须运用奇术的力量，创造出一件与原子分解机不相上下的工具。
+tm.text.THAUMICDISASSEMBLER.2=奇术分解器正是如此，你可以随时以任意速度破坏任何方块。只需按住Shift并右键点击即可改变速度。然而，当需要为这件工具寻找供能方式时，你曾困惑了相当长一段时间。由于基质中含有奇金，虚空金属的修复特性并未生效。<BR>最终，你恍然大悟。只需少量Perditio Vis即可让这件工具保持充能。<BR>你不需要科技，因为你是奇术使！
 
 #FOCUSTIME
 
@@ -287,7 +287,7 @@ tm.name.VOIDSASH=虚空旅行者符文护盾腰带
 
 tm.tag.VOIDSASH=跑得飞起
 
-tm.text.VOIDSASH.1=通过对符文护盾的大量研究，你已经创造了虚空旅行者符文护盾腰带。<BR>将虚空锭，暗影锭，元始珍珠和些许暗影布匹与一些源质的混合物结合起来，你已经获得了一条拥有比你以往的想象更强大的符文护盾腰带。虚空旅行者符文护盾腰带提供了§6符文护盾+20§0并且可以装备在腰带的插槽里。<BR>如果你穿着虚空旅行者符文护盾腰带和虚空旅行者之靴，你的速度和跳跃高度将会大幅度提高。（拿着该物品潜行+单击可开启/禁用此速度提升）。
+tm.text.VOIDSASH.1=通过对符文护盾的大量研究，你已经创造了虚空旅行者符文护盾腰带。<BR>将虚空金属、暗影金属、元始珍珠和些许暗影布匹与一些源质的混合物结合起来，你已经获得了一条拥有比你以往的想象更强大的符文护盾腰带。虚空旅行者符文护盾腰带提供了§6符文护盾+20§0并且可以装备在腰带的插槽里。<BR>如果你穿着虚空旅行者符文护盾腰带和虚空旅行者之靴，你的速度和跳跃高度将会大幅度提高。（拿着该物品潜行+单击可开启/禁用此速度提升）。
 
 #MAGICFUNGUAR
 
@@ -321,21 +321,21 @@ tm.text.SHADOWFORTRESSARMOR.1=在发现了奇金要塞套装和虚空要塞套�
 
 #CAP_cloth
 
-tm.name.CAP_cloth=魔力布匹杖端
+tm.name.CAP_cloth=布匹杖端
 tm.tag.CAP_cloth=记得把它包起来
-tm.text.CAP_cloth.1=随着对法杖工艺的深入研究和魔力布匹的发现，你曾自己思考过一个问题：魔力布匹能否作为一个杖端？<BR>答案是§l能§r。<BR>你用几块布匹和一点魔力编制出了一个相当有用的法杖杖端。<BR>这个杖端将给予5%的Vis减免……漂亮的蓝色只是个额外的好处。
+tm.text.CAP_cloth.1=随着对法杖工艺的深入研究和附魔布匹的发现，你决定用附魔匹来制作一个杖端。<BR>你不确定为什么这会起作用，毕竟它只是布料，但它确实有效。使用几块布匹和少量Vis，你锻造出了一个相当有效且非常便宜的法杖杖端。<BR>这个杖端能提供5%的Vis减免……不过，你不太确定为什么。
 
 #CAP_crimsoncloth
 
-tm.name.CAP_crimsoncloth=血腥布匹杖端
+tm.name.CAP_crimsoncloth=血腥浸染布匹杖端
 tm.tag.CAP_crimsoncloth=我喜欢这红色
-tm.text.CAP_crimsoncloth.1=你用与布匹杖端相同的理念和你的新发明——血腥布匹，制造了一个相似的杖端。<BR>布匹上浸染的血液帮助杖端更高效地沟通魔力。血腥布匹杖端将给予15%的Vis减免。
+tm.text.CAP_crimsoncloth.1=沿用布匹杖端的概念，你用血腥浸染布匹制作了一个相似的杖端。不过，你需要一些世界盐来将它们全部绑定在一起。<BR>匹上浸染的结晶血液，似乎可以帮助杖端更高效地引导vis。血腥布匹杖端将给予15%的Vis减免。
 
 #CAP_shadowcloth
 
-tm.name.CAP_shadowcloth=暗影布匹杖端
+tm.name.CAP_shadowcloth=暗影灌注布匹杖端
 tm.tag.CAP_shadowcloth=星期三我们应该穿黑衣服
-tm.text.CAP_shadowcloth.1=你用布匹杖端完全相同的设计制造了一种新的法杖杖端。但是，你将材料换成了暗影布匹。这看起来非常成功。唯一的缺陷是你不得不用一点世界盐去把布匹绑到一起……但是这没问题，对吧？<BR>暗影布匹杖端与布匹杖端完全相同，除了他拥有10%的魔力减免……
+tm.text.CAP_shadowcloth.1=你用布匹杖端完全相同的设计制造了一种新的法杖杖端。但是，你将材料换成了暗影灌注布匹。这看起来非常成功。唯一的缺陷是你不得不用一点世界盐去把布匹绑到一起……但是这没问题，对吧？<BR>暗影布匹杖端与布匹杖端完全相同，除了他拥有10%的魔力减免……
 
 #FOCUSTAINTEDBLAST
 
@@ -375,31 +375,31 @@ tm.text.VOIDMETALKATANA.1=在使用奇金要塞之刃的过程中，你试图将
 
 #SHADOWMETALKATANA
 
-tm.name.SHADOWMETALKATANA=暗影要塞之刃
+tm.name.SHADOWMETALKATANA=暗影金属要塞之刃
 tm.tag.SHADOWMETALKATANA=轮回之刃
-tm.text.SHADOWMETALKATANA.1=在研究了暗影要塞护甲之后，你确信要塞之刃也能利用这项技术。<BR>事实上它的效果是惊人的。通过与普通的和虚空的要塞之刃一样的制作过程，你创造了史上最强的，最锋利的要塞之刃。<BR>暗影要塞之刃不但会造成减速效果，还会模糊敌人的视野。<BR>同样的，它也能被铭刻。
+tm.text.SHADOWMETALKATANA.1=在研究了暗影金属要塞护甲之后，你确信要塞之刃也能利用这项技术。<BR>结果令人惊叹。通过与奇金和虚空金属要塞之刃一样的制作过程，你创造了史上最强的，最锋利的要塞之刃。<BR>暗影金属要塞之刃不但会造成减速效果，还会模糊敌人的视野。<BR>与奇金要塞之刃一样，它也可以通过各种铭刻进行强化。
 
 #INSCRIPTIONFIRE
 
 tm.name.INSCRIPTIONFIRE=火焰铭刻
-tm.tag.INSCRIPTIONFIRE=要塞之刃的升级
+tm.tag.INSCRIPTIONFIRE=奇金要塞之刃升级
 tm.text.INSCRIPTIONFIRE.1=你利用在要塞之刃上铭刻符文增强了它的能力。<BR>这个铭刻能对敌人造成大量的火焰伤害，一种无视护甲的伤害。任何被击中的目标都会被点燃。<BR>在蓄满力时，你的刀刃会发射一个火球。按住shift可以让它正常地攻击。
 
 #INSCRIPTIONTAINT
 
 tm.name.INSCRIPTIONTAINT=腐化铭刻
-tm.tag.INSCRIPTIONTAINT=要塞之刃的升级
+tm.tag.INSCRIPTIONTAINT=奇金要塞之刃升级
 tm.text.INSCRIPTIONTAINT.1=你利用在要塞之刃上铭刻符文增强了它的能力。<BR>这个铭刻能对敌人造成腐化伤害，可以穿透护甲。被你击中的目标都会收到腐毒的攻击。<BR>值得注意的是，在蓄满力以后释放会喷出一片腐化云，按住shift可以让它正常地攻击。
 
 #INSCRIPTIONUNDEAD
 
 tm.name.INSCRIPTIONUNDEAD=凋零铭刻
-tm.tag.INSCRIPTIONUNDEAD=要塞之刃的升级
+tm.tag.INSCRIPTIONUNDEAD=奇金要塞之刃升级
 tm.text.INSCRIPTIONUNDEAD.1=你利用在要塞之刃上铭刻符文增强了它的能力。<BR>这个铭刻能对敌人造成凋零伤害，可以穿透护甲。你的目标会受到短暂的凋零效果。<BR>此外，当你蓄满力攻击一个目标时，你会恢复你造成的伤害的25%的血量。
 
 #VOIDGOGGLES
 
-tm.name.VOIDGOGGLES=虚空暗影揭示之护目镜
+tm.name.VOIDGOGGLES=虚空金属揭示之护目镜
 tm.tag.VOIDGOGGLES=谁还需要20/20的视觉？
 tm.text.VOIDGOGGLES.1=在你向扭曲揭示之护目镜中注入了虚空金属后， 你创造了一副可以自我修复并具有很高的Vis减免的护目镜。<BR>不幸的是，它的防护能力只有暗影揭示之护目镜的一半。<BR>戴着这个护目镜你的视觉会变得越来越扭曲， 但是那还好吧……扭曲是个好东西，对吧？
 

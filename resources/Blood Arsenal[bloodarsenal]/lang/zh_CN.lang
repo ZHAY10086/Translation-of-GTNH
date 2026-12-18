@@ -20,7 +20,7 @@ tile.blood_lamp.name=注血灯
 tile.blood_infused_diamond_block.name=注血钻石块
 tile.portable_altar.name=可携式祭坛
 tile.life_infuser.name=生命注入器
-tile.lp_materializer.name=生命能量具现器
+tile.lp_materializer.name=生命源质具现器
 tile.compacter.name=灵魂压缩器
 tile.compacted_mrs.name=压缩的主仪式石
 tile.blood_cake.name=血之蛋糕
@@ -120,8 +120,8 @@ death.attack.deathFromBlood=%1$s失血过多而死
 #Tooltips
 tooltip.itemba.amorphic_catalyst=一团凝固的混乱
 tooltip.itemba.blood_infused_stick=一根注入生命的木棒！
-tooltip.itemba.blood_infused_iron1=注入生命的
-tooltip.itemba.blood_infused_iron2=平凡铁锭
+tooltip.itemba.blood_infused_iron1=注入生命源质
+tooltip.itemba.blood_infused_iron2=的平凡铁锭
 tooltip.itemba.heart=亮红色的东西
 tooltip.itemba.soul_fragment=灵魂的精华
 tooltip.itemba.blood_cookie=甜点！
@@ -141,7 +141,7 @@ tooltip.tool.energy_gatling=瞄准并发射。
 tooltip.tool.blood_diamond_unactive1=钻石需要
 tooltip.tool.blood_diamond_unactive2=被激活
 tooltip.tool.blood_diamond_active1=被注入生命
-tooltip.tool.blood_diamond_active2=的钻石
+tooltip.tool.blood_diamond_active2=源质的钻石
 tooltip.tool.blood_diamond_bound=生命之钻石
 tooltip.tool.blood_infused_diamond_axe=恶魔毁林者！
 tooltip.tool.blood_infused_diamond_pickaxe=手持采石机
@@ -171,7 +171,7 @@ tooltip.yes=是
 tooltip.no=否
 tooltip.direction=方向:
 
-tooltip.currentEssence=祭坛目前生命能量:
+tooltip.currentEssence=祭坛目前生命源质:
 tooltip.altarTier=祭坛等级:
 tooltip.capacity=祭坛储存量:
 
@@ -210,17 +210,17 @@ message.compacter.wrongOrbTier=你需要更好的宝珠！
 message.enchant.noAltar=沒有祭坛！
 message.enchant.noPedestals=沒有基柱！
 message.enchant.noEnchantItem=沒有物品！
-message.enchant.noEnchantments=沒有附魔！
+message.enchant.noEnchantments=没有可施加的魔咒！
 message.enchant.notEnoughLP=你沒有足够的LP！
-message.enchant.enchantIsNotValid=无法附上此附魔！
+message.enchant.enchantIsNotValid=无法附上此魔咒！
 
 message.tile.contains=包含：
 
 message.altarCurrentTier=祭坛等级:
 message.capacity=祭坛储存量:
 message.altarProgress=祭坛进度:
-message.consumptionRate=生命能量消耗速度:
-message.altarEssence=祭坛目前生命能量:
+message.consumptionRate=生命源质消耗速度:
+message.altarEssence=祭坛目前生命源质:
 message.inputTank=输入槽:
 message.outputTank=输出槽:
 

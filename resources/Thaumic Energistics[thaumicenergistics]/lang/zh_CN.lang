@@ -7,7 +7,7 @@ thaumicenergistics.block.essentia.provider.name=源质供应器
 thaumicenergistics.block.infusion.provider.name=注魔供应器
 thaumicenergistics.block.advanced.infusion.provider.name=高级注魔供应器
 thaumicenergistics.block.gear.box.name=铁齿轮箱
-thaumicenergistics.block.golem.gear.box.name=奇术齿轮箱
+thaumicenergistics.block.golem.gear.box.name=奇金齿轮箱
 thaumicenergistics.block.arcane.assembler.name=奥术装配室
 thaumicenergistics.block.knowledge.inscriber.name=知识记录仪
 thaumicenergistics.block.essentia.vibration.chamber.name=源质谐振仓
@@ -162,9 +162,9 @@ thaumicenergistics.research_page.TEIRONGEARBOX.1=使用过§l木质曲柄§r后�
 thaumicenergistics.research_page.TEIRONGEARBOX.2=驱动多个设备时如两个研磨机和充能器时，动力将会被平均分配到所有可传递的方向上。<BR>它的另一个优势就在于能被多人同时使用。人数越多，输出的动力就越大。<BR>只要你能找到人能为你整天站在那里转这个……
 
 # Research Thaumium Gear Box
-tc.research_name.thaumicenergistics.TETHAUMGBOX=奇术齿轮箱
+tc.research_name.thaumicenergistics.TETHAUMGBOX=奇金齿轮箱
 tc.research_text.thaumicenergistics.TETHAUMGBOX=蠢萌的免费劳力
-thaumicenergistics.research_page.TETHAUMGBOX.1=既然魔像能代替你右击操作，是时候把齿轮箱改造成适合它们的版本了。加上一点金属和魔法，你就成功地将§l铁齿轮箱§r改造成了§l奇术齿轮箱§r。<BR>改良后的齿轮箱可让任意装有§l使用运转核心§r的魔像驱动。
+thaumicenergistics.research_page.TETHAUMGBOX.1=既然魔像能代替你右击操作，是时候把齿轮箱改造成适合它们的版本了。加上一点金属和魔法，你就成功地将§l铁齿轮箱§r改造成了§l奇金齿轮箱§r。<BR>改良后的齿轮箱可让任意装有§l使用运转核心§r的魔像驱动。
 
 # Research Certus Quartz Duplication
 tc.research_name.thaumicenergistics.TECERTUSDUPE=赛特斯石英复制

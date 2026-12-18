@@ -52,7 +52,7 @@ item.WG_Material.clothSpace.name=宽纺布匹
 item.WG_Material.clothGolden.name=黄金布匹
 item.WG_Material.clothBewitched.name=秘法布匹
 item.WG_Material.wolfPelt.name=狼皮
-item.WG_Material.calculator.name=奥术计算器
+item.WG_Material.calculator.name=奥术算盘
 item.WG_Material.cuttingTools.name=宝石切刀
 item.WG_Material.photoPlate.name=成像底片
 item.WG_Material.developedPhoto.name=成像洗片
@@ -276,9 +276,9 @@ witchinggadgets_research_page.SPINNINGWHEEL.r2=<IMG>witchinggadgets:textures/gui
 witchinggadgets_research_page.SPINNINGWHEEL.r3=<IMG>witchinggadgets:textures/gui/research/spinningRecipes3.png:0:0:255:255:0.5</IMG>§l奇金丝线§r
 #
 
-witchinggadgets_research_name.CALCULATOR=奥术计算器
+witchinggadgets_research_name.CALCULATOR=奥术算盘
 witchinggadgets_research_text.CALCULATOR=[WG] 3-4 = 扭曲？
-witchinggadgets_research_page.CALCULATOR.1=作为一名杰出的奇术使，那些邪术知识可谓唾手可得，你也算是研究混沌的专家了……或许也是因为你缺乏数学方面的知识。但是既然有魔法能为你解决，又有谁会去自找麻烦地研究科学呢？<BR>奥术计算器能帮你解决诸多常见的计算问题。对一个有复合源质的节点使用，它就会计算其所含有的元始源质值。用在注魔矩阵上则可以获取稳定性，稳定物位置，当前注魔风险以及源质额外消耗的相关信息……
+witchinggadgets_research_page.CALCULATOR.1=作为一名杰出的奇术使，那些邪术知识可谓唾手可得，你也算是研究混沌的专家了……或许也是因为你缺乏数学方面的知识。但是既然有魔法能为你解决，又有谁会去自找麻烦地研究科学呢？<BR>奥术算盘能帮你解决诸多常见的计算问题。对一个有复合源质的节点使用，它就会计算其所含有的元始源质值。用在注魔矩阵上则可以获取稳定性，稳定物位置，当前注魔风险以及源质额外消耗的相关信息……
 witchinggadgets_research_page.CALCULATOR.2=§o已知最高的注魔风险来自*咳*奇术工匠*咳*，不稳定性高达15。将你的祭坛稳定性控制在那之上将会显得毫无意义。
 #
 witchinggadgets_research_name.LABYRINTHSTRING=引路线卷
@@ -449,27 +449,27 @@ witchinggadgets_research_page.CRYSTALCAPSULE.1=谁都能用桶！……然而，
 #-----------------------#
 #ENCHANTMENTS
 #-----------------------#
-witchinggadgets_research_name.ENCH_INVISIBLEGEAR=附魔：幻影
+witchinggadgets_research_name.ENCH_INVISIBLEGEAR=魔咒：幻影
 witchinggadgets_research_text.ENCH_INVISIBLEGEAR=[WG]透明装甲！
 witchinggadgets_research_page.ENCH_INVISIBLEGEAR.1=每个人都会认同护甲的重要性。在大多数战斗中它们都能救你一命。但若你想要隐蔽自己，这些护甲也会成为累赘。<BR>哪怕你喝下了隐身药水变得隐形，这些笨重的盔甲仍然不受影响。但聪明的奇术使轻松解决了这个问题，只要给这些护甲施以魔法就能让它们变得透明！
 #
-witchinggadgets_research_name.ENCH_UNVEILING=附魔：揭示
+witchinggadgets_research_name.ENCH_UNVEILING=魔咒：揭示
 witchinggadgets_research_text.ENCH_UNVEILING=[WG]X光眼镜
-witchinggadgets_research_page.ENCH_UNVEILING.1=每个奇术使都有过这样的经历：总感觉有人或什么东西在盯着自己。但四下张望却又什么都没有。有了正确的眼镜，你就能看见这些家伙，然后盯回去！<BR>这个附魔能用于揭示之护目镜或其他拥有相同功能的头部装备。穿戴着附魔的装备时你就能看见隐身的生物。其次，被其他人使用时会失效，装备了幽灵斗篷的人则会显示得更清晰。
+witchinggadgets_research_page.ENCH_UNVEILING.1=每个奇术使都有过这样的经历：总感觉有人或什么东西在盯着自己。但四下张望却又什么都没有。有了正确的眼镜，你就能看见这些家伙，然后盯回去！<BR>这个魔咒能用于揭示之护目镜或其他拥有相同功能的头部装备。穿戴着附魔的装备时你就能看见隐身的生物。其次，被其他人使用时会失效，装备了幽灵斗篷的人则会显示得更清晰。
 #
-witchinggadgets_research_name.ENCH_STEALTH=附魔：潜行
+witchinggadgets_research_name.ENCH_STEALTH=魔咒：潜行
 witchinggadgets_research_text.ENCH_STEALTH=[WG]潜伏！
 witchinggadgets_research_page.ENCH_STEALTH.1=通常对于你面对的这些感官敏锐的生物而言，潜行不会起到多大的效果。但现在可不一样了！给你的靴子或护腿附魔潜行就能增加不被发现的几率。每级增加10%。但如果你在目标的视野内则会降低10%。<BR>如果你被发现了，那么5格以内的所有敌人都会注意到你。
 #
-witchinggadgets_research_name.ENCH_BACKSTAB=附魔：背刺
+witchinggadgets_research_name.ENCH_BACKSTAB=魔咒：背刺
 witchinggadgets_research_text.ENCH_BACKSTAB=[WG]刺客之道
 witchinggadgets_research_page.ENCH_BACKSTAB.1=有了潜行的附魔后，你想到了一种新的战斗方式。通过从敌人背后发动攻击，你就能突破它们的防御。附魔了背刺的物品在敌人后方发动攻击时都会造成额外的伤害，每级增加20%，如果目标没有发现你，则会再附加40%的额外伤害。
 #
-witchinggadgets_research_name.ENCH_RIDEPROTECT=附魔：解缚
+witchinggadgets_research_name.ENCH_RIDEPROTECT=魔咒：解缚
 witchinggadgets_research_text.ENCH_RIDEPROTECT=[WG]下来，小子！
 witchinggadgets_research_page.ENCH_RIDEPROTECT.1=当有人骑在你头上时移动会很困难。给头盔加上这个附魔就能解决那个问题。每个试图跳到你头上的家伙都会被甩下来并受到伤害。
 #
-witchinggadgets_research_name.ENCH_SOULBOUND=附魔： 灵魂绑定
+witchinggadgets_research_name.ENCH_SOULBOUND=魔咒： 灵魂绑定
 witchinggadgets_research_text.ENCH_SOULBOUND=[WG]死亡只是另一个开始。
 witchinggadgets_research_page.ENCH_SOULBOUND.1=死亡总有点不方便。除了死了，你也往往失去重要的东西，如工具，有价值的材料和盔甲。<BR>通过将末影人产物的奇怪属性注入物品，它似乎与你的精神联系在一起并随你从一个生命到另一个生命。不再失去你最喜欢的袜子了！<BR>由于注魔祭坛总是挑剔的，它也可以制成附魔书。
 
@@ -569,7 +569,7 @@ witchinggadgets_research_text.EMPOWERPEARL=[WG]120 bpm
 witchinggadgets_research_page.EMPOWERPEARL.1=元始珍珠昔日的力量已然消失。不，还没有消失，它只是变成了另一个物品。还有希望。珍珠本身仍然保存完好，你只是需要再一次给它注入能量……
 
 #TERRAFORMER
-witchinggadgets_research_name.TERRAFORMER=奥术群系转化器
+witchinggadgets_research_name.TERRAFORMER=奇术群系转化
 witchinggadgets_research_text.TERRAFORMER=[WG]随我心意，速速转变！
 witchinggadgets_research_page.TERRAFORMER.1=当普通的园艺不再足够，当你想要将那苦闷的雨变为美丽的雪，当你那该死的蜜蜂们不愿在当前的气候下工作：是时候用上奥术群系转化器了。<BR>在它的顶端放上核心，就会设定需求的源质。这个装置会消耗指定的源质以及§2Terra§0vis。每消耗4单位源质和4点vis，它就会改变周围16格以内某一处的生物群系。
 

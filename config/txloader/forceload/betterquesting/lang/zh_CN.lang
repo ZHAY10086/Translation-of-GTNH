@@ -895,7 +895,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAYA.desc=厌倦使用四个红石制作�
 
 # Quest: Avengers, Assemble!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAYQ.name=§2§l复仇者，集结！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAYQ.desc=电影粉丝的必备之选（注：标题的Assemble既有集结又有组装的意思）。哦，当然，它也是制作各种物品的关键。有不少配方在组装机中制作所需的材料更少，甚至有些物品只能依靠它来合成，所以请尽快将它制作出来！%n%n你可以使用GUI中的电池槽和额外存储槽位存放电池或其他常用物品。%n%n如果你完成了第一章节的银树任务，那么在制造出组装机后，就可以去暮色森林了。请查看“魔法学徒”任务栏获取更多信息。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAYQ.desc=电影粉丝的必备之选（注：标题的Assemble既有集结又有组装的意思）。哦，当然，它也是制作各种物品的关键。有不少配方在组装机中制作所需的材料更少，甚至有些物品只能依靠它来合成，所以请尽快将它制作出来！%n%n你可以使用GUI中的电池槽和额外存储槽位存放电池或其他常用物品。%n%n如果你完成了第一章节的银树任务，那么在制造出组装机后，就可以去暮色森林了。请查看“奇术学徒”任务栏获取更多信息。
 
 # Quest: No More Filing
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAYg.name=§2§l再也不用锉刀了
@@ -915,7 +915,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAZg.desc=绝对必备的机器。它能�
 
 # Quest: Getting Ready for Tier 2, MV
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAZw.name=§2§l准备好，第2阶段，MV
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAZw.desc=想要进一步发展，你需要生铝，非常多的生铝。但现在只需要8个铝锭就可以完成这个任务。%n%n你的第一个选择是氧化铝粉。黏土或者从峡谷生物群系找到的陶瓦可能是最好的氧化铝来源，但那需要MV级机器，所以在攒够第一轮氧化铝粉之前，你需要寻找替代方案。目前，你可以通过离心多种来自矿石的含杂粉，或是通过在工业高炉中把红宝石、蓝宝石或绿色蓝宝石与碳粉一起熔炼来获得它。请查看多方块任务栏内的工业高炉任务。%n%n你还需要用工业高炉将氧化铝转化为铝锭。为了这一步你需要冰晶石，去暮色森林找个冰晶石矿脉吧。相关任务是魔法学徒页面中的“铅、方铅、银和冰晶石”。%n%n你的第二个选择是使用铝粉。但是你还不能直接冶炼铝粉，即便有工业高炉也不行，因为熔炼铝粉需要更高的炉温。现在，你要先用匠魂的冶炼炉或者GT的压缩机将粉处理成生铝，然后将其在工业高炉中熔炼成锭。%n%n等你把这些都完成了之后，这个阶段也就差不多了，不过你还需要优质电子电路（MV）才能解锁下一阶段。%n%n不要忘了看看“摆脱死亡”和“游历四方”任务栏里解锁的新任务。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAZw.desc=想要进一步发展，你需要生铝，非常多的生铝。但现在只需要8个铝锭就可以完成这个任务。%n%n你的第一个选择是氧化铝粉。黏土或者从峡谷生物群系找到的陶瓦可能是最好的氧化铝来源，但那需要MV级机器，所以在攒够第一轮氧化铝粉之前，你需要寻找替代方案。目前，你可以通过离心多种来自矿石的含杂粉，或是通过在工业高炉中把红宝石、蓝宝石或绿色蓝宝石与碳粉一起熔炼来获得它。请查看多方块任务栏内的工业高炉任务。%n%n你还需要用工业高炉将氧化铝转化为铝锭。为了这一步你需要冰晶石，去暮色森林找个冰晶石矿脉吧。相关任务是奇术学徒页面中的“铅、方铅、银和冰晶石”。%n%n你的第二个选择是使用铝粉。但是你还不能直接冶炼铝粉，即便有工业高炉也不行，因为熔炼铝粉需要更高的炉温。现在，你要先用匠魂的冶炼炉或者GT的压缩机将粉处理成生铝，然后将其在工业高炉中熔炼成锭。%n%n等你把这些都完成了之后，这个阶段也就差不多了，不过你还需要优质电子电路（MV）才能解锁下一阶段。%n%n不要忘了看看“摆脱死亡”和“游历四方”任务栏里解锁的新任务。
 
 # Quest: Your Magic Progression
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAaA.name=§2§l你的魔法之路
@@ -1063,7 +1063,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACVw.desc=这是一种可以从粉碎或�
 
 # Quest: A Lead About Lead That Leads to Lead
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACYA.name=§2§l铅辛万苦找到铅
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACYA.desc=做电池的下一步是收集铅。请查看‘魔法学徒’任务栏中的铅相关任务获取更多信息。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACYA.desc=做电池的下一步是收集铅。请查看‘奇术学徒’任务栏中的铅相关任务获取更多信息。
 
 # Quest: Analyzing the Soil
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC_w.name=§2§l分析土壤
@@ -1283,7 +1283,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAF7w.desc=那换成大型钢制流体单�
 
 # Quest: Diamond Spikes
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFBQ.name=§2§l钻石锥刺
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFBQ.desc=钻石锥刺会伤害除底部以外的任何一侧触碰的怪物（或者你自己！）。它拥有 7 点攻击伤害，与钻石剑相同。怪物不会绕开这个方块，而是会像对待普通实心方块一样，试图从它上面走过去。大多数爆炸都不会破坏钻石锥刺，因为它具有非常高的爆炸抗性。%n%n它们同样可以附上普通钻石剑所能获得的所有附魔。这包括抢夺、锋利，并且效果与剑上的完全相同。有趣的是，被钻石锥刺杀死的怪物会掉落经验，就如同由玩家亲手击杀一般。%n%n还存在更弱的其他版本锥刺，但谁会想用呢？假如你碰巧需要最后一击，或许可以考虑用木锥刺。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFBQ.desc=钻石锥刺会伤害除底部以外的任何一侧触碰的怪物（或者你自己！）。它拥有 7 点攻击伤害，与钻石剑相同。怪物不会绕开这个方块，而是会像对待普通实心方块一样，试图从它上面走过去。大多数爆炸都不会破坏钻石锥刺，因为它具有非常高的爆炸抗性。%n%n它们同样可以附上普通钻石剑所能获得的所有魔咒。这包括抢夺、锋利，并且效果与剑上的完全相同。有趣的是，被钻石锥刺杀死的怪物会掉落经验，就如同由玩家亲手击杀一般。%n%n还存在更弱的其他版本锥刺，但谁会想用呢？假如你碰巧需要最后一击，或许可以考虑用木锥刺。
 
 # Quest: Black and Decker
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGAQ.name=§2§lBlack and Decker（美国一家著名电动工具公司）
@@ -1311,7 +1311,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHAA.desc=使用地震勘探者时，你�
 
 # Quest: Better Gallium and Arsenic Sources
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHBA.name=§2§l镓和砷的更好来源
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHBA.desc=有几种方法可以增加你的镓产量。%n%n1. 寻找锌矿沙砾并且处理它以获得镓。%n%n2. 培育锌蜜蜂，将获得的镓蜂窝和氢氯酸反应。这种蜜蜂不需要太多的蜜蜂育种进度，并且处理其蜂窝只要 LV 电压。%n%n3. 使用“绿色革命”章节中的作物获取锌叶子，可以将粉碎的锌矿石、闪锌矿石变为四倍的洗净矿石。%n%n4. 将热力离心后的矿石放入HV粉碎机，有10%%的几率获得镓粉。%n%n5. 使用月球上丰富的铝土矿。%n%n6. 击杀暮色森林中的红帽地精或红帽工兵。另外，地精会掉落砷粉。%n%n7. 奇术炼金复制镓粒。该方法需要涉足§l禁忌§r研究，所以你可能不想这么做。%n%n至于砷，暮色森林中的辉钴矿是不错的来源，参见任务“钴和砷从辉钴来”。%n%n镍叶草作物可以使辉钴矿增产至四倍。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHBA.desc=有几种方法可以增加你的镓产量。%n%n1. 寻找锌矿沙砾并且处理它以获得镓。%n%n2. 培育锌蜜蜂，将获得的镓蜂窝和氢氯酸反应。这种蜜蜂不需要太多的蜜蜂育种进度，并且处理其蜂窝只要 LV 电压。%n%n3. 使用“绿色革命”章节中的作物获取锌叶子，可以将粉碎的锌矿石、闪锌矿石变为四倍的洗净矿石。%n%n4. 将热力离心后的矿石放入HV粉碎机，有10%%的几率获得镓粉。%n%n5. 使用月球上丰富的铝土矿。%n%n6. 击杀暮色森林中的红帽地精或红帽工兵。另外，地精会掉落砷粉。%n%n7. 通过奇术工艺的炼金来复制镓粒。该方法需要涉足§l禁忌§r研究，所以你可能不想这么做。%n%n至于砷，暮色森林中的辉钴矿是不错的来源，参见任务“钴和砷从辉钴来”。%n%n镍叶草作物可以使辉钴矿增产至四倍。
 
 # Quest: Filling the World With Fluids...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHNg.name=§2§l用流体填充世界……
@@ -2060,7 +2060,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAqQ.name=§5§l创造生命
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAqQ.desc=通过消耗大量的能量，你可以重新激活那些原来你收集的损坏的刷怪笼。如果你之前还没有碰到过刷怪笼，那么你现在应该去找一个！%n%n如果损坏的刷怪笼的刷怪种类不是你想要的，那就还得多走几步。 将想要的怪物抓到灵魂瓶里头，然后把它和损坏的刷怪笼一起放进灵魂绑定器，即可改变刷怪笼的刷怪种类。 这个操作耗时非常长……%n%n使用铁砧将电动刷怪笼和损坏的刷怪笼结合起来，设定电动刷怪笼的刷怪类型。 接下来只需要给它供能，就可以刷怪啦！%n%n如果你将其设置为捕获模式，那就可以完全无风险地获得当前类型的怪物灵魂瓶。%n%n[note]在服务器请尽量减少使用，怪物会带来延迟。 这些怪物产物用作物替代即可。[/note]
 
 # Quest: Specific Enchantments
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAqg.name=§5§l指定附魔
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAqg.name=§5§l指定魔咒
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAqg.desc=附魔书就像附魔物品一样是随机的，如果你想在你的工具或护甲上附上特定的魔咒是一件很困难的事。 现在有了一种可以指定附魔的方法。当然了，这并不便宜（译者注：其实也不贵XD）。
 
 # Quest: NITRO! (Cetane-Boosted Diesel)
@@ -3079,7 +3079,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJGg.desc=钌与铱结合会产生一种�
 
 # Quest: Osmiridium
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJGw.name=§9§l铱锇合金
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJGw.desc=铱锇合金是一种相当昂贵的合金。 你需要用它来合成纯净泪水，以彻底摆脱扭曲。 同时，铱锇合金也是ZPM发射器和传感器的原材料之一。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJGw.desc=铱锇合金是一种相当昂贵的合金。 你需要用它来合成纯净泪水，以编在推进奇术工艺时彻底摆脱扭曲。 同时，铱锇合金也是ZPM发射器和传感器的原材料之一。
 
 # Quest: Keep Soldering On!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKaw.name=§9§l继续焊接！
@@ -5024,7 +5024,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAEmg.desc=忘记你有关食物的一切�
 
 # Quest: Dezil's Marshmallow
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAF0A.name=Dezil的棉花糖
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAF0A.desc=最后一步，你需要用一些史诗级的食物为你的棉花糖注魔。当然，你得先解锁此研究才能进行注魔。%n%n这值得么？ 真的有需要这么多buff才能打过的敌人么？ 这取决于你。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAF0A.desc=最后一步，你需要在奇术工艺的注魔祭坛中为你的棉花糖注入一些史诗级的食物。当然，你得先解锁此研究才能进行注魔。%n%n这值得么？ 真的有需要这么多buff才能打过的敌人么？ 这取决于你。
 
 # Quest: The industrial way
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFAA.name=工业之路
@@ -5684,7 +5684,7 @@ betterquesting.quest.p8eOuc12RZaZUsz21zuOXw.name=锇叶草
 betterquesting.quest.p8eOuc12RZaZUsz21zuOXw.desc=锇的来源。%n%n锇叶子能让你的锇矿石增产4倍。
 
 # Quest: Thaumium Berries
-betterquesting.quest.pShpNuYrTXGwFmlSMKOrqw.name=奇术之浆果
+betterquesting.quest.pShpNuYrTXGwFmlSMKOrqw.name=奇金浆果
 betterquesting.quest.pShpNuYrTXGwFmlSMKOrqw.desc=奇金矿莓！再也不需要活板门配坩埚了。
 
 # Quest: Your First Deterministic Cross
@@ -5850,7 +5850,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACow.desc=手动转辙机是手动版本�
 
 # Quest: Crowbar
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACpA.name=撬棍
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACpA.desc=撬棍有RC版本跟GT版本（以及神秘的RC版本）。可以用来操作RC的机器，或用来移除在GT管道和机器上的覆盖板（电动泵，传送带模块等等）。并可以更快地拆除轨道之类的对象。撬棍也可用来存取RC的物品库存。%n%n手持撬棍Shift右键以链接矿车。点击首个矿车后依次点击添加更多矿车。链接的矿车数量越多，运行越慢。%n%n撬棍也可以当武器使用，虽然攻击会消耗双倍耐久（就像其他的非武器工具一样……）。 译者注：食我物理学圣剑啦！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACpA.desc=撬棍有RC版本跟GT版本（以及奇术工艺的RC版本）。可以用来操作RC的机器，或用来移除在GT管道和机器上的覆盖板（电动泵，传送带模块等等）。并可以更快地拆除轨道之类的对象。撬棍也可用来存取RC的物品库存。%n%n手持撬棍Shift右键以链接矿车。点击首个矿车后依次点击添加更多矿车。链接的矿车数量越多，运行越慢。%n%n撬棍也可以当武器使用，虽然攻击会消耗双倍耐久（就像其他的非武器工具一样……）。 译者注：食我物理学圣剑啦！
 
 # Quest: Minecart
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACpQ.name=矿车
@@ -5962,7 +5962,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIDQ.desc=啊哈，这个更棒！  有�
 
 # Quest: Working While Flying?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIDg.name=飞行时工作？ 
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIDg.desc=有了这些设备，你现在可以在不被减速的情况下同时飞行和工作了。  你可以在奇术秘典巫师宝具章节找到它们。你需要一些迅捷药水。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIDg.desc=有了这些设备，你现在可以在不被减速的情况下同时飞行和工作了。  你可以在奇术秘典的巫师宝具章节找到它们。你需要一些迅捷药水。
 
 # Quest: Long Distance Power Delivery
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIDw.name=长距离能量输送
@@ -7186,7 +7186,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADDQ.desc=这是获取木炭、杂酚油�
 
 # Quest: It's Time to Get More Steam
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADEA.name=§6§l该制造更多蒸汽了
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADEA.desc=在你有能力储存大量的能源后，寻找生产大量能源方法的必要性就开始显现出来了。你需要一台大型青铜锅炉。但为了制造这个锅炉，你需要像山一样多的青铜。这个锅炉每tick能产生800L的蒸汽，这足以供应10台基础蒸汽轮机运作了。%n%n大型锅炉既可以用水也可以用蒸馏水。每产生160L蒸汽，会消耗1L水。%n%n大型青铜锅炉的整体尺寸为3x6x3，内部三格为青铜管道机械方块。最下层需要包含1个输入仓、1个输出仓、5个燃烧室、1个消声仓和1个维护仓，不能含有镀铜砖块。%n%n§c警告： 不同于其他锅炉，大型锅炉在运行时必须全程保持有水。运行中任意时刻缺水，都会导致爆炸。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADEA.desc=在你有能力储存大量的能源后，寻找生产大量能源方法的必要性就开始显现出来了。你需要一台大型青铜锅炉。但为了制造这个锅炉，你需要像山一样多的青铜。这个锅炉每tick能产生800L的蒸汽，这足以供应10台基础蒸汽轮机运作了。%n%n大型锅炉既可以用水也可以用蒸馏水。每产生160L蒸汽，会消耗1L水。%n%n大型青铜锅炉的整体尺寸为3x6x3，内部三格为青铜管道方块。最下层需要包含1个输入仓、1个输出仓、5个燃烧室、1个消声仓和1个维护仓，不能含有镀铜砖块。%n%n§c警告： 不同于其他锅炉，大型锅炉在运行时必须全程保持有水。运行中任意时刻缺水，都会导致爆炸。
 
 # Quest: Steam is Never Enough
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADEg.name=§6§l蒸汽永远不够
@@ -7880,7 +7880,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFPQ.desc=甘蔗能发电吗？这台发�
 
 # Quest: Essentia Generator: Lucrum
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFPg.name=§6§l贪婪源质发电机
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFPg.desc=当你耗尽能源时，这种高度扭曲的高功率源质发电机是救命稻草。 只需将一些金制品扔进你的炼金炉中，然后烧掉你得到的贪婪源质。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFPg.desc=当你耗尽能源时，这种高度扭曲的高功率源质发电机是救命稻草。 只需将一些金制品扔进你的奥术熔炉中，然后烧掉你得到的贪婪源质。
 
 # Quest: HV Steam Turbine
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFew.name=§5§l高压蒸汽轮机
@@ -8686,7 +8686,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALxA.desc=你已经建造了一台石油�
 
 # Quest: Magic Super Fuel
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALxQ.name=魔法超级燃料
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALxQ.desc=固体超级燃料是一种优秀的燃料，非常适合用于大型钛锅炉，但你还可以做一些更好的。利用魔法的力量，你可以制造出另一种更强的固体燃料，它的燃值比前者多50%%，但如果你希望将其完全自动化，则需要相应的奇术研究进度支持。%n%n如果你已经下定决心，我推荐你想办法将煤炭也自动化（比如利用作物），因为使用煤炭的配方比其他配方更节约流体燃料。你也许最终会制造更多的锅炉，也许是四联的大型钛锅炉，而这肯定会迫使你增加与之配套的蒸汽涡轮数量，但这里有一个问题：你可以使用螺丝刀将蒸汽涡轮调为松模式，这会降低它们的效率，但大幅提高它们的速度（约8倍），具体取决于你使用的涡轮。 鉴于超级燃料已经大大提高了燃料效率，为了缩减蒸汽涡轮的数量，你应该愿意损失一些效率吧。%n%n我把规划留给你来做。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALxQ.desc=固体超级燃料是一种优秀的燃料，非常适合用于大型钛锅炉，但你还可以做一些更好的。利用魔法的力量，你可以制造出另一种更强的固体燃料，它的燃值比前者多50%%，但如果你希望将其完全自动化，则需要相应的奇术工艺研究进度支持。%n%n如果你已经下定决心，我推荐你想办法将煤炭也自动化（比如利用作物），因为使用煤炭的配方比其他配方更节约流体燃料。你也许最终会制造更多的锅炉，也许是四联的大型钛锅炉，而这肯定会迫使你增加与之配套的蒸汽涡轮数量，但这里有一个问题：你可以使用螺丝刀将蒸汽涡轮调为松模式，这会降低它们的效率，但大幅提高它们的速度（约8倍），具体取决于你使用的涡轮。 鉴于超级燃料已经大大提高了燃料效率，为了缩减蒸汽涡轮的数量，你应该愿意损失一些效率吧。%n%n我把规划留给你来做。
 
 # Quest: Raw Gasoline
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALxg.name=粗汽油
@@ -8903,15 +8903,15 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMPg.desc=超级燃料是一种可燃的�
 
 # Quest: Normal Or Magic
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMPw.name=普通还是魔法
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMPw.desc=这里有两种不同的超级燃料。分别是普通的固体超级燃料（SSF），热值为100k；以及魔法超级燃料（MSSF），热值为150k；换句话说，后者比前者每块多50%%EU。你应该也猜到了，后者更有价值，更值得制作，但也比前者需要更多的处理。%n%n不过好在你无需深入研究奇术，基本上用不上什么魔法相关的东西，因为魔法超级燃料黏合剂以及魔法超级燃料都有很多方法可以合成，包括某些完全不使用奇术物品的配方。由于可供选择的配方太多，所以本任务不要求具体材料，如果你选择制作魔法超级燃料的话，那就再自己决定选择哪个配方吧。 提示：源动之焰不像钻石那样可采掘，不过可以通过将木炭粉扔进坩埚来实现自动化，而且其燃值高于输入物品燃值。 另外，对于焦煤，只有源动之焰这个配方可用。%n%n基本上，固体超级燃料有3步：合成黏合剂，合成固体方块，以及合成流体燃料。而魔法超级燃料步骤更多：合成黏合剂，升级为魔法超级燃料黏合剂，合成固体方块，合成流体燃料，最添加额外物品完成成品。 路在你自己的脚下。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMPw.desc=这里有两种不同的超级燃料。分别是普通的固体超级燃料（SSF），热值为100k；以及魔法超级燃料（MSSF），热值为150k；换句话说，后者比前者每块多50%%EU。你应该也猜到了，后者更有价值，更值得制作，但也比前者需要更多的处理。%n%n不过好在你无需深入研究奇术工艺，基本上用不上什么魔法相关的东西，因为魔法超级燃料黏合剂以及魔法超级燃料都有很多方法可以合成，包括某些完全不使用奇术工艺物品的配方。由于可供选择的配方太多，所以本任务不要求具体材料，如果你选择制作魔法超级燃料的话，那就再自己决定选择哪个配方吧。 提示：源动之焰不像钻石那样可采掘，不过可以通过将木炭粉扔进坩埚来实现自动化，而且其燃值高于输入物品燃值。 另外，对于焦煤，只有源动之焰这个配方可用。%n%n基本上，固体超级燃料有3步：合成黏合剂，合成固体方块，以及合成流体燃料。而魔法超级燃料步骤更多：合成黏合剂，升级为魔法超级燃料黏合剂，合成固体方块，合成流体燃料，最添加额外物品完成成品。 路在你自己的脚下。
 
 # Quest: Super Fuel And Boiling
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMQA.name=超级燃料和锅炉
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMQA.desc=如果你已经走到这么远的位置，那么你应该已经准备好用这种超高效燃料，以惊人的速度生产蒸汽了。但是，与内燃发电机和燃气轮机不同的是，你将需要为大型锅炉准备另一种多方块发电机。因为使用这种燃料的大型锅炉，输出的是过热蒸汽。具体来说，需要两种大型蒸汽涡轮：第一种输入过热蒸汽，输出EU和普通蒸汽，而第二种输入普通蒸汽，输出更多EU和水，水又可以在锅炉中循环使用。%n%n不过光有大型蒸汽涡轮也不行，其控制器方块中还需安装涡轮转子才能正常运行，而涡轮的尺寸以及材料，决定了其最佳流量，以及此流量下的EU/t输出。 在EV阶段，暗影金属（奇术）和玛玉灵都算不错的材料；到IV阶段，你就可以用奥利哈钢了。 大型蒸汽涡轮比起大型燃气涡轮，一般输出功率更低，但这取决于锅炉的数量和等级以及你是否使用了松模式（请查看大型蒸汽涡轮任务了解详情）决定。%n%n可以想见，使用蒸汽时的流量会非常高。如果你选择输送蒸汽，那么你得用上GT的巨型流体管道，不过还有更好的方法：AE2的P2P通道，将其设为流体模式，即可将流体从一台多方块机器，直接传送至另一处，而无需考虑流量。 完成这些后，你只需要为每台涡轮安装一个EV 4A能源仓。现在你的整条产线就完工了！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMQA.desc=如果你已经走到这么远的位置，那么你应该已经准备好用这种超高效燃料，以惊人的速度生产蒸汽了。但是，与内燃发电机和燃气轮机不同的是，你将需要为大型锅炉准备另一种多方块发电机。因为使用这种燃料的大型锅炉，输出的是过热蒸汽。具体来说，需要两种大型蒸汽涡轮：第一种输入过热蒸汽，输出EU和普通蒸汽，而第二种输入普通蒸汽，输出更多EU和水，水又可以在锅炉中循环使用。%n%n不过光有大型蒸汽涡轮也不行，其控制器方块中还需安装涡轮转子才能正常运行，而涡轮的尺寸以及材料，决定了其最佳流量，以及此流量下的EU/t输出。 在EV阶段，暗影金属（奇术工艺）和玛玉灵都算不错的材料；到IV阶段，你就可以用奥利哈钢了。 大型蒸汽涡轮比起大型燃气涡轮，一般输出功率更低，但这取决于锅炉的数量和等级以及你是否使用了松模式（请查看大型蒸汽涡轮任务了解详情）决定。%n%n可以想见，使用蒸汽时的流量会非常高。如果你选择输送蒸汽，那么你得用上GT的巨型流体管道，不过还有更好的方法：AE2的P2P通道，将其设为流体模式，即可将流体从一台多方块机器，直接传送至另一处，而无需考虑流量。 完成这些后，你只需要为每台涡轮安装一个EV 4A能源仓。现在你的整条产线就完工了！
 
 # Quest: More Steam For Fuel
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMQg.name=为了燃料，更多蒸汽
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMQg.desc=最后一种大型锅炉是IV等级的，主要材料为钨钢。在数值上，钨钢锅炉可以碾压所有其他锅炉，不论在输出功率还是燃料效率方面，所以如果你一直在研究超级燃料的话，修建一座或更多座钨钢锅炉会是个好主意。每座锅炉可以输出大量过热蒸汽，按100%%效率计算为16000 EU/t，而在150%%效率下就是24000 EU/t。%n%n除此之外，你还应该致力于将魔法超级燃料自动化（如果你还没有的话）。它需要更多的投入，不过回报也更大，甚至可以说是这条燃料处理线的全部意义！ 如果你不想选择魔法燃料黏合剂的奇术版本配方，那么就需要将烈焰人和末影人纳入自动化之中。对于合成超级燃料这步，源动之焰可以轻易完成自动化，只需要将木炭粉丢进坩埚或者自动炼金塔中即可。%n%n这座深蓝色的高塔可能需要大量的大型蒸汽涡轮，以处理其出产的所有蒸汽，特别是如果你一口气造了四联的话……可以预期，每台锅炉的蒸汽输出约为11000-L/t，所以好好看看涡轮转子的NEI，找找你可以制造哪种，然后再算算你需要造多少台大型蒸汽涡轮吧。 在此之后的任务会给你提供一些建议，教你如何开发涡轮阵列的潜力。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMQg.desc=最后一种大型锅炉是IV等级的，主要材料为钨钢。在数值上，钨钢锅炉可以碾压所有其他锅炉，不论在输出功率还是燃料效率方面，所以如果你一直在研究超级燃料的话，修建一座或更多座钨钢锅炉会是个好主意。每座锅炉可以输出大量过热蒸汽，按100%%效率计算为16000 EU/t，而在150%%效率下就是24000 EU/t。%n%n除此之外，你还应该致力于将魔法超级燃料自动化（如果你还没有的话）。它需要更多的投入，不过回报也更大，甚至可以说是这条燃料处理线的全部意义！ 如果你不想选择魔法燃料黏合剂的奇术工艺版本配方，那么就需要将烈焰人和末影人纳入自动化之中。对于合成超级燃料这步，源动之焰可以轻易完成自动化，只需要将木炭粉丢进坩埚或者自动炼金塔中即可。%n%n这座深蓝色的高塔可能需要大量的大型蒸汽涡轮，以处理其出产的所有蒸汽，特别是如果你一口气造了四联的话……可以预期，每台锅炉的蒸汽输出约为11000-L/t，所以好好看看涡轮转子的NEI，找找你可以制造哪种，然后再算算你需要造多少台大型蒸汽涡轮吧。 在此之后的任务会给你提供一些建议，教你如何开发涡轮阵列的潜力。
 
 # Quest: Huge Turbines And Loose Mode
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMQw.name=巨型涡轮和松模式
@@ -9020,7 +9020,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMYA.desc=是的你可以。事实上，�
 
 # Quest: Uranium Basic Nukes
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMYQ.name=铀基核反应堆
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMYQ.desc=铀核反应堆是钍核反应堆的老大哥。对于单个IC2核反应堆，可用的最大摆法用到7个四联铀燃料棒或28个铀燃料棒。这相当于3组铀-238，很难从钍矿石中提取到这个数量的铀，不过从火卫一中发现的绿色矿石中提取就容易多了。摆法与之前的非常相似，但也有一些重要区别，区别是什么呢？%n%n首先就是燃料不同。这些燃料棒需要用到铀-238与少量铀-235的混合物，其中U-235比较稀有。 你可以在处理某些相关矿石的过程中几率获取铀-235，基本上够用了。 不过奇术炼金可以将9个铀-238粒，转化为7个铀-235粒，而且不用深入研究奇术即可解锁此配方。 将这两者组装并灌入燃料棒，即可完成发电燃料的准备工作，比起钍燃料棒，铀燃料棒的输出功率更高，但燃烧时间较短：钍燃料棒可以燃烧50000秒，而铀燃料棒只有20000秒。%n%n其次就是核反应堆摆法不同。每根铀燃料棒的发热更高，所以核反应堆内部的摆法需要进行一定的变化。输出功率最高(4200 EU/t)的恒温堆摆法可见英文wiki“Nuclear Reactors”页面的“DESIGN #6: URANIUM v3”小节。%n%n等到燃料棒枯竭后，你可以再次处理它们，回收3/4的铀-235，并获得一点钚。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMYQ.desc=铀核反应堆是钍核反应堆的老大哥。对于单个IC2核反应堆，可用的最大摆法用到7个四联铀燃料棒或28个铀燃料棒。这相当于3组铀-238，很难从钍矿石中提取到这个数量的铀，不过从火卫一中发现的绿色矿石中提取就容易多了。摆法与之前的非常相似，但也有一些重要区别，区别是什么呢？%n%n首先就是燃料不同。这些燃料棒需要用到铀-238与少量铀-235的混合物，其中U-235比较稀有。 你可以在处理某些相关矿石的过程中几率获取铀-235，基本上够用了。 但也可以通过奇术工艺，将9个铀-238粒，转化为7个铀-235粒，而且不用深入研究奇术工艺即可解锁此配方。 将这两者组装并灌入燃料棒，即可完成发电燃料的准备工作，比起钍燃料棒，铀燃料棒的输出功率更高，但燃烧时间较短：钍燃料棒可以燃烧50000秒，而铀燃料棒只有20000秒。%n%n其次就是核反应堆摆法不同。每根铀燃料棒的发热更高，所以核反应堆内部的摆法需要进行一定的变化。输出功率最高(4200 EU/t)的恒温堆摆法可见英文wiki“Nuclear Reactors”页面的“DESIGN #6: URANIUM v3”小节。%n%n等到燃料棒枯竭后，你可以再次处理它们，回收3/4的铀-235，并获得一点钚。
 
 # Quest: Further IC2 Nuke Potential
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMYg.name=IC2核反应堆的深层潜力
@@ -9289,7 +9289,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAEKw.desc=你可以建造一个自己的�
 
 # Quest: Are You Prepared?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAELA.name=你准备好了吗？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAELA.desc=你准备好去月球了吗？多准备一些东西可以帮助你活下去，防止你死在月球上。%n%n如果你在月球上死掉那么你将两手空空地回到地球。 坟墓就在你死亡的地方。 灵魂绑定附魔可以在你死亡时把该物品留在你身上。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAELA.desc=你准备好去月球了吗？多准备一些东西可以帮助你活下去，防止你死在月球上。%n%n如果你在月球上死掉那么你将两手空空地回到地球。 坟墓就在你死亡的地方。 灵魂绑定魔咒可以在你死亡时把该物品留在你身上。
 
 # Quest: Moon Arrival
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEMA.name=抵达月球
@@ -11337,7 +11337,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABbw.desc=产出炽热的血液。
 
 # Quest: Ur-Ghast
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABcA.name=暮色恶魂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABcA.desc=什么，你需要很多魔法木头？好吧，这种蜜蜂可以生产砷铅铁矿石。%n%n[note]杂交时蜂箱下方需要放置一个奇术4模组的奇金块，用凿子凿一下GT奇金块来获得正确的方块。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABcA.desc=什么，你需要很多魔法木头？好吧，这种蜜蜂可以生产砷铅铁矿石。%n%n[note]杂交时蜂箱下方需要放置一个奇术工艺4模组的奇金块，用凿子凿一下GT奇金块来获得正确的方块。[/note]
 
 # Quest: Snow Queen
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABcQ.name=冰雪女王蜂
@@ -11713,7 +11713,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIoA.desc=当心点，这些蜜蜂不只�
 
 # Quest: Arcane
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIpA.name=奥能蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIpA.desc=奥能蜂产出的蕴魔液滴用于制造芬芳块，用于蜂箱组克隆盒，它比普通的蜂王浆有更高的成功率。这种蜜蜂也是奇术类蜜蜂培育线的基石之一。由玄奥蜂和奥秘蜂杂交培育而来。%n%n[note]奇术使手记：%n%n如果你在关闭了奇术研究、而是直接用要素解锁研究的模式下游玩，可以看看这条线下面的后续品种。你可以将其与僧侣蜂杂交，前往学徒蜂，随后继续抵达专家蜂。专家蜂后会产出卷章碎片，可以合成为知识碎片。这能帮助你囤积足够的要素，尤其是这个变体模式的研究所需的大量混沌要素。%n%n它并没有自己的任务，因为这个用处实在边缘。不过，这些……学术型蜜蜂还能产出能离心出纸的纸质蜂窝。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIpA.desc=奥能蜂产出的蕴魔液滴用于制造芬芳块，用于蜂箱组克隆盒，它比普通的蜂王浆有更高的成功率。这种蜜蜂也是奇术类蜜蜂培育线的基石之一。由玄奥蜂和奥秘蜂杂交培育而来。%n%n[note]奇术使手记：%n%n如果你在关闭了奇术工艺的研究、直接用要素解锁研究的模式下游玩，可以看看这条线下面的后续品种。你可以将其与僧侣蜂杂交，前往学徒蜂，随后继续抵达专家蜂。专家蜂后会产出卷章碎片，可以合成为知识碎片。这能帮助你囤积足够的要素，尤其是这个变体模式的研究所需的大量混沌要素。%n%n它并没有自己的任务，因为这个用处实在边缘。不过，这些……学术型蜜蜂还能产出能离心出纸的纸质蜂窝。[/note]
 
 # Quest: Eldritch
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIpQ.name=怪异蜂
@@ -11760,7 +11760,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIrw.name=疾风蜂
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIrw.desc=疾风蜂只有在橡树树叶之上才能培育出来，由以太蜂和超能蜂杂交培育而来。
 
 # Quest: Aer
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIsA.name=灵气蜂
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIsA.name=清风蜂
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIsA.desc=你需要在蜂箱下方放个风之魔晶才能培育出它，它可以生产风之尘，在其附近可获得速度buff.由两个疾风蜂杂交培育而来。
 
 # Quest: Solum
@@ -11816,7 +11816,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIvQ.name=异国蜂
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIvQ.desc=小心，就像它的父母，异国蜂会让你中毒。但它也是丝缕的另一来源。由苦行蜂和热带蜂杂交培育而来。
 
 # Quest: Thaumium Dust
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIvg.name=奇金尘蜂
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIvg.name=奇金粉蜂
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIvg.desc=虽然奇金锭本就很好做，但这种蜜蜂可以让你自动化地获取大量奇金锭。杂交时蜂箱下方需要放置一个奇金锭块。由伊甸蜂和灼热蜂杂交培育而来。
 
 # Quest: Skulking
@@ -11828,12 +11828,12 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIwA.name=蜘蛛蜂
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIwA.desc=小心，这种蜜蜂的特殊效果会吸引蜘蛛。但它有一种有用的特性： 拥有非常大的活动范围。所以非常适合用于大范围授粉或为你提供某些增益。由诡隐蜂和热带蜂杂交培育而来。
 
 # Quest: Thaumic Shards
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIwQ.name=奇金碎片蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIwQ.desc=奇金碎片蜂有几率为你生产任意碎片蜂胶。它需要魔法森林生物群系。由奇金尘蜂和流水蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIwQ.name=奇术碎片蜂
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIwQ.desc=奇术碎片蜂有几率为你生产任意碎片蜂胶。它需要魔法森林生物群系。由奇金粉蜂和流水蜂杂交培育而来。
 
 # Quest: Salis Mundus
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIwg.name=世界盐蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIwg.desc=厌倦了制作世界盐的繁琐过程？经过数小时的培育，你终于获得了这种能为你提供所需世界盐的蜜蜂。它需要魔法森林生物群系。由奇金尘蜂和奇金碎片蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIwg.desc=厌倦了制作世界盐的繁琐过程？经过数小时的培育，你终于获得了这种能为你提供所需世界盐的蜜蜂。它需要魔法森林生物群系。由奇金粉蜂和奇术碎片蜂杂交培育而来。
 
 # Quest: Heroic
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIww.name=英雄蜂
@@ -12178,7 +12178,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJUQ.desc=在征服了末地的大部分�
 
 
 ## Quest Line: Novice Thaumaturgy
-betterquesting.questline.AAAAAAAAAAAAAAAAAAAAFg.name=魔法学徒
+betterquesting.questline.AAAAAAAAAAAAAAAAAAAAFg.name=奇术学徒
 betterquesting.questline.AAAAAAAAAAAAAAAAAAAAFg.desc=魔法的奥秘皆藏于此。卓越的成就，但也需要大量的工作。我将成为你的导师。照我的指导，你将成为一位伟大的法师，就像我。
 
 # Quest: The Choice: Ordo
@@ -12222,7 +12222,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAA5g.name=你的第一根法杖
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA5g.desc=你确信此处就是一切答案的埋藏之地！为了继续探索，你需要一些道具来处理被称为“vis”的魔法能量。也许是时候制作你的第一根法杖了。%n%n如果你还没有开始讨伐暮色森林的BOSS们，那得抓紧了。所有的法杖都需要某种暮色BOSS的掉落物，更好的法杖需要更后期的BOSS掉落物。在首次击杀BOSS之后，你可以通过购买刷怪蛋（只能在暮色森林使用）或是战利品+世界盐的方式获取更多掉落物。%n%n§3你应当在NEI中查看法杖合成表。奇术秘典中的合成表并不全都正确。
 
 # Quest: Tome of Knowledge
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA5w.name=奇术秘典
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA5w.name=知识之书
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA5w.desc=你需要将到目前为止的所有发现记录下来，但是你很懒。 不过你有一根法杖，所以为什么不试着用一种很神奇的方式“写下”你的研究呢？ 你想知道你是否可以用你的法杖施展魔法来变化出一本魔法书，这样它就能记录你的所有发现…… 你可以拿着法杖对着书架施展魔法试一试。
 
 # Quest: Improving Your Wand
@@ -12247,7 +12247,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAA7A.desc=娜迦的力量很弱，使用�
 
 # Quest: "Stores 50 Vis" Wand
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA7Q.name=能够储存50“VIS”的法杖
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA7Q.desc=使用金杖端可以使你避免铁杖端的缺点。因此，最好升级到金杖端宏伟之木法杖！%n%n你也可以考虑用魔力布匹杖端制作你的宏伟之木魔杖。这样可以额外获得5%%的魔力减免！%n%n有了这根宏伟之木魔杖，你比以往任何时候都更强大！%n%n[note]你只需要制作两个列出的任意一种杖端即可完成此任务。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA7Q.desc=使用金杖端可以使你避免铁杖端的缺点。因此，最好升级到金杖端宏伟之木法杖！%n%n你也可以考虑用附魔布匹杖端制作你的宏伟之木魔杖。这样可以额外获得5%%的减免！%n%n有了这根宏伟之木魔杖，你比以往任何时候都更强大！%n%n[note]你只需要制作两个列出的任意一种杖端即可完成此任务。[/note]
 
 # Quest: Fuuuuuu...(sion)!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA7g.name=Fuuuuuu...sion（融合）！
@@ -12311,15 +12311,15 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABAA.desc=一种更好的方式。说实�
 
 # Quest: Save the Squids, We Must
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABAQ.name=保护鱿鱼，人人有责
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABAQ.desc=有一个非常方便的办法获得墨水并且能让PETA（善待动物组织）的活动家们高兴。%n%n提示：那些玫瑰的源质可能会有用……（奇术秘典伪经页面-暗影玫瑰）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABAQ.desc=有一个非常方便的办法获得墨水并且能让PETA（善待动物组织）的活动家们高兴。%n%n提示：那些玫瑰的源质可能会有用……（奇术秘典：伪经页面-暗影玫瑰）
 
 # Quest: Infinite... Lava?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABAg.name=无限的……熔岩？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABAg.desc=好吧，它确实需要一点火之要素的Centivis。但是如果你将它做出来你就再也不需要考虑熔岩的问题了。 不过，这玩意可不便宜。（奇术秘典秘术学）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABAg.desc=好吧，它确实需要一点火之要素的Centivis。但是如果你将它做出来你就再也不需要考虑熔岩的问题了。 不过，这玩意可不便宜。（奇术秘典：奇术探险）
 
 # Quest: Infinite Water!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABAw.name=无限的水源！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABAw.desc=你的努力终于迎来了结果！你再也不用为了水源而发愁了。通过魔法你终于找到了一种获得无限水源的方法！（奇术秘典秘术学）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABAw.desc=你的努力终于迎来了结果！你再也不用为了水源而发愁了。通过魔法你终于找到了一种获得无限水源的方法！（奇术秘典：奇术探险）
 
 # Quest: Improved Armor: Samurai Style
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABIg.name=强化护甲：武士风格
@@ -12335,7 +12335,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACYg.desc=你无法在主世界或下界�
 
 # Quest: Enchanted Earth
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAD6g.name=魔法泥土
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAD6g.desc=魔法泥土可以让树苗或者作物在上面生长的更快。 多块魔法泥土堆叠在一起的时候会随机加速顶端的时间流逝。 变相随机让树苗或者作物的生长速度增加一点。 注：在奇术秘典奇术养蜂学找到相关研究。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAD6g.desc=魔法泥土可以让树苗或者作物在上面生长的更快。 多块魔法泥土堆叠在一起的时候会随机加速顶端的时间流逝。 变相随机让树苗或者作物的生长速度增加一点。 注：在奇术秘典：奇术养蜂学找到相关研究。
 
 # Quest: Iron Capped Greatwood Wand
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADHg.name=铁端宏伟之木法杖
@@ -12371,7 +12371,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAETQ.desc=你在宝箱中摸到了分割�
 
 # Quest: Cursed Earth
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAETw.name=诅咒之土
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAETw.desc=诅咒之土上会刷出强力的怪物，你可以跟它们大干一场，或者直接上床无视它们。 你可以用带有精准采集的铲子挖走诅咒之土。 这种被诅咒的土壤上面的刷怪速度很快，你可以将它们带到别的地方来建立你的刷怪装置。 另外，在原版刷怪笼下方放置一块诅咒之土，可使其无需玩家在附近也可以生成怪物。%n%n使用诅咒土在下界建造刷怪屋时，不良的设计会导致严重的TPS问题。%n%n确保诅咒土与下界不要产生一毛钱关系。比如你可以将其放置在大理石上，但大理石不能碰到任何下界相关物品（下界岩，下界砖等），且必须浮空。%n%n同时，诅咒土最大面积要限制在1区块以内，且与区块边缘需保持2格缓冲。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAETw.desc=诅咒之土上会刷出强力的怪物，你可以跟它们大干一场，或者直接上床无视它们。 你可以用带有精准采集魔咒的铲子挖走诅咒之土。 这种被诅咒的土壤上面的刷怪速度很快，你可以将它们带到别的地方来建立你的刷怪装置。 另外，在原版刷怪笼下方放置一块诅咒之土，可使其无需玩家在附近也可以生成怪物。%n%n使用诅咒土在下界建造刷怪屋时，不良的设计会导致严重的TPS问题。%n%n确保诅咒土与下界不要产生一毛钱关系。比如你可以将其放置在大理石上，但大理石不能碰到任何下界相关物品（下界岩，下界砖等），且必须浮空。%n%n同时，诅咒土最大面积要限制在1区块以内，且与区块边缘需保持2格缓冲。
 
 # Quest: Silky Jewel
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEUA.name=精致的珠宝
@@ -12390,12 +12390,12 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAEhw.name=钢叶
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEhw.desc=如果你找到了一个迷宫，那么你可能在里面的箱子里发现钢叶。钢叶是目前制作软锤的最佳材料，而且钢叶可以制作一套独特的盔甲。
 
 # Quest: Thaumium Cooking
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEmQ.name=奇术烹饪
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEmQ.desc=现在是时候来制作奇金锭了。 你在进行了一番研究之后得知制作这种奇术的金属，需要将铁锭扔进包含魔法源质的大锅中。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEmQ.name=奇金烹饪
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEmQ.desc=现在是时候“烹饪”你的第一批奇金锭了。在首次研究它之后，你需要铁锭和Praecantatio源质来制作它。
 
 # Quest: Primal Shrooms
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFBg.name=始源蘑菇
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFBg.desc=如果你种植了一颗新的始源蘑菇，等它们成熟后收获，它们将会把收集到的要素球释放。简单来讲就是种瓜得瓜，种蘑菇得要素……%n%n找一找魔法森林生物群系，那里可以找到纤毛菇，如果实在找不到那么就去买点吧。%n%n1个南瓜加上4个小撮石粉可以完美提供所需源质。%n%n只要完全长成，就可以破坏它们，会掉落要素球，就跟刷怪一样。 不过你得带着法杖才能吸收这些要素球。 它们需要特定的光照才能生长。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFBg.name=元始蘑菇
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFBg.desc=如果你种植了一颗新的元始蘑菇，等它们成熟后收获，它们将会把收集到的要素球释放。简单来讲就是种瓜得瓜，种蘑菇得要素……%n%n找一找魔法森林生物群系，那里可以找到纤毛菇，如果实在找不到那么就去买点吧。%n%n1个南瓜加上4个小撮石粉可以完美提供所需源质。%n%n只要完全长成，就可以破坏它们，会掉落要素球，就跟刷怪一样。 不过你得带着法杖才能吸收这些要素球。 它们需要特定的光照才能生长。
 
 # Quest: Stuck in the Twilight Forest?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFWA.name=被困在暮色森林里了？
@@ -12403,7 +12403,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFWA.desc=如果你正在暮色森林中�
 
 # Quest: Where'd I Put That Amber?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFWQ.name=我该到哪找琥珀？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFWQ.desc=每个奇术蕴魔石矿脉都有一点琥珀矿石。 我敢肯定你已经攒了不少了。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFWQ.desc=每个奇术工艺的蕴魔石矿脉都有一点琥珀矿石。 我敢肯定你已经攒了不少了。
 
 # Quest: Just Tell Me What to Scan Already!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFtQ.name=告诉我要扫描什么！
@@ -12435,11 +12435,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHLg.desc=要是你在暮色森林游荡�
 
 # Quest: 3 Plus 4, Carry the 2...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHeA.name=三加四，再带上二……
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHeA.desc=在注魔的时候，要是能知道准确稳定度就好了。奥术计算器可以直观的向你展示注魔祭坛的稳定度以及存在的不对称。%n%n现在，你可以用几种常见的稳定物为代价换一个-但是如果你想要第二个，就只能消耗电路板制作了
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHeA.desc=在注魔的时候，要是能知道准确稳定度就好了。奥术算盘可以直观的向你展示注魔祭坛的稳定度以及存在的不对称。%n%n现在，你可以用几种常见的稳定物为代价换一个-但是如果你想要第二个，就只能消耗电路板制作了
 
 # Quest: What Are You, a Seamstress?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHyw.name=你是谁，一个女裁缝？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHyw.desc=魔力布匹是制作华丽长袍和法师套装的关键材料。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHyw.desc=附魔布匹是制作华丽长袍和法师套装的关键材料。
 
 # Quest: K-Mart Special
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHzA.name=专供凯马特（K-Mart）（大型百货连锁店）
@@ -12451,7 +12451,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHzQ.desc=也用来游泳……在环游�
 
 # Quest: I Can See Everything
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHzg.name=我可以看到一切
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHzg.desc=有了新法杖，你就可以制作揭示之护目镜了。  更妙的是，护目镜还会为你提供5%%的魔力减免。%n%n简单的镜片升级也可以让你拥有各种视觉能力。%n%n稍后你可以制作更先进的护目镜，甚至可以将护目镜与护甲结合起来。%n%n结合奇术节点追踪器，寻找节点那都不是事儿。 奇术节点追踪器的默认快捷键是“I”。你可以在列表中选择你扫描过的节点，然后箭头会告诉你怎么走的。你还可以对此列表排序。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHzg.desc=有了新法杖，你就可以制作揭示之护目镜了。  更妙的是，护目镜还会为你提供5%%的Vis减免。%n%n简单的镜片升级也可以让你拥有各种视觉能力。%n%n稍后你可以制作更先进的护目镜，甚至可以将护目镜与护甲结合起来。%n%n结合奇术节点追踪器，寻找节点那都不是事儿。 奇术节点追踪器的默认快捷键是“I”。你可以在列表中选择你扫描过的节点，然后箭头会告诉你怎么走的。你还可以对此列表排序。
 
 # Quest: Infinite Bats! Wait, What??
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI0w.name=无限蝙蝠！等等，什么？？
@@ -12495,7 +12495,7 @@ betterquesting.quest.CAqER5QVQg2Hq9lLZ9zDzg.desc=如果你想提升你的奇金�
 
 # Quest: The Burden of Knowledge
 betterquesting.quest.EL2z-VAzS9eVmQFpNnwimg.name=知识之重负
-betterquesting.quest.EL2z-VAzS9eVmQFpNnwimg.desc=你是否曾经犯下许多错误，然后因为沉迷研究把自己彻底逼上了扭曲的死路？你有没有渴望着重新做人？[warn]极乐遗忘药水[/warn]就是解决你问题的答案。%n%n你将以所有[warn]研究知识、发现的要素、研究台上的全部研究点和所有曾用奇术测量仪了解的物品要素构成知识[/warn]为代价，移除全部扭曲。它并不会解除你装备上的扭曲，所以如果你穿着带扭曲的装备还是会受到扭曲效果。在你喝下它前，请确保自己真正理解自己在干什么。%n%n请记住，对付扭曲还有更好的办法（详情请见熟练的奇术使章节），这只是最廉价的手段而已。%n%n[note]它也是个不错的愚蠢要素来源。[/note]
+betterquesting.quest.EL2z-VAzS9eVmQFpNnwimg.desc=你是否曾经犯下许多错误，然后因为沉迷研究把自己彻底逼上了扭曲的死路？你有没有渴望着重新做人？[warn]极乐遗忘药水[/warn]就是解决你问题的答案。%n%n你将以所有[warn]研究知识、发现的要素、研究台上的全部研究点和所有曾用奇术测量仪了解的物品要素构成知识[/warn]为代价，移除全部扭曲。它并不会解除你装备上的扭曲，所以如果你穿着带扭曲的装备还是会受到扭曲效果。在你喝下它前，请确保自己真正理解自己在干什么。%n%n请记住，对付扭曲还有更好的办法（详情请见奇术达人章节），这只是最廉价的手段而已。%n%n[note]它也是个不错的愚蠢要素来源。[/note]
 
 # Quest: Comparing at a Distance
 betterquesting.quest.HF-prjNuRP-RUOYzn170cQ.name=远程比较器
@@ -12535,7 +12535,7 @@ betterquesting.quest.UAWjHTM_SAW95_Cji-9PiA.desc=随着你使用治愈草，你�
 
 # Quest: Thaumic Dendrology
 betterquesting.quest.VJvOr8S8R3SMamYdt0yyFw.name=奇术树木学
-betterquesting.quest.VJvOr8S8R3SMamYdt0yyFw.desc=奇术树苗们在早期相当有用，既然你已经能够进行注魔，你便能制作它们了。每一种树苗都有一个特殊能力：%n%n§6§l黄金橡树§r - 掉落金苹果而非普通苹果%n%n§c§l下界§r - 种下后会生成一小片能够生成怪物的下界生物群系——要小心！将这种树的树叶放在一个方块上方会将其转化为其下界版本。%n%n§d§l末影§r - 种下后会生成一小片能够生成怪物的末地生物群系。将这种树的树叶放在一个方块上方会将其转化为其末地版本。（§3真是个绝妙的末地石来源§r）%n%n§b§l和平§r - 在它的树叶下召集被动生物。吸引来的动物的类型取决于它所在的生物群系。
+betterquesting.quest.VJvOr8S8R3SMamYdt0yyFw.desc=奇术工艺的树苗们在早期相当有用，既然你已经能够进行注魔，你便能制作它们了。每一种树苗都有一个特殊能力：%n%n§6§l黄金橡树§r - 掉落金苹果而非普通苹果%n%n§c§l下界§r - 种下后会生成一小片能够生成怪物的下界生物群系——要小心！将这种树的树叶放在一个方块上方会将其转化为其下界版本。%n%n§d§l末影§r - 种下后会生成一小片能够生成怪物的末地生物群系。将这种树的树叶放在一个方块上方会将其转化为其末地版本。（§3真是个绝妙的末地石来源§r）%n%n§b§l和平§r - 在它的树叶下召集被动生物。吸引来的动物的类型取决于它所在的生物群系。
 
 # Quest: Keeping Out the Riff-Raff
 betterquesting.quest._N4B3gVMTZOoUdf9--7aPQ.name=将乌合之众拒之门外
@@ -12587,7 +12587,7 @@ betterquesting.quest.yT18iStZRzKem7FYnZoRzw.desc=给这家伙泵入一点Instrum
 
 
 ## Quest Line: Adept Thaumaturgy
-betterquesting.questline.AAAAAAAAAAAAAAAAAAAAFw.name=熟练的奇术使
+betterquesting.questline.AAAAAAAAAAAAAAAAAAAAFw.name=奇术达人
 betterquesting.questline.AAAAAAAAAAAAAAAAAAAAFw.desc=囊括扭曲。
 
 # Quest: Smoke Your Normal Warp Away
@@ -12595,7 +12595,7 @@ betterquesting.quest.6pH9sRoUSbCDG8eWqXS_ow.name=抽掉你的一般扭曲
 betterquesting.quest.6pH9sRoUSbCDG8eWqXS_ow.desc=一般扭曲值太高了？祛邪肥皂对你来说太贵了？%n%n好吧，算你走运，你可以用银树烟斗和一些心净烟草来消除扭曲值。这是个相当便宜且可持续的消除一般扭曲值的方法（前提是你能稳定获取大量魔力）。%n%n它还有几率降低你的临时扭曲值。%n%n[note]每份心净烟草有10%%的几率减少普通扭曲值，所以你需要准备不少。[/note]
 
 # Quest: Adept Thaumaturgy
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABBA.name=熟练的奇术使
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABBA.name=奇术达人
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABBA.desc=我已经掌握了基本的魔法知识。师傅给我讲过一些关于禁忌魔法的事情。但是这个听起来挺有前途的。我认为稍微研究一些禁忌的事物不会产生什么问题……
 
 # Quest: An Awesome Magic Conductor
@@ -12660,7 +12660,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABGw.desc=不！不不不不！ 他们把
 
 # Quest: The Power of Creation
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABHA.name=创造天地的力量
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABHA.desc=什么？我……我在这里干什么？我在哪里？这是什么地方？哦……我的头好痛！ （你刚刚发现这颗散发着波动的珍珠似乎治愈了你的大脑……或者祛除了某种像陷阱一样的古老东西，可能是用来驱逐那些心术不正的人的。）%n%n§3/iskamiunlocked命令将会告诉你是否解锁了Kami。  如果没有，尝试研究奇术撬棍和咒灵之剑。 或是原版页面、奇术工匠页面上的研究。 解锁Kami与其他mod没啥关系。%n%n[note]如果你使用作物，或想开始种植更多这些珍珠，元始浆果作物§o不能§o§r通过传统方式繁殖，所以第一颗需要用元始珍珠作为种子获取。在魔法农业分组的“绿色革命”章节中查看更多信息。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABHA.desc=什么？我……我在这里干什么？我在哪里？这是什么地方？哦……我的头好痛！ （你刚刚发现这颗散发着波动的珍珠似乎治愈了你的大脑……或者祛除了某种像陷阱一样的古老东西，可能是用来驱逐那些心术不正的人的。）%n%n§3/iskamiunlocked命令将会告诉你是否解锁了Kami。  如果没有，尝试研究奇金撬棍和咒灵之剑。 或是原版页面、奇术工匠页面上的研究。 解锁Kami与其他mod没啥关系。%n%n[note]如果你使用作物，或想开始种植更多这些珍珠，元始浆果作物§o不能§o§r通过传统方式繁殖，所以第一颗需要用元始珍珠作为种子获取。在魔法农业分组的“绿色革命”章节中查看更多信息。[/note]
 
 # Quest: Concentrated Darkness
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABHQ.name=浓缩黑暗
@@ -12668,15 +12668,15 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABHQ.desc=由于某种原因，你决定�
 
 # Quest: "Armor"
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABHg.name=“护甲”
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABHg.desc=这种新金属是如此的……迷人。你在触摸它的时候感觉很舒服，既然这样为什么不用它们做一套新盔甲呢？ 什么，怕出问题？放心它一定会保护你的！ （奇术秘典邪术学）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABHg.desc=这种新金属是如此的……迷人。你在触摸它的时候感觉很舒服，既然这样为什么不用它们做一套新盔甲呢？ 什么，怕出问题？放心它一定会保护你的！ （奇术秘典：邪术学）
 
 # Quest: What Could Possibly Go Wrong?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABHw.name=还有哪里可能出问题？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABHw.desc=在一个方块内存储256点源质？这就是我所说的存储！ 我确实听到了一些奇怪的声音，但是我想那没什么特别的…… （奇术秘典邪术学）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABHw.desc=在一个方块内存储256点源质？这就是我所说的存储！ 我确实听到了一些奇怪的声音，但是我想那没什么特别的…… （奇术秘典：邪术学）
 
 # Quest: Let's Try This
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABIA.name=让我们试试这个
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABIA.desc=凡人。哼！ 他们对真正的力量能了解多少？ 那个声音告诉我，如果我想继续前进我需要关注异域（Alienis）和黑暗（Tenebrae）。 那么食物怎么样？ （详细信息参考奇术秘典奇术扭曲学）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABIA.desc=凡人。哼！ 他们对真正的力量能了解多少？ 那个声音告诉我，如果我想继续前进我需要关注异域（Alienis）和黑暗（Tenebrae）。 那么食物怎么样？ （详细信息参考奇术秘典奇术：扭曲学）
 
 # Quest: Little Helpers
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABIw.name=小帮手
@@ -12696,7 +12696,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABJg.desc=很高的耐久，能携带大�
 
 # Quest: Essentia Item Storage
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABJw.name=源质物品存储
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABJw.desc=当然你可以使用很多的罐子来存储大量的源质，但是用箱子或者桶来存储固态的源质不是更方便吗？（奇术秘典炼金术）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABJw.desc=当然你可以使用很多的罐子来存储大量的源质，但是用箱子或者桶来存储固态的源质不是更方便吗？（奇术秘典：炼金术）
 
 # Quest: The Basic Elements
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABKA.name=基础元素
@@ -12708,11 +12708,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABKQ.desc=它的合成很麻烦，但可�
 
 # Quest: (Almost) Automated Essentia
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABKg.name=（几乎）自动化源质
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABKg.desc=结合源质监视和发射功能于一体。用一个镜子和一个聚合器你可以在任何地方来给注魔祭坛提供源质。（奇术秘典自动化魔法）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABKg.desc=结合源质监视和发射功能于一体。用一个镜子和一个聚合器你可以在任何地方来给注魔祭坛提供源质。（奇术秘典：自动化魔法）
 
 # Quest: Essentia Monitoring
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABKw.name=源质监测
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABKw.desc=一个一个去检查你的源质罐子是一个很麻烦的工作。在你想要连续进行多次注魔的时候这种问题更加突出。 幸运的是，源质聚合器可以帮助你来监视一个区域的罐子。用水晶之眼来绑定你想要监视区域的罐子。（奇术秘典自动化魔法）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABKw.desc=一个一个去检查你的源质罐子是一个很麻烦的工作。在你想要连续进行多次注魔的时候这种问题更加突出。 幸运的是，源质聚合器可以帮助你来监视一个区域的罐子。用水晶之眼来绑定你想要监视区域的罐子。（奇术秘典：自动化魔法）
 
 # Quest: Cleaning the Goo
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABLA.name=清理黏浆
@@ -12724,15 +12724,15 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABLQ.desc=请注意！这些火焰都是�
 
 # Quest: Pushing the Limits
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABLw.name=挑战极限
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABLw.desc=普通附魔是有上限的，比如时运附魔最高只能到III级。借助魔法，你应当能够突破这一限制，哪怕只是一点点；从而最终打造出时运IV级的附魔。不过这也会带来相应的限制，具体细节请查阅奇术秘典奇术基础学章节。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABLw.desc=普通魔咒是有上限的，比如时运最高只能到III级。借助魔法，你应当能够突破这一限制，哪怕只是一点点；从而最终打造出时运IV级的附魔。不过这也会带来相应的限制，具体细节请查阅奇术秘典奇术：基础学章节。
 
 # Quest: Enchanting Like a Pro
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABMA.name=附魔专家
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABMA.desc=终极附魔设备--你可以使用渗透附魔台来选择你想要的附魔。 这个附魔台以VIS为动力，可以创造出你能想象到的最强大的附魔组合。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABMA.desc=终极附魔设备--你可以使用渗透附魔台来选择你想要的魔咒。 这个附魔台以Vis为动力，可以创造出你能想象到的最强大的附魔组合。
 
 # Quest: Crying Obsidian...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABMQ.name=尖叫黑曜石
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABMQ.desc=这个神奇的石头在你死后会找到你的灵魂，有些时候这很方便。把两个尖叫黑曜石垂直放置在一起，触摸它后你就可以把你的出生点设置到这个位置，而不需要一张床了。你可以想象一下如何使用它。（奇术秘典奇术基础中的研究内容）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABMQ.desc=这个神奇的石头在你死后会找到你的灵魂，有些时候这很方便。把两个尖叫黑曜石垂直放置在一起，触摸它后你就可以把你的出生点设置到这个位置，而不需要一张床了。你可以想象一下如何使用它。（奇术秘典：奇术基础中的研究内容）
 
 # Quest: Purge Your Warp
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADQQ.name=清除你的扭曲
@@ -12744,7 +12744,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADbg.desc=杖柄可进一步合成：两�
 
 # Quest: A Wizard's Staff Has a Knob on the End
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADdw.name=法师的权杖顶部有魔晶
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADdw.desc=将杖芯两端装上杖端，再用和制作法杖一样的方式添上暮色森林怪物掉落物，以及一些螺丝，即可制成手杖。 权杖无法用于奥术工作台，但它可以储存同种材质法杖2.5倍的Vis。 它甚至可以作为近战武器。 它虽然无法获得武器的附魔，但伤害很可观且不会损失耐久（本来就没有耐久条→_→）。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADdw.desc=将杖芯两端装上杖端，再用和制作法杖一样的方式添上暮色森林怪物掉落物，以及一些螺丝，即可制成手杖。 权杖无法用于奥术工作台，但它可以储存同种材质法杖2.5倍的Vis。 它甚至可以作为近战武器。 它虽然无法获得武器的魔咒，但伤害很可观且不会损失耐久（本来就没有耐久条→_→）。
 
 # Quest: Did You Want to Know Your Warp Level?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEHw.name=你想知道你现在的扭曲值么？
@@ -12828,7 +12828,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIEA.desc=许多野生节点都有损伤�
 
 # Quest: Disenchanted 
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIFA.name=祛魔 
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIFA.desc=如果你发现一个物品或一本书有一个不错的附魔-但同时还有一堆垃圾附魔。使用祛魔台，你可以将这些附魔一个一个分离出来，封印到书中。将其用书架环绕起来，以减少对物品的损坏。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIFA.desc=如果你发现一个物品或一本书有一个不错的魔咒-但同时还有一堆垃圾附魔。使用祛魔台，你可以将这些魔咒一个一个分离出来，封印到书中。将其用书架环绕起来，以减少对物品的损坏。
 
 # Quest: Fool's Gold
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJaw.name=唾手可得的财富？
@@ -12844,7 +12844,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAK1Q.desc=这种制作起来很麻烦，�
 
 # Quest: Essentia Transmission
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALJw.name=输送源质
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALJw.desc=这些镜子可以帮助你从不同的位置将源质传输到注魔祭坛里。这样的话你就可以把那些讨厌的源质管子从你的注魔祭坛上面拿下去了。此外，这些镜子可能还有一些其他的用途…… （详细信息参考奇术秘典造物-源质之镜）%n%n你有一种直觉，拥有更强能量的金属会有非常有趣的用途。.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALJw.desc=这些镜子可以帮助你从不同的位置将源质传输到注魔祭坛里。这样的话你就可以把那些讨厌的源质管子从你的注魔祭坛上面拿下去了。此外，这些镜子可能还有一些其他的用途…… （详细信息参考奇术秘典：造物-源质之镜）%n%n你有一种直觉，拥有更强能量的金属会有非常有趣的用途。.
 
 # Quest: Magic Mirror Glass?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALKQ.name=魔镜的玻璃？
@@ -12953,7 +12953,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABPg.desc=它们永远不会损坏。多�
 
 # Quest: Unbreakable Axe
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABPw.name=永不磨损的斧头
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABPw.desc=用新金属打造的斧头永远不会损坏，并且可以更容易的获得高等级的附魔。不过有什么让你觉得可以更进一步……
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABPw.desc=用新金属打造的斧头永远不会损坏，并且可以更容易的获得高等级的魔咒。不过有什么让你觉得可以更进一步……
 
 # Quest: Ichorium
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABQA.name=灵宝
@@ -12961,15 +12961,15 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABQA.desc=将灵液和虚空金属以及�
 
 # Quest: Unbreakable Sword
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABQQ.name=永不磨损的剑
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABQQ.desc=用新金属打造的剑永远不会损坏，并且可以更容易的获得高等级的附魔。不过有什么让你觉得可以更进一步……
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABQQ.desc=用新金属打造的剑永远不会损坏，并且可以更容易的获得高等级的魔咒。不过有什么让你觉得可以更进一步……
 
 # Quest: Unbreakable Pickaxe
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABQg.name=永不磨损的镐
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABQg.desc=用新金属打造的镐永远不会损坏，并且可以更容易的获得高等级的附魔。不过有什么让你觉得可以更进一步……
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABQg.desc=用新金属打造的镐永远不会损坏，并且可以更容易的获得高等级的魔咒。不过有什么让你觉得可以更进一步……
 
 # Quest: Unbreakable Shovel
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABQw.name=永不磨损的铲
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABQw.desc=用新金属打造的铲永远不会损坏，并且可以更容易的获得高等级的附魔。不过有什么让你觉得可以更进一步……
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABQw.desc=用新金属打造的铲永远不会损坏，并且可以更容易的获得高等级的魔咒。不过有什么让你觉得可以更进一步……
 
 # Quest: Unleashed the Power - Sword
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABRA.name=释放力量-剑
@@ -12997,7 +12997,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABSQ.desc=最好不要问这个问题…�
 
 # Quest: Ohhh, Crunchy
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEVQ.name=嘎嘣脆鸡肉味
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEVQ.desc=在进行很长很长时间的奇术研究后，你找到了一次性永久祛除扭曲的方法-纯净泪水。 吃掉它将祛除你身上所有的扭曲。 但是小心，祛除扭曲的同时可能产生的负面效果会十分致命。%n%n译者注：会将身上扭曲值会产生的效果一次性爆发出来，且持续时间非常长，建议吃完赶紧自杀。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEVQ.desc=在进行很长很长时间的奇术工艺研究后，你找到了一次性永久祛除扭曲的方法-纯净泪水。 吃掉它将祛除你身上所有的扭曲。 但是小心，祛除扭曲的同时可能产生的负面效果会十分致命。%n%n译者注：会将身上扭曲值会产生的效果一次性爆发出来，且持续时间非常长，建议吃完赶紧自杀。
 
 # Quest: Purge All Your Warp
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEVg.name=净化你的扭曲
@@ -13504,7 +13504,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAGHA.desc=精神世界是一个反映现�
 
 # Quest: Early Bird Gets the...Nightmare?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGHg.name=早起的鸟儿得到了……噩梦？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAGHg.desc=你很早就醒来了，因为在精神世界中，梦魇总是追着你。%n%n你还没有做好准备。 让我们先拿一些东西，然后再次进入，以获得一些纤细/干扰棉花。%n%n如果你尚未解锁酿造台，得先去解锁。 查看魔法学徒章节中的任务。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAGHg.desc=你很早就醒来了，因为在精神世界中，梦魇总是追着你。%n%n你还没有做好准备。 让我们先拿一些东西，然后再次进入，以获得一些纤细/干扰棉花。%n%n如果你尚未解锁酿造台，得先去解锁。 查看奇术学徒章节中的任务。
 
 # Quest: Wake Up Early
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGHw.name=起得很早
@@ -13688,7 +13688,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJJA.desc=圣餐杯可升级祭坛，提�
 
 # Quest: Arthana
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJJQ.name=仪祭匕首
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJJQ.desc=仪祭匕首是巫师使用的一种礼仪用刀，既可以收集特殊的食材，也可以进行一些仪式。它的一般属性与金剑一致（伤害，附魔等），但它同时具备铁剑的耐久。可用金锭修复。%n%n仪祭匕首的主要用途是收集巫术中使用的特殊原料（它将显著提高怪物掉落此类原料的几率）（例如蝙蝠之毛，狗之舌等）。使用它击杀亡灵生物还有小几率掉落幽灵粉末。%n%n当仅有原版Minecraft和巫术mod（且不使用其他模组）时，使用仪祭匕首杀死骷髅是获取骷髅头颅的唯一方式，掉落几率约为5%%（头颅是祭坛的重要升级）。使用仪祭匕首还有较小几率获得其他头颅（从怪物或玩家身上）。抢夺附魔可增加所有掉落几率。%n%n仪祭匕首无法提高凋灵骷髅头颅的掉落几率，只能通过抢夺附魔这种常规方式提高。%n%n某些圆环仪式需要用到仪祭匕首，不过在仪式过程中不会消耗它。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJJQ.desc=仪祭匕首是巫师使用的一种礼仪用刀，既可以收集特殊的食材，也可以进行一些仪式。它的一般属性与金剑一致（伤害，附魔等），但它同时具备铁剑的耐久。可用金锭修复。%n%n仪祭匕首的主要用途是收集巫术中使用的特殊原料（它将显著提高怪物掉落此类原料的几率）（例如蝙蝠之毛，狗之舌等）。使用它击杀亡灵生物还有小几率掉落幽灵粉末。%n%n当仅有原版Minecraft和巫术mod（且不使用其他模组）时，使用仪祭匕首杀死骷髅是获取骷髅头颅的唯一方式，掉落几率约为5%%（头颅是祭坛的重要升级）。使用仪祭匕首还有较小几率获得其他头颅（从怪物或玩家身上）。抢夺魔咒可增加所有掉落几率。%n%n仪祭匕首无法提高凋灵骷髅头颅的掉落几率，只能通过抢夺魔咒这种常规方式提高。%n%n某些圆环仪式需要用到仪祭匕首，不过在仪式过程中不会消耗它。
 
 # Quest: Happenstance Oil
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJJg.name=巧合油
@@ -13969,7 +13969,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACyQ.desc=最后的符文，用于最强�
 
 # Quest: Convocation of the Damned
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACyg.name=恶魔入侵
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACyg.desc=是时候开启一个通向恶魔所在之地的传送门了。能出什么差错呢？（建议在一个行星上进行这个仪式，恶魔的城市会延伸蛮大的范围，最大1000x1000格）%n%n[note]为了更好的效果，你应该在地面进行这个仪式，而不是在空中[/note]你需要：%n-1500万生命能量（需贤者气血宝珠及≥13个宝珠符文）%n-8个玻璃钟罩（分别盛装：magicales、potentia、incendium、terrae、tenebrae、sanctus、aether和aquasalus）%n  [note]译者注：分别对应魔法粉末，效能粉末，火焰粉末，泥土粉末，暗黑粉末，神圣粉末，以太元素和液之粉末[/note]%n-1个祭品（将下位恶魔/元素精灵装入灵魂瓶）%n-1个主仪式石、128个仪式石、1个血之祭坛%n-1枚[觉醒]激活水晶%n%n仪式步骤：%n1.使用仪式推测杖放置所有仪式石%n2.将钟罩置于中央区域环绕的8根立柱顶端%n3.将钟罩与主仪式石链接%n4.将血之祭坛放置于主仪式石上方%n5.用[觉醒]激活水晶启动仪式%n6.钟罩内试剂将逐渐消耗直至耗尽%n7.在祭坛附近使用献祭刀杀死下位恶魔/元素精灵（需要玩家手动召唤或释放）%n8.恶魔传送门开启%n%n详情及图示见：[url]https://wiki.gtnewhorizons.com/wiki/Convocation_of_the_Damned[/url]%n%n[warn]主世界现在被禁止开启恶魔传送门。太多人不听从建议而导致服务器遭受严重的影响。传送门在私人维度中也不能正常工作。（译者注：建议去地狱顶上）[/warn]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACyg.desc=是时候开启一个通向恶魔所在之地的传送门了。能出什么差错呢？（建议在一个行星上进行这个仪式，恶魔的城市会延伸蛮大的范围，最大1000x1000格）%n%n[note]为了更好的效果，你应该在地面进行这个仪式，而不是在空中[/note]你需要：%n-15M LP（需贤者气血宝珠及≥13个宝珠符文）%n-8个玻璃钟罩（分别盛装：magicales、potentia、incendium、terrae、tenebrae、sanctus、aether和aquasalus）%n  [note]译者注：分别对应魔法粉末，效能粉末，火焰粉末，泥土粉末，暗黑粉末，神圣粉末，以太元素和液之粉末[/note]%n-1个祭品（将下位恶魔/元素精灵装入灵魂瓶）%n-1个主仪式石、128个仪式石、1个血之祭坛%n-1枚[觉醒]激活水晶%n%n仪式步骤：%n1.使用仪式推测杖放置所有仪式石%n2.将钟罩置于中央区域环绕的8根立柱顶端%n3.将钟罩与主仪式石链接%n4.将血之祭坛放置于主仪式石上方%n5.用[觉醒]激活水晶启动仪式%n6.钟罩内试剂将逐渐消耗直至耗尽%n7.在祭坛附近使用献祭刀杀死下位恶魔/元素精灵（需要玩家手动召唤或释放）%n8.恶魔传送门开启%n%n详情及图示见：[url]https://wiki.gtnewhorizons.com/wiki/Convocation_of_the_Damned[/url]%n%n[warn]主世界现在被禁止开启恶魔传送门。太多人不听从建议而导致服务器遭受严重的影响。传送门在私人维度中也不能正常工作。（译者注：建议去地狱顶上）[/warn]
 
 # Quest: Imbued Spell Upgrades
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACyw.name=灌输法术附属（Imbued spell upgrades）
@@ -13985,7 +13985,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADnw.desc=如果你想制作4阶石板，
 
 # Quest: Blood Altar Tier 5
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADoA.name=5阶血之祭坛
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADoA.desc=如果你想制作5阶石板，你需要一个五阶祭坛。它需要4个信标。信标需要通过注魔合成，你可以在奇术秘典中的GTNH页面上找到相关研究。而相关任务在“熟练的奇术使”任务栏。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADoA.desc=如果你想制作5阶石板，你需要一个五阶祭坛。它需要4个信标。信标需要通过奇术工艺的注魔合成，你可以在奇术秘典中的GTNH页面上找到相关研究。而相关任务在“奇术达人”任务栏。
 
 # Quest: Blood Altar Tier 6
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADoQ.name=6阶血之祭坛
@@ -14445,7 +14445,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAARg.desc=你快熬出头了！只需要�
 
 # Quest: EBF-Time
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAATQ.name=§2§l工业高炉时代
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAATQ.desc=为了得到铝锭，你需要一个工业高炉。这是通向胜利的另一重要步骤。让我们开始吧。%n%n制作加热线圈所需的云母可能会有些棘手，但一阶线圈有一个不需要云母的替代配方。%n%n为了不被镍卡住，查看“魔法学徒”任务栏的“镍的来源”任务。%n%n为了处理最初的这些配方，你需要两个LV级能源仓，接收至少4A的LV电流。这机器是一台电能大胃袋，所以你需要做好准备：%n%n1. 如同tooltip中显示的那样，线缆有一定的能量损耗。尽量让发电靠近用电。未绝缘的导线损失能量高于绝缘版本。用管道将蒸汽或燃料运送到能量输入附近。%n2. 如果高炉需要维护，每个维护问题都会损失效率并导致完成配方需要更多能量。能量消耗的公式是1/(1-0.1x)，其中x是维护问题个数。%n%n如果运行过程中能量耗尽，高炉将销毁正在运行的配方输入！%n%n对于有流体产物的配方，你需要在工业高炉控制器的GUI中启用销毁过量流体，或者添加一个输出仓。否则工业高炉将无法启动。%n%n启动之前，别忘了修复所有的维护问题，并在需要时放入正确的编程电路。%n%n如果你需要一台完美的工业高炉，你可以添加更多的输入仓，在其中存储不同的流体。%n%n工业高炉还会根据电压调整炉温，从MV开始，每提升一个电压等级，实际炉温将提高100K（LV则会降低100K）。虽然目前你只能制造LV能源仓，但同时安装两个LV能源仓即可将高炉超频到MV，从而避免降低100K的惩罚，并且初始炉温可以达到1801K。%n%n随着游戏的进程，你的工业高炉不断升级，你就可以获得更多的炉温奖励。两个MV能源仓（超频到HV）可以增加100K，两个HV能源仓（超频到EV）可以增加200K……线圈本身只决定基础炉温。这种炉温调整不适用于炽焱高炉。%n%n如果污染变得非常严重，请查看GT++的污染清理机，或者升级你的消声仓。%n%n[note]如需了解更多实用信息，请在“多方块结构”章节查看此任务，或是访问 GuideNH 内的 EBF 页面。%n中文wiki 工业高炉：  §1§n[url]https://gtnh.huijiwiki.com/p/117[/url]§r[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAATQ.desc=为了得到铝锭，你需要一个工业高炉。这是通向胜利的另一重要步骤。让我们开始吧。%n%n制作加热线圈所需的云母可能会有些棘手，但一阶线圈有一个不需要云母的替代配方。%n%n为了不被镍卡住，查看“奇术学徒”任务栏的“镍的来源”任务。%n%n为了处理最初的这些配方，你需要两个LV级能源仓，接收至少4A的LV电流。这机器是一台电能大胃袋，所以你需要做好准备：%n%n1. 如同tooltip中显示的那样，线缆有一定的能量损耗。尽量让发电靠近用电。未绝缘的导线损失能量高于绝缘版本。用管道将蒸汽或燃料运送到能量输入附近。%n2. 如果高炉需要维护，每个维护问题都会损失效率并导致完成配方需要更多能量。能量消耗的公式是1/(1-0.1x)，其中x是维护问题个数。%n%n如果运行过程中能量耗尽，高炉将销毁正在运行的配方输入！%n%n对于有流体产物的配方，你需要在工业高炉控制器的GUI中启用销毁过量流体，或者添加一个输出仓。否则工业高炉将无法启动。%n%n启动之前，别忘了修复所有的维护问题，并在需要时放入正确的编程电路。%n%n如果你需要一台完美的工业高炉，你可以添加更多的输入仓，在其中存储不同的流体。%n%n工业高炉还会根据电压调整炉温，从MV开始，每提升一个电压等级，实际炉温将提高100K（LV则会降低100K）。虽然目前你只能制造LV能源仓，但同时安装两个LV能源仓即可将高炉超频到MV，从而避免降低100K的惩罚，并且初始炉温可以达到1801K。%n%n随着游戏的进程，你的工业高炉不断升级，你就可以获得更多的炉温奖励。两个MV能源仓（超频到HV）可以增加100K，两个HV能源仓（超频到EV）可以增加200K……线圈本身只决定基础炉温。这种炉温调整不适用于炽焱高炉。%n%n如果污染变得非常严重，请查看GT++的污染清理机，或者升级你的消声仓。%n%n[note]如需了解更多实用信息，请在“多方块结构”章节查看此任务，或是访问 GuideNH 内的 EBF 页面。%n中文wiki 工业高炉：  §1§n[url]https://gtnh.huijiwiki.com/p/117[/url]§r[/note]
 
 # Quest: A Quite Different Storage
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAdw.name=§c§l别具一格的存储
@@ -14457,7 +14457,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAjA.desc=还有玄钢制成的工具。�
 
 # Quest: And It Will Never Break
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAmA.name=§5§l它永远不会损坏
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAmA.desc=使用天域之剑，你的杀手乔将永远运作下去……适当的附魔能让其更有效率，但这应该不成问题。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAmA.desc=使用天域之剑，你的杀手乔将永远运作下去……适当的魔咒能让其更有效率，但这应该不成问题。
 
 # Quest: Appropriate Power
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAvg.name=§8§l合适的能源
@@ -14665,7 +14665,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAEgg.desc=镁铝合金弩箭比你以前�
 
 # Quest: Wooden Bolts
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEhA.name=§c§l木质弩箭
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEhA.desc=光有弩还不够，我们还需要一些弹药。我们先做一些木质弩箭吧。现在你可以用冶炼炉熔炼铁、锌曜钢或者钢，做成箭头。更高阶的弩箭和箭头制造需要用到流体固化器，你需要将金属灌入流体固化器，并放入对应的工具手柄。%n%n[warn]升级[/warn]：%n§l下界（赛特斯）石英§r - 提高伤害%n§l苔藓球§r - 自我修复（在奇术秘典GTNH栏解锁）%n%n[note]你可以把这些存放在饰品栏位中，以节省背包空间！[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEhA.desc=光有弩还不够，我们还需要一些弹药。我们先做一些木质弩箭吧。现在你可以用冶炼炉熔炼铁、锌曜钢或者钢，做成箭头。更高阶的弩箭和箭头制造需要用到流体固化器，你需要将金属灌入流体固化器，并放入对应的工具手柄。%n%n[warn]升级[/warn]：%n§l下界（赛特斯）石英§r - 提高伤害%n§l苔藓球§r - 自我修复（在奇术秘典：GTNH栏解锁）%n%n[note]你可以把这些存放在饰品栏位中，以节省背包空间！[/note]
 
 # Quest: Making Power With Your Plasma
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEsA.name=§d§l利用等离子体发电

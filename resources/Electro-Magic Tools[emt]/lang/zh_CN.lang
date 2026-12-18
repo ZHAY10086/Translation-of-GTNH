@@ -210,7 +210,7 @@ emt.text.Thaumium Drill=你已发现了一种向奇术力量注入普通电子�
 
 emt.rsname.Thaumium Chainsaw=奇金链锯
 emt.tag.Thaumium Chainsaw=以魔法之力来砍树木和御敌
-emt.text.Thaumium Chainsaw=你发现了一个将奇术力量融入钻石电锯的方法,使得它能更快的砍伐树并储存更多电力.然而这种改良并不是没有缺陷的:在加入这些材料的过程中,电锯失去了处理树叶,草堆和伤害动物的能力.<BR><BR>你觉得不远的未来你还能升级这个工具.
+emt.text.Thaumium Chainsaw=你发现了一个将奇金融入钻石电锯的方法,使得它能更快的砍伐树并储存更多电力.然而这种改良并不是没有缺陷的:在加入这些材料的过程中,电锯失去了处理树叶,草堆和伤害动物的能力.<BR><BR>你觉得不远的未来你还能升级这个工具.
 
 emt.rsname.Electric Goggles=电子揭示护目镜
 emt.tag.Electric Goggles=两侧的顶尖技术
@@ -326,7 +326,7 @@ emt.text.Diamond Chainsaw=你不知道为何用钻石升级电锯就像钻石升
 
 emt.rsname.Thaumium Plate=奇金板
 emt.tag.Thaumium Plate=奇金锭的工业处理
-emt.text.Thaumium Plate=就如每个电子工程师所知道的，板材是许多设备的基础。我们知道把奇金锭压制成板材将会是把魔法方便地融入工具的必要途径，但这让魔法学院的魔法师们十分心烦。他们不愿意让我们对珍贵的金属材料瞎捣鼓。你可以像所示的那样制作出这些贵重的板材，或是在金属成型机内制作，只需要一个奇金锭，但别让那些恼火的魔法师们看见。
+emt.text.Thaumium Plate=就如每个电子工程师所知道的，板材是许多设备的基础。我们知道把奇金锭压制成板材将会是把魔法方便地融入工具的必要途径，但这让奇术学派的魔法师们十分心烦。他们不愿意让我们对珍贵的金属材料瞎捣鼓。你可以像所示的那样制作出这些贵重的板材，或是在金属成型机内制作，只需要一个奇金锭，但别让那些恼火的魔法师们看见。
 
 emt.rsname.Macerating Native Ore Clusters=矿簇粉碎工艺
 emt.tag.Macerating Native Ore Clusters=增加你的矿物产量

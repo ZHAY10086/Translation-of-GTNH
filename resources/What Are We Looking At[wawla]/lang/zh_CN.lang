@@ -291,7 +291,7 @@ description.enchantment.wg.invisibleGear=此附魔的第一级可在玩家隐身
 description.enchantment.wg.rideProtect=当有东西跳到你头上的时候移动会变得困难.将此附魔赋予你的头盔就能解决这个问题.每个试图跳到你头上的家伙都会被甩下来并受到伤害.
 description.enchantment.wg.soulbound=附魔有灵魂绑定的物品/工具/装备在玩家死亡后仍然留在物品栏中,不会掉落.
 description.enchantment.wg.stealth=将此附魔赋予你的靴子或护腿,在蹲下时有几率不被发现.这个几率每级提升10%,但如果你在目标的视野内,此几率会减少10%.一旦被发现,将通知半径5格内的所有敌人.
-description.enchantment.wg.unveiling=此附魔可赋予揭示之护目镜或其他具有相同功能的头部装备. 装备带有揭示附魔的物品时,你可以看到处于隐身状态的生物.此外,可使他人的幻影附魔无效,而幽灵斗篷的使用者会更加显眼.
+description.enchantment.wg.unveiling=此附魔可赋予揭示之护目镜或其他具有相同功能的头部装备. 装备带有揭示魔咒的物品时,你可以看到处于隐身状态的生物.此外,可使他人的幻影附魔无效,而幽灵斗篷的使用者会更加显眼.
 
 #Thaumic Exploration Enchantments
 description.enchantment.binding=一级束缚附魔可以使被攻击的生物获得几秒缓慢buff. 而二级附魔不仅可以阻止末影人的瞬移而且还可以暂时阻止苦力怕的自爆几秒.
@@ -329,5 +329,5 @@ description.enchant.cofh.multishot=让弓可以只消耗一支箭,射出多个�
 description.enchantment.draconicevolution.reaperEnchant=击杀怪物时有几率掉落相应的怪物灵魂.此增益可与龙研武器自带的增益叠加.
 description.enchantment.damage.endermen=对末影生物造成更多伤害并阻止其瞬移.
 description.enchantment.damage.radioactivity=为你的武器或护甲施加辐射,让你的敌人或玩家痛苦不堪.
-description.gadomancy.enchantment.revealer=头盔附魔.可以看到灵气节点,类似奇术工艺的揭示之护目镜.
+description.gadomancy.enchantment.revealer=头盔魔咒.可以看到灵气节点,类似奇术工艺的揭示之护目镜.
 description.enchantment.projectred.expansion.fuel_efficiency=使喷气背包具有更高的燃料效率.
