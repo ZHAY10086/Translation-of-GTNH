@@ -2329,7 +2329,7 @@ languagefile {
     S:gt.blockmachines.planetarygassiphon.tooltip=机器类型：§e泵，PGS§r\n§4已弃用，此控制器将在下次大更新时移除！\n§4请检查NEI，浏览新控制器及其转换配方\n§o%s\n建造于绕行气态行星的空间站上\n使用编程电路设置抽取的深度（1-4）\n需提供64x深度的采矿管道\n能量消耗取决于星球等级和深度，详情查看NEI页面。\n可加载所在区块（电烙铁切换）\n§7§m-----------------------------------------\n按住§l[LSHIFT]§r§7以显示结构指导
     S:gt.blockmachines.planetarygassiphon.tooltip_secondary=§f尺寸：§63§7x§63§7x§67§7（§6长§7x§6宽§7x§6高§7）\n§f结构：\n   §f控制器：  §7正面底中\n§f   行星虹吸机械方块：  §73x1x3，基座（中空），至少§63§7个\n§f   强化镀铑钯机械方块：§71x4x1，基座中央的立柱\n§f   钨钢框架：§71x3x1立柱的每个侧面与上方\n§f   能源仓：  §7任意行星虹吸机械方块\n§f   维护仓：  §7任意行星虹吸机械方块\n§f   输入总线：§7任意行星虹吸机械方块\n§f   输出仓：  §7任意行星虹吸机械方块\n   每种仓室必须有且仅有§61§7个！\n   §7§m------------------------------\n§f使用多方块机器§9全息§1投影仪§f来预览或建造该结构！
     S:gt.blockmachines.quantum.chest.debug.name=Debug箱子
-    S:gt.blockmachines.quantum.chest.debug.tooltip=存储2,147,483,640个物品\n使用螺丝刀启用物品溢出销毁\n拆卸后保留其中内容
+    S:gt.blockmachines.quantum.chest.debug.tooltip=存储2,147,483,640个物品\n自动输出：每秒最多32,768个物品\n使用螺丝刀启用物品溢出销毁\n拆卸后保留其中内容
     S:gt.blockmachines.research_completer.name=奥法研究阐释者
     S:gt.blockmachines.supercriticalsteamturbine.tooltip=机器类型：§e超临界蒸汽涡轮，LST-SC§r\n§4已弃用，此控制器将在下次大更新时移除！\n§4请检查NEI，浏览新控制器及其转换配方\n需要涡轮转子（控制器方块的GUI中）\n利用超临界蒸汽发电\n对每1L超临界蒸汽，输出1L过热蒸汽并产出能量\n最佳流量会随模式的切换而改变\n使用螺丝刀以调整节流模式\n§7§m-----------------------------------------\n按住§l[LSHIFT]§r§7以显示结构指导
     S:gt.blockmachines.supercriticalsteamturbine.tooltip_secondary=§f尺寸：§64§7x§63§7x§63§7（§6长§7x§6宽§7x§6高§7）§c(中空)\n§f结构：\n§f   控制器：§7  正面中央\n§6   24+§f超临界涡轮机械方块\n§f   动力仓：§7  背面中央\n§f   维护仓：§7  侧面中央\n§f   输入仓：§7  超临界流体，侧面中央\n§f   输出仓：§7  过热蒸汽，侧面中央\n§7§m------------------------------\n§f使用多方块机器§9全息§1投影仪§f来查看或建造整体结构！
