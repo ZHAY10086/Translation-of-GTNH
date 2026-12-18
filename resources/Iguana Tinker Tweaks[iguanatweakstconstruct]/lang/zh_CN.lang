@@ -222,7 +222,7 @@ item.iguana.tcon.clayBucket.name=黏土桶
 item.iguana.tcon.clayBucketUnfired.name=未烧制的黏土桶
 item.iguana.tcon.clayBucketFired.name=烤制的黏土桶
 item.iguana.tcon.clayBucket.Water.name=水黏土桶
-item.iguana.tcon.clayBucket.Lava.name=黏土桶（熔岩）
+item.iguana.tcon.clayBucket.Lava.name=熔岩黏土桶
 item.iguana.tcon.clayBucket.Milk.name=牛奶黏土桶
 
 item.iguana.tcon.clayBucket.Iron.name=熔融铁黏土桶
