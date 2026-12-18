@@ -4131,7 +4131,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKYw.desc=现在让我们制造生物细�
 
 # Quest: Mutations Are...Good, Right?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKZA.name=§4§l§n突变很棒，不是嘛？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKZA.desc=制造生物基板与制造湿件基板很像，就是……太贵了！%n%n想要获得超生物突变电路基板，你需要用中子箔对其进行刻画。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKZA.desc=制造生物基板与制造湿件基板很像，就是……太贵了！%n%n想要获得超生物突变电路基板，你需要用中子素箔对其进行刻画。
 
 # Quest: Self-Aware Circuits
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKZQ.name=§4§l§n有自我意识的电路板
@@ -4577,7 +4577,7 @@ betterquesting.quest.mr9r3y_kQbWxO2Gm_RvEIg.desc=随着对引力子碎片理解�
 
 # Quest: Project Godforge
 betterquesting.quest.n2AqI9hGSEegVf6hfygemQ.name=§9§l神锻计划
-betterquesting.quest.n2AqI9hGSEegVf6hfygemQ.desc=经过你的研究，终于完成了它——诸神之锻炉。%n%n诸神之锻炉是围绕一颗稳定的中子星建造的宏伟巨构——它的先进程度超乎想象，其全部功能尚未被完全理解。不过，通过持续使用，人们可以逐步升级并扩展神锻的能力范围， 揭示出一种隐藏在宇宙最极端区域的力量:[note]引力子碎片[/note]%n%n.这种深奥的材料只能在常规物质与中子星简并中子质壳物质的交界处找到。在那里，引力子更为常见，它们辐射着交界处混合的物质，产生极不稳定的引力子碎片。这些碎片目前仅可用于神锻的内部升级。虽然这些碎片尚且不能在神锻的极端环境之外存在，但随着不断的研究和利用，最终将其分离并提取到神锻外部是有可能的——但这又是为了什么呢？%n%n[note]请点击GUI中的标志以了解更多关于如何操作神锻的信息.[/note]
+betterquesting.quest.n2AqI9hGSEegVf6hfygemQ.desc=经过你的研究，终于完成了它——诸神之锻炉。%n%n诸神之锻炉是围绕一颗稳定的中子星建造的宏伟巨构——它的先进程度超乎想象，其全部功能尚未被完全理解。不过，通过持续使用，人们可以逐步升级并扩展神锻的能力范围， 揭示出一种隐藏在宇宙最极端区域的力量:[note]引力子碎片[/note]%n%n.这种深奥的材料只能在常规物质与中子星简并中子素质壳物质的交界处找到。在那里，引力子更为常见，它们辐射着交界处混合的物质，产生极不稳定的引力子碎片。这些碎片目前仅可用于神锻的内部升级。虽然这些碎片尚且不能在神锻的极端环境之外存在，但随着不断的研究和利用，最终将其分离并提取到神锻外部是有可能的——但这又是为了什么呢？%n%n[note]请点击GUI中的标志以了解更多关于如何操作神锻的信息.[/note]
 
 # Quest: Space Modules Galore
 betterquesting.quest.nghPgh6-TuSKXUlzGXGrpw.name=§9§l§n数不胜数的太空电梯模块
@@ -7346,11 +7346,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALew.desc=如果你未能让中子动能�
 
 # Quest: Air-Filter
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALpQ.name=§6§l空气过滤机
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALpQ.desc=大型空气过滤器%n%n这种超棒的多方块机器有3个版本：LV阶段解锁的T1，HV阶段后期解锁的T2，和IV阶段解锁的T3。%n%n它有两种模式：%n%n- 普通模式：每次污染清理周期中，按顺序清理工作范围内一个区块的污染。%n- 随机模式：每次污染清理周期中，在工作范围内的所有污染区块中随机选取一个区块进行清理。%n手持螺丝刀右键控制器方块即可在两种模式之间切换。%n%n手持螺丝刀Shift+右键点击控制器方块可以调节工作范围，从1x1区块到(2*等级+1)x(2*等级+1)区块可调。默认工作范围即为最大工作范围。%n%n默认设置下，污染清理值=30*机器等级系数*消声仓数*涡轮效率*机器效率*2.5^有效等级。其中：%n%n- 机器等级系数：机器等级提供的增益系数，T1=1（0%%增益）、T2=1.05（5%%增益）、T3=1.10（10%%增益）%n%n- 消声仓数：字面意思，至多为8。%n%n- 涡轮效率：用于运行该机器的涡轮效率值。若控制器中没有涡轮，则大型空气过滤器无法工作。%n%n- 机器效率：无维护问题时为100%%，每有一个维护问题-10%%。%n%n- 有效等级：电压等级与消声仓等级的较小者。%n%n，默认设置下，使用吸附过滤网可以使污染清理效率翻倍。将其放入输入总线后，吸附过滤网会被消耗并供接下来的30次成功的污染清理周期使用。污染低于10k单位的区块会被该机器视为无污染。清理无污染区块的污染清理周期不计入“成功的污染清理周期”次数。30次成功的污染清理周期后，输出总线中会生产出一个脏的吸附过滤网。%n%n对控制器方块使用便携式扫描仪，即可获知其是否在使用吸附过滤网，以及吸附过滤网的剩余周期数。%n%n一个污染清理周期持续10秒，污染清理每秒进行一次。%n%n[note]PS：如果你鸽了这个任务并做了T2或者T3版本作为代替，这个任务也会完成！[/note]%n%n译者注：涡轮不会损耗，这是个bug。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALpQ.desc=大型空气过滤机%n%n这种超棒的多方块机器有3个版本：LV阶段解锁的T1，HV阶段后期解锁的T2，和IV阶段解锁的T3。%n%n它有两种模式：%n%n- 普通模式：每次污染清理周期中，按顺序清理工作范围内一个区块的污染。%n- 随机模式：每次污染清理周期中，在工作范围内的所有污染区块中随机选取一个区块进行清理。%n手持螺丝刀右键控制器方块即可在两种模式之间切换。%n%n手持螺丝刀Shift+右键点击控制器方块可以调节工作范围，从1x1区块到(2*等级+1)x(2*等级+1)区块可调。默认工作范围即为最大工作范围。%n%n默认设置下，污染清理值=30*机器等级系数*消声仓数*涡轮效率*机器效率*2.5^有效等级。其中：%n%n- 机器等级系数：机器等级提供的增益系数，T1=1（0%%增益）、T2=1.05（5%%增益）、T3=1.10（10%%增益）%n%n- 消声仓数：字面意思，至多为8。%n%n- 涡轮效率：用于运行该机器的涡轮效率值。若控制器中没有涡轮，则大型空气过滤器无法工作。%n%n- 机器效率：无维护问题时为100%%，每有一个维护问题-10%%。%n%n- 有效等级：电压等级与消声仓等级的较小者。%n%n，默认设置下，使用吸附过滤网可以使污染清理效率翻倍。将其放入输入总线后，吸附过滤网会被消耗并供接下来的30次成功的污染清理周期使用。污染低于10k单位的区块会被该机器视为无污染。清理无污染区块的污染清理周期不计入“成功的污染清理周期”次数。30次成功的污染清理周期后，输出总线中会生产出一个脏的吸附过滤网。%n%n对控制器方块使用便携式扫描仪，即可获知其是否在使用吸附过滤网，以及吸附过滤网的剩余周期数。%n%n一个污染清理周期持续10秒，污染清理每秒进行一次。%n%n[note]PS：如果你鸽了这个任务并做了T2或者T3版本作为代替，这个任务也会完成！[/note]%n%n译者注：涡轮不会损耗，这是个bug。
 
 # Quest: Absorption Filter
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALpg.name=§6§l吸附过滤网
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALpg.desc=等你到了MV阶段后就可以制造自己的吸附过滤网了，大大提升大型空气过滤器的工作效率。 每30个周期将会消耗一个吸附过滤网，产生一个脏的吸附过滤网。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALpg.desc=等你到了MV阶段后就可以制造自己的吸附过滤网了，大大提升大型空气过滤机的工作效率。 每30个周期将会消耗一个吸附过滤网，产生一个脏的吸附过滤网。
 
 # Quest: You Are Not Prepared... But They Are
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALqQ.name=§6§l你还没准备好……但他们准备好了
@@ -8956,7 +8956,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMTw.desc=步入核能时代的第一步�
 
 # Quest: The Path of Fusion
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMUA.name=聚变之道
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMUA.desc=核科学在本整合包中应用的巅峰技术就是核聚变。核聚变反应，即两个原子相互碰撞，聚变为不同原子的过程，同时以等离子体的方式释放出能量。在现实中，这种反应无法在反应容器内进行，因为所需的温度太高，没有任何固体反应容器可以高效维持聚变反应。但在GTNH中，我们有更好的材料。%n%n你可以在LuV后期建造第一台核聚变反应堆，而每个等级的反应堆都会解锁某些推进科技的重要材料。在这些阶段，聚变合成的铕、镅、中子和鿫（Og）等材料都非常重要，所以日后你应该会想拿出不少反应堆专门生产它们。更重要的是，这些材料是以等离子体的状态输出的，需要冷却后才能加工为锭和板。不过最最关键的一点是，此冷却过程可以让你获得相当可观的能量！%n%n利用聚变发电的基本流程是：首先，为核聚变反应堆提供足够的EU，作为聚变的启动能量；然后，反应堆就会迅速开始工作并输出可观数量的等离子体；最后，将这些等离子体送入等离子涡轮，后者会输出电能并使等离子体冷却下来。一套入门级聚变发电设施，单堆不超频即可输出640,000 EU/t，而这个数字还将迅速增长，不过在解锁特大涡轮之前，能快速消耗等离子体的方案不多。你现有的发电装置可能已经比聚变发电更快了。%n%n总而言之，科技的推进需要聚变所生产的材料。与此同时，取决于你使用的等离子体，聚变还可以为你生产电能。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMUA.desc=核科学在本整合包中应用的巅峰技术就是核聚变。核聚变反应，即两个原子相互碰撞，聚变为不同原子的过程，同时以等离子体的方式释放出能量。在现实中，这种反应无法在反应容器内进行，因为所需的温度太高，没有任何固体反应容器可以高效维持聚变反应。但在GTNH中，我们有更好的材料。%n%n你可以在LuV后期建造第一台核聚变反应堆，而每个等级的反应堆都会解锁某些推进科技的重要材料。在这些阶段，聚变合成的铕、镅、中子素和鿫（Og）等材料都非常重要，所以日后你应该会想拿出不少反应堆专门生产它们。更重要的是，这些材料是以等离子体的状态输出的，需要冷却后才能加工为锭和板。不过最最关键的一点是，此冷却过程可以让你获得相当可观的能量！%n%n利用聚变发电的基本流程是：首先，为核聚变反应堆提供足够的EU，作为聚变的启动能量；然后，反应堆就会迅速开始工作并输出可观数量的等离子体；最后，将这些等离子体送入等离子涡轮，后者会输出电能并使等离子体冷却下来。一套入门级聚变发电设施，单堆不超频即可输出640,000 EU/t，而这个数字还将迅速增长，不过在解锁特大涡轮之前，能快速消耗等离子体的方案不多。你现有的发电装置可能已经比聚变发电更快了。%n%n总而言之，科技的推进需要聚变所生产的材料。与此同时，取决于你使用的等离子体，聚变还可以为你生产电能。
 
 # Quest: Building the Reactor
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMUQ.name=建造反应堆
@@ -9096,7 +9096,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMdw.desc=星体钛 - 力量与氪聚变�
 
 # Quest: Optional Tier 3 Fusion
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMeQ.name=MK-III聚变的可选配方
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMeQ.desc=天体钨 - 高级镍钛诺与熔火之石聚变。这是一种可以在等离子体线大后期，以等离子体形式制取的GT++材料。它可以提供很多能量，不过重要的是这种材料本身在超维度等离子锻炉配方、制作机器部件和其他场合都很有用。你可以在“如何发电”任务章节查阅该任务线的细节，从[quest]欢迎来到等离子体系列任务[/quest]开始。%n%n铟 - 锂与银聚变。考虑到获取铟的麻烦程度，这是可选的聚变配方中很不错的一个。铟的获取方法有：复制、聚变、超能硅岩产线、闪锌矿处理。%n%n（你当然可以通过其他方式获取铟，不过这是个相对流行的、非必需的聚变配方）%n%n鿫（Og） - 钙与锎聚变。这是最优秀的稀有气体。与大多数配方相比，它的配方也非常耗电。但是，鿫（Og）可以帮助你减少工业高炉的耗电，比其他保护气缩短更长的配方时间，还可以将虚空采矿场的速度提升至最快。如果你用GT++多方块机器搭建了适当的产线，复制它可能会更好一些。%n%n镅 - 氢与钚-241聚变。这就是MK-II任务中提到的更便宜的镅配方，它不再需要镥。你应该能很轻松地获得这两种原料，所以，享受更便宜的镅吧！%n%n中子 - 超能硅岩与镅聚变。聚变中子？这个配方挺快的，你或许会想尝试一下！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMeQ.desc=天体钨 - 高级镍钛诺与熔火之石聚变。这是一种可以在等离子体线大后期，以等离子体形式制取的GT++材料。它可以提供很多能量，不过重要的是这种材料本身在超维度等离子锻炉配方、制作机器部件和其他场合都很有用。你可以在“如何发电”任务章节查阅该任务线的细节，从[quest]欢迎来到等离子体系列任务[/quest]开始。%n%n铟 - 锂与银聚变。考虑到获取铟的麻烦程度，这是可选的聚变配方中很不错的一个。铟的获取方法有：复制、聚变、超能硅岩产线、闪锌矿处理。%n%n（你当然可以通过其他方式获取铟，不过这是个相对流行的、非必需的聚变配方）%n%n鿫（Og） - 钙与锎聚变。这是最优秀的稀有气体。与大多数配方相比，它的配方也非常耗电。但是，鿫（Og）可以帮助你减少工业高炉的耗电，比其他保护气缩短更长的配方时间，还可以将虚空采矿场的速度提升至最快。如果你用GT++多方块机器搭建了适当的产线，复制它可能会更好一些。%n%n镅 - 氢与钚-241聚变。这就是MK-II任务中提到的更便宜的镅配方，它不再需要镥。你应该能很轻松地获得这两种原料，所以，享受更便宜的镅吧！%n%n中子素 - 超能硅岩与镅聚变。聚变中子素？这个配方挺快的，你或许会想尝试一下！
 
 # Quest: Smaller Fusion Is Bigger
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMeg.name=似小实大
@@ -9148,7 +9148,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMhg.desc=聚变处在游戏后期，但�
 
 # Quest: A Second Reactor?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMhw.name=第二座反应堆？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMhw.desc=现在，为什么不呢？你现在应该更有能力负担起它了，而且3级聚变解锁了一个更简单的镅配方，这可以让你能够更轻松地制造第二座3级聚变。你可能不想等那么久，也许你已经熔炼了大量的锭，或是用上了世界加速器？%n%n无论如何，无论你在做什么，在目前，两座氦等离子体聚变肯定足够了。当然，锡等离子体更强，不过将产出的锡转化为银的分子重组仪配方，现在无法在单方块机器中使用了，所以你应该想要更简单的选择（有了两座聚变选择范围大大拓展）。2x的超频，只要准备好不错的等离子涡轮，你就能获得百万EU/t的发电功率。%n%n如果你想继续扩展，你可以看看终止于虚恩等离子体的MK-II聚变反应链。此过程使用MK-I聚变反应链中的力量等离子体，因此需要这5个聚变配方，再加上另外5个。尽管这是一个极其强大的发电选项，但你现在不太可能需要这种规模的东西。但请记住，你可能在UHV或UEV阶段中需要它。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMhw.desc=现在，为什么不呢？你现在应该更有能力负担起它了，而且3级聚变解锁了一个更简单的镅配方，这可以让你能够更轻松地制造第二座3级聚变。你可能不想等那么久，也许你已经熔炼了大量的锭，或是用上了世界加速器？%n%n无论如何，无论你在做什么，在目前，两座氦等离子体聚变肯定足够了。当然，锡等离子体更强，不过将锡转化为银的分子重组仪配方，现在无法在单方块机器中使用了，所以你应该想要更简单的选择（有了两座聚变选择范围大大拓展）。2x的超频，只要准备好不错的等离子涡轮，你就能获得百万EU/t的发电功率。%n%n如果你想继续扩展，你可以看看终止于虚恩等离子体的MK-II聚变反应链。此过程使用MK-I聚变反应链中的力量等离子体，因此需要这5个聚变配方，再加上另外5个。尽管这是一个极其强大的发电选项，但你现在不太可能需要这种规模的东西。但请记住，你可能在UHV或UEV阶段中需要它。
 
 
 ## Quest Line: Space Race
@@ -9946,7 +9946,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5A.name=基础能量显示
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5A.desc=在这一部分，我们将学习如何使用适配器。将它放在你工业高炉连着的电池箱旁边，并用线缆将它连接到计算机。%n现在让我们在计算机上键入“lua”以打开LUA环境，在LUA环境中可以直接进行测试，不需要担心反复保存调试程序的麻烦。%n%n键入“component.list()”，会显示一个包含组件中所有.list的表。我们正在寻找的是gt_batterybuffer。%n如果附近有太多东西，可能无法显示完全，而搜索整个组件列表的方式对于初学者来说太高级了。%n%n现在为它分配一个变量，例如“a = component.gt_batterybuffer”。现在我们可以调用“a”来查看batteryBuffer有哪些方法。%n我们在这个例子中将使用的是“getBatteryCharge”方法。因此输入“a.getBatteryCharge(1)”，就会从组件gt_batterybuffer存储空间的第一格调用方法getBatteryCharge。%n%n因此，如果我们使用的是2x2电池箱，就可以键入“for i=1, 4 do print(a.getBatteryCharge(i)) end”%n现在你就能看到所有电池的EU值了。那我们可以做些什么呢？%n%n试着定义变量“batteryCharge = 0”，然后执行“for i = 1,4 for batteryCharge = batteryCharge + a.getBatteryCharge(i) end”%n%n现在键入“print(batteryCharge)”就会显示总电量。%n%n这儿有一个使用它的程序示例。把它放入磁盘驱动器，然后键入“install”，然后按照提示将其安装到C:中。然后编辑、测试，确定它是如何工作的。%n%n我想这就足够了。恭喜！多多实验学习，不要忘记尽可能多地查查谷歌（或是别的搜索引擎）！%n这个任务线将来会再次更新，但我想目前为止这是一个很好的结束点。
 
 # Quest: Online Shopping - Tier 1
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5Q.name=在线购物？
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5Q.name=在线购物-第一阶
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5Q.desc=嘿，用比特币！
 
 # Quest: Purchase Network Card
@@ -10984,7 +10984,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACAA.desc=物种或者性状的DNA样本�
 
 # Quest: Advanced Mutatron
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACAQ.name=高级诱变机
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACAQ.desc=一个更加先进版本的诱变机。 它会消耗更多的能量来让蜜蜂发生突变，并且你可以选择你想要的突变类型。 这台机器是生产高级蜜蜂的必备工具！%n%n[note]制造它需要中子蜂。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACAQ.desc=一个更加先进版本的诱变机。 它会消耗更多的能量来让蜜蜂发生突变，并且你可以选择你想要的突变类型。 这台机器是生产高级蜜蜂的必备工具！%n%n[note]制造它需要中子素蜂。[/note]
 
 # Quest: Blank Gene Samples
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACAg.name=空白的基因样本
@@ -11321,7 +11321,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABag.desc=一只非同寻常的蜜蜂。�
 
 # Quest: Gassy Bees
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABaw.name=气体蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABaw.desc=这有一大群的产气蜜蜂，让我们先来培育其中的一种吧。查查NEI吧，也许你能找到些目标。%n%n[note]氙蜂也许是最有用的一个，你可以把它用于虚空采矿机，或者工业高炉的保护气以减少烧制时间。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABaw.desc=这有一大群的产气蜜蜂，让我们先来培育其中的一种吧。%n%n§3这是许多与气体相关的蜜蜂的起点。查查NEI吧，也许你能找到些目标。%n%n[note]氙蜂也许是最有用的一个，你可以把它用于虚空采矿机，或者工业高炉的保护气以减少烧制时间。[/note]
 
 # Quest: Naga
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABbA.name=娜迦
