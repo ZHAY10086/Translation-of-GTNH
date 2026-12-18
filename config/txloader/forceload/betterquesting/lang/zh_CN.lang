@@ -7186,7 +7186,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADDQ.desc=这是获取木炭、杂酚油�
 
 # Quest: It's Time to Get More Steam
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADEA.name=§6§l该制造更多蒸汽了
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADEA.desc=在你有能力储存大量的能源后，寻找生产大量能源方法的必要性就开始显现出来了。你需要一台大型青铜锅炉。但为了制造这个锅炉，你需要像山一样多的青铜。这个锅炉每tick能产生800L的蒸汽，这足以供应10台基础蒸汽轮机运作了。%n%n大型锅炉既可以用水也可以用蒸馏水。每产生160L蒸汽，会消耗1L水。%n%n大型青铜锅炉的整体尺寸为3x6x3，内部三格为青铜管道机械方块。最下层需要包含1个输入仓、1个输出仓、5个燃烧室、1个消声仓和1个维护仓，不能含有镀铜砖块。%n%n§c警告： 不同于其他锅炉，大型锅炉在运行时必须全程保持有水。运行中任意时刻缺水，都会导致爆炸。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADEA.desc=在你有能力储存大量的能源后，寻找生产大量能源方法的必要性就开始显现出来了。你需要一台大型青铜锅炉。但为了制造这个锅炉，你需要像山一样多的青铜。这个锅炉每tick能产生800L的蒸汽，这足以供应10台基础蒸汽轮机运作了。%n%n大型锅炉既可以用水也可以用蒸馏水。每产生160L蒸汽，会消耗1L水。%n%n大型青铜锅炉的整体尺寸为3x6x3，内部三格为青铜管道方块。最下层需要包含1个输入仓、1个输出仓、5个燃烧室、1个消声仓和1个维护仓，不能含有镀铜砖块。%n%n§c警告： 不同于其他锅炉，大型锅炉在运行时必须全程保持有水。运行中任意时刻缺水，都会导致爆炸。
 
 # Quest: Steam is Never Enough
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADEg.name=§6§l蒸汽永远不够
