@@ -8,8 +8,10 @@
 #   3. 以当前分支 HEAD 为底，只应用上述净变更：
 #      - 本地修改/删除/新增的条目，若 ParaTranz 本次没动它 → 原样保留，
 #        不改动该行、不改变其位置，也不产生提交；
-#      - ParaTranz 真正改动的条目且本地没动过 → 应用新值 / 删除 / 追加新条目；
-#      - 同一键两边都动过 → 冲突，默认保留本地并写入报告
+#      - ParaTranz 真正改动的条目且本地没动过 → 应用新值 / 追加新条目；
+#      - ParaTranz 删除的条目（键已从源文件移除）或删除的文件 → 一律跟随删除，
+#        即使本地改过该条目/文件也一并删除（键是否存在属于结构，不按冲突保留）；
+#      - 同一键两边都动过（改值 / 新增）→ 冲突，默认保留本地并写入报告
 #        （MERGE_POLICY=theirs-wins 时改为采用 ParaTranz 新值）。
 #      - `.lang` 按键 1:1 比对基线/远端；非键值文件（guide .md 等）交给
 #        `git merge-file` 三方合并，冲突同样按策略处理并记录。
@@ -115,12 +117,9 @@ BEGIN {
   bv = (k in B) ? B[k] : "-"
   local_changed = (!(k in B) || v != B[k])
   if (act == "del") {
-    if (local_changed && policy == "local-wins") {
-      print $0 >> out
-      rep(k, "conflict-keep-local(上游已删除)", v, bv, "-")
-    } else {
-      rep(k, "delete", v, bv, "-")
-    }
+    # 上游删除键 = 该键已不存在于源文件，属于结构变更：无论本地是否改过都跟随删除
+    if (local_changed) rep(k, "delete(连同本地修改)", v, bv, "-")
+    else rep(k, "delete", v, bv, "-")
     next
   }
   tv = T[k]
@@ -173,15 +172,12 @@ while IFS= read -r -d '' st && IFS= read -r -d '' f; do
       if [ ! -e "$f" ]; then
         continue
       fi
-      git show "${base}:${f}" > /tmp/nd-base 2>/dev/null || : > /tmp/nd-base
-      if cmp -s "$f" /tmp/nd-base; then
+      if git diff --quiet "${base}" -- "$f" 2>/dev/null; then
         rm -f -- "$f"
         printf '%s\tdelete-file\t-\t-\t-\t-\n' "$f" >> "$report"
-      elif [ "$policy" = "theirs-wins" ]; then
-        rm -f -- "$f"
-        printf '%s\tdelete-file-take-theirs\t-\t-\t-\t-\n' "$f" >> "$report"
       else
-        printf '%s\tconflict-keep-local(上游删除文件，本地有改动)\t-\t-\t-\t-\n' "$f" >> "$report"
+        rm -f -- "$f"
+        printf '%s\tdelete-file(连同本地修改)\t-\t-\t-\t-\n' "$f" >> "$report"
       fi
       continue
       ;;
