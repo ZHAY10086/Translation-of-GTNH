@@ -3878,11 +3878,8 @@ GT5U.tooltip.nac.interface.structure.module_cost=基座网格接口机械方块�
 GT5U.tooltip.nac.interface.structure.module_power=从NAC控制室接收能量
 
 GT5U.tooltip.nac.main.machine_type=纳米芯片组装综合体，NAC
-GT5U.tooltip.nac.main.flavor.2=一个统括纳米芯片组装综合体内电路生产的伪感知程序
 GT5U.tooltip.nac.module.assembly_matrix.name=组装矩阵
 GT5U.tooltip.nac.module.biological_coordinator.name=生物调谐器
-GT5U.tooltip.nac.module.biological_coordinator.body.1=在一台完全校准为湿件电路的纳米芯片组装综合体中，少消耗50%无菌培养基
-GT5U.tooltip.nac.module.biological_coordinator.body.2=在一台完全校准为生物电路的纳米芯片组装综合体中，不消耗无菌培养基和灭菌生物培养基
 GT5U.tooltip.nac.module.board_processor.name=基板处理器
 GT5U.tooltip.nac.module.cutting_chamber.name=纳米精度切割
 GT5U.tooltip.nac.module.encasement_wrapper.name=封装卷绕器
@@ -3890,10 +3887,8 @@ GT5U.tooltip.nac.module.etching_array.name=蚀刻阵列
 GT5U.tooltip.nac.module.etching_array.installed=已安装激光
 GT5U.gui.text.structure_error.etching_array_no_laser=缺少激光
 GT5U.tooltip.nac.module.optical_organizer.name=光学组织器
-GT5U.tooltip.nac.module.optical_organizer.body.4=在一台完全校准为光学电路的纳米芯片组装综合体中，每种已有的 §b水§7 的 §f增益§7 会被计算两次
 GT5U.tooltip.nac.module.part_processor.name=元件处理器
 GT5U.tooltip.nac.module.splitter.name=电路组件分流器
-GT5U.tooltip.nac.module.splitter.flavor.1=综合体运行的本源逻辑！
 
 GT5U.tooltip.nac.module.splitter.redstone_hatch=任意顶部的网格接口机械方块
 GT5U.tooltip.nac.module.superconductor_splitter.name=超导分离器
