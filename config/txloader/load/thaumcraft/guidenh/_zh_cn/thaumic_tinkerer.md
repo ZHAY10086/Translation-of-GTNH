@@ -25,7 +25,7 @@ navigation:
 后续还可以研究<Color color="#B7A0D6">KAMI</Color>相关,以灵液为核心的灵布装备、灵宝工具、传送设施等.
 
 它的内容可以分别服务于装备强化、材料生产和基地建设.渗透附魔台与奇术修复台适合接入已有装备与源质系统；<br>
-蕴魔作物依靠要素组合培育；KAMI 则会进一步用到虚空材料、铱锇合金与较高的法杖魔力容量.
+蕴魔作物依靠要素组合培育；KAMI 则会进一步用到虚空材料、铱锇合金与较高的法杖 Vis 容量.
 
 NH 重写了许多研究前置和配方,具体材料以当前 NEI 为准.本页侧重各类器具的机制、用途与 NH 特化内容.
 
@@ -53,7 +53,7 @@ NH 重写了许多研究前置和配方,具体材料以当前 NEI 为准.本页�
 - 附魔对象需要**尚未附魔**,并具有对应附魔所要求的物品类型与可附魔性.
 - 界面只提供已登记、能够用于该物品且研究条件已满足的附魔.精准采集与时运等互斥关系仍然生效.
 - 放入的法杖需要杖端的基础 Vis 消耗系数**不超过 100%**.铁杖端、铜杖端等不满足条件；手杖也不能放入.
-- Vis 在加工中逐步吸收,总需求可以超过法杖当前储量.供能不足时可取出法杖补充魔力,再继续供能.
+- Vis 在加工中逐步吸收,总需求可以超过法杖当前储量.供能不足时可取出法杖补充 Vis,再继续供能.
 - 工作期间物品会被锁定,无法取走或改变附魔选择.柱子失效会中断工作.
 
 渗透附魔台采用注魔配方,中心材料是普通附魔台,周围需要黑曜石图腾、奇金板和祛魔之布.<br>
@@ -107,7 +107,7 @@ NH 重写了许多研究前置和配方,具体材料以当前 NEI 为准.本页�
 
 **法杖核心: 愈合**
 
-<ItemLink id="ThaumicTinkerer:focusHeal" showIcon="left" />在持续使用时消耗法杖魔力,缓慢恢复施法者的生命.适合在战斗间隙恢复状态,需要保留相应 Vis.
+<ItemLink id="ThaumicTinkerer:focusHeal" showIcon="left" />在持续使用时消耗法杖 Vis,缓慢恢复施法者的生命.适合在战斗间隙恢复状态,需要保留相应 Vis.
 
 ## 搬运、收集与设备接口
 
@@ -148,7 +148,7 @@ NH 重写了许多研究前置和配方,具体材料以当前 NEI 为准.本页�
 
 **移动与储存**
 
-- <ItemLink id="ThaumicTinkerer:focusFlight" showIcon="left" />消耗魔力使施法者升空,提供短距离移动与越过障碍的能力.
+- <ItemLink id="ThaumicTinkerer:focusFlight" showIcon="left" />消耗 Vis 使施法者升空,提供短距离移动与越过障碍的能力.
 - <ItemLink id="ThaumicTinkerer:focusEnderChest" showIcon="left" />可以远程访问末影存储.与 EnderStorage 联动时,还可以绑定对应颜色的末影箱.
 - <ItemLink id="ThaumicTinkerer:xpTalisman" showIcon="left" />佩戴并启用后收集附近经验球,可以借助背包中的玻璃瓶将经验转为附魔之瓶,用于储存和转移.
 - <ItemLink id="ThaumicTinkerer:revealingHelm" showIcon="left" />将奇金头盔的防护与揭示之护目镜的观察能力结合,适合保留头部防护时使用.
@@ -241,13 +241,13 @@ NH 重写了许多研究前置和配方,具体材料以当前 NEI 为准.本页�
 - <ItemLink id="ThaumicTinkerer:kamiResource:1" showIcon="left" />结合灵液、附魔之布、虚空金属箔、铱锇合金箔与无暇钻石,是灵布法袍和后续觉醒装备的主要材料.
 - **灵宝(Ichorium)**结合灵液、虚空金属、铱锇合金与无暇钻石.使用 GT 的灵宝锭与材料形态,继续制造板、螺丝、指环和各类工具部件.
 
-这两条奥术合成配方均需要**六种元始要素各 125 Vis**.法杖容量与魔力减免会影响实际可制作的配方,相关装备和减免来源见[法杖、Vis 与节点](./wands_vis_nodes.md).
+这两条奥术合成配方均需要**六种元始要素各 125 Vis**.法杖容量与 Vis 减免会影响实际可制作的配方,相关装备和减免来源见[法杖、Vis 与节点](./wands_vis_nodes.md).
 
 **灵宝法杖部件**
 
 <ItemLink id="ThaumicTinkerer:kamiResource:4" showIcon="left" />为全部元始要素提供 **30%** 的 Vis 减免.<ItemLink id="ThaumicTinkerer:kamiResource:5" showIcon="left" />可使法杖每种元始要素的容量达到 **1000 Vis**.
 
-这条路线能容纳大型奥术配方与持续使用核心所需的魔力.杖端、杖柄和成品法杖之间仍需分别完成对应研究与合成.
+这条路线能容纳大型奥术配方与持续使用核心所需的 Vis.杖端、杖柄和成品法杖之间仍需分别完成对应研究与合成.
 
 ## 灵布装备与觉醒
 

@@ -1,6 +1,6 @@
 #=========MISC=========================
 
-itemGroup.TaintedMagic=污秽魔法
+itemGroup.TaintedMagic=腐化魔法
 
 #============MESSAGES & TEXT================
 
@@ -19,7 +19,7 @@ text.bloodlust=嗜血
 focus.upgrade.staff_tooltip.tip=手杖给予 x%.1f 伤害
 
 focus.upgrade.tainturgy.name=抗体
-focus.upgrade.tainturgy.text=这个升级能让你不再被泡泡感染上咒流.
+focus.upgrade.tainturgy.text=这个升级能让你不再被泡泡感染上咒波流感.
 
 focus.upgrade.corrosive.name=腐蚀
 focus.upgrade.corrosive.text=这个升级能让接触者获得凋零效果.
@@ -115,7 +115,7 @@ item.ItemFocusTaint.name=法杖核心：腐化风暴
 item.ItemFocusEldritch.name=法杖核心：邪术
 item.ItemFocusMeteorology.name=法杖核心：天气
 item.ItemFocusTime.name=法杖核心：时间
-item.ItemFocusVisShard.name=法杖核心：魔力碎片
+item.ItemFocusVisShard.name=法杖核心：Vis碎片
 
 item.ItemWandRod.name=扭曲之木杖柄/杖芯
 item.ItemWandRod.0.name=扭曲之木杖柄
@@ -167,7 +167,7 @@ tm.name.ROD_warpwood=扭曲之木杖柄
 tm.tag.ROD_warpwood=魔杖选择巫师……
 tm.text.ROD_warpwood.1=自从你发现了扭曲之木，你想知道是否能以之为材料创造一根法杖。原始明珠给了你这个问题的答案。<BR>由于木材是从扭曲之力中诞生的，你认为使用僵尸大脑存储那些令人疯狂的扭曲之物是唯一可行的方法。<BR>因为加入了元始珍珠的能量作为这根杖柄的核心，其能量巨大。<BR>这种木头十分致密，因而其能储存大量Vis——每种Vis250单位。<BR>（待续）
 
-tm.text.ROD_warpwood.2=这种木头似乎能从你大脑的扭曲中汲取能量为其自身充能；你所积累的扭曲越多，其充能速度越快。由于这一过程由元始珍珠引发，其回复速度足以令其他法杖相形见绌。<BR>扭曲守护的buff似乎会阻止这种回复能力。<BR><BR>§o今天，我的法杖似乎开始对我窃窃私语。当我疯狂的头脑更加强大时，我的法杖似乎对我耳语更多。<BR><BR>§l邪术将至……
+tm.text.ROD_warpwood.2=这种木头似乎还能让你自身的扭曲在杖柄中滋生出Vis，作为副产物快速为你的法杖充能。你积累的扭曲越多，反应就越强烈，法杖的充能速度也越快。由于这一过程由元始珍珠驱动，涌入的Vis足以令任何其他杖芯相形见绌。<BR>扭曲守护的buff似乎会完全抵消这种反应。<BR><BR>§o今天，我的法杖似乎开始对我窃窃私语。当我疯狂的头脑更加强大时，我的法杖似乎对我耳语更多。<BR><BR>§l邪术将至……
 
 #ROD_warpwood_staff
 
@@ -179,7 +179,7 @@ tm.text.ROD_warpwood_staff.1=在见识到了扭曲之木杖柄的神奇之处之
 
 tm.name.EVILSHARDS=恶之碎片
 tm.tag.EVILSHARDS=你能带来…… 平衡？
-tm.text.EVILSHARDS.1=平衡碎片某方面的应用产生了一些有趣的效果。其结果便是两种腐化碎片——扭曲碎片和咒波碎片。你确信你将能在很多时候用到它们。<LINE>将平衡碎片扔进拥有某些特殊源质的坩埚即可制作这些碎片。<BR>将平衡碎片扔进拥有异域源质(alienis)的坩埚中可获得扭曲碎片。<BR>将平衡碎片扔进拥有腐化源质(vitium)的坩埚中可获得咒波碎片。
+tm.text.EVILSHARDS.1=将某些要素作用于平衡碎片后，产生了相当有趣的效果。其结果便是两种腐化碎片——扭曲碎片和咒波碎片。你确信你将能在很多时候用到它们。<LINE>将平衡碎片扔进蕴含特定要素的源质的坩埚即可制作这些碎片。<BR>将平衡碎片扔进拥有异域源质(alienis)的坩埚中可获得扭曲碎片。<BR>将平衡碎片扔进拥有腐化源质(vitium)的坩埚中可获得咒波碎片。
 
 #CRIMSONROBES
 
@@ -228,7 +228,7 @@ tm.text.PRAETORARMOR.1=奇怪的耳语比平时更频繁地对你说话。它们
 
 tm.name.WARPTREE=扭曲之木
 tm.tag.WARPTREE=它会反击
-tm.text.WARPTREE.1=在研究腐化之地的奇特树木的时候，你已经意识到到它们是充满魔力的。虽然他们都太不稳定且混乱无比以至于对你而言毫无用处，但你觉得创造一颗注入了扭曲的树木将会非常有用。<BR>扭曲之木就是这样一颗仅注入了扭曲的树木。你不知道你能将它用在什么地方，但它或许有什么奇怪的用处。
+tm.text.WARPTREE.1=在研究腐化之地的奇特树木的时候，你已经意识到到它们是充满魔力的。虽然他们都太不稳定且混乱无比以至于对你而言毫无用处，但你觉得创造一颗注入了扭曲的树木将会非常有用。<BR>扭曲之木正是这样一棵树，它被注入了扭曲的基本要素。你不知道你能将它用在什么地方，但它或许有什么奇怪的用处。
 
 #SHADOWCLOTH
 
@@ -293,7 +293,7 @@ tm.text.VOIDSASH.1=通过对符文护盾的大量研究，你已经创造了虚�
 
 tm.name.MAGICFUNGUAR=魔法纤毛菇
 tm.tag.MAGICFUNGUAR=黄油是碳水化合物么？
-tm.text.MAGICFUNGUAR.1=每一次穿过魔法森林，你总会踩上这么一个该死的蘑菇，然后感觉各种不舒服……qwq气……最终有一天，你将它们带回家与一些碎片和普通的蘑菇以及烈焰粉结合在一起，发现蘑菇成了可以吃的了！[ps：吃了会有急迫III，生命恢复III和速度III的效果]<BR>此外，在吃它们的时候你会随机得获得一些研究点并极快地恢复生命
+tm.text.MAGICFUNGUAR.1=Vis蘑菇是每个奇术使避之不及的祸害。每一次穿过魔法森林，你总会踩上这么一个该死的蘑菇，然后感觉各种不舒服……qwq气……最终有一天，你将它们带回家与一些碎片和普通的蘑菇以及烈焰粉结合在一起，发现蘑菇成了可以吃的了！[ps：吃了会有急迫III，生命恢复III和速度III的效果]<BR>此外，在吃它们的时候你会随机得获得一些研究点并极快地恢复生命
 
 #CRYSTALDAGGER
 
@@ -335,7 +335,7 @@ tm.text.CAP_crimsoncloth.1=沿用布匹杖端的概念，你用血腥浸染布�
 
 tm.name.CAP_shadowcloth=暗影灌注布匹杖端
 tm.tag.CAP_shadowcloth=星期三我们应该穿黑衣服
-tm.text.CAP_shadowcloth.1=你用布匹杖端完全相同的设计制造了一种新的法杖杖端。但是，你将材料换成了暗影灌注布匹。这看起来非常成功。唯一的缺陷是你不得不用一点世界盐去把布匹绑到一起……但是这没问题，对吧？<BR>暗影布匹杖端与布匹杖端完全相同，除了他拥有10%的魔力减免……
+tm.text.CAP_shadowcloth.1=你用布匹杖端完全相同的设计制造了一种新的法杖杖端。但是，你将材料换成了暗影灌注布匹。这看起来非常成功。唯一的缺陷是你不得不用一点世界盐去把布匹绑到一起……但是这没问题，对吧？<BR>暗影布匹杖端与布匹杖端完全相同，除了它拥有10%的Vis减免……
 
 #FOCUSTAINTEDBLAST
 
@@ -347,7 +347,7 @@ tm.text.FOCUSTAINTEDBLAST.1=凭借对高级核心和腐化的研究，你觉得�
 
 tm.name.PRIMALBLADE=元始之刃
 tm.tag.PRIMALBLADE=神威
-tm.text.PRIMALBLADE.1=使用了许多危险的魔法之后，你创造出了元始工具集的另一半。<BR>腐蚀的元始之刃是一把危险锋利并充满了元始源质的剑。在格挡时，其将制造一个无形而致命的能量漩涡，半径15格内的所有生物将被拉向你，并受到伤害。这把剑还有着邪术削弱的效果——这将使其能对你的敌人造成强烈的虚弱和饥饿效果。<BR>小心这把剑……假如你使用过多可能产生幻觉……
+tm.text.PRIMALBLADE.1=使用了许多危险的魔法之后，你创造出了元始工具集的另一半。<BR>腐蚀的元始之刃是一把危险锋利并充满了元始要素的剑。在格挡时，其将制造一个无形而致命的能量漩涡，半径15格内的所有生物将被拉向你，并受到伤害。这把剑还有着邪术削弱的效果——这将使其能对你的敌人造成强烈的虚弱和饥饿效果。<BR>小心这把剑……假如你使用过多可能产生幻觉……
 
 #BLOODLUSTUPGRADE
 
@@ -359,7 +359,7 @@ tm.text.BLOODLUSTUPGRADE.1=这个升级仅适用于法杖核心：法师之锤�
 
 tm.name.VOIDSENTBLOOD=瓶装虚空血液
 tm.tag.VOIDSENTBLOOD=阿芒迪娜女士的最爱
-tm.text.VOIDSENTBLOOD.1=当你喜欢上这些红色的邪术长袍时，却发现它们还不如虚空金属做的装备，因为它们不会自动恢复耐久。<BR>直到现在。<BR>你发现了虚空血液这一简单的混合物，仅仅只用了一点虚空的知识来做改进。<BR>将此血液与血腥护甲结合起来，它们就会拥有虚空金属自我恢复的能力了。
+tm.text.VOIDSENTBLOOD.1=当你喜欢上这些红色的邪术长袍时，却发现它们还不如虚空金属做的装备，因为它们不会自动恢复耐久。<BR>直到现在。<BR>你发现了虚空血液这一简单的混合物，它只是注入了虚空要素的水晶之血。<BR>将此血液与血腥护甲结合起来，它们就会拥有虚空金属自我恢复的能力了。
 
 #THAUMIUMKATANA
 
@@ -404,7 +404,7 @@ tm.tag.VOIDGOGGLES=谁还需要20/20的视觉？
 tm.text.VOIDGOGGLES.1=在你向扭曲揭示之护目镜中注入了虚空金属后， 你创造了一副可以自我修复并具有很高的Vis减免的护目镜。<BR>不幸的是，它的防护能力只有暗影揭示之护目镜的一半。<BR>戴着这个护目镜你的视觉会变得越来越扭曲， 但是那还好吧……扭曲是个好东西，对吧？
 
 #FOCUSSHARD
-tm.name.FOCUSSHARD=法杖核心：魔力碎片
+tm.name.FOCUSSHARD=法杖核心：Vis碎片
 tm.tag.FOCUSSHARD=短暂的噪音
 tm.text.FOCUSSHARD.1=随着对各种碎片的研究，一个不可思议的想法出现在你的脑海中--如果能在战斗中用Vis产生一个用于攻击敌人的碎片会怎么样？<BR>当你看见一个敌人时你就可以用这个核心向敌人释放一个魔力碎片。这个碎片会浮在空中，接着去追逐你的目标。<BR>看起来这个碎片也能在方块上弹射。
 text.rangeddamage=远程伤害

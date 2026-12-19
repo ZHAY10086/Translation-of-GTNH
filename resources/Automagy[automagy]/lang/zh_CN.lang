@@ -271,12 +271,12 @@ Automagy.research_page.REMOTECOMPARATOR.2=§l      §n水晶之眼§r<BR>一个�
 Automagy.research_name.VISREADER=Vis读取器
 Automagy.research_text.VISREADER=看着坩埚？我有特别的技巧……
 Automagy.research_page.VISREADER.1=测量容器内的空区是个简单活儿，但涉及到Vis的种类和数量就是另一回事了。如何解决？就需要Vis读取器了。<BR>从源质罐子到坩埚再到灵气节点，它会根据测定对象的Vis组成来输出红石信号。它甚至能读取法杖的Vis，前提是法杖放在了合适的设备上。<BR>它有两种工作方式。最简单的就是直接放在要读取的对象的下方。另一种就是将一个远程比较器放在读取器上方，再将它的水晶之眼连接到目标位置。
-Automagy.research_page.VISREADER.2=比较器就会终止其原本的功能，成为向读取器传递Vis信息的媒介。<BR>用你的法杖右击Vis读取器就能打开设置界面。<BR>§l§n设置§r<BR>Vis读取器输出的信号强度由它的设置和检测的源质决定。信号强度的标准类似比较器的容器检测：容器已满时强度15，空时强度0，其余的在之间变化。你可以放入§l罐子标签§r来过滤源质类型。<BR>§l反转模式：§r 空时输出满强度信号
+Automagy.research_page.VISREADER.2=比较器就会终止其原本的功能，成为向读取器传递Vis信息的媒介。<BR>用你的法杖右击Vis读取器就能打开设置界面。<BR>§l§n设置§r<BR>Vis读取器输出的信号强度由它的设置和检测的要素决定。信号强度的标准类似比较器的容器检测：容器已满时强度15，空时强度0，其余的在之间变化。你可以放入§l罐子标签§r来过滤要素类型。<BR>§l反转模式：§r 空时输出满强度信号
 Automagy.research_page.VISREADER.3=而满时不输出信号，其余的状态则与默认的相反。<BR>§l总计模式：§r 所有要素的计数总量与容量相比。<BR>§l任意（高）模式：§r 计数量最大的要素量与容量相比。若是§l节点§r，详见下一页。<BR>§l任意（低）模式：§r 计数量最小的要素量与容量相比。若是§l节点§r，详见下一页。<BR>§l容量：§r 计为满信号强度的那个值。如果设为§l自动§r，Vis读取器就会根据所检测的对象自动
-Automagy.research_page.VISREADER.4=选择容量（若可行的话）。<BR>§l节点：§r 读取对象为节点时，容量设为§l自动§r，模式选择为§l任意§r时，容量就会由特定要素的最大检测值而不是所有要素的来决定。用于对比的要素就是相对于自身容量最少或最多的那种，而不是某刻要素量最多或最少的。（因此如果模式为§l任意（高）§r，某种要素占满50%，为10单位要素中的5单位，那么就会比40单位要素中10单位即25%占满的那种更优先，即使后者有更多的要素量。）
-Automagy.research_page.VISREADER.5=§l           §n节点§r<BR>当读取的目标是节点时，容量为§l自动§r，以及§l任意§r选定模式，之后的容量则为某个指定要素检测的最大值，而不是所有要素的最大值之和。而指定的要素则为相对自身容量最满或最少的那一种，而不是当前含量最高或最低的那一种。<BR>（因此如果模式为§l任意（高）§r，某种要素含量5点，占50%，最大容量10点，就会优先于另一种含量10点，占25%，容量40点的，尽管后者的要素含量更高。）
-Automagy.research_page.VISREADER.INFUSION=§l          §n注魔§r<BR>你发现Vis读取器不仅能测量对象中源质的存量，还能在某个设备运行时算出其缺乏的源质量。至少，这个应该能用在注魔祭坛中。<BR>它可以根据注魔是否进行以及进行的状态来输出红石信号。
-Automagy.research_page.VISREADER.ESSENTIALOCUS=§l       §n源质聚核§r<BR>有了源质聚核的帮助，源质读取器就能对许多罐子的源质总量立刻做出反应。也可以将源质读取器放在结构中的水下或使用远程比较器连接到聚核方块本身来检测。<BR>源质读取器对聚合的检测类似于灵气节点。它根据罐子容量计算当前所含源质或标签指定源质的最大值。
+Automagy.research_page.VISREADER.4=判断容量（若可行的话）。<BR>§l要素计数模式：§r 该模式与其他模式不同。它不检测目标的 Vis 有多“满”，而是根据存在的要素种类数量（即使其值为零）输出信号。除非处于反转模式，否则可输出大于 15 的信号强度，但读取此类信号需要红石水晶。容量设置与罐子标签在此模式下会被忽略。
+Automagy.research_page.VISREADER.5=§l           §n节点§r<BR>当读取的目标是节点、容量设为§l自动§r并选择了某种§l任意§r模式时，容量将取单个特定要素的检测最大值，而不是所有要素的最大值之和。用于对比的特定要素是相对于自身容量最满或最空的那一种，而不是当前含量最高或最低的那一种。<BR>（因此如果模式为§l任意（高）§r，某种要素占 50%（10 点 Vis 中的 5 点），就会优先于占 25%（40 点 Vis 中的 10 点）的要素，即使后者含有更多 Vis。）
+Automagy.research_page.VISREADER.INFUSION=§l          §n注魔§r<BR>你发现Vis读取器不仅能测量对象中要素的存量，还能在某个设备运行时算出其缺乏的要素量。至少，这个应该能用在注魔祭坛中。<BR>它可以根据注魔是否进行以及进行的状态来输出红石信号。
+Automagy.research_page.VISREADER.ESSENTIALOCUS=§l       §n源质聚核§r<BR>有了源质聚核的帮助，Vis读取器就能对许多罐子的源质总量立刻做出反应。也可以将Vis读取器放在结构中的水下或使用远程比较器连接到聚核方块本身来检测。<BR>Vis读取器对聚合的检测类似于灵气节点。它根据当前含有该要素或标记为该要素的罐子容量，计算该要素的最大值。
 
 Automagy.research_name.TALLYBLOCK=计数盒
 Automagy.research_text.TALLYBLOCK=总共就这么多了
@@ -339,9 +339,9 @@ Automagy.research_page.THAUMOSTATICREFUELER.4=<BR>用法杖右击控制器的一
 
 Automagy.research_name.ESSENTIALOCUS=源质聚核
 Automagy.research_text.ESSENTIALOCUS=潮起潮落
-Automagy.research_page.ESSENTIALOCUS.1=你计划着制作一个统一检测源质制造与分配的系统。而它的核心-或者叫神经中枢-就是源质聚核。<BR>这个系统有很大的潜力但它的起点却比较简单。聚核会检测源质罐子的内容物然后根据综合情况转化为红石信号。尽管如此，作为源质读取器来使用的话它可以方便地反映出所有罐子的源质总量，而不是单个。<BR>首先需要制作出聚核的关键组件，它需要放置在水之魔晶的上方，而水之魔晶要放在一个青金石块的上方。
+Automagy.research_page.ESSENTIALOCUS.1=你计划着制作一个统一检测源质制造与分配的系统。而它的核心-或者叫神经中枢-就是源质聚核。<BR>这个系统有很大的潜力但它的起点却比较简单。聚核会检测源质罐子的内容物然后根据综合情况转化为红石信号。尽管如此，作为Vis读取器来使用的话它可以方便地反映出所有罐子的源质总量，而不是单个。<BR>首先需要制作出聚核的关键组件，它需要放置在水之魔晶的上方，而水之魔晶要放在一个青金石块的上方。
 Automagy.research_page.ESSENTIALOCUS.2=青金石块周围要有水环绕着，水池则要用银树木板圈起。<BR>源质聚核必须最后放置。<BR>建成聚核后，用水晶之眼来指定源质罐子。一个水晶之眼可以指向多个罐子：任何与初始位置相邻的以及用类似方式相连接的罐子均会被检测。用设定好的眼睛右击聚核来使用。空手右击则会移除已有的水晶之眼。<BR>通常来说，最多可以检测12个罐子，使用一个水晶之眼。
-Automagy.research_page.ESSENTIALOCUS.3=在多方块结构里，若银树木板上放置了水之魔晶则会增加上限。每个增加8个罐子以及1个水晶之眼的上限。每个魔晶也会增加一组罐子离聚核最远的有效距离。<BR>注意尽管源质读取器不能直接放置在源质聚核方块的下方，放置在多方块结构中的水方块的下方也是有效的，你也可以使用远程比较器来读取源质信息。
+Automagy.research_page.ESSENTIALOCUS.3=在多方块结构里，若银树木板上放置了水之魔晶则会增加上限。每个增加8个罐子以及1个水晶之眼的上限。每个魔晶也会增加一组罐子离聚核最远的有效距离。<BR>注意尽管Vis读取器不能直接放置在源质聚核方块的下方，放置在多方块结构中的水方块的下方也是有效的，你也可以使用远程比较器来读取源质信息。
 Automagy.research_page.ESSENTIALOCUS.ESSENTIARESERVOIR=§l     §n源质库§r<BR>你发现源质聚核能像对罐子那样获取一个源质库的总量。甚至不需多加校正。你觉得这一天一定会来的。有志者事竟成！
 
 Automagy.research_name.ESSENTIALOCUSAGGREGATOR=源质聚合器
@@ -373,15 +373,15 @@ Automagy.research_page.INVENTARIUM_DELIVERY.1=为了有效管理你的储存，�
 Automagy.research_page.INVENTARIUM_DELIVERY.2=可以使用多个卸货点，每个对应一个或多个§l填充§r核心的魔像，卸货点就是魔像的绑定点。卸货点可以选在任何一处，但如果是一个容器的话，它§l必须能快速排空§r物品否则就可能造成堵塞。综合考虑来说，物品格栅配合魔镜要优于一个箱子 - 或许也会有人选择将物品直接送往提交订单的地方。<BR>每个被记录桌读取的容器都应该有至少一个填充魔像连接（通过魔像使铃铛），这些魔像也不能连接到其他容器不然就有可能发生预料之外的情况。最好将容器内的物品整理以便在指定物品类型的情况下快速配送少走弯路。
 Automagy.research_page.INVENTARIUM_DELIVERY.3=<BR>接下来，在附近放置一个§l魔像指示器§r然后将填充魔像连接到它，使用§l魔像连接铃铛§r即可。每个魔像指示器最多能处理6个魔像。这些魔像必须绑定到同一个卸货点，指示器只能控制休息点（当它们未搬运物品时所在的地点）距离5格以内的魔像。<BR>就和记录桌一样，指示器必须连接到库存核心（用法杖右击）并且距离可以通过核心附近的秩序魔晶来提升。允许的指示器数量取决于安装的
 Automagy.research_page.INVENTARIUM_DELIVERY.4=§l记忆方块§r数，因此你需要安装至少1个。<BR>要让记忆方块安装成功，它必须放置在核心下方2格起7x2x7的范围内，并且必须紧邻琥珀方块或琥珀砖块（比如核心下方的那个）。用法杖右击核心就会显示当前使用的以及最大的记忆槽数量。<LINE>
-Automagy.research_page.INVENTARIUM_DELIVERY.5=最后所需的就是§l申请台§r了。和记录桌一样，它会显示整个储存系统的内容物。这也就是你提交订单的地方。<BR>左击列表中的物品来增加征订的数量，右击减少。按住shift来移动整组，或ctrl来一次性移动10单位物品。使用左侧的一栏或按住alt/option来请求多于储存量的数目。<BR>申请台的需求类似于魔像指示器：一个专用的记忆方块，连接至核心，并且可以通过秩序魔晶提升连接距离。此外它还需要供应§8Ordo§0源质（通过Vis中继器 ）。
-Automagy.research_page.INVENTARIUM_DELIVERY.6=将一个§l计数盒§r指向申请台就会使盒子根据当前征求的物品输出红石信号。<BR>最后提醒：魔像并不能完美地适应订单的变动，因此如果你在魔像已经取多了的情况下减少征求量，它们只会将多出的扔在地上。最好再想办法将这些物品放回原位。
+Automagy.research_page.INVENTARIUM_DELIVERY.5=最后所需的就是§l申请台§r了。和记录桌一样，它会显示整个储存系统的内容物。这也就是你提交订单的地方。<BR>左击列表中的物品来增加征订的数量，右击减少。按住shift来移动整组，或ctrl来一次性移动10单位物品。使用左侧的一栏或按住alt/option来请求多于储存量的数目。<BR>申请台的需求类似于
+Automagy.research_page.INVENTARIUM_DELIVERY.6=魔像指示器：一个专用的记忆方块，连接至核心，并且可以通过秩序魔晶提升连接距离。此外，它还需要供应§8Ordo§0 Vis（通过 Vis 中继器）。<BR>将一个§l计数盒§r指向申请台就会使盒子根据当前征求的物品输出红石信号。<BR>最后提醒：魔像并不能完美地适应订单的变动，因此如果你在魔像已经取多了的情况下减少征求量，它们只会将多出的扔在地上。最好再想办法将这些物品放回原位。
 Automagy.research_page.INVENTARIUM_DELIVERY.MIRRORINPUT=§l       §n聚合魔镜§r<BR>通过GUI中的“魔镜”按钮与水晶之眼，聚合魔镜可以取代标准魔镜用于物品输入。
 
 Automagy.research_name.NETHERMIND=下界之核
 Automagy.research_text.NETHERMIND=始于灰烬
 Automagy.research_page.NETHERMIND.1=在近期的实验中，你发现火源质强化的水晶之脑似乎会持续吸取能量（并且快速烧蚀自身）。这股能量让你追溯到了下界。如果你能找到什么与下界之火密切联系又能与它共存的东西，或许就能做出一个“下界之核”，利用源质来构建熔岩和下界方块。<BR>§l灰烬之心§r或许能胜任。进一步的研究显示，它与烈焰人这类地狱怪物甚至与它们的生成有着联系。
 Automagy.research_page.NETHERMIND.2=<BR>显然你需要用某种方法来驱动并控制下界之核。最终你做出了§l符文黑曜石§r。除了用于包围下界之核，这些符文还要按照指定的方式搭建好（见下一页）。<BR>不同的符文有不同的功能。图中所示的任意基础符文都可以被特殊符文所替换。某种符文数量越多，其效果就越强。如果只是用基础的符文，该设备的运行将会十分缓慢，并且只会生成下界岩和零星的熔岩。
-Automagy.research_page.NETHERMIND.3=当符文全都安装完毕后，用你的法杖轻触下界之核就能启动它了。你也能再次右击来关闭它，但每次启动都会消耗法杖中的vis。<BR>运行时，下界之核必须用§cIgnis§0源质供应。它也需要附近有源质罐子以抽取源质。所需的源质类型及数量取决于工作中的符文。基础的符文只会消耗Ignis和Terra。<BR>生成的下界方块会出现在结构下方两格9x9x9的区域内。
+Automagy.research_page.NETHERMIND.3=当符文全都安装完毕后，用你的法杖轻触下界之核就能启动它了。你也能再次右击来关闭它，但每次启动都会消耗法杖中的Vis。<BR>运行时，下界之核必须由中继器供应§cIgnis§0 Vis。它也需要附近有源质罐子以抽取源质。所需的源质类型及数量取决于工作中的符文。基础的符文只会消耗Ignis和Terra。<BR>生成的下界方块会出现在结构下方两格9x9x9的区域内。
 Automagy.research_page.NETHERMIND.4=§l    §n符文黑曜石（岩石）§r<BR>使用该符文来增加下界岩生成的概率。如果指定方块类的符文至少安装了4个，那么就只会生成指定的方块。使用的符文越多，方块生成的概率就越大。（因此某种类型如果使用了4个，那么生成概率就是100%%。）<BR>使用它的另一个好处在于生成下界岩消耗的源质会比基础符文更少。（放置额外的岩石符文不会进一步减少消耗。）<BR>每次生成消耗：%s。
 Automagy.research_page.NETHERMIND.5=§l    §n符文黑曜石（炽海）§r<BR>使用该符文增加熔岩生成的几率。至少安装4个就可以保证只会生成熔岩。<BR>每次生成消耗： %s。
 
@@ -431,7 +431,7 @@ Automagy.research_page.MOBLURE.4=将强度使用得巧妙的话，也能让生�
 
 Automagy.research_name.DIMENSIONLURE=异界之饵
 Automagy.research_text.DIMENSIONLURE=来自远方的呼唤
-Automagy.research_page.DIMENSIONLURE.1=下界之核与塞壬之饵的共性是你发现两者可以共同运行。经过对塞壬之饵和下界反应堆结构的调整，你就能让其生成生物而不是方块。<BR>The §l异界之饵§r会探入下界那些无人所知的角落寻找目标，开启跨越空间的裂痕并吸引那里的生物们。为了实现这个过程，下界之核与异界之饵都需要消耗相当量的源质。下界之核所需的§cIgnis§Centivis也会增加。<BR>需求的源质类型取决于目标生物，
+Automagy.research_page.DIMENSIONLURE.1=下界之核与塞壬之饵的共性是你发现两者可以共同运行。经过对塞壬之饵和下界反应堆结构的调整，你就能让其生成生物而不是方块。<BR>The §l异界之饵§r会探入下界那些无人所知的角落寻找目标，开启跨越空间的裂痕并吸引那里的生物们。为了实现这个过程，下界之核与异界之饵都需要消耗相当量的源质。下界之核所需的§cIgnis§0 Centi-Vis也会增加。<BR>需求的源质类型取决于目标生物，
 Automagy.research_page.DIMENSIONLURE.2=倘若不指定目标，就只会随机吸引生物而来。（简单来说就是所用的诱饵必须为生物量身定做）<BR>生物类型通过在下界之核结构中放入基础符文黑曜石以及对应生物的特殊符文黑曜石来确定。可使用多种类型的生物指定符文，但需要§l至少四个§r该种类型的符文。你不能将生物指定符文与方块指定符文装在同一个结构内。<BR>异界之饵方块必须放在下界之核下方6~8格，中间不能有固体方块阻隔。周围还需要放置一圈基础的符文黑曜石，
 Automagy.research_page.DIMENSIONLURE.3=如前一页所示的那样。生成的生物会出项在该平台与下界之核的结构之间。<BR>搭建完毕后，先用法杖右击饵石，之后再右击下界之核就会开始吸引生物出现。<LINE>不幸的是，该过程不是那么稳定。有几率产生各种负面效果，甚至会影响到召唤的生物。为了解决这个问题，你可以在圆的四个角上放置§l黑曜石图腾§r柱。柱子越高，越稳定。
 Automagy.research_page.DIMENSIONLURE.4=（每个柱子做多四格高。）为了起到最好的效果，四根柱子要高度相同。<BR>在柱顶或下界之核结构的四臂下方放上§l闪耀之光§r也能提升稳定性。<IMG>automagy:textures/gui/dimensional-lure.png:0:0:255:235:.5</IMG>
@@ -466,8 +466,8 @@ Automagy.research_page.NETHERRUNE_WISP.2=§l下界之核§r - 每次生成消耗
 
 Automagy.research_name.FOCUSCRAFTING=法杖核心：合成
 Automagy.research_text.FOCUSCRAFTING=把它们放到一起
-Automagy.research_page.FOCUSCRAFTING.1=不管你离家多远，合成的需求总是没完没了。油的合成还需要你到处都带着工作台，现在你找到了更简便的解决方法。<BR>这个法杖核心能用于制造奥术工作台所能合成的一切物品（不管是普通合成还是奥术合成）。安装核心的法杖将会提供合成所需的源质。<BR>你只要装好核心再用法杖右击即可开始合成。如果装着核心的法杖在工具栏里，你也可以按'%s'键来打开合成。
-Automagy.research_page.FOCUSCRAFTING.2=当你打开合成栏的时候会消耗少量vis，每次合成奥术物品的时候也会消耗一些。（普通合成的物品不需要额外的vis。）
+Automagy.research_page.FOCUSCRAFTING.1=不管你离家多远，合成的需求总是没完没了。油的合成还需要你到处都带着工作台，现在你找到了更简便的解决方法。<BR>这个法杖核心能用于制造奥术工作台所能合成的一切物品（不管是普通合成还是奥术合成）。安装核心的法杖将会提供合成所需的Vis。<BR>你只要装好核心再用法杖右击即可开始合成。如果装着核心的法杖在工具栏里，你也可以按'%s'键来打开合成。
+Automagy.research_page.FOCUSCRAFTING.2=当你打开合成栏的时候会消耗少量Vis，每次合成奥术物品的时候也会消耗一些。（普通合成的物品不需要额外的Vis。）
 Automagy.research_page.FOCUSCRAFTING.STAFF=§l        §n魔杖§r<BR>尽管这个核心也能装在魔力手杖上面，但这类工具显然不适合奥术合成的精密工作。但它仍能进行普通的合成。
 
 Automagy.research_name.FOCUSCRAFTING_UPGRADE=核心升级
@@ -504,7 +504,7 @@ Automagy.research_page.XPSTONE.4=比较器能检测灵魂之石的经验储量�
 Automagy.research_name.ADVNODEJAR=高级缸中节点
 Automagy.research_text.ADVNODEJAR=仔细想想，两者貌似越来越违和
 Automagy.research_page.ADVNODEJAR.1=最终你找到了将节点无损装罐的方法。利用你在守护魔法研究上的突破，你就能稳定化装罐的过程中，使压力最小化以保证节点不受损伤。<BR>围绕节点搭建的结构保持不变，只是所用的普通玻璃和木台阶被替换成了守卫者玻璃和银树原木。接着，对§l原木§r使用§l守护核心§r。<BR>最后，再用没有安装核心的法杖（或类似的工具）右击守护原木之一。
-Automagy.research_page.ADVNODEJAR.2=如果你的vis充足，那么节点就会立即被装罐，真是安全又可靠。
+Automagy.research_page.ADVNODEJAR.2=如果你的Vis充足，那么节点就会立即被装罐，真是安全又可靠。
 
 Automagy.research_name.MIRRORINPUT=聚合魔镜
 Automagy.research_text.MIRRORINPUT=跨维细流
@@ -584,7 +584,7 @@ Automagy.gui.visReader.mode.0=禁用
 Automagy.gui.visReader.mode.1=总计
 Automagy.gui.visReader.mode.2=任意(高)
 Automagy.gui.visReader.mode.3=任意(低)
-Automagy.gui.visReader.mode.4=源质读取
+Automagy.gui.visReader.mode.4=要素计数
 Automagy.gui.visReader.capacity.col=容量
 Automagy.gui.visReader.capacity.auto=自动
 Automagy.gui.visReader.dir.col=输出

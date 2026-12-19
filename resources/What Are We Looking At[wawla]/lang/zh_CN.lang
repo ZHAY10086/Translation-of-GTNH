@@ -175,7 +175,7 @@ tooltip.wawla.thaumcraft.dimension=维度
 tooltip.wawla.thaumcraft.experience=经验
 
 #Thaumcraft Options
-option.wawla.thaumcraft.jarAspect=是否显示罐中源质?
+option.wawla.thaumcraft.jarAspect=是否显示罐中要素?
 option.wawla.thaumcraft.jarAmount=是否显示源质数量?
 option.wawla.thaumcraft.mirrorLink=是否显示魔镜链接?
 option.wawla.thaumcraft.mirrorDim=是否显示魔镜维度?
@@ -183,7 +183,7 @@ option.wawla.thaumcraft.jarEXP=是否显示缸中经验?
 option.wawla.thaumcraft.wandItem=是否显示充能时间?
 option.wawla.thaumcraft.wandCharge=是否显示法杖充能?
 option.wawla.thaumcraft.pedestalItem=是否显示基座物品?
-option.wawla.thaumcraft.deconAspect=是否显示解构源质?
+option.wawla.thaumcraft.deconAspect=是否显示解构要素?
 
 #Artifice Enchantment Descriptions
 description.enchantment.artifice.invisible=An armour enchantment which makes the equipped piece of armour look invisible.
@@ -194,7 +194,7 @@ description.enchantment.artifice.resistance=An armour enchantment which provides
 description.enchantment.repair=使物品随着时间的推移修复耐久。此附魔有两个等级，第二级以更快的速度恢复耐久。此附魔可用于武器、法杖核心和别的工具，但不包括剪刀。
 description.enchantment.haste=移动速度提升。此附魔有三个等级，速度依次递增。
 description.enchantment.potency=提升法术效果。此附魔有三个等级，提升效果依次递增。此附魔只能用于法杖核心并且根据核心的类型提升不同的效果。
-description.enchantment.frugal=降低使用法杖核心消耗的vis数量。此附魔有三个等级，减免效果依次递增。此附魔只能用于法杖核心。
+description.enchantment.frugal=降低使用法杖核心消耗的 Vis 数量。此附魔有三个等级，减免效果依次递增。此附魔只能用于法杖核心。
 description.enchantment.wandfortune=此附魔很像时运附魔，能够在采集物品时增加产量，此附魔有三个等级，获得额外产量几率依次递增。此附魔只能用于法杖核心。
 
 #Thaumic Tinkerer Enchantment Descriptions
@@ -320,7 +320,7 @@ description.enchantment.bow.charge=减少拉弓时间,不影响视野.
 description.enchantment.elderKnowledge=击杀怪物有几率获取知识.
 description.enchantment.eldritchBane=对末影人或邪术生物造成更多伤害.
 description.enchantment.magicTouch=击杀生物时掉落更多的原始要素球.
-description.enchantment.tainted=攻击时会造成额外的咒波伤害.
+description.enchantment.tainted=攻击敌人时使其感染腐化之毒.
 description.enchantment.vaporising=击杀怪物时有一定几率掉落对应类型的晶化源质.
 
 #Misc. Enchantments

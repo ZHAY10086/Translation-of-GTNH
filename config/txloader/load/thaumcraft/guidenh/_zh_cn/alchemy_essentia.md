@@ -57,7 +57,7 @@ GTNH 还对超过 200 点的储量启用了额外分解,分解规模随过量程
 > [!WARNING]
 > 使用法杖潜行右键坩埚会清空其中的水和要素,并释放咒波.大量过剩要素的降解和排空都可能污染周围环境,炼金区应留出处理咒波的空间.
 
-<ItemLink id="Thaumcraft:blockStoneDevice:14" showIcon="left" />能够清理附近的咒波瓦斯与黏浆,需要 Aer 要素的魔力供给,并可回收部分源质.<br>
+<ItemLink id="Thaumcraft:blockStoneDevice:14" showIcon="left" />能够清理附近的咒波瓦斯与黏浆,需要 Aer 要素的 Vis 供给,并可回收部分源质.<br>
 已经扩散的腐化还需要相应的净化设施处理.
 
 ## 奇术炼金塔
@@ -171,14 +171,14 @@ Thaumic Energistics 将源质存入 ME 网络,使用**源质存储元件**与**�
 源质需求扩大后,可以逐步更换提炼设备,沿用已有的储存和分发系统：
 
 - <ItemLink id="thaumicbases:advAlchFurnace" showIcon="left" />：普通炼金炉的强化选择,熔炼更快,仍通过上方的奥术蒸馏器输出源质,可配合风箱使用.
-- <ItemLink id="Thaumcraft:blockAlchemyFurnace" showIcon="left" />：需要元始珍珠相关研究,拥有 500 点源质缓存,通过火、混沌和水的厘魔供能.<br>
+- <ItemLink id="Thaumcraft:blockAlchemyFurnace" showIcon="left" />：需要元始珍珠相关研究,拥有 500 点源质缓存,通过火、混沌和水的 Centi-Vis 供能.<br>
 原料从顶部炉口投入,底部接口输出源质；安装炼金格栅后便于使用物品物流投料.
-- **大型源质冶炼厂**：GT 提供的大规模提炼设备,需要电力与厘魔,使用源质输出仓或 ME 源质输出仓接入后续系统.结构和扩散单元会影响加工能力.
+- **大型源质冶炼厂**：GT 提供的大规模提炼设备,需要电力与 Centi-Vis,使用源质输出仓或 ME 源质输出仓接入后续系统.结构和扩散单元会影响加工能力.
 
 提高提炼速度时,还要检查蒸馏器和源质接口的输出能力.源质长时间留在提炼设备的缓存中,通常需要先处理输出与储存问题.
 
 荒古炼金炉的火要素供能用于维持炉温,空闲时也会消耗；混沌与水则用于提炼过程.<br>
-厘魔网络的来源、连接和输出可参阅[法杖、Vis 与节点](./wands_vis_nodes.md).
+Centi-Vis 网络的来源、连接和输出可参阅[法杖、Vis 与节点](./wands_vis_nodes.md).
 
 ## 常见问题
 

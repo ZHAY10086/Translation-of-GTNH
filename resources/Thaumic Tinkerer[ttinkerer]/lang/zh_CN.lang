@@ -16,8 +16,8 @@ ttmisc.leftClick=左击
 ttmisc.rightClick=右击
 ttmisc.redstoneControl=红石控制
 ttmisc.animationTablet.notRotatable=你不能旋转已激活的祭坛.
-ttmisc.bloodSword.activateEssentiaHarvest=开启灵魂之核掉落
-ttmisc.bloodSword.deactivateEssentiaHarvest=关闭灵魂之核掉落
+ttmisc.bloodSword.activateEssentiaHarvest=已开启源质采集
+ttmisc.bloodSword.deactivateEssentiaHarvest=已关闭源质采集
 ttmisc.focusDislocation.tooltip=当前转移目标:%s
 ttmisc.focusDislocation.tooltipExtra=额外内容
 ttmisc.inactive=未激活
@@ -230,7 +230,7 @@ ttcomputer.dissipator=耗散中
 # -- ASPECT ANALYZER
 ttresearch.name.ASPECT_ANALYZER=源质分析仪
 ttresearch.lore.ASPECT_ANALYZER=电脑扫描
-ttresearch.page.ASPECT_ANALYZER.0=你制造出一台可以使用电脑来扫描出物品蕴含何种源质的设备。<BR><BR>这台设备类似一个包含物品栏的普通容器，但任何放入其内的物品都可以使用电脑扫描。访问电脑外设文档条目以获取更多信息。
+ttresearch.page.ASPECT_ANALYZER.0=你制造出一台可以使用电脑来扫描出物品蕴含何种要素的设备。<BR><BR>这台设备类似一个包含物品栏的普通容器，但任何放入其内的物品都可以使用电脑扫描。访问电脑外设文档条目以获取更多信息。
 
 # -- SMOKEY QUARTZ
 ttresearch.name.DARK_QUARTZ=烟黑石英
@@ -299,12 +299,12 @@ ttresearch.page.FOCUS_DISLOCATION.1=只在拾起方块时才会消耗Vis。放�
 # -- TALISMAN OF REMEDIUM
 ttresearch.name.CLEANSING_TALISMAN=防身护身符
 ttresearch.lore.CLEANSING_TALISMAN=妙寿安的礼物
-ttresearch.page.CLEANSING_TALISMAN.0=在研究生命以及肉体时，你发现可以利用魔力转移来自外界的伤害效果。这个护身符将为持有者抵挡大多数类型的伤害，但这会消耗它的耐久。<BR><BR>使用shift加右键来选择是否开启护身符的效果。理所当然的，只有装备在护身符栏并开启时才起效。
+ttresearch.page.CLEANSING_TALISMAN.0=在研究生命以及肉体时，你发现可以利用魔力转移来自外界的伤害效果。这个护身符将为持有者抵挡大多数类型的伤害，但这会消耗它的耐久。它还能以极大的耐久消耗为代价，移除一些源自扭曲的效果。<BR><BR>使用shift加右键来选择是否开启护身符的效果。理所当然的，只有装备在护身符栏并开启时才起效。
 
 # -- HYPERENERGETIC NITOR
 ttresearch.name.BRIGHT_NITOR=超能闪耀之光
 ttresearch.lore.BRIGHT_NITOR=昏暗的天色，给我亮起来吧！
-ttresearch.page.BRIGHT_NITOR.0=你试图创造一种新型的蕴含Potentia源质以及Lux源质的闪耀之光，即使被玩家拿在手里也能通过活化永恒之焰来照亮四周。<BR><BR>被它释放出来的光亮将会照亮持有者身后邻近之处，由于其热量，在下界时看似留下一道长长的尾迹。
+ttresearch.page.BRIGHT_NITOR.0=你试图创造一种蕴含Potentia与Lux等强大能量要素的新型闪耀之光，即使被玩家拿在手里也能通过活化永恒之焰来照亮四周。<BR><BR>被它释放出来的光亮将会照亮持有者身后邻近之处，由于其热量，在下界时看似留下一道长长的尾迹。
 
 # -- WAND FOCUS: TELEKINESIS
 ttresearch.name.FOCUS_TELEKINESIS=法杖核心：念力
@@ -320,8 +320,8 @@ ttresearch.page.MAGNETS.1=你设计了两种新设备：奥术念力磁铁以及
 # -- OSMOTIC ENCHANTER
 ttresearch.name.ENCHANTER=渗透附魔台
 ttresearch.lore.ENCHANTER=幸运大挑选
-ttresearch.page.ENCHANTER.0=你开始厌倦辛勤付出却换来一个糟糕的附魔。于是你制造了一种新型的附魔台，允许你挑选在工具上附魔确定的属性。<BR><BR>这种新型装置工作时需要法杖，每一种附魔类型都需求法杖提供特定的灵气组合。附魔的成本与附魔等级以指数方式上涨。<BR><BR>这个附魔台同样遵循一般附魔法则，比如，精准采集与时运不得同时附魔同一物品。
-ttresearch.page.ENCHANTER.1=当你选择了需要的附魔类型，点击界面上红色按钮便可以开始附魔。在附魔过程中，你不能取走被附魔的物品，也不能改变你之前选择的附魔类型。<BR><BR>附魔台会从法杖中汲取魔力，知道附魔完成。为了让附魔台的魔法仪式能够顺利完成，需要在附近立起6个4个方块的柱子，这些柱子需要和附魔台在同一水平线上。<BR><BR>【continued】
+ttresearch.page.ENCHANTER.0=你开始厌倦辛勤付出却换来一个糟糕的附魔。于是你制造了一种新型的附魔台，允许你挑选在工具上附魔确定的属性。<BR><BR>这种新型装置工作时需要法杖，每种附魔都需要法杖提供特定组合的Vis。附魔的成本与附魔等级以指数方式上涨。<BR><BR>这个附魔台同样遵循一般附魔法则，比如，精准采集与时运不得同时附魔同一物品。
+ttresearch.page.ENCHANTER.1=当你选择了需要的附魔类型，点击界面上红色按钮便可以开始附魔。在附魔过程中，你不能取走被附魔的物品，也不能改变你之前选择的附魔类型。<BR><BR>附魔台会从法杖中汲取Vis，直到附魔完成。为了让附魔台的魔法仪式能够顺利完成，需要在附近立起6个4个方块的柱子，这些柱子需要和附魔台在同一水平线上。<BR><BR>【continued】
 ttresearch.page.ENCHANTER.2=这些柱子用2~12个黑曜石图腾方块堆垒而成，上方放置着闪耀之光。附魔台将会从这些柱子中汲取咒波能量，从法杖中汲取Vis，集合这两种力量最终完成附魔。<BR><BR>到头来，附魔师是没法用铁杖端或铜杖端的法杖的——这两种法杖太粗糙、太基础，根本达不到注魔需要的复杂度。
 
 # -- TALISMAN OF WITHHOLD
@@ -332,7 +332,7 @@ ttresearch.page.XP_TALISMAN.0=僵尸之脑利用得当便能用于储存经验�
 # -- ESSENTIA FUNNEL
 ttresearch.name.FUNNEL=源质漏斗
 ttresearch.lore.FUNNEL=纵已转移
-ttresearch.page.FUNNEL.0=你对用安瓿来倒腾罐子里的源质烦透了，因此你最终制造出一种新设备，能够将罐子里的源质转移到其他罐子中。<BR><BR>将此方块置于漏斗上方，用含有源质的罐子右击，如果漏斗对接的是一个空罐子或者装有相同源质的未满罐子，那么你手持罐子中的源质会向其转移。
+ttresearch.page.FUNNEL.0=你对用安瓿来倒腾罐子里的源质烦透了，因此你最终制造出一种新设备，能够将罐子里的源质转移到其他罐子中。<BR><BR>将此方块置于漏斗上方，用含有源质的罐子右击，如果漏斗对接的是一个空罐子或者装有相同要素的未满罐子，那么你手持罐子中的源质会向其转移。
 
 # -- ENCHANTMENT: ASCENT BOOST
 ttresearch.name.TTENCH_ASCENT_BOOST=魔咒：腾迅
@@ -425,7 +425,7 @@ ttresearch.page.FOCUS_ENDER_CHEST.ES=通过将魔力手镜和便携式洞穴核�
 # -- CURSED SPIRIT'S BLADE
 ttresearch.name.BLOOD_SWORD=咒灵之剑
 ttresearch.lore.BLOOD_SWORD=你又不愉快了
-ttresearch.page.BLOOD_SWORD.0=你打造出一柄威力无双的魔剑。然而要发挥这种威力必须以执剑者的鲜血饲之。<BR><BR>只要挥剑斩中任何东西，剑身都会抽取执剑者一颗心的生命值。而使用该剑格挡则无论受到多大程度的伤害总是固定丢失1.5颗心的伤害。<BR><BR>此外，只要手持该剑就能加持一个恒定光环来增加移动速度。
+ttresearch.page.BLOOD_SWORD.0=你打造出一柄威力无双的魔剑。然而要发挥这种威力必须以执剑者的鲜血饲之。<BR><BR>只要挥剑斩中任何东西，剑身都会抽取执剑者一颗心的生命值。而使用该剑格挡则无论受到多大程度的伤害总是固定丢失1.5颗心的伤害。<BR><BR>此外，只要手持该剑就能加持一道坚定的灵气来增加移动速度。
 ttresearch.page.BLOOD_SWORD.1=你也发现了这把剑能收割怪物的灵魂而不是普通的掉落物。该能力可通过shift右击来激活。这些灵魂含有丰富的源质，但你觉得它们还有其他的用途 。
 
 # -- Mob Summoning
@@ -577,7 +577,7 @@ ttresearch.page.FOCUS_SHADOWBEAM.0=你制造出一种法杖核心，能够发出
 
 # -- WAND FOCUS: EXPERIENCE DRAIN
 ttresearch.name.FOCUS_XP_DRAIN=法杖核心：经验抽取
-ttresearch.lore.FOCUS_XP_DRAIN=环保魔力
+ttresearch.lore.FOCUS_XP_DRAIN=环保Vis
 ttresearch.page.FOCUS_XP_DRAIN.0=自从制造出蕴含着疯狂数量的Vis的法杖，你就打定主意想要研究出Vis的替代资源。<BR><BR>最终，你制造出一种能够抽取经验池，将其快速地转换成Vis的法杖核心，可惜效率并不是非常高。
 
 # -- PROTOCLAY
@@ -623,10 +623,10 @@ ttresearch.page.FIRE_PERDITIO.0=某种宛如解药的火焰。你可以释放这
 
 ttresearch.name.INFUSED_POTIONS=蕴魔作物
 ttresearch.lore.INFUSED_POTIONS=谁提起的蜜蜂？没人说过蜜蜂。
-ttresearch.page.INFUSED_POTIONS.0=将魔力碎片注入平凡的作物你便能够创造出全新形式的作物。这些种子生长出的作物能够收获许多种类的物品。每种源质都对应诸多不同类型的物品。
-ttresearch.page.INFUSED_POTIONS.1=你只能直接做出元始源质种子，但其他类型的种子可以通过培育得到。当收获成熟作物时，作物含有的魔法物质会残存于土壤中。在残存大量魔法物质的土壤中种植作物，残存源质与新种植作物所含源质会融合，因而生成新类型的蕴魔种子。
-ttresearch.page.INFUSED_POTIONS.2=培育作物因不同的源质倾向将会受特定效果影响。Terra源质可以增加土壤中魔法物质的残留量。Ignis源质有助于融合源质的形成。Ordo源质增加产量。Perditio源质增加种子掉落量。Aer源质使得作物受其他源质的影响效果更显著。同一株作物受源质影响所产生的倾向不超过50点。
-ttresearch.page.INFUSED_POTIONS.3=有两种方法能够赋予作物元始源质倾向。首先，作物会偶然地受相邻特定源质作物的影响而产生倾向，然而以这种方式同一株植物最多只能增加同种源质倾向5点。
+ttresearch.page.INFUSED_POTIONS.0=将魔力碎片注入平凡的作物你便能够创造出全新形式的作物。这些种子生长出的作物能够收获许多种类的物品。每种要素都对应诸多不同类型的物品。
+ttresearch.page.INFUSED_POTIONS.1=你只能直接做出元始要素种子，但其他类型的种子可以通过培育得到。当收获成熟作物时，作物含有的魔法物质会残存于土壤中。在残存大量魔法物质的土壤中种植作物，残存要素与新种植作物所含要素会融合，因而生成新类型的蕴魔种子。
+ttresearch.page.INFUSED_POTIONS.2=培育作物因不同的要素倾向将会受特定效果影响。Terra要素可以增加土壤中魔法物质的残留量。Ignis要素有助于融合要素的形成。Ordo要素增加产量。Perditio要素增加种子掉落量。Aer要素使得作物受其他要素的影响效果更显著。同一株作物受要素影响所产生的倾向不超过50点。
+ttresearch.page.INFUSED_POTIONS.3=有两种方法能够赋予作物元始要素倾向。首先，作物会偶然地受相邻特定要素作物的影响而产生倾向，然而以这种方式同一株植物最多只能增加同种要素倾向5点。
 ttresearch.page.INFUSED_POTIONS.4=另外，作物还会直接抽走临近作物的要素倾向，被抽走要素倾向的作物必须拥有相等或更多的要素倾向点。
 ttresearch.page.INFUSED_POTIONS.5=有些作物会产出特殊的谷物，可用于酿造药水。<BR>地元药水会在攻击你的怪物与你之间召唤出障碍物。<BR>火元药水会让你的敌人陷入灼烧火球的包围。<BR>风元药水会让你的敌人一冲飞天。<BR>水元药水则会凝固邻近的熔岩。
 

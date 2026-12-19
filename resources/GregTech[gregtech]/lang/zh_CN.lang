@@ -7468,7 +7468,7 @@ achievement.gt.blockcasings5.13=永恒线圈
 achievement.gt.blockcasings5.13.desc=捡起此物品以在NEI内解锁该合成表
 
 # Magical Maintenance Hatch
-gt.blockmachines.magical.maintenance.desc.0=使用Centivis的魔法维护多方块结构
+gt.blockmachines.magical.maintenance.desc.0=使用 Centi-Vis 的魔法维护多方块结构
 gt.blockmachines.magical.maintenance.desc.1=消耗每种元始Vis各§b25§7点以修复维护问题。
 gt.blockmachines.magical.maintenance.desc.2=§eAer§7，§aTerra§7，§cIgnis§7，§9Aqua§7，§fOrdo§7，§8Perditio
 

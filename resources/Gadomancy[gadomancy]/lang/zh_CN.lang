@@ -3,7 +3,7 @@ item.ItemGolemPlacer.obsidian.name=黑曜石魔像
 item.ItemTransformationFocus.name=[WIP]法杖核心：变形
 item.ItemFamiliar.name=天域使魔
 item.ItemEtherealFamiliar.name=天域使魔
-item.ItemAuraCore.name=魔灵核心
+item.ItemAuraCore.name=灵气核心
 item.ItemArcanePackage.name=奥术包裹
 item.ItemElement.name=元素
 item.ItemElement.0.name=黑暗元素
@@ -41,7 +41,7 @@ gadomancy.research_page.GOLEMCOREBODYGUARD.1=守护魔像本身兢兢业业，�
 
 tc.research_name.GADOMANCY.INFUSIONCLAW=自动注魔
 tc.research_text.GADOMANCY.INFUSIONCLAW=悬浮的玩意！
-gadomancy.research_page.INFUSIONCLAW.1=很多时候你都在想，如何让注魔的过程自动化，这样就可以不用总是守在符文矩阵旁边了，然后你发现你被法杖充能基座给涮了。你已经证明令基座移动法杖是相当困难的，但并非完全不可能。最终搞出来的设备有极微弱的感知能力，而且和你的灵魂绑定在一起，真是令人感到恶心的灵魂连接，但是它看起来工作正常就够了！你的眼皮已经颤抖很久了……你确定它工作正常……也许吧……\n提供vis即可为法杖充能。
+gadomancy.research_page.INFUSIONCLAW.1=很多时候你都在想，如何让注魔的过程自动化，这样就可以不用总是守在符文矩阵旁边了，然后你发现你被法杖充能基座给涮了。你已经证明令基座移动法杖是相当困难的，但并非完全不可能。最终搞出来的设备有极微弱的感知能力，而且和你的灵魂绑定在一起，真是令人感到恶心的灵魂连接，但是它看起来工作正常就够了！你的眼皮已经颤抖很久了……你确定它工作正常……也许吧……\n提供Vis即可为法杖充能。
 gadomancy.research_page.INFUSIONCLAW.2=将此设备置于符文矩阵正上方，并在其上方放置一柄法杖或手杖。若在其GUI内的选项中打勾，那么只有空法杖才会被抽出。这个过程还会向任何由其启动的注魔增加不稳定性，其具体程度将会由法杖或手杖的等级来决定。通常手杖会更稳定，但不稳定性很大程度上还是取决于杖的容量。<BR>你现在可以通过给予四个侧面的任意一个以红石信号来触发注魔过程。<BR>这个设备还可以用于自动化生产奇术秘典和魔法坩锅，使得你奇术秘典和坩锅工厂的梦想终于成为可能！
 
 tc.research_name.GADOMANCY.REMOTEJAR=镜像罐子
@@ -97,23 +97,23 @@ tc.research_name.GADOMANCY.ESSENTIA_COMPRESSOR=源质冷凝器
 tc.research_text.GADOMANCY.ESSENTIA_COMPRESSOR=不再烦躁的源质贮存
 gadomancy.research_page.ESSENTIA_COMPRESSOR.1=当你在实验虚空类材料时，虚空种子与液体源质间发生了一个奇怪的反应。当虚空种子长时间靠近罐子时，它释放的能量会产生一种奇特的倾向，使罐中的源质凝结成略为密集的状态，从而在罐中腾出少量空间，而实际并没有破坏任何源质。进行了进一步的测试之后，你发现虚空种子自身并没有足够的力量去造就这种奇异的现象，但是随着提高这枚异界虚空之物的能量，或许源质能被压缩至一个极度致密的状态。
 gadomancy.research_page.ESSENTIA_COMPRESSOR.2=通过压缩大量虚空物质，将所得产物注入虚空种子中制造一个微小的跨维度裂隙，再将由此产生的异常冻结在晶体外壳内，就可以将虚空种子的力量释放几千倍。尽管这个崭新的“暗影元素”看上去十分稳定，但是它所造成的影响绝不是一个普通的罐子所能完成的。自然，它也有不幸的副作用，空间中所有的光线都将被它吞噬，只要从包裹中掏出它亦或是它不小心掉在了地上……
-gadomancy.research_page.ESSENTIA_COMPRESSOR.4=通过把暗影元素装配在稳定的魔灵法柱之上，该设备便能贮存大量的源质。为了完成这一多方块结构，需要将三块共同放在它们彼此之上，并且摇动你的魔杖。源质冷凝器可以在其内部存储任何类型的源质，但是就像只能储存200多点源质的源质库一样，这台设备确实也受到一些限制。
+gadomancy.research_page.ESSENTIA_COMPRESSOR.4=通过把暗影元素装配在稳定的灵气法柱之上，该设备便能贮存大量的源质。为了完成这一多方块结构，需要将三块共同放在它们彼此之上，并且摇动你的魔杖。源质冷凝器可以在其内部存储任何类型的源质，但是就像只能储存200多点源质的源质库一样，这台设备确实也受到一些限制。
 gadomancy.research_page.ESSENTIA_COMPRESSOR.6=难以置信的能量盘旋在该储存器的核心，所以管道无法与其安全相连，其中储存的源质也并不会直接被供应至设备之中。魔像必须与第一个源质冷凝器绑定才能开始转移。然而，源质冷凝器将会平均地将内中源质分摊给每个罐子，源质库或是源质之镜，它们在该网络中最多存在五个，但是它们所能接受到的源质总是会比冷凝器中现存源质少。虽然物理层面上只能借助魔像来对其中的源质进行操作，但是在用于注魔时，它们也能通过源质之镜传输。
-gadomancy.research_page.ESSENTIA_COMPRESSOR.8=源质冷凝器，就像是你先前接触过的诸多源质设备一样，一旦大量的液体源质出现问题，对于你的身体……任何对于该结构的更改（如果该结构中仍含有源质的话）将会导致一次魔力喷涌，咒波将会留下它来过的痕迹。与那些更加温和的情况不同，在它冷凝源质之时，它将会立即释放足以毁灭土地的污染。
-gadomancy.research_page.ESSENTIA_COMPRESSOR.9=如果暗影元素被放置在荒古基座附近的冷凝器中，冷凝器器内部的核心将会被消耗并让其内部 的容量升至一个合适的位置，通过此方法最高可以让其容纳每种源质3000点。<LINE>你注意到身处设备附近时，暗影元素中的虚空之力能将你缓慢拉向它，它可以变得更加巨大吗？你不这么认为……希望如此……
+gadomancy.research_page.ESSENTIA_COMPRESSOR.8=源质冷凝器与大多数储存大量液态源质的设备一样，无法很好地承受巨大的物理压力。如果结构中仍含有任何源质时其中任意方块被破坏，整个设备就会猛烈爆炸，留下大量咒波和腐化。与相对温和的源质储罐不同，只要源质冷凝器内部仍含有源质，它就会释放出足以立即腐化土地的失稳咒波。
+gadomancy.research_page.ESSENTIA_COMPRESSOR.9=如果暗影元素被放置在荒古基座附近的冷凝器中，冷凝器器内部的核心将会被消耗并让其内部 的容量升至一个合适的位置，通过此方法最高可以让其容纳每种要素3000点。<LINE>你注意到身处设备附近时，暗影元素中的虚空之力能将你缓慢拉向它，它可以变得更加巨大吗？你不这么认为……希望如此……
 
 tc.research_name.GADOMANCY.NODE_MANIPULATOR=节点操纵
 tc.research_text.GADOMANCY.NODE_MANIPULATOR=和轮盘赌差不多
 gadomancy.research_page.NODE_MANIPULATOR.1=灵气节点自一开始就一直吸引着你的注意力。它们到底从何而来？为什么会有这么多变种？片刻后，你发现你问出了一个终极问题：有无可能，改变一个节点的运作方式？游历五湖四海，潜入邪术迷宫，在旅途中你找到不少能改变灵气运作方式的材料。小心处理这些材料，并利用这些东西，对你手头唯一能从节点中提取纯净Vis的设备进行增强，最终你终于解开了你的问题，而答案是：一台极端危险的机械。
-gadomancy.research_page.NODE_MANIPULATOR.3=节点操纵仪，是台和法杖充能基座工作方式完全相反的机械：从法杖中抽取vis，使得节点变得些许不稳定化。<LINE>操纵仪的基座本身稳定性并不好，不能够独立完成节点操纵的任务。通过追加特制核心来持有用于提取vis的法杖（或手杖），以及一系列用于导流vis的魔法柱，最终这个机械终于可以开动了。将操纵仪放置在节点下方，在基座上放置法杖（或手杖），设备便会自动启动转。
-gadomancy.research_page.NODE_MANIPULATOR.6=节点操纵仪需要至少六种元始要素各70单位方可开始工作，但若超过70单位，效果似乎会更加明显。<BR>除了你对节点行为的研究，你对节点操纵仪究竟会造出什么样的怪物还是一无所知。现在，只有亲自上阵这一条路了……
+gadomancy.research_page.NODE_MANIPULATOR.3=节点操纵仪，是台和法杖充能基座工作方式完全相反的机械：从法杖中抽取Vis，使得节点变得些许不稳定化。<LINE>操纵仪的基座本身稳定性并不好，不能够独立完成节点操纵的任务。通过追加特制核心来持有用于提取Vis的法杖（或手杖），以及一系列用于导流Vis的魔法柱，最终这个机械终于可以开动了。将操纵仪放置在节点下方，在基座上放置法杖（或手杖），设备便会自动启动转。
+gadomancy.research_page.NODE_MANIPULATOR.6=节点操纵仪需要至少六种元始要素各70单位方可开始工作，但若超过70单位，效果似乎会更加明显。<BR>尽管你对节点行为进行了大量研究，但对于节点操纵仪究竟会对灵气节点造成什么影响，你仍毫无头绪。现在，似乎只有亲自测试这一条路了……
 
 tc.research_name.GADOMANCY.E_PORTAL_CREATOR=虚空漫步者之门
 tc.research_text.GADOMANCY.E_PORTAL_CREATOR=步入虚空……
 gadomancy.research_page.E_PORTAL_CREATOR.1=“与怪物战斗的人，应当小心自己不要成为怪物。当你远远凝视深渊时，深渊也在凝视你。”<BR>-弗雷德里希。尼采，《善恶的彼岸》，1886<LINE>一开始只有一个奇迹：元始珍珠的发现。珍珠的光芒，揭示了世界和创世的秘密，但片刻后你感到一个珍珠还不够。珍珠的光芒确实很温暖，但却断断续续，似是暗淡无光，犹若一粒火星。
 gadomancy.research_page.E_PORTAL_CREATOR.3=古老而黑暗的低声细语开始在你的思虑中弥漫开来。这声音比以前的要更大，也更坚定，这声音在揭示一条道路，一条不是用来走的道路，黑暗无边，却通向力量之上的最强之力，隐没于纯粹虚空之边际。你认为你知道这声音究竟在说什么，因为，你作为你的存在，已经触及了这力量的一角。现在你只需要知道，如何找到这不可见不可及的道路了。
-gadomancy.research_page.E_PORTAL_CREATOR.4=毫无意外的是，这道路的问题的解，就在那邪术方尖碑里。这古代机械包括了一个节点，而这节点却有足够的灵气，以维持一个小型的传送门的开启。通过修改复合源质换能器的工作方式，以模仿方尖碑的工作方式，你可以做到和方尖碑一样的vis重定向。<BR>这个新的核心和普通的随机核心不同，因为它需要放置在节点操纵仪上才能工作。
-gadomancy.research_page.E_PORTAL_CREATOR.6=要搭建门的框架，必须按照正常方式制作节点操纵仪，但要用重定向核心替换节点下方的常规随机化核心。虚空漫步者之门需要六种元始要素各150单位才能完成建造。<BR>建造完成后，必须在传送门周围的远古基座上四个邪术之眼，且节点操纵仪需要从法杖或手杖中抽取所有六种元始要素各120点才能开始工作。一旦门吸收了足够多的源质，最上方的节点将会变为传送门。
+gadomancy.research_page.E_PORTAL_CREATOR.4=毫无意外的是，这道路的问题的解，就在那邪术方尖碑里。这古代装置中各自包含一个节点，当有足够的Vis被导入时，就能将其拓宽成一个稳定的小型传送门。通过修改复合源质换能器的工作方式，以模仿方尖碑的工作方式，你可以做到和方尖碑一样的Vis重定向。<BR>这个新的核心和普通的随机核心不同，因为它需要放置在节点操纵仪上才能工作。
+gadomancy.research_page.E_PORTAL_CREATOR.6=要搭建门的框架，必须按照正常方式制作节点操纵仪，但要用重定向核心替换节点下方的常规随机化核心。虚空漫步者之门需要六种元始要素各150点Vis才能完成建造。<BR>建造完成后，必须在传送门周围的荒古基座上放置四个邪术之眼，且节点操纵仪需要从法杖或手杖中抽取六种元始要素各120点Vis才能开始工作。当所有条件满足时，邪术之眼会被消耗，迫使节点张开成为邪术传送门。
 gadomancy.research_page.E_PORTAL_CREATOR.8=第一眼望去，你认为它和邪术传送门很像，但靠近了看，你能感受到它强大的力量，而且很不稳定。你已经看到了结局：这个门绝不可能在一个实体通过后生还，所以你不可能再从这个门回来。步入虚空漫步者之门后，你感受到了一种奇怪的预感和启示，同时你感觉有几百双上古时代的眼睛在注视着你缓缓走向深渊……
 
 tc.research_name.GADOMANCY.BLOCK_PROTECTOR=虚弱力场发射器
@@ -130,11 +130,11 @@ gadomancy.research_page.E_DECO_BLOCKS.1=其中一些石头具有独特的性质�
 tc.research_name.GADOMANCY.GROWING=生长中的节点
 tc.research_text.GADOMANCY.GROWING=喂饱我西摩
 gadomancy.research_page.GROWING.1=这节点……与众不同。<BR>你之前确实认为充能节点是我们与所有Vis源头之间唯一的稳定连接，但这灵气节点似乎也十分稳定。为灵气节点充能会直接将Vis从其源头抽取到这个世界中，并将其分解为最纯净的原始要素。<BR>但是……这节点的行为确实和别的不一样。它看上去似乎在找什么……它看上去……躁动不安。这种行为在某些方面令人极度不安。
-gadomancy.research_page.GROWING.2=它究竟在找什么？就我有限的学识来说，这很像是饕餮节点，但是就是有什么事情令节点十分不安。
+gadomancy.research_page.GROWING.2=它究竟在找什么？就我有限的学识来说，这很像是一个饥饿的灵气节点，但总觉得有些令人非常不安的地方。
 
 tc.research_name.GADOMANCY.GROWING_AGGRESSION=侵略行为
 tc.research_text.GADOMANCY.GROWING_AGGRESSION=有人呼叫特斯拉
-gadomancy.research_page.GROWING_AGGRESSION.1=忽然，也不知从何而来，节点突然放出了巨大的能量球。<BR>这也许是因为灵气节点不稳定导致的vis流泄漏，并形成的能量弧。这些能量球似乎会被各种类似鲜活实体的物体吸引。<BR>你或许应该倒回去研究一下如何解决这个问题……
+gadomancy.research_page.GROWING_AGGRESSION.1=忽然，也不知从何而来，节点突然放出了巨大的能量球。<BR>这也许是因为灵气节点不稳定导致的Vis流泄漏，并形成的能量弧。这些能量球似乎会被各种类似鲜活实体的物体吸引。<BR>你或许应该倒回去研究一下如何解决这个问题……
 
 tc.research_name.GADOMANCY.GROWING_GROWTH=生长行为
 tc.research_text.GADOMANCY.GROWING_GROWTH=捉摸不定
@@ -147,36 +147,36 @@ gadomancy.research_page.GROWING_ATTACK.1=似乎生长中的节点不会欺负其
 
 tc.research_name.GADOMANCY.GROWING_GROWTHCLUE=生长的秘密
 tc.research_text.GADOMANCY.GROWING_GROWTHCLUE=解释清楚的生长
-gadomancy.research_page.GROWING_GROWTHCLUE.1=最终你终于弄清楚了节点生长背后掩藏的秘密和它潜在的危险！<LINE>以多种源质喂养的节点会变得稳定。若是只以一种源质喂养节点，节点最终会停止生长，变得不稳定，因为它已经过于饱和。<BR>它确实只能吸收纯净的源质。天域之华，晶化源质和魔豆只是弱物质化的vis而已，节点和它们的反应并不明显……
-gadomancy.research_page.GROWING_GROWTHCLUE.2=节点除了会吞噬天域之华外，它似乎还很喜欢小精灵和要素球。似乎最好的选择是拿节点来喂节点……然而这开销也太高了。<LINE>同时也伴随着巨大风险。节点越是饱和，其攻击也越频繁，伤害也越大。你现在开始思考，当节点完全饱和的时候会发生什么……
+gadomancy.research_page.GROWING_GROWTHCLUE.1=最终你终于弄清楚了节点生长背后掩藏的秘密和它潜在的危险！<LINE>以多种要素喂养的节点会变得稳定。若只反复用同一种要素喂养节点，节点最终会停止生长，变得不稳定，因为它已经过于饱和。<BR>不过它只接受纯净的要素。天域之华，晶化源质和魔豆只是弱物质化的Vis而已，节点和它们的反应并不明显……
+gadomancy.research_page.GROWING_GROWTHCLUE.2=节点除了会吞噬天域之华外，它似乎还很喜欢小精灵和要素球。似乎最好的选择是拿其他灵气节点来喂它……然而这开销也太高了。<LINE>同时也伴随着巨大风险。节点越是饱和，其攻击也越频繁，伤害也越大。你现在开始思考，当节点完全饱和的时候会发生什么……
 
-tc.research_name.GADOMANCY.AURA_CORE=魔灵核心
+tc.research_name.GADOMANCY.AURA_CORE=灵气核心
 tc.research_text.GADOMANCY.AURA_CORE=你周围的物质！
-gadomancy.research_page.AURA_CORE.1=那元始魔力所拥有的奇怪性质已困扰你多时了。它奇异的性质在你的脑海中时刻挥之不去。那魔力的性质与众不同：它不停地迸出元始能量的火花，不停地改变着颜色，这一切都使得其难以利用。在将它封印在晶化的奇金中后，它那近乎暴怒的脾气被遏制了，同时也变成了相当有用的东西：魔灵核心。
-gadomancy.research_page.AURA_CORE.3=和一开始的元始魔力不同，合成魔灵核心时，大部分元始能量都被去掉了。这使得魔灵核心对于周围环境的灵气异常敏感。将一个魔灵核心丢在不同的魔晶附近并以法杖激活魔晶，即可将核心封装在一层水晶之中，使得核心只亲和于一种元始源质。一共有六种互不相同的核心可以制作。<BR> 想要知道各种魔灵核心的作用，你需要制造魔灵核心并扫描它。
+gadomancy.research_page.AURA_CORE.1=那元始魔力所拥有的奇怪性质已困扰你多时了。它奇异的性质在你的脑海中时刻挥之不去。那魔力的性质与众不同：它不停地迸出元始能量的火花，不停地改变着颜色，这一切都使得其难以利用。在将它封印在晶化的奇金中后，它那近乎暴怒的脾气被遏制了，同时也变成了相当有用的东西：灵气核心。
+gadomancy.research_page.AURA_CORE.3=和一开始的元始魔力不同，合成灵气核心时，大部分元始能量都被去掉了。这使得灵气核心对于周围环境的灵气异常敏感。将一个灵气核心丢在不同的魔晶附近并以法杖激活魔晶，即可将核心封装在一层水晶之中，使得核心只亲和于一种元始要素。一共有六种互不相同的核心可以制作。<BR> 想要知道各种灵气核心的作用，你需要制造灵气核心并扫描它。
 
 tc.research_name.GADOMANCY.CLEAN_AURA_CORE=核心清理
 tc.research_text.GADOMANCY.CLEAN_AURA_CORE=犯错
-gadomancy.research_page.CLEAN_AURA_CORE.1=将魔灵核心变回原来的样子已经证明是极为简单的过程。将源质核心丢入特制的源质浴池中即可让过多的元始能量结晶自动脱落，全程不会损伤魔灵核心。
+gadomancy.research_page.CLEAN_AURA_CORE.1=将灵气核心变回原来的样子已经证明是极为简单的过程。将要素核心丢入特制的源质浴池中即可让过多的元始能量结晶自动脱落，全程不会损伤灵气核心。
 
-tc.research_name.GADOMANCY.AURA_PYLON=魔灵法柱
+tc.research_name.GADOMANCY.AURA_PYLON=灵气法柱
 tc.research_text.GADOMANCY.AURA_PYLON=扩散源质
-gadomancy.research_page.AURA_PYLON.1=魔灵法柱是个可以发挥火系魔灵核心特性的设备。这个设备可以让源质变得不稳定并蒸发到周围的灵气中。这个过程有点缓慢，而且源质也需要时间来达到最大浓度。当浓度足够时，这灵气就能影响周围的环境了。
-gadomancy.research_page.AURA_PYLON.4=在你完成了魔灵尖柱的组合之后，在其之下供奉（即丢弃）一块晶化源质。魔灵法柱将会吸收该晶化源质并调节出相应的灵气光团。一旦法柱顶部的光团颜色改变，那么就能将相应颜色的源质输入到法柱的底部。若要移除晶化源质，只需要接近魔灵尖柱，那块碎片会自动流进你的手中。<BR>至于从何得知不同源质的不同效果，你只能靠自己亲自动手实验了。
+gadomancy.research_page.AURA_PYLON.1=灵气法柱是个可以发挥火系灵气核心特性的设备。这个设备可以让源质变得不稳定并蒸发到周围的灵气中。这个过程有点缓慢，而且源质也需要时间来达到最大浓度。当浓度足够时，这灵气就能影响周围的环境了。
+gadomancy.research_page.AURA_PYLON.4=在你完成了灵气尖柱的组合之后，在其附近丢下一块所需要素的晶化源质。灵气法柱将会吸收该晶化源质并调节出相应的灵气光团。一旦法柱顶部的光团颜色改变，那么就能将相应颜色的源质输入到法柱的底部。若要移除晶化源质，只需要接近灵气尖柱，那块碎片会自动流进你的手中。<BR>至于从何得知不同源质的不同效果，你只能靠自己亲自动手实验了。
 
-tc.research_name.GADOMANCY.AURA_EFFECTS=魔灵之影响
+tc.research_name.GADOMANCY.AURA_EFFECTS=灵气效果
 tc.research_text.GADOMANCY.AURA_EFFECTS=那些扩散的源质究竟有何效果
-gadomancy.research_page.AURA_EFFECTS.1=大多数源质都有其独特的效果，但有些没有。不论如何，时刻保持一份源质各种效果的记录是个不错的主意。
+gadomancy.research_page.AURA_EFFECTS.1=大多数源质都有其独特的效果，但有些没有。不论如何，时刻保持一份各要素效果的记录是个不错的主意。
 
 tc.research_name.GADOMANCY.ARCANE_PACKAGER=奥术封包器
 tc.research_text.GADOMANCY.ARCANE_PACKAGER=把它们包起来！
 gadomancy.research_page.ARCANE_PACKAGER.1=在各种地牢，神庙和废墟中散布着大量被人称作战利品袋子的奇异物品。它们看上去坚实而轻盈，但打开后它的布衣会即刻消散，并留下大量珍贵的物品。甚至，有些从中掉落的物品看上去根本不可能装进去。<BR>进一步的研究揭开了这个谜团：这些袋子根本就不是布匹或者纤维材料制成的，而是用更稳定的Pannus源质编织而成的。
-gadomancy.research_page.ARCANE_PACKAGER.3=不仅如此，这些源质组成的纤维在有风之魔灵核心的压力影响下，会自发地与其它纤维织在一起，从而更好地贴合在一起，变得更加紧密。<BR>奥术封包器便是一台模仿Pannus源质自发织成布料的过程而设计出的机械。它可以织出一种小包裹，其外观与普通战利品袋子近乎一致。它们甚至可以伪装为普通的战利品袋。当然这个过程也可以用皮革和线还原，但这样还原出的产物看起来并不是很精美。
-gadomancy.research_page.ARCANE_PACKAGER.4=一个包裹最多能装九组物品，打开时包裹会自动解体，其中物品也会自动进入打开它的人的物品栏中。袋子甚至还可以装进别的袋子中。然而，风之魔灵核心对袋子的支撑有一定极限。袋子若做得太大，也许会压坏里面的袋子。为了避免这种情况，你需要调整封包器，让里面的物品掉出来，以释放压力。奥术封包器可接受红石信号控制。
+gadomancy.research_page.ARCANE_PACKAGER.3=不仅如此，这些源质组成的纤维在有风之灵气核心的压力影响下，会自发地与其它纤维织在一起，从而更好地贴合在一起，变得更加紧密。<BR>奥术封包器便是一台模仿Pannus源质自发织成布料的过程而设计出的机械。它可以织出一种小包裹，其外观与普通战利品袋子近乎一致。它们甚至可以伪装为普通的战利品袋。当然这个过程也可以用皮革和线还原，但这样还原出的产物看起来并不是很精美。
+gadomancy.research_page.ARCANE_PACKAGER.4=一个包裹最多能装九组物品，打开时包裹会自动解体，其中物品也会自动进入打开它的人的物品栏中。袋子甚至还可以装进别的袋子中。然而，风之灵气核心对袋子的支撑有一定极限。袋子若做得太大，也许会压坏里面的袋子。为了避免这种情况，你需要调整封包器，让里面的物品掉出来，以释放压力。奥术封包器可接受红石信号控制。
 
 tc.research_name.GADOMANCY.REVEALER=奇术视觉
 tc.research_text.GADOMANCY.REVEALER=看着那已经看到的东西
-gadomancy.research_page.REVEALER.1=在进一步研究揭示护目镜后，你最终创造出了一种新魔咒，可以为任何头盔赋予与揭示护目镜相同的效果。<BR>佩戴有此魔咒的头盔的玩家可直接看到灵气节点以及源质罐子中的源质数量。但这个附魔并不能带来vis减免。
+gadomancy.research_page.REVEALER.1=在进一步研究揭示护目镜后，你最终创造出了一种新魔咒，可以为任何头盔赋予与揭示护目镜相同的效果。<BR>佩戴有此魔咒的头盔的玩家可直接看到灵气节点以及源质罐子中的源质数量。但这个附魔并不能带来Vis减免。
 
 tc.research_name.GADOMANCY.ARMORDISGUISE=护甲伪装术
 tc.research_text.GADOMANCY.ARMORDISGUISE=让我们来玩玩吧！
@@ -224,9 +224,9 @@ tile.BlockStoneMachine.4.name=奥术封包器
 tile.BlockStoneMachine.5.name=关闭AI（WIP）
 tile.BlockStoneMachine.11.name=魔法柱
 tile.BlockStoneMachine.15.name=魔法柱
-tile.BlockAuraPylon.name=魔灵法柱
-tile.BlockAuraPylon.0.name=魔灵法柱
-tile.BlockAuraPylon.1.name=魔灵法柱拱顶石
+tile.BlockAuraPylon.name=灵气法柱
+tile.BlockAuraPylon.0.name=灵气法柱
+tile.BlockAuraPylon.1.name=灵气法柱拱顶石
 tile.BlockKnowledgeBook.name=知识之书
 tile.BlockEssentiaCompressor.name=源质冷凝器
 
@@ -238,16 +238,16 @@ gadomancy.auracore.blank=空
 
 gadomancy.aura.research.unlock=今,汝始知%s源质之功效.
 
-gadomancy.aura.effect.aer=制造加速气场
+gadomancy.aura.effect.aer=制造加速灵气
 gadomancy.aura.effect.alienis_0=附近的怪物
 gadomancy.aura.effect.alienis_1=将变得更加危险
 gadomancy.aura.effect.arbor_0=提升周围植物
 gadomancy.aura.effect.arbor_1=的生长速度
-gadomancy.aura.effect.auram_0=释放vis
-gadomancy.aura.effect.auram_1=到大气中
+gadomancy.aura.effect.auram_0=释放Vis
+gadomancy.aura.effect.auram_1=扩散到灵气中
 gadomancy.aura.effect.bestia=召唤野兽
 gadomancy.aura.effect.cognitio_0=授予更多有关
-gadomancy.aura.effect.cognitio_1=元始源质之知识
+gadomancy.aura.effect.cognitio_1=元始要素之知识
 gadomancy.aura.effect.exanimis=支援不死族
 gadomancy.aura.effect.fabrico=增强魔像
 gadomancy.aura.effect.gelum_0=冷却周围
@@ -281,25 +281,25 @@ gadomancy.aura.effect.victus_0=帮助小动物
 gadomancy.aura.effect.victus_1=更快成年
 gadomancy.aura.effect.vinculum_0=减慢来自生物的
 gadomancy.aura.effect.vinculum_1=行动
-gadomancy.aura.effect.vitium=散播腐败污染
+gadomancy.aura.effect.vitium=散播腐化
 gadomancy.aura.effect.aqua_0=帮助你
 gadomancy.aura.effect.aqua_1=水下呼吸
 gadomancy.aura.effect.terra_0=提升你的
 gadomancy.aura.effect.terra_1=抗性
 gadomancy.aura.effect.ordo_0=提供一个较弱的
-gadomancy.aura.effect.ordo_1=治疗效果
+gadomancy.aura.effect.ordo_1=治疗灵气
 gadomancy.aura.effect.motus=提高你的速度
 gadomancy.aura.effect.iter_0=让你进行
 gadomancy.aura.effect.iter_1=长途旅行
 gadomancy.aura.effect.sano_0=提供一个强力的
-gadomancy.aura.effect.sano_1=治疗效果
+gadomancy.aura.effect.sano_1=治疗灵气
 gadomancy.aura.effect.volatus=让我们跳得更高
 gadomancy.aura.effect.tutamen_0=显著提升
 gadomancy.aura.effect.tutamen_1=你的抗性
 gadomancy.aura.effect.fames=使你饥饿
 gadomancy.aura.effect.sensus=照亮黑夜
 gadomancy.aura.effect.perditio_0=制造一个
-gadomancy.aura.effect.perditio_1=虚弱气场
+gadomancy.aura.effect.perditio_1=虚弱灵气
 gadomancy.aura.effect.potentia=提升你的力量
 gadomancy.aura.effect.telum_0=大幅提升
 gadomancy.aura.effect.telum_1=你的力量
