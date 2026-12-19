@@ -2478,11 +2478,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAvQ.desc=要是不做好防护，某些�
 
 # Quest: Quit Exhaling Dusts
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAxw.name=§8§lQED（Quit Exhaling Dusts）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAxw.desc=QED可以制造的东西十分有限，我直接在此列举：%n%n卓越火炬： 防止怪物生成。%n末影采石场，及其配套的末影路标： 用于标记末影采石场的工作范围。 不同于采矿场，末影采石场会挖掘范围内的所有方块，是获取各种星球石头/泥土的最佳方式。%n末影熔岩泵： 用于在下界抽熔岩，延迟比较小。%n传输节点（能量）/（高能）： 传输RF，所以……没啥用。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAxw.desc=QED可以制造的东西十分有限，我直接在此列举：%n%n巨型火把： 防止怪物生成。%n末影采石场，及其配套的末影路标： 用于标记末影采石场的工作范围。 不同于采矿场，末影采石场会挖掘范围内的所有方块，是获取各种星球石头/泥土的最佳方式。%n末影熔岩泵： 用于在下界抽熔岩，延迟比较小。%n传输节点（能量）/（高能）： 传输RF，所以……没啥用。
 
 # Quest: Advanced Mob Protection
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAyA.name=§8§l进阶怪物防护
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAyA.desc=与奢华吊顶灯类似，卓越火炬也可以阻止怪物生成。不过，它的范围相当大，所以只要放置一根，或许就足够保护你的整个基地了。它的有效范围为水平方向半径64格，垂直方向上下各32格。%n%n[warn]但别忘了，怪物仍然可以跟着你回家！[/warn]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAyA.desc=与奢华吊顶灯类似，巨型火把也可以阻止怪物生成。不过，它的范围相当大，所以只要放置一根，或许就足够保护你的整个基地了。它的有效范围为水平方向半径64格，垂直方向上下各32格。%n%n[warn]但别忘了，怪物仍然可以跟着你回家！[/warn]
 
 # Quest: Graphene
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABig.name=§8§l石墨烯
@@ -4597,7 +4597,7 @@ betterquesting.quest.q6WN7XY8Qf6PNgWTy7RrBA.desc=有点贵，但能用来制作�
 
 # Quest: Tier 11 (UIV)
 betterquesting.quest.u-1Y-eQ-TLyw-WGi5EEnVA.name=§9§l§n第11阶段（UIV）
-betterquesting.quest.u-1Y-eQ-TLyw-WGi5EEnVA.desc=你已经享用了异星饼干，现在继续前进吧？%n%n欢迎来到UIV，一个有许多新的大机器可以玩的好阶段！一开始，这一级主要是解决你的DTPF催化剂问题，并解锁永恒线圈。之后，后期内容将在你面前展开，如诸神之锻炉，玻色-爱因斯坦凝聚态装置，以及黑洞压缩机。直到整合包的终点，你都需要使用这些大机器！%n%n此外还引入了一些QoL（生活质量）道具，比如样板输入镜像，Debug未定元解析器和魔导源质存储元件。%n%n你还会解锁戴森云和半稳定反物质稳定序列器，这是两种非常强大的发电方案。%n%n[note]中文wiki UIV阶段：  §1§n[url]https://gtnh.huijiwiki.com/p/94618[/url]§r[/note]
+betterquesting.quest.u-1Y-eQ-TLyw-WGi5EEnVA.desc=你已经享用了异星饼干，现在继续前进吧？%n%n欢迎来到UIV，一个有许多新的大机器可以玩的好阶段！一开始，这一级主要是解决你的DTPF催化剂问题，并解锁永恒线圈。之后，后期内容将在你面前展开，如诸神之锻炉，玻色-爱因斯坦凝聚态装置，以及黑洞压缩机。直到整合包的终点，你都需要使用这些大机器！%n%n此外还引入了一些QoL（生活质量）道具，比如样板输入镜像，Debug未定元解析器和奇术度量源质存储元件。%n%n你还会解锁戴森云和半稳定反物质稳定序列器，这是两种非常强大的发电方案。%n%n[note]中文wiki UIV阶段：  §1§n[url]https://gtnh.huijiwiki.com/p/94618[/url]§r[/note]
 
 # Quest: Fuwusion MK5
 betterquesting.quest.vLnSpTweSki3BaorBNQhxQ.name=§9§l§n核聚变，但是 MK-V
@@ -9373,7 +9373,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFoA.desc=氧气分配器从氧气收集�
 
 # Quest: Space Torches
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFoQ.name=太空火把
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFoQ.desc=普通火把不能在太空中工作，只能在氧气泡内区域工作。%n%n一种解决方案是荧石火把。 你还可以使用其他mod的灯和火炬之类的。 你可能需要3-5组这样的火把用来在挖掘矿脉时照明，除非你用矿机挖矿。%n%n还有就是使用夜视和卓越火炬或GregTech敌对生物驱逐器来驱赶怪物。但这些方法在官方服务器上都用不着，只要圈地，解除圈地就好了。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFoQ.desc=普通火把不能在太空中工作，只能在氧气泡内区域工作。%n%n一种解决方案是荧石火把。你还可以使用其他mod的灯和火炬之类的。开采矿脉时，你大概需要3-5组，除非你只打算用矿机。%n%n另一种选择是使用夜视，搭配巨型火把或GregTech的敌对生物驱逐器来驱赶怪物。但这些方法在官方服务器上都用不着，只要认领，然后取消认领区块就好了。
 
 # Quest: Moon Day and Night time
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFpQ.name=月球的白天和黑夜时间
@@ -12299,7 +12299,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAA_Q.desc=我有一个简单的想法。�
 
 # Quest: Essentia Filtering
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA_g.name=源质过滤
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA_g.desc=这个漂亮的小装置会帮你从炼金炉或坩埚中过滤出物品中蕴含的源质。一旦它接收到了任何一种类型源质，那么这个蒸馏器就只会接收这种源质，直到奥术蒸馏器其中的源质被全部提取完毕。你可以在炼金炉上方放置多个蒸馏器，多么方便啊。 最好蒸馏器数量可以对应正在炼金炉中物品的源质种类数。%n%n可使用标签锁定源质种类，否则每当蒸馏器再次被充满，其中很可能就是另一种源质了，这样就有可能堵塞你的源质管道。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA_g.desc=这个精巧的小装置会从炼金锅炉或坩埚中过滤源质。一旦接收到了任意一种类型的源质，在源质完全排空前，它就会只接受该类型的源质。你可以在炼金炉上方放置多个蒸馏器，而且我推荐你这么做。 尽量为炉中熔炼物品的每种源质类型各配备一个蒸馏器。%n%n最好用标签锁定源质类型，否则每当蒸馏器再次被充满，其中很可能就是另一种源质了，这样就有可能堵塞你的源质管道。
 
 # Quest: An Alternative to Torches
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA_w.name=火把的代替品
@@ -12604,7 +12604,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABBQ.desc=更多……我想要更多！ 
 
 # Quest: A Silverwood Wand at Last
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABBw.name=最后，一柄银树法杖
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABBw.desc=我尝试把巫妖之骨和这个银树杖柄结合在一起。结果在几秒钟内它们就化成了一堆灰烬。我想我需要一种更好的魔导介质。 暮色森林的九头蛇有很强的再生能力-能再生整颗头颅！ 她的血液里面一定含有大量的魔力。我想我们需要一点来完成我们的银树法杖。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABBw.desc=我尝试把巫妖之骨和这个银树杖柄结合在一起。结果：一堆灰烬。它在几秒钟内就化为了尘土。我需要更好的导体。暮色森林的九头蛇有很强的再生能力-能再生整颗头颅！她的血液里面一定含有大量的魔力。我想我们需要一点来完成我们的银树法杖。
 
 # Quest: Creating a Better Wand
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABCQ.name=创造更好的法杖
@@ -15156,8 +15156,8 @@ betterquesting.quest.xTkeDXIZSlmRkde8LZgzLw.name=§b§l合成新玩法：粒子�
 betterquesting.quest.xTkeDXIZSlmRkde8LZgzLw.desc=§b束流合成器§r可以用两种粒子束输入来合成物品。如果你熟悉§b束流靶室§r，原理是跟那个一样的——只不过这里用的是两束粒子，不是一束。%n%n每个合成配方都需要两种粒子。你必须凑够两种粒子的数量才能完成合成。束流合成器里的进度只跟你已输入的粒子数量有关，但整个过程中会一直耗电。%n%n[note]也就是说，合成速度只取决于你送粒子的快慢，所以 WAILA 显示的进度估算多半不准。[/note]%n%n中途暂停送粒子也没问题！机器在等待更多粒子时会继续耗电，但已经合成的进度不会丢。%n%n[note]如果某一种粒子已经送够了，再继续送这种粒子也不会影响合成进度。[/note]
 
 # Quest: Thaumometric Essentia Cell
-betterquesting.quest.xdiDnTdpTgW6POwCuDlPgg.name=§9§l§n魔导源质存储元件
-betterquesting.quest.xdiDnTdpTgW6POwCuDlPgg.desc=经过对第四维度的研究，你终于发现了获取无限源质的方法。魔导源质存储元件是你从这个无穷无尽的源泉中提取源质的工具--把它想象成你的无限魔力信用卡吧！
+betterquesting.quest.xdiDnTdpTgW6POwCuDlPgg.name=§9§l§n奇术度量源质存储元件
+betterquesting.quest.xdiDnTdpTgW6POwCuDlPgg.desc=经过对第四维度的研究，你终于发现了获取无限源质的方法。奇术度量源质存储元件是你从这个无穷无尽的源泉中提取源质的工具--把它想象成你的无限魔力信用卡吧！
 
 # Quest: Creative Mana Tablet
 betterquesting.quest.ykz6BsyOTl2m_xfS28ofXA.name=§4§l§n创造魔力石板

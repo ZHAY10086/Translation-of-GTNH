@@ -913,7 +913,7 @@ tc.research_page.ASPECTS.3=只需将光标悬停在该物品上并按住潜行�
 tc.research_name.NODES=灵气和节点
 tc.research_text.NODES=魔法无所不在
 tc.research_page.NODES.1=§5灵气§0是笼罩世界的魔法能量。其源头未明。有些人相信灵气是活物积累的生命力，而有些人则倾向于认为它仅仅不过是一种从某些地方渗出的能量。后一种观点似乎更具可能：因为人们经常发现灵气环绕于一种汇聚着神秘能量的§5“灵气节点”§0周围。<BR>每一个“灵气节点”都容纳了一定数量蕴含一种或数种源质的魔法能量。多数节点蕴含的是一些§5元始要素§0，但某些稀有节点会蕴含§5复合要素§0。
-tc.research_page.NODES.2=奇术使能按其所需对灵气节点中的源质加以利用，而最简单的途径便是使用法杖。<BR>被奇术使开发利用后的灵气也被称为魔导力vis，或简称魔力。<LINE>肉眼难以发现灵气节点，但节点发出的微弱光线会暴露它存在的位置。使用§5奇术测量仪§0则能够清晰地看见节点，让它更加容易被找到。<BR>§4重要信息：§0在抽取节点时务必谨慎小心。当彻底抽干节点中某一类源质时会有小几率使得该源质彻底消失从而损害到节点的完整性。
+tc.research_page.NODES.2=奇术使能按其所需对灵气节点中的要素加以利用，而最简单的途径便是使用法杖。<BR>以这种方式收集的能量被称为Vis。<LINE>灵气节点很难用肉眼看到，但微弱的光芒常常会暴露它们的存在。使用§5奇术测量仪§0则能够清晰地看见节点，让它更加容易被找到。<BR>§4重要信息：§0在抽取节点时务必谨慎小心。当彻底抽干节点中某一类要素时会有小几率使得该源质彻底消失从而损害到节点的完整性。
 tc.research_page.NODES.3=<BR>如果其蕴含的Vis都消失了那么节点本身也可能会消失。<LINE>好在节点中的Vis会缓慢地自行恢复，如果妥善管理，足以供应明智的奇术使所需。
 #
 tc.research_name.ORE=矿石
@@ -980,7 +980,7 @@ tc.research_page.GOGGLES.1=基于奇术测量仪的原理，你将它的功能�
 #
 tc.research_name.THAUMIUM=魔法冶金
 tc.research_text.THAUMIUM=当金属遇见魔法
-tc.research_page.THAUMIUM.1=人们已经证实应用奇术的理论能够轻易地处理金属材料。你首次的相关实验就发现了奇金锭。<BR>奇金锭是向普通的金属材料灌注天然魔力得到的产物。相比铁，它更坚硬，也更具附魔亲和力。<BR>这种金属广泛用于制造更高级的魔导设备。<BR>也可以用它使用惯常的合成方法制作出相应的工具，武器和装备。
+tc.research_page.THAUMIUM.1=金属已被证明很容易通过奇术原理进行操控。你首次的相关实验就发现了奇金。<BR>奇金是向普通的金属材料灌注原始魔法能量得到的产物。相比铁，它更坚硬，也更具附魔亲和力。<BR>这种金属广泛用于制造更高级的奇术设备。<BR>也可以用它使用惯常的合成方法制作出相应的工具，武器和装备。
 #
 tc.research_name.NITOR=闪耀之光
 tc.research_text.NITOR=永恒的花火
@@ -996,7 +996,7 @@ tc.research_page.HUNGRYCHEST.1=只要物品落在附近，饕餮箱子便能自�
 #
 tc.research_name.CAP_gold=金杖端
 tc.research_text.CAP_gold=高调做事
-tc.research_page.CAP_gold.1=金是比铁更好的魔导介质，使用金杖端的法杖在引导Vis时不会有损失。
+tc.research_page.CAP_gold.1=金是远比铁优越的聚焦媒介，用这种材料封端的法杖在引导Vis时不会有损失。
 #
 tc.research_name.CAP_thaumium=奇金杖端
 tc.research_text.CAP_thaumium=奇金法杖核心
@@ -1305,7 +1305,7 @@ tc.research_name.COREUSE=魔像核心：使用
 tc.research_text.COREUSE=嗒嗒点击
 tc.research_page.COREUSE.1=正如空置核心，安装这种核心的魔像也能够从绑定容器中取出物品，但当它们到达目标位置后会尝试使用该物品而非将其放下。<BR>他们将类似玩家左击/右击那样对指定的位置/方块使用物品—你可以指定是何种物品。<BR>你可以打开魔像的界面，如愿地指定魔像只取走你指定的物品而忽略其他物品。
 tc.research_page.COREUSE.2=如果该魔像并未与任何容器绑定，它会试图模仿玩家空手点击对应目标的效果。<LINE>你可以在潜行时设定它使用左击还是右击。<BR>你还可以设定它仅仅对空气方块点击而非对方块。
-tc.research_page.COREUSE.3=      §n风之升级解锁§r<IMG>thaumcraft:textures/items/golem_upgrade_air.png:0:0:255:255:0.0625</IMG>该升级会提示魔像执行点击的速率。
+tc.research_page.COREUSE.3=      §n风之升级已解锁§r<IMG>thaumcraft:textures/items/golem_upgrade_air.png:0:0:255:255:0.0625</IMG>该升级会提示魔像执行点击的速率。
 #
 tc.research_name.COREFILL=魔像核心：填充
 tc.research_text.COREFILL=肥水不流外人田
@@ -1314,7 +1314,7 @@ tc.research_page.COREFILL.1=安装这种核心的魔像能够在标记的容器�
 tc.research_name.COREHARVEST=魔像核心：收获
 tc.research_text.COREHARVEST=魔像农夫
 tc.research_page.COREHARVEST.1=安装这种核心的魔像并不需要与容器绑定。他们会搜寻可收获的小麦，甘蔗或者其他常见农作物并收获它们。收获后的作物会被扔在地上，因此必须使用其他方式收回这些收获后的作物。<BR>不幸的是它们还没聪明到学会自动冲洗播种收获过的作物，但你相信再经过一点儿调试工作，你最终能够修复这个bug。
-tc.research_page.COREHARVEST.2=     §n秩序升级解锁特性§r<IMG>thaumcraft:textures/items/golem_upgrade_order.png:0:0:255:255:0.0625</IMG>安装秩序升级的收获魔像将学会如何自动重新播种收获过的作物。如果收获作物时没有掉落可以播种的种子或者幼苗，则会播种失败。
+tc.research_page.COREHARVEST.2=     §n秩序升级已解锁§r<IMG>thaumcraft:textures/items/golem_upgrade_order.png:0:0:255:255:0.0625</IMG>安装秩序升级的收获魔像将学会如何自动重新播种收获过的作物。如果收获作物时没有掉落可以播种的种子或者幼苗，则会播种失败。
 #
 tc.research_name.CORELUMBER=魔像核心：砍伐
 tc.research_text.CORELUMBER=魔像樵夫
@@ -1323,7 +1323,7 @@ tc.research_page.CORELUMBER.1=类似收获魔像，伐木魔像也不需要与�
 tc.research_name.COREGUARD=魔像核心：守卫
 tc.research_text.COREGUARD=守卫主人的财富
 tc.research_page.COREGUARD.1=安装这种核心的魔像就像守卫一样会攻击范围内的任何敌对生物。<BR>你认为再经过一些小的调修你就能够让这种魔像能够对攻击目标更具选择性，但现在它会攻击除了苦力怕外的一切敌对生物。
-tc.research_page.COREGUARD.2=     §n秩序升级解锁特性§r<IMG>thaumcraft:textures/items/golem_upgrade_order.png:0:0:255:255:0.0625</IMG>安装这种升级的守卫魔像能够设定特定的攻击目标。这种魔像不仅仅只能攻击敌对生物，还能在更大类型范围的生物里更灵活地设定目标。
+tc.research_page.COREGUARD.2=     §n秩序升级已解锁§r<IMG>thaumcraft:textures/items/golem_upgrade_order.png:0:0:255:255:0.0625</IMG>安装这种升级的守卫魔像能够设定特定的攻击目标。这种魔像不仅仅只能攻击敌对生物，还能在更大类型范围的生物里更灵活地设定目标。
 #
 tc.research_name.COREBUTCHER=魔像核心：屠宰
 tc.research_text.COREBUTCHER=血腥旮旯
@@ -1332,7 +1332,7 @@ tc.research_page.COREBUTCHER.1=这种核心是标准的守卫核心的强化版�
 tc.research_name.CORELIQUID=魔像核心：移液
 tc.research_text.CORELIQUID=向蓄水槽里填充液体
 tc.research_page.CORELIQUID.1=安装了这种核心的魔像会努力保证与其绑定的液体容器内存满指定的液体。<BR>你可以打开魔像的界面，如愿设定魔像蓄水槽中应该存入的特定液体类型，并为魔像提供一个液体容器（比如水桶）。其他类型的液体将会被忽略。<BR>管魔像在拾取世界中液体方块时会始终携带满桶量(1000mb)，但受限于材料，每样物品，它们仅仅能携带100mb的液体。
-tc.research_page.CORELIQUID.2=    §n魔像升级：混沌解锁§r<IMG>thaumcraft:textures/items/golem_upgrade_entropy.png:0:0:255:255:0.0625</IMG>若安装此升级，魔像将优先尝试拾取范围内最远的您标记的流体方块。这将使其能够清空整个液体池子，而不仅仅是您标记的那个方块。<BR>其搜索范围仅限于视野范围内，且距离是根据实际搜索到目标方块所经过的方块数量计算，而非直线距离。
+tc.research_page.CORELIQUID.2=    §n魔像升级：混沌已解锁§r<IMG>thaumcraft:textures/items/golem_upgrade_entropy.png:0:0:255:255:0.0625</IMG>若安装此升级，魔像将优先尝试拾取范围内最远的您标记的流体方块。这将使其能够清空整个液体池子，而不仅仅是您标记的那个方块。<BR>其搜索范围仅限于视野范围内，且距离是根据实际搜索到目标方块所经过的方块数量计算，而非直线距离。
 #
 tc.research_name.CORESORTING=魔像核心：排序
 tc.research_text.CORESORTING=让一切都井井有条
@@ -1341,10 +1341,10 @@ tc.research_page.CORESORTING.1=这种核心的效果类似空白核心，但有�
 tc.research_name.COREFISHING=魔像核心：垂钓
 tc.research_text.COREFISHING=海屋独家销售
 tc.research_page.COREFISHING.1=这种核心让魔像为你的晚餐而垂钓。<BR>为发挥最佳效果魔像需要放在露天的深水边。<BR>魔像的力量决定垂钓速度。<BR>
-tc.research_page.COREFISHING.2=      §n魔像升级：风解锁§r<IMG>thaumcraft:textures/items/golem_upgrade_air.png:0:0:255:255:0.0625</IMG>装有这种升级的魔像有小几率能一次抓到不止一条鱼。
-tc.research_page.COREFISHING.3=      §n魔像升级：火解锁§r<IMG>thaumcraft:textures/items/golem_upgrade_fire.png:0:0:255:255:0.0625</IMG>安装这种升级的魔像会自动烹饪它抓住的鱼。
-tc.research_page.COREFISHING.4=     §n魔像升级：秩序解锁§r<IMG>thaumcraft:textures/items/golem_upgrade_order.png:0:0:255:255:0.0625</IMG>秩序升级会提高钓到大鱼的概率。
-tc.research_page.COREFISHING.5=    §n魔像升级：混沌解锁§r<IMG>thaumcraft:textures/items/golem_upgrade_entropy.png:0:0:255:255:0.0625</IMG>混沌升级会减少钓到廉价物品的概率。
+tc.research_page.COREFISHING.2=      §n魔像升级：风已解锁§r<IMG>thaumcraft:textures/items/golem_upgrade_air.png:0:0:255:255:0.0625</IMG>装有这种升级的魔像有小几率能一次抓到不止一条鱼。
+tc.research_page.COREFISHING.3=      §n魔像升级：火已解锁§r<IMG>thaumcraft:textures/items/golem_upgrade_fire.png:0:0:255:255:0.0625</IMG>安装这种升级的魔像会自动烹饪它抓住的鱼。
+tc.research_page.COREFISHING.4=     §n魔像升级：秩序已解锁§r<IMG>thaumcraft:textures/items/golem_upgrade_order.png:0:0:255:255:0.0625</IMG>秩序升级会提高钓到大鱼的概率。
+tc.research_page.COREFISHING.5=    §n魔像升级：混沌已解锁§r<IMG>thaumcraft:textures/items/golem_upgrade_entropy.png:0:0:255:255:0.0625</IMG>混沌升级会减少钓到廉价物品的概率。
 #
 tc.research_name.COREALCHEMY=魔像核心：炼金
 tc.research_text.COREALCHEMY=移动源质
@@ -1433,8 +1433,8 @@ tc.research_text.ARCANESTONE=魔力强化的建筑材料
 tc.research_page.ARCANESTONE.1=奥术石材是多种复杂的奇术构造的建筑材料。它是一种被火之元素灼烤，被地之元素强化的石材。
 #
 tc.research_name.INFUSION=注魔
-tc.research_text.INFUSION=魔力聚变
-tc.research_page.INFUSION.1=奥术合成和炼金术能达到的层度也就到此为止了。为了获得更好的东西你需要创造出更强大的魔导设备。<BR>注魔合成能够向单件物品中灌注魔力和来自其他物品的特性。比方说，你能够将风之Vis以及羽毛灌注入普通石头来得到一种非常轻盈的石材。<BR>奇术中通常很难有既轻松又简单的内容。搭建注魔台前你需要做如下准备：符文矩阵，奥术基座，以及足够数量的源质。
+tc.research_text.INFUSION=神秘融合
+tc.research_page.INFUSION.1=奥术合成和炼金术的作用终究有限。要创造真正强大的神秘物品，还需要更好的方法。<BR>注魔合成能够向单件物品中灌注魔法能量和来自其他物品的特性。比方说，你能够将§6Aer§0 Vis以及羽毛灌注入普通石头来得到一种非常轻盈的石材。<BR>奇术中通常很难有既轻松又简单的内容。搭建注魔台前你需要做如下准备：符文矩阵，奥术基座，以及以要素形式存在的充足魔法供应。
 tc.research_page.INFUSION.2=当你将符文矩阵正确地放置在一个名为注魔祭坛的奇术构造上后，便能够开始进行注魔合成。<BR>符文矩阵下方，坐落于正中的基座是你用于放置被注魔物品的地方。你还需要环绕祭坛放置一些基座来放置被灌注的材料。最后你还需要在附近放置一些盛放了源质的罐子或者其他类似的Vis存储容器。<BR>当一切就绪，你需要使用法杖点击符文矩阵来开始注魔过程。<BR>在这个过程的第一阶段，注魔祭坛将会从附近吸取所需的源质。
 tc.research_page.INFUSION.3=若没有足够的源质供应，注魔过程会中断 - 后文将会对这种你不希望发生的情况做进一步的阐释。<BR>当所有需求的源质被灌入目标物品后，才能开始吸收被灌注的其他物品的源质。仅当这些都完成后注魔才能顺利完成。<LINE>注魔合成并非毫无风险。其完整的过程实质上是把庞杂的魔法能量强制集中到单独的物品中，在这种情况下往往会发生一些不可预知的事情：<BR>
 tc.research_page.INFUSION.4=比较常见的意外包括注魔过载被基座中断掉，产生咒波等，但也可能遭遇一些闻所未闻的灾难事件。<BR>由于魔力缺乏，物品掉落等未解决的问题导致而的注魔时间延迟越久，就越发有可能发生糟糕的事情。<BR>可以有多种途径来减少这些意外的影响。首先你应该尽可能对称地布置注魔祭坛 - 一定要确保你放置的基座对侧有以祭坛为原点对称的基座与之平衡。当放置被灌注材料时，也需要尽可能保证放置位置对称与平衡。
