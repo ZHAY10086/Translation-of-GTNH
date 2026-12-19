@@ -214,11 +214,11 @@ emt.text.Thaumium Chainsaw=你发现了一个将奇金融入钻石电锯的方�
 
 emt.rsname.Electric Goggles=电子揭示护目镜
 emt.tag.Electric Goggles=两侧的顶尖技术
-emt.text.Electric Goggles=你已发现了一种用纯电子设备观测灵气的方法,这意味着你不必再消耗奇术的能量.你现在可以制作出一副能被充电的揭示护目镜,你能像之前那样用它观测节点.为了给电路提供空间并保护敏感的 Vis 感知电路你需要一个钻石头盔,这也提供了额外的护甲保护.
+emt.text.Electric Goggles=你已发现了一种用纯电子设备观测灵气的方法,这意味着你不必再消耗奇术的能量.你现在可以制作出一副能被充电的揭示护目镜,你能像之前那样用它观测节点.为了给电路提供空间并保护敏感的Vis感知电路你需要一个钻石头盔,这也提供了额外的护甲保护.
 
 emt.rsname.Nanosuit Goggles of Revealing=纳米揭示护目镜
 emt.tag.Nanosuit Goggles of Revealing=高级眼部防护
-emt.text.Nanosuit Goggles of Revealing=你已发现了一种无需移动太多就能将你之前的Vis感应器融入纳米头盔的方法.通过给纳米头盔注魔,你将能用它看见灵气节点.在这个魔法过程中,夜视用的控制芯片被用于代替吸收多余魔法能量的电容和 Vis 感应微芯片.以防你不小心关闭了夜视.
+emt.text.Nanosuit Goggles of Revealing=你已发现了一种无需移动太多就能将你之前的Vis感应器融入纳米头盔的方法.通过给纳米头盔注魔,你将能用它看见灵气节点.在这个魔法过程中,夜视用的控制芯片被用于代替吸收多余魔法能量的电容和Vis感应微芯片.以防你不小心关闭了夜视.
 
 emt.rsname.Quantum Goggles of Revealing=量子揭示护目镜
 emt.tag.Quantum Goggles of Revealing=更高级的双重保护
@@ -234,7 +234,7 @@ emt.text.Diamond Omnitool=铁制钻锯的发现让你试着将同样的结合用
 
 emt.rsname.Thaumium Omnitool=奇金钻锯
 emt.tag.Thaumium Omnitool=奇金复合工具
-emt.text.Thaumium Omnitool=在创作了钻石钻锯和铁钻锯之后,下一步就是用在奇术材料上了.不幸的是,这不是一个容易事,你发现了一种结合奇金电钻和奇金电锯的方法,而得到了一个有挖矿和砍树能力的工具.这些工具已被注入 Vis.你不确定下次注入时将会发生什么.
+emt.text.Thaumium Omnitool=在创作了钻石钻锯和铁钻锯之后,下一步就是用在奇术材料上了.不幸的是,这不是一个容易事,你发现了一种结合奇金电钻和奇金电锯的方法,而得到了一个有挖矿和砍树能力的工具.这些工具已被注入Vis.你不确定下次注入时将会发生什么.
 
 emt.rsname.Explosion Focus=法杖核心：爆炸
 emt.tag.Explosion Focus=请在开阔处使用
@@ -250,7 +250,7 @@ emt.text.Shield Focus=通过对便携式洞穴的试验,你已发现了更多关
 
 emt.rsname.Wand Focus: Maintenance=奇术维护
 emt.tag.Wand Focus: Maintenance=有了魔法谁还需要工具箱？
-emt.text.Wand Focus: Maintenance=在深入研究了设备的机械特性之后,你终于做到了,发现了一种可以在修理中使用 Vis 的方法.<BR>在纯粹的进步面前,几座爆炸的超净间算什么?现在你可以摆脱那些卑鄙的世俗工具了...
+emt.text.Wand Focus: Maintenance=在深入研究了设备的机械特性之后,你终于做到了,发现了一种可以在修理中使用Vis的方法.<BR>在纯粹的进步面前,几座爆炸的超净间算什么?现在你可以摆脱那些卑鄙的世俗工具了...
 
 emt.rsname.Potentia Generator=能量源质发电机
 emt.tag.Potentia Generator=利用源质来发电
@@ -310,7 +310,7 @@ emt.text.Supercharged Mjolnir=在对各个世界和维度中的地牢进行探�
 
 emt.rsname.Industrial Wand Charging Station=工业法杖充能站
 emt.tag.Industrial Wand Charging Station=用工业的方式为你的法杖充能
-emt.text.Industrial Wand Charging Station=你已试着将法杖充能基座和强大的UU物质结合起来.结果得到了一个能复制法杖上要素 Vis 的机器,回复法杖上每种要素 1 点 Vis 将消耗50000EU.
+emt.text.Industrial Wand Charging Station=你已试着将法杖充能基座和强大的UU物质结合起来.结果得到了一个能复制法杖上要素Vis的机器,回复法杖上每种要素1点Vis将消耗50000 EU.
 
 emt.rsname.Compressed Solars=压缩太阳能发电机
 emt.tag.Compressed Solars=增加发电效率!
@@ -389,11 +389,11 @@ emt.tag.Electric Hoe of Growth=惊人的自然力量
 emt.text.Electric Hoe of Growth=你试着升级你的句芒锄.现在它对土地和植物就像之前的句芒锄一样工作.<BR><BR>然而,对你来说这个工具里的魔力过于强力难以全部转为使用一般电力的性能,在它用坏前你还会有几次使用的次数,它是可充电的.
 
 emt.rsname.Wand Focus: Charging=法杖核心：充电
-emt.tag.Wand Focus: Charging=从电力到 Vis
-emt.text.Wand Focus: Charging=你意识到你总是随身带着一支法杖和你的电子设备.但有时,你用光了电子工具里的电.因此你做出了这个核心.它很简单也很实用,将法杖中的 Vis 转化为普通的电力来给物品充电.
+emt.tag.Wand Focus: Charging=从电力到Vis
+emt.text.Wand Focus: Charging=你意识到你总是随身带着一支法杖和你的电子设备.但有时,你用光了电子工具里的电.因此你做出了这个核心.它很简单也很实用,将法杖中的Vis转化为普通的电力来给物品充电.
 
 emt.rsname.Wand Focus: Wand Charging=法杖核心：化魔
-emt.tag.Wand Focus: Wand Charging=从电力到 Vis
+emt.tag.Wand Focus: Wand Charging=从电力到Vis
 emt.text.Wand Focus: Wand Charging=你发现了一种方法利用工业充能站的能力并将其嵌入法杖核心,逆转原有的过程.现在它会从物品中抽取电力给你的法杖充能,尽管消耗率很高.此外,你意识到你需要一整套符文护甲才能启动法杖充能的过程.
 
 emt.rsname.Inventory Charging Ring=物品充能指环
@@ -416,7 +416,7 @@ emt.text.Feather Wings=把羽毛黏上硬纸板再做成翅膀的形状听着是
 
 emt.rsname.Thaumium Reinforced Wings=奇金强化羽翼
 emt.tag.Thaumium Reinforced Wings=好多了
-emt.text.Thaumium Reinforced Wings=注入 Vis 的奇金锭是众所周知的.因此,用奇金锭来强化你的纸板翼是个好主意.按住空格键会将你推得更高,如果一直按住则会缓慢下降.潜行则会快速下降.摔落伤害减免:50%.
+emt.text.Thaumium Reinforced Wings=注入Vis的奇金锭是众所周知的.因此,用奇金锭来强化你的纸板翼是个好主意.按住空格键会将你推得更高,如果一直按住则会缓慢下降.潜行则会快速下降.摔落伤害减免:50%.
 
 emt.rsname.Nanosuit Wings=纳米羽翼
 emt.tag.Nanosuit Wings=纳米大法好!

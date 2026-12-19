@@ -210,8 +210,8 @@ enchantment.ttinkerer:valiance=英勇
 
 
 # WAND COMPONENTS
-item.Wand.ICHOR.cap=灵宝杖端
-item.Wand.ICHORCLOTH.rod=灵布包层银树杖柄
+item.Wand.ICHOR.cap=灵宝点缀的
+item.Wand.ICHORCLOTH.rod=灵布包层银树
 
 # RESEARCH
 ttresearch.prefix=[TT]
@@ -419,8 +419,8 @@ ttresearch.page.FOCUS_HEAL.0=你知道岩精携有一种能够诱发瘟病的核
 # -- WAND FOCUS: ENDER RIFT
 ttresearch.name.FOCUS_ENDER_CHEST=法杖核心： 末影裂痕
 ttresearch.lore.FOCUS_ENDER_CHEST=对第四维度的打包
-ttresearch.page.FOCUS_ENDER_CHEST.0=将便携式洞穴与魔力手镜融合，你做出一种能够用末影力量撕裂空间的法杖核心，使得你能够随时远距离打开自己的末影箱子。
-ttresearch.page.FOCUS_ENDER_CHEST.ES=通过将魔力手镜和便携式洞穴核心结合，你做出了一个能产生撕裂出末影裂痕的核心，让你能远距离使用末影箱子。 <BR> Shift右击末影箱子将核心设定为它的颜色，或shift右击黑曜石块设定为原版的末影箱。
+ttresearch.page.FOCUS_ENDER_CHEST.0=将便携式洞穴与魔法手镜融合，你做出一种能够用末影力量撕裂空间的法杖核心，使得你能够随时远距离打开自己的末影箱子。
+ttresearch.page.FOCUS_ENDER_CHEST.ES=通过将魔法手镜和便携式洞穴核心结合，你做出了一个能产生撕裂出末影裂痕的核心，让你能远距离使用末影箱子。 <BR> Shift右击末影箱子将核心设定为它的颜色，或shift右击黑曜石块设定为原版的末影箱。
 
 # -- CURSED SPIRIT'S BLADE
 ttresearch.name.BLOOD_SWORD=咒灵之剑

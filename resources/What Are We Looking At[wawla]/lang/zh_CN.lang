@@ -194,7 +194,7 @@ description.enchantment.artifice.resistance=An armour enchantment which provides
 description.enchantment.repair=使物品随着时间的推移修复耐久。此附魔有两个等级，第二级以更快的速度恢复耐久。此附魔可用于武器、法杖核心和别的工具，但不包括剪刀。
 description.enchantment.haste=移动速度提升。此附魔有三个等级，速度依次递增。
 description.enchantment.potency=提升法术效果。此附魔有三个等级，提升效果依次递增。此附魔只能用于法杖核心并且根据核心的类型提升不同的效果。
-description.enchantment.frugal=降低使用法杖核心消耗的 Vis 数量。此附魔有三个等级，减免效果依次递增。此附魔只能用于法杖核心。
+description.enchantment.frugal=降低使用法杖核心消耗的Vis数量。此附魔有三个等级，减免效果依次递增。此附魔只能用于法杖核心。
 description.enchantment.wandfortune=此附魔很像时运附魔，能够在采集物品时增加产量，此附魔有三个等级，获得额外产量几率依次递增。此附魔只能用于法杖核心。
 
 #Thaumic Tinkerer Enchantment Descriptions

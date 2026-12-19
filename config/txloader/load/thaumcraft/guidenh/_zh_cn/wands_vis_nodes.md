@@ -134,11 +134,11 @@ Salis Arcana 提供了**杖端与杖柄／杖芯替换**研究,NEI 中可以查�
 
 饕餮节点、天域碎片和充能蜂提供了培育或定制节点的途径,适合建立长期供能来源.
 
-## 纤毛菇、元始蘑菇与要素球
+## Vis 蘑菇、元始蘑菇与要素球
 
-<ItemLink id="Thaumcraft:blockCustomPlant:5" showIcon="left" />是奇术工艺的纤毛菇,也是制作<ItemLink id="thaumicbases:ashroom" showIcon="left" />的原料.**能够在成熟收获时产出 Vis 球的是元始蘑菇**,需要区分这两种植物.
+<ItemLink id="Thaumcraft:blockCustomPlant:5" showIcon="left" />是奇术工艺的 Vis 蘑菇,也是制作<ItemLink id="thaumicbases:ashroom" showIcon="left" />的原料.**能够在成熟收获时产出 Vis 球的是元始蘑菇**,需要区分这两种植物.
 
-元始蘑菇的炼金配方以纤毛菇为催化物,使用<ItemImage id='aspectrecipeindex:aspect:1:{Aspect:"perditio"}' scale="0.75" />混沌与<ItemImage id='aspectrecipeindex:aspect:1:{Aspect:"messis"}' scale="0.75" />作物要素；<br>
+元始蘑菇的炼金配方以 Vis 蘑菇为催化物,使用<ItemImage id='aspectrecipeindex:aspect:1:{Aspect:"perditio"}' scale="0.75" />混沌与<ItemImage id='aspectrecipeindex:aspect:1:{Aspect:"messis"}' scale="0.75" />作物要素；<br>
 具体数量可在 NEI 和对应研究中查看.成熟后左键打破植株,会掉落植株本身与 8～20 个随机元始要素的要素球,每个球提供 1 Vis,植株可以重新种植.
 
 元始蘑菇需要生长时间,下方有完整方块支撑,上方光照至少为 9.<br>
@@ -341,7 +341,7 @@ NH 的节点记录功能可以帮助管理已经扫描过的节点,默认可用 
 | 节点有 Vis,法杖却抽不出来 | 检查是否为复合要素、缸中节点或已经转换的充能节点 |
 | 节点一直恢复得很慢 | 检查质量、稳定器影响与邻近节点；凋零质量不会自然恢复 |
 | 完成防护术,节点仍被抽干 | 检查是否潜行抽取,或使用普通木质、铁杖端等低质量部件 |
-| 种了纤毛菇,没有得到 Vis 球 | 纤毛菇是原料,需要元始蘑菇成熟后收获,并让有容量的法杖吸收球 |
+| 种了 Vis 蘑菇,没有得到 Vis 球 | Vis 蘑菇是原料,需要元始蘑菇成熟后收获,并让有容量的法杖吸收球 |
 | 天域碎片设了容量,法杖仍抽不到 Vis | 容量不是当前储量,先提供完整的 Centi-Vis 供能 |
 | 人工节点封装后比预想小 | 封装采用当时已充入的要素量,应在封装前检查实际储量 |
 | 充能蜂培养的节点要素不均衡 | 效果随机增加要素,总容量与六种所需 Vis 齐全是不同条件 |

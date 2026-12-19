@@ -129,10 +129,10 @@ item.ItemWandCap.3.name=暗影灌注布匹杖端
 
 item.Wand.warpwood.rod=扭曲之木
 
-item.Wand.shadowmetal.cap=暗影金属调谐
-item.Wand.cloth.cap=锦缎缠绕
-item.Wand.crimsoncloth.cap=血腥浸染
-item.Wand.shadowcloth.cap=暗影纠缠
+item.Wand.shadowmetal.cap=暗影金属调谐的
+item.Wand.cloth.cap=锦缎缠绕的
+item.Wand.crimsoncloth.cap=血腥浸染的
+item.Wand.shadowcloth.cap=暗影纠缠的
 
 item.Focus.cost3=Vis每次攻击
 
@@ -203,7 +203,7 @@ tm.text.WARPEDGOGGLES.1=将暗影金属注入揭示之护目镜后，你终于�
 
 tm.name.TAINTFOCUS=法杖核心：腐化风暴
 tm.tag.TAINTFOCUS=警告：可能导致黏液残留！
-tm.text.TAINTFOCUS.1=在看见咒波黏浆的威力之后，你觉得制作一种以其作为攻击方式的法杖核心会很有意思。法杖核心：腐化风暴就是你的研究成果。<BR>这种核心将在前方区域射出腐化气泡，射程为10格，接触者不仅需要面对腐毒的侵蚀，更需要应对其造成的惊人伤害，甚至咒波黏浆亦会浸入被杀死者的骨髓。<BR>这种法杖核心的缺点是你会有几率感染上咒流，不过处理因此造成的大量咒波黏浆也是仅有的负面效果了。
+tm.text.TAINTFOCUS.1=在看见咒波黏浆的威力之后，你觉得制作一种以其作为攻击方式的法杖核心会很有意思。法杖核心：腐化风暴就是你的研究成果。<BR>这种核心将在前方区域射出腐化气泡，射程为10格，接触者不仅需要面对腐毒的侵蚀，更需要应对其造成的惊人伤害，甚至咒波黏浆亦会浸入被杀死者的骨髓。<BR>这种法杖核心的缺点是你会有几率感染上咒波流感，不过处理因此造成的大量咒波黏浆也是仅有的负面效果了。
 
 #ELDRITCHFOCUS
 
@@ -359,7 +359,7 @@ tm.text.BLOODLUSTUPGRADE.1=这个升级仅适用于法杖核心：法师之锤�
 
 tm.name.VOIDSENTBLOOD=瓶装虚空血液
 tm.tag.VOIDSENTBLOOD=阿芒迪娜女士的最爱
-tm.text.VOIDSENTBLOOD.1=当你喜欢上这些红色的邪术长袍时，却发现它们还不如虚空金属做的装备，因为它们不会自动恢复耐久。<BR>直到现在。<BR>你发现了虚空血液这一简单的混合物，它只是注入了虚空要素的水晶之血。<BR>将此血液与血腥护甲结合起来，它们就会拥有虚空金属自我恢复的能力了。
+tm.text.VOIDSENTBLOOD.1=当你喜欢上这些红色的邪术长袍时，却发现它们还不如虚空金属做的装备，因为它们不会自动恢复耐久。<BR>直到现在。<BR>你发现了虚空血液这一简单的混合物，它只是注入了虚空要素的水晶血液。<BR>将此血液与血腥护甲结合起来，它们就会拥有虚空金属自我恢复的能力了。
 
 #THAUMIUMKATANA
 

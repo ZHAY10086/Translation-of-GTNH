@@ -269,7 +269,7 @@ witchinggadgets_research_page.AGEINGSTONE.1=每一个年轻的奇术使都想要
 #
 witchinggadgets_research_name.SPINNINGWHEEL=纺织工艺
 witchinggadgets_research_text.SPINNINGWHEEL=[WG]别戳到自己
-witchinggadgets_research_page.SPINNINGWHEEL.1=有不少巫师会忽视纺织的重要性，但那也只是因为他们低估了它的实力。魔法制品中不乏纺织产物，比如每个奇术使的法袍。一些巫师将会证明在法袍上印刻符文与纺织有着极为相似之处，两者都需要谨慎对待所用的原料，无论是处于要素形态的原始魔力，还是纤细的丝线。
+witchinggadgets_research_page.SPINNINGWHEEL.1=有不少巫师会忽视纺织的重要性，但那也只是因为他们低估了它的实力。魔法制品中不乏纺织产物，比如每个奇术使的法袍。一些巫师将会证明在法袍上印刻符文与纺织有着极为相似之处，两者都需要谨慎对待所用的原料，无论是处于要素形态的原始魔法，还是纤细的丝线。
 witchinggadgets_research_page.SPINNINGWHEEL.2=对每个初入纺织的实践者而言，都要先做出自己的§l纺车§r。你可以用它来纺出各种纱线，普通的，精致的或是赋予魔法的。然后再将它们织成布匹，做成各种装备或魔法制品-
 witchinggadgets_research_page.SPINNINGWHEEL.r1=<IMG>witchinggadgets:textures/gui/research/spinningRecipes1.png:0:0:255:255:0.5</IMG>§l纱线§r
 witchinggadgets_research_page.SPINNINGWHEEL.r2=<IMG>witchinggadgets:textures/gui/research/spinningRecipes2.png:0:0:255:255:0.5</IMG>§l金丝线§r
@@ -315,7 +315,7 @@ witchinggadgets_research_page.VOIDBAG.1=你难道不讨厌那些没用的圆石�
 
 witchinggadgets_research_name.ADVANCEDROBES=秘法布匹
 witchinggadgets_research_text.ADVANCEDROBES=[WG]魔法的反面
-witchinggadgets_research_page.ADVANCEDROBES.1=奇术的黑暗面蕴含着巨大的力量。稍稍使用一点那种力量，你就能织出魔法力量更强的布匹。有了这些，你就能做出更富魔力的装备了。
+witchinggadgets_research_page.ADVANCEDROBES.1=奇术的黑暗面蕴含着巨大的力量。稍稍使用一点那种力量，你就能织出魔法力量更强的布匹。有了这些，你就能做出更富魔法潜能的装备了。
 witchinggadgets_research_page.ADVANCEDROBES.r1=<IMG>witchinggadgets:textures/gui/research/weavingRecipes4.png:0:0:255:255:0.5</IMG>§l秘法布匹§r
 #
 

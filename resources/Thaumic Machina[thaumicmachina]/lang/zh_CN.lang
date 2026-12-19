@@ -118,7 +118,7 @@ tm.research.page.WAND_AUGMENTATION_VIS_CHANNEL.3=在法杖上安装此强化后�
 # Wand Augmentation: Tainted Core
 tm.research.name.WAND_AUGMENTATION_TAINTED_CORE=法杖强化：腐化核心
 tm.research.desc.WAND_AUGMENTATION_TAINTED_CORE=[WIP] 这让我的骨头不大舒服
-tm.research.page.WAND_AUGMENTATION_TAINTED_CORE.1=一切都有光明的一面和黑暗的一面，魔法也不例外。你作为奇术使的这段时间已经看到了黑暗艺术的一些产物，以及这些产物对你精神的副作用。你已经决定要‘在黑暗的一面畅游’，升级你的法杖将会使你能涉猎这些黑暗艺术。<LINE>将这个强化应用到法杖将赋予其与更黑暗更邪恶的魔法一起工作的能力，但有时会让你的思维被穿过这个核心的黑暗魔法影响（咒流）。
+tm.research.page.WAND_AUGMENTATION_TAINTED_CORE.1=一切都有光明的一面和黑暗的一面，魔法也不例外。你作为奇术使的这段时间已经看到了黑暗艺术的一些产物，以及这些产物对你精神的副作用。你已经决定要‘在黑暗的一面畅游’，升级你的法杖将会使你能涉猎这些黑暗艺术。<LINE>将这个强化应用到法杖将赋予其与更黑暗更邪恶的魔法一起工作的能力，但有时会让你的思维被穿过这个核心的黑暗魔法影响（咒波流感）。
 
 # Wand Augmentation: Taint Capping
 tm.research.name.WAND_AUGMENTATION_TAINT_CAPPING=法杖强化：腐化杖端
@@ -176,7 +176,7 @@ tm.research.page.CRIMSON_THAUMATURGY.1=尽管血腥教徒不了解奇术，但�
 tm.research.page.CRIMSON_THAUMATURGY.2=一些条目似乎包括了Vis注入不同材料的实验的详细分析，并且得出了你意料之外的结果。其中许多都包含了对非自愿的实验对象的Vis使用……或许研究这些信息可以让你获得关于武器化Vis的更深理解。
 
 # Crimson - Wand Augmentation
-tm.research.name.CRIMSON_WAND_AUGMENTATION=血腥法杖强化
+tm.research.name.CRIMSON_WAND_AUGMENTATION=鲜血法杖强化
 tm.research.desc.CRIMSON_WAND_AUGMENTATION=更进一步！
 tm.research.page.CRIMSON_WAND_AUGMENTATION.1=研究血腥教徒们对Vis的实验极大地加深了你的理解。你在法杖强化领域有了一些新的想法，或许能让你在使用法杖时进行更强力的攻击……
 

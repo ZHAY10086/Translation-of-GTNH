@@ -79,12 +79,12 @@ enchantment.nightVision=夜视
 enchantment.disarm=缴械
 
 ----Wand Names----
-item.Wand.AMBER.rod=琥珀杖
-item.Wand.BREAD.rod=面包杖
-item.Wand.TRANSMUTATION.rod=转化杖
-item.Wand.NECROMANCER.rod=亡灵杖
-item.Wand.SOJOURNER.cap=寄生端
-item.Wand.MECHANIST.cap=机械端
+item.Wand.AMBER.rod=琥珀
+item.Wand.BREAD.rod=法棍
+item.Wand.TRANSMUTATION.rod=转化
+item.Wand.NECROMANCER.rod=亡灵法师
+item.Wand.SOJOURNER.cap=旅者的
+item.Wand.MECHANIST.cap=机械师的
 
 ----Blank Seals----
 item.thaumicexploration:blankSeal:Pale.name=白色空封蜡
@@ -275,26 +275,26 @@ te.text.ROD_AMBER_staff.1=由琥珀制成的杖芯，可储存各种vis25点。<
 --Transmutation Staff Core
 te.name.ROD_TRANSMUTATION_staff=转化杖芯
 te.tag.ROD_TRANSMUTATION_staff=一个变为另一个
-te.text.ROD_TRANSMUTATION_staff.1=由元始魔力和各种元素碎片做成的杖芯，可储存每种Vis175点。<BR>就像转化杖柄那样当某一要素的Vis超过容量90%时，会转化为其他形式的Vis。
+te.text.ROD_TRANSMUTATION_staff.1=由元始符咒和各种碎片制成的杖芯，可储存每种Vis各175点。<BR>就像转化杖柄那样当某一要素的Vis超过容量90%时，会转化为其他形式的Vis。
 
 --Necromancer's Staff Core
-te.name.ROD_NECROMANCER_staff=亡灵杖芯
+te.name.ROD_NECROMANCER_staff=亡灵法师杖芯
 te.tag.ROD_NECROMANCER_staff=亡灵之力
 te.text.ROD_NECROMANCER_staff.1=通过向白骨杖芯注入亡灵的遗留之物你做出了一个骇人的杖芯。<BR><BR>这个杖芯对嗜血的奇术使来说是绝佳的选择。它拥有200点Vis的储存上限，并从击杀的怪物处获得4倍于通常的Vis。此外，这个杖芯是个近身战斗的能手。击打怪物会施加凋零的力量。不幸的是，这也带来了缺点。用于注入的黑魔法使它对其他途径的Vis接收能力更弱，只能有效接收普通法杖从节点或其他来源所获Vis的75%。
 
 --Bread Wand Core
-te.name.ROD_BREAD=面包杖柄
+te.name.ROD_BREAD=法棍杖柄
 te.tag.ROD_BREAD=法式Vis储存
 te.text.ROD_BREAD.1=Bonjour（法语你好）！昨天，你给我买了太多的法式长棍。无法就这样放着这些面包浪费，所以你想方设法将面包做成了杖柄。Bon Appetit（法语祝好胃口）！
 
 --Sojourner's Wand Cap
-te.name.CAP_SOJOURNER=寄生杖端
-te.tag.CAP_SOJOURNER=灵性杖端
+te.name.CAP_SOJOURNER=旅者杖端
+te.tag.CAP_SOJOURNER=觉识杖端
 te.text.CAP_SOJOURNER.1=即便有了法杖充能基座，充能仍然是个烦心事。需要经过安装充能基座和在附近放置节点的过程。你做出了个特别的杖端，被拿在手上时它会像法杖充能基座那样被动从周围的节点中抽取Vis。<BR><BR>这个杖端在传输Vis上能力介于金杖端和奇金杖端之间。
 
 --Mechanist's Wand Cap
-te.name.CAP_MECHANIST=机械杖端
-te.tag.CAP_MECHANIST=机械师的法杖端
+te.name.CAP_MECHANIST=机械师杖端
+te.tag.CAP_MECHANIST=机械杖端
 te.text.CAP_MECHANIST.1=广泛研究了节点，你意识到你已经到了除改良法杖本身提升传输速度外别无他法的地步。做出了一个能比普通杖端更快从节点解构并吸收Vis的杖端，结合了机械与魔法。<BR><BR>这个杖端在传输Vis上能力介于金杖端和奇金杖端之间。
 
 --Wispy Dreamcatcher
@@ -346,7 +346,7 @@ te.text.ENHANCEDRUNICARMOR.2=注意增强符文护甲的制作会移除现有的
 --Transmutative Wand Core
 te.name.ROD_TRANSMUTATION=转化杖柄
 te.tag.ROD_TRANSMUTATION=一个变为另一个
-te.text.ROD_TRANSMUTATION.1=研究元始魔力的性质时，你发现你能偶发地将一种Vis转化为另一种。你觉得这个性质用在大多数地方不太可靠，但如果给元始魔力注入某种材料，它就能作为一个有着独特属性的杖柄而使用。<BR><BR>当法杖中某种要素的Vis超过90%容量，它就会转化为其他形式的Vis，尽管比率低一些。<BR><BR>它还有比普通宏伟杖高的Vis储存容量，每种Vis75点。
+te.text.ROD_TRANSMUTATION.1=研究元始符咒的性质时，你发现你能偶发地将一种Vis转化为另一种。你觉得这个性质用在大多数地方不太可靠，但如果给元始符咒注入某种材料，它就能作为一个有着独特属性的杖柄而使用。<BR><BR>当法杖中某种要素的Vis超过90%容量，它就会转化为其他形式的Vis，尽管比率低一些。<BR><BR>它还有比普通宏伟杖高的Vis储存容量，每种Vis75点。
 
 --Necro Wand
 te.name.ROD_NECROMANCER=亡灵杖柄

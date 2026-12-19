@@ -12343,11 +12343,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADHg.desc=制作金端宏伟之木法杖�
 
 # Quest: Gold-Banded Greatwood Scepter
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADbQ.name=金纹宏伟之木权杖
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADbQ.desc=权杖是用杖柄、元始魔力、三个杖端、一个暮色森林怪物掉落物、和一些螺丝制成的。可使用任何种类的杖柄和杖端，但三个杖端必须是同类的。权杖无法安装法杖核心，但魔力存储量是相同杖柄制成法杖的150%%，并提供额外10%%的Vis减免。%n%n这对于你的所有合成需求和进一步的发展都是理想的选择！%n%n[note]有多种方法可以获得足够的Vis容量来制作权杖。如果你还不能制作它，也许先进行融合，再给自己做一些具有更好的Vis减免的靴子。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADbQ.desc=权杖是用杖柄、元始符咒、三个杖端、一个暮色森林怪物掉落物、和一些螺丝制成的。可使用任何种类的杖柄和杖端，但三个杖端必须是同类的。权杖无法安装法杖核心，但魔力存储量是相同杖柄制成法杖的150%%，并提供额外10%%的Vis减免。%n%n这对于你的所有合成需求和进一步的发展都是理想的选择！%n%n[note]有多种方法可以获得足够的Vis容量来制作权杖。如果你还不能制作它，也许先进行融合，再给自己做一些具有更好的Vis减免的靴子。[/note]
 
 # Quest: Primal Charm
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADbw.name=元始魔力
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADbw.desc=有了新的可存储50单位vis的魔杖，你可以制作一柄权杖，可存储75单位vis。%n首先你需要一些元始魔力，合成需消耗50单位vis.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADbw.name=元始符咒
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADbw.desc=有了新的可存储50单位vis的魔杖，你可以制作一柄权杖，可存储75单位vis。%n首先你需要一些元始符咒，合成需消耗50单位vis.
 
 # Quest: Magic Feather
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAELg.name=魔法羽毛
@@ -12395,7 +12395,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAEmQ.desc=现在是时候“烹饪”你�
 
 # Quest: Primal Shrooms
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFBg.name=元始蘑菇
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFBg.desc=如果你种植了一颗新的元始蘑菇，等它们成熟后收获，它们将会把收集到的要素球释放。简单来讲就是种瓜得瓜，种蘑菇得要素……%n%n找一找魔法森林生物群系，那里可以找到纤毛菇，如果实在找不到那么就去买点吧。%n%n1个南瓜加上4个小撮石粉可以完美提供所需源质。%n%n只要完全长成，就可以破坏它们，会掉落要素球，就跟刷怪一样。 不过你得带着法杖才能吸收这些要素球。 它们需要特定的光照才能生长。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFBg.desc=在能够将节点搬回基地之前，元始蘑菇能够较为容易地为法杖充能。%n%n找一找魔法森林生物群系，那里可以找到Vis蘑菇，如果实在找不到那么就去买点吧。%n%n1个南瓜加上4个小撮石粉可以完美提供所需源质。%n%n只要完全长成，就可以破坏它们，会掉落Vis球，就像生物掉落的那样。 不过你得手持法杖才能收集。 它们需要一定的光照等级才能生长。
 
 # Quest: Stuck in the Twilight Forest?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFWA.name=被困在暮色森林里了？
@@ -12503,7 +12503,7 @@ betterquesting.quest.HF-prjNuRP-RUOYzn170cQ.desc=比较器是非常有用的设�
 
 # Quest: Taint Warnings
 betterquesting.quest.JyVKlIbSSiaXjYfQ2FFLhQ.name=腐化警告
-betterquesting.quest.JyVKlIbSSiaXjYfQ2FFLhQ.desc=现在你已经能够以源质的形式使用魔力，这里是关于腐化的警告。%n%n如果存储的方法不正确，在源质状态下的魔力是不稳定的。如果放置太久，或者清空坩锅时，源质会分解。但它不是分解为魔力，而是分解为咒波。%n%n咒波可能是液态或者气态，但无论怎样，它的存在只会是个麻烦。 身处于在咒波环境下的奇术使可能会染上咒流，这种状态下引导魔力会更加困难，不过只是暂时的。%n%n更大浓度的咒波会固化成为奇术史莱姆，这些奇异的生物会试图相互融合以变得更大。它们虽然有点危险，但对和大多数怪物一样，他们也无法抵抗弩箭的攻击力。%n%n然而，如果让过多的咒波停留太久，它将腐蚀土地并形成触手。这是所谓的腐化。触手（以及其形成的腐化草丛）会传播并形成腐化之地，扭曲魔法并吞噬之。而节点尤其脆弱，如果节点处于在这种被扭曲的魔法中，它们会变为腐化节点。%n%n摧毁触手可以阻止传播，但除非§o所有§r的触手都被摧毁，否则这只是暂时的。更有效的解决方法是摧毁腐化之地本身，因为在这个特定生物群系之外，触手会迅速衰竭并死亡。%n%n如果你在用你的坩埚时§o极其§r粗心，实际上你是可以创造出腐化之地的。因此，你最好尽量减少浪费源质，并清理任何你所浪费的东西。
+betterquesting.quest.JyVKlIbSSiaXjYfQ2FFLhQ.desc=现在你已经能够以源质的形式使用魔力，这里是关于腐化的警告。%n%n如果存储的方法不正确，在源质状态下的魔力是不稳定的。如果放置太久，或者清空坩锅时，源质会分解。但它不是分解为魔力，而是分解为咒波。%n%n咒波可能是液态或者气态，但无论怎样，它的存在只会是个麻烦。 身处于在咒波环境下的奇术使可能会染上咒波流感，这种状态下引导魔力会更加困难，不过只是暂时的。%n%n更大浓度的咒波会固化成为奇术史莱姆，这些奇异的生物会试图相互融合以变得更大。它们虽然有点危险，但对和大多数怪物一样，他们也无法抵抗弩箭的攻击力。%n%n然而，如果让过多的咒波停留太久，它将腐蚀土地并形成触手。这是所谓的腐化。触手（以及其形成的腐化草丛）会传播并形成腐化之地，扭曲魔法并吞噬之。而节点尤其脆弱，如果节点处于在这种被扭曲的魔法中，它们会变为腐化节点。%n%n摧毁触手可以阻止传播，但除非§o所有§r的触手都被摧毁，否则这只是暂时的。更有效的解决方法是摧毁腐化之地本身，因为在这个特定生物群系之外，触手会迅速衰竭并死亡。%n%n如果你在用你的坩埚时§o极其§r粗心，实际上你是可以创造出腐化之地的。因此，你最好尽量减少浪费源质，并清理任何你所浪费的东西。
 
 # Quest: Growing Glowstone the Magical Way
 betterquesting.quest.LUwrS4RnQGilkbdPQ_DrBg.name=用魔法的方式种植荧石
@@ -12567,7 +12567,7 @@ betterquesting.quest.fmeCtrL-SNGqaLb208VSiQ.desc=红石粉是一种奇妙的物�
 
 # Quest: Alleviating Warp
 betterquesting.quest.gVqhKJAoTfudKA5xUWMzMg.name=缓解扭曲
-betterquesting.quest.gVqhKJAoTfudKA5xUWMzMg.desc=当你中毒或被虚弱时，一些牛奶就能解决问题。那么有没有类似于牛奶的东西，可以用来对抗扭曲效果呢？%n%n治愈草给出了答案。这种需要良好光照才能生长的两格高的植物，收获时会产生治愈花种子囊。这些种子囊可以与糖和合适的容器在奥术工作台中合成为玫瑰果浆。%n%n玫瑰果浆最多可以堆叠16个，使用方式与牛奶相同，能够去除一些（但不是全部）扭曲效果，以及咒流和咒喰。%n%n这种植物有一个奇怪的生命周期，种荚最初会以黄色小点的形式出现，随着成熟变成粉色，然后§o消失§r，最后再完全成熟。不过，只要有效，他就能用。
+betterquesting.quest.gVqhKJAoTfudKA5xUWMzMg.desc=当你中毒或被虚弱时，一些牛奶就能解决问题。那么有没有类似于牛奶的东西，可以用来对抗扭曲效果呢？%n%n治愈草给出了答案。这种需要良好光照才能生长的两格高的植物，收获时会产生治愈花种子囊。这些种子囊可以与糖和合适的容器在奥术工作台中合成为玫瑰果浆。%n%n玫瑰果浆最多可以堆叠16个，使用方式与牛奶相同，能够去除一些（但不是全部）扭曲效果，以及咒波流感和咒波吞喰。%n%n这种植物有一个奇怪的生命周期，种荚最初会以黄色小点的形式出现，随着成熟变成粉色，然后§o消失§r，最后再完全成熟。不过，只要有效，他就能用。
 
 # Quest: Counting Items
 betterquesting.quest.jvbdUzcgTfGX820wUPhxCQ.name=物品计数
@@ -12740,7 +12740,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADQQ.desc=随着时间的推移，你身�
 
 # Quest: Magic Staff Core
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADbg.name=魔法杖芯
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADbg.desc=杖柄可进一步合成：两个（匹配的）杖柄通过元始魔力结合起来，再加上魔法水晶簇即可制成杖芯。（虽然合成表形式都一样，但每种杖芯都需要分别研究。） 
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADbg.desc=杖柄可进一步合成：两个（匹配的）杖柄通过元始符咒结合起来，再加上魔法水晶簇即可制成杖芯。（虽然合成表形式都一样，但每种杖芯都需要分别研究。） 
 
 # Quest: A Wizard's Staff Has a Knob on the End
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADdw.name=法师的权杖顶部有魔晶
@@ -12832,7 +12832,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIFA.desc=如果你发现一个物品或�
 
 # Quest: Fool's Gold
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJaw.name=唾手可得的财富？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJaw.desc=手持着元始魔力，你突然明白了耳语中的某些内容！它向你描述了一片土地，那片土地蕴含了无限的财富，只等你去攫取。你嘲笑这种无稽之谈，但显然如果你“睁开眼睛”并制作出某种錾制石刻，你就能在此处打开传送门。但是这只眼睛在说……这是什么？也许是钻研更高深黑暗魔法的钥匙！只有傻子才会相信这种胡言乱语。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJaw.desc=手持着元始符咒，你突然明白了耳语中的某些内容！它向你描述了一片土地，那片土地蕴含了无限的财富，只等你去攫取。你嘲笑这种无稽之谈，但显然如果你“睁开眼睛”并制作出某种錾制石刻，你就能在此处打开传送门。但是这只眼睛在说……这是什么？也许是钻研更高深黑暗魔法的钥匙！只有傻子才会相信这种胡言乱语。
 
 # Quest: Gen XXXXXXXXXX...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJbA.name=淦XXXXXXXXXX...
@@ -12864,7 +12864,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMyA.desc=这不是个好主意，但你�
 
 # Quest: Primordial Armor
 betterquesting.quest.IU6FR1ikR2iDES8JOyklMg.name=元始护甲
-betterquesting.quest.IU6FR1ikR2iDES8JOyklMg.desc=§5§l元始护甲§r是要塞系列盔甲的究极体，由一整套暗影要塞盔甲以元始能量升级而来。这套盔甲十分强大，能提供优秀的防御性能和多得过头的机动性选项。%n%n手持任何一件盔甲Shift右键可以切换其元始能量的调谐，每种调谐都提供独特的效果，其中一些强大的效果需要多件盔甲调谐到同一要素才能生效：%n%n§6§lAer§r%n1件：向你飞来的弹射物会弹回给发射者。实践中它有一个不稳定的最小范围，大概几个方块。%n2件：获得创造飞行。%n%n§2§lTerra§r%n靴子：获得击退免疫。%n1件：受伤时获得（2+Terra调谐盔甲件数）级生命恢复效果，来自牺牲匕首的伤害除外。%n%n§c§lIgnis§r%n头盔：在夜晚或亮度低于4时获得夜视效果，在水下也有效。%n1件：自动扑灭火焰，对火焰和爆炸伤害获得25%%减免。此外，当你受到来自非不死生物的伤害时，将其点燃（5*Ignis调谐盔甲件数）秒。%n2件：浸没在熔岩中时获得火焰保护效果，免疫其伤害，并且视野不会加上红色滤镜，但你会受到失明效果，限制你的视野。%n%n§9§lAqua§r%n头盔：获得水下呼吸效果，并在水下获得夜视效果。%n1件：治愈失明、中毒、凋零、困惑、腐毒、挖掘疲劳和虚弱。%n%n§7§lOrdo§r%n任意盔甲：将其扭曲值从10减小到5，并将Vis减免从6%%提升到10%%。%n1件：获得生命恢复I效果，并且来自扭曲的所有负面效果（咒流、奇术腹泻、反常之饥、视瞻昏渺、日之辱蔑、死亡凝视）的等级减少（Ordo调谐盔甲数）级，时间减少到1/(1+Ordo调谐盔甲数)倍。%n%n§8§lPerditio§r%n1件：当你受到来自非不死生物的伤害时，令其获得（10*Perditio调谐盔甲数）秒的缓慢 IV和失明效果。
+betterquesting.quest.IU6FR1ikR2iDES8JOyklMg.desc=§5§l元始护甲§r是要塞系列盔甲的究极体，由一整套暗影要塞盔甲以元始能量升级而来。这套盔甲十分强大，能提供优秀的防御性能和多得过头的机动性选项。%n%n手持任何一件盔甲Shift右键可以切换其元始能量的调谐，每种调谐都提供独特的效果，其中一些强大的效果需要多件盔甲调谐到同一要素才能生效：%n%n§6§lAer§r%n1件：向你飞来的弹射物会弹回给发射者。实践中它有一个不稳定的最小范围，大概几个方块。%n2件：获得创造飞行。%n%n§2§lTerra§r%n靴子：获得击退免疫。%n1件：受伤时获得（2+Terra调谐盔甲件数）级生命恢复效果，来自牺牲匕首的伤害除外。%n%n§c§lIgnis§r%n头盔：在夜晚或亮度低于4时获得夜视效果，在水下也有效。%n1件：自动扑灭火焰，对火焰和爆炸伤害获得25%%减免。此外，当你受到来自非不死生物的伤害时，将其点燃（5*Ignis调谐盔甲件数）秒。%n2件：浸没在熔岩中时获得火焰保护效果，免疫其伤害，并且视野不会加上红色滤镜，但你会受到失明效果，限制你的视野。%n%n§9§lAqua§r%n头盔：获得水下呼吸效果，并在水下获得夜视效果。%n1件：治愈失明、中毒、凋零、困惑、腐毒、挖掘疲劳和虚弱。%n%n§7§lOrdo§r%n任意盔甲：将其扭曲值从10减小到5，并将Vis减免从6%%提升到10%%。%n1件：获得生命恢复I效果，并且来自扭曲的所有负面效果（咒波流感、奇术腹泻、反常之饥、视瞻昏渺、日之辱蔑、死亡凝视）的等级减少（Ordo调谐盔甲数）级，时间减少到1/(1+Ordo调谐盔甲数)倍。%n%n§8§lPerditio§r%n1件：当你受到来自非不死生物的伤害时，令其获得（10*Perditio调谐盔甲数）秒的缓慢 IV和失明效果。
 
 # Quest: The BEST Soap!
 betterquesting.quest.Jl453zbkSfC4pl9kglgy6A.name=最好的肥皂！
@@ -13170,7 +13170,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcA.desc=法杖核心：阴影之束可�
 
 # Quest: Weaponized Blight
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcQ.name=腐化武器
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcQ.desc=法杖核心：腐化风暴可以发出一股腐化气泡，这些气泡会在短距离内对任何生物造成伤害，并造成5s的中毒效果。使用者有概率会获得持续50s的咒流III效果。%n%n[note]这个法杖核心可以在核心镶饰台中附加以下升级：[/note]%n§5朴素§r：每级降低10%%vis消耗%n§5潜能§r：每级提升伤害与腐化气泡的数量%n§5抗体§r（3级）：使用者不再获得咒流III效果，这个升级会使得施法时每tick额外消耗0.6Vis秩序%n§5增广§r（4级）：腐化气泡可以扩散到更远的距离，这个升级会使得施法时每tick额外消耗0.6Vis风和水%n§5腐蚀§r（5级）：腐化气泡造成凋零效果，而不是中毒效果，这个升级会使得施法时每tick额外消耗0.6Vis混沌和火
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcQ.desc=法杖核心：腐化风暴可以发出一股腐化气泡，这些气泡会在短距离内对任何生物造成伤害，并造成5s的中毒效果。使用者有概率会获得持续50s的咒波流感III效果。%n%n[note]这个法杖核心可以在核心镶饰台中附加以下升级：[/note]%n§5朴素§r：每级降低10%%vis消耗%n§5潜能§r：每级提升伤害与腐化气泡的数量%n§5抗体§r（3级）：使用者不再获得咒波流感III效果，这个升级会使得施法时每tick额外消耗0.6Vis秩序%n§5增广§r（4级）：腐化气泡可以扩散到更远的距离，这个升级会使得施法时每tick额外消耗0.6Vis风和水%n§5腐蚀§r（5级）：腐化气泡造成凋零效果，而不是中毒效果，这个升级会使得施法时每tick额外消耗0.6Vis混沌和火
 
 # Quest: Tainted Nuclear Detonation
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcg.name=腐化核爆
