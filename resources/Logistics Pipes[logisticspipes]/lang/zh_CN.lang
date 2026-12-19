@@ -131,13 +131,13 @@ item.PipeItemsApiaristSink.tip1=类型：被动收纳
 item.PipeItemsApiaristSink.tip2= - 被分析的蜜蜂将被收纳至此处
 item.PipeItemsApiaristSink.tip3= - 可基于遗传特性和基因组进行过滤
 
-item.PipeItemsInvSysConnector=物流网络连接器
-item.PipeItemsInvSysConnector.name=物流网络连接器
+item.PipeItemsInvSysConnector=物流库存系统连接器
+item.PipeItemsInvSysConnector.name=物流库存系统连接器
 item.PipeItemsInvSysConnector.tip1=类型：桥接
-item.PipeItemsInvSysConnector.tip2= - 通过外部运输方式
-item.PipeItemsInvSysConnector.tip3=   (比如末影箱、矿车或其他管道)
-item.PipeItemsInvSysConnector.tip4=   将两个物流网络连接到一起
-item.PipeItemsInvSysConnector.tip5= 
+item.PipeItemsInvSysConnector.tip2= - 通过共享库存将两个物流网络
+item.PipeItemsInvSysConnector.tip3=   连接在一起
+item.PipeItemsInvSysConnector.tip4=   通常与末影箱配合使用，但你
+item.PipeItemsInvSysConnector.tip5=   也可以在火车上玩出花样……
 
 item.PipeItemsSystemEntranceLogistics=物流系统入口管道
 item.PipeItemsSystemEntranceLogistics.name=物流系统入口管道
