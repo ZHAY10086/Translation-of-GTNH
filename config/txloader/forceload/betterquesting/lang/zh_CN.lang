@@ -12207,7 +12207,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAA4Q.desc=昨天晚上你做了一个梦�
 
 # Quest: See the Unseen
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA4g.name=见所未见
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA4g.desc=万物都由6种基础要素构成。它们彼此组合后又能衍生出更复杂的复合要素，但归根结底，一切都要回到这6种本源上，就像你找到的那些蕴魔碎片一样。你注意到，当这些碎片靠近由相应要素构成的东西时，就会开始震动。也许你能做出一种真正用来“扫描”物品的装置，揭示它们包含的要素？这在以后可能会非常有用。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA4g.desc=万物都由6种元始要素构成。这些要素可以组合成复合要素，但归根结底都是这6种本源，有点像你找到的那些蕴魔碎片。你注意到，当靠近由相应要素构成的物品时，这些碎片就会开始振动。也许你可以制作一个装置来真正地“扫描”物品，揭示它们的要素成分？这在以后可能会非常有用。
 
 # Quest: A Table to Work On
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA4w.name=奥法工作台
@@ -12251,7 +12251,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAA7Q.desc=使用金杖端可以使你避�
 
 # Quest: Fuuuuuu...(sion)!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA7g.name=Fuuuuuu...sion（融合）！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA7g.desc=你的奥术工作台在把“vis”注入到物品的时候表现的很好。但是，你觉得仅仅这样做是不够的。如果能把各种各样的源质也注入物品中会发生什么神奇的现象呢？可能性是无限的……
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA7g.desc=在把元始Vis注入物品这方面，奥术工作台表现得很好。但你感觉还能更进一步。如果你能将各种魔法要素也注入物品中呢？无限的可能性……
 
 # Quest: Yet Another Brick in the Wall...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA7w.name=墙上的又一块砖……
@@ -12267,14 +12267,14 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAA8Q.desc=至少不是做能吃的汤的�
 
 # Quest: Balanced Shards sdrahS decnalaB
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA8g.name=平衡碎片和世界盐
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA8g.desc=在奇术坩埚中把6中基本元素和元素碎片搅拌在一起，你就会得到平衡碎片。将平衡碎片磨碎后你可以得到“世界盐”，这绝对是很重要的一种物质，相信我！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA8g.desc=在坩埚中组合所有六种元始要素，你就会得到平衡碎片。它们可以被研磨成“世界盐”，相信我，这东西绝对至关重要！
 
 # Quest: Crystal Clusters
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA8w.name=魔晶
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA8w.desc=作为一名奇术使，你喜欢一些闪亮的东西。还有什么东西能比元素碎片组成的魔晶更有光泽呢？你想要得到所有种类的魔晶！
 
 # Quest: The Choice: Ignis
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9A.name=选择：火
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9A.name=选择：Ignis
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9A.desc=给我6个火之魔晶，我就会把这个灵气节点给你。希望它能为你带来好处。不过注意，别把这个节点和其他的灵气节点放得太近，如果你放得太近，灵气节点的vis可能就会被更强大的灵气节点吞噬掉。
 
 # Quest: The Choice...
@@ -12282,20 +12282,20 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9Q.name=选择……
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9Q.desc=到目前为止，你应该已经收集了一些（或者很多）灵气节点的位置并从中获得vis。但是你也可能注意到了，某些特定要素可能很短缺。比如说“秩序”或者“火”。不过有一个好消息，给我一些魔晶，我将给你一些我的老节点。虽然都是苍白节点，但是他们仍然能帮助你摆脱困境。但是在选择前请三思，你只能选择一个！
 
 # Quest: The Choice: Terra
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9g.name=选择：地
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9g.name=选择：Terra
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9g.desc=给我6个地之魔晶，我就会把这个灵气节点给你。希望它能为你带来好处。不过注意，别把这个节点和其他的灵气节点放得太近，如果你放得太近，灵气节点的vis可能就会被更强大的灵气节点吞噬掉。
 
 # Quest: The Choice: Perditio
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9w.name=选择：混沌
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9w.name=选择：Perditio
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9w.desc=给我6个混沌魔晶，我就会把这个灵气节点给你。希望它能为你带来好处。不过注意，别把这个节点和其他的灵气节点放得太近，如果你放得太近，灵气节点的vis可能就会被更强大的灵气节点吞噬掉。
 
 # Quest: This is the End...
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA_A.name=你已经出师了！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA_A.desc=……年轻的学徒。你已经熟练掌握了如何使用法杖操纵6种基本元素，也精通了如何向各种物品中注入源质和vis的方法，也制作出了你能熟练使用的魔杖。但是请小心年轻人，你深入的越多，则越多的黑暗和邪恶会诱惑你去前往魔法的禁忌之路。我看到了那些……变化的天气、随机的传送、恍惚的神志、甚至一个凋灵就在某人旁边并闯入我们的宇宙。一路小心，我的朋友……
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA_A.name=恭喜毕业…
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA_A.desc=…不过只是学徒期。你已经掌握了全部6种元始要素，掌握了源质与Vis的弱灌注和强灌注，也已经做出了你的达人级法杖。但我要警告你，年轻人。你走得越远，黑暗与邪恶就越会引诱你踏上禁忌的魔法之道。我见过那些事……天气骤变、随机传送，甚至一只凋灵撕裂空间闯入我们的宇宙，就出现在某人身边。小心点，我的朋友……
 
 # Quest: Turning Liquids Into Essentia
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA_Q.name=尝试把液体炼化成源质
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA_Q.desc=我有一个简单的想法。有些人仅仅为了从水或者牛奶中获得水之源质或治疗源质而浪费了大量的桶。为什么不直接炼制液体本身从而获得源质呢？哎……这真愚蠢。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA_Q.name=将液体转化为源质
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA_Q.desc=多么简单的想法。那么多人浪费成吨的桶，就为了从水中获取Aqua，或从牛奶中获取Sano。他们为什么不直接分解液体本身呢？这真愚蠢……
 
 # Quest: Essentia Filtering
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA_g.name=源质过滤
@@ -12559,7 +12559,7 @@ betterquesting.quest.cbv93MoJQESfsccTQMCwUA.desc=终于，你拥有了所有工�
 
 # Quest: Growing your own Knowledge!
 betterquesting.quest.eWOxG-reT9ewlW0CNXgQNQ.name=种出你的知识！
-betterquesting.quest.eWOxG-reT9ewlW0CNXgQNQ.desc=有没有想过“不是哥们，为什么所有东西都要大量依赖基础要素？”好吧，现在你不必再担心这个了！%n%n认识一下奇术玫瑰。当它的芽种植在魔晶块上时，它将利用这个块的源质成长为相同类型的蕴魔碎片！这些碎片可以被扔进你的坩埚或炼金炉中，或者像知识碎片那样使用来获得研究点。甚至复相魔晶也可以用作催化剂！%n%n[warn]警告：在腐化魔晶块上种植奇术玫瑰将导致§k不§r良§k后§r果。§r[/warn]
+betterquesting.quest.eWOxG-reT9ewlW0CNXgQNQ.desc=有没有想过“不是哥们，为什么所有东西都要大量依赖基础要素？”好吧，现在你不必再担心这个了！%n%n认识一下神秘玫瑰。当它的芽种植在魔晶块上时，它将利用该方块的源质生长为相同类型的蕴魔碎片！这些碎片可以被扔进你的坩埚或炼金炉中，或者像知识碎片那样使用来获得研究点。甚至复相魔晶也可以用作催化剂！%n%n[warn]警告：在腐化魔晶块上种植神秘玫瑰将导致§k不§r良§k后§r果。§r[/warn]
 
 # Quest: Solid, Directional Redstone
 betterquesting.quest.fmeCtrL-SNGqaLb208VSiQ.name=固态定向红石
@@ -12864,7 +12864,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMyA.desc=这不是个好主意，但你�
 
 # Quest: Primordial Armor
 betterquesting.quest.IU6FR1ikR2iDES8JOyklMg.name=元始护甲
-betterquesting.quest.IU6FR1ikR2iDES8JOyklMg.desc=§5§l元始护甲§r是要塞系列盔甲的究极体，由一整套暗影要塞盔甲以元始能量升级而来。这是一套强大的盔甲，提供优秀的防御和多得过头的机动性选项。%n%n手持任何一件盔甲Shift右键可以切换其元始能量的调谐，每种调谐都提供独特的效果，其中一些强大的效果需要多件盔甲调谐到同一要素才能生效：%n%n§6§lAer§r%n1件：向你飞来的弹射物会弹回给发射者。实践中它有一个不稳定的最小范围，大概几个方块。%n2件：获得创造飞行。%n%n§2§lTerra§r%n靴子：获得击退免疫。%n1件：受伤时获得（2+Terra调谐盔甲件数）级生命恢复效果，来自牺牲匕首的伤害除外。%n%n§c§lIgnis§r%n头盔：在夜晚或亮度低于4时获得夜视效果，在水下也有效。%n1件：自动扑灭火焰，对火焰和爆炸伤害获得25%%减免。此外，当你受到来自非不死生物的伤害时，将其点燃（5*Ignis调谐盔甲件数）秒。%n2件：浸没在熔岩中时获得火焰保护效果，免疫其伤害，并且视野不会加上红色滤镜，但你会受到失明效果，限制你的视野。%n%n§9§lAqua§r%n头盔：获得水下呼吸效果，并在水下获得夜视效果。%n1件：治愈失明、中毒、凋零、困惑、腐毒、挖掘疲劳和虚弱。%n%n§7§lOrdo§r%n任意盔甲：将其扭曲值从10减小到5，并将vis减免从6%%提升到10%%。%n1件：获得生命恢复I效果，并且来自扭曲的所有负面效果（咒流、奥妙、反常之饥、视瞻昏渺、日之辱蔑、死亡凝视）的等级减少（Ordo调谐盔甲数）级，时间减少到1/(1+Ordo调谐盔甲数)倍。%n%n§8§lPerditio§r%n1件：当你受到来自非不死生物的伤害时，令其获得（10*Perditio调谐盔甲数）秒的缓慢IV和失明效果。
+betterquesting.quest.IU6FR1ikR2iDES8JOyklMg.desc=§5§l元始护甲§r是要塞系列盔甲的究极体，由一整套暗影要塞盔甲以元始能量升级而来。这套盔甲十分强大，能提供优秀的防御性能和多得过头的机动性选项。%n%n手持任何一件盔甲Shift右键可以切换其元始能量的调谐，每种调谐都提供独特的效果，其中一些强大的效果需要多件盔甲调谐到同一要素才能生效：%n%n§6§lAer§r%n1件：向你飞来的弹射物会弹回给发射者。实践中它有一个不稳定的最小范围，大概几个方块。%n2件：获得创造飞行。%n%n§2§lTerra§r%n靴子：获得击退免疫。%n1件：受伤时获得（2+Terra调谐盔甲件数）级生命恢复效果，来自牺牲匕首的伤害除外。%n%n§c§lIgnis§r%n头盔：在夜晚或亮度低于4时获得夜视效果，在水下也有效。%n1件：自动扑灭火焰，对火焰和爆炸伤害获得25%%减免。此外，当你受到来自非不死生物的伤害时，将其点燃（5*Ignis调谐盔甲件数）秒。%n2件：浸没在熔岩中时获得火焰保护效果，免疫其伤害，并且视野不会加上红色滤镜，但你会受到失明效果，限制你的视野。%n%n§9§lAqua§r%n头盔：获得水下呼吸效果，并在水下获得夜视效果。%n1件：治愈失明、中毒、凋零、困惑、腐毒、挖掘疲劳和虚弱。%n%n§7§lOrdo§r%n任意盔甲：将其扭曲值从10减小到5，并将Vis减免从6%%提升到10%%。%n1件：获得生命恢复I效果，并且来自扭曲的所有负面效果（咒流、奇术腹泻、反常之饥、视瞻昏渺、日之辱蔑、死亡凝视）的等级减少（Ordo调谐盔甲数）级，时间减少到1/(1+Ordo调谐盔甲数)倍。%n%n§8§lPerditio§r%n1件：当你受到来自非不死生物的伤害时，令其获得（10*Perditio调谐盔甲数）秒的缓慢 IV和失明效果。
 
 # Quest: The BEST Soap!
 betterquesting.quest.Jl453zbkSfC4pl9kglgy6A.name=最好的肥皂！
@@ -12896,7 +12896,7 @@ betterquesting.quest.q9PTMZlaR-GCnyoGNoO8Pw.desc=说实话……没有哪个（�
 
 # Quest: Magical Maintenance Hatch
 betterquesting.quest.u2VAsYrLRE-JvHOMy132lQ.name=魔法维护仓
-betterquesting.quest.u2VAsYrLRE-JvHOMy132lQ.desc=维护多方块机器会相当痛苦，特别是你更想去处理你基地里的其他任务的时候。%n为了解决这个问题，某位工程师发明了魔法维护仓——一个简单的维护仓，使用centi-vis来修复你的所有维护问题。%n%n只需将这个仓室装到任何一台多方块机器上，并保证其处于centi-vis网络的范围内。这个设备会消耗每种元始要素2500centi-vis来解决任何多方块出现的维护问题。%n%n[note]这个仓室能够存储每种原始要素5000centi-vis。这意味着平均需要1000tick（50秒）来建立初始缓存。[/note]%n%n[warn]如果你无法让它正常工作，请确认你将本仓室放在一个vis中继器或者一个具有所有元始要素的充能节点附近。[/warn]
+betterquesting.quest.u2VAsYrLRE-JvHOMy132lQ.desc=维护多方块机器会相当痛苦，特别是你更想去处理你基地里的其他任务的时候。%n为了解决这个问题，某位工程师发明了魔法维护仓——一个简单的维护仓，使用centi-vis来修复你的所有维护问题。%n%n只需将这个仓室装到任何一台多方块机器上，并保证其处于centi-vis网络的范围内。这个设备会消耗每种元始要素2500 centi-vis来解决任何多方块出现的维护问题。%n%n[note]这个仓室能够存储每种元始要素5000 centi-vis。这意味着平均需要1000刻（50秒）来建立初始缓存。[/note]%n%n[warn]如果你无法让它正常工作，请确认你将本仓室放在一个Vis中继器或者一个具有所有元始要素的充能节点附近。[/warn]
 
 
 ## Quest Line: Kaaami, Haaaami, ... HA!
@@ -13033,7 +13033,7 @@ betterquesting.quest.GoTATpPcQAuqGyfJG_dI-Q.desc=§5§l大型源质冶炼厂§r�
 
 # Quest: Runeforged Thaumaturge's Ring
 betterquesting.quest.LEdLGZmUQRajQVkXPr9HgQ.name=符文锻造的奇术使指环
-betterquesting.quest.LEdLGZmUQRajQVkXPr9HgQ.desc=终于……见证符文锻造奇术使指环的力量吧。%n%n它为所有基础要素提供难以置信的 §5§l10%%§r 减免，并附带额外的符文护盾。只有最强大的奇术使才有希望驾驭它。%n%n其护盾之强，足以自然抵御中毒和凋零效果。%n%n[warn]与之前不同，制作这些指环时会消耗元始珍珠。[/warn]
+betterquesting.quest.LEdLGZmUQRajQVkXPr9HgQ.desc=终于……见证符文锻造奇术使指环的力量吧。%n%n它为所有元始要素提供难以置信的 §5§l10%%§r 减免，并附带额外的符文护盾。只有最强大的奇术使才有希望驾驭它。%n%n其护盾之强，足以自然抵御中毒和凋零效果。%n%n[warn]与之前不同，制作这些指环时会消耗元始珍珠。[/warn]
 
 # Quest: Master Earth Rings
 betterquesting.quest.lff8G4UaSBqDMNDUmQBkFQ.name=宗师地之指环

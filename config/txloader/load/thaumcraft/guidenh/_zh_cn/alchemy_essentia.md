@@ -10,7 +10,7 @@ navigation:
   position: 60
 ---
 
-# 炼金与源质
+# 炼金术与源质
 
 <Column width="600" align="center" gap="8">
 
@@ -18,15 +18,15 @@ navigation:
   <FloatingImage src="/assets/images/thaumcraft_logo.png" x="50" y="132" width="2078" height="445" displayWidth="300" wrap="inline" title="Thaumcraft" />
 </Column>
 
-**炼金**利用材料中的要素进行转化,制作魔法材料、燃料和各种研究所需物品.<br>
+**炼金术**利用材料中的要素进行转化,制作魔法材料、燃料和各种研究所需物品.<br>
 随着注魔与魔法设备展开,这些要素还可以提炼为<Color color="#B7A0D6">源质</Color>,建立能够储存、分流和按需供给的生产系统.
 
-在 GTNH 中,炼金也参与科技材料的加工.嬗变、炼金复制等研究提供了材料转换配方,而魔法设备和附属模组又扩大了源质的用途.<br>
+在 GTNH 中,炼金术也参与科技材料的加工.嬗变、炼金复制等研究提供了材料转换配方,而魔法设备和附属模组又扩大了源质的用途.<br>
 具体配方可以结合 NEI 与奇术秘典查询.
 
 ## 坩埚与炼金配方
 
-<ItemLink id="Thaumcraft:blockMetalDevice:0" showIcon="left" />是基础炼金设施,由放置的炼药锅使用法杖转化而成.<br>
+<ItemLink id="Thaumcraft:blockMetalDevice:0" showIcon="left" />是基础的炼金设施,由放置的炼药锅使用法杖转化而成.<br>
 它容纳 1000 mB 水,下方需要持续热源；水沸腾并出现气泡后,便可以分解材料和执行配方.<br>
 水可以由流体管道补充,热源可使用火、熔岩或<ItemLink id="Thaumcraft:ItemResource:1" showIcon="left" />等.
 
@@ -57,7 +57,7 @@ GTNH 还对超过 200 点的储量启用了额外分解,分解规模随过量程
 > [!WARNING]
 > 使用法杖潜行右键坩埚会清空其中的水和要素,并释放咒波.大量过剩要素的降解和排空都可能污染周围环境,炼金区应留出处理咒波的空间.
 
-<ItemLink id="Thaumcraft:blockStoneDevice:14" showIcon="left" />能够清理附近的咒波瓦斯与黏浆,需要风要素的魔力供给,并可回收部分源质.<br>
+<ItemLink id="Thaumcraft:blockStoneDevice:14" showIcon="left" />能够清理附近的咒波瓦斯与黏浆,需要 Aer 要素的魔力供给,并可回收部分源质.<br>
 已经扩散的腐化还需要相应的净化设施处理.
 
 ## 奇术炼金塔

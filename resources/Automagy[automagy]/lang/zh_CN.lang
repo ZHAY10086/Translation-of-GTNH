@@ -200,7 +200,7 @@ Automagy.research_page.REDCRYSTAL_DENSE.1=钝化红晶的特殊构造使得弱�
 
 Automagy.research_name.REDCRYSTAL_RES=共鸣红晶
 Automagy.research_text.REDCRYSTAL_RES=无需连接
-Automagy.research_page.REDCRYSTAL_RES.1=在你制作各种红晶的初始阶段，你试验了各种元始源质。风源质显露出了独特而有趣的振荡能量，但因其强度太弱不能投入实际运用。进一步研究后，你现在能将那种能量聚集在特定方向上，使其能被远距离接收。<BR>共鸣红晶通过空气和类似的物体来直线传输红石信号，直到其被另一个共鸣红晶接收到。因此两个红晶必须面对面放置(若一个附着在方块底部，
+Automagy.research_page.REDCRYSTAL_RES.1=在你制作各种红晶的初始阶段，你试验了各种元始要素。Aer要素显露出了独特而有趣的振荡能量，但因其强度太弱不能投入实际运用。进一步研究后，你现在能将那种能量聚集在特定方向上，使其能被远距离接收。<BR>共鸣红晶通过空气和类似的物体来直线传输红石信号，直到其被另一个共鸣红晶接收到。因此两个红晶必须面对面放置(若一个附着在方块底部，
 Automagy.research_page.REDCRYSTAL_RES.2=另一个就必须附着在方块顶端并且位于其下方)。<BR>信号最多可以跨越15格传输。强度在这过程中没有衰减，就好像两个水晶相邻放置的一样。
 
 Automagy.research_name.REDCRYSTAL_MIRRORBOUND=镜像红晶
@@ -303,7 +303,7 @@ Automagy.research_page.AUTOHANDMIRROR.2=（超出的部分则会取走）。<BR>
 
 Automagy.research_name.CRYSTALBRAIN=水晶之脑
 Automagy.research_text.CRYSTALBRAIN=智慧的结晶
-Automagy.research_page.CRYSTALBRAIN.1=晶体魔法在红石和蜘蛛眼的运用大获成功，你决定挑战个难点的：大脑。你发现这种复杂而脆弱的晶体构造需要魔法加固才能稳定下来。初始源质源质的效果似乎不错，根据所用的源质共能做出六种不同的水晶之脑。<BR>对于这些记忆储存体，你的脑海中已经浮现出了诸多潜在的应用。但具体仍需深入的研究。
+Automagy.research_page.CRYSTALBRAIN.1=晶体魔法在红石和蜘蛛眼的运用大获成功，你决定挑战个难点的：大脑。你发现这种复杂而脆弱的晶体构造需要魔法加固才能稳定下来。元始源质的效果似乎不错，根据所用的要素共能做出六种不同的水晶之脑。<BR>对于这些记忆储存体，你的脑海中已经浮现出了诸多潜在的应用。但具体仍需深入的研究。
 #Automagy.research_page.CRYSTALBRAIN.WIP=§o[WIP]§r Other types of crystalline brain exist but you've decided against creating any until they're actually useful. (Don't waste resources trying, either. It won't work.)
 
 Automagy.research_name.OVERSEER=奥术观察者
