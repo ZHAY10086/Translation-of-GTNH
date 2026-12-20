@@ -12816,11 +12816,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHyg.desc=将这个强化应用到法杖�
 
 # Quest: A Travel Companion
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI2w.name=旅行伴侣
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI2w.desc=感到孤单？箱子宝宝是一种简单的旅行伴侣，为你提供额外的空间。升级后（每个箱子）它可以为你提供一些不错的增益。与其他魔像类似，你可以用魔像铃铛将其重新变成掉落物捡起。它的脑子不太好用，所以很容易卡住。你可以通过GUI命令它在原地停留。只要区块在加载，即使被卡住它也会传送回你身边。它还能跟随你到其他维度。%n%n它会缓慢治疗自己，如果你手持食物（任何食物，甚至腐肉也可以）右键它，它就能更快地恢复。远离熔岩。%n%n魔像升级效果：%n风：更快移动。%n地：多一行物品栏。%n火：攻击敌对生物，点燃它们。%n水：几乎无懈可击。只能由放置它的玩家打开或捡起。%n混沌：内部有空间时，拾取附近掉落物。%n秩序：捡起时可携带内部物品，并可嵌套进其他存储物（如箱子）。别犯傻。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI2w.desc=感到孤单？旅行箱是一种简单的旅行伴侣，为你提供额外的空间。升级后（每个箱子）它可以为你提供一些不错的增益。与其他魔像类似，你可以用魔像铃铛将其重新变成掉落物捡起。它的脑子不太好用，所以很容易卡住。你可以通过GUI命令它在原地停留。只要区块在加载，即使被卡住它也会传送回你身边。它还能跟随你到其他维度。%n%n它会缓慢治疗自己，如果你手持食物（任何食物，甚至腐肉也可以）右键它，它就能更快地恢复。远离熔岩。%n%n魔像升级效果：%n风：更快移动。%n地：多一行物品栏。%n火：攻击敌对生物，点燃它们。%n水：几乎无懈可击。只能由放置它的玩家打开或捡起。%n混沌：内部有空间时，拾取附近掉落物。%n秩序：捡起时可携带内部物品，并可嵌套进其他存储物（如箱子）。别犯傻。
 
 # Quest: Who Needs Friends?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI3A.name=谁需要朋友？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI3A.desc=行李箱总比笨重老旧的箱子宝宝好。它会自动拾取周围的掉落物，帮你在挖掘时节省时间。它近乎无懈可击，包括在熔岩中。它会像一只热切的小狗一样跟着你，直到世界的尽头-但在改换维度之前，你可能需要把它捡起来。雷击可提供更多空间。Shift+右键将会把它变成物品（携带内部物品）。在奇术秘典，GTNH章节寻找它的相关研究。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI3A.desc=行李箱总比笨重老旧的旅行箱好。它会自动拾取周围的掉落物，帮你在挖掘时节省时间。它近乎无懈可击，包括在熔岩中。它会像一只热切的小狗一样跟着你，直到世界的尽头-但在改换维度之前，你可能需要把它捡起来。雷击可提供更多空间。Shift+右键将会把它变成物品（携带内部物品）。在奇术秘典，GTNH章节寻找它的相关研究。
 
 # Quest: Healing Your Nodes
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIEA.name=治疗你的节点
