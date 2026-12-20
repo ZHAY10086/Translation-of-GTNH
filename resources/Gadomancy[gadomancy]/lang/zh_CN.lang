@@ -124,7 +124,7 @@ gadomancy.research_page.BLOCK_PROTECTOR.4=发射器覆盖的范围可由红石�
 
 tc.research_name.GADOMANCY.ANCIENT_STONES=荒古之石
 tc.research_text.GADOMANCY.ANCIENT_STONES=邪术装饰
-gadomancy.research_page.ANCIENT_STONES.1=进入邪术迷宫，对于和你一样阅历丰厚的奇术使来说，并非是唯一的目标;那些恶魔可能不是优秀的室内设计师，但他们用的石材却已被证明有极强的魔法潜力。<BR>将你每天使用的奥术石材暴露于邪术能量之下，也许就会使其的魔法属性发生改变，更趋近于邪术世界的那种石头。
+gadomancy.research_page.ANCIENT_STONES.1=邪术迷宫中隐藏的秘密远不止表面所见。邪术师或许算不上出色的房间设计师，但他们用来建造的石头却展现出极强的魔法潜能。<BR>将普通的奥术石头暴露于邪术能量之下，会改变石头的魔法特性，使其反应方式更接近邪术亲属。
 gadomancy.research_page.E_DECO_BLOCKS.1=其中一些石头具有独特的性质，也许我们可以利用它们，或者也可以用它们来装饰……
 
 tc.research_name.GADOMANCY.GROWING=生长中的节点

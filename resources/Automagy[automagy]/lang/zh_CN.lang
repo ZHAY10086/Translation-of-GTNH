@@ -13,7 +13,7 @@ item.avaricePearl.15.name=
 item.enchantedPaper.0.name=附魔纸
 item.enchantedPaper.1.name=符文白名单
 item.enchantedPaper.2.name=符文黑名单
-item.enchantedPaper.3.name=附魔本
+item.enchantedPaper.3.name=装订附魔纸
 item.crystalBrain.0.name=水晶之脑：风
 item.crystalBrain.1.name=水晶之脑：火
 item.crystalBrain.2.name=水晶之脑：水
@@ -154,17 +154,17 @@ entity.Automagy.WispNether.name=地狱精灵
 # Research
 tc.research_category.AUTOMAGY=自动化魔法
 
-Automagy.research_name.SLIVERS=魔力裂片
+Automagy.research_name.SLIVERS=魔法裂片
 Automagy.research_text.SLIVERS=碎片的碎片
 Automagy.research_page.SLIVERS.1=你发现了一种，可以将各种魔力碎片碎成更小部分的方法。当使用整个碎片（如果可以称其为完整的话）对于手头的任务来说是不必要的，甚至是浪费的时候，这就很有用了。<BR>不幸的是，将它们重组为碎片实为难事。因此制造一个碎片会比粉碎它消耗更多的Vis。
 
-Automagy.research_name.SLIVERS_TRAVEL=旅行者铺路石
+Automagy.research_name.SLIVERS_TRAVEL=旅行裂片
 Automagy.research_text.SLIVERS_TRAVEL=行以致远
-Automagy.research_page.SLIVERS_TRAVEL.1=魔力裂片可用于代替碎片合成旅行者铺路石。
+Automagy.research_page.SLIVERS_TRAVEL.1=魔法裂片可用于代替碎片合成旅行铺路石。
 
-Automagy.research_name.SLIVERS_WARDING=守卫者铺路石
+Automagy.research_name.SLIVERS_WARDING=结界裂片
 Automagy.research_text.SLIVERS_WARDING=区域守护
-Automagy.research_page.SLIVERS_WARDING.1=魔力裂片可用于代替碎片合成守卫者铺路石。
+Automagy.research_page.SLIVERS_WARDING.1=魔法裂片可用于代替碎片合成结界铺路石。
 
 
 Automagy.research_name.REDSTONETHEORY=红石学
@@ -217,10 +217,10 @@ Automagy.research_page.GREEDYCHEST.3=这应该是个好的开始。<BR>同时，
 Automagy.research_page.GREEDYCHEST.ENCHANTEDPAPER=§l      §n附魔纸§r<BR>利用符文白名单和黑名单，你就能改变箱子抽取物品的种类和具体抽取数量，让你设置它应该抓取的物品。
 
 Automagy.research_name.ENCHANTEDPAPER=附魔纸
-Automagy.research_text.ENCHANTEDPAPER=规章条文
-Automagy.research_page.ENCHANTEDPAPER.1=有时手写的指令并不能完全表达你想的东西……尤其是在你需要魔法时。<BR>通过向普通的纸中注入Vis并印上金色的符文，你就能做出让你的设备按你所想而执行工作的附魔纸。<BR>最平常的用途就是用来制作白名单和黑名单，它们用于指示奇术设备如贪婪箱子所能“看见”的物品。
-Automagy.research_page.ENCHANTEDPAPER.2=你能在保持已写入配置不变的条件下将白名单变为黑名单（或者反过来）。<BR>你也能从一张名单中将过滤配置复制到另一张名单上（种类不限），只需将它们俩放入奥术工作台即可。配置信息就会拷入另一张名单（当然这个过程不会消耗第一张名单）。
-Automagy.research_page.ENCHANTEDPAPER.3=§l        §n附魔§r<BR>附魔纸也能装订成书。用这些书所制成的书架能提供四倍于原版书架的附魔加成（对附魔台而言），因此只需4个这样的书架就可以在附魔台进行30级的附魔了。
+Automagy.research_text.ENCHANTEDPAPER=律法条文
+Automagy.research_page.ENCHANTEDPAPER.1=有时，书面说明根本无法承载你所期望的分量……尤其是当你期望的是魔法力量的分量时。<BR>将Vis注入到普通纸张中，并镶嵌一层柔韧的黄金符文，你便能制作出附魔纸，用来帮助将自己的意志施加于造物之上。<BR>附魔纸的常见用途是制作白名单和黑名单，用来规定贪婪箱子等奇术装置能“看到”什么。
+Automagy.research_page.ENCHANTEDPAPER.2=在保留名单上已写好的筛选选项情况下，你可以将白名单变为黑名单，反之亦然。<BR>只需将两杖名单放在奥术工作台上，就能将筛选选项从一个名单复制到另一个名单（两种类型均可）。第一个名单的内容会被复制到第二个（当然这个过程不会消耗第一张名单）。
+Automagy.research_page.ENCHANTEDPAPER.3=§l        §n附魔§r<BR>附魔纸也能装订成书。用它们制成的书架，在提升附魔台方面，效果是标准书架的四倍，因此只需四个（而不用15个）书架，附魔台就能提供30级的附魔。
 
 Automagy.research_name.THIRSTYTANK=渴饮储罐
 Automagy.research_text.THIRSTYTANK=无法抑制的冲动
@@ -485,17 +485,17 @@ Automagy.research_name.ALCHEMYBOILER=炼金锅炉
 Automagy.research_text.ALCHEMYBOILER=冒泡……
 Automagy.research_page.ALCHEMYBOILER.1=在源质蒸馏方面的成功让你决心进一步拓展分解物质的方式。§l炼金锅炉§r的工作原理和炼金炉类似，但它所分解不是物品而是流体。<BR>使用桶或自动化设施（比如魔像）来输入或抽取流体。<BR>加速炼金炉工作的方法也能用于炼金锅炉（如风箱）。<BR>注意锅炉被破坏时其中的流体也会损失。
 
-Automagy.research_name.ENCHANT_FISHING=垂钓附魔
+Automagy.research_name.ENCHANT_FISHING=垂钓魔咒
 Automagy.research_text.ENCHANT_FISHING=充满了鱼腥味
 Automagy.research_page.ENCHANT_FISHING.1=长久以来，施法者们在共同的消遣活动中，一直试图通过给自己施加一点魔法优势来让伙伴们刮目相看。尤其是钓鱼——鉴于渔夫们爱吹牛的习性——一直是魔法强化的对象。<BR>然而，不稳定的魔咒效果可谈不上令人印象深刻。何不将你新学到的注魔附魔知识应用于这些尝试呢？谁知道呢，你甚至可能发现它除了充当吹嘘资本之外的用途。
 
-Automagy.research_name.ENTROPICREFINING=精炼蕴魔石
-Automagy.research_text.ENTROPICREFINING=变成十一个
-Automagy.research_page.ENTROPICREFINING.1=从蕴魔石获取的碎片只是矿物中魔力的一部分。经过对该处理过程的一些细微调整，你就能从原矿中提取出更多潜在的魔力，虽然是以裂片的形式。
+Automagy.research_name.ENTROPICREFINING=混沌精炼
+Automagy.research_text.ENTROPICREFINING=把它调到十一档
+Automagy.research_page.ENTROPICREFINING.1=从蕴魔石中获得的碎片只含有矿石内所蕴藏魔法的一小部分。只要对这一混沌过程稍作调整，应当就能从石头中提取出更多一些的这种潜力，虽然是以裂片形态呈现。
 # More from the sum of its parts
 
 Automagy.research_name.XPSTONE=灵魂之石
-Automagy.research_text.XPSTONE=我想起来了
+Automagy.research_text.XPSTONE=全面回忆
 Automagy.research_page.XPSTONE.1=缸中之脑的经验储存容量是有限的。尽管遗忘之石能将这些记忆提取出来，但没法在不损失旧有经验的前提下为新的经验腾出空间。为了解决这一问题，你创造了一种新的石头。<BR>当一块§l灵魂之石§r放置在缸中之脑下端的遗忘之石旁边时，会从脑中抽取经验，存入灵魂之石自身中。<BR>如果石头中储存的经验超过了缸中之脑的量，那么
 Automagy.research_page.XPSTONE.2=遗忘之石就会改变运行的方向，转而从灵魂之石中向缸中之脑输送经验，除非后者被装满。<BR>这个组合就能满足你对于增加缸中之脑储存容量的需求了，但这里的灵魂之石并没有解决便携性的问题。如果直接破坏就会损失一部分储存的经验，掉落剩下的。幸运的是，还有解决的方法。<BR>灵魂之石在某种意义上来说算是多孔的疏松结构。记忆能缓慢渗入石头中，石头起到了类似于滤网的作用，这些经验会随着流动而凝聚起来。<BR>最终，这种精华液将浓缩到足以装入其他的容器。
 Automagy.research_page.XPSTONE.3=在石头的下方放置一个未标签的§l源质罐子§r（一两格以内-再往下的话流体就会失效了），之后“附魔精华液”就会滴入其中。这个罐子可以安全地转移到别处，或用§l安瓿§r装取其中的精华液以饮用。<BR>要注意的是，除非有固体方块的阻隔，即便没有罐子流体也会缓慢地从灵魂之石中滴落。不得不说这样做实在是浪费。<BR>倘若下方直接放置了一个物品格栅，那么它在打开时能让浓缩液流出。你也可以用活塞（举例）来控制附魔精华液是否能从石头流出。
@@ -507,19 +507,19 @@ Automagy.research_page.ADVNODEJAR.1=最终你找到了将节点无损装罐的�
 Automagy.research_page.ADVNODEJAR.2=如果你的Vis充足，那么节点就会立即被装罐，真是安全又可靠。
 
 Automagy.research_name.MIRRORINPUT=聚合魔镜
-Automagy.research_text.MIRRORINPUT=跨维细流
-Automagy.research_page.MIRRORINPUT.1=尽管魔镜很适合将物品从一处送到另一处，但它们只能成对地连接。一个系统如果使用多个魔镜从不同的地方将物品输出到同一处的话，那么成本也未免太高了。你对于虚空的了解和虚空金属性质的研究或许能起到些帮助。<BR>§l聚合魔镜§r是一面特制的“单向”镜子，它只能接收而不能吐出物品。若要将它连接到其他的镜子，你还需要给其镶上一个§l水晶之眼§r（右击）。如果水晶之眼指向的位置是已经配对过的魔镜的话（任何维度的任何位置）
-Automagy.research_page.MIRRORINPUT.2=聚合魔镜就会寻找联系着配对魔镜的跨维细流，然后通过汇流点将物品传送到目标位置。<BR>在潜行时用法杖右击即可移除魔镜上的水晶之眼。<LINE>让魔镜能在虚空中利用连接点的关键部件就是§l汇流圆盘§r。圆盘本身占据了魔镜的大部分框架，制作所用的虚空金属也让它能以一种特殊的方式与玻璃结合，或许这也能帮助它应付虚空那些中充满了混沌的细流。
-Automagy.research_page.MIRRORINPUT.3=<BR>汇流圆盘初始的制作成本较高，但只要有了一个，持续生产就不难了。因此建议保留一个以作备用。
+Automagy.research_text.MIRRORINPUT=交汇光束
+Automagy.research_page.MIRRORINPUT.1=魔镜是将物品从此处送往彼处的绝佳方式，但它们只能成对连接。如果一个系统需要大量镜子，才能把各处的物品输送到同一个目的地，那么成本也未免太高了。你对虚空的新见解，再加上虚空金属的独特性质，可以在这方面帮到你。<BR>§l聚合魔镜§r是一种特殊的“单向”镜子：它能接收物品，却不会把物品吐出去。它不需要和另一面镜子相连，而是要把一枚§l水晶之眼§r装入镜框（右键点击）。如果这枚水晶之眼已经用一面魔镜设定了监视的位置（任意地点、任意维度）
+Automagy.research_page.MIRRORINPUT.2=且目标镜子也已正确与另一面镜子配对，那么聚合魔镜就会找到连接这对镜子的跨维度溪流，并借助某种神秘汇流，用它把物品送到目标位置。<BR>若要取下镜座中的水晶之眼，在潜行时用法杖右键点击它即可。<LINE>让镜子能够这样操纵虚空中的连接的关键部件是§l汇流圆盘§r。这个圆盘占据了镜框的大部分，而它源自虚空金属的特性，使其能够以一种其他金属无法做到的方式与玻璃结合，因此它可以按需适应
+Automagy.research_page.MIRRORINPUT.3=拦截溪流在虚空中可能走过的任何混乱路径。<BR>汇流圆盘初始的制作成本相当高，但只要有了一个，再制作后续圆盘就相对容易了。因此，建议始终留一个在手里备用。
 
 Automagy.research_name.MIRRORMULTIDEST=分发魔镜
-Automagy.research_text.MIRRORMULTIDEST=直接配送
+Automagy.research_text.MIRRORMULTIDEST=定向投递
 Automagy.research_page.MIRRORMULTIDEST.1=到目前为止，将多个申请台与单个库存连接起来的效用有限。所申请的物品与任何特定的申请台无关，更不用说专门用于配送给它们了。现在你已经找到了一种方法来利用魔镜之间的跨维细流，是时候改变了。<BR>如果你的配送魔像被设置为在连接的§l分发魔镜§r（直接或间接）中丢下物品，并且此魔镜与魔像指示器连接到相同的库存核心，那么魔镜可以将物品传送至靠近申请台的另一魔镜。<BR>用你的法杖右击以连接分发魔镜与库存核心。
 Automagy.research_page.MIRRORMULTIDEST.2=在库存核心附近放置秩序魔晶可以拓展最大有效范围。每个分发魔镜必须安装§l记忆方块§r。（查阅“供与求”以了解如何做到这一点。）<BR>魔镜连接后，你必须使用申请台GUI中的 “魔镜” 按钮以指定每个申请台的目标魔镜。标准魔镜或聚合魔镜都可以作为申请台的输出位置。<BR>请注意，发送到分发魔镜并且未指定目的地的物品将被分发魔镜拒绝并吐出，所以请确保所有的申请台都有指定的输出魔镜。(你可能还需要一个故障保护装置来
 Automagy.research_page.MIRRORMULTIDEST.3=拾取掉落物品并将它们带到默认目的地或将它们丢弃。)
 
 # Chat messages
-Automagy.chat.newVersionAvailable=自动化魔法有 v%s 的新版本了.(当前运行的是 v%s.)
+Automagy.chat.newVersionAvailable=自动化魔法有 v%s 现已发布。（当前运行的是 v%s。）
 Automagy.chat.newVersionLink=["点此 [",{"text":"link","color":"green","hoverEvent":{"action":"show_text","value":{"text":"Click to go to Automagy's webpage","color":"green"}},"clickEvent":{"action":"open_url","value":"http://everburningtorch.com/minecraft/automagy/"}},"] 查看详情和下载."]
 Automagy.chat.redcrystalDim.setCap=红石信号强度上限设为 %s.
 Automagy.chat.redcrystalDense.setMin=最小红石信号强度设为 %s.

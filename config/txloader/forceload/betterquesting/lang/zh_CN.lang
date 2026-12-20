@@ -5753,7 +5753,7 @@ betterquesting.quest.xpow4mxBRT-zLKuXEYRndw.desc=花岗岩粉中蕴藏着许多�
 
 # Quest: Shimmering Leaves
 betterquesting.quest.yB0s8UpOR7yKRNb-b-InVA.name=闪光的叶片
-betterquesting.quest.yB0s8UpOR7yKRNb-b-InVA.desc=水印花能为你轻松生产水银，无需朱砂！
+betterquesting.quest.yB0s8UpOR7yKRNb-b-InVA.desc=微光叶能为你轻松生产水银，无需朱砂！
 
 # Quest: Organic Materials
 betterquesting.quest.z3RLaOumReeg-aZ906lPCg.name=有机材料
@@ -12359,7 +12359,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAELw.desc=要制作魔法地图，你需�
 
 # Quest: Scribing Tool
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAESA.name=书写工具
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAESA.desc=需要笔和纸才可以解锁某项研究。 而想要进行研究，你需要在研究台中放入笔与墨、研究笔记进行连连看，所以你最好做两个。 哦别忘了你还需要一些墨水。%n%n注意：Thaumcraft-Research-Tweaks重做了研究台的GUI.现在，各要素之间的拖&放已经整合进了GUI.你还可以在拖动要素时右键，即可直接放下要素同时不影响继续拖动；在连连看的时候同样适用。 这些新特性都已经写入了奇术秘典，请查看‘研究’、‘研究专长’、‘研究精通’和‘研究拷贝’页。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAESA.desc=需要笔和纸才可以解锁某项研究。 而想要进行研究，你需要在研究台中放入抄写工具、研究笔记进行连连看，所以你最好做两个。 哦别忘了你还需要一些墨水。%n%n注意：Thaumcraft-Research-Tweaks重做了研究台的GUI.现在，各要素之间的拖&放已经整合进了GUI.你还可以在拖动要素时右键，即可直接放下要素同时不影响继续拖动；在连连看的时候同样适用。 这些新特性都已经写入了奇术秘典，请查看‘研究’、‘研究专长’、‘研究精通’和‘研究拷贝’页。
 
 # Quest: Enchanting Table 1.0
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAETA.name=附魔台1.0
@@ -12539,11 +12539,11 @@ betterquesting.quest.VJvOr8S8R3SMamYdt0yyFw.desc=奇术工艺的树苗们在早�
 
 # Quest: Keeping Out the Riff-Raff
 betterquesting.quest._N4B3gVMTZOoUdf9--7aPQ.name=将乌合之众拒之门外
-betterquesting.quest._N4B3gVMTZOoUdf9--7aPQ.desc=为了确保没有不速之客入侵，你不得不把一切都造得像堡垒一样，你开始厌倦了。没错，在这个世界上生活的本质就是这样，每个黑暗角落都会徘徊着无尽的、不安分的亡灵。但难道要求有比门更方便的入口是一件很过分的事吗？%n%n现在不再是这样了。在没有任何东西放在其上时，守卫者铺路石将会在其上方投射出一个两格高的隐形力场，阻止非玩家生物通过，至少阻止那些乌合之众通过。它还有一个额外的好处，蜘蛛无法攀爬这个力场，因此也不需要悬挑结构来防止它们进入。%n%n话虽如此，由于力场无法区分你发射的箭和别人§o向你§r发射的箭，普通物体仍然可以穿过力场。此外，力场在阻挡视线方面的效果与§o隐形§r这个词的效果完全一样。%n%n当然，你并不需要担心这一点。能够在敌人无法接近你的情况下用十字弓射击东西，对§o你§r完全是有利的。
+betterquesting.quest._N4B3gVMTZOoUdf9--7aPQ.desc=为了确保没有不速之客入侵，你不得不把一切都造得像堡垒一样，你开始厌倦了。没错，在这个世界上生活的本质就是这样，每个黑暗角落都会徘徊着无尽的、不安分的亡灵。但难道要求有比门更方便的入口是一件很过分的事吗？%n%n现在不再是这样了。在没有任何东西放在其上时，结界铺路石将会在其上方投射出一个两格高的隐形力场，阻止非玩家生物通过，至少阻止那些乌合之众通过。它还有一个额外的好处，蜘蛛无法攀爬这个力场，因此也不需要悬挑结构来防止它们进入。%n%n话虽如此，由于力场无法区分你发射的箭和别人§o向你§r发射的箭，普通物体仍然可以穿过力场。此外，力场在阻挡视线方面的效果与§o隐形§r这个词的效果完全一样。%n%n当然，你并不需要担心这一点。能够在敌人无法接近你的情况下用十字弓射击东西，对§o你§r完全是有利的。
 
 # Quest: Pushing Back the Taint
 betterquesting.quest.aWvML-AaSIyjyNj5ElS4VQ.name=赶走腐化
-betterquesting.quest.aWvML-AaSIyjyNj5ElS4VQ.desc=那么，如何才能真正摧毁腐化之地？%n%n这些天域花会清除自身周围小范围内的腐化之地，进而杀死任何腐化草丛。它们不能清除腐化节点。也不一定会让腐化的生物群系恢复原状，但它们会提供一个屏障。%n%n如果你很难在银树周围找到他们的材料水银花，你可以通过LV组装机合成水银花。他们还有一种CropsNH作物版本（Shimmerleaf）。
+betterquesting.quest.aWvML-AaSIyjyNj5ElS4VQ.desc=那么，如何才能真正摧毁腐化之地？%n%n这些天域花会清除自身周围小范围内的腐化之地，进而杀死任何腐化草丛。它们不能清除腐化节点。也不一定会让腐化的生物群系恢复原状，但它们会提供一个屏障。%n%n如果你很难在银树周围找到他们的材料微光叶，你可以通过LV组装机合成微光叶。他们还有一种CropsNH作物版本（Shimmerleaf）。
 
 # Quest: Adding More Functions
 betterquesting.quest.ad_fPxg-ThqyyuppTrG1gQ.name=添加更多功能
@@ -12780,7 +12780,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFZw.desc=高级节点稳定器的作用�
 
 # Quest: Infuse Your Focus
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFeQ.name=升级你的核心
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFeQ.desc=尝试为你的震击核心添加潜能。 在3级时，你可以添加闪电链或冲击波。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFeQ.desc=尝试为你的震击核心添加效能。 达到3级时，你可以添加闪电链或冲击波。
 
 # Quest: Oriharukon Screws
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFeg.name=奥利哈钢螺丝
@@ -13054,7 +13054,7 @@ betterquesting.questline.AAAAAAAAAAAAAAAAAAAAGQ.desc=你知道哪个法杖核心
 
 # Quest: An Appropriate Weapon
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABIQ.name=合适的武器
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABIQ.desc=法杖核心：九狱确实配得上您的高超技艺。它可以向敌人发射下界生物！%n%n[note]这个法杖核心可以在核心镶饰台中附加以下升级：[/note]%n§5朴素§r：每级降低10%%vis消耗%n§5潜能§r：每级提升伤害%n§5爆炎魔蝠§r（3级）：召唤的蝙蝠命中时必定爆炸%n§5恶魔之蝠§r（3级）：召唤更大体型、更高伤害且存续更久的蝙蝠%n§5嗜血魔蝠§r（5级）：召唤的蝙蝠造成伤害时将治疗自身与施法者
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABIQ.desc=法杖核心：九狱是一件真正配得上你技艺的武器。它可以向敌人发射下界生物！%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级提高造成的伤害%n§5爆炎魔蝠§r（3级）：召唤的蝙蝠命中时必定爆炸%n§5恶魔之蝠§r（3级）：召唤的蝙蝠体型更大、伤害更高、存在时间更长%n§5嗜血魔蝠§r（5级）：召唤的蝙蝠造成伤害时会治疗自身和施法者
 
 # Quest: Dropped in Asgard, Fallen to Earth
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFQg.name=掉出神界，坠入人间
@@ -13073,8 +13073,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFSQ.name=点燃闪耀之光……?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFSQ.desc=黄色的！颜色多么难看！我要紫色的闪耀之光！给我一些，你会交换到一些不错的玩意。
 
 # Quest: Rechargeable Scribing Tools
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFSg.name=可充电的笔与墨
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFSg.desc=你厌倦了所有的墨水，你也不想用自己的血？制造这个高科技笔与墨吧，这将使你的研究更容易！把这玩意看作一个HV工具-在任意HV机器的电池槽充电，或是用HV电池箱充电。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFSg.name=可充电的抄写工具
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFSg.desc=你厌倦了所有的墨水，你也不想用自己的血？制造这个高科技抄写工具吧，这将使你的研究更容易！把这玩意看作一个HV工具-在任意HV机器的电池槽充电，或是用HV电池箱充电。
 
 # Quest: Electric Hoe-ing
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFTQ.name=电动锄头
@@ -13086,7 +13086,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFTg.desc=该设备允许你使用EU为�
 
 # Quest: Press and Hold the B Button to Block!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFTw.name=按住B键以阻止！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFTw.desc=法杖核心：护盾会在你的周围产生一个可以抵挡任何伤害并且移除药水效果的护盾。如果你正在和一个对你来说太强大的敌人进行战斗，那就偷偷溜走！%n%n[note]这个法杖核心可以在核心镶饰台中附加以下升级：[/note]%n§5朴素§r：每级降低10%%vis消耗
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFTw.desc=法杖核心：护盾会在你的周围产生一个可以抵挡任何伤害并且移除药水效果的护盾。如果你正在和一个对你来说太强大的敌人进行战斗，那就偷偷溜走！%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗
 
 # Quest: Reactor Shielding 2.0
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFUA.name=反应堆屏障 2.0
@@ -13098,115 +13098,115 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFUQ.desc=你找到了一个黄色的发�
 
 # Quest: I Don't Want to Set the World on Fire
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXA.name=I Don't Want to Set the World on Fire
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXA.desc=法杖核心：火焰是一个基础的法杖核心，它将能够发出短程锥形火焰并点燃怪物。%n%n[note]这个法杖核心可以在核心镶饰台中附加以下升级：[/note]%n§5朴素§r：每级降低10%%vis消耗%n§5潜能§r：每级提升伤害%n§5炼金之焰§r（偶数等级）：延长目标燃烧时间并点燃接触方块%n§5火球§r（3级）：发射可爆炸的大型火球，若与§5炼金之焰§r相结合将点燃地面%n§5火柱§r（3级）：将锥形火焰凝聚为伤害更高、射程更远的射线%n%n译者注：任务标题“I Don't Want To Set The World On Fire”是游戏《辐射3》的主题曲，中文翻译为“我不想给这个世界纵火”
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXA.desc=法杖核心：火焰是一个基础的法杖核心，它将能够发出短程锥形火焰并点燃怪物。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级提高造成的伤害%n§5炼金之焰§r（偶数等级）：延长目标燃烧时间并点燃接触方块%n§5火球§r（3级）：发射可爆炸的大型火球，若与§5炼金之焰§r相结合将点燃地面%n§5火柱§r（3级）：将锥形火焰凝聚为伤害更高、射程更远的射线%n%n译者注：任务标题“I Don't Want To Set The World On Fire”是游戏《辐射3》的主题曲，中文翻译为“我不想给这个世界纵火”
 
 # Quest: Diggy Diggy Hole
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXQ.name=挖呀挖呀挖
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXQ.desc=法杖核心：采掘可以发出一束绿光，从远处开采任何硬度的方块（除了像基岩等不可破坏方块）。%n%n这个核心亦是操作奥术钻探机的必备工具。强烈建议为奥术钻探机中的法杖核心附加§5增广§r升级（每级增加1格作用范围）。%n%n[note]这个法杖核心可以在核心镶饰台中附加以下升级：[/note]%n§5朴素§r：每级降低10%%vis消耗%n§5潜能§r：每级提升挖掘速度%n§5瑰宝§r：效果等同原版时运附魔%n§5增广§r（偶数等级）：每级额外挖掘相邻1格方块%n§5勘探§r（3级）：矿石可能掉落奇术工艺原生矿簇（对GT矿石不适用）%n§5丝绸之触§r（5级）效果等同原版精准采集附魔
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXQ.desc=法杖核心：采掘可以发出一束绿光，从远处开采任何硬度的方块（除了像基岩等不可破坏方块）。%n%n这个核心亦是操作奥术钻探机的必备工具。强烈建议为奥术钻探机中的法杖核心附加§5增广§r升级（每级增加1格作用范围）。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级提升挖掘速度%n§5瑰宝§r：效果等同原版时运附魔%n§5增广§r（偶数等级）：每级额外挖掘相邻1格方块%n§5勘探§r（3级）：矿石可能掉落奇术工艺原生矿簇（对GT矿石不适用）%n§5丝绸之触§r（5级）效果等同原版精准采集附魔
 
 # Quest: Bzzap!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXg.name=霹雳嗡！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXg.desc=法杖核心：震击将发射一道闪电。它会向瞄准点最近的生物／玩家小幅追踪，其速度甚至足以在末影人传送前命中目标！%n%n[note]这个法杖核心可以在核心镶饰台中附加以下升级：[/note]%n§5朴素§r：每级降低10%%vis消耗%n§5潜能§r：每级提升伤害%n§5连锁闪电§r（3级）：闪电箭将跃迁至两个邻近目标，专治精神扭曲产生的蝙蝠群！%n§5电波震荡§r（3级）：改为发射可使地面带电的闪电球%n§5增广§r（需要§5连锁闪电§r）：每级增加两个额外跃迁目标，让蝙蝠知道谁才是老大！%n%n译者注：任务标题原文“Bzzap！”应当neta自超级马里奥中的蜜蜂怪物Bzzap!
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXg.desc=法杖核心：震击将发射一道闪电。它会向瞄准点最近的生物／玩家小幅追踪，其速度甚至足以在末影人传送前命中目标！%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级提高造成的伤害%n§5连锁闪电§r（3级）：闪电箭将跃迁至两个邻近目标，专治精神扭曲产生的蝙蝠群！%n§5电波震荡§r（3级）：改为发射可使地面带电的闪电球%n§5增广§r（需要§5连锁闪电§r）：每级增加两个额外跃迁目标，让蝙蝠知道谁才是老大！%n%n译者注：任务标题原文“Bzzap！”应当neta自超级马里奥中的蜜蜂怪物Bzzap!
 
 # Quest: Trade Offer
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXw.name=来点公平交换？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXw.desc=法杖核心：更替能够使用玩家物品栏中的方块替换世界中的方块。按住 Shift 键并右键单击一个方块，即可将该方块选定为目标方块。然后，左键单击其他方块即可将其替换为选定的目标方块。右键单击将转换连续 5x5x5 区域中的相同露天方块（至少有一面接触了空气），这可能会穿透薄墙或进入洞穴，所以要小心。这对于升级 EBF 线圈或更换其他不易破坏的方块（例如黑曜石）非常有用！它不能用于破坏或放置带有实体的方块，例如箱子。%n%n[note]这个核心可以在核心镶饰台进行以下升级：[/note]%n§5朴素§r：每升一级降低 10%% 的施法vis消耗%n§5增广§r：每升一级，每个方向的最大范围扩大 1 个方块%n§5瑰宝§r（3 级）：与原版“时运”类似%n§5匠心§r（3 级）：允许使用“Misc Wand Toggle”按键绑定调整核心的工作范围。按住Shift和“Misc Wand Toggle”按键可以让你选择横向或者纵向或者一起调整。升级还会将工作区域更改为平面，因此请务必在进行该升级之前测试此升级%n§5丝绸之触§r（5 级）：与原版精准采集类似。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXw.desc=法杖核心：更替能够使用玩家物品栏中的方块替换世界中的方块。按住 Shift 键并右键单击一个方块，即可将该方块选定为目标方块。然后，左键单击其他方块即可将其替换为选定的目标方块。右键单击将转换连续 5x5x5 区域中的相同露天方块（至少有一面接触了空气），这可能会穿透薄墙或进入洞穴，所以要小心。这对于升级 EBF 线圈或更换其他不易破坏的方块（例如黑曜石）非常有用！它不能用于破坏或放置带有实体的方块，例如箱子。%n%n[note]这个核心可以在核心镶饰台进行以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5增广§r：每升一级，每个方向的最大范围扩大 1 个方块%n§5瑰宝§r（3 级）：与原版“时运”类似%n§5匠心§r（3 级）：允许使用“Misc Wand Toggle”按键绑定调整核心的工作范围。按住Shift和“Misc Wand Toggle”按键可以让你选择横向或者纵向或者一起调整。升级还会将工作区域更改为平面，因此请务必在进行该升级之前测试此升级%n§5丝绸之触§r（5 级）：与原版精准采集类似。
 
 # Quest: Snowball Fight!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYA.name=打雪仗！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYA.desc=法杖核心：寒霜，将发射一枚可弹射方块与生物的冰球。%n%n[note]这个法杖核心可以在核心镶饰台中附加以下升级：[/note]%n§5朴素§r：每级降低10%%vis消耗%n§5潜能§r：每级提升伤害%n§5炼金之霜§r（奇数等级）：使目标获得缓慢效果，等级越高效果越强%n§5溅射§r（3级）：改为发射碰撞即碎的冰锥群，无视伤害免疫计时，可多重命中同一目标。§5潜能§r转为增加冰锥数量而非提升伤害%n§5冰岩§r（3级）：改为发射体积更大、弹跳更强、杀伤更高的冰岩
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYA.desc=法杖核心：寒霜，将发射一枚可弹射方块与生物的冰球。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级提高造成的伤害%n§5炼金之霜§r（奇数等级）：使目标获得缓慢效果，等级越高效果越强%n§5溅射§r（3级）：改为发射碰撞即碎的冰锥群，无视伤害免疫计时，可多重命中同一目标。§5效能§r转为增加冰锥数量而非提升伤害%n§5冰岩§r（3级）：改为发射体积更大、弹跳更强、杀伤更高的冰岩
 
 # Quest: Magical Base Defense
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYQ.name=用魔法保护你的基地
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYQ.desc=法杖核心：守护，可以用来创造“守护方块”。使用一根法杖或权杖右击需要保护的方块，就可以施加守护。这会使方块无法被其他玩家破坏或对其做出更不恰当的行为，直到通过用法杖再次右击它来解除守护。如果你试图对着玻璃使用守护核心，它会破坏玻璃。另有一种被称为守卫者玻璃的方块，请查找“奥术守护”研究。你也无法对实体方块（如GT机器）使用守护核心。请注意，只有对方块进行守护的玩家才能将其保护状态取消。%n%n在手持装有该核心的法杖时，自己守护过的方块会出现一个边框，在其他时候，守护方块与原方块的显示效果无异。守护方块是[note]完全坚不可摧[/note]的，当所有者或其他玩家试图打破它时，会产生类似于符文阻挡的粒子效果。此外，守护方块将失去其自身的特性，例如：受保护的重力方块（沙子和沙砾等）将不再掉落，受保护的草方块上将不再长草，在受保护的浮冰上行走将不会打滑等。守护方块不会受到红石和活塞等外部影响。 破坏守护方块的唯一方法是通过所有者使用手中的法杖右键单击其本身。%n%n[note]特别注意：受守护的方块会发光。大量受保护的方块会造成不小的卡顿。[/note]%n%n[note]这个法杖核心可以在核心镶饰台中附加以下升级：[/note]%n§5朴素§r：每级降低10%%vis消耗%n§5匠心§r（2级）：允许使用“Misc Wand Toggle”按键绑定调整核心的工作范围。潜行时“Misc Wand Toggle”按键可以让你选择沿某个坐标轴调整范围。基础最大范围为7x7x7%n§5增广§r（需要§5匠心§r升级）§r：每级将匠心升级各方向的最大范围扩展一个方块。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYQ.desc=法杖核心：守护，可以用来创造“守护方块”。使用一根法杖或权杖右击需要保护的方块，就可以施加守护。这会使方块无法被其他玩家破坏或对其做出更不恰当的行为，直到通过用法杖再次右击它来解除守护。如果你试图对着玻璃使用守护核心，它会破坏玻璃。另有一种被称为守卫者玻璃的方块，请查找“奥术守护”研究。你也无法对实体方块（如GT机器）使用守护核心。请注意，只有对方块进行守护的玩家才能将其保护状态取消。%n%n在手持装有该核心的法杖时，自己守护过的方块会出现一个边框，在其他时候，守护方块与原方块的显示效果无异。守护方块是[note]完全坚不可摧[/note]的，当所有者或其他玩家试图打破它时，会产生类似于符文阻挡的粒子效果。此外，守护方块将失去其自身的特性，例如：受保护的重力方块（沙子和沙砾等）将不再掉落，受保护的草方块上将不再长草，在受保护的浮冰上行走将不会打滑等。守护方块不会受到红石和活塞等外部影响。 破坏守护方块的唯一方法是通过所有者使用手中的法杖右键单击其本身。%n%n[note]特别注意：受守护的方块会发光。大量受保护的方块会造成不小的卡顿。[/note]%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5匠心§r（2级）：允许使用“Misc Wand Toggle”按键绑定调整核心的工作范围。潜行时“Misc Wand Toggle”按键可以让你选择沿某个坐标轴调整范围。基础最大范围为7x7x7%n§5增广§r（需要§5匠心§r升级）§r：每级将匠心升级各方向的最大范围扩展一个方块。
 
 # Quest: Keep it Away from Bags of Holding
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYg.name=远离次元袋
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYg.desc=法杖核心：便携式洞穴，可在目标方块上创建一个临时的3x3x32通道。有些方块无法通过，比如基岩或者被法杖核心：守护所保护的方块。%n%n[note]这个法杖核心可以在核心镶饰台中附加以下升级：[/note]%n§5朴素§r：每级降低10%%vis消耗%n§5增广§r：每级将通道延长8个方块%n§5固本§r：每级将通道持续时间延长3s%n%n译者注：次元袋（Bag of Holding）出自游戏《龙与地下城》，在其设定中，如果将另一个异次元空间物品（如另一个次元袋或类似物品）放入其中，会导致两个物品同时被摧毁，并打开一个通往星界位面的门。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYg.desc=法杖核心：便携式洞穴，可在目标方块上创建一个临时的3x3x32通道。有些方块无法通过，比如基岩或者被法杖核心：守护所保护的方块。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5增广§r：每级将通道延长8个方块%n§5固本§r：每级将通道持续时间延长3s%n%n译者注：次元袋（Bag of Holding）出自游戏《龙与地下城》，在其设定中，如果将另一个异次元空间物品（如另一个次元袋或类似物品）放入其中，会导致两个物品同时被摧毁，并打开一个通往星界位面的门。
 
 # Quest: Plague Inc.
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFZA.name=瘟疫公司
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFZA.desc=法杖核心：岩精之诅咒是一种罕见的法杖核心，不能由玩家制作。它只能从岩精获得——无论是通过交易，还是通过击杀掉落装有它的法杖。岩精十分稀有，并且它的掉落概率非常小，因此推荐通过交易获得。[warn]如果你攻击岩精，岩精会使用这个核心反击你！[/warn]%n%n核心沿着一条明亮的蓝绿色轨迹射出一小团能量。这种投掷物受到重力的影响，所以射击需要“弧形”才能击中远处的目标。当这团能量击中怪物时，它会造成一颗心的伤害，并随机对目标造成以下几种效果之一：中毒，虚弱或缓慢。%n%n[note]这个法杖核心可以在核心镶饰台中附加以下升级：[/note]%n§5朴素§r：每级降低10%%vis消耗%n§5潜能§r：提高造成的伤害与负面效果等级。2级潜能带来的虚弱III可能对血魔法有些帮助……%n§5固本§r（偶数级）：延长负面效果的持续时间%n§5夜影§r（5级）：一次附加全部3种负面效果
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFZA.desc=法杖核心：岩精之诅咒是一种罕见的法杖核心，不能由玩家制作。它只能从岩精获得——无论是通过交易，还是通过击杀掉落装有它的法杖。岩精十分稀有，并且它的掉落概率非常小，因此推荐通过交易获得。[warn]如果你攻击岩精，岩精会使用这个核心反击你！[/warn]%n%n核心沿着一条明亮的蓝绿色轨迹射出一小团能量。这种投掷物受到重力的影响，所以射击需要“弧形”才能击中远处的目标。当这团能量击中怪物时，它会造成一颗心的伤害，并随机对目标造成以下几种效果之一：中毒，虚弱或缓慢。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：提高造成的伤害与负面效果等级。2级效能带来的虚弱 III可能对血魔法有些帮助……%n§5固本§r（偶数级）：延长负面效果的持续时间%n§5夜影§r（5级）：一次附加全部3种负面效果
 
 # Quest: It's Mesmerizing...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFZQ.name=多么摄人心魄……
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFZQ.desc=法杖核心：元始，右键可以发射一个带着元始能量的球体。这个球体在受到撞击时爆炸。并且有小概率造成其他效果，比如，它在着陆时可能会生成腐化，如果它破坏了它撞击到的方块，会有极小的概率生成一个灵气节点。[note]也许研究一下这个核心和它发射的能量球可以加深你对魔力的理解。[/note]%n%n[note]这个法杖核心可以在核心镶饰台中附加以下升级：[/note]%n§5朴素§r：每级降低10%%vis消耗%n§5追踪§r（3级）：能量球会追踪最近的生物，但是会丢失一些特殊效果，比如生成腐化和节点
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFZQ.desc=法杖核心：元始，右键可以发射一个带着元始能量的球体。这个球体在受到撞击时爆炸。并且有小概率造成其他效果，比如，它在着陆时可能会生成腐化，如果它破坏了它撞击到的方块，会有极小的概率生成一个灵气节点。[note]也许研究一下这个核心和它发射的能量球可以加深你对魔力的理解。[/note]%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5追踪§r（3级）：能量球会追踪最近的生物，但是会丢失一些特殊效果，比如生成腐化和节点
 
 # Quest: Pocket Furnace
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFaA.name=口袋熔炉
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFaA.desc=法杖核心：伊芙利特之辉可发射类似法杖核心：采掘的光束，其可以像熔炉那样熔炼目标方块%n%n[note]这个法杖核心可以在核心镶饰台中附加以下升级：[/note]%n§5朴素§r：每级降低10%%vis消耗
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFaA.desc=法杖核心：伊芙利特之辉可发射类似法杖核心：采掘的光束，其可以像熔炉那样熔炼目标方块%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗
 
 # Quest: Pocket Dolly
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFaQ.name=便携滑轨
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFaQ.desc=法杖核心：转移可以拾取和放置任何方块，甚至是方块实体和通常无法移动的东西，比如刷怪笼，已种植的作物等等。%n%n[warn]请谨慎使用，不要移动你无法移动的东西，比如门扉组件或者某些多方块结构部件，除非你非常喜欢游戏崩溃摧毁你的存档。换言之，如果你是单人游玩并且有存档备份，那就悉听尊便，只要你知道其中的风险。[/warn]%n%n它消耗：%n5单位秩序+5单位混沌+1单位地之Vis采集任何固体方块。%n25单位秩序+25单位混沌+5单位地之要素Vis可以采集任何实体方块（例如箱子）。%n100单位秩序+100单位混沌+20单位地之要素Vis采集刷怪笼。%n%n[note]这个法杖核心可以在核心镶饰台中附加以下升级：[/note]%n§5朴素§r：每级降低10%%vis消耗
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFaQ.desc=法杖核心：转移可以拾取和放置任何方块，甚至是方块实体和通常无法移动的东西，比如刷怪笼，已种植的作物等等。%n%n[warn]请谨慎使用，不要移动你无法移动的东西，比如门扉组件或者某些多方块结构部件，除非你非常喜欢游戏崩溃摧毁你的存档。换言之，如果你是单人游玩并且有存档备份，那就悉听尊便，只要你知道其中的风险。[/warn]%n%n它消耗：%n5单位秩序+5单位混沌+1单位地之Vis采集任何固体方块。%n25单位秩序+25单位混沌+5单位地之要素Vis可以采集任何实体方块（例如箱子）。%n100单位秩序+100单位混沌+20单位地之要素Vis采集刷怪笼。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗
 
 # Quest: Medic!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFag.name=医疗兵！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFag.desc=法杖核心：愈合是一个法杖核心，通过消耗Vis慢慢修补施法者的伤口。核心每次可以治疗半心（1点生命值），它对于血液兵工厂（Blood Arsenal）来说是一个非常有用的工具。%n%n[note]这个法杖核心可以在核心镶饰台中附加以下升级：[/note]%n§5朴素§r：每级降低10%%vis消耗%n§5潜能§r：每级提升半心的治疗量
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFag.desc=法杖核心：愈合是一个法杖核心，通过消耗Vis慢慢修补施法者的伤口。核心每次可以治疗半心（1点生命值），它对于血液兵工厂（Blood Arsenal）来说是一个非常有用的工具。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级提升半心的治疗量
 
 # Quest: Fly High!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFaw.name=Fly High!
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFaw.desc=法杖核心：升腾可将施法者疾速推进，长距滑翔起跳或翻越高障的绝佳助力！仅在施法瞬间重置摔落伤害，请小心使用！%n%n[note]这个法杖核心可以在核心镶饰台中附加以下升级：[/note]%n§5朴素§r：每级降低10%%vis消耗%n%n任务标题“Fly High!！”是是电视动画《排球少年！！》第二季的第二首片头曲，中文翻译为“向高处飞吧！！”
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFaw.desc=法杖核心：升腾可将施法者疾速推进，长距滑翔起跳或翻越高障的绝佳助力！仅在施法瞬间重置摔落伤害，请小心使用！%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n%n任务标题“Fly High!！”是是电视动画《排球少年！！》第二季的第二首片头曲，中文翻译为“向高处飞吧！！”
 
 # Quest: Projectile Protection V
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFbA.name=弹射物保护 V
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFbA.desc=持续按住右键使用法杖核心：扭曲时可以保护施法者免受那些“普通”弹射物，比如箭矢、雪球以及药水。%n%n[note]这个法杖核心可以在核心镶饰台中附加以下升级：[/note]%n§5朴素§r：每级降低10%%vis消耗%n§5增广§r（奇数等级）：每级使弹射物偏转范围各方向扩展１格
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFbA.desc=持续按住右键使用法杖核心：扭曲时可以保护施法者免受那些“普通”弹射物，比如箭矢、雪球以及药水。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5增广§r（奇数等级）：每级使弹射物偏转范围各方向扩展１格
 
 # Quest: Ender Backpack
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFbQ.name=末影背包
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFbQ.desc=法杖核心：末影裂痕在右键使用时可以打开原版末影箱子。Shift右击末影箱子将核心设定为它的颜色，或shift右击黑曜石块设定为原版的末影箱。%n%n[note]这个法杖核心可以在核心镶饰台中附加以下升级：[/note]%n§5朴素§r：每级降低10%%vis消耗
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFbQ.desc=法杖核心：末影裂痕在右键使用时可以打开原版末影箱子。Shift右击末影箱子将核心设定为它的颜色，或shift右击黑曜石块设定为原版的末影箱。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗
 
 # Quest: It Can't Bend Spoons
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFbg.name=这并不能弯曲勺子
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFbg.desc=法杖核心：念力可操控周围掉落物，常规模式牵引至准心位置，潜行时吸附至施法者。%n%n[note]这个法杖核心可以在核心镶饰台中附加以下升级：[/note]%n§5朴素§r：每级降低10%%vis消耗
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFbg.desc=法杖核心：念力可操控周围掉落物，常规模式牵引至准心位置，潜行时吸附至施法者。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗
 
 # Quest: Knowledge is Power
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFbw.name=知识就是力量
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFbw.desc=法杖核心：经验抽取可以以15XP每tick的速度吸取玩家的经验，并以可观的速率回复Vis。%n%n[note]这个法杖核心可以在核心镶饰台中附加以下升级：[/note]%n§5朴素§r：每级降低1点每tick经验消耗 %n§5潜能§r：每级产生多20%%的vis
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFbw.desc=法杖核心：经验抽取可以以15XP每tick的速度吸取玩家的经验，并以可观的速率回复Vis。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低1点每tick经验消耗 %n§5效能§r：每级产生多20%%的vis
 
 # Quest: Wand Focus Shadow Beam
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcA.name=法杖核心：阴影之束
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcA.desc=法杖核心：阴影之束可发射暗影能量束，遇方块反射，穿透实体造成约100点伤害，射程约40格。%n%n[note]这个法杖核心可以在核心镶饰台中附加以下升级：[/note]%n§5朴素§r：每级降低10%%vis消耗%n§5潜能§r：每级提升伤害
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcA.desc=法杖核心：阴影之束可发射暗影能量束，遇方块反射，穿透实体造成约100点伤害，射程约40格。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级提高造成的伤害
 
 # Quest: Weaponized Blight
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcQ.name=腐化武器
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcQ.desc=法杖核心：腐化风暴可以发出一股腐化气泡，这些气泡会在短距离内对任何生物造成伤害，并造成5s的中毒效果。使用者有概率会获得持续50s的咒波流感III效果。%n%n[note]这个法杖核心可以在核心镶饰台中附加以下升级：[/note]%n§5朴素§r：每级降低10%%vis消耗%n§5潜能§r：每级提升伤害与腐化气泡的数量%n§5抗体§r（3级）：使用者不再获得咒波流感III效果，这个升级会使得施法时每tick额外消耗0.6Vis秩序%n§5增广§r（4级）：腐化气泡可以扩散到更远的距离，这个升级会使得施法时每tick额外消耗0.6Vis风和水%n§5腐蚀§r（5级）：腐化气泡造成凋零效果，而不是中毒效果，这个升级会使得施法时每tick额外消耗0.6Vis混沌和火
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcQ.desc=法杖核心：腐化风暴可以发出一股腐化气泡，这些气泡会在短距离内对任何生物造成伤害，并造成5s的中毒效果。使用者有概率会获得持续50s的咒波流感III效果。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级提高造成的伤害与腐化气泡的数量%n§5抗体§r（3级）：使用者不再获得咒波流感III效果，这个升级会使得施法时每tick额外消耗0.6Vis秩序%n§5增广§r（4级）：腐化气泡可以扩散到更远的距离，这个升级会使得施法时每tick额外消耗0.6Vis风和水%n§5腐蚀§r（5级）：腐化气泡造成凋零效果，而不是中毒效果，这个升级会使得施法时每tick额外消耗0.6Vis混沌和火
 
 # Quest: Tainted Nuclear Detonation
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcg.name=腐化核爆
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcg.desc=法杖核心：腐化激波将在施法者周围释放出一股强大的冲击波，可传出10个方块并伤害半径内的所有怪物，并将怪物击飞至空中。使用此核心后，施法者在6s内无法使用法杖核心。%n%n[note]这个法杖核心可以在核心镶饰台中附加以下升级：[/note]%n§5朴素§r：每级降低10%%vis消耗%n§5潜能§r每级提升伤害%n§5增广§r每级增加2格冲击波半径，这个升级每级会增加2.5Vis每次的混沌、地和水的额外消耗
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcg.desc=法杖核心：腐化激波将在施法者周围释放出一股强大的冲击波，可传出10个方块并伤害半径内的所有怪物，并将怪物击飞至空中。使用此核心后，施法者在6s内无法使用法杖核心。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r每级提升伤害%n§5增广§r每级增加2格冲击波半径，这个升级每级会增加2.5Vis每次的混沌、地和水的额外消耗
 
 # Quest: Heat-Seeking Vis-sile
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcw.name=热追踪魔弹
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcw.desc=法杖核心：魔力碎片可以发射一个具有自动追踪功能的魔力碎片，在命中时造成35点伤害。这种投掷物可以在固体方块上反弹。如果10s内没有击中目标，该碎片将会消失。%n%n[note]这个法杖核心可以在核心镶饰台中附加以下升级：[/note]%n§5朴素§r：每级降低10%%vis消耗%n§5潜能§r：每级增加伤害%n§5持续§r（5级）：当目标死亡或者超出范围后，碎片将会自动寻找另一个目标%n%n译者注：任务名原文为“Heat-Seeking Vis-sile”，与热追踪导弹“heat-seeking missile”谐音
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcw.desc=法杖核心：魔力碎片可以发射一个具有自动追踪功能的魔力碎片，在命中时造成35点伤害。这种投掷物可以在固体方块上反弹。如果10s内没有击中目标，该碎片将会消失。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级增加伤害%n§5持续§r（5级）：当目标死亡或者超出范围后，碎片将会自动寻找另一个目标%n%n译者注：任务名原文为“Heat-Seeking Vis-sile”，与热追踪导弹“heat-seeking missile”谐音
 
 # Quest: A Taste of Their Own Medicine
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdA.name=以彼之道还施彼身
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdA.desc=法杖核心：邪术允许使用者发射与邪术守卫相同的邪术球。每次发射都有概率让施术者获得一般扭曲。%n%n[note]这个法杖核心可以在核心镶饰台中附加以下升级：[/note]%n§5朴素§r：每级降低10%%vis消耗%n§5潜能§r：每级提升造成的伤害%n§5腐蚀§r（3级）：邪术球会给目标造成凋零效果%n§5明晰§r（5级）：施术者使用该核心时不再获得扭曲值
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdA.desc=法杖核心：邪术允许使用者发射与邪术守卫相同的邪术球。每次发射都有概率让施术者获得一般扭曲。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级提升造成的伤害%n§5腐蚀§r（3级）：邪术球会给目标造成凋零效果%n§5明晰§r（5级）：施术者使用该核心时不再获得扭曲值
 
 # Quest: So Take Me Back in Time...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdQ.name=So Take Me Back in Time...
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdQ.desc=法杖核心：时间会将时间调整至12小时之后。在正午使用时，会将时间调整至半夜。在傍晚使用时会将时间调整至黎明。该法杖施术后会让玩家在30秒内无法使用任何核心。%n%n[note]这个法杖核心可以在核心镶饰台中附加以下升级：[/note]%n§5朴素§r：每级降低10%%vis消耗%n%n译者注：任务标题“So Take Me Back in Time..。”出自游戏《索尼克R》，中文翻译为“带我回到从前”
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdQ.desc=法杖核心：时间会将时间调整至12小时之后。在正午使用时，会将时间调整至半夜。在傍晚使用时会将时间调整至黎明。该法杖施术后会让玩家在30秒内无法使用任何核心。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n%n译者注：任务标题“So Take Me Back in Time..。”出自游戏《索尼克R》，中文翻译为“带我回到从前”
 
 # Quest: Can You Feel the Sunshine?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdg.name=Can You Feel the Sunshine?
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdg.desc=法杖核心：天气可以随心控制停雨降雨。是注魔太阳能发电机（水）的最好伙伴！%n%n[note]这个法杖核心可以在核心镶饰台中附加以下升级：[/note]%n§5朴素§r：每级降低10%%vis消耗%n%n译者注：任务标题“Can You Feel the Sunshine？”是游戏《索尼克R》中的一首曲子，中文翻译为“你能感受到阳光吗？”
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdg.desc=法杖核心：天气可以随心控制停雨降雨。是注魔太阳能发电机（水）的最好伙伴！%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n%n译者注：任务标题“Can You Feel the Sunshine？”是游戏《索尼克R》中的一首曲子，中文翻译为“你能感受到阳光吗？”
 
 # Quest: A Battlemage's Best Friend
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdw.name=战斗法师的最佳伴侣
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdw.desc=法杖核心：法师之锤可以被任何法杖装备，并且可以增加最多15颗心的攻击伤害。将其装备在手杖上会造成双倍的伤害。%n%n[note]该核心可以在核心镶饰台上进行以下升级：[/note]%n§5朴素§r：每级减少vis消耗10%%%n§5潜能§r：每级都会增加造成的伤害%n§5嗜血§r（等级5）：击杀生物时可能如水晶匕首般掉落结晶血液
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdw.desc=法杖核心：法师之锤可以被任何法杖装备，并且可以增加最多15颗心的攻击伤害。将其装备在手杖上会造成双倍的伤害。%n%n[note]该核心可以在核心镶饰台上进行以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级都会增加造成的伤害%n§5嗜血§r（等级5）：击杀生物时可能如水晶匕首般掉落结晶血液
 
 # Quest: Walking is Too Hard...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFeA.name=行路难……
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFeA.desc=法杖核心：闪烁是一个非常强大的核心，它允许使用者传送到视野50以内的任何方块处。该核心没有传送冷却时间，因此在环境允许时，你可以非常快速地旅行。%n%n[note]这个法杖核心可以在核心镶饰台中附加以下升级：[/note]%n§5朴素§r：每级降低10%%vis消耗
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFeA.desc=法杖核心：闪烁是一个非常强大的核心，它允许使用者传送到视野50以内的任何方块处。该核心没有传送冷却时间，因此在环境允许时，你可以非常快速地旅行。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗
 
 # Quest: Scrub, Scrub, Scrub...
 betterquesting.quest.bGdFghCeQfuBhAeMWxJJ8A.name=洗刷刷洗刷刷
-betterquesting.quest.bGdFghCeQfuBhAeMWxJJ8A.desc=法杖核心：咒波净化是那些粗心大意和疯狂的奇术使们的趁手法杖核心。它能产生一道光束，清除咒波黏浆和咒波瓦斯。%n%n[note]该核心可以在核心镶饰台上进行以下升级：[/note]%n§5朴素§r：每级减少vis消耗10%%%n§5潜能§r：加速咒波净化%n§5结晶§r：1级时清除咒波时掉落结晶Potentia源质，2级时掉落随机要素的结晶源质。与§5扭曲§r和§5平静§r冲突%n§5扭曲§r：清除咒波时给予使用者临时扭曲。与§5结晶§r冲突%n§5平静§r（等级5，需要§5扭曲§r）：取消§5扭曲§r的效果。清除咒波时移除少量临时或黏性扭曲。与§5结晶§r冲突
+betterquesting.quest.bGdFghCeQfuBhAeMWxJJ8A.desc=法杖核心：咒波净化是那些粗心大意和疯狂的奇术使们的趁手法杖核心。它能产生一道光束，清除咒波黏浆和咒波瓦斯。%n%n[note]该核心可以在核心镶饰台上进行以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：加速咒波净化%n§5结晶§r：1级时清除咒波时掉落结晶Potentia源质，2级时掉落随机要素的结晶源质。与§5扭曲§r和§5平静§r冲突%n§5扭曲§r：清除咒波时给予使用者临时扭曲。与§5结晶§r冲突%n§5平静§r（等级5，需要§5扭曲§r）：取消§5扭曲§r的效果。清除咒波时移除少量临时或黏性扭曲。与§5结晶§r冲突
 
 # Quest: But Duct Tape Already is Magical!
 betterquesting.quest.l4q7oG79RfCZjnE_Ys57DA.name=胶带本身就已经够魔法了！
-betterquesting.quest.l4q7oG79RfCZjnE_Ys57DA.desc=法杖核心：维护可以在维护仓上使用，并修复多方块机器的所有维护问题。它并不会避免后续的维护问题，但它显然完爆你需要N次充电的电烙铁。%n%n[note]该核心可以在核心镶饰台上进行以下升级：[/note]%n§5朴素§r：每级减少vis消耗10%%
+betterquesting.quest.l4q7oG79RfCZjnE_Ys57DA.desc=法杖核心：维护可以在维护仓上使用，并修复多方块机器的所有维护问题。它并不会避免后续的维护问题，但它显然完爆你需要N次充电的电烙铁。%n%n[note]该核心可以在核心镶饰台上进行以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗
 
 
 ## Quest Line: Flower Power
@@ -13773,10 +13773,10 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAoQ.desc=当一般的魔法已经不能�
 
 # Quest: Portable Battery...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAApA.name=便携式电池……（Portable battery...）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAApA.desc=不完全是一个“电池”，更像是你生命点（LP）--也就是血液--的便携式接入点。%n%n把这玩意绑定到你自己，右键即可消耗你的红心并在灵魂网络中存储200LP。 灵魂网络中的LP可以为炼金或者仪式供能。 将气血宝珠放入祭坛即可1:1地转化祭坛中的血液为LP，这是自动化的基础。 %n%n你绑定的最高阶宝珠容量即为你的灵魂网络的容量上限，但是你需要将它放到一个合适等级的祭坛中，以持续吸收血液。%n%n译者注： 建议用一个额外祭坛配合苦难之井仪式与献祭符文提供源源不断的LP.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAApA.desc=使用它会将其与自己绑定（你大概会经常这么做），并消耗一颗心，同时向你的“灵魂网络”存入200 LP。你可以从灵魂网络中抽取LP，用于炼金或仪式等任何需要LP的事项。如果你想自动化这一过程，可以把它放入祭坛，以1:1的比例将祭坛中的血液转化为LP。%n%n你绑定的最高等级宝珠将决定你灵魂网络的LP上限，但你需要把它放入对应等级的祭坛中，才能持续吸收血液。%n%n译者注： 建议用一个额外祭坛配合苦难之井仪式与献祭符文提供源源不断的LP.
 
 # Quest: Poke
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAsQ.name=§oPoke§r
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAsQ.name=§o戳你一下§r
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAsQ.desc=是时候抽血了。你必须从你自己开始……%n%n每次使用可为祭坛注入100LP.
 
 # Quest: Tier 3 Sigils
@@ -13784,7 +13784,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABlg.name=3阶印记
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABlg.desc=现在它们很有用。
 
 # Quest: Tier 1 Slates
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABlw.name=一阶石板
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABlw.name=1阶石板
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABlw.desc=基础石板。说白了就是注入了血液的石头。%n%n你可以通过泵、桶或者单元等任何方式获取切割机所需的血。
 
 # Quest: See All the Things
@@ -14721,7 +14721,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFWg.desc=奥术灯创造了额外的光�
 
 # Quest: Pimp Your Wand Focus
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFZg.name=升级你的法杖核心
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFZg.desc=核心镶饰台需要经验等级和Centivis以升级核心。每个核心可以升级五次，每次升级的经验消耗等级增加8，Centivis消耗翻倍。%n%n大部分核心均可在任意等级附加“朴素”升级（每级降低10%%vis消耗）或者“潜能”升级（提升核心伤害或者增强非伤害效果）。拥有范围效果的核心（比如法杖核心：更替）可附加“增广”升级，通常使其作用范围在各个方向都扩大一格。某些升级只能在某些级别应用（通常仅在级别3或5），也有一些升级有前置需求。更多核心升级与其效果请查阅“来关注法杖核心&电力魔法工具吧！”章节。%n%n若需要重置升级，你可以在解锁了研究“核心祛魔”后在核心镶饰台中移除升级。它甚至能返还部分经验值！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFZg.desc=核心镶饰台需要经验等级和Centivis以升级核心。每个核心可以升级五次，每次升级的经验消耗等级增加8，Centivis消耗翻倍。%n%n大部分核心均可在任意等级附加“节俭”升级（每级降低10%%Vis消耗）或者“效能”升级（提升核心伤害或者增强非伤害效果）。拥有范围效果的核心（比如法杖核心：更替）可附加“增广”升级，通常使其作用范围在各个方向都扩大一格。某些升级只能在某些级别应用（通常仅在级别3或5），也有一些升级有前置需求。更多核心升级与其效果请查阅“来关注法杖核心&电力魔法工具吧！”章节。%n%n若需要重置升级，你可以在解锁了研究“核心祛魔”后在核心镶饰台中移除升级。它甚至能返还部分经验值！
 
 # Quest: Mallard Rust Smelly
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFiA.name=§9§l炖屎炉
@@ -15343,7 +15343,7 @@ betterquesting.quest.MdXhDkN_TECH5kMp4OM2Gg.name=触发：跳过石墨烯
 betterquesting.quest.MdXhDkN_TECH5kMp4OM2Gg.desc=没有描述
 
 # Quest: Trigger: Early Scribing Tools
-betterquesting.quest.S8Z31Xp-RrSdc2A6rOvUzg.name=触发：笔与墨
+betterquesting.quest.S8Z31Xp-RrSdc2A6rOvUzg.name=触发：前期抄写工具
 betterquesting.quest.S8Z31Xp-RrSdc2A6rOvUzg.desc=无描述
 
 # Quest: Trigger: Rocket Tier 3 Skip

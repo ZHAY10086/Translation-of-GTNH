@@ -132,8 +132,8 @@ tile.blockCosmeticOpaque.1.name=琥珀砖块
 tile.blockCosmeticOpaque.2.name=守卫者玻璃
 tile.blockCosmeticSolid.0.name=黑曜石图腾
 tile.blockCosmeticSolid.1.name=黑曜石瓦块
-tile.blockCosmeticSolid.2.name=旅行者铺路石
-tile.blockCosmeticSolid.3.name=守卫者铺路石
+tile.blockCosmeticSolid.2.name=旅行铺路石
+tile.blockCosmeticSolid.3.name=结界铺路石
 tile.blockCosmeticSolid.4.name=奇金块
 tile.blockCosmeticSolid.5.name=油脂方块
 tile.blockCosmeticSolid.6.name=奥术石块
@@ -148,7 +148,7 @@ tile.blockCosmeticSolid.14.name=陈年石头
 tile.blockCosmeticSolid.15.name=荒古石座
 tile.blockCustomPlant.0.name=宏伟之木树苗
 tile.blockCustomPlant.1.name=银树树苗
-tile.blockCustomPlant.2.name=水银花
+tile.blockCustomPlant.2.name=微光叶
 tile.blockCustomPlant.3.name=火焰草
 tile.blockCustomPlant.4.name=天域花
 tile.blockCustomPlant.5.name=Vis蘑菇
@@ -226,7 +226,7 @@ tile.blockTable.research.name=研究台
 tile.blockTable.14.name=解构工作台
 tile.blockTable.15.name=奥术工作台
 tile.researchtable.noink.0=墨水已耗尽!
-tile.researchtable.noink.1=请补充新的笔与墨!
+tile.researchtable.noink.1=请补充新的抄写工具!
 tile.blockChestHungry.name=饕餮箱子
 tile.blockArcaneDoor.name=奥能之扉
 tile.blockLifter.name=奥术悬浮台
@@ -439,7 +439,7 @@ item.ItemBootsRobe.name=奇术使之靴
 item.ArcaneDoorKey.0.name=铁钥匙
 item.ArcaneDoorKey.1.name=金钥匙
 item.HandMirror.name=魔法手镜
-item.ItemInkwell.name=笔与墨
+item.ItemInkwell.name=抄写工具
 item.ItemThaumometer.name=奇术测量仪
 item.ItemThaumonomicon.name=奇术秘典
 item.ItemGoggles.name=揭示之护目镜
@@ -587,9 +587,9 @@ fluid.fluidPure=净化之水
 fluid.fluidDeath=死亡之水
 #
 # General Focus Upgrades
-focus.upgrade.potency.name=潜能
+focus.upgrade.potency.name=效能
 focus.upgrade.potency.text=这种升级能够提升法杖核心的威力或伤害.额外的伤害效果视核心类型而有所差异,但一般来说增幅为每级20%.
-focus.upgrade.frugal.name=朴素
+focus.upgrade.frugal.name=节俭
 focus.upgrade.frugal.text=这种升级能够减免使用法杖核心时的部分Vis消耗，每级减免10%。
 focus.upgrade.treasure.name=瑰宝
 focus.upgrade.treasure.text=这种升级效果类似时运或抢夺附魔,战利品将来得又好又多.
@@ -747,7 +747,7 @@ tc.resonator3=未绑定类型
 tc.research.purchase=点击以取得此项研究.
 tc.research.short=你缺少获取此项研究所需的要素.
 tc.research.getprim=点击以获取此项研究的研究笔记.
-tc.research.shortprim=你需要笔与墨及纸张才能获取研究笔记.
+tc.research.shortprim=你需要抄写工具及纸张才能获取研究笔记.
 tc.research.hasnote=研究笔记已放入物品栏中.
 tc.research.popup=有关%1$s的研究笔记已经放入物品栏中.
 tc.research.copy=复制此项研究需耗费:
@@ -891,10 +891,10 @@ tc.research_page.RESEARCH.1=在开始创建奇术的物品及方块前，你首�
 tc.research_page.RESEARCH.2=§l      §n(1)探索§r<BR><BR>没有研究点你便无法进行研究，而获得研究点的最佳途径便是探索世界并研究旅途中所遇见的一切事物。<BR>首先你需要先制作出§5奇术测量仪§0（见下页）。将§5奇术测量仪§0对准物品或生物，并按住右键，你便能开始扫描它们。这个过程持续时间并不会很长，但扫描动作会让持有透镜者减速。<BR>扫描完成后§5奇术测量仪§0会显示出研究对象蕴含的要素。在屏幕右下角你还能看到所含要素的统计以及你早研究过程中获得了多少研究点。
 tc.research_page.RESEARCH.3=<IMG>thaumcraft:textures/misc/research1.png:0:0:255:208:.5</IMG>一开始，由于你并未研究出复合要素，因此并不能探查出物品蕴含的所有要素。例如，研究对象蕴含Lux要素。此时仅当你已经研究出了该复合要素才能通过探查物品获得Lux要素，否则你只能通过复合其他两种要素来得到它。
 tc.research_page.RESEARCH.4=<BR>在扫描目标时首次发现某种要素将会比平素多获得2个研究点。<BR>同一物品和生物通常只能被扫描一次。<BR>有时扫描物品也会启发你思索出新的线索并增进你对奇术研究的理解，从而解锁一些你能够进一步研究的项目。
-tc.research_page.RESEARCH.5=§l   §n(2)融合要素§r<BR><BR>当收集到一些研究点后你可以尝试在研究台内将其融合成复合要素<BR>将两个§5台桌§0 比邻而放，然后将笔与墨放在台桌上便可以制成研究台。台桌的合成配方可以在奇术秘典的§5造物§0 分类下查看。<BR>右击研究台你能看到如右图所示界面。<BR>制作研究台时使用的笔与墨会出现在格子§l1§r中。
+tc.research_page.RESEARCH.5=§l   §n(2)融合要素§r<BR><BR>当收集到一些研究点后你可以尝试在研究台内将其融合成复合要素<BR>将两个§5台桌§0 比邻而放，然后将抄写工具放在台桌上便可以制成研究台。台桌的合成配方可以在奇术秘典的§5造物§0 分类下查看。<BR>右击研究台你能看到如右图所示界面。<BR>制作研究台时使用的抄写工具会出现在格子§l1§r中。
 tc.research_page.RESEARCH.6=<IMG>thaumcraft:textures/misc/research2.png:0:0:128:83:1</IMG>§l3§r 号区域会列出全部的元始要素以及可能出现的一些复合要素，且下标会注明数量。当你首次进入世界时，会获得少量元始要素作为初始奖励。<BR>若你之前通过奇术测量仪做过一些探索研究，则会列出相关的元始要素以及元始要素。 
 tc.research_page.RESEARCH.7=<BR>现在你可以开始融合更加复杂的要素了，仅需在你想要融合的要素上分别点击，或者将它们拖到§l4§r号区域的符文圆圈中。被选中的符文将显示在§l4§r号区域里，点击紫色按钮即可开始尝试融合。如若融合成功，你应该能在右下方看到得到了什么，它会出现在§l3§r号区域中。<BR>即使没有实际获得复合要素，参与融合的要素也会被消耗掉。
-tc.research_page.RESEARCH.8=§l §n(3)基础研究§r<IMG>thaumcraft:textures/misc/research2.png:0:88:255:158:.5</IMG>完成此步骤时你需要随身带着一套笔与墨以及纸张。<BR>翻开奇术秘典，你能够查阅你已学会的所有知识，也能够查看你目前能够继续探求哪些知识。<BR>闪烁的方块或圆形的图标标志着前置的研究。 
+tc.research_page.RESEARCH.8=§l §n(3)基础研究§r<IMG>thaumcraft:textures/misc/research2.png:0:88:255:158:.5</IMG>完成此步骤时你需要随身带着一套抄写工具以及纸张。<BR>翻开奇术秘典，你能够查阅你已学会的所有知识，也能够查看你目前能够继续探求哪些知识。<BR>闪烁的方块或圆形的图标标志着前置的研究。 
 tc.research_page.RESEARCH.9=若你能看到其名称（而非只是些怪异的符文），那你就可以点击它们，消耗掉一些物品栏中的纸张和墨水，获得一份研究笔记。现在将这份研究笔记放入研究台的§l2§r号格子即可开始研究。<BR>§l5§r号区域会显示出一张纸卷，上面排满了外缘绘有要素图标的六边形格子。若你看到的是问号图标，说明你尚不了解这种要素，需要先进行学习。<LINE>
 tc.research_page.RESEARCH.10=要完成你的研究，只需链接并激活全部要素。为此，你需要将要素写入六边形格子中，并使其要么与能融合成它的要素相连，要么与其能与其他要素融合成的要素相连。<IMG>thaumcraft:textures/misc/research3.png:0:0:150:95:.75</IMG>放置要素会消耗一个研究点。若出现了错误，可以点击要素以移除它，但这不会让你取回付出的研究点。
 tc.research_page.RESEARCH.11=持续上述操作，直到起始的全部要素都被连起来。外圈的要素不必与其他所有要素相连，只需要让它们成为相连的整体即可。<BR>此后研究就会完成，研究笔记会变为发现卷轴。<LINE>注意： 放置或移除六边形中的要素均会消耗墨水，如果墨水耗尽你需要添置一个新的才能继续研究。
@@ -927,7 +927,7 @@ tc.research_name.PLANTS=植物&树木
 tc.research_text.PLANTS=神奇植物
 tc.research_page.PLANTS.1=§l    §n宏伟之木§r<BR><IMG>thaumcraft:textures/misc/research4.png:128:128:128:128:.6</IMG><BR>这些高大雄伟的树木散布在乡野各处。<BR>木材能吸收数量惊人的魔法，因此常被用于制作魔法装置。
 tc.research_page.PLANTS.2=§l     §n银树§r<BR><IMG>thaumcraft:textures/misc/research4.png:0:128:128:128:.6</IMG><BR>这些稀有而神奇的树木堪称奇景。它们的树叶闪烁着魔法能量，苍白柔软的木材则因其净化特性而备受珍视。<BR>这些树木的魔法本质使得灵气节点常常在其树心孕育——仅凭这一点，银树树苗就已是无价之宝。
-tc.research_page.PLANTS.3=§l    §n水银花§r<BR><IMG>thaumcraft:textures/misc/research4.png:128:0:128:128:.6</IMG><BR>这种奇怪的发光的小花只生长在银树的树荫下。收获并打浆后能得到水银。<BR><BR><IMG>thaumcraft:textures/items/quicksilver.png:0:0:255:255:0.0625</IMG>
+tc.research_page.PLANTS.3=§l    §n微光叶§r<BR><IMG>thaumcraft:textures/misc/research4.png:128:0:128:128:.6</IMG><BR>这种奇怪的发光的小花只生长在银树的树荫下。收获并打浆后能得到水银。<BR><BR><IMG>thaumcraft:textures/items/quicksilver.png:0:0:255:255:0.0625</IMG>
 tc.research_page.PLANTS.4=§l    §n火焰草§r<BR><IMG>thaumcraft:textures/misc/research5.png:0:0:128:128:.6</IMG><BR>这些植物伴随熊熊的元素烈火生长，只分布于炎热气候的地区。采摘并研磨它们可以得到重要的炼金材料烈焰粉。
 tc.research_page.PLANTS.5=§l    §n魔豆§r<BR><IMG>thaumcraft:textures/misc/research5.png:0:128:128:128:.6</IMG><BR><BR><BR>这种奇异的荚状植物仅仅生长在魔法森林的树荫中。它们生长缓慢，收获时仅能掉落1~2个魔豆。
 tc.research_page.PLANTS.6=魔豆内含丰富的源质。它们可供食用，但出现的效果常常有点无法预料。<BR>魔豆可以移植，但是培育这种作物困难费时。<BR>野生魔豆只出产元始要素，尽管据说栽培的品种有时候也会出产复合要素。<BR><BR><BR><IMG>thaumcraft:textures/misc/research1.png:0:240:64:16:1</IMG>
@@ -1024,64 +1024,64 @@ tc.research_page.SCEPTRE.1=工艺权杖是一种特制法杖，专门用于制�
 #
 tc.research_name.ROD_obsidian=黑曜石杖柄
 tc.research_text.ROD_obsidian=地之Vis容器
-tc.research_page.ROD_obsidian.1=用黑曜石雕琢出的杖柄，其存储潜力略高于宏伟之木。不过，它优于宏伟之木杖芯之处在于：如果其中储存的§2Terra§0水平降到10%以下，它便会缓慢自行补充，无需借助灵气节点。
+tc.research_page.ROD_obsidian.1=用黑曜石雕琢而成的杖柄，其存储潜力略高于宏伟之木。不过，它优于宏伟之木杖柄之处在于：如果其中储存的§2Terra§0水平降到10%以下，它便会缓慢自行补充，无需借助灵气节点。
 #
 tc.research_name.ROD_bone=白骨杖柄
 tc.research_text.ROD_bone=混沌Vis容器
-tc.research_page.ROD_bone.1=以骨头作为杖柄，其存储潜力略高于宏伟之木。不过，它优于宏伟之木杖芯之处在于：如果其中储存的§8Perditio§0水平降到10%以下，它便会缓慢自行补充，无需借助灵气节点。
+tc.research_page.ROD_bone.1=以骨头作为杖柄，其存储潜力略高于宏伟之木。不过，它优于宏伟之木杖柄之处在于：如果其中储存的§8Perditio§0水平降到10%以下，它便会缓慢自行补充，无需借助灵气节点。
 #
 tc.research_name.ROD_blaze=烈焰杖柄
 tc.research_text.ROD_blaze=火之Vis容器
-tc.research_page.ROD_blaze.1=使用烈焰棒作为杖柄稍好于宏伟之木杖柄，相对于宏伟之木杖柄来说，其优势在于，当火之魔力低于10%时在炎热环境中无需节点也能缓慢恢复魔力。
+tc.research_page.ROD_blaze.1=以烈焰棒作为杖柄，其存储潜力略高于宏伟之木。不过，它优于宏伟之木杖柄之处在于：如果其中储存的§cIgnis§0水平降到10%以下，它的炽热本性便会缓慢将其补充。
 #
 tc.research_name.ROD_ice=寒霜杖柄
 tc.research_text.ROD_ice=冰之Vis容器
-tc.research_page.ROD_ice.1=冰块雕琢成的稍好于宏伟之木杖柄的杖柄，相对于宏伟之木杖柄来说其优势在于，当水之Vis低于10%且在寒冷环境中时无需节点也能缓慢恢复Vis。
+tc.research_page.ROD_ice.1=用冰制成的杖柄，能储存比宏伟之木略多的Vis。不过，它优于宏伟之木杖柄之处在于：如果其中储存的§3Aqua§0水平降到10%以下，其冰寒本性会缓慢将其补充。
 #
 tc.research_name.ROD_quartz=石英杖柄
 tc.research_text.ROD_quartz=秩序Vis容器
-tc.research_page.ROD_quartz.1=石英雕琢成的稍好于宏伟之木杖柄的杖柄，相对于宏伟之木杖柄来说其优势在于，当秩序魔力低于10%时无需节点也能缓慢恢复魔力。
+tc.research_page.ROD_quartz.1=用下界石英雕琢而成的杖柄，其存储潜力略高于宏伟之木。不过，它优于宏伟之木杖柄之处在于：如果其中储存的§7Ordo§0水平降到10%以下，它便会缓慢自行补充，无需借助灵气节点。
 #
 tc.research_name.ROD_reed=甘蔗杖柄
 tc.research_text.ROD_reed=风之Vis容器
-tc.research_page.ROD_reed.1=甘蔗制作的稍好于宏伟之木杖柄的杖柄，相对于宏伟之木杖柄来说其优势在于，当§6风之魔力§0低于10%时无需节点也能缓慢恢复魔力。
+tc.research_page.ROD_reed.1=以甘蔗作为杖柄，其存储潜力略高于宏伟之木。不过，它优于宏伟之木杖柄之处在于：如果其中储存的§6Aer§0水平降到10%以下，它便会缓慢自行补充，无需借助灵气节点。
 #
 tc.research_name.ROD_greatwood_staff=魔法手杖
 tc.research_text.ROD_greatwood_staff=末端带把手的巫师之杖
-tc.research_page.ROD_greatwood_staff.1=法杖是奇术使的必备行头，但有时候你总会期望能用上更酷炫的款式。魔法手杖基本上只是一种更大号的法杖。它们能存储更多Vis。<BR>由于相比法杖它们造得个头更大也更坚固，应急情况也能用作武器。<BR>不幸的是，这也使得它并不适宜用作复杂工艺，且缺乏奥术工作台或类似制作平台所需的精细控制能力。
-tc.research_page.ROD_greatwood_staff.2=宏伟之木制成的手杖存储Vis是同等材料的法杖的2倍，能够存储每种Vis达125单位。<BR>注意：你仍然需要为杖柄添加杖端，就像为法杖一样。
+tc.research_page.ROD_greatwood_staff.1=法杖是奇术使的必备之物，但有时你希望能物超所值。魔法手杖基本上就是放大版的法杖，它们能够储存更多Vis。<BR>由于手杖在实体上比法杖更大、更结实，在紧急情况下还能当作武器使用。<BR>可惜，这也让它们无法胜任奥术工作台之类的制作所要求的精细工艺与精准操控。
+tc.research_page.ROD_greatwood_staff.2=宏伟之木制成的手杖存储Vis是同等材料的法杖的2倍，能够存储每种Vis达125单位。<BR>注意：你仍然需要为杖芯添加杖端，就像为法杖一样。
 #
 tc.research_name.ROD_silverwood_staff=银树杖芯
-tc.research_text.ROD_silverwood_staff=魔力入髓
-tc.research_page.ROD_silverwood_staff.1=这种银树制成的魔杖能够容纳每种类型的Vis250单位。
+tc.research_text.ROD_silverwood_staff=魔法入髓
+tc.research_page.ROD_silverwood_staff.1=由银树制成的杖芯最多可储存每种类型的Vis各250单位。
 #
 tc.research_name.ROD_obsidian_staff=黑曜石杖芯
 tc.research_text.ROD_obsidian_staff=地之Vis容器
-tc.research_page.ROD_obsidian_staff.1=这种黑曜石制成的魔杖能够容纳每种类型的Vis175单位。<BR>类似杖柄它也能够缓慢恢复Vis。
+tc.research_page.ROD_obsidian_staff.1=由黑曜石雕凿而成的杖芯可为每种类型的Vis各存储175单位。<BR>与杖柄类似，它也会缓慢补充自身的Vis储量。
 #
 tc.research_name.ROD_bone_staff=白骨杖芯
 tc.research_text.ROD_bone_staff=混沌Vis容器
-tc.research_page.ROD_bone_staff.1=这种白骨制成的魔杖能够容纳每种类型的Vis175单位。<BR>类似杖柄它也能够缓慢恢复Vis。
+tc.research_page.ROD_bone_staff.1=由白骨雕凿而成的杖芯可为每种类型的Vis各存储175单位。<BR>与杖柄类似，它也会缓慢补充自身的Vis储量。
 #
 tc.research_name.ROD_blaze_staff=烈焰杖芯
 tc.research_text.ROD_blaze_staff=火之Vis容器
-tc.research_page.ROD_blaze_staff.1=这种烈焰棒制成的魔杖能够容纳每种类型的Vis175单位。<BR>类似杖柄它也能够缓慢恢复Vis。
+tc.research_page.ROD_blaze_staff.1=由烈焰棒制成的杖芯可为每种类型的Vis各存储175单位。<BR>与杖柄类似，它也会缓慢补充自身的Vis储量。
 #
 tc.research_name.ROD_ice_staff=冰霜杖芯
 tc.research_text.ROD_ice_staff=冰之Vis容器
-tc.research_page.ROD_ice_staff.1=这种由冰制成的魔杖能够容纳每种类型的Vis175单位。<BR>类似杖柄它也能够缓慢恢复Vis。
+tc.research_page.ROD_ice_staff.1=由冰制制成的杖芯可为每种类型的Vis各存储175单位。<BR>与杖柄类似，它也会缓慢补充自身的Vis储量。
 #
 tc.research_name.ROD_quartz_staff=石英杖芯
 tc.research_text.ROD_quartz_staff=秩序Vis容器
-tc.research_page.ROD_quartz_staff.1=这种石英制成的魔杖能够容纳每种类型的Vis175单位。<BR>类似杖柄它也能够缓慢恢复Vis。
+tc.research_page.ROD_quartz_staff.1=由石英雕凿而成的杖芯可为每种类型的Vis各存储175单位。<BR>与杖柄类似，它也会缓慢补充自身的Vis储量。
 #
 tc.research_name.ROD_reed_staff=甘蔗杖芯
 tc.research_text.ROD_reed_staff=风之Vis容器
-tc.research_page.ROD_reed_staff.1=这种甘蔗制成的魔杖能够容纳每种类型的Vis175单位。<BR>类似杖柄它也能够缓慢恢复Vis。
+tc.research_page.ROD_reed_staff.1=由甘蔗制成的杖芯可为每种类型的Vis各存储175单位。<BR>与杖柄类似，它也会缓慢补充自身的Vis储量。
 #
 tc.research_name.ROD_primal_staff=元始杖芯
 tc.research_text.ROD_primal_staff=融合的元素能量
-tc.research_page.ROD_primal_staff.1=这种杖芯中韵动着潜在的能量。<BR>它由所有次一级的杖芯融合制成 - 其Vis容量等同于银树杖芯且能够像各种元始要素对应的杖芯那样恢复Vis。<BR>最后，它还会使得安装的法杖核心自动附带一级的潜能附魔效果。<BR>这玩意儿在任何奇术使的装备库里都算得上真正潜能十足的工具。
+tc.research_page.ROD_primal_staff.1=这种杖芯中韵动着潜在的能量。<BR>它兼具了所有次一级杖芯的特性——其Vis容量等同于银树杖芯，且能够像各种元始要素对应的杖芯那样恢复自身的Vis储量。<BR>最后，它还会使得安装的法杖核心获得一级效能加成。<BR>对任何奇术使的武库而言，它都算得上是一件十足强大的工具。<BR>注意：你仍然需要为这根杖芯添加杖端，就像制作法杖一样。
 #
 tc.research_name.FOCUSFIRE=法杖核心
 tc.research_text.FOCUSFIRE=形式遇上功能
@@ -1117,7 +1117,7 @@ tc.research_text.FOCUSWARDING=护汝所有
 tc.research_page.FOCUSWARDING.1=这种强大的核心有种非常有趣的能力。对着方块施法后它会在方块周围制造出一个隐形的防护屏障。此后这个方块将无法被移动或破坏，直到你再次对其使用法杖。<BR>这种核心的能力能够用在大多数简单的方块上并使它们能够保留正常的能力，尽管处于守护状态下这些方块内的时间均会被冻结。<BR>手持装有该核心的法杖时你能看出所有由你（也仅仅由你）释放了守护法术的方块。
 #
 tc.research_name.FOCUSPRIMAL=法杖核心：元始
-tc.research_text.FOCUSPRIMAL=天然魔力
+tc.research_text.FOCUSPRIMAL=原始魔法
 tc.research_page.FOCUSPRIMAL.1=要疯到什么程度你才会去做出这个玩意儿啊？这个核心看起来就极其危险，除非是在最受控的环境下，否则只有疯子才会尝试去使用它。<BR>诚然，它制造出的元始能量球的确所向披靡。但其飞行轨迹最好的时候是全然漂忽不定，最糟的时候则透着彻头彻尾的恶意。<BR>然而它尚需更进一步研究：这些能量球显露出一些有趣的次元特性，且它的能量模式你仅仅在小精灵和灵气及节点那里见到过。
 #
 tc.research_name.FOCUSPOUCH=法杖核心手袋
@@ -1126,7 +1126,7 @@ tc.research_page.FOCUSPOUCH.1=当你已经收集了一定数量的核心后如�
 #
 tc.research_name.BOOTSTRAVELLER=旅行者之靴
 tc.research_text.BOOTSTRAVELLER=专业行走设备
-tc.research_page.BOOTSTRAVELLER.1=这双富含奇术的魔力工艺技巧的靴子能让任何旅行者的旅途变得更轻松愉快。<BR>它能够让你移动得比平常更加迅速，并且能够直接掠过较高的台子。它也能够让你跳得更高，落得更远。<BR>另外，它还能让你像鱼一样破浪而行，虽然是一条相对缓慢和笨拙的鱼，可也算条鱼嘛！
+tc.research_page.BOOTSTRAVELLER.1=这双附魔靴子中充盈着魔法，能让旅途更加轻松。<BR>它能够让你移动得比平常更加迅速，并且能够直接掠过较高的台子。它也能够让你跳得更高，落得更远。<BR>另外，它还能让你像鱼一样在水中穿行，虽然是一条相对缓慢和笨拙的鱼，可也算条鱼嘛！
 #
 tc.research_name.PHIAL=玻璃安瓿
 tc.research_text.PHIAL=奇术容器
@@ -1137,12 +1137,12 @@ tc.research_text.TABLE=一些设备安装所需
 tc.research_page.TABLE.1=台桌并非仅仅是个装饰性的方块 - 比如在魔法实验中，它还能作为创建奥术工作台和研究台的基础部件。
 #
 tc.research_name.ARCTABLE=奥术工作台
-tc.research_text.ARCTABLE=魔力合成
+tc.research_text.ARCTABLE=用魔法合成
 tc.research_page.ARCTABLE.1=对着放置好的台桌使用法杖（右键）就能创建一个奥术工作台奥术工作台囊括了普通的木制工作台的功能。<BR>除去普通的合成，这个工作台还能用于制作一些奇术上独有的道具。合成这种物品时你需要将你的法杖放置在工作台右上角的位置，这样制作过程中需要的Vis就可以由这个法杖来供给。<BR>合成所需何种Vis会显示在合成网格周围的六角徽记中。
 #
 tc.research_name.RESTABLE=研究台
 tc.research_text.RESTABLE=汇焦知识
-tc.research_page.RESTABLE.1=将两个台桌比邻而放，然后将笔与墨搁在桌面上便可以创建研究台。<BR>研究台对奇术使来说是最重要的工具。它用于解锁宇宙中所有隐藏的奥秘，并且发现有关魔力的各种应用。
+tc.research_page.RESTABLE.1=将两个台桌比邻而放，然后将抄写工具搁在桌面上便可以制成研究台。<BR>研究台对奇术使来说是最重要的工具。它用于解锁宇宙中所有隐藏的奥秘，并发现驾驭魔法的新方法。
 #
 tc.research_name.THAUMONOMICON=奇术秘典
 tc.research_text.THAUMONOMICON=知识的宝库
@@ -1150,14 +1150,14 @@ tc.research_page.THAUMONOMICON.1=只需简单地对着放置下的书架轻轻�
 #
 tc.research_name.CRUCIBLE=炼金术
 tc.research_text.CRUCIBLE=沸腾并且冒着泡
-tc.research_page.CRUCIBLE.1=只需对着放置在地上的普通炼药锅使用你的法杖，你就能得到这种具有魔力的坩埚。<BR>坩埚对奇术使来说是重要的工具。它能够让你将常态的物品分解成其蕴含的源质并且如你所愿地组合。<BR>坩埚需要放置在一个长久热源的上方（用打火石点燃下界岩来构建）并且装满水。当水开始沸腾并冒着气泡的时候可以向其中投掷物品，这样物品就会分解破坏成基本源质。<BR>如果坩埚中源质组合符合特定搭配，
-tc.research_page.CRUCIBLE.2=你可以向坩埚内丢入催化剂这种特殊物品。催化剂将作为核心聚合源质，且转换成全新的物品后，会从坩埚中弹出。<BR>多余的源质会留存在坩埚中以备后用，但长期让源质残留在坩埚中无疑不是好主意。<BR>使用坩埚制作物品还会消耗坩埚中少量的水，因此你最终会需要重新添水。<BR>坩埚中的源质会持续降解。复合源质会降解成组成它的要素之一，而元始源质会蒸发消失。
-tc.research_page.CRUCIBLE.3=这不仅仅会造成资源的浪费，蒸发和降解的源质还会造成诸多奇怪的副作用。<BR>你可以对着坩埚使用法杖清空坩埚中的源质制作物品，但这会让坩埚中的源质全部流失到大气中……因此你并不希望经常这样做。
+tc.research_page.CRUCIBLE.1=要制作坩埚，只需对着放置在地上的普通炼药锅使用你的法杖即可。<BR>坩埚对奇术使来说是重要的工具。它能够让你将实体物品分解为构成它们的源质，并能按自己的意愿将其重新组合。<BR>坩埚需要放置在持续的热源上方并注满水。水开始沸腾后，你只需将任意想要的物品丢入坩埚，它们就会被分解为构成它们的源质。<BR>如果你知道正确的配方，而且坩埚中源质配比无误，
+tc.research_page.CRUCIBLE.2=你可以向坩埚内名为催化剂的特殊物品。催化剂会将源质吸入自身，并转变为一种全新的物品，随后从坩埚中弹出。<BR>多余的源质会留存在坩埚中以备后用，但把源质长时间留在坩埚里可不是个好主意。<BR>合成过程还会消耗坩埚中的一部分水，因此你最终会需要重新添水。<BR>坩埚中的源质会持续降解。复合源质会降解成组成它的要素之一，而元始源质会直接蒸发。
+tc.research_page.CRUCIBLE.3=这不仅仅会造成资源的浪费，蒸发和降解的源质还会造成诸多奇怪的副作用。<BR>你可以使用法杖Shift右击坩埚来清空它。所有源质都会排入大气中……这可不是你该经常做的事。
 tc.research_page.CRUCIBLE.4=下面是一些所有人皆可使用的炼金配方。<LINE>§n平衡Vis碎片§r<BR><BR>这些是普通的Vis碎片，经由炼金术灌注了它们原本不具备的五种元始元素，最终形成能与元始能量完美共鸣的水晶碎片。<BR>在熔炉中冶炼平衡Vis碎片可得到世界盐（参见后文）。
 tc.research_page.CRUCIBLE.5=§n世界盐§r<BR><BR>世界盐，或其广为人知的名称奇术使之盐，是加热平衡Vis碎片使其分解得到的细粉。<BR>正如凡俗世界的盐一样，奇术使之盐也能够给所有那些普通的魔法配方或仪轨增添美妙的滋味（这是个隐喻）。它是一种强力的黏合剂，能够让彼此间最暌离的魔法元素聚合在一起。
 #
 tc.research_name.ENCHFABRIC=附魔布匹
-tc.research_text.ENCHFABRIC=丝般柔滑
+tc.research_text.ENCHFABRIC=柔滑时尚
 tc.research_page.ENCHFABRIC.1=通过将蜘蛛丝与羊毛结合，并注入元始Vis，你织出了一匹丝滑的魔法布匹，它有着极为广泛的用途。<BR>你还发现了用这种魔法布匹裁制法袍的图样。这些法袍的防护性能与皮革套装相近，但其耐久度却远非世俗凡物所能比拟。<BR>它们对奇术魔咒也有着极佳的亲和力，能够承载的强大魔法甚至远胜于昂贵的盔甲。
 tc.research_page.ENCHFABRIC.2=当你用法杖施法时，这套服饰的各个部件还能略微减少法杖所消耗的Vis。<BR>类似皮革套装，你可以对法袍进行染色。
 #
@@ -1249,9 +1249,9 @@ tc.research_name.PURELEAD=晶簇化：铅
 tc.research_text.PURELEAD=将铅结晶成原矿簇
 tc.research_page.PURELEAD.1=原矿簇是稀有而最纯净的金属聚合物。你发现一种方法能提纯并聚合铅矿得到原铅矿簇。<BR>冶炼这些原矿簇相比冶炼普通矿石能得到翻倍的铅锭。
 #
-tc.research_name.TALLOW=魔力油脂
+tc.research_name.TALLOW=魔法油脂
 tc.research_text.TALLOW=魔力熬制的油脂
-tc.research_page.TALLOW.1=在坩埚中熬炼肉块，你制作出一种具有多种奥术用途的魔力油脂。<BR>这种油脂可以用作制作蜡烛。在奥术工作台中可以使用颜料为蜡烛染色。
+tc.research_page.TALLOW.1=在坩埚中熬炼肉块，你制作出一种具有多种奥术用途的神秘油脂。<BR>这种油脂可用于制作蜡烛。在奥术工作台中可以使用颜料为蜡烛染色。
 #
 tc.research_name.GOLEMSTRAW=稻草魔像
 tc.research_text.GOLEMSTRAW=简易魔法仆从
@@ -1284,7 +1284,7 @@ tc.research_text.GOLEMIRON=肖似村庄铁傀儡，但更小也更好
 tc.research_page.GOLEMIRON.1=铁卫魔像极其坚韧强壮，且能够荷载巨大的负重，但受累于体重，它移动起来相当缓慢迟钝。<BR>§l§n铁卫魔像属性§r<BR>§l耐久：§r 高<BR>§l力量§r 高<BR>§l回复：§r 非常低<BR>§l运载量：§r 32<BR>§l速度：§r 非常缓慢<BR>§l升级：§r 1
 #
 tc.research_name.GOLEMTHAUMIUM=奇金魔像
-tc.research_text.GOLEMTHAUMIUM=魔力工人
+tc.research_text.GOLEMTHAUMIUM=神秘仆从
 tc.research_page.GOLEMTHAUMIUM.1=奇金魔像尤胜于铁卫魔像，且能够进行两次升级。且这种魔像对魔法伤害同样具有高抗性。<BR>§l§n奇金魔像属性§r<BR>§l耐久：§r 极高<BR>§l力量：§r 高<BR>§l回复：§r 缓慢<BR>§l运载量：§r 32<BR>§l速度：§r 缓慢<BR>§l升级：§r 2
 #
 tc.research_name.GOLEMBELL=魔像使铃铛
@@ -1425,12 +1425,12 @@ tc.research_page.INFERNALFURNACE.2=你应该还要注意的是炼狱熔炉偶尔
 #
 tc.research_name.BELLOWS=奥术风箱
 tc.research_text.BELLOWS=煽风点火
-tc.research_page.BELLOWS.1=奥术风箱功能正如其名，不过它能够自己动作，对着需要的方向发出阵阵气流。<BR>将其安装在地狱熔炉侧面和后面的开孔处（一个熔炉可以安装3个）会出现有趣的现象：蕴含魔力的气流不仅仅加快了熔炉燃烧的速度，也让火焰更加纯净，减少了咒波的产生率，增大了获得金属粒或者其他材料的额外产物的机会。
+tc.research_page.BELLOWS.1=奥术风箱的功能与普通风箱大同小异，唯一的区别在于它能自动运转，源源不断地输送永不停歇的气流。<BR>将其安装在地狱熔炉侧面和后面的开孔（一个熔炉可以安装3个）后，会出现一些有趣的效果：蕴含元素的气流不仅能助燃火焰、提升熔炼速度，还能让火焰燃烧得更加纯净，从而减少咒波的产生，并提高熔炼时获得额外金属粒和其他材料的概率。
 tc.research_page.BELLOWS.2=它也能安装在普通熔炉边上来为其加速。<BR>如果安装在坩埚旁边，则能缩短水煮沸的时间。<BR>你相信你未来能发掘出它更多的应用。<BR>按住Shift点击罐子或者蒸馏器能够清空它们。
 #
-tc.research_name.ARCANESTONE=奥术石材
-tc.research_text.ARCANESTONE=魔力强化的建筑材料
-tc.research_page.ARCANESTONE.1=奥术石材是多种复杂的奇术构造的建筑材料。它是一种被火之元素灼烤，被地之元素强化的石材。
+tc.research_name.ARCANESTONE=奥术石头
+tc.research_text.ARCANESTONE=魔法强化的建筑材料
+tc.research_page.ARCANESTONE.1=奥术石头是许多复杂神秘构造的基础建筑材料。它原本是普通石头，经火之元素灼烧，并由地之元素强化而成。
 #
 tc.research_name.INFUSION=注魔
 tc.research_text.INFUSION=神秘融合
@@ -1471,28 +1471,28 @@ tc.research_name.ARCANEEAR=奥术之耳
 tc.research_text.ARCANEEAR=嘘，你有没有听见什么？
 tc.research_page.ARCANEEAR.1=奥术之耳是一个能够检测附近的音符盒发声的设备。当它检测到给定音符时会发出短的红石脉冲。<BR>奥术之耳通过放置在不同材料上实现与不同音色的音符盒对应。
 #
-tc.research_name.MIRROR=魔镜
+tc.research_name.MIRROR=镜之魔法
 tc.research_text.MIRROR=镜中奇缘
-tc.research_page.MIRROR.1=你尝试附魔镜子，将它变成通往世界间隙那广漠虚空的传送门。投入其（或是使用管道向镜子输入）的物品将会跨越空间甚至跨越位面，然后从另外一面镜子喷出。<BR>不幸的是空间通道对像你这样的实体生物非常排斥，因此用这种魔镜来传输生物暂时是不可能的。<BR>要链接一对魔镜，你需要将其中一面镜子安装在目标位置。
-tc.research_page.MIRROR.2=并用第二面镜子右击第一名镜子，并安装在需要的位置。当两面都装好后会建立连接，镜面会出现黑洞的图案。当你将物品投入其中，物品会自动从另一个镜子被抛出。<BR>魔镜只能成对链接。当安装好后不能与第三个魔镜建立链接。当你拆卸后重新安装魔镜的时候，它能够自动回忆上次建立配对的魔镜。然而，拆卸配对的魔镜后，你也能很方便地用它建立新的链接。
-tc.research_page.MIRROR.3=通过镜子传输物品会对魔力玻璃造成压力，为免于破碎镜子会自动降低从另一端的镜面喷吐出物品的频率。不稳定性越高，传输速度越慢。<BR>这种不稳定性会随着时间推移而下降，或者也可以向镜子直接通入§7Ordo§0 Vis来抵消它。
+tc.research_page.MIRROR.1=你尝试附魔镜子，将它变成通往世界间隙那广漠虚空的传送门。投入其（或是使用管道向镜子输入）的物品将会跨越空间甚至跨越位面，然后从另外一面镜子喷出。<BR>可惜的是，这个领域对你这样的凡俗生物极具敌意，因此目前还无法用这些镜子运送活物。<BR>要链接一对魔镜，你只需把其中一面放在想要的位置，
+tc.research_page.MIRROR.2=然后用第二面镜子右键点击已放置的那面，这对镜子就会完成链接。之后你可以把第二面放在任意位置，丢入其中一面的物品会从另一面弹出。<BR>镜子只能成对链接，因此当两面都放置在世界中并能够传输物品时，你无法再把它们链接到另一面镜子。当你拾起一面镜子时，它会记住上次链接的伙伴，让你可以轻松移动它而不必重新链接。当这对镜子中的一面被拾起时，你可以轻松地重新链接其中任意一面。
+tc.research_page.MIRROR.3=通过镜面传输物品会给魔法玻璃造成负担，为防止其碎裂，镜面会自动降低另一侧吐出物品的速度。不稳定性越高，传输速率降低得越多。<BR>这种不稳定性会随时间缓慢减弱，但也可以通过将§7Ordo§0 Vis直接传导至镜面来将其抵消。
 #
 tc.research_name.MIRRORHAND=魔法手镜
 tc.research_text.MIRRORHAND=反思时间
-tc.research_page.MIRRORHAND.1=魔法手镜类似普通的魔镜。但首先，正如其名，它可以随身携带，手持已经链接到目标魔镜的手镜右击就可以打开界面，将物品放入魔镜中的格子即可以实现传递，他们会被另一端的魔镜吐出来。<BR>其次，魔法手镜能够通过右键与新的魔镜绑定。你能够使用手镜来方便地将物品进行传输。<BR>手镜能够链接到已经链接过其他手镜的魔镜上。<BR>注意手镜只能传出物品，不能接收物品。
+tc.research_page.MIRRORHAND.1=魔法手镜的作用与其他魔镜大致相同。你只需把物品推入镜面，它们就会从与之相连的镜子中弹出。<BR>手持已连接的魔法手镜并点击右键，你就能把快捷栏中的任意物品放入镜中并将其传送出去。<BR>手镜可以连接到一个已经与另一面镜子配对的镜子上。<BR>需要注意的是，手镜只能发送物品，不能接收物品。
 #
 tc.research_name.NODEJAR=缸中节点
-tc.research_text.NODEJAR=专为旅行中的奇术使设计
-tc.research_page.NODEJAR.1=源质罐子被证明能够存储各种世俗或奇术的物品，但你相信你又发掘出他们的新应用 - 用于捕获灵气节点。<BR>围绕灵气节点，建造一个大号的罐子，然后使用法杖配合以合适的奇术程式，便能够将节点捕获进罐中并迅速缩小变成便于管理的大小。这种罐子能够被安全地回收和携带。但注意在初始化捕获仪式的过程中有很大可能会损伤到节点。<BR>被捕获的节点悬浮在罐中，既不能再生Vis，也不会允许法杖从中抽取Vis。
-tc.research_page.NODEJAR.2=任何缺失的Vis都将再也无法得到补充。<BR>当节点被困于罐中时，它将保持悬浮状态，既无法自行再生Vis，也不能从中抽取任何Vis。<BR>一旦我们将其放置在地面上，并使用法杖加以释放，节点便会再次恢复活性，而罐子本身则会被彻底摧毁。
+tc.research_text.NODEJAR=专为奔波的奇术使设计
+tc.research_page.NODEJAR.1=源质罐子已被证明能够储存各种世俗与神秘之物，而你认为自己发现了它的另一种用途——捕获灵气节点。<BR>通过在节点周围建造一个大号罐子，并用法杖施展适当的神秘程式，节点便会被捕获在这个构造之中，而它随后会迅速缩小到更易处理的尺寸。之后这个罐子可以安全地拾起并搬运，但最初的捕获法术极有可能损伤节点。<BR>此外，节点会被冻结在捕获时的状态，
+tc.research_page.NODEJAR.2=再也无法恢复其缺失的Vis。<BR>节点被捕获期间会保持悬浮状态，不会再生Vis，也无法从中抽取Vis。<BR>将罐子放置在世界中，并用法杖点击它，即可将节点从罐子中释放。罐子会在该过程中被摧毁。
 #
-tc.research_name.PAVETRAVEL=旅行者铺路石
-tc.research_text.PAVETRAVEL=缩地成寸
-tc.research_page.PAVETRAVEL.1=你学会了如何向石英方块灌注大地源质的魔力。<BR>走在这种铺路砖上的人们感觉身轻如燕，脚步敏捷，弹跳力也得到加强。
+tc.research_name.PAVETRAVEL=旅行铺路石
+tc.research_text.PAVETRAVEL=让旅途更轻松
+tc.research_page.PAVETRAVEL.1=通过改变奥术石头的魔法结构，你可以制造出一种铺路石，为走在上面生物的脚步生出新的弹力驱动。<BR>任何走过它的生物都会在几秒内获得更高的速度和敏捷。
 #
-tc.research_name.PAVEWARD=守卫者铺路石
-tc.research_text.PAVEWARD=御守于外
-tc.research_page.PAVEWARD.1=你发现一种方法能够将奥术石材转换成一种能够有效阻绝大多数生物入侵的守卫铺路石。<BR>注意这种警卫作用并不能提供百分百的防护，例如，它们并不阻止玩家进去它们圈定的区域，但它们确实能防护住大部分常见威胁。它们还会阻止魔像穿过。<BR>使用它们时最好围成一个不间断的完整的圈，将你想守护的区域与外面的世界相对隔绝。<BR>激活的红石信号会使得该方块的特殊效果暂时失效。
+tc.research_name.PAVEWARD=结界铺路石
+tc.research_text.PAVEWARD=拒敌于外
+tc.research_page.PAVEWARD.1=你发现了一种将奥术石头转化为神秘结界的方法，这些结界能阻止大多数生物从中穿过。<BR>需要说明的是，这些结界并非万无一失，而且无法阻止其他玩家进入某个区域，但它们能够阻挡大多数常见威胁。它们同样会阻止魔像从中穿过。<BR>为达到最佳效果，你需要在想要保护的区域与外界之间，铺设一条连续不间断的结界线。<BR>激活的红石信号会使该方块失效。
 tc.research_page.PAVEWARD.2=铺路石上的符文颜色标识了它当前的状态。<BR>紫色表示它当前在阻止什么通过。<BR>蓝色表示它已经被红石信号关闭了。<BR>红色表示防御有缺陷，可能被突破。
 #
 tc.research_name.WANDPED=法杖充能基座
@@ -1505,15 +1505,15 @@ tc.research_page.WANDPEDFOC.1=在旅途中你已经发现了许多蕴含复合�
 #
 tc.research_name.ETHEREALBLOOM=天域花
 tc.research_text.ETHEREALBLOOM=纯洁的花朵
-tc.research_page.ETHEREALBLOOM.1=水银花常常生长在银树附近的阴影之中，但是它亦有自己独特的魔法属性。<BR>类似银树，水银花也潜藏着休眠中的净化魔力。你已经找到一种方法唤醒这种魔力，并将其转化为天域花。<BR>天域花，能够十分缓慢但确定无疑地恢复这片被奇术力量（包括我们通常称之为腐化的咒波污染）所污染和破坏的大地，使其重回昔日的荣光之下。虽然它并不能够直接对抗腐化，但腐化的植物会很难蔓延到天域花所处的环境中，并会渐渐趋向于枯萎死亡。
+tc.research_page.ETHEREALBLOOM.1=微光叶常常生长在银树附近的阴影之中，但是它亦有自己独特的魔法属性。<BR>类似银树，微光叶具有潜藏的净化特性。你找到了一种唤醒这些特性并将其转化为天域花的方法。<BR>天域花，能够十分缓慢但确定无疑地被魔法手段腐化的土地恢复往日的荣光——其中包括被称为腐化的枯萎。虽然它无法直接对抗腐化，但很少有腐化植被能在原产地之外的环境中长久存活，往往会逐渐消亡。
 tc.research_page.ETHEREALBLOOM.2=这种花只能净化沐浴在它荣光之下的8格范围内的土地。
 #
 tc.research_name.PECH=岩精
 tc.research_text.PECH=古怪的生物
-tc.research_page.PECH.1=这些奇怪的类人生物生活在位面间隙的薄层之中。它们被魔力所吸引，在魔力浓郁之处遍地皆是。<BR>不要被它们小小的个头愚弄了，实际上它们拥有不可思议的力气，能够携运数倍于自身重量的物品。<BR>岩精通常不具有主动攻击性。但一旦被激怒，就会成群结队地追杀攻击它们的人。一般情况下，尽可能不要招惹它们。<BR>岩精是出了名的吝啬鬼，尽管它们收藏了许多贵重物品，
-tc.research_page.PECH.2=可杀死它们不会得到任何战利品。据说如果你为它们提供想要的材料就有可能能够与它们结交。成为朋友后它们常常会搬来一些它们不想要了的神奇物品给你。<BR>应当说明的一点是，这样的友谊很少能长久维持。<BR><IMG>thaumcraft:textures/misc/research5.png:128:136:112:120:.75</IMG>
+tc.research_page.PECH.1=这些奇异的人形生物出没于世界之间帷幕最为薄弱之处。它们似乎被这些地方充沛的魔法能量所吸引。<BR>别被它们矮小的身形骗了。它们力大无穷，能举起远超自身体重的重物。<BR>岩精通常不具有主动攻击性。但一旦被激怒，就会成群结队地追杀攻击者。在正常情况下，它们会不惜一切代价避开人类。<BR>岩精是出了名的贪婪，任何没钉牢的东西都会被它们搜刮走，
+tc.research_page.PECH.2=不过它们更偏爱贵重物品。据说若能满足它们对物质财富的渴望，或许就有可能和其中一只交上朋友。一旦交好，它们可能会愿意把身上带着的奇妙物件割爱给你。<BR>需要注意的是，这类“友谊”很少能长久维持。<BR><IMG>thaumcraft:textures/misc/research5.png:128:136:112:120:.75</IMG>
 #
-tc.research_name.INFUSIONENCHANTMENT=注魔法附魔
+tc.research_name.INFUSIONENCHANTMENT=注魔魔咒
 tc.research_text.INFUSIONENCHANTMENT=用源质附魔
 tc.research_page.INFUSIONENCHANTMENT.1=悠悠数载岁月以降，巫师和奇术使已经将自己的生命能量灌注进物品来制造附魔武器，工具以及装备。而此种附魔方法过程单调乏味，结果难以预知。你关于注魔合成的研究揭露了解决这些问题的新方法。<BR>你对如何使用注魔坛对物品附魔已经了然于心。只需将你希望附魔的物品放置在中央的基座上，并提高合适的材料以及源质即可。
 tc.research_page.INFUSIONENCHANTMENT.2=这种附魔同样需要提供经验形式的生命源质，但需求量远低于普通附魔所需。这些经验将从注魔坛附近的任意玩家身上抽取，因此使用时需要当心。<BR>I级附魔所消耗的源质和经验在如下配方中列出。若想对物品进行更高级别的附魔，只需重复进行注魔过程即可 - 该过程可重复进行直到所进行的附魔达到可能的最高等级。根据附魔等级不同，所消耗的源质和经验也将会有所不同，就比方说II级附魔将消耗I级附魔两倍的资源。
@@ -1592,8 +1592,8 @@ tc.research_page.THAUMATORIUM.3=一般来说一个炼金塔只能同时激活一
 #
 tc.research_name.RUNICARMOR=符文护盾
 tc.research_text.RUNICARMOR=护盾开启！
-tc.research_page.RUNICARMOR.1=对防护法术的研究最终使你发明出符文护盾。它并非传统意义上的护甲装备，而是一种佩戴在日常衣物上的护符，纹章或类似防护物品。<BR>这种物品会制造出一个防范绝大多数伤害的魔力屏障。护盾会拥有一个伤害量承受池来先一步减免损伤，以保护佩戴者免受各种伤害。当伤害量承受池耗尽佩戴者才会开始像平常一样承受伤害。<BR>伤害量承受池随着时间推移会自己回复，但即使是耗尽状态也至少会为佩戴者提供基本上相当于皮革装备的防护。
-tc.research_page.RUNICARMOR.2=<BR>这种自动回复需要护盾从穿戴者携带的法杖中抽取§2Terra§0和§eAer§0 Vis。<BR>但符文护盾并不会防护溺水，饥饿或者其他类似环境危害造成的伤害。由于其天然特性符文护盾也无法使用寻常方法附魔，但你确定有些方法能够提供其效能 - 只是尚待发现。
+tc.research_page.RUNICARMOR.1=对防护法术的研究最终使你发明出符文护盾。而是一组护符、戒指以及类似的防护性饰品，可以搭配你的日常衣物一起穿戴。<BR>这些装置会生成一道魔法能量屏障，抵御大部分类型的伤害。护盾拥有一个生命值池，伤害会优先从中扣除，从而保护佩戴者免受一切伤一旦这个生命值池耗尽，佩戴者就会像平常一样受到伤害。
+tc.research_page.RUNICARMOR.2=该池会随时间补充，需要§2Terra§0与§eAer§0的Vis来恢复其能量，而这些能量取自你随身携带的法杖。<BR>符文护盾无法防护溺水、饥饿或类似环境危险造成的伤害。<BR>由于其特性，符文护盾也无法通过常规手段附魔，但你确信一定有办法提升其效果——只是尚待发现。
 #
 tc.research_name.RUNICAUGMENTATION=增广符文护盾
 tc.research_text.RUNICAUGMENTATION=护盾全开

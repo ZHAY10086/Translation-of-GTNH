@@ -46,14 +46,14 @@ item.MobCrystal.name=%s 留影水晶
 item.DiabolistFork.name=妖魔之叉
 item.DiabolistSpork.name=劫难叉勺
 item.GluttonyShard.name=饕餮碎片
-item.Bloodwell.name=血腥之笔与墨
+item.Bloodwell.name=血腥抄写工具
 item.EldritchOrb.name=邪术气血宝珠
-item.Crystalwell.name=水晶笔与墨
-item.Primewell.name=元始笔与墨
+item.Crystalwell.name=水晶抄写工具
+item.Primewell.name=元始抄写工具
 item.RidingCrop.name=马鞭作物
 item.BoundShears.name=绑定剪刀
 item.BloodRapier.name=血鸮西洋剑
-item.Boundwell.name=绑定笔与墨
+item.Boundwell.name=绑定抄写工具
 item.SubCollar.name=苦痛项圈
 item.RingNutrition.name=滋养指环
 item.TaintFruit.name=腐化果实
@@ -226,12 +226,12 @@ forbidden.research_page.ROD_soul.1=你研究出一种从玩家信标中抽取能
 #
 forbidden.research_name.ROD_blood=鲜血杖柄
 forbidden.research_text.ROD_blood=炼金学Vis容器
-forbidden.research_page.ROD_blood.1=在奇术和炼金术之间你构筑出一座桥梁。鲜血法杖能够容纳%d单位的Vis，且每点vis将消耗1,000点生命精华进行缓慢充能。<BR><BR>这柄法杖会和第一个拿起它来的人绑定。只要魔杖未达容量上限且被携带，便会持续从持有者的生命精华网络中汲取能量进行充能。如果没有足够的生命点作为燃料，这柄法杖还会试图抽取拿着它的人的生命值，但这种转换的效率并不高。当既无生命精华可供汲取且持有者生命值低于三颗心时，法杖将会停止为自己充能。
+forbidden.research_page.ROD_blood.1=在奇术和炼金术之间你构筑出一座桥梁。鲜血法杖能够容纳%d单位的Vis，且每点vis将消耗1,000点生命精华进行缓慢充能。<BR><BR>这柄法杖会和第一个拿起它来的人绑定。只要魔杖未达容量上限且被携带，便会持续从持有者的生命精华网络中汲取能量进行充能。如果没有足够的LP作为燃料，这柄法杖还会试图抽取拿着它的人的生命值，但这种转换的效率并不高。当既无生命精华可供汲取且持有者生命值低于三颗心时，法杖将会停止为自己充能。
 forbidden.research_page.ROD_blood.2=单独的注魔过程不足以完成一柄鲜血法杖。注魔制作的惰性鲜血法杖需要在血之祭坛内注入生命精华以点燃它对鲜血的渴望。
 #
 forbidden.research_name.ROD_blood_staff=鲜血杖芯
 forbidden.research_text.ROD_blood_staff=血法师之杖
-forbidden.research_page.ROD_blood_staff.1=鲜血法杖有用，但充能太慢了。是时候做一柄适合用于持久战斗的魔法工具了。<BR><BR>不像多数手杖，鲜血手杖只能容纳%d单位的Vis，而非其法杖形式的%d单位容量。它真正的亮点在于能够快速回复魔力。只要将鲜血手杖放置在快捷栏内，它就能以4倍于鲜血法杖的速度从其主人的生命点系统中抽取能量充能。不像法杖，如若没有足够的生命点它将会而且也愿意杀死持有它的家伙。
+forbidden.research_page.ROD_blood_staff.1=鲜血法杖有用，但充能太慢了。是时候做一柄适合用于持久战斗的魔法工具了。<BR><BR>不像多数手杖，鲜血手杖只能容纳%d单位的Vis，而非其法杖形式的%d单位容量。它真正的亮点在于能够快速回复魔力。只要将鲜血手杖放置在快捷栏内，它就能以4倍于鲜血法杖的速度从其主人的LP系统中抽取能量充能。不像法杖，如若没有足够的LP它将会而且也愿意杀死持有它的家伙。
 #
 forbidden.research_name.ROD_witchwood=巫魂木杖柄
 forbidden.research_text.ROD_witchwood=魔力转换
@@ -251,7 +251,7 @@ forbidden.research_page.ROD_dreamwood_staff.1=活木是一种有用的材料，�
 #
 forbidden.research_name.CAP_alchemical=炼金纹饰杖端
 forbidden.research_text.CAP_alchemical=当奇金不够血腥时
-forbidden.research_page.CAP_alchemical.1=将奇术与炼金巫术相结合，你开发出一种新型杖端。炼金纹饰杖端在引导Aqua时非常高效，只需消耗正常Vis消耗量的%d%%。而对其他要素，其比率为%d%%。<BR><BR>若与鲜血杖柄或鲜血杖芯配合使用，炼金纹饰杖端会降低法杖消耗的生命点（LP），每点Vis只需消耗900 LP。用这种法杖进行的攻击还会对目标施加高等级虚弱效果。
+forbidden.research_page.CAP_alchemical.1=将奇术与炼金巫术相结合，你开发出一种新型杖端。炼金纹饰杖端在引导Aqua时非常高效，只需消耗正常Vis消耗量的%d%%。而对其他要素，其比率为%d%%。<BR><BR>若与鲜血杖柄或鲜血杖芯配合使用，炼金纹饰杖端会降低法杖消耗的LP，每点Vis只需消耗900 LP。用这种法杖进行的攻击还会对目标施加高等级虚弱效果。
 #
 forbidden.research_name.CAP_vinteum=温特姆杖端
 forbidden.research_text.CAP_vinteum=魔法杖端
@@ -345,9 +345,9 @@ forbidden.research_name.BOTANY=花之魔法
 forbidden.research_text.BOTANY=地下长眠之力……
 forbidden.research_page.BOTANY.1=一些狂热炼金术士说花朵是宇宙于咏唱中诞生之时的超通用语言。<BR><BR>不论此论点正确与否，植物学家们确实已经发现了驾驭花和其它植物的能量的方法，并籍此达成魔法之技艺。有些奇术使嘲笑说这是“树篱中的肮脏巫术”，但是在那地下的最深处，确有那强大的力量，正等候有识之人的发掘。
 #
-forbidden.research_name.BLOODWELL=血腥之笔与墨
+forbidden.research_name.BLOODWELL=血腥抄写工具
 forbidden.research_text.BLOODWELL=“如若它杀了我，我便能完成这项研究！”
-forbidden.research_page.BLOODWELL.1=没有比研究到一半却需要补充墨水更令人沮丧的事情了。有时候，你宁可使用自己的血来代替墨水也不愿意中断研究去找墨水。<BR><BR>血腥之笔与墨将能够使用生命点来补充墨水，每25个生命点补充一点墨水。但这项能力需要用体温激活，因此填充墨水时需要你从研究台中取出这个工具，但却实际上不会因此中断研究。
+forbidden.research_page.BLOODWELL.1=没有比研究到一半却需要补充墨水更令人沮丧的事情了。有时候，你宁可使用自己的血来代替墨水也不愿意中断研究去找墨水。<BR><BR>血腥抄写工具将能够使用LP来补充墨水，每25 LP补充一点墨水。但这项能力需要用体温激活，因此填充墨水时需要你从研究台中取出这个工具，但却实际上不会因此中断研究。
 #
 forbidden.research_name.ELDRITCHORB=邪术气血宝珠
 forbidden.research_text.ELDRITCHORB=噬灵者的宝珠
@@ -357,14 +357,14 @@ forbidden.research_name.BLOODRAPIER=血鸮西洋剑
 forbidden.research_text.BLOODRAPIER=血魔法的克星
 forbidden.research_page.BLOODRAPIER.1=还有何物比嗜血成性的血魔法师更加凶险？ 只要对方有着充足的生命源质，就极难穿透他们的防御。<BR><BR>但现在不同了。<BR><BR>有了血鸮西洋剑，只要击打某人，就能从其灵魂网络中直接抽取LP并封存起来，使得他们一时半会儿无法回复LP。或许造成的物理伤害不高，但对血魔法师来说这却是不小的损伤。
 #
-forbidden.research_name.CRYSTALWELL=水晶笔与墨
+forbidden.research_name.CRYSTALWELL=水晶抄写工具
 forbidden.research_text.CRYSTALWELL=奥术研究授权
-forbidden.research_page.CRYSTALWELL.1=将元素碎片与你的魔瓶融合会出现有趣的效果。看起来，用水晶笔与墨书写的时候会吸收到知识。当墨水耗尽时，你可以拿起水晶笔与墨右键，吸收到的这些知识就会转变成一些研究点供你使用。遗憾的是，这会耗尽这个小玩意儿上附带的魔力，使得它又变回普通的笔与墨。
+forbidden.research_page.CRYSTALWELL.1=将元素碎片与你的魔瓶融合会出现有趣的效果。看起来，用水晶抄写工具书写的时候会吸收到知识。当墨水耗尽时，你可以拿起水晶抄写工具右键，吸收到的这些知识就会转变成一些研究点供你使用。遗憾的是，这会耗尽这个小玩意儿上附带的魔力，使得它又变回普通的抄写工具。
 forbidden.research_page.CRYSTALWELL.1b=Research can get boring and tedious sometimes.There's only so many hours you can spend taking apart bits of cobblestone in the sad hope of finding esoteric insights before you start considering a change in careers.<BR><BR>Thankfully,you've devised a way to expedite the process.The Crystal Scribing Tools contain a small pool of esoteric knowledge which will slowly be transferred into your mind as you carry them around.<BR><BR>Your chakras are going to be SO aligned!
 #
-forbidden.research_name.PRIMEWELL=元始笔与墨
+forbidden.research_name.PRIMEWELL=元始抄写工具
 forbidden.research_text.PRIMEWELL=超一流的正确选择
-forbidden.research_page.PRIMEWELL.1=你学到了一些人类不曾知晓的东西，看到了人类不曾看到的东西，并来到了人类不曾涉足的领域。<BR><BR>这些不寻常的经历教会了你一种新的装填墨水的方式。<BR><BR>利用元始珍珠的非凡性质，你可以制造出一些永不耗尽的笔与墨。纵使有黑暗且冷酷的时间终结，纵使有百万之恒星的瞬间爆炸，元始笔与墨将始终向前记录着一切。
+forbidden.research_page.PRIMEWELL.1=你学到了一些人类不曾知晓的东西，看到了人类不曾看到的东西，并来到了人类不曾涉足的领域。<BR><BR>这些不寻常的经历教会了你一种新的装填墨水的方式。<BR><BR>利用元始珍珠的非凡性质，你可以制造出一些永不耗尽的抄写工具。纵使有黑暗且冷酷的时间终结，纵使有百万之恒星的瞬间爆炸，元始抄写工具将始终向前记录着一切。
 #
 forbidden.research_name.RIDINGCROP=马鞭作物
 forbidden.research_text.RIDINGCROP=鞭策之痛

@@ -81,7 +81,7 @@ item.WG_MagicFood.brainjerky.name=僵脑肉干
 item.WG_AdvancedRobeChest.name=秘法长袍
 item.WG_AdvancedRobeLegs.name=秘法护腿
 
-item.WG_AdvancedScribingTools.name=发光笔与墨
+item.WG_AdvancedScribingTools.name=发光抄写工具
 
 item.WG_Cloak.name=斗篷
 item.WG_Cloak.standard.name=斗篷
@@ -608,9 +608,9 @@ witchinggadgets_research_text.TERRAFORMFOCUS_MAGIC=[WG]这是某种魔力
 witchinggadgets_research_page.TERRAFORMFOCUS_MAGIC.1=这个世界充斥着魔法，但你从未见过集中的魔法之地，所以是时候创造一个完全的魔法群系了。<BR>……<BR>给这个核心供应§cSano§0源质，感受周围充盈的魔力吧。
 
 # ADVANCED SCRIBING TOOLS
-witchinggadgets_research_name.ADVANCEDSCRIBINGTOOLS=进阶笔与墨
+witchinggadgets_research_name.ADVANCEDSCRIBINGTOOLS=进阶抄写工具
 witchinggadgets_research_text.ADVANCEDSCRIBINGTOOLS=[WG]比剑更有效
-witchinggadgets_research_page.ADVANCEDSCRIBINGTOOLS.1=每个奇术使都知道获取进一步研究所必需的墨水的痛苦。他经常不得不自己寻找鱿鱼！为了避免将来遇到这些麻烦，你已经想到了一套更有效的笔与墨。它们的制作成本可能很高，但它们神奇的墨水池是普通笔与墨的十倍。最重要的是，它不能由墨囊填充，而是从最纯净的光和少量的金子中重新填充。
+witchinggadgets_research_page.ADVANCEDSCRIBINGTOOLS.1=每个奇术使都知道获取进一步研究所必需的墨水的痛苦。他经常不得不自己寻找鱿鱼！为了避免将来遇到这些麻烦，你已经想到了一套更有效的抄写工具。它们的制作成本可能很高，但它们神奇的墨水池是普通抄写工具的十倍。最重要的是，它不能由墨囊填充，而是从最纯净的光和少量的金子中重新填充。
 
 
 #-----------------------#
@@ -644,7 +644,7 @@ witchinggadgets_research_page.WALLMIRROR.2=§l进入：§r<BR>把镜子放在合
 # ELITE RUNIC ARMOR
 witchinggadgets_research_name.ELITERUNICARMOR=精英符文护甲
 witchinggadgets_research_text.ELITERUNICARMOR=[WG]防护过当！
-witchinggadgets_research_page.ELITERUNICARMOR.1=虽然符文护甲可以提供优秀的防护，但你还发现你能把这些符文附加到其他的盔甲之上。这样你不仅能得到普通的护甲，他们更大的表面可以附加更多的符文，从而增加盔甲可以提供的符文护盾容量。聪明的魔法师会使用全新装填的笔与墨，因为这个过程会消耗一百单位的墨水，一般的笔会因此损坏。
+witchinggadgets_research_page.ELITERUNICARMOR.1=虽然符文护甲可以提供优秀的防护，但你还发现你能把这些符文附加到其他的盔甲之上。这样你不仅能得到普通的护甲，他们更大的表面可以附加更多的符文，从而增加盔甲可以提供的符文护盾容量。聪明的魔法师会使用全新装填的抄写工具，因为这个过程会消耗一百单位的墨水，一般的笔会因此损坏。
 #
 # ELITE ARMOR SETS
 witchinggadgets_research_name.DEMONIC_HELM=利维坦的头盔
