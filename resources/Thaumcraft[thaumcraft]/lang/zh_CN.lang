@@ -628,7 +628,7 @@ focus.upgrade.nightshade.text=通常来说岩精之诅咒一次只能触发一�
 focus.upgrade.silktouch.name=精准采集
 focus.upgrade.silktouch.text=类似精准采集附魔,这种升级能够让你直接拾取采掘前的原材料而非一般的掉落物.
 focus.upgrade.seeker.name=追踪
-focus.upgrade.seeker.text=这种升级赋予元始核心发射的魔力球自动追踪最接近的生物目标的能力而不是像平常那样漫无目标的游荡.这多少让它们更加可控了,虽然除了爆炸外它们依然不会有任何别的效果.
+focus.upgrade.seeker.text=该升级使得元始核心产生的光球会追踪最近的活体目标，而不再四处游荡。这让它们稳定得多，也意味着除了爆炸之外，它们不会再有任何独特效果。
 focus.upgrade.dowsing.name=勘探
 focus.upgrade.dowsing.text=这种升级赋予采掘核心小几率挖出原矿簇而非普通矿石的能力.这些原矿簇在冶炼时通常都能得到双倍的金属锭.
 #
@@ -704,7 +704,7 @@ tc.key8=你已经拥有权限.
 tc.key9=该钥匙分享权限:
 tc.key10=奥能之扉于
 tc.key11=奥术压力盘于
-tc.wandnocharge=法杖魔力不足
+tc.wandnocharge=法杖的能量不足以执行该操作。
 tc.wandcharge=该法杖当前蕴含 %s Vis
 tc.jaressentia=蕴含 %s 源质
 tc.jarname=罐子:
@@ -770,7 +770,7 @@ tc.aspect.aqua=水
 tc.aspect.ordo=秩序，规则，纯净
 tc.aspect.perditio=熵增，混沌，解构
 tc.aspect.vacuos=虚空
-tc.aspect.praecantatio=魔力
+tc.aspect.praecantatio=魔法
 tc.aspect.auram=灵气
 tc.aspect.vitium=腐化
 tc.aspect.lux=光明
@@ -821,7 +821,7 @@ tc.aspect.help.perditio=毁灭之物
 tc.aspect.help.vacuos=空虚之物
 tc.aspect.help.praecantatio=魔法物品
 tc.aspect.help.auram=节点
-tc.aspect.help.vitium=魔力之腐化影响
+tc.aspect.help.vitium=魔法的腐化影响
 tc.aspect.help.lux=光明
 tc.aspect.help.potentia=能量
 tc.aspect.help.motus=动起来的玩意儿
@@ -906,9 +906,9 @@ tc.research_page.KNOWFRAG.1=旅途漫漫，你偶然会发现一些古代遗迹�
 #
 tc.research_name.ASPECTS=魔法的要素
 tc.research_text.ASPECTS=魔法之基石
-tc.research_page.ASPECTS.1=每一件物品、物体或生物，都蕴含着被称为§5要素§0的不同神秘元素。要素揭示了事物的内在构成及其在魔力元素上的倾向。一块普通的石头可能只蕴含Terra要素，而像树木乃至生物这样更为复杂的事物，则可能由多种不同数量与种类的要素共同构成。目前已知的要素接近50种，且仍在不断发掘之中。<LINE>要素主要分为两大类： §5元始要素§0以及§5复合要素§0。
+tc.research_page.ASPECTS.1=每一件物品、物体或生物，都蕴含着被称为§5要素§0的不同神秘元素。要素揭示了事物的内在构成及其在魔法元素上的倾向。一块普通的石头可能只蕴含Terra要素，而像树木乃至生物这样更为复杂的事物，则可能由多种不同数量与种类的要素共同构成。目前已知的要素接近50种，且仍在不断发掘之中。<LINE>要素主要分为两大类： §5元始要素§0以及§5复合要素§0。
 tc.research_page.ASPECTS.2=§l元始要素§r是六种最基本的要素类型：§6Aer§0（风），§2Terra§0（地），§cIgnis§0（火），§3Aqua§0（水），§7Ordo§0（秩序），§8Perditio§0（混沌）。<BR>它们是构成其它要素的基础。<BR>§l复合要素§r由两种其它要素复合而成。相对简单的复合要素由两种元始要素合成，但也可以通过层层复合，合成出极其复杂的复合要素。<BR>此类复合要素中，最简单的例子便是Victus（生命），由§2Terra§0与§3Aqua§0复合而成。
-tc.research_page.ASPECTS.3=只需将光标悬停在该物品上并按住潜行键（Shift），即可看到它所蕴含要素种类及各自的数量。不过，你需要先对该物品进行研究，否则其要素会显示为未知。<LINE>以某种方式从物体中分离并提纯出来的要素叫做§5Vis§0，它十分珍贵：既可用作合成原料，也是魔法研究的重要对象。<BR>Vis通常存储于法杖中，但也可以存储为某种魔力液体。以液态形式储存的Vis叫做§5源质§0。
+tc.research_page.ASPECTS.3=只需将光标悬停在该物品上并按住潜行键（Shift），即可看到它所蕴含要素种类及各自的数量。不过，你需要先对该物品进行研究，否则其要素会显示为未知。<LINE>以某种方式从物体中分离并提纯出来的要素叫做§5Vis§0，它十分珍贵：既可用作合成原料，也是魔法研究的重要对象。<BR>Vis通常存储于法杖中，但也可以存储为某种魔法液体。以液态形式储存的Vis叫做§5源质§0。
 #
 tc.research_name.NODES=灵气和节点
 tc.research_text.NODES=魔法无所不在
@@ -918,15 +918,15 @@ tc.research_page.NODES.3=如果所有要素都用尽，节点有可能完全消�
 #
 tc.research_name.ORE=矿石
 tc.research_text.ORE=深入挖掘
-tc.research_page.ORE.1=§l       §n蕴魔石§r<BR><IMG>thaumcraft:textures/misc/research4.png:0:0:128:128:.6</IMG><BR>有时，当一个灵气场内的魔力能量过高，魔力会渗入岩石并形成结晶状的蕴魔矿物。这种魔力晶矿能够被采掘。
-tc.research_page.ORE.2=这些晶矿按蕴含要素分为多种类型，在奇术中应用广泛。<BR>计有六种蕴魔石，分别对应不同的元始要素。<BR><BR><IMG>thaumcraft:textures/misc/research3.png:0:104:96:16:1</IMG><BR>魔力晶矿能够被聚合成晶簇，晶簇除了能够为家居增添一些典雅气质外别无他用，而破坏晶簇能够取回魔力水晶。
+tc.research_page.ORE.1=§l       §n蕴魔石§r<BR><IMG>thaumcraft:textures/misc/research4.png:0:0:128:128:.6</IMG><BR>有时灵气场中的元始能量极为充沛，以至于会渗入岩石，形成蕴魔矿石。魔法在岩石内部形成晶体，可供采集。
+tc.research_page.ORE.2=这些水晶具有各种元素属性，在奇术中用途广泛。<BR>蕴魔石共有六种，每一种对应一种元始要素。<BR><BR><IMG>thaumcraft:textures/misc/research3.png:0:104:96:16:1</IMG><BR>它们可以组合在一起形成晶簇。晶簇除了能为任何住宅增添一丝格调之外，并无特殊属性。破坏晶簇会使其碎裂成构成它的碎片。
 tc.research_page.ORE.3=§l       §n朱砂§r<BR><IMG>thaumcraft:textures/misc/research3.png:128:128:128:128:.6</IMG><BR>这种泛红的矿石分布于地底深处，能够冶炼成水银。<BR><BR><IMG>thaumcraft:textures/items/quicksilver.png:0:0:255:255:0.0625</IMG>
 tc.research_page.ORE.4=§l       §n琥珀§r<BR><IMG>thaumcraft:textures/misc/research3.png:0:128:128:128:.6</IMG><BR>这种矿石分布于地表附近，采掘时会掉落琥珀块。<BR><BR><IMG>thaumcraft:textures/items/amber.png:0:0:255:255:0.0625</IMG>
 #
 tc.research_name.PLANTS=植物&树木
 tc.research_text.PLANTS=神奇植物
-tc.research_page.PLANTS.1=§l    §n宏伟之木§r<BR><IMG>thaumcraft:textures/misc/research4.png:128:128:128:128:.6</IMG><BR>这种枝繁叶茂的大树广泛分布于郊外。<BR>由于其木材吸纳了大量的魔力能量，因此可谓搭建奇术建筑设备的最佳材料之一。
-tc.research_page.PLANTS.2=§l    §n银树§r<BR><IMG>thaumcraft:textures/misc/research4.png:0:128:128:128:.6</IMG><BR>这种罕见的神奇树木算得上奇妙的景观。它的枝叶散发出蕴含着魔力能量的柔和光芒，而它那柔韧白皙的干部则因净化咒波的能力而颇具价值。<BR>这种奇术的树木的树心还经常孕育出灵气节点，这一特性让银树树苗的价值足以胜过珍宝。
+tc.research_page.PLANTS.1=§l    §n宏伟之木§r<BR><IMG>thaumcraft:textures/misc/research4.png:128:128:128:128:.6</IMG><BR>这些高大雄伟的树木散布在乡野各处。<BR>木材能吸收数量惊人的魔法，因此常被用于制作魔法装置。
+tc.research_page.PLANTS.2=§l     §n银树§r<BR><IMG>thaumcraft:textures/misc/research4.png:0:128:128:128:.6</IMG><BR>这些稀有而神奇的树木堪称奇景。它们的树叶闪烁着魔法能量，苍白柔软的木材则因其净化特性而备受珍视。<BR>这些树木的魔法本质使得灵气节点常常在其树心孕育——仅凭这一点，银树树苗就已是无价之宝。
 tc.research_page.PLANTS.3=§l    §n水银花§r<BR><IMG>thaumcraft:textures/misc/research4.png:128:0:128:128:.6</IMG><BR>这种奇怪的发光的小花只生长在银树的树荫下。收获并打浆后能得到水银。<BR><BR><IMG>thaumcraft:textures/items/quicksilver.png:0:0:255:255:0.0625</IMG>
 tc.research_page.PLANTS.4=§l    §n火焰草§r<BR><IMG>thaumcraft:textures/misc/research5.png:0:0:128:128:.6</IMG><BR>这些植物伴随熊熊的元素烈火生长，只分布于炎热气候的地区。采摘并研磨它们可以得到重要的炼金材料烈焰粉。
 tc.research_page.PLANTS.5=§l    §n魔豆§r<BR><IMG>thaumcraft:textures/misc/research5.png:0:128:128:128:.6</IMG><BR><BR><BR>这种奇异的荚状植物仅仅生长在魔法森林的树荫中。它们生长缓慢，收获时仅能掉落1~2个魔豆。
@@ -971,8 +971,8 @@ tc.research_text.NODEPRESERVE=未雨绸缪
 tc.research_page.NODEPRESERVE=如今你对从节点吸引Vis的控制技术愈加出神入化。除非你按住潜行键，否则你总会为节点中的每种要素保留至少一点Vis。<BR>注意，如果你手持的是普通木材和铁制作的廉价法杖，使用这项技巧的时候也会失手。
 #
 tc.research_name.THAUMOMETER=奇术测量仪
-tc.research_text.THAUMOMETER=魔力感应仪
-tc.research_page.THAUMOMETER.1=对奇术使来说，奇术测量仪的重要性可能仅次于法杖。<BR>首先它可以让你探查物品，生物，奇术现象以及魔力标记。只需持有它按住右键你就可以观察探知的结果。<BR>其次，它能够让你更轻松地发现灵气节点，透过镜片，节点即使在固体墙壁后也清晰可见！
+tc.research_text.THAUMOMETER=测量魔法
+tc.research_page.THAUMOMETER.1=这台奇术测量仪是奇术使武库中最有用、最重要的工具之一，仅次于法杖。<BR>首先，它能让你扫描物体、生物或神秘现象，并确定它们的魔法构成。你只需按住鼠标右键并等待即可。<BR>其次，它让发现节点变得更轻松——透过奇术测量仪的镜片观察时，节点会清晰可见，即使隔着固体方块也一样！
 #
 tc.research_name.GOGGLES=揭示之护目镜
 tc.research_text.GOGGLES=无漏不查
@@ -984,7 +984,7 @@ tc.research_page.THAUMIUM.1=金属已被证明很容易通过奇术原理进行�
 #
 tc.research_name.NITOR=闪耀之光
 tc.research_text.NITOR=永恒的花火
-tc.research_page.NITOR.1=这团发光的花火靠魔力来自己燃烧。这种不灭的永恒之光并不产热，因此无法用作燃料。<BR>但是它们足够稳定，可以用来作为光线以及能量的来源。
+tc.research_page.NITOR.1=这团火焰似乎用魔法本身作为燃料。永不熄灭的火焰用途似乎无穷无尽，但遗憾的是，它产生的光似乎远多于热量。尽管如此，它仍可能成为一种稳定的能量来源。<BR>闪耀之光也可以放置在世界中，作为魔法光源。
 #
 tc.research_name.ALUMENTUM=源动之焰
 tc.research_text.ALUMENTUM=奇术的能量团
@@ -1004,14 +1004,14 @@ tc.research_page.CAP_thaumium.1=奇金锭以其优良的法力吸纳能力而著
 #
 tc.research_name.CAP_silver=银杖端
 tc.research_text.CAP_silver=低调做事
-tc.research_page.CAP_silver.1=银作为杖端和金性质相似。但它在传导四种元始要素（火，地，风，水）的时候效率稍高。<BR>仅仅在奥术工作台中制做出的法杖杖端还不能马上投入使用 - 还需要灌注额外的魔力使其激活。
+tc.research_page.CAP_silver.1=银作为杖端使用时性质与金相似。但它在传导四种元始要素（火，地，风，水）的时候效率稍高。<BR>在奥术工作台合成这些杖端还不够——它们需要注入额外的魔法能量才能使用。
 #
 tc.research_name.CAP_copper=铜杖端
 tc.research_text.CAP_copper=铁杖端不够好之时
 tc.research_page.CAP_copper.1=铜作为杖端和铁性质相似。但是它在传导秩序Vis和混沌Vis时效率堪比金杖端。
 #
 tc.research_name.ROD_greatwood=宏伟之木杖柄
-tc.research_text.ROD_greatwood=魔力存储库
+tc.research_text.ROD_greatwood=魔法能量储存库
 tc.research_page.ROD_greatwood.1=宏伟之木的原木雕刻而成，能存储二倍于普通木材的Vis，也就是说每种Vis都能存储50单位。
 #
 tc.research_name.ROD_silverwood=银树杖柄
@@ -1020,15 +1020,15 @@ tc.research_page.ROD_silverwood.1=银树被证明是极其优良的Vis存储材�
 #
 tc.research_name.SCEPTRE=工艺权杖
 tc.research_text.SCEPTRE=以制造为己任
-tc.research_page.SCEPTRE.1=工艺权杖是一种特制法杖，它专业制造魔力物品三十年，而别无旁顾。虽无法安装法杖核心，但其若干特性仍使得它非常值得使用。<BR>首先，这种法杖额外会提供10%的Vis减免，这比其杖端能提供的还要多。<BR>其次，在其杖柄通常所提供的容量的基础上，这种法杖还能够多存储50%的Vis。<BR>类似其他法杖，工艺权杖也可以通过杖端杖柄的绝大部分组合方式制出 - 下面几页仅仅给出部分例子。
+tc.research_page.SCEPTRE.1=工艺权杖是一种特制法杖，专门用于制作神秘物品，除此之外别无他用。虽无法安装法杖核心，但其若干特性仍使得它非常值得使用。<BR>首先，这种法杖额外会提供10%的Vis减免，这比其杖端能提供的还要多。<BR>其次，在其杖柄通常所提供的容量的基础上，这种法杖还能够多存储50%的Vis。<BR>类似其他法杖，工艺权杖也可以通过杖端杖柄的绝大部分组合方式制出——下面几页仅仅给出部分例子。
 #
 tc.research_name.ROD_obsidian=黑曜石杖柄
 tc.research_text.ROD_obsidian=地之Vis容器
-tc.research_page.ROD_obsidian.1=黑曜石雕琢成的稍好于宏伟之木杖柄的杖柄，相对于宏伟之木杖柄来说其优势在于，当地之魔力低于10%，且无需节点也能缓慢恢复魔力。
+tc.research_page.ROD_obsidian.1=用黑曜石雕琢出的杖柄，其存储潜力略高于宏伟之木。不过，它优于宏伟之木杖芯之处在于：如果其中储存的§2Terra§0水平降到10%以下，它便会缓慢自行补充，无需借助灵气节点。
 #
 tc.research_name.ROD_bone=白骨杖柄
 tc.research_text.ROD_bone=混沌Vis容器
-tc.research_page.ROD_bone.1=使用白骨作为杖柄稍好于宏伟之木杖柄，相对于宏伟之木杖柄来说，其优势在于，当混沌魔力低于10%时无需节点也能缓慢恢复魔力。
+tc.research_page.ROD_bone.1=以骨头作为杖柄，其存储潜力略高于宏伟之木。不过，它优于宏伟之木杖芯之处在于：如果其中储存的§8Perditio§0水平降到10%以下，它便会缓慢自行补充，无需借助灵气节点。
 #
 tc.research_name.ROD_blaze=烈焰杖柄
 tc.research_text.ROD_blaze=火之Vis容器

@@ -12551,7 +12551,7 @@ betterquesting.quest.ad_fPxg-ThqyyuppTrG1gQ.desc=其中一种改进就是钝化�
 
 # Quest: Understanding Wand Progression
 betterquesting.quest.bfrxXr1iSpGQS8iV95nJeA.name=理解法杖进阶
-betterquesting.quest.bfrxXr1iSpGQS8iV95nJeA.desc=越高级的奇术工艺配方需要越多的vis，而你最初的法杖无法满足这些需求。你需要逐步提升你的合成能力。提升包括两个方面：%n%n首先，你需要制作更高级的法杖——下一级是宏伟之木法杖。其次，你需要提高减免值。它可以减少合成所需的vis，从而让你能够合成需要更多vis的配方。%n%n在推进进度时，你需要同时关注这两方面：更好的法杖和更高的减免。不过，随着进度的推进，会有许多不同的路线供你选择。一些路线更侧重于减免，而另一些则更侧重于法杖升级。因此，任务书只能给你一些一般性的建议。%n%n例如，在制作新型法杖时，先用最便宜的铁杖端制作，然后再尝试升级它。升级法杖的方法之一是为现有法杖替换更高级的杖芯和杖端§3（参见“替换”研究）§r。然而，如果你能获得足够的减免，你可以直接用金杖端或更好的杖端制作法杖，跳过铁杖端的法杖。%n%n但在这些选项之真的可供选择之前，让我们先来制作宏伟之木法杖吧！
+betterquesting.quest.bfrxXr1iSpGQS8iV95nJeA.desc=越高级的奇术工艺配方需要越多的Vis，而你最初的法杖无法满足这些需求。你需要逐步提升你的合成能力。提升包括两个方面：%n%n首先，你需要制作更高级的法杖——下一级是宏伟之木法杖。其次，你需要提高减免值。它可以减少合成所需的Vis，从而让你能够合成需要更多Vis的配方。%n%n在推进进度时，你需要同时关注这两方面：更好的法杖和更高的减免。不过，随着进度的推进，会有许多不同的路线供你选择。一些路线更侧重于减免，而另一些则更侧重于法杖升级。因此，任务书只能给你一些一般性的建议。%n%n例如，在制作新型法杖时，先用最便宜的铁杖端制作，然后再尝试升级它。升级法杖的方法之一是为现有法杖替换更高级的杖芯和杖端§3（参见“替换”研究）§r。然而，如果你能获得足够的减免，你可以直接用金杖端或更好的杖端制作法杖，跳过铁杖端的法杖。%n%n但在这些选项之真的可供选择之前，让我们先来制作宏伟之木法杖吧！
 
 # Quest: Essentia Storage
 betterquesting.quest.cbv93MoJQESfsccTQMCwUA.name=源质存储
@@ -12608,7 +12608,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABBw.desc=我尝试把巫妖之骨和这�
 
 # Quest: Creating a Better Wand
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABCQ.name=创造更好的法杖
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABCQ.desc=虽然你的宏伟之木法杖很不错，但是它的缺点也很明显-只能存储50点VIS。我试图使用缸中节点这个魔法来移动节点，但是失败了。 但是我发现了一些其他比较常见的材料可以用来制造一些新的法杖杖芯。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABCQ.desc=虽然你的宏伟之木法杖很不错，但是它的缺点也很明显-只能存储50点Vis。我试图使用缸中节点这个魔法来移动节点，但是失败了。 但是我发现了一些其他比较常见的材料可以用来制造一些新的法杖杖芯。
 
 # Quest: More Energetic Screws to Finish the New Wand
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABCg.name=完成新法杖所需的更具活性的螺丝
@@ -12740,11 +12740,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADQQ.desc=随着时间的推移，你身�
 
 # Quest: Magic Staff Core
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADbg.name=魔法杖芯
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADbg.desc=杖柄可进一步合成：两个（匹配的）杖柄通过元始符咒结合起来，再加上魔法水晶簇即可制成杖芯。（虽然合成表形式都一样，但每种杖芯都需要分别研究。） 
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADbg.desc=制作手杖需要额外一步：必须将两个（匹配的）杖柄与一个元始符咒、若干水晶簇结合，才能制作出杖芯。（虽然所有配方都很相似，但每种杖芯都需要学习各自独立的研究课题。）
 
 # Quest: A Wizard's Staff Has a Knob on the End
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADdw.name=法师的权杖顶部有魔晶
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADdw.desc=将杖芯两端装上杖端，再用和制作法杖一样的方式添上暮色森林怪物掉落物，以及一些螺丝，即可制成手杖。 权杖无法用于奥术工作台，但它可以储存同种材质法杖2.5倍的Vis。 它甚至可以作为近战武器。 它虽然无法获得武器的魔咒，但伤害很可观且不会损失耐久（本来就没有耐久条→_→）。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADdw.desc=像制作法杖那样，将杖芯、两个杖端、一种暮色森林生物掉落的材料和螺丝组装在一起即可。手杖不能用于合成，但能储存的Vis是对应法杖的2.5倍。它甚至可以作为备用的近战武器。虽然无法附上武器魔咒，但伤害还算不错，而且使用时不消耗耐久（没有耐久条）。
 
 # Quest: Did You Want to Know Your Warp Level?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEHw.name=你想知道你现在的扭曲值么？
@@ -12772,7 +12772,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAEUQ.desc=伪逆徽章的仪式要比激�
 
 # Quest: Magic "Staffter"
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEpw.name=魔法“手权杖”
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEpw.desc=将权杖合成表中的杖柄换成杖芯，就可以制作出一种奇怪的混合体，融合了手杖（staff）与权杖（scepter）（有时被称为“手权杖”（staffter））。 这种产物无法安装核心也无法放入奥术工作台，但它仍然可以用于激活结构（如注魔祭坛），或是作为拥有修复附魔装备的“vis电池”，它还能为符文护盾充能。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEpw.desc=还可以在权杖配方中用杖芯代替杖柄，制造出一种手杖与权杖的奇特混合体（有时称为“手权杖”）。由此得到的装置既不能装载核心，也不能放入工作台，但仍可用于激活结构，或作为“Vis电池”为带有修复魔咒的装备或符文护盾供能。
 
 # Quest: Advanced Node Stabilizer
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFZw.name=高级节点稳定器
@@ -12856,7 +12856,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALRQ.desc=如果你稍微涉入一点黑�
 
 # Quest: So many options for the core!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMiA.name=太多杖芯可选！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMiA.desc=下个杖芯有太多可选！六种可选的要素杖芯是寒霜，烈焰，白骨，黑曜石，甘蔗和石英。他们都十分相似。%n%n剩下两种可选的杖芯会更有趣一些。转化杖柄不仅有相同的要素容量，而且更容易制作！它还有一个令它更易充能的能力。%n%n最后，奇金杖芯有比其他几种稍高的要素容量。但也比其他的杖芯更难制作。考虑到你的材料支出，你也许并不能立马制作出它，而是要先去制作其他种类的杖芯。%n%n§3你只需要制作列出的其中一种杖芯来完成任务。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMiA.desc=下个杖芯有太多可选！首先是六种元素杖芯：寒霜，烈焰，白骨，黑曜石，甘蔗和石英。它们都十分相似。%n%n剩下的两个选项更有意思。转化法杖的容量相同，但制作成本更低！它还有一种很不错的能力，让充能变得更容易。%n%n最后，奇金杖芯能做出容量略高的法杖。但它的制作成本也比其他杖芯更高。根据当前的Vis减免，你可能无法立刻制作它，得先选择其他选项之一。%n%n§3你只需要制作列出的其中一种杖芯来完成任务。
 
 # Quest: Ignore the Glint in Their Eyes
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMyA.name=无视它们眼中的光芒
@@ -13009,7 +13009,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJag.desc=在得到一把新镐子并清�
 
 # Quest: Ichor Core
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKpg.name=灵宝杖芯
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKpg.desc=现在你可以制造最好的法杖杖芯了，那还等什么。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKpg.desc=你现在可以制作最好的法杖杖芯了，那就动手做一个吧。
 
 # Quest: Ichor Caps
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKpw.name=灵宝杖端

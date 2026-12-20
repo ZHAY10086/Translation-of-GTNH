@@ -98,7 +98,7 @@ potion.synthesis=光合作用
 
 ###ITEMS###
 
-item.Wand.disposable.rod=晶质
+item.Wand.disposable.rod=水晶
 item.Wand.disposable.cap=一次性
 
 item.eggIncubated.name=孵化的蛋
@@ -157,7 +157,7 @@ item.boatThaumium.name=奇金船
 item.conduit.name=异界传导物质
 item.keystoneBlank.name=空白异界要石
 item.keystoneTH.name=异界要石
-item.crystalWand.name=惰性水晶杖芯
+item.crystalWand.name=惰性水晶法杖
 item.voidPutty.name=虚空油灰
 item.meatTH.name=无法辨认的肉
 item.meatcookedTH.name=无法辨认的熟肉

@@ -62,7 +62,7 @@ item.ItemVoidsentBlood.name=瓶装虚空血液
 
 item.ItemCrystalDagger.name=结晶匕首
 
-item.ItemMagicFunguar.name=魔法纤毛菇
+item.ItemMagicFunguar.name=魔法魔菇
 
 item.ItemVoidwalkerSash.name=虚空旅行者符文腰带
 text.sash.on=启用
@@ -291,9 +291,9 @@ tm.text.VOIDSASH.1=通过对符文护盾的大量研究，你已经创造了虚�
 
 #MAGICFUNGUAR
 
-tm.name.MAGICFUNGUAR=魔法纤毛菇
+tm.name.MAGICFUNGUAR=魔法魔菇
 tm.tag.MAGICFUNGUAR=黄油是碳水化合物么？
-tm.text.MAGICFUNGUAR.1=Vis蘑菇是每个奇术使避之不及的祸害。每一次穿过魔法森林，你总会踩上这么一个该死的蘑菇，然后感觉各种不舒服……qwq气……最终有一天，你将它们带回家与一些碎片和普通的蘑菇以及烈焰粉结合在一起，发现蘑菇成了可以吃的了！[ps：吃了会有急迫III，生命恢复III和速度III的效果]<BR>此外，在吃它们的时候你会随机得获得一些研究点并极快地恢复生命
+tm.text.MAGICFUNGUAR.1=Vis蘑菇。每位奇术使的眼中钉。每当你穿过魔法森林，总会不知不觉踩到这种恼人的蘑菇，然后开始感到不适。<BR>有一天，你终于受够了这些蘑菇。你从地上拔起一朵，带回了家。<BR>你发现，将它和一些凡俗材料以及一块魔法碎片结合后，这朵蘑菇变得§o可食用§r了<BR>此外，食用后你会随机获得研究点。
 
 #CRYSTALDAGGER
 
