@@ -18,7 +18,8 @@
 | `GregTech.lang` | GT 核心语言文件，构建时输出为 `GregTech_zh_CN.lang` |
 | `config/txloader/.../_zh_cn/*.md` | 指南 / 任务书相关 Markdown |
 | `docs/reference/paratranz-source/` | 从 ParaTranz 拉取的**英文原文**，判断译名的第一依据 |
-| `docs/TRANSLATION-NOTES.md` | 历次人工译名修改的分类汇总与提交索引；做批量术语改动后应更新 |
+| `docs/TRANSLATION-NOTES.md` | 历次人工译名修改的分类汇总与提交索引（记录过程历史）；做批量术语改动后应更新 |
+| `docs/TERMINOLOGY.md` | 当前最终术语定名快照（只记录现状，不含历史）；查询当前译名以此为准 |
 | `.github/workflows/0-nightly-commit-to-branch.yml` | 夜间从 ParaTranz 同步 + 构建个人 Release |
 | `.github/scripts/nightly-merge.sh` | 夜间同步的「净变更逐条应用」逻辑 |
 | `scripts/fetch-paratranz-source.mjs` | 从 ParaTranz 拉取英文原文到本地参考目录 |
@@ -81,7 +82,7 @@
 
 ### 未决问题
 
-- 「法杖 / 魔杖」尚未全仓统一：部分指南已改为「魔杖」，主语言文件与多数指南仍用「法杖」。做相关改动前先询问用户，不要擅自全库替换。
+- 「法杖 / 魔杖」已基本统一为「法杖」：主语言文件与指南均用「法杖」，残留的「魔杖」多为 GuideNH 的「区域魔杖」等非奇术语境；如后续要做批量替换先询问用户。
 - 「源质 / 要素」在主文件中并存是**有意区分**（Essentia / Aspect），不要相互批量替换。
 
 ## 5. 协作流程
