@@ -1,0 +1,280 @@
+# 译名修改记录（Translation Notes）
+
+本文件汇总 `Personal-Customization` 分支上人工完成的译名修改，便于回溯、复查与后续统一。
+
+- 仓库：`Translation-of-GTNH`，分支 `Personal-Customization`
+- 统计截至：2026-12-20，HEAD `97119973`（工作区干净）
+- 不含：夜间自动同步提交（`[自动化] ...`）、CI / 脚本 / 文档搬运类提交
+- 统计口径：按提交累计（同一词条多轮修订会重复计数）；`.lang` 按「文件 + 键」去重，指南 `.md` 按改动行统计
+- 原文对照：`docs/reference/paratranz-source/`（从 ParaTranz 拉取的英文原文）
+
+## 总览
+
+| 阶段 | 提交数 | 变更词条（.lang） | 指南改动 | 主题 |
+| --- | ---: | ---: | ---: | --- |
+| 一、奇术 / Thaum 体系定名（早期） | 17 | 1333 | 367 行 | Thaumcraft → 奇术工艺，Thaumium → 奇金 等 |
+| 二、原版 / 下界 / 熔岩 / 矿物（早期） | 14 | 516 | 94 行 | 地狱 → 下界，岩浆 → 熔岩，中子素 等 |
+| 三、GT 材料 / 机械 / 工具（早期） | 13 | 321 | 16 行 | 末地钢、压缩、振动合金 等 |
+| 四、键名 / 冲突 / 杂项（早期） | 4 | 945 | 14 行 | 其中 669 条为键名/键结构改动，276 条为译名修改 |
+| 五、奇术术语体系重构（2026-12-18 ~ 12-20） | 11 | 884 | 244 行 | Aspect / Vis / Essentia 统一，补齐附属模组、任务书与指南 |
+| **合计** | **59** | **3999** | **735 行** | 译名修改约 3330 条（已扣除键名/键结构改动） |
+
+---
+
+## 一、奇术 / Thaum 体系（早期定名，截至 `f2b5291c`）
+
+17 次提交、1333 处词条改动（另 367 行指南改动），覆盖 Thaumcraft、Automagy、Gadomancy、GT 相关研究文本及任务书。
+
+| 原译名 | 现译名 | 说明 |
+| --- | --- | --- |
+| 神秘时代 | 奇术工艺 | `Thaumcraft` 主译名 |
+| 神秘使 | 奇术使 | `Thaumaturge` 系列 |
+| 神秘学 | 奇术 / 奇术魔法 | `Thaumaturgy`；`秘术学` 另统一为「奇术探险」等 |
+| 魔导手册 | 奇术秘典 | `Thaumonomicon` |
+| 魔导透镜 | 奇术测量仪 | `Thaumometer` |
+| 傀儡 / 傀儡学 | 魔像 / 魔像术 | `Golemancy`，涉及 200 余处 |
+| 炼化学 / 坩埚 | 造物 / 炼金术 | `Artifice` |
+| 奥法 | 奇术 | `Thaumic` 系列 |
+| 奥法缰绳 / 奥法能量柱 / 奥法控制器 | 奇术静力束具 / 奇术静力柱 / 奇术静力控制器 | `Thaumostatic` 系列；飞行补给站 → 空中加油 |
+| 奥数 / 附魔 / 魔法学徒 | 奥术 / 魔咒 / 奇术学徒 | 后续「术语统一」提交中的批量细化 |
+| 熟练的奇术使 | 奇术达人 | 含「学徒级 → 达人级魔法能源转换/吸收器」等 |
+| 神秘锭 / 奇术金属 | 奇金 | `Thaumium` 最终定名：先统一为「奇术金属」，再精简为「奇金」 |
+
+特别修正：
+
+- `c1016b48`：把一处误替换成的「魔法金属」改回「奇金」。
+- `c75131c4`：`kekztech` 研究页英文原文为 `magical metal`，该处按原文定为「魔法金属」，不属于 `Thaumium`。
+
+## 二、原版 / 下界 / 熔岩 / 矿物（早期）
+
+14 次提交、516 处词条改动（另 94 行指南改动）。
+
+- **下界统一**：`地狱 → 下界`，覆盖下界砖、下界岩、下界疣、下界传送等；并在原版覆写文件中新增 `下界砖 / 下界砖块 / 下界砖栅栏 / 下界砖楼梯 / 下界砖台阶 / 下界岩 / 下界疣` 等强制覆盖条目。
+- **熔岩统一**：`岩浆 → 熔岩`，覆盖任务书、流体、锅炉、泵、死亡提示、黏土桶等；`熔岩岩浆 → 绳状熔岩`（Pahoehoe Lava）；熔岩桶、熔岩死亡消息等也已补齐。
+- **荧石**：`萤石 → 荧石`，涉及加载提示、更新日志和指南 Markdown。
+- **黏液植物**：`粘 → 黏`。
+- **中子素**：`中子态素 / 中子 / 中子锭` 等统一为 `中子素`，包括中子素箔、中子素管道、中子素注入、中子素蜂等；随后 `fixes` 修正了部分文本错位。
+- 另有 `在线购物-第一阶`、`大型空气过滤器/过滤机` 等任务小修。
+
+## 三、GT 材料 / 机械 / 工具（早期）
+
+13 次提交、321 处词条改动（另 16 行指南改动）。
+
+| 提交 | 译名变化 |
+| --- | --- |
+| End Steel | `末影钢 → 末地钢` |
+| Compressed | `航天 → 压缩`，如压缩钛/铝/钢板、压缩戴斯护甲等 |
+| Vibrant Alloy | `脉冲 → 振动` |
+| Vibrant Crystal | `充能 → 振动` |
+| Complex | `复合体 → 综合体`，如纳米芯片组装综合体 |
+| Null 系列 | `废弃 / 枯竭水晶 → 破法`，如破法催化剂 |
+| Sandstone | `沙石 → 砂岩` |
+| Kinetic Gearbox Rotor (X) | `木/铁/钢/碳/铱/钨钢/充能合金/脉冲合金/哈氏合金/镁铝合金转子 → 动能齿轮箱转子（材料）` |
+| Yeta Wrench | `以太 → 耶塔` |
+| Dislocator | `错位宝石 → 错位器`，包括抑制器名称 |
+| typo fix | `均 → 匀` |
+| NAC 说明修正 | 组装矩阵/分流器/能量「比率」等说明按英文原文重排 |
+
+## 四、键名、冲突与杂项（早期）
+
+4 次提交、945 条改动（另 14 行指南改动）；其中 669 条为键名 / 键结构改动，不属于译名替换。
+
+- `IC2 键名`（`74b8b47f`）：移除 `____gtnhoverridenames` 中 521 条 IC2 旧键覆盖，属结构/键名修正，不是译名替换。
+- `Crops NH 键名更新`（`f85ed988`）：新增、删除与重命名一批键名（148 条），非译名替换。
+- `手动合并 Paratranz 冲突`（`22679e8d`）：一处任务描述修正为「即便是精致组件…」。
+- `术语统一`（`f2b5291c`）：除奇术相关外，还将 `尘 → 粉`、`魔力 → 附魔` 等按上下文细化。
+
+---
+
+## 五、奇术术语体系重构（2026-12-18 ~ 12-20）
+
+在早期「奇术 / 奇金」定名的基础上，对 Thaumcraft 及其附属模组的 **Aspect / Vis / Essentia / Aura / Flux / Taint** 等核心术语做了一次成体系的统一，并同步到任务书、指南与跨模组引用。共 11 次提交、884 处词条改动、244 行指南 Markdown。
+
+### 5.1 核心术语对照
+
+| 概念 | 英文 | 旧译（混用） | 现译 | 备注 |
+| --- | --- | --- | --- | --- |
+| 魔法能量 | Vis | 魔力、魔导力、灵气（部分）、`vis` / `v` | **Vis** | 统一保留英文并大写；`vis` → `Vis`，单字母 `v` → `V` |
+| 百分之一 Vis | Centi-Vis | 厘魔、Centivis、Centiv | **Centi-Vis** | 含 `Centi-V` / `Centivis` / `厘魔` 等写法 |
+| 要素 | Aspect | 源质（与 Essentia 混用） | **要素** | 与 Essentia（源质）明确区分 |
+| 元始要素 | Primal Aspect | 基础要素、4 种基本源质、基础 | **元始要素** | `tc.aspect.primal` 等 |
+| 源质 | Essentia | 源质（个别误作「要素」） | **源质** | 保持；`INFUSION.1` 等误用处已改回 |
+| 灵气 / 节点 | Aura / Aura Node | 魔灵、气场 | **灵气 / 灵气节点** | Gadomancy 等附属模组 |
+| 咒波 / 咒波流感 | Flux / Flux Flu | 咒流、咒波污染、污染 | **咒波 / 波流感** | 含「咒波吞喰」等效果名 |
+| 腐化 | Taint | 陈年污点、污染 | **腐化 / 结痂腐化** | 主文件方块与提示 |
+| Mana | Mana | 魔力 | **Mana**（部分语境） | 活木 / 梦之木等 Botania 语境保留 Mana |
+
+### 5.2 分提交说明
+
+#### `4bfb8bd7` 统一 Thaumcraft 主文件 Aspect / Vis 译名
+
+- 单文件 60 处：`魔力 → Vis`（10 处）、`源质 → 要素`（7 处，Aspect 语境）、`4种基本源质 → 四种元始要素`、`vis/v → Vis/V`、`terra源质 → Terra Vis`。
+- 把 `INFUSION.1` 中误作「要素」的 Essentia 改回「源质」，并修正节点保护、元素斧/元素镐、镜之魔法、节点罐、拱顶石、源质水晶等研究文本（按英文原文重写）。
+
+#### `66eacbe8` Primal Aspect Vis Essentia
+
+- 任务标题：`火 → Ignis`、`地 → Terra`、`混沌 → Perditio`。
+- `基础 → 元始`（元始要素）、Aspect 语境的 `源质 → 要素`、`风源质 → Aer 要素`。
+- 药水 `thaumarhia`：`奥妙 → 奇术腹泻`。
+- 指南：`vis_maintenance.md`（`厘魔 → Centi-Vis`）、`alchemy_essentia.md`（`炼金 → 炼金术`、`风要素 → Aer 要素`）。
+
+#### `a43cd5e6` Gadomancy
+
+- `魔像密经 / 魔像秘经 → 奇械魔法`（任务书与模组语言文件共 3 处）。
+
+#### `a7591678` 统一奇术术语：补全附属模组与指南译名
+
+- 33 个文件、322 处词条 + 8 篇指南 176 行。
+- 灵气：`魔灵 / 气场 / 效果 → 灵气`（Gadomancy 灵气核心、灵气法柱、灵气效果等）。
+- `源质 → 要素`（Aspect 语境）或 `→ Vis`（Vis 语境）；`魔力 → Vis`。
+- `厘魔 / Centivis / Centiv → Centi-Vis`（Automagy、goodgenerator、gregtech 等）。
+- 咒波与腐化：`咒波污染 → 腐化侵蚀`、`咒流 → 波流感`、`噬菌体 → 波噬菌体`、`陈年污点 → 结痂腐化`、`灵气之光 → 灵气`。
+- 指南同步：`index.md`、`alchemy_essentia.md`、`infusion_crafting.md`、`magic_automation.md`、`thaumcraft_basics.md`、`thaumic_tinkerer.md`、`wands_vis_nodes.md`、`warp_eldritch.md`：`魔力 → Vis`、`厘魔 → Centi-Vis`、`魔力减免 → Vis 减免` 等。
+
+#### `0dcd9f40` polish
+
+- 杖端命名统一：`铁封端的 / 金环箍的 / 铜封端的 / 银凸饰的 / 奇金凸饰的 / 虚空赋相的 / 秘晶凸饰的 / 魔钢缠绕的 / 锦缎缠绕的 / 水晶镶饰的 / 温特姆凸饰的`。
+- `元始魔力 → 元始符咒`；`咒流 → 波流感`、`噬菌体 → 吞喰`、`灵气场`。
+- `纤毛菇 → Vis 蘑菇`（Automagy）。
+- 任务书中「元始魔力」统一为「元始符咒」；`魔力 → 能量`（如 `BONEBOW` 研究页）等按上下文润色。
+- 指南：`wands_vis_nodes.md`。
+
+#### `acc85c91` Magic
+
+- 奖杯：`杖芯 → 法杖`（`achievement.wand.desc`、`tile.amazingtrophies.trophy.wand.name`）。
+- `tc.wandnocharge`：`魔力不足 → 法杖的能量不足以执行该操作。`
+- `tc.research_text.THAUMOMETER`：`魔力感应仪 → 测量魔法`；`ROD_greatwood`：`魔力存储库 → 魔法能量储存库`。
+- 指南 `thaumcraft_basics.md`：`法杖 → 魔杖`（25 处，含「魔杖核心」）；`wand_component_substitution_handlers.md`：`长杖 → 手杖`。
+
+#### `fbe07452` work work
+
+- 法杖核心升级：`朴素 → 节俭`、`潜能 → 效能`（任务书与指南同步）。
+- `笔与墨 → 抄写工具`（含「前期抄写工具」）、`附魔本 → 装订附魔纸`、`规章 → 律法`、`附魔 → 魔咒`。
+- `守卫者铺路石 → 结界裂片`、`旅行者铺路石 → 旅行裂片`。
+- `水银花 / 水印花 → 微光叶`（3 处）。
+- `精炼蕴魔石 → 混沌精炼`、`跨维细流 → 交汇光束`、`直接配送 → 定向投递`、`我想起来了 → 全面回忆`。
+- 新增 staff 研究条目（`ROD_*_staff`）按手杖 / 杖芯补译。
+
+#### `97119973` work work
+
+- `箱子宝宝 / 宝宝 → 旅行箱`、`会走路的行李 → 移动行李箱`。
+- `奇术的能量团 → 神秘能源`、`煽风点火 → 风长火势`、`下面该研究怎么飞了！→ 仅次于飞行的选择`、`反思时间 → 自我映像`、`补魔 → 法杖充能`（自动法杖充能）、`纯洁的花朵 → 净化之花`、`催熟作物 → 促进万物生长`。
+- 74 条研究文本（148 行）重写润色（炼金、注魔、炼狱熔炉、魔像升级、旅行箱升级等）。
+
+#### `b48d7b1a` / `ab0e16cd` / `9a3a8c43`
+
+- `b48d7b1a`：dreamcraft `derp.research_page.VINTEUM` 温特姆研究页按英文重写（`奇金锭 → 奇金`、`魔法与秩序源质 → Permutatio 与 Ordo 要素`）。
+- `ab0e16cd`：Logistics Pipes `item.PipeItemsInvSysConnector`：`物流网络连接器 → 物流库存系统连接器`（名称与 5 条提示按英文重写）。
+- `9a3a8c43`：任务书与 7 个模组：`卓越火炬 → 巨型火把`、`魔导 → 奇术度量`、`透视之镜 → 监视器`、`魔力聚变 → 神秘融合`、`解锁特性 → 已解锁`，ThaumicHorizons 补全「已」等缺字。
+
+### 5.3 指南 Markdown 改动（合计 244 行）
+
+| 文件 | 主要改动 |
+| --- | --- |
+| `thaumcraft/guidenh/_zh_cn/index.md`、`alchemy_essentia.md`、`infusion_crafting.md`、`magic_automation.md`、`thaumcraft_basics.md`、`thaumic_tinkerer.md`、`wands_vis_nodes.md`、`warp_eldritch.md` | `魔力 → Vis`、`厘魔 → Centi-Vis`、`魔力减免 → Vis 减免`、灵气 / 节点 / 要素等表述统一 |
+| `changelog/guidenh/_zh_cn/magic/vis_maintenance.md` | `厘魔 → Centi-Vis` |
+| `thaumcraft/guidenh/_zh_cn/aspects_scanning_research.md` | `笔与墨 → 抄写工具` |
+| `gregtech/guidenh/_zh_cn/gtnh_basics/multiblocks.md` | `朴素 → 节俭` |
+| `changelog/guidenh/_zh_cn/magic/magic_nei/wand_component_substitution_handlers.md` | `长杖 → 手杖` |
+| `thaumcraft/guidenh/_zh_cn/thaumcraft_basics.md` | `法杖 → 魔杖`（25 处） |
+
+### 5.4 备注 / 待确认
+
+- 指南 `thaumcraft_basics.md` 已全部改为「魔杖」（25 处），而 `Thaumcraft[thaumcraft]/lang/zh_CN.lang`（89 行「法杖」）及多数指南仍用「法杖」；如需全仓统一，需要另行决定保留哪一个。
+- `Thaumcraft[thaumcraft]/lang/zh_CN.lang` 当前「源质」182 处、「要素」108 处：Essentia = 源质、Aspect = 要素，属有意区分。
+- 工作区当前干净，无未提交的译名改动。
+
+---
+
+## 附录 A：后续提交索引（2026-12-18 ~ 12-20）
+
+| 提交 | 日期 | 标题 | 变更词条 | 文件 | 摘要 |
+| --- | --- | --- | ---: | ---: | --- |
+| `b48d7b1a` | 12-18 | Update zh_CN.lang | 1 | 1 | dreamcraft 温特姆研究页重写 |
+| `9a3a8c43` | 12-19 | upfate | 39 | 8 | 任务书与 7 个模组零散修正（巨型火把、奇术度量、监视器等） |
+| `ab0e16cd` | 12-19 | Update zh_CN.lang | 6 | 1 | Logistics Pipes 物流库存系统连接器 |
+| `66eacbe8` | 12-19 | Primal Aspect Vis Essentia | 37 | 9 | 元始要素、Aer/Ignis/Terra/Perditio、Centi-Vis |
+| `a43cd5e6` | 12-19 | Gadomancy | 3 | 2 | 魔像密经 → 奇械魔法 |
+| `4bfb8bd7` | 12-19 | 统一 Thaumcraft 主文件 Aspect/Vis 译名 | 60 | 1 | 主文件 Aspect / Vis 统一 |
+| `a7591678` | 12-19 | 统一奇术术语：补全附属模组与指南译名 | 322 | 33 | 魔灵/气场 → 灵气，补齐 25 个模组与 8 篇指南 |
+| `0dcd9f40` | 12-19 | polish | 143 | 23 | 杖端命名、元始符咒、咒波/灵气表述润色 |
+| `acc85c91` | 12-20 | Magic | 35 | 10 | 杖芯 → 法杖、测量魔法、指南法杖 → 魔杖 |
+| `fbe07452` | 12-20 | work work | 163 | 18 | 节俭/效能升级、抄写工具、微光叶、结界裂片等 |
+| `97119973` | 12-20 | work work | 75 | 2 | 旅行箱、神秘能源、风长火势及主文件 148 行润色 |
+
+> 同一提交中的 `.lang` 与指南 `.md` 改动合并计入；变更词条按「文件 + 键」去重。
+
+## 附录 B：早期提交索引
+
+### 奇术 / Thaum 体系（17 次，1333 词条 + 367 行指南）
+
+| 提交 | 日期 | 标题 | 词条 |
+| --- | --- | --- | ---: |
+| `2045602f` | 12-17 | [激进] Thaumonomicon | 68（另 44 行 md） |
+| `21534dcd` | 12-17 | [激进] Thaumonomicon | 1（另 22 行 md） |
+| `b96f561e` | 12-17 | [激进] Thaumcraft | 44（另 74 行 md） |
+| `86352840` | 12-17 | [激进] Thaumaturge | 219（另 2 行 md） |
+| `043c2146` | 12-17 | [激进] Thaumaturgy | 70 |
+| `cd3d8640` | 12-17 | [激进] Artifice | 4 |
+| `17dff560` | 12-17 | [激进] Golemancy | 227（另 14 行 md） |
+| `d14bc1f3` | 12-17 | [翻译] 统一Thaum相关译名为奇术/奇术金属 | 406（另 179 行 md） |
+| `72d12273` | 12-17 | [翻译] Thaumium 译名精简为「奇金」 | 197（另 12 行 md） |
+| `3163df6f` | 12-17 | Update GregTech.lang | 1 |
+| `2ba24d1b` | 12-17 | 查缺补漏 | 2 |
+| `c1016b48` | 12-17 | [翻译] 修正奇金误替换为“魔法金属”的一处 | 1 |
+| `c75131c4` | 12-17 | [翻译] kekztech 研究页 magical metal 按原文作魔法金属 | 1 |
+| `670e31b3` | 12-17 | [激进] Thaumometer | 22（另 16 行 md） |
+| `ab2f5b58` | 12-17 | Thaumic | 9（另 4 行 md） |
+| `b6bf6f9d` | 12-18 | [激进] Thaumostatic | 33 |
+| `08bd2fc0` | 12-18 | 奥术 | 28 |
+
+### 原版 / 下界 / 熔岩 / 矿物（14 次，516 词条 + 94 行指南）
+
+| 提交 | 日期 | 标题 | 词条 |
+| --- | --- | --- | ---: |
+| `bba3478c` | 12-14 | Neutronium | 35（另 6 行 md） |
+| `6c0cb30b` | 12-14 | Neutronium | 121（另 16 行 md） |
+| `5d1b182c` | 12-14 | Nether Brick | 40（另 2 行 md） |
+| `a394ea18` | 12-14 | Netherrack | 81（另 14 行 md） |
+| `18d401b8` | 12-14 | Nether Wart | 18 |
+| `e3f89c5c` | 12-14 | Nether | 36 |
+| `5eabb93e` | 12-14 | Pahoehoe Lava | 6（另 12 行 md） |
+| `f959c69d` | 12-14 | Lava Filter | 6（另 6 行 md） |
+| `09e6f441` | 12-14 | Lava | 145（另 32 行 md） |
+| `9ad7da2d` | 12-14 | Glowstone | 0（另 4 行 md） |
+| `6e254508` | 12-14 | Slimeplant | 2 |
+| `01912abf` | 12-14 | 原版覆写 | 12 |
+| `f60583af` | 12-18 | Update zh_CN.lang | 1（熔岩黏土桶） |
+| `ed116a17` | 12-18 | 中子素 | 13（另 2 行 md） |
+
+### GT 材料 / 机械 / 工具（13 次，321 词条 + 16 行指南）
+
+| 提交 | 日期 | 标题 | 词条 |
+| --- | --- | --- | ---: |
+| `739eb689` | 12-15 | Complex | 73（另 12 行 md） |
+| `4c61fcad` | 12-15 | Null 系列 | 16 |
+| `74840e57` | 12-16 | Kinetic Gearbox Rotor (X) | 15 |
+| `6f8c651c` | 12-16 | Sandstone | 70 |
+| `c71bbcca` | 12-16 | Vibrant Alloy | 27（另 2 行 md） |
+| `9889375b` | 12-16 | Vibrant Crystal | 6 |
+| `f0b8425f` | 12-16 | End Steel | 14 |
+| `fdae1069` | 12-16 | Dislocator | 2 |
+| `cfc705ff` | 12-16 | Compressed | 66 |
+| `f976fd4f` | 12-16 | typo fix | 3 |
+| `570430bf` | 12-16 | Yeta Wrench | 6 |
+| `9db60fd4` | 12-18 | fixes | 8（另 2 行 md） |
+| `958e4dba` | 12-18 | update | 15 |
+
+### 键名 / 冲突 / 杂项（4 次，945 条 + 14 行指南）
+
+| 提交 | 日期 | 标题 | 词条 |
+| --- | --- | --- | ---: |
+| `74b8b47f` | 12-14 | fix: IC2 键名 | 521（键名清理） |
+| `f85ed988` | 12-16 | Crops NH 键名更新 | 148（键重命名/删除） |
+| `22679e8d` | 12-17 | 手动合并 Paratranz 冲突 | 2 |
+| `f2b5291c` | 12-18 | 术语统一 | 274（另 14 行 md） |
+
+## 维护说明
+
+- 新增人工译名提交后，可用 `git log --oneline f2b5291c..HEAD` 与 `git show --stat <sha>` 复核并补充本文件。
+- 术语对照可配合 `docs/reference/paratranz-source/` 中的英文原文与本地 CAT（`gtnh-local-cat` 仓库的术语表 `glossary.json`）交叉检查。
