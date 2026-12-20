@@ -6,9 +6,9 @@ item.shardSliver.3.name=地之裂片
 item.shardSliver.4.name=秩序裂片
 item.shardSliver.5.name=混沌裂片
 item.crystalEye.name=水晶之眼
-item.crystalEntityEye.name=兽灵之眼
+item.crystalEntityEye.name=灵魂之眼
 item.avaricePearl.0.name=贪婪珍珠
-item.avaricePearl.1.name=吝物珍珠
+item.avaricePearl.1.name=守财奴珍珠
 item.avaricePearl.15.name=
 item.enchantedPaper.0.name=附魔纸
 item.enchantedPaper.1.name=符文白名单
@@ -22,11 +22,11 @@ item.crystalBrain.4.name=水晶之脑：秩序
 item.crystalBrain.5.name=水晶之脑：混沌
 item.ingredient.0.name=汇流圆盘
 item.horizontal.0.name=贪婪珍珠碎片
-item.edible.0.name=莫卡特斯汞剂
-item.foodstuff.0.name=毒菇汤
-item.golemLinker.name=魔像绑定铃铛
-item.baubleEnderDisjunction.0.name=影裂指环
-item.baubleEnderDisjunction.1.name=影痕指环
+item.edible.0.name=交易汞剂
+item.foodstuff.0.name=Vis菇汤
+item.golemLinker.name=魔像链接铃铛
+item.baubleEnderDisjunction.0.name=末影解离指环
+item.baubleEnderDisjunction.1.name=次等末影解离指环
 item.netherHeart.name=灰烬之心
 item.autoHandMirror.name=饕餮手镜
 item.creativeTool.0.name=冥想之帽
@@ -53,7 +53,7 @@ item.golemWorkbenchUpgrade.5.name=工作台升级：混沌
 item.phialExtra.name=玻璃安瓿（附魔精华液）
 
 item.bucketMushroom.name=桶装蘑菇汤
-item.bucketVishroom.name=桶装毒菇汤
+item.bucketVishroom.name=桶装Vis菇汤
 
 # Blocks
 tile.blockTorchInversion.name=红石转换火把
@@ -136,7 +136,7 @@ tile.blockMetalGlow.0.name=记忆方块
 tile.blockMetalGlow.1.name=记忆方块
 tile.blockFluidMilk.name=牛奶
 tile.blockFluidMushroom.name=蘑菇汤
-tile.blockFluidVishroom.name=毒菇汤
+tile.blockFluidVishroom.name=Vis菇汤
 tile.blockBoiler.name=炼金锅炉
 tile.blockMirrorAlt.0.name=聚合魔镜
 tile.blockMirrorMultiDest.0.name=分发魔镜
@@ -144,7 +144,7 @@ tile.blockMirrorMultiDest.0.name=分发魔镜
 # Fluids
 fluid.fluidMilk=牛奶
 fluid.fluidMushroom=蘑菇汤
-fluid.fluidVishroom=毒菇汤
+fluid.fluidVishroom=Vis菇汤
 
 # Entities
 entity.Automagy.XPOrbSuppressed.name=遗忘的经验
@@ -242,7 +242,7 @@ Automagy.research_name.AVARICIOUS=贪婪之物
 Automagy.research_text.AVARICIOUS=为了乐趣和利益
 Automagy.research_page.AVARICIOUS.1=在对贪婪珍珠进行实验后，你得出了两个重要的观察结果。首先，这颗珍珠具有一种不可思议的能力，能够将附近的物品吸引向自身以及投掷它的人（或机器）。其次，当在未经正确校准的奇术装置范围之外使用时，它会变得不稳定。它移动的物品越多，就越可能伤害到它的使用者或者碎裂。<BR>经过一些研究，你发现了一种强化珍珠的方法。另一方面，你知道即便是这些碎片也有使用的潜力，所以你想出了种更有效获取它们的方法。
 Automagy.research_page.AVARICIOUS.2=贪婪珍珠碎片一个有趣的性质就是当你带着它时，末影人似乎更易出现在你的附近。或许它们是在潜意识里被碎片散发到空中的末影魔力所吸引了。
-Automagy.research_page.AVARICIOUS.3=§l       §n吝物珍珠§r<BR>吝物珍珠在拾取散落的物品上比贪婪珍珠更胜一筹。它不仅不会因使用次数过多而碎裂或伤害使用者，而且能使物品像飞向你一样移动。<BR>你需要清楚它的一些缺点。首先，每次投掷最多移动10组物品，但这个限制比起末影珍珠和其他材料的节省来说还是值得的。<BR>其次，手动使用时珍珠会消耗少量§8Ordo§0Vis。需要随身带着能提供Vis的东西-但你总是带着根法杖不是么？
+Automagy.research_page.AVARICIOUS.3=§l       §n守财奴珍珠§r<BR>守财奴珍珠在拾取散落的物品上比贪婪珍珠更胜一筹。它不仅不会因使用次数“过多”而碎裂或伤害使用者，而且能使物品像飞向你一样移动。<BR>需要注意的是它有几点缺点。首先，每次投掷最多只能移动10组物品，但考虑到能省下末影珍珠和其他珍贵材料，这一限制完全值得。<BR>其次，手动使用时珍珠会消耗少量§8Ordo§0 Vis。你需要携带能提供它的东西——不过你反正一直带着法杖，对吧？
 
 Automagy.research_name.EAGERCHEST=易物箱子
 Automagy.research_text.EAGERCHEST=一个急着被装满的箱子
@@ -254,10 +254,10 @@ Automagy.research_text.TENACIOUSCHEST=一个不会放开物品的箱子
 Automagy.research_page.TENACIOUSCHEST.1=你已经掌握了如何给箱子注入贪婪的念头，在此之上制作一个新的箱子就显得轻而易举了。<BR>吝物箱子会评估其中物品的价值，阻止它们被取出。你仍然可以直接打开并随意的取出物品，但魔像，漏斗以及其他大部分自动化的方法都无法取出§l最后一叠§r的指定物品。<BR>箱子会试着从每种物品中分离出一个。或许它觉得这样才能保有这些物品，
 Automagy.research_page.TENACIOUSCHEST.2=但这种行为的真正目的却是：让自动化在保留余量的前提下尽可能地存取其中的物品。
 
-Automagy.research_name.ENDERDISJUNCTION=影裂指环
-Automagy.research_text.ENDERDISJUNCTION=绽裂吧，千本影
-Automagy.research_page.ENDERDISJUNCTION.1=你对于贪婪珍珠和末影人恐吓之间联系的研究终于有了回报。你制作了一个指环，戴在手上时，它就会钩住末影生物制造的隐形的瞬移路径。附近发生的每次瞬移（不管是瞬移来还是瞬移走）都会被这些钩子强行撕扯，重伤瞬移的末影生物。<BR>它的能力需要有§8Perditio§0Vis的供应源（如法杖）。每当有生物因它受到伤害时就会抽取少量的Vis。
-Automagy.research_page.ENDERDISJUNCTION.RUNICAUGMENTATION=§l      §n符文护盾§r<BR>你对于§l符文护盾升级§r的研究应该能用在这个指环上，你若能承担得起注魔成本就能让它能提供符文护盾。
+Automagy.research_name.ENDERDISJUNCTION=末影解离
+Automagy.research_text.ENDERDISJUNCTION=分体！
+Automagy.research_page.ENDERDISJUNCTION.1=你对于贪婪珍珠和末影人恐吓之间联系的研究终于有了回报。你制作了一个指环，佩戴时，它会钩住末影生物所产生的无形跨维度丝线。附近每次发生传送（无论是到达还是离开），这些钩子都会被突然而猛烈地扯离，对生物造成严重伤害。<BR>指环要发挥作用，你的物品栏中需要一个§8Perditio§0来源（例如法杖）。每次生物被它伤害时，都会从来源消耗少量Perditio。<BR>佩戴第二枚指环会使造成的伤害提高一半。
+Automagy.research_page.ENDERDISJUNCTION.RUNICAUGMENTATION=§l      §n符文护盾§r<BR>你对于§l符文护盾升级§r的研究应当也适用于这枚指环，只要你愿意承受注魔过程的代价，它就能为你提供护盾。
 
 Automagy.research_name.NITORLIGHT=闪耀琥珀方块
 Automagy.research_text.NITORLIGHT=包装着的闪耀之光
@@ -279,13 +279,13 @@ Automagy.research_page.VISREADER.INFUSION=§l          §n注魔§r<BR>你发现
 Automagy.research_page.VISREADER.ESSENTIALOCUS=§l       §n源质聚核§r<BR>有了源质聚核的帮助，Vis读取器就能对许多罐子的源质总量立刻做出反应。也可以将Vis读取器放在结构中的水下或使用远程比较器连接到聚核方块本身来检测。<BR>Vis读取器对聚合的检测类似于灵气节点。它根据当前含有该要素或标记为该要素的罐子容量，计算该要素的最大值。
 
 Automagy.research_name.TALLYBLOCK=计数盒
-Automagy.research_text.TALLYBLOCK=总共就这么多了
-Automagy.research_page.TALLYBLOCK.1=能了解一个箱子内东西的总量多少的确不错，但事实上你更想知道特定的东西有多少。循着这个想法，你最终设计出了计数盒。<BR>将它对着一个容器放置（类似放置漏斗）。然后向其中放入一张符文白名单或黑名单。它就会根据你指定的条件来输出红石信号。信号会从计数盒的后方输出。<BR>A你也可以将一个§l远程比较器§r放在盒子顶部，设置好水晶之眼，
-Automagy.research_page.TALLYBLOCK.2=再放入比较器。比较器就会终止其原本的功能，成为向计数盒传递物品信息的媒介。<BR>如果一个计数盒读取的是另一个计数盒，那么信息就会从第二个计数盒的目标获取。如果它的目标还是一个计数盒，那么它就会转运它目标的信息，以此类推。通过这种方法链接计数盒以及远程比较器，就能从很远的距离外读取容器信息。
+Automagy.research_text.TALLYBLOCK=关键就在于数字
+Automagy.research_page.TALLYBLOCK.1=知道箱子有多满固然不错，但通常你真正想追踪的是里面某种东西有多少。为此，你设计了计数盒。<BR>将它对着一个容器放置（类似放置漏斗）。接着填写符文白名单或黑名单，并将其放入计数盒中。当指定条件满足时，它会发出红石信号。信号从目标容器的相反方向输出。<BR>或者，在计数盒上方放置一个§l远程比较器§r，将一枚水晶之眼调谐至容器中你想检查的那个，
+Automagy.research_page.TALLYBLOCK.2=然后将那枚水晶之眼放入比较器。比较器将停止其正常功能，转而转发物品信息，供计数盒据此作出反应。<BR>如果某个计数盒读取的是另一个计数盒，则会从第二个计数盒的目标中获取内容物。如果第二个计数盒的目标本身也是计数盒，那么它会转发其自身目标的内容物，依此类推。通过以这种方式将计数盒与远程比较器串联起来，就能从非常远的距离读取容器。
 
 Automagy.research_name.TALLYBLOCK_LENS=计数盒透镜
-Automagy.research_text.TALLYBLOCK_LENS=总共这么多
-Automagy.research_page.TALLYBLOCK_LENS.1=将透镜装在计数盒上就能改变它在目标位置检测物品的方式。<BR>装有§l零散§r透镜的盒子会检测区域内散落的物品而不是容器中的。<BR>§l产物§r透镜则会让盒子了解目标方块可能会掉落的物品。（标准结果以及精准采集的都会纳入考虑。）在目标含有特殊方块时这种输出信号的方法或许也不错。
+Automagy.research_text.TALLYBLOCK_LENS=全都加起来
+Automagy.research_page.TALLYBLOCK_LENS.1=将透镜安装到计数盒上，会改变它检测目标位置物品的方式。<BR>装有§l零散§r透镜的计数盒子会检查该位置散落的物品，而不是容器中的物品。<BR>§l产物§r透镜会让计数盒获知目标方块可能掉落的物品。（既考虑标准掉落结果，也考虑使用带有精准采集魔咒的工具时可能得到的结果。）这或许是只在目标包含特定方块时才输出信号的好方法。
 
 Automagy.research_name.HUNGRYMAW=饕餮之口
 Automagy.research_text.HUNGRYMAW=有口无胃
@@ -317,7 +317,7 @@ Automagy.research_text.GOLEMINHIBITOR=再走一步我就要开枪了
 Automagy.research_page.GOLEMINHIBITOR.1=魔像抑制器能将魔像脚镣产生的作用升级。它的作用可不止是让魔像在某个方块上停下脚步，而是让范围内的魔像全部停止。<BR>抑制器必须放在魔像脚镣的上方。它只在脚镣被激活时生效。下方可以继续添加脚镣。连接的激活脚镣越多（最多为4个），作用范围就越大。
 Automagy.research_page.GOLEMINHIBITOR.GOLEMLINKER=§l          §n连接§r<BR>若有魔像连接到了该设备，它就会免疫魔像抑制器的效果，而能像正常的那样继续活动。<BR>你也可以让连接的魔像变为唯一的作用目标。<BR>用法杖右击抑制器就能切换它的模式。
 
-Automagy.research_name.GOLEMLINKER=魔像绑定铃铛
+Automagy.research_name.GOLEMLINKER=魔像链接铃铛
 Automagy.research_text.GOLEMLINKER=束以缚
 Automagy.research_page.GOLEMLINKER.1=为了最大化利用魔像抑制器这样的奇术设备，你必须将魔像连接到它们。手持绑定铃铛右击设备，就可以开始连接了。用绑定铃铛再次右击一个魔像就能将它绑定到设备上。<BR>当然，也有一些限制。尽管与设备的连接在任何距离都能保持，最大的生效范围还是有限的。其次，每个魔像只能连接到一个设备。最后，一个设备最多连接6个魔像。(当数量超出这个值时可能会发生意想不到的情况，
 Automagy.research_page.GOLEMLINKER.2=比如部分魔像会像是没有被连接一样活动。)<BR>如果你想切断一个设备所有的连接，只需在潜行时用铃铛右击（按住Shift）。<BR>潜行时右击一个方块即可移除铃铛已绑定的设备信息。<BR>§o已更新目前所有支持魔像连接的设备的研究笔记。§r
@@ -325,7 +325,7 @@ Automagy.research_page.GOLEMLINKER.2=比如部分魔像会像是没有被连接�
 Automagy.research_name.ENTITYSIGNAL=生物感应器
 Automagy.research_text.ENTITYSIGNAL=一只羊，两只羊，三只羊。
 Automagy.research_page.ENTITYSIGNAL.1=如果能数清楚一片区域内的生物和实体数想必会很有用，用§2Terra§0源质强化过的水晶之脑便能做到这一点-它兼有对生命§r魔力与建筑方块物质的亲和力-使它更能胜任这一工作。<BR>当它所能感应范围内存在指定实体时，它就能输出红石信号。数量越多，信号越强（最强为15）。你也可以将它设定为只计算成年动物，或幼年动物。<BR>设备所检验的区域由周围的方块所决定。如果一侧有空气或草，
-Automagy.research_page.ENTITYSIGNAL.2=那么该方向的检测范围就会增大一些。而如果所有的方向都是开阔的，设备就会处在检测区域的中心。如果仅有顶，北，东是开阔的，设备就会处在检测区域底部的西南角上。（默认的区域大小是11x11x11的范围。）<LINE>§l        §n兽灵之眼§r<BR>你想要指定实体的种类，便利用现有的水晶之眼做了些改进，使其能记忆一种生物，它的灵魂，或是形态特征。手持它右击生物就能记忆，之后将兽灵之眼放入设备即可。
+Automagy.research_page.ENTITYSIGNAL.2=那么该方向的检测范围就会增大一些。而如果所有的方向都是开阔的，设备就会处在检测区域的中心。如果仅有顶，北，东是开阔的，设备就会处在检测区域底部的西南角上。（默认的区域大小是11x11x11的范围。）<LINE>§l        §n灵魂之眼§r<BR>你想要指定实体的种类，便利用现有的水晶之眼做了些改进，使其能记忆一种生物，它的灵魂，或是形态特征。手持它右击生物就能记忆，之后将灵魂之眼放入设备即可。
 Automagy.research_page.ENTITYSIGNAL.3=<BR>它也能做成用于观察人类（玩家）的眼睛，无论是指定的个人或是任意的人都可以。记忆的方法和前面所讲的相同。如果要记忆自身，手持它按住shift右键几秒钟即可。
 # I see you!
 
@@ -339,9 +339,9 @@ Automagy.research_page.THAUMOSTATICREFUELER.4=<BR>用法杖右击控制器的一
 
 Automagy.research_name.ESSENTIALOCUS=源质聚核
 Automagy.research_text.ESSENTIALOCUS=潮起潮落
-Automagy.research_page.ESSENTIALOCUS.1=你计划着制作一个统一检测源质制造与分配的系统。而它的核心-或者叫神经中枢-就是源质聚核。<BR>这个系统有很大的潜力但它的起点却比较简单。聚核会检测源质罐子的内容物然后根据综合情况转化为红石信号。尽管如此，作为Vis读取器来使用的话它可以方便地反映出所有罐子的源质总量，而不是单个。<BR>首先需要制作出聚核的关键组件，它需要放置在水之魔晶的上方，而水之魔晶要放在一个青金石块的上方。
+Automagy.research_page.ESSENTIALOCUS.1=你计划着制作一个统一检测源质制造与分配的系统。而它的核心-或者叫神经中枢-就是源质聚核。<BR>这个系统有很大的潜力但它的起点却比较简单。聚核会检测源质罐子的内容物然后根据综合情况转化为红石信号。尽管如此，作为Vis读取器来使用的话它可以方便地反映出所有罐子的源质总量，而不是单个。<BR>首先需要制作出聚核的关键组件，它需要放置在水之魔晶簇的上方，而水之魔晶簇要放在一个青金石块的上方。
 Automagy.research_page.ESSENTIALOCUS.2=青金石块周围要有水环绕着，水池则要用银树木板圈起。<BR>源质聚核必须最后放置。<BR>建成聚核后，用水晶之眼来指定源质罐子。一个水晶之眼可以指向多个罐子：任何与初始位置相邻的以及用类似方式相连接的罐子均会被检测。用设定好的眼睛右击聚核来使用。空手右击则会移除已有的水晶之眼。<BR>通常来说，最多可以检测12个罐子，使用一个水晶之眼。
-Automagy.research_page.ESSENTIALOCUS.3=在多方块结构里，若银树木板上放置了水之魔晶则会增加上限。每个增加8个罐子以及1个水晶之眼的上限。每个魔晶也会增加一组罐子离聚核最远的有效距离。<BR>注意尽管Vis读取器不能直接放置在源质聚核方块的下方，放置在多方块结构中的水方块的下方也是有效的，你也可以使用远程比较器来读取源质信息。
+Automagy.research_page.ESSENTIALOCUS.3=在多方块结构里，若银树木板上放置了水之魔晶簇则会增加上限。每个增加8个罐子以及1个水晶之眼的上限。每个魔晶簇也会增加一组罐子离聚核最远的有效距离。<BR>注意尽管Vis读取器不能直接放置在源质聚核方块的下方，放置在多方块结构中的水方块的下方也是有效的，你也可以使用远程比较器来读取源质信息。
 Automagy.research_page.ESSENTIALOCUS.ESSENTIARESERVOIR=§l     §n源质库§r<BR>你发现源质聚核能像对罐子那样获取一个源质库的总量。甚至不需多加校正。你觉得这一天一定会来的。有志者事竟成！
 
 Automagy.research_name.ESSENTIALOCUSAGGREGATOR=源质聚合器
@@ -352,11 +352,11 @@ Automagy.research_page.ESSENTIALOCUSAGGREGATOR.2=你相信未来还能用它做�
 
 Automagy.research_name.INVENTARIUM=库存管理
 Automagy.research_text.INVENTARIUM=为了这些储藏物
-Automagy.research_page.INVENTARIUM.1=你所有的物品越多，要管理它们就越难。当对象是一群不同的箱子甚至更多时，计数盒也会捉襟见肘。你所需的是一个集中式的储存管理系统。应对这个需求就有了Inventarium（库存的拉丁语，下译为库存）。<BR>为了建成这个结构，库存核心必须放在一个秩序魔晶的上方，秩序魔晶要放在一个琥珀方块或琥珀砖块的上方。还要按照后几页所示的图摆好书架。<BR>核心必须最后放置。
-Automagy.research_page.INVENTARIUM.2=库存本身不包含任何物品但它可以去许多容器相关联。对于任何直接指向库存核心或八个书架之一（或用远程比较器连接核心）的计数盒，都会根据所有关联容器的内容物输出红石信号。<LINE>若要将容器绑定至库存，你需要至少一个§l容器记录桌§r。这个蕴含魔力的设备将会记录它附近特定对象的内容物，并将信息完全输送给库存。它只会检测一种指定的容器。
-Automagy.research_page.INVENTARIUM.3=而在它面前最早发现的容器就会限定该种类。有效范围是以记录桌为中心7x7x7的区域。<BR>注意每个记录桌都需要稳定供应§8Ordo§0源质，你可以用Vis中继器来实现持续供给。<LINE>每个库存核心最多支持的记录桌数量起初都是1。以核心为中心7x7x7区域内放置的每个秩序魔晶都可以增加1个上限。这也会增加记录桌距离核心最远的有效距离。<BR>
-Automagy.research_page.INVENTARIUM.4=区域内每个书架使库存所能检测的最大容量增加81格。（相当于每个书架3个标准的箱子。）以下情况容器不会被部分检测：如果它的总容量大于有效的容量，整个容器为非检测对象。<BR>要将一个记录桌连接到库存核心，只需用法杖右击记录桌。核心必须在10格以内（每个秩序魔晶额外增加8格）。
-Automagy.research_page.INVENTARIUM.5=如果记录桌位于做个核心的范围内，它就会连接到最近的那一个。若要让它连接至另一个，你就要先用法杖右击来标记那个核心。<BR>用法杖右击核心也会提醒你库存当前的使用量，最大库存容量以及记录桌数。
+Automagy.research_page.INVENTARIUM.1=东西越多，就越难清点。当你要找的物品可能存放在好几个不同的箱子里，或者更糟，同种物品还分散在多个箱子中时，计数盒也会捉襟见肘。你需要的是一个集中式的存储追踪系统。Inventarium正是应此需求而诞生的。<BR>为了建成这个结构，库存核心必须放在秩序魔晶簇的上方，而该魔晶簇又必须位于琥珀方块或琥珀砖块的上方。此外，还需要按下几页所示的方式摆放书架。<BR>核心必须最后放置。
+Automagy.research_page.INVENTARIUM.2=Inventarium本身并不存放任何物品，但可以关联许多容器，并显示其中的内容。§l计数盒§r若指向库存核心（通过远程比较器间接指向），或直接指向本图中的八个书架中的任意一个，就会根据所有已关联容器内容的总量输出红石信号。<LINE>要将你的容器绑定到Inventarium，你至少需要一个§l容器记录桌§r。这种附魔装置会记录其周围特定对象的内容，并将这些信息传递给Inventarium本体。它只会检查单一类型的容器。
+Automagy.research_page.INVENTARIUM.3=在装置后方找到的第一个容器将决定此类型。要纳入的容器必须位于以记录桌为中心的7x7x7的区域内。<BR>要使其运行，记录桌必须与Inventarium建立链接，并通过（Vis中继器）持续供给§8Ordo§0 Vis。<BR>右键点击记录桌可查看其已记录的物品，或这系统中的§l全部§r物品。<LINE>每个库存核心允许的记录桌最大数量初始为一。在以核心为中心的7x7x7区域内，每放置一个秩序魔晶簇，该上限就会增加1。每个魔晶簇还会增加<BR>
+Automagy.research_page.INVENTARIUM.4=记录桌距离核心最远的有效距离。<BR>区域内每个书架可为Inventarium可覆盖的物品栏最大容量增加81个槽位。（相当于每个书架3个标准箱子。）这包括图中所示的8个书架，以及核心3格范围内的任何其他书架。容器不会被部分检测：如果其槽位数超过可用槽位数，记录桌不会转送其任何内容。（若容器因该原因被排除，记录桌上方会出现黑色粒子。）<BR>要将记录桌与库存核心连接，只需用法杖右击记录桌。
+Automagy.research_page.INVENTARIUM.5=核心必须位于10格范围内（每个秩序魔晶簇可额外放宽8格）。<BR>如果记录桌处于多个核心的范围内，它通常会与最近的核心建立连接。若要将其连接到另一个核心，应先用你的法杖右键点击该核心，将其标记为首选。<BR>用法杖右键点击核心时，还会显示Inventarium当前已用与最大槽位数，以及记录桌数量。
 
 Automagy.research_name.INVENTARIUM_EXTRA=密集管理
 Automagy.research_text.INVENTARIUM_EXTRA=不够，还不够
@@ -371,10 +371,10 @@ Automagy.research_name.INVENTARIUM_DELIVERY=供与求
 Automagy.research_text.INVENTARIUM_DELIVERY=特种配送
 Automagy.research_page.INVENTARIUM_DELIVERY.1=为了有效管理你的储存，你需要的不仅仅是一个列表，而是一种方法来取出你所储存的东西。除了魔像还有什么更好的方法呢？<BR>为了让你的配送系统如预期那样运行你还需要一些东西。首先你得有一个有效的库存系统（包括至少一个读取了容器的记录桌），一个能与储存容器交互的魔像，一个合适的卸货点以便魔像放下取出的物品，提供订单的途径以及让订单转为魔像理解范畴的方式。为了实现后两个，你发明了一些新的设备。
 Automagy.research_page.INVENTARIUM_DELIVERY.2=可以使用多个卸货点，每个对应一个或多个§l填充§r核心的魔像，卸货点就是魔像的绑定点。卸货点可以选在任何一处，但如果是一个容器的话，它§l必须能快速排空§r物品否则就可能造成堵塞。综合考虑来说，物品格栅配合魔镜要优于一个箱子 - 或许也会有人选择将物品直接送往提交订单的地方。<BR>每个被记录桌读取的容器都应该有至少一个填充魔像连接（通过魔像使铃铛），这些魔像也不能连接到其他容器不然就有可能发生预料之外的情况。最好将容器内的物品整理以便在指定物品类型的情况下快速配送少走弯路。
-Automagy.research_page.INVENTARIUM_DELIVERY.3=<BR>接下来，在附近放置一个§l魔像指示器§r然后将填充魔像连接到它，使用§l魔像连接铃铛§r即可。每个魔像指示器最多能处理6个魔像。这些魔像必须绑定到同一个卸货点，指示器只能控制休息点（当它们未搬运物品时所在的地点）距离5格以内的魔像。<BR>就和记录桌一样，指示器必须连接到库存核心（用法杖右击）并且距离可以通过核心附近的秩序魔晶来提升。允许的指示器数量取决于安装的
+Automagy.research_page.INVENTARIUM_DELIVERY.3=<BR>接下来，在附近放置一个§l魔像指示器§r然后将填充魔像连接到它，使用§l魔像连接铃铛§r即可。每个魔像指示器最多能处理6个魔像。这些魔像必须绑定到同一个卸货点，指示器只能控制休息点（当它们未搬运物品时所在的地点）距离5格以内的魔像。<BR>就和记录桌一样，指示器必须连接到库存核心（用法杖右击）并且距离可以通过核心附近的秩序魔晶簇来提升。允许的指示器数量取决于安装的
 Automagy.research_page.INVENTARIUM_DELIVERY.4=§l记忆方块§r数，因此你需要安装至少1个。<BR>要让记忆方块安装成功，它必须放置在核心下方2格起7x2x7的范围内，并且必须紧邻琥珀方块或琥珀砖块（比如核心下方的那个）。用法杖右击核心就会显示当前使用的以及最大的记忆槽数量。<LINE>
 Automagy.research_page.INVENTARIUM_DELIVERY.5=最后所需的就是§l申请台§r了。和记录桌一样，它会显示整个储存系统的内容物。这也就是你提交订单的地方。<BR>左击列表中的物品来增加征订的数量，右击减少。按住shift来移动整组，或ctrl来一次性移动10单位物品。使用左侧的一栏或按住alt/option来请求多于储存量的数目。<BR>申请台的需求类似于
-Automagy.research_page.INVENTARIUM_DELIVERY.6=魔像指示器：一个专用的记忆方块，连接至核心，并且可以通过秩序魔晶提升连接距离。此外，它还需要供应§8Ordo§0 Vis（通过Vis中继器）。<BR>将一个§l计数盒§r指向申请台就会使盒子根据当前征求的物品输出红石信号。<BR>最后提醒：魔像并不能完美地适应订单的变动，因此如果你在魔像已经取多了的情况下减少征求量，它们只会将多出的扔在地上。最好再想办法将这些物品放回原位。
+Automagy.research_page.INVENTARIUM_DELIVERY.6=魔像指示器：一个专用的记忆方块，连接至核心，并且可以通过秩序魔晶簇提升连接距离。此外，它还需要供应§8Ordo§0 Vis（通过Vis中继器）。<BR>将一个§l计数盒§r指向申请台就会使盒子根据当前征求的物品输出红石信号。<BR>最后提醒：魔像并不能完美地适应订单的变动，因此如果你在魔像已经取多了的情况下减少征求量，它们只会将多出的扔在地上。最好再想办法将这些物品放回原位。
 Automagy.research_page.INVENTARIUM_DELIVERY.MIRRORINPUT=§l       §n聚合魔镜§r<BR>通过GUI中的“魔镜”按钮与水晶之眼，聚合魔镜可以取代标准魔镜用于物品输入。
 
 Automagy.research_name.NETHERMIND=下界之核
@@ -475,10 +475,10 @@ Automagy.research_text.FOCUSCRAFTING_UPGRADE=如此方便
 Automagy.research_page.FOCUSCRAFTING_UPGRADE.1=有了核心镶饰台，现在你能拓展合成核心的能力了。<BR>§l无偿：§r 这项升级使得核心的基本运行不消耗Vis。（打开合成栏以及合成物品时都不会消耗额外的魔力。）<BR>§l储存：§r 在使用这种升级的核心合成之后，合成栏内留下的任何物品都会被储存在与核心相连的异次元中。<BR>§l置换：§r 有此项升级的核心在使用者需要时会自动装上法杖。无论核心是在背包还是手袋中都可以生效。
 Automagy.research_page.FOCUSCRAFTING_UPGRADE.2=（只要按下核心所对应的键位就可以自动安装。）
 
-Automagy.research_name.VISHROOMSOUP=毒菇汤
+Automagy.research_name.VISHROOMSOUP=Vis菇汤
 Automagy.research_text.VISHROOMSOUP=我要疯了
-Automagy.research_page.VISHROOMSOUP.1=Vis蘑菇真是种奇怪的小东西。它们生于魔法所滋养的土地，你觉得将其用在奇术方面能大有作为，但它的寄生性却阻碍了你的研究。仅仅是碰到就要恶心好一阵子。如果食用的话- 好吧，应该没人会蠢到那么做的吧。<BR>不过你还是作死尝试了一下。<BR>§l毒菇汤§r，就如你给它起的名字，难以将其作为食物来对待，但它除了会产生诸多副作用，也能让你觉得神志清晰。但你还不是太确定，不管怎样你认为这次实验有所收获了。
-Automagy.research_page.VISHROOMSOUP.2=品尝了成功的喜悦后，你决心继续研究其他物体与你的创造物接触会发生的反应。看来先前所加的蘑菇只是为了让你忍受这种混合物。通过将毒菇汤装入更大的容器中（比如§l渴饮储罐§r），然后就可以用桶取出“汤”以备他用。<BR>关于这种流体的许多特性尚未知晓，但你注意到了浓缩的这部分（流体源方块）会生成菌丝并在你浸入其中时极大地增强你所听见的私语。
+Automagy.research_page.VISHROOMSOUP.1=Vis菇真是种奇怪的小东西。它们生于魔法所滋养的土地，你觉得将其用在奇术方面能大有作为，但它的寄生性却阻碍了你的研究。仅仅是碰到就要恶心好一阵子。如果食用的话- 好吧，应该没人会蠢到那么做的吧。<BR>不过你还是作死尝试了一下。<BR>§lVis菇汤§r，就如你给它起的名字，难以将其作为食物来对待，但它除了会产生诸多副作用，也能让你觉得神志清晰。但你还不是太确定，不管怎样你认为这次实验有所收获了。
+Automagy.research_page.VISHROOMSOUP.2=品尝了成功的喜悦后，你决心继续研究其他物体与你的创造物接触会发生的反应。看来先前所加的蘑菇只是为了让你忍受这种混合物。通过将Vis菇汤装入更大的容器中（比如§l渴饮储罐§r），然后就可以用桶取出“汤”以备他用。<BR>关于这种流体的许多特性尚未知晓，但你注意到了浓缩的这部分（流体源方块）会生成菌丝并在你浸入其中时极大地增强你所听见的私语。
 Automagy.research_page.VISHROOMSOUP.3=<BR>没错。浸泡在汤里。喝着有毒的汤，吃着僵尸之脑。不管看起来多么古怪，但是效果奇特！让他们笑去，你知道你才是会笑到最后的那一个。
 
 Automagy.research_name.ALCHEMYBOILER=炼金锅炉
@@ -515,7 +515,7 @@ Automagy.research_page.MIRRORINPUT.3=拦截溪流在虚空中可能走过的任�
 Automagy.research_name.MIRRORMULTIDEST=分发魔镜
 Automagy.research_text.MIRRORMULTIDEST=定向投递
 Automagy.research_page.MIRRORMULTIDEST.1=到目前为止，将多个申请台与单个库存连接起来的效用有限。所申请的物品与任何特定的申请台无关，更不用说专门用于配送给它们了。现在你已经找到了一种方法来利用魔镜之间的跨维细流，是时候改变了。<BR>如果你的配送魔像被设置为在连接的§l分发魔镜§r（直接或间接）中丢下物品，并且此魔镜与魔像指示器连接到相同的库存核心，那么魔镜可以将物品传送至靠近申请台的另一魔镜。<BR>用你的法杖右击以连接分发魔镜与库存核心。
-Automagy.research_page.MIRRORMULTIDEST.2=在库存核心附近放置秩序魔晶可以拓展最大有效范围。每个分发魔镜必须安装§l记忆方块§r。（查阅“供与求”以了解如何做到这一点。）<BR>魔镜连接后，你必须使用申请台GUI中的 “魔镜” 按钮以指定每个申请台的目标魔镜。标准魔镜或聚合魔镜都可以作为申请台的输出位置。<BR>请注意，发送到分发魔镜并且未指定目的地的物品将被分发魔镜拒绝并吐出，所以请确保所有的申请台都有指定的输出魔镜。(你可能还需要一个故障保护装置来
+Automagy.research_page.MIRRORMULTIDEST.2=在库存核心附近放置秩序魔晶簇可以拓展最大有效范围。每个分发魔镜必须安装§l记忆方块§r。（查阅“供与求”以了解如何做到这一点。）<BR>魔镜连接后，你必须使用申请台GUI中的 “魔镜” 按钮以指定每个申请台的目标魔镜。标准魔镜或聚合魔镜都可以作为申请台的输出位置。<BR>请注意，发送到分发魔镜并且未指定目的地的物品将被分发魔镜拒绝并吐出，所以请确保所有的申请台都有指定的输出魔镜。(你可能还需要一个故障保护装置来
 Automagy.research_page.MIRRORMULTIDEST.3=拾取掉落物品并将它们带到默认目的地或将它们丢弃。)
 
 # Chat messages
@@ -568,7 +568,7 @@ Automagy.tip.foodstuff.0=这不像是个明智的选择.
 Automagy.tip.tankFluidData=%s / %s mB %s
 Automagy.tip.creativeModeOnly=仅限创造模式
 Automagy.tip.creativeTool.0=用法:与魔像合成
-Automagy.tip.enderDisjunction=伤害附近的末影人
+Automagy.tip.enderDisjunction=使附近的末影人发生分体撕裂
 Automagy.tip.focusCrafting.stored1=(装有1组物品)
 Automagy.tip.focusCrafting.stored=(装有%s组物品)
 Automagy.tip.golemWorkbenchUpgrade.0=魔像速度提升合成速度

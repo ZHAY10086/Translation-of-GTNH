@@ -63,12 +63,12 @@ item.itemQuantumCore.name=阳光化合物
 
 # Automagy
 item.avaricePearl.name=贪婪珍珠
-item.baubleEnderDisjunction.name=影裂指环
+item.baubleEnderDisjunction.name=末影解离指环
 item.creativeTool.name=冥想之帽
 item.crystalBrain.name=水晶之脑
-item.edible.name=莫卡特斯汞剂
+item.edible.name=交易汞剂
 item.enchantedPaper.name=附魔纸
-item.foodstuff.name=毒菇汤
+item.foodstuff.name=Vis菇汤
 item.glyph.name=水之印泥
 item.golemWorkbenchUpgrade.name=工作台升级
 item.horizontal.name=贪婪珍珠碎片
@@ -571,7 +571,7 @@ tile.blockCosmeticOpaque.name=装饰方块
 tile.blockCosmeticSlabStone.name=石台阶
 tile.blockCosmeticSlabWood.name=木台阶
 tile.blockCosmeticSolid.name=装饰方块
-tile.blockCrystal.name=魔晶
+tile.blockCrystal.name=魔晶簇
 tile.blockCustomOre.name=矿石
 tile.blockCustomPlant.name=植物
 tile.blockEldritch.name=邪术方块

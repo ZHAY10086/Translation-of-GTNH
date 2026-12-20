@@ -320,7 +320,7 @@ description.enchantment.bow.charge=减少拉弓时间,不影响视野.
 description.enchantment.elderKnowledge=击杀怪物有几率获取知识.
 description.enchantment.eldritchBane=对末影人或邪术生物造成更多伤害.
 description.enchantment.magicTouch=击杀生物时掉落更多的原始要素球.
-description.enchantment.tainted=攻击敌人时使其感染腐化之毒.
+description.enchantment.tainted=攻击敌人时对其施加腐化之毒。
 description.enchantment.vaporising=击杀怪物时有一定几率掉落对应类型的晶化源质.
 
 #Misc. Enchantments

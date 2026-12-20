@@ -11745,7 +11745,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIqw.desc=以太蜂对所有奇术要素�
 
 # Quest: Aqua
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIrA.name=流水蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIrA.desc=你需要在蜂箱下方放个水之魔晶才能培育出它。它可以生产水之尘。在其附近停留可清除药水效果，就像喝了桶牛奶一样。这对聪明的工程师很有用！由两个潮涌蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIrA.desc=你需要在蜂箱下方放个水之魔晶簇才能培育出它。它可以生产水之蕴魔尘。在其附近停留可清除药水效果，就像喝了桶牛奶一样。这对聪明的工程师很有用！由两个潮涌蜂杂交培育而来。
 
 # Quest: Firey
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIrQ.name=烈焰蜂
@@ -11761,15 +11761,15 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIrw.desc=疾风蜂只有在橡树树叶�
 
 # Quest: Aer
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIsA.name=清风蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIsA.desc=你需要在蜂箱下方放个风之魔晶才能培育出它，它可以生产风之尘，在其附近可获得速度buff.由两个疾风蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIsA.desc=你需要在蜂箱下方放个风之魔晶簇才能培育出它，它可以生产风之蕴魔尘，在其附近可获得速度buff.由两个疾风蜂杂交培育而来。
 
 # Quest: Solum
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIsQ.name=泥土蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIsQ.desc=你需要在蜂箱下方放个地之魔晶才能培育出它。它可以生产地之尘。它还可以提升你的挖掘速度。由两个陶土蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIsQ.desc=你需要在蜂箱下方放个地之魔晶簇才能培育出它。它可以生产地之蕴魔尘。它还可以提升你的挖掘速度。由两个陶土蜂杂交培育而来。
 
 # Quest: Ignis
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIsg.name=灼热蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIsg.desc=你需要在蜂箱下方放个火之魔晶才能培育出它，它可以生产火之尘。但是小心点，它们会点燃附近的实体！由两个烈焰蜂杂交培育而来。（译者注：火之魔晶请使用奇术工艺的Fire Crystal Cluster，而不是GT的火之魔晶块）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIsg.desc=你需要在蜂箱下方放个火之魔晶簇才能培育出它，它可以生产火之蕴魔尘。但是小心点，它们会点燃附近的实体！由两个烈焰蜂杂交培育而来。
 
 # Quest: Watery
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIsw.name=潮涌蜂
@@ -11789,11 +11789,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAItg.desc=魂魄蜂有最高的灵魂蜂�
 
 # Quest: Chaotic
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAItw.name=朴实蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAItw.desc=你需要在蜂箱下方放个混沌魔晶才能培育出它。它可以生产混沌之尘，由以太蜂和超能蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAItw.desc=你需要在蜂箱下方放个混沌魔晶簇才能培育出它。它可以生产混沌蕴魔尘，由以太蜂和超能蜂杂交培育而来。
 
 # Quest: Ordered
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIuA.name=奇术蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIuA.desc=你需要在蜂箱下方放个秩序魔晶才能培育出它。它可以生产秩序之尘。由以太蜂和奥能蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIuA.desc=你需要在蜂箱下方放个秩序魔晶簇才能培育出它。它可以生产秩序蕴魔尘。由以太蜂和奥能蜂杂交培育而来。
 
 # Quest: Vis
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIuQ.name=魔力蜂
@@ -12270,7 +12270,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAA8g.name=平衡碎片和世界盐
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA8g.desc=在坩埚中组合所有六种元始要素，你就会得到平衡碎片。它们可以被研磨成“世界盐”，相信我，这东西绝对至关重要！
 
 # Quest: Crystal Clusters
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA8w.name=魔晶
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA8w.name=魔晶簇
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA8w.desc=作为一名奇术使，你喜欢一些闪亮的东西。还有什么东西能比元素碎片组成的魔晶更有光泽呢？你想要得到所有种类的魔晶！
 
 # Quest: The Choice: Ignis
@@ -12279,7 +12279,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9A.desc=给我6个火之魔晶，我就
 
 # Quest: The Choice...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9Q.name=选择……
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9Q.desc=到目前为止，你应该已经收集了一些（或者很多）灵气节点的位置并从中获得vis。但是你也可能注意到了，某些特定要素可能很短缺。比如说“秩序”或者“火”。不过有一个好消息，给我一些魔晶，我将给你一些我的老节点。虽然都是苍白节点，但是他们仍然能帮助你摆脱困境。但是在选择前请三思，你只能选择一个！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9Q.desc=到目前为止，你应该已经收集了一些（或者很多）灵气节点的位置并从中获得Vis。但是你也可能注意到了，某些特定要素可能很短缺。比如说Ordo或者Ignis。不过有一个好消息，给我一些魔晶簇，我将给你一些我的老节点。虽然都是苍白节点，但是他们仍然能帮助你摆脱困境。但是在选择前请三思，你只能选择一个！
 
 # Quest: The Choice: Terra
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9g.name=选择：Terra
@@ -12395,7 +12395,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAEmQ.desc=现在是时候“烹饪”你�
 
 # Quest: Primal Shrooms
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFBg.name=元始蘑菇
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFBg.desc=在能够将节点搬回基地之前，元始蘑菇能够较为容易地为法杖充能。%n%n找一找魔法森林生物群系，那里可以找到Vis蘑菇，如果实在找不到那么就去买点吧。%n%n1个南瓜加上4个小撮石粉可以完美提供所需源质。%n%n只要完全长成，就可以破坏它们，会掉落Vis球，就像生物掉落的那样。 不过你得手持法杖才能收集。 它们需要一定的光照等级才能生长。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFBg.desc=在能够将节点搬回基地之前，元始蘑菇能够较为容易地为法杖充能。%n%n找一找魔法森林生物群系，那里可以找到Vis菇，如果实在找不到那么就去买点吧。%n%n1个南瓜加上4个小撮石粉可以完美提供所需源质。%n%n只要完全长成，就可以破坏它们，会掉落Vis球，就像生物掉落的那样。 不过你得手持法杖才能收集。 它们需要一定的光照等级才能生长。
 
 # Quest: Stuck in the Twilight Forest?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFWA.name=被困在暮色森林里了？
@@ -12740,7 +12740,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADQQ.desc=随着时间的推移，你身�
 
 # Quest: Magic Staff Core
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADbg.name=魔法杖芯
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADbg.desc=制作手杖需要额外一步：必须将两个（匹配的）杖柄与一个元始符咒、若干水晶簇结合，才能制作出杖芯。（虽然所有配方都很相似，但每种杖芯都需要学习各自独立的研究课题。）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADbg.desc=制作手杖需要额外一步：必须将两个（匹配的）杖柄与一个元始符咒、若干魔晶簇结合，才能制作出杖芯。（虽然所有配方都很相似，但每种杖芯都需要学习各自独立的研究课题。）
 
 # Quest: A Wizard's Staff Has a Knob on the End
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADdw.name=法师的权杖顶部有魔晶
@@ -12864,7 +12864,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMyA.desc=这不是个好主意，但你�
 
 # Quest: Primordial Armor
 betterquesting.quest.IU6FR1ikR2iDES8JOyklMg.name=元始护甲
-betterquesting.quest.IU6FR1ikR2iDES8JOyklMg.desc=§5§l元始护甲§r是要塞系列盔甲的究极体，由一整套暗影要塞盔甲以元始能量升级而来。这套盔甲十分强大，能提供优秀的防御性能和多得过头的机动性选项。%n%n手持任何一件盔甲Shift右键可以切换其元始能量的调谐，每种调谐都提供独特的效果，其中一些强大的效果需要多件盔甲调谐到同一要素才能生效：%n%n§6§lAer§r%n1件：向你飞来的弹射物会弹回给发射者。实践中它有一个不稳定的最小范围，大概几个方块。%n2件：获得创造飞行。%n%n§2§lTerra§r%n靴子：获得击退免疫。%n1件：受伤时获得（2+Terra调谐盔甲件数）级生命恢复效果，来自牺牲匕首的伤害除外。%n%n§c§lIgnis§r%n头盔：在夜晚或亮度低于4时获得夜视效果，在水下也有效。%n1件：自动扑灭火焰，对火焰和爆炸伤害获得25%%减免。此外，当你受到来自非不死生物的伤害时，将其点燃（5*Ignis调谐盔甲件数）秒。%n2件：浸没在熔岩中时获得火焰保护效果，免疫其伤害，并且视野不会加上红色滤镜，但你会受到失明效果，限制你的视野。%n%n§9§lAqua§r%n头盔：获得水下呼吸效果，并在水下获得夜视效果。%n1件：治愈失明、中毒、凋零、困惑、腐毒、挖掘疲劳和虚弱。%n%n§7§lOrdo§r%n任意盔甲：将其扭曲值从10减小到5，并将Vis减免从6%%提升到10%%。%n1件：获得生命恢复I效果，并且来自扭曲的所有负面效果（咒波流感、奇术腹泻、反常之饥、视瞻昏渺、日之辱蔑、死亡凝视）的等级减少（Ordo调谐盔甲数）级，时间减少到1/(1+Ordo调谐盔甲数)倍。%n%n§8§lPerditio§r%n1件：当你受到来自非不死生物的伤害时，令其获得（10*Perditio调谐盔甲数）秒的缓慢 IV和失明效果。
+betterquesting.quest.IU6FR1ikR2iDES8JOyklMg.desc=§5§l元始护甲§r是要塞系列盔甲的究极体，由一整套暗影要塞盔甲以元始之力升级而来。这套装甲极为强大，不仅能提供出色的防御，还拥有大量实用的机动手段，让你四处行动更为便利。%n%n手持任何一件盔甲Shift右键点击，可以切换其元始调谐，每种调谐都提供有独特能力，其中某些能力强大到需要多件盔甲调谐到同一要素才能生效：%n%n§6§lAer§r%n1件：射向你的弹射物会被反弹回发射者。实际使用中，这一效果的最小生效距离有数格之远，且不稳定。%n2件：获得创造模式飞行。%n%n§2§lTerra§r%n靴子：获得击退抗性。%n1件：每当你受到伤害（牺牲匕首造成的伤害除外）时，获得生命恢复 (2 + Terra调谐装备数量)。%n%n§c§lIgnis§r%n头盔：在夜晚或亮度低于4时获得夜视效果，在水下也有效。%n1件：火焰会自动熄灭，并获得25%%的爆炸与火焰伤害抗性。此外，每当你受到非亡灵生物的伤害时，使该生物着火 (5 * Ignis调谐盔甲数量) 秒。%n2件：当完全浸没于熔岩中时，获得抗火效果，免疫熔岩伤害，并且视野不受通常的红色滤镜影响；但你同时会获得失明效果，限制你的可视范围。%n%n§9§lAqua§r%n头盔：获得水下呼吸效果，并在水下获得夜视效果。%n1件：治愈失明、中毒、凋零、反胃、腐化之毒、挖掘疲劳、饥饿和虚弱。%n%n§7§lOrdo§r%n任意盔甲：将其扭曲值从10减小到5，并将Vis减免从6%%提升到10%%。%n1件：获得生命恢复 I效果，且所有扭曲造成的负面效果（咒波流感、奇术腹泻、反常之饥、视瞻昏渺、日之辱蔑、死亡凝视）的等级按Ordo调谐盔甲数量降低，持续时间缩短为 1 / (1 + Ordo 亲和装备数量)。%n%n§8§lPerditio§r%n1件：每当你受到非亡灵生物的伤害时，使该生物缓慢 IV 和失明效果，持续 (10 * Perditio调谐盔甲数量) 秒。
 
 # Quest: The BEST Soap!
 betterquesting.quest.Jl453zbkSfC4pl9kglgy6A.name=最好的肥皂！
@@ -13170,7 +13170,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcA.desc=法杖核心：阴影之束可�
 
 # Quest: Weaponized Blight
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcQ.name=腐化武器
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcQ.desc=法杖核心：腐化风暴可以发出一股腐化气泡，这些气泡会在短距离内对任何生物造成伤害，并造成5s的中毒效果。使用者有概率会获得持续50s的咒波流感III效果。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级提高造成的伤害与腐化气泡的数量%n§5抗体§r（3级）：使用者不再获得咒波流感III效果，这个升级会使得施法时每tick额外消耗0.6Vis秩序%n§5增广§r（4级）：腐化气泡可以扩散到更远的距离，这个升级会使得施法时每tick额外消耗0.6Vis风和水%n§5腐蚀§r（5级）：腐化气泡造成凋零效果，而不是中毒效果，这个升级会使得施法时每tick额外消耗0.6Vis混沌和火
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcQ.desc=法杖核心：腐化风暴可以发出一股腐化气泡，对短距离内的任何目标造成伤害，并施加5秒的中毒效果。该核心还可能使施法者获得50秒的咒波流感 III减益。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级提高造成的伤害与气泡的数量%n§5腐化技艺§r（3级）：施法者不再获得咒波流感 III效果。施法消耗增加0.6 Ordo%n§5增广§r（4级）：腐化气泡会扩散到更广的区域。施法消耗增加0.6 Aer和Aqua%n§5腐蚀§r（5级）：腐化气泡造成凋零效果，而不是中毒效果。施法消耗增加0.6 Perditio和Ignis
 
 # Quest: Tainted Nuclear Detonation
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcg.name=腐化核爆

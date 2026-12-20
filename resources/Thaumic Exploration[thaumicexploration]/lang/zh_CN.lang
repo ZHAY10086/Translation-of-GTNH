@@ -173,7 +173,7 @@ tile.thaumicexploration:autoSorter.name=自动分拣器
 
 ----Thaumonomicon Entries----
 te.researchPrefix=[TX]
-tc.research_category.TAINT=腐化学
+tc.research_category.TAINT=腐化技艺
 tc.research_category.NECROMANCY=死灵学
 tc.research_category.TX=奇术探险
 

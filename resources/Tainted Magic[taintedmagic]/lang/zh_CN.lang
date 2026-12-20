@@ -18,8 +18,8 @@ text.bloodlust=嗜血
 #=========FOCAL UPGRADES==============
 focus.upgrade.staff_tooltip.tip=手杖给予 x%.1f 伤害
 
-focus.upgrade.tainturgy.name=抗体
-focus.upgrade.tainturgy.text=这个升级能让你不再被泡泡感染上咒波流感.
+focus.upgrade.tainturgy.name=腐化技艺
+focus.upgrade.tainturgy.text=这个升级会阻止气泡使你感染咒波流感。
 
 focus.upgrade.corrosive.name=腐蚀
 focus.upgrade.corrosive.text=这个升级能让接触者获得凋零效果.
@@ -203,7 +203,7 @@ tm.text.WARPEDGOGGLES.1=将暗影金属注入揭示之护目镜后，你终于�
 
 tm.name.TAINTFOCUS=法杖核心：腐化风暴
 tm.tag.TAINTFOCUS=警告：可能导致黏液残留！
-tm.text.TAINTFOCUS.1=在看见咒波黏浆的威力之后，你觉得制作一种以其作为攻击方式的法杖核心会很有意思。法杖核心：腐化风暴就是你的研究成果。<BR>这种核心将在前方区域射出腐化气泡，射程为10格，接触者不仅需要面对腐毒的侵蚀，更需要应对其造成的惊人伤害，甚至咒波黏浆亦会浸入被杀死者的骨髓。<BR>这种法杖核心的缺点是你会有几率感染上咒波流感，不过处理因此造成的大量咒波黏浆也是仅有的负面效果了。
+tm.text.TAINTFOCUS.1=在见识了咒波的破坏力之后，你认为制作一个能够驾驭这种力量的法杖核心会很有趣。于是便有了法杖核心：腐化风暴。<BR>该核心会朝10格内的区域释放腐化气泡进行范围攻击，接触时施加中毒效果，并造成相当可观的伤害。<BR>使用这个核心时要小心，因为使用时有几率感染咒波流感。不过，这也不过是操纵如此大量咒波的后果罢了。
 
 #ELDRITCHFOCUS
 
@@ -293,7 +293,7 @@ tm.text.VOIDSASH.1=通过对符文护盾的大量研究，你已经创造了虚�
 
 tm.name.MAGICFUNGUAR=魔法魔菇
 tm.tag.MAGICFUNGUAR=黄油是碳水化合物么？
-tm.text.MAGICFUNGUAR.1=Vis蘑菇。每位奇术使的眼中钉。每当你穿过魔法森林，总会不知不觉踩到这种恼人的蘑菇，然后开始感到不适。<BR>有一天，你终于受够了这些蘑菇。你从地上拔起一朵，带回了家。<BR>你发现，将它和一些凡俗材料以及一块魔法碎片结合后，这朵蘑菇变得§o可食用§r了<BR>此外，食用后你会随机获得研究点。
+tm.text.MAGICFUNGUAR.1=Vis菇。每位奇术使的眼中钉。每当你穿过魔法森林，总会不知不觉踩到这种恼人的蘑菇，然后开始感到不适。<BR>有一天，你终于受够了这些蘑菇。你从地上拔起一朵，带回了家。<BR>你发现，将它和一些凡俗材料以及一块魔法碎片结合后，这朵蘑菇变得§o可食用§r了<BR>此外，食用后你会随机获得研究点。
 
 #CRYSTALDAGGER
 
@@ -389,7 +389,7 @@ tm.text.INSCRIPTIONFIRE.1=你利用在要塞之刃上铭刻符文增强了它的
 
 tm.name.INSCRIPTIONTAINT=腐化铭刻
 tm.tag.INSCRIPTIONTAINT=奇金要塞之刃升级
-tm.text.INSCRIPTIONTAINT.1=你利用在要塞之刃上铭刻符文增强了它的能力。<BR>这个铭刻能对敌人造成腐化伤害，可以穿透护甲。被你击中的目标都会收到腐毒的攻击。<BR>值得注意的是，在蓄满力以后释放会喷出一片腐化云，按住shift可以让它正常地攻击。
+tm.text.INSCRIPTIONTAINT.1=你在要塞之刃上铭刻符文，完成了升级。<BR>该铭刻会使你的刀刃造成魔法伤害，无视护甲。你击中的任何目标也都会感染腐化之毒。<BR>此外，若你释放一次蓄满力的斩击，刀刃会释放出一团腐化云。可以按住Shift取消该效果，改为释放普通斩击。
 
 #INSCRIPTIONUNDEAD
 

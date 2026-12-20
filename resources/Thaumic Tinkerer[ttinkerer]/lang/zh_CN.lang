@@ -115,7 +115,7 @@ item.ichorCloth.name=灵布
 item.ichorium.name=灵宝
 item.ichorNugget.name=灵宝粒
 item.ichorCap.name=灵宝杖端
-item.ichorclothRod.name=灵布包层银树杖柄
+item.ichorclothRod.name=灵液编织银树杖柄
 item.netherShard.name=下界碎片
 item.enderShard.name=末影碎片
 item.ichorclothHelm.name=灵布头巾
@@ -211,7 +211,7 @@ enchantment.ttinkerer:valiance=英勇
 
 # WAND COMPONENTS
 item.Wand.ICHOR.cap=灵宝点缀的
-item.Wand.ICHORCLOTH.rod=灵布包层银树
+item.Wand.ICHORCLOTH.rod=灵液编织银树
 
 # RESEARCH
 ttresearch.prefix=[TT]
@@ -487,7 +487,7 @@ ttresearch.lore.ICHORIUM=并非来自第55层
 ttresearch.page.ICHORIUM.0=对灵液更加深入的研究揭示其具有与凡俗物质混合的能力。将灵液与多数凡俗物质混合通常得不到什么好的结果，但你曾经将它与钻石和布匹混合得出成功，而这一次，你尝试了奇金锭。<BR><BR>新得到的这种合金强度极高，韧性极佳，凡俗的材料从未达到过如此卓绝的指标。你目前尚未研究出它的具体应用，但你知道这应该花不了太长时间。
 
 # -- ICHORCLOTH STRAPPED SILVERWOOD WAND CORE
-ttresearch.name.ROD_ICHORCLOTH=灵布包层银树杖柄
+ttresearch.name.ROD_ICHORCLOTH=灵液编织银树杖柄
 ttresearch.lore.ROD_ICHORCLOTH=塞满嘴
 ttresearch.page.ROD_ICHORCLOTH.0=干得漂亮。用灵布对银树杖芯注魔，你设法制造出了一支终极杖柄。<BR><BR>这支杖柄对各种Vis的容量都高达1000点。用于加工各种昂贵的奥术材料都绰绰有余，毫无压力。现在摆在你面前的问题反而是，上哪弄那么多Vis充满它呢？ 
 

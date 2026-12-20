@@ -2,7 +2,7 @@ tc.research_category.THAUMICBASES=奇术基础学
 
 #enchantments
 enchantment.elderKnowledge=睿智
-enchantment.eldritchBane=异域杀手
+enchantment.eldritchBane=邪术杀手
 enchantment.magicTouch=魔法之触
 enchantment.tainted=腐化
 enchantment.vaporising=蒸发
@@ -244,8 +244,8 @@ tc.research_text.TB.Backprocessing=反向工程
 tb.rec.backProc.page.0=非常遗憾的是很多物品一旦分解之后是不能通过正常手段还原了……等一下，你是一个奇术使！你可以克服这个难题，甚至可以创造额外的资源！你已经解开了这个难题的秘密，之后你可以将一些物品变回原来的状态。把糖和仙人掌绿变回它们原始的状态很简单，然而，不寻常的材料则需要更多的努力。例如，你可以将一个烈焰粉变回烈焰棒的状态，但是这不仅仅需要Ordo,Ignis和Praecantatio源质来回溯烈焰粉，你还需要一些Potentia源质使它恢复活力，加入一些Permutatio源质来恢复它的性质，最后需要Fabrico源质将他们黏合在一起！
 
 tc.research_name.TB.CrystalBlocks=晶簇块
-tc.research_text.TB.CrystalBlocks=从第二版而来！
-tb.rec.cBlocks.page.0=在研究了Ordo源质与方块在坩埚中作用的原理之后，你认为可以开始一个更大的项目。你已经发现在坩埚中把晶簇与一些Ordo源质、晶簇所对应要素的源质以及一些Fabrico源质混合起来，晶簇将会塌陷成为固态！虽然现在尚未发现这种固体形态有什么卵用，但它保留了它来源晶簇的特性。你也发现如果在晶簇塌陷过程中加入一些Vitium源质会产生腐化晶簇块。尽管这些固体的使用方法尚未发现……但是所有的方块都可以用于增加注魔祭坛的稳定性。
+tc.research_text.TB.CrystalBlocks=从第二版回归！
+tb.rec.cBlocks.page.0=研究出Ordo在坩埚中与方块相互作用的方式后，你认为可以着手一个更大的项目了。你发现，将魔晶簇放入坩埚，并加入一些Ordo、该魔晶簇所对应的要素以及一些Fabrico，魔晶簇就会坍缩成固体形态！这种固体形态的用途尚待发掘，但它保留了原魔晶簇的全部特性。你还发现，在此过程中加入Vitium源质会使魔晶簇腐化，得到腐化魔晶块。它们的用途同样尚待发掘……所有方块都可用于稳定注魔祭坛。
 
 tc.research_name.TB.SMB=世界盐块
 tc.research_text.TB.SMB=让我们勇敢！
@@ -488,10 +488,10 @@ tc.research_name.TB.Enchantments=新的附魔！
 tc.research_text.TB.Enchantments=魔法重生！
 tb.rec.enchantments.page.0=任何奇术使都已经成功将新的魔法力量应用到他们的工具上，然而这也需要他们自身的经验作为代价来注入。这些新的附魔会给奇术使带来他们渴望的东西。
 tb.rec.enchantments.ewisdom=附魔了睿智的武器杀死生物时，有几率为手持它的奇术使提供被击杀生物的知识要素。
-tb.rec.enchantments.ebane=附魔了异域杀手的武器会对末影人和邪术生物造成更多伤害。
+tb.rec.enchantments.ebane=附魔了邪术杀手的武器会对末影人和邪术生物造成更多伤害。
 tb.rec.enchantments.magictouch=附魔了魔法之触的武器杀死生物时会掉落更多的要素球。
 tb.rec.enchantments.vaporise=附魔了蒸发的武器杀死生物时，有几率掉落对应的晶化源质。
-tb.rec.enchantments.taint=附魔了腐化的武器命中后会造成额外的污染伤害。它还会使目标获得腐化debuff。但这种武器对已被腐化的生物不太有效。
+tb.rec.enchantments.taint=注入了腐化的武器在命中时会造成额外的腐化伤害，同时还会对目标施加腐化之毒。该效果对腐化生物效果不佳。
 
 #1.1 researches
 tc.research_name.TB.EntityDecAdv=实体解构器升级
@@ -529,7 +529,7 @@ tb.rec.peacefulTree.page.0=你发现所有的动物都会被光明所吸引，�
 #Enchantment researches
 tc.research_name.TB.ElderKnowledge=附魔：睿智
 tc.research_text.TB.ElderKnowledge=长者的知识
-tc.research_name.TB.EldritchBane=附魔：异域杀手
+tc.research_name.TB.EldritchBane=附魔：邪术杀手
 tc.research_text.TB.EldritchBane=你会告诉他们
 tc.research_name.TB.MagicTouch=附魔：魔法之触
 tc.research_text.TB.MagicTouch=用魔法触碰
@@ -572,8 +572,8 @@ tb.foci.calming.desc=抵消扭曲升级的效果。清除咒波时可以移除�
 
 #Blocks
 tile.nodeLinker.name=节点链接器
-tile.tb.campfire.name=奥术营火
-tile.tb.brazier.name=奥术火盆
+tile.tb.campfire.name=法师营火
+tile.tb.brazier.name=庇护火盆
 
 #Items
 item.tb.revolver.name=奇术使左轮枪
@@ -598,152 +598,152 @@ revolverUpgrade.POWER.name=威力
 revolverUpgrade.SILVER.name=银弹
 revolverUpgrade.POISONED.name=猛毒
 revolverUpgrade.BANE_OF_ATROPODS.name=节肢杀手
-revolverUpgrade.BANE_OF_ELDRITCH.name=异域杀手
+revolverUpgrade.BANE_OF_ELDRITCH.name=邪术杀手
 revolverUpgrade.PIERCING.name=穿刺
 revolverUpgrade.DUELING.name=决斗
 revolverUpgrade.TAINTED.name=腐化
-revolverUpgrade.PRIMAL.name=始源
+revolverUpgrade.PRIMAL.name=元始
 revolverUpgrade.SPEED.name=速度
 revolverUpgrade.EFFICIENCY.name=效率
-revolverUpgrade.ELDRITCH.name=颠覆
+revolverUpgrade.ELDRITCH.name=邪术
 revolverUpgrade.VOID.name=虚空
 revolverUpgrade.KNOWLEDGE.name=睿智
 revolverUpgrade.HEAVY.name=重装
 
 #Researches
 tc.research_name.TB.Revolver=奇术使武库
-tc.research_text.TB.Revolver=是时候疼爱它们了！
-tb.rec.revolver.page.0=奥术武器十分优秀，尤其是那些不用近身攻击的。但是奇术并没给我们太多选择。当然，我们有骨弓，但是……它毕竟是一把弓。尽管注入了魔法的力量，但是你仍然需要去拉动弓弦。有人会说不是还有法杖核心吗！的确是这样，而且它们也非常棒……但是它们真的是武器吗？它们被放在法杖的顶端然后使用法杖的魔力来驱动。好吧，如果奇术使更喜欢他们的权杖呢？难道要专门为了使用法杖核心而制作第二柄法杖吗？真的吗？而且有些核心并不能在一些特定条件下生效……换句话说是特定地点……
-tb.rec.revolver.page.1=你已经研究了很久了，这就是你的成果。它是一个精妙的装置，它不是特别巨大并且很合适握在手中。你给它起了一个名字“左轮枪”。但是你并不知道为什么。<BR>这个设备可以以极快的速度射出小的物体，对任何接触到它的物体造成毁灭性的破坏。由于你的武器具有魔法的本质，射出的物体也是魔法构成的，它们由储存在左轮枪中的Telum源质生成的。1点要素足够生成2发子弹。要打开左轮枪只需要潜行左击。潜行时可以让你的瞄准更加准确。右击很明显，就是开火了。
-tb.rec.revolver.page.2=你很确定，你所制作的这把左轮枪具有很大的潜力，通过注魔你有成吨的方法可以改进它的结构来得到更好的特性。虽然你还需要进一步研究，并且有一些改进会和另一些冲突因此不能同时应用，但是你确信这是值得的。值得注意的是虽然大部分改进都可以应用多次来达到更好的效果，但是每次注魔的风险都会提升，并且每次改进所消耗的要素也会比原来更多。
+tc.research_text.TB.Revolver=狩猎开始
+tb.rec.revolver.page.0=奇术武器很好用，尤其是那些不用靠近敌人的。然而奇术似乎并没有提供多少这类武器。当然，我们有骨弓，但是……它毕竟是把弓。即使有魔法强化，它仍需使用者拉弦。有人可能会说——还有法杖核心呀！没错，它们都很棒……但那真的算武器吗？它们要装在法杖上，并消耗法杖的能量。那么，如果奇术使更喜欢权杖而非法杖呢？难道要专门为这些核心再做法杖？真的吗？还有些核心在某些条件下会失效……更准确地说，是在某些地方……
+tb.rec.revolver.page.1=你已经研究了一段时间——这就是你弄出来的成果。一个相当古怪的装置，个头不大，握在手里很舒服。你给它取名叫“左轮枪”。但是你完全不知道为什么叫这个名字。<BR>这个装置能发射极小但速度极快的弹丸，对任何接触到的东西造成毁灭性伤害。由于你的武器具有魔法本质，这些弹丸同样带有魔法——它们由原始的Telum要素源质制成，储存在左轮枪内部的罐子里。一点要素能够发射两发。潜行并左键点击任意处以打开左轮枪。潜行还能让你瞄准得更精确。右键射击，这当然显而易见。
+tb.rec.revolver.page.2=左轮枪的威力也远超其外表——你确信，通过对其进一步注魔，有大量改进其构造的方法。不过你仍需自行探索它们。某些改进可能会相互冲突，因此无法同时安装。另外值得注意的是，大多数改进都可以反复进行，但每提升一级，注魔的稳定性都会受到严重惩罚。每提升一级改进，要素消耗量也会在原始消耗的基础上相应增加。
 
-tc.research_name.TB.NodeLinker=节点连接
+tc.research_name.TB.NodeLinker=节点链接
 tc.research_text.TB.NodeLinker=从一个源头到另一个！
-tb.rec.nodeLink.page.0=节点是连接你与魔法世界的纽带，并且在奇术中也有重要的应用，许多设备需要它们来驱动，你需要它们来给你的法杖充能。然而有一个问题，一个节点能够储存很多的Vis，但如果其中没有，例如Terra要素的Vis，那么你就无法从中获得该要素的Vis。有一种现象称为“节点欺凌”，一个节点会吃掉其他较小的节点。但是使用高级节点稳定器可以解决这个问题，但是它需要的时间是不确定的并且并不是十分可靠。
-tb.rec.nodeLink.page.1=你发现了一种设备可以完美解决这个问题。节点连接器可以在两个节点之间创造一条秘密的连接并且可以将连接中的节点的要素移动到另一个之中。你需要2个这样的设备分别放在2个节点的上方。然后使用你的法杖右击接收要素的那一个，之后再点击传送要素的连接器，然后连接就会建立。这个连接会先将传送要素的节点中的要素抽干，然后它会抽取该节点的容量并据此提高接收节点相应的容量。最终传送节点会被抽干然后消失。接收节点增加其要素容量的概率约为70%。
-tb.rec.nodeLink.page.2=这种要素传送十分不稳定，每个节点都会对连接产生反应。这个设备运行的时间越长，不稳定性就会越高。基于不稳定性的高地会产生不同的现象：从两端节点中的要素逸散到空气中形成咒波，到发送节点彻底损坏并爆炸，都有可能发生。但是接收节点不会受到任何影响。如果你有一种惰性魔法金属-由下界与末地锻造而成-它可以使这种连接稳定下来。理论上，在这个装置上方放置一块这种超级金属块就足够了。
+tb.rec.nodeLink.page.0=节点。它们是连接你的世界与魔法世界的桥梁。在奇术中，节点的用途非常广泛——有些装置需要依靠节点才能运作，而你也需要借助节点为法杖充能。不过这里有个小问题：节点能储存的Vis总量是有限的，而且，比方说，如果某个节点里没有Terra，那它就是没有Terra，你也无法从该节点中获取这一要素。当然，我们有“节点欺凌”现象——节点会吞噬其他更小的节点。在发明了高级节点稳定器之后，我们就能着手处理这一现象，但这需要耗费极其漫长的时间，而且也并不稳定。
+tb.rec.nodeLink.page.1=你发现了一种或许能完成此事的装置。节点链接器会在两个节点之间建立一条神秘链接，并将要素从被链接的节点转移到链接节点上。你需要将两个该装置分别放置在节点上方。然后只需拿起你的法杖并右击接收端。之后再点击发送端——链接便会建立。链接会首先从发送节点中抽取其全部要素，然后再吸取该节点的容量，并据此提高接收节点的容量。最后，容量被抽干的节点将会消散。发送节点每减少一点容量，接收节点要素容量提升的概率约为70%。
+tb.rec.nodeLink.page.2=不过这种传输相当不稳定——两端的节点都会对链接产生反应，从而形成所谓的不稳定性。装置运行的时间越长，不稳定性就越高。根据不稳定程度的不同，可能发生各种情况——从两端节点中的要素以咒波的形式逸散到空气中，到发送节点因爆炸而彻底损毁。但接收节点绝不会受到任何伤害。要是你能有一种由下界与末地共同锻造出的魔法惰性金属，就能稳定这个链接。理论上，只要在这个装置上方放上一块这种超级金属块就足够了。
 
 tc.research_name.TB.Revolver.Accuracy=左轮枪升级：精准
-tc.research_text.TB.Revolver.Accuracy=遥远的狙击
-tb.rec.revolver.acc.page.0=你已经找到一种方法让你的左轮枪更狙击的潜力。使用这个升级会让你的眼睛在瞄准目标时更加集中，可以让你瞄准时更为精确。<BR>最高等级： §6§l3§r§0<BR>不兼容附魔：§n速度§r，§0§n效率§r
+tc.research_text.TB.Revolver.Accuracy=数英里之外的狙击
+tb.rec.revolver.acc.page.0=你找到了一种让你的左轮枪更具狙击潜力的方法。装上此升级后，你在瞄准时视线会更加集中于目标，让你瞄得更准。<BR>最高等级： §6§l3§r§0<BR>冲突魔咒：§n速度§r、§0§n效率§r
 
 tc.research_name.TB.Revolver.Atropods=左轮枪升级：节肢杀手
-tc.research_text.TB.Revolver.Atropods=神经毒素的冲击
-tb.rec.revolver.atr.page.0=你已经找到一种方法来让你的左轮枪对蜘蛛和蠹虫更具威胁。这个升级可以让你的左轮枪对抗这些生物时更加有效，但是不会影响对抗其他生物的效果。<BR>最高等级：§6§l5§r§0<BR>不兼容附魔：§n威力§r，§0§n银弹§r，§0§n异域杀手§r，§0§n决斗§r，§0§n颠覆§r
+tc.research_text.TB.Revolver.Atropods=富含神经毒素
+tb.rec.revolver.atr.page.0=你找到了一种改进左轮枪的方法，使其能更好地对付蜘蛛和蠹虫。这项升级将大幅提升左轮枪对这些生物的效果，且不会影响对其他生物的效果。<BR>最高等级：§6§l5§r§0<BR>冲突魔咒：§n威力§r、§0§n银弹§r、§0§n邪术杀手§r、§0§n决斗§r、§0§n邪术§r
 
-tc.research_name.TB.Revolver.EldritchBane=左轮枪升级：异域杀手
-tc.research_text.TB.Revolver.EldritchBane=异界生物是不合法的
-tb.rec.revolver.elb.page.0=你已经找到一种方法让你的左轮枪在对异域生物时更加有效。这个升级可以让你的左轮枪对抗这些生物时更加有效，但是不会影响对抗其他生物的效果。<BR>最高等级：§6§l5§r§0<BR>不兼容附魔：§n威力§r，§0§n银弹§r，§0§n节肢杀手§r，§0§n决斗§r，§0§n颠覆§r
+tc.research_name.TB.Revolver.EldritchBane=左轮枪升级：邪术杀手
+tc.research_text.TB.Revolver.EldritchBane=邪术生物已被取缔
+tb.rec.revolver.elb.page.0=你找到了一种改进左轮枪的方法，让它对付邪术生物时更加有效。这项升级能大幅提升左轮枪对这些生物的威力，并且不会影响对其他生物的效果。<BR>最高等级：§6§l5§r§0<BR>冲突魔咒：§n威力§r、§0§n银弹§r、§0§n节肢杀手§r、§0§n决斗§r、§0§n邪术§r
 
 tc.research_name.TB.Revolver.Dueling=左轮枪升级：决斗
 tc.research_text.TB.Revolver.Dueling=我要和你决斗！
-tb.rec.revolver.duel.page.0=有时候仅仅语言是不够的，奇术使还需要使用身体来证明自己。在左轮枪被发明之前只有剑和弓是可选的，但是现在奇术使和他的冒犯者可以很绅士的解决这个问题，用枪！这个升级可以让你的左轮枪对抗其他玩家时更加有效，但是不会影响对抗其他生物的效果。<BR>最高等级：§6§l5§r§0<BR>不兼容附魔：§n威力§r，§0§n银弹§r，§0§n节肢杀手§r，§0§n异域杀手§r，§0§n颠覆§r
+tb.rec.revolver.duel.page.0=有时简单的言语并不足够，奇术使需要亲自证明自己。在左轮枪被发明之前，这只能通过普通的刀剑和弓来完成。如今，奇术使和他的冒犯者可以像两位绅士一样解决争端——用他们的枪！这个升级将使左轮枪对其他玩家更具威力，并且不会影响对其他目标的效力。<BR>最高等级：§6§l5§r§0<BR>冲突魔咒：§n威力§r、§0§n银弹§r、§0§n节肢杀手§r、§0§n邪术杀手§r、§0§n邪术§r
 
 tc.research_name.TB.Revolver.Efficiency=左轮枪升级：效率
-tc.research_text.TB.Revolver.Efficiency=什么都不浪费
-tb.rec.revolver.eff.page.0=你找到了一种方法来减少左轮枪对Telum源质的消耗。每等级可以使1点Telum源质多生成一发子弹。<BR>最高等级：§6§l5§r§0<BR>不兼容附魔：§n速度§r，§0§n精准§r
+tc.research_text.TB.Revolver.Efficiency=不浪费分毫，让既有之物倍增
+tb.rec.revolver.eff.page.0=你找到了一种降低左轮枪对Telum消耗的方法。该升级每提升一级，消耗减少1单位源质。<BR>最高等级：§6§l5§r§0<BR>冲突魔咒：§n速度§r、§0§n精准§r
 
-tc.research_name.TB.Revolver.Eldritch=左轮枪升级：颠覆
-tc.research_text.TB.Revolver.Eldritch=你需要反过来！
-tb.rec.revolver.eld.page.0=向左轮枪灌入一些异域元素确实有一些改善……你从中发现了什么。这个升级可以让左轮枪对抗强力的生物时变得更强，但是对抗其他生物时会降低它的威力。<BR>最高等级：§6§l2§r§0<BR>不兼容附魔：§n威力§r，§0§n银弹§r，§0§n节肢杀手§r，§0§n异域杀手§r，§0§n决斗§r
+tc.research_name.TB.Revolver.Eldritch=左轮枪升级：邪术
+tc.research_text.TB.Revolver.Eldritch=将话语倒过来念！
+tb.rec.revolver.eld.page.0=用邪术能量灌注左轮枪确实会有些效果……你已经发现了具体是什么。这项升级会让左轮枪对强大生物（也就是Boss）更具威力，但会降低对其他生物的效果。<BR>最高等级：§6§l2§r§0<BR>冲突魔咒：§n威力§r、§0§n银弹§r、§0§n节肢杀手§r、§0§n邪术杀手§r、§0§n决斗§r
 
 tc.research_name.TB.Revolver.Heavy=左轮枪升级：重装
 tc.research_text.TB.Revolver.Heavy=肉搏也是一种选择
-tb.rec.revolver.hev.page.0=有时候奇术使会发现他的左轮枪消耗完了源质……但是这并不是问题，左轮枪自身也可以作为一个肉搏武器！当然，这一点也可以进行改进……这个升级的每个等级都会提升左轮枪2点肉搏伤害。<BR>最高等级：§6§l5§r§0<BR>不兼容附魔：§n无§r
+tb.rec.revolver.hev.page.0=有时奇术使只是缺少左轮枪所需的源质……但并非无计可施，左轮枪本身就是一件不错的近战武器！当然，还有改进的余地……该升级每提升一级，都会使左轮枪的近战伤害提高2点。<BR>最高等级：§6§l5§r§0<BR>冲突魔咒：§n无§r
 
 tc.research_name.TB.Revolver.Knowledge=左轮枪升级：睿智
-tc.research_text.TB.Revolver.Knowledge=吸收它们的脑……智慧。
-tb.rec.revolver.kno.page.0=你找到了一种方法将子弹与你的思想绑在一起。结果十分有趣……每一个被杀死的生物可能会让你灵感一现或者仅仅给你一个知识点。并且这不会让你的思想受到扭曲。<BR>最高等级：§6§l5§r§0<BR>不兼容附魔：§n始源§r，§0§n腐化§r
+tc.research_text.TB.Revolver.Knowledge=吸取他们的脑……知识。
+tb.rec.revolver.kno.page.0=你找到了一种将子弹与自己的心灵绑定的方法。结果很有意思——每击杀一只生物，都可能让你灵光一闪，或者只是获得一个知识点。这并不会带来任何扭曲心智的风险。<BR>最高等级：§6§l5§r§0<BR>冲突魔咒：§n元始§r、§0§n腐化§r
 
 tc.research_name.TB.Revolver.Piercing=左轮枪升级：穿刺
-tc.research_text.TB.Revolver.Piercing=。65口径！
-tb.rec.revolver.pir.page.0=你已经找到一种方法让你的左轮枪更具毁灭性。这个升级可以让你的子弹穿刺任何被射击的目标，造成比平常更大的伤害并且继续攻击目标身后的生物。<BR>最高等级：§6§l1§r§0<BR>不兼容附魔：§n无§r
+tc.research_text.TB.Revolver.Piercing=.45 口径！
+tb.rec.revolver.pir.page.0=你找到了一种让你的左轮枪威力大增的方法。这项升级会让子弹穿透它们击中的任何目标，造成比平常更高的伤害，并继续向前飞行。<BR>最高等级：§6§l1§r§0<BR>冲突魔咒：§n无§r
 
 tc.research_name.TB.Revolver.Power=左轮枪升级：威力
-tc.research_text.TB.Revolver.Power=给我更多的火药！
-tb.rec.revolver.pow.page.0=你已经发现了一种方法来改善你的左轮枪的威力。这个升级会提升左轮枪对任何生物的伤害，没有例外。但是这个伤害提升的效果没有对生物专精的改进好。<BR>最高等级：§6§l5§r§0<BR>不兼容附魔：§n颠覆§r，§0§n银弹§r，§0§n节肢杀手§r，§0§n异域杀手§r，§0§n决斗§r
+tc.research_text.TB.Revolver.Power=给这鬼东西再多加点火药！
+tb.rec.revolver.pow.page.0=你发现了一种提升左轮枪威力的方法。此升级将提高左轮枪对任何生物造成的伤害，无一例外。然而，其伤害提升幅度不如针对特定生物的升级。<BR>最高等级：§6§l5§r§0<BR>冲突魔咒：§n邪术§r、§0§n银弹§r、§0§n节肢杀手§r、§0§n邪术杀手§r、§0§n决斗§r
 
-tc.research_name.TB.Revolver.Primal=左轮枪升级：始源
-tc.research_text.TB.Revolver.Primal=什么是超越光速……
-tb.rec.revolver.primal.page.0=始源能量脉冲……如果将它与左轮枪融合起来会怎样呢？这个结果……十分有趣。你的左轮枪似乎从“射击”模式变成了“击中-扫描”模式。也就是说子弹会§o立即§r§0到达目标面前。子弹甚至得到了穿墙的能力，并且变得更加危险。但是每次射击需要的源质量也大大上升了，现在每次射击需要2点源质！<BR>最高等级：§6§l1§r§0<BR>不兼容附魔：§n睿智§r，§0§n腐化§r
+tc.research_name.TB.Revolver.Primal=左轮枪升级：元始
+tc.research_text.TB.Revolver.Primal=光速之外，究竟藏着什么……
+tb.rec.revolver.primal.page.0=元始能量脉动着……如果将它注入左轮枪会怎样？结果……很有趣。你的左轮枪似乎从“射击”型武器变成了“即时命中”型武器——这意味着子弹会§o瞬间§r§0抵达目标。子弹还获得了穿墙能力。它们现在也危险得多。然而，使用左轮枪的消耗现在也高得多——每次射击需要2点源质！<BR>最高等级：§6§l1§r§0<BR>冲突魔咒：§n睿智§r、§0§n腐化§r
 
 tc.research_name.TB.Revolver.Silver=左轮枪升级：银弹
-tc.research_text.TB.Revolver.Silver=只是一个狼人杀手。
-tb.rec.revolver.sil.page.0=你已经发现了一种方法来改善你的左轮枪对抗不死生物的效果。这个升级可以让你的左轮枪对抗不死生物，恶魔和狼人时更加有效，但是不会影响对抗其他生物的效果。<BR>最高等级：§6§l5§r§0<BR>不兼容附魔：§n威力§r，§0§n颠覆§r，§0§n节肢杀手§r，§0§n异域杀手§r，§0§n决斗§r
+tc.research_text.TB.Revolver.Silver=不过是个随性的狼人杀手。
+tb.rec.revolver.sil.page.0=你发现了一种提升武器对抗不洁生物效能的方法。这项升级会让左轮手枪对亡灵生物、恶魔与狼人更具威力，同时不会降低对其他生物的效果。<BR>最高等级：§6§l5§r§0<BR>冲突魔咒：§n威力§r、§0§n邪术§r、§0§n节肢杀手§r、§0§n邪术杀手§r、§0§n决斗§r
 
 tc.research_name.TB.Revolver.Speed=左轮枪升级：速度
-tc.research_text.TB.Revolver.Speed=射速来到了每分钟10000发！
-tb.rec.revolver.spe.page.0=你已经找到一种方法来增加子弹的飞行速度。这个升级每等级会提升一定量的子弹飞行速度。一定量是多少？怎么说明呢？你肯定没有一种可以测量子弹飞行速度的设备！<BR>最高等级：§6§l5§r§0<BR>不兼容附魔：§n效率§r，§0§n精准§r
+tc.research_text.TB.Revolver.Speed=射速来到了每分钟10 000发！
+tb.rec.revolver.spe.page.0=你找到了一种提升子弹飞行速度的方法。此升级每提升一级，都会让子弹的速度增加……某个数值，你怎么知道是多少呢？显然你没有任何设备或其他东西能测量如此之快的运动！<BR>最高等级：§6§l5§r§0<BR>冲突魔咒：§n效率§r、§0§n精准§r
 
 tc.research_name.TB.Revolver.Tainted=左轮枪升级：腐化
-tc.research_text.TB.Revolver.Tainted=它还活着！
-tb.rec.revolver.tai.page.0=将腐化注入你的武器似乎不是一个好主意，但是你也尝试了。不论如何，这就是结果：这个升级会增加对所有除了腐化生物的伤害，对腐化生物的伤害会下降！子弹有一定概率会对击中的对象造成咒波毒性伤害！<BR>最高等级：§6§l3§r§0<BR>不兼容附魔：§n始源§r，§0§n睿智§r
+tc.research_text.TB.Revolver.Tainted=它是活的！勉强算是吧。
+tb.rec.revolver.tai.page.0=给你的武器灌注腐化未必是个好主意，但你还是试了。总之，结果如下——这项升级会提高左轮枪对所有生物的基础伤害，但对腐化生物反而会降低伤害！子弹还有几率使目标染上腐化之毒！<BR>最高等级：§6§l3§r§0<BR>冲突魔咒：§n元始§r、§0§n睿智§r
 
 tc.research_name.TB.Revolver.Void=左轮枪升级：虚空
-tc.research_text.TB.Revolver.Void=融合的子弹
-tb.rec.revolver.void.page.0=将虚空金属注入左轮枪会给予它虚空金属的主要能力：自我修复。警告：看见被虚空金属改变形状的左轮枪不是一个令人愉快的体验并且可能造成幻觉和噩梦甚至是心理阴影！<BR>最高等级：§6§l3§r§0<BR>不兼容附魔：§n无§r
+tc.research_text.TB.Revolver.Void=与子弹融合
+tb.rec.revolver.void.page.0=给左轮枪注入一些虚空金属后，枪械将获得虚空金属的原始能力——自我修复。警告：看到枪身因虚空金属而改变形状可能不是愉快的体验，并可能导致幻觉和噩梦！<BR>最高等级：§6§l3§r§0<BR>冲突魔咒：§n无§r
 
-tc.research_name.TB.Campfire=奥术营火
-tc.research_text.TB.Campfire=与奇术扎营！
-tb.rec.campfire.page.0=如果一个人在森林中闲逛，天黑了之后他离家太远而不能使用自己的床，他很可能被周围黑暗中的怪物困住。但是你是一个奇术使，你相信你能解决这个问题！最终你发现了它：营火！点燃它你首先需要使用一个原木右击，带有魔法力量的原木会使营火更加持久。然后你需要向其中添加燃料。你的营火是由魔法制作的，因此你周围的怪物会退避三舍，就像库里啪遇到猫那样！然而有时候饥饿会让怪物无视篝火，它也不是100%的安全。
+tc.research_name.TB.Campfire=法师营火
+tc.research_text.TB.Campfire=林中安夜
+tb.rec.campfire.page.0=如果一个人在外面游荡，比如天黑时还在森林里，而且离家太远回不去床上，他多半就得困在黑暗里，周围全是怪物。你可是奇术使，当然能解决这个问题！你发现了制作营火的方法！要点燃它，首先需要用原木右击它——带有魔法力量的原木可能更持久。接着只要往里面放入任意燃料即可。你的营火被注入了魔法，附近的怪物会退避三舍，就像苦力怕避开猫一样。不过，饥饿有时会让怪物在一定程度上无视营火——这并不是绝对的庇护。
 
-tc.research_name.TB.Brazier=奥术火盆
-tc.research_text.TB.Brazier=改进无处不在
-tb.rec.brazier.page.0=奥术营火已经十分好了，但是还有一个问题：它需要太多的人为控制了。你需要添加原木，你需要添加燃料。也许奇术会帮助你做一些事情？当然可以！你改进了营火的结构。火盆可以达到和营火相同的效果并且它不需要人为添加原木和燃料，它只会从旁边的罐子或者源质之镜中吸收Ignis源质。
+tc.research_name.TB.Brazier=庇护火盆
+tc.research_text.TB.Brazier=不只是装饰品
+tb.rec.brazier.page.0=篝火固然不错，但有个问题——它要的手动操作太多了。你得往里扔原木，还得加燃料。也许奇术能帮你解决这个问题？当然可以！你改进了篝火的结构。火盆的效果与篝火完全相同，但无需手动添加燃料或原木——它会改为从附近的罐子和源质之镜中抽取Ignis源质。
 
 tc.research_name.TB.Bracelet.Iron=奇术手镯
 tc.research_text.TB.Bracelet.Iron=优雅的核心解决方案
-tb.rec.bracelet.iron.page.0=自从发现了魔杖，你一直在思索一种另外的从魔杖中传输Vis的方法。魔杖自身具有一个十分基础的传输Vis的系统：它将杖芯中的Vis通过杖端释放到世界之中。这使得魔杖作为一种可以用来进攻，防御和制作的通用设备。但是一柄魔杖并不能同时达到进攻和制作的最佳效率。当然，权杖对于制作物品来说已经十分优秀了，但是你觉得还能制作出不一样的东西。
-tb.rec.bracelet.iron.page.1=通过完全移除结构中的杖芯，加入一些寻常的结构来支持，使用杖端来制作一个“能量域”，你终于发明了手镯。它们是你工作中的替代品。基于它们的结构，它们没有很多可以替换的部件。你十分确信如果使用两个不同种类的杖端来制作一个手镯，它会变得不稳定并且根本不能工作。并且只有奇术使发现的寻常杖端才能用来制作手镯……手镯就像平常的法杖一样工作，它们可以从节点吸收Vis，可以被法杖充能基座充能，能够吸收生物掉落的要素球。
-tb.rec.bracelet.iron.page.2=手镯也可以运作法杖核心，这就是制作它们的原因。由于手镯并不具有杖芯，因此它的Vis储量非常小。最基础的铁手镯，他的Vis容限仅仅有10点！由于手镯并没有杖芯因此它们不能用于合成物品。然而它的闪光点在于使用核心。首先它具有一个令人惊讶的Vis减免。手镯上的核心的冷却时间也会大大减少。并且核心可以更快运作并且能激发出更大的潜能。最后，由于手镯十分小，因此在使用隐身药水之后持有手镯也不会被看见。
+tb.rec.bracelet.iron.page.0=自从发现法杖以来，你一直在思考改变Vis在法杖中传导的方式。法杖本身拥有非常基础的Vis传导系统——它使用核心中的Vis，并通过杖端将其导出到世界中。嗯，这让法杖成为一种通用装置，它可以将Vis用于攻击、防御和合成。但它在攻击上缺乏威力，在合成上又缺乏效率。当然，还有手杖和权杖。权杖还算不错，但你认为手杖可以……以不同的方式制作。
+tb.rec.bracelet.iron.page.1=通过从结构中完全移除核心，添加一些普通部件将其固定在一起，并用杖端制造出一个“效能区域”，你发明了手镯。它们是手杖的替代品。由于其构造，它们不会有成千上万种变体——不过多少还是有一些的。你也确信，不能将不同的杖端组合来制作手镯——它会不稳定且无法工作。而且只有奇术使发现的常规杖端才能用于制作手镯……手镯的工作方式与普通法杖相同——它可以从节点中抽取Vis，可以在法杖充能基座上充能，还可以收集生物掉落的要素球。
+tb.rec.bracelet.iron.page.2=手镯也能配合核心使用——这正是它们的用途。然而，由于手镯没有核心，它能储存的Vis量非常有限——最基础的铁手镯只能储存10点！由于没有杖芯，它们也不能用于合成。但手镯擅长的是使用核心。首先，它们有惊人的Vis减免。手镯中的任何核心的冷却时间都会大幅缩短。这些核心也比在法杖中快得多、强得多。最后，由于手镯极其小巧，如果佩戴者受到隐身药水影响，它们也会受到影响。
 
 tc.research_name.TB.Bracelet.Gold=金手镯
-tc.research_text.TB.Bracelet.Gold=金是伟大的指挥家
-tb.rec.bracelet.gold.page.0=由于获得铁比金容易得多，因此你可能会使用铁。但是金手镯具有比铁手镯更高的Vis容限并且具有更高的Vis减免。
+tc.research_text.TB.Bracelet.Gold=金是极佳的导体
+tb.rec.bracelet.gold.page.0=铁比金要平凡的多，因此你可能会想改用金。相比铁手镯，金手镯能容纳更多的Vis，并且提供的Vis减免也更高。
 
 tc.research_name.TB.Bracelet.Greatwood=宏伟之木手镯
-tc.research_text.TB.Bracelet.Greatwood=这是一个存根
-tb.rec.bracelet.greatwood.page.0=就像可以做成一根魔杖一样，宏伟之木也可以用来制作手镯。它可以轻易的得到比金手镯更高的Vis容限并且具有和金手镯相同的Vis减免。
+tc.research_text.TB.Bracelet.Greatwood=一个树桩子
+tb.rec.bracelet.greatwood.page.0=与法杖类似，手镯也能用宏伟之木制作。相比金手镯，它能储存更多Vis，但Vis减免相同。
 
 tc.research_name.TB.Bracelet.Thaumium=奇金手镯
-tc.research_text.TB.Bracelet.Thaumium=香奈儿的魔法
-tb.rec.bracelet.thaumium.page.0=就像可以做成一根魔杖一样，奇金也可以用来制作手镯。并且奇金手镯具有比金手镯更高的Vis容限并且具有更高的Vis减免。
+tc.research_text.TB.Bracelet.Thaumium=引导魔法
+tb.rec.bracelet.thaumium.page.0=你先前早已找到奇金制作法杖的方法，将其同样应用于手镯也是自然。相比宏伟之木手镯，它能储存更多Vis，Vis减免效果也更好
 
 tc.research_name.TB.Bracelet.Silverwood=银树手镯
 tc.research_text.TB.Bracelet.Silverwood=神奇而且纯净
-tb.rec.bracelet.silverwood.page.0=宏伟之木手镯十分优秀，但是总是有改进的空间。使用银树代替宏伟之木可以制作出一个更好的手镯。它具有一个非常可观的Vis减免。
+tb.rec.bracelet.silverwood.page.0=宏伟之木手镯十分优秀，但总有改进的余地。用银树代替宏伟之木可以制作出更好的手镯。它还具有相当不错的Vis减免
 
 tc.research_name.TB.Bracelet.Void=虚空手镯
-tc.research_text.TB.Bracelet.Void=空虚的能量
-tb.rec.bracelet.void.page.0=你已经将你发现的虚空法杖知识用来制作手镯。这个新的手镯具有相同的功效，它能缓慢回复各要素的Vis并且具有一个非常可观的Vis减免。
+tc.research_text.TB.Bracelet.Void=蕴含虚空能量
+tb.rec.bracelet.void.page.0=你将虚空法杖的制作发现应用到了手镯上。这个新手镯拥有相同的功能——它会缓慢恢复要素，并具有相当不错的Vis减免效果。
 
 tc.research_name.TB.Bracelet.Reed=甘蔗手镯
 tc.research_text.TB.Bracelet.Reed=像天空一样轻
-tb.rec.bracelet.reed.page.0=你制作出了一个和甘蔗杖芯相同特性的手镯，它能缓慢回复风属性的Vis。
+tb.rec.bracelet.reed.page.0=你制作出了一个与甘蔗杖柄具有相同功能的手镯——它会缓慢回复内部的Aer Vis。
 
 tc.research_name.TB.Bracelet.Blaze=烈焰手镯
-tc.research_text.TB.Bracelet.Blaze=地狱的触碰
-tb.rec.bracelet.blaze.page.0=你制作出了一个和烈焰杖芯相同特性的手镯，它能缓慢回复火属性的Vis。
+tc.research_text.TB.Bracelet.Blaze=带着炼狱般的触感
+tb.rec.bracelet.blaze.page.0=你制作出了一个与烈焰杖柄功能相同的手镯——它会缓慢回复内部的Ignis Vis。
 
 tc.research_name.TB.Bracelet.Obsidian=黑曜石手镯
-tc.research_text.TB.Bracelet.Obsidian=来自深渊
-tb.rec.bracelet.obsidian.page.0=你制作出了一个和黑曜石杖芯相同特性的手镯，它能缓慢回复地属性的Vis。
+tc.research_text.TB.Bracelet.Obsidian=来自世界深处
+tb.rec.bracelet.obsidian.page.0=你制作出了一个与黑曜石杖柄功能相同的手镯——它会缓慢回复内部的Terra Vis。
 
 tc.research_name.TB.Bracelet.Ice=寒冰手镯
-tc.research_text.TB.Bracelet.Ice=寒冷的抚摸
-tb.rec.bracelet.ice.page.0=你制作出了一个和寒冰杖芯相同特性的手镯，它能缓慢回复水属性的Vis。
+tc.research_text.TB.Bracelet.Ice=触感冰凉
+tb.rec.bracelet.ice.page.0=你制作出了一个与寒冰杖柄功能相同的手镯——它会缓慢回复内部的Aqua Vis。
 
 tc.research_name.TB.Bracelet.Quartz=石英手镯
-tc.research_text.TB.Bracelet.Quartz=这正是你的预定
-tb.rec.bracelet.quartz.page.0=你制作出了一个和石英杖芯相同特性的手镯，它能缓慢回复秩序属性的Vis。
+tc.research_text.TB.Bracelet.Quartz=正是你所点的秩序
+tb.rec.bracelet.quartz.page.0=你制作出了一个与石英杖柄功能相同的手镯——它会缓慢回复内部的Ordo Vis。
 
 tc.research_name.TB.Bracelet.Bone=白骨手镯
-tc.research_text.TB.Bracelet.Bone=不死的手镯！
-tb.rec.bracelet.bone.page.0=你制作出了一个和白骨杖芯相同特性的手镯，它能缓慢回复混沌属性的Vis。
+tc.research_text.TB.Bracelet.Bone=亡灵手镯！
+tb.rec.bracelet.bone.page.0=你制作出了一个与白骨杖芯功能相同的手镯——它会缓慢回复内部的Perditio Vis。
 
 tc.research_name.TB.Bracelet.Primal=元始手镯
 tc.research_text.TB.Bracelet.Primal=终极方案
-tb.rec.bracelet.primal.page.0=使用始源杖芯的知识你制作出了一个与其相同特性的手镯。它会缓慢回复自身所有要素的Vis，直到达到其Vis容量的10%。它具有所有手镯中最高的Vis容限和最高的Vis减免。最后就像始源杖芯一样，它也会对使用的法杖核心增加一个等级的效能。
+tb.rec.bracelet.primal.page.0=利用对元始杖芯的研究，你打造了一只具备相同功能的手镯。它会缓慢回复自身内部的所有要素，最高可达10%。在所有手镯中，它的Vis储量最大，提供的减免也最高。最后，与元始杖芯类似，它会自动为任何与之配合使用的核心提升1级效能。
 
 
 

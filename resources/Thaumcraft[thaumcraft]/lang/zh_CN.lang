@@ -2,8 +2,8 @@
 # Enchantments
 enchantment.haste=急迫
 enchantment.repair=修复
-enchantment.special.sapless=次级削弱
-enchantment.special.sapgreat=高级削弱
+enchantment.special.sapless=次等削弱
+enchantment.special.sapgreat=高等削弱
 #
 # Potions
 potion.fluxtaint=腐化之毒
@@ -151,7 +151,7 @@ tile.blockCustomPlant.1.name=银树树苗
 tile.blockCustomPlant.2.name=微光叶
 tile.blockCustomPlant.3.name=火焰草
 tile.blockCustomPlant.4.name=天域花
-tile.blockCustomPlant.5.name=Vis蘑菇
+tile.blockCustomPlant.5.name=Vis菇
 tile.blockMetalDevice.0.name=坩埚
 tile.blockMetalDevice.1.name=奥术蒸馏器
 tile.alembic.msg.1=蒸馏器是空的
@@ -230,13 +230,13 @@ tile.researchtable.noink.1=请补充新的抄写工具!
 tile.blockChestHungry.name=饕餮箱子
 tile.blockArcaneDoor.name=奥能之扉
 tile.blockLifter.name=奥术悬浮台
-tile.blockCrystal.0.name=风之魔晶
-tile.blockCrystal.1.name=火之魔晶
-tile.blockCrystal.2.name=水之魔晶
-tile.blockCrystal.3.name=地之魔晶
-tile.blockCrystal.4.name=秩序魔晶
-tile.blockCrystal.5.name=混沌魔晶
-tile.blockCrystal.6.name=复相魔晶
+tile.blockCrystal.0.name=风之魔晶簇
+tile.blockCrystal.1.name=火之魔晶簇
+tile.blockCrystal.2.name=水之魔晶簇
+tile.blockCrystal.3.name=地之魔晶簇
+tile.blockCrystal.4.name=秩序魔晶簇
+tile.blockCrystal.5.name=混沌魔晶簇
+tile.blockCrystal.6.name=复相魔晶簇
 tile.blockCrystal.7.name=诡异魔晶
 tile.blockMirror.name=魔镜
 tile.blockMirror.0.name=魔镜
@@ -919,7 +919,7 @@ tc.research_page.NODES.3=如果所有要素都用尽，节点有可能完全消�
 tc.research_name.ORE=矿石
 tc.research_text.ORE=深入挖掘
 tc.research_page.ORE.1=§l       §n蕴魔石§r<BR><IMG>thaumcraft:textures/misc/research4.png:0:0:128:128:.6</IMG><BR>有时灵气场中的元始能量极为充沛，以至于会渗入岩石，形成蕴魔矿石。魔法在岩石内部形成晶体，可供采集。
-tc.research_page.ORE.2=这些水晶具有各种元素属性，在奇术中用途广泛。<BR>蕴魔石共有六种，每一种对应一种元始要素。<BR><BR><IMG>thaumcraft:textures/misc/research3.png:0:104:96:16:1</IMG><BR>它们可以组合在一起形成晶簇。晶簇除了能为任何住宅增添一丝格调之外，并无特殊属性。破坏晶簇会使其碎裂成构成它的碎片。
+tc.research_page.ORE.2=这些水晶具有各种元素属性，在奇术中用途广泛。<BR>蕴魔石共有六种，每一种对应一种元始要素。<BR><BR><IMG>thaumcraft:textures/misc/research3.png:0:104:96:16:1</IMG><BR>它们可以组合在一起形成魔晶簇。魔晶簇除了能为任何住宅增添一丝格调之外，并无特殊属性。破坏魔晶簇会使其碎裂成构成它的碎片。
 tc.research_page.ORE.3=§l       §n朱砂§r<BR><IMG>thaumcraft:textures/misc/research3.png:128:128:128:128:.6</IMG><BR>这种泛红的矿石分布于地底深处，能够冶炼成水银。<BR><BR><IMG>thaumcraft:textures/items/quicksilver.png:0:0:255:255:0.0625</IMG>
 tc.research_page.ORE.4=§l       §n琥珀§r<BR><IMG>thaumcraft:textures/misc/research3.png:0:128:128:128:.6</IMG><BR>这种矿石分布于地表附近，采掘时会掉落琥珀块。<BR><BR><IMG>thaumcraft:textures/items/amber.png:0:0:255:255:0.0625</IMG>
 #

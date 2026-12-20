@@ -748,7 +748,7 @@ cropsnh_growthReq.subSoil.blaze=需要在其下方放置烈焰块才能生长
 cropsnh_growthReq.subSoil.quicksilver=需要在其下方放置水银块才能生长
 
 # Thaum Block Growth Requirement
-cropsnh_growthReq.subSoil.mixedCrystalCluster=需要在其下方放置复相魔晶才能生长
+cropsnh_growthReq.subSoil.mixedCrystalCluster=需要在其下方放置复相魔晶簇才能生长
 
 
 # Galacticraft Blocks Growth Requirements
