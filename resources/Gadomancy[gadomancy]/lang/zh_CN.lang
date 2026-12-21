@@ -51,8 +51,8 @@ gadomancy.research_page.REMOTEJAR.2=若已有既存网络，罐子将会加入�
 
 tc.research_name.GADOMANCY.ETHEREAL_FAMILIAR=天域使魔
 tc.research_text.GADOMANCY.ETHEREAL_FAMILIAR=一位奥术追随者
-gadomancy.research_page.ETHEREAL_FAMILIAR.1=那些飞舞的鬼火已经吸引你好久了。一般来说这样的永恒魔力都应该是被动存在的，但这些小精灵受到攻击时却会以惊人的速度和效率发起反击。不仅如此，甚至仅仅是快速接近小精灵都会惹怒她们。<LINE>这种行为给了你一个意想不到的灵感。通过开发小精灵这种异常敏捷的天性，你也许可以将其防御本能转化为个人护卫。不幸的是，野生的小精灵行踪过于诡异，极难捕捉。
-gadomancy.research_page.ETHEREAL_FAMILIAR.3=向天域之华注以大量魔力以及少量魔力物质，你成功得到了人造天域精灵。天域“使魔”将会自动跟随主人的灵气，并在装备于护符栏时以类似浮游炮台的方式向靠近其主人的敌对生物发射火花。很明显，人造的小精灵相比于天然的小精灵来说还是很虚弱，并且移动速度也不快，但你确信有办法可以增强她。
+gadomancy.research_page.ETHEREAL_FAMILIAR.1=那些飞舞的鬼火已经吸引你好久了。一般来说这样的永恒魔力都应该是被动存在的，但这些精灵受到攻击时却会以惊人的速度和效率发起反击。不仅如此，甚至仅仅是快速接近精灵都会惹怒她们。<LINE>这种行为给了你一个意想不到的灵感。通过开发精灵这种异常敏捷的天性，你也许可以将其防御本能转化为个人护卫。不幸的是，野生的精灵行踪过于诡异，极难捕捉。
+gadomancy.research_page.ETHEREAL_FAMILIAR.3=向天域之华注以大量魔力以及少量魔力物质，你成功得到了人造天域精灵。天域“使魔”将会自动跟随主人的灵气，并在装备于护符栏时以类似浮游炮台的方式向靠近其主人的敌对生物发射火花。很明显，人造精灵相比于天然精灵来说还是很虚弱，并且移动速度也不快，但你确信有办法可以增强她。
 gadomancy.research_page.ETHEREAL_FAMILIAR.4=制作天域使魔时，可以使用任意要素的天域之华，只要两者相匹配即可。同时还需要10点对应要素的源质。所选要素会影响使魔的颜色，同时使魔的升级配方也需要相同要素的天域之华与源质。所有使魔配方默认显示选用地要素时地源质的消耗量（注意：除了地要素使魔，升级配方也默认不需要地源质）
 
 tc.research_name.GADOMANCY.AI_SHUTDOWN=无
@@ -138,7 +138,7 @@ gadomancy.research_page.GROWING_AGGRESSION.1=忽然，也不知从何而来，�
 
 tc.research_name.GADOMANCY.GROWING_GROWTH=生长行为
 tc.research_text.GADOMANCY.GROWING_GROWTH=捉摸不定
-gadomancy.research_page.GROWING_GROWTH.1=节点开始展现出类似饕餮节点的行为，换句话说，它开始生长了。<BR>但，和普通饕餮节点的不同似乎在于，它似乎只会吸引含有纯净源质的物体，例如小精灵和天域之华。<LINE>随着研究深入，你发现这些纯净的源质似乎会和节点融为一体。要素球和小精灵被吸收得最多，因为它们也最纯净。
+gadomancy.research_page.GROWING_GROWTH.1=节点开始展现出类似饕餮节点的行为，换句话说，它开始生长了。<BR>但，和普通饕餮节点的不同似乎在于，它似乎只会吸引含有纯净源质的物体，例如精灵和天域之华。<LINE>随着研究深入，你发现这些纯净的源质似乎会和节点融为一体。要素球和精灵被吸收得最多，因为它们也最纯净。
 gadomancy.research_page.GROWING_GROWTH.2=以源质形式存在的物质化或固态Vis，比如魔豆，天域之华或者晶化源质，也可以被吸收，但是你觉得你给节点扔这些东西时应当小心谨慎……<BR>不过这个节点仍然比饕餮节点好得多。和身为哥哥的饕餮节点相比，这节点似乎会保留所有的复合要素，而不是将其分解为元始要素。似乎有什么东西在对抗元始要素……
 
 tc.research_name.GADOMANCY.GROWING_ATTACK=破坏行为
@@ -148,7 +148,7 @@ gadomancy.research_page.GROWING_ATTACK.1=似乎生长中的节点不会欺负其
 tc.research_name.GADOMANCY.GROWING_GROWTHCLUE=生长的秘密
 tc.research_text.GADOMANCY.GROWING_GROWTHCLUE=解释清楚的生长
 gadomancy.research_page.GROWING_GROWTHCLUE.1=最终你终于弄清楚了节点生长背后掩藏的秘密和它潜在的危险！<LINE>以多种要素喂养的节点会变得稳定。若只反复用同一种要素喂养节点，节点最终会停止生长，变得不稳定，因为它已经过于饱和。<BR>不过它只接受纯净的要素。天域之华，晶化源质和魔豆只是弱物质化的Vis而已，节点和它们的反应并不明显……
-gadomancy.research_page.GROWING_GROWTHCLUE.2=节点除了会吞噬天域之华外，它似乎还很喜欢小精灵和要素球。似乎最好的选择是拿其他灵气节点来喂它……然而这开销也太高了。<LINE>同时也伴随着巨大风险。节点越是饱和，其攻击也越频繁，伤害也越大。你现在开始思考，当节点完全饱和的时候会发生什么……
+gadomancy.research_page.GROWING_GROWTHCLUE.2=节点除了会吞噬天域之华外，它似乎还很喜欢精灵和要素球。似乎最好的选择是拿其他灵气节点来喂它……然而这开销也太高了。<LINE>同时也伴随着巨大风险。节点越是饱和，其攻击也越频繁，伤害也越大。你现在开始思考，当节点完全饱和的时候会发生什么……
 
 tc.research_name.GADOMANCY.AURA_CORE=灵气核心
 tc.research_text.GADOMANCY.AURA_CORE=你周围的物质！

@@ -273,7 +273,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAKw.desc=你已经发现棉花很有用�
 
 # Quest: Your First Tool
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAB2A.name=§a§l你的第一把工具
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAB2A.desc=当你准备好了匠魂的各种组装台、加工台，就可以开始制作你第一个§o真正的§r匠魂工具了。如果到现在你还没找到过村庄、从箱子里顺点部件的话，那只能先做燧石工具了。%n%n先来制作镐子、铲子和斧头吧。%n%n记住，大多数匠魂原版中的工具部件，在NEI中不会显示。但这不代表你不能合成它们 - 请以模板和模具上的tooltip为参考。%n%n你的新工具起初会比较弱，但你用得越多，它们也会越来越强。工具等级提升时有几率获得一个强化槽，越往后升级所需的经验也越多。工具最高等级为99级，一共能有20个强化槽。组成工具的各个部件可以替换，不过要消耗少量经验值，且工具必须为完全修复的状态。%n%n每次更换镐头后，你都需要重新提高采掘等级，才能发挥其全部的能力。这把镐子就需要从石头升级到铜。如果你拿到了僵尸、骷髅或苦力怕的头颅，就可以用它跳过练级的过程。在这里使用头颅不会消耗强化槽，但会改变工具外观，直到再次更换部件为止。%n%n物品 = 当采掘等级小于等于X时可用%n僵尸 = 1%n骷髅 = 2%n苦力怕 = 4%n凋灵骷髅 = 7%n下界之星 = 8%n%n你可以使用纸绑定结增加一个强化槽。当然，工具升级本身也会增加强化槽。%n%n[note]中文wiki 匠魂工具：§1§n[url]https://gtnh.huijiwiki.com/p/94730[/url]§r[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAB2A.desc=当你准备好了匠魂的各种组装台、加工台，就可以开始制作你第一个§o真正的§r匠魂工具了。如果到现在你还没找到过村庄、从箱子里顺点部件的话，那只能先做燧石工具了。%n%n先来制作镐子、锹和斧头吧。%n%n记住，大多数匠魂原版中的工具部件，在NEI中不会显示。但这不代表你不能合成它们 - 请以模板和模具上的tooltip为参考。%n%n你的新工具起初会比较弱，但你用得越多，它们也会越来越强。工具等级提升时有几率获得一个强化槽，越往后升级所需的经验也越多。工具最高等级为99级，一共能有20个强化槽。组成工具的各个部件可以替换，不过要消耗少量经验值，且工具必须为完全修复的状态。%n%n每次更换镐头后，你都需要重新提高采掘等级，才能发挥其全部的能力。这把镐子就需要从石头升级到铜。如果你拿到了僵尸、骷髅或苦力怕的头颅，就可以用它跳过练级的过程。在这里使用头颅不会消耗强化槽，但会改变工具外观，直到再次更换部件为止。%n%n物品 = 当采掘等级小于等于X时可用%n僵尸 = 1%n骷髅 = 2%n苦力怕 = 4%n凋灵骷髅 = 7%n下界之星 = 8%n%n你可以使用纸绑定结增加一个强化槽。当然，工具升级本身也会增加强化槽。%n%n[note]中文wiki 匠魂工具：§1§n[url]https://gtnh.huijiwiki.com/p/94730[/url]§r[/note]
 
 # Quest: Upgrade 2.0
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAB2g.name=§a§l升级2.0
@@ -361,7 +361,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADsw.desc=在游戏早期你可以使用�
 
 # Quest: Redstone? Haste!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEaQ.name=§a§l红石？急速！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEaQ.desc=镐子挖矿、铲子挖坑，简直都慢得让人发狂。用红石强化你的匠魂镐子、斧头或者铲子，提高些挖掘速度吧。你可以用工具组装台或合成站来升级工具。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEaQ.desc=镐子挖矿、锹挖坑，简直都慢得让人发狂。用红石强化你的匠魂镐子、斧头或者锹，提高些挖掘速度吧。你可以用工具组装台或合成站来升级工具。
 
 # Quest: Divine Rod of the Gods?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAF4A.name=§a§l天赐寻龙尺？
@@ -3468,7 +3468,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKMA.desc=制造晶体系列及以上电�
 
 # Quest: Mysterious...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKMQ.name=§d§l神秘……
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKMQ.desc=如果想要一些这种高度神秘的材料，你需要前往土卫二，收集到处散布的一些水晶并将其打碎。 或用铲子收集一些土卫二冰然后从中获取神秘水晶粉。 如果你需要神秘水晶碎片的话，通过高压釜即可将粉还原成晶体。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKMQ.desc=如果想要一些这种高度神秘的材料，你需要前往土卫二，收集到处散布的一些水晶并将其打碎。 或用锹收集一些土卫二冰然后从中获取神秘水晶粉。 如果你需要神秘水晶碎片的话，通过高压釜即可将粉还原成晶体。
 
 # Quest: Fusion Rocketry
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKVQ.name=§d§l火箭相关
@@ -4235,8 +4235,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKEg.name=§5§l§n自然荒芜之斧
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKEg.desc=无尽斧，永不磨损，能够立即砍倒整棵树。%n%n[note]想必一把升级强化之后的伐木斧肯定完全做不到。[/note]
 
 # Quest: Planet Eater
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKEw.name=§5§l§n星球吞噬之铲
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKEw.desc=无尽铲，永不磨损，能够一次挖掘16x16x16范围。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKEw.name=§5§l§n星球吞噬之锹
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKEw.desc=无尽锹，永不磨损，能够一次挖掘16x16x16范围。
 
 # Quest: Sword of the Cosmos
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKFA.name=§5§l§n寰宇支配之剑
@@ -5966,7 +5966,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIDg.desc=有了这些设备，你现在�
 
 # Quest: Long Distance Power Delivery
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIDw.name=长距离能量输送
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIDw.desc=没有法师想被限制在短时间飞行内。有了这个自动化魔法（Automagy）的尖塔，你就可以将魔法能量直接传输到你的奇术静力束具中。  想要获得正确的奇金块，你需要把9个奇金锭压缩成GT奇金块，然后用凿子将其凿成正确的种类。%n%n这个多方块结构需要Centivis才能运行。你可以使用2-6个奇术静力柱，额外的柱子用于扩展范围。给这个结构提供风之要素（Aer）的Centivis使其运行，它会接收能量（Potentia）源质并传输给飞行者。这个结构还接收风（Aer）和飞行（Volatus）源质，分别提升传输范围和传输速率。右键控制器的某一面来控制该面接收何种源质。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIDw.desc=没有法师愿意被短暂的飞行时间所限制。借助这座来自自动化魔法学派的尖塔，你可以将魔法能量直接传输到你的飞行束具上。若要获得正确的奇金块，将9个奇金锭压缩成GT奇金块，然后对该方块进行凿刻以得到正确的类型。%n%n这座多方块结构需要Centi-Vis才能运行。你可以使用2-6个奇术静力柱，额外的柱子用于扩展范围。为其提供Aer Centi-Vis即可运作，它还会接受Potentia源质并将其传输给飞行者。该结构还会接受Aer和Volatus源质，分别用于提升传输范围与传输速率。右键点击控制器的各个侧面，可以设定每一面接受哪种类型的源质。
 
 # Quest: Flying Like a Eag - I Mean Raven
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIEg.name=像鹰……我是说乌鸦一样飞
@@ -6311,7 +6311,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAG9w.desc=你的马甲可以配备一些�
 
 # Quest: "Oh, Magic" Armor
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHLw.name=“噢，魔法”装甲
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHLw.desc=铁木盔甲是一种魔法盔甲，会附有一些特殊的附魔。头盔附有水下速掘 I,靴子附有摔落保护 I,胸甲和护腿附有保护 I.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHLw.desc=铁木盔甲是一套带有特殊魔咒的魔法盔甲。头盔提供水下速掘，靴子提供摔落缓冲，胸甲和护腿则提供额外的保护。
 
 # Quest: Armor of the Dead
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHOA.name=灵魂护甲
@@ -10462,7 +10462,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ0g.name=向网络中导入源质
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ0g.desc=贴到奥术蒸馏器或者高级炼金炉的输出口。 如果无法正常工作的话，请连接管道到源质罐子，然后将源质输入总线贴到罐子上。 你终于可以摆脱那些眼神诡异的魔像了。
 
 # Quest: Centi-vis in your network
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ0w.name=你网络里的Centivis
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ0w.name=你网络里的Centi-Vis
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ0w.desc=你可以使用此设备将Vis中继器内的vis（CV）传输到另一个Vis中继器、奥术装配室或奥术合成终端。 总之，在Vis中继接口上放置Vis中继器（当然Vis中继器要通有CV），然后使用内存卡将此接口与另一设备链接。 如果链接的设备是另一个Vis中继接口，那么显然在另一侧也需要另一个Vis中继器。
 
 # Quest: Storing Essentia in Jars? Why, again?
@@ -11817,7 +11817,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIvQ.desc=小心，就像它的父母，�
 
 # Quest: Thaumium Dust
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIvg.name=奇金粉蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIvg.desc=虽然奇金锭本就很好做，但这种蜜蜂可以让你自动化地获取大量奇金锭。杂交时蜂箱下方需要放置一个奇金锭块。由伊甸蜂和灼热蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIvg.desc=虽然奇金本就很好做，但这种蜜蜂可以让你自动化地获取大量奇金。杂交时蜂箱下方需要放置一个奇金块。由伊甸蜂和灼热蜂杂交培育而来。
 
 # Quest: Skulking
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIvw.name=诡隐蜂
@@ -12315,11 +12315,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABAQ.desc=有一个非常方便的办法�
 
 # Quest: Infinite... Lava?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABAg.name=无限的……熔岩？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABAg.desc=好吧，它确实需要一点火之要素的Centivis。但是如果你将它做出来你就再也不需要考虑熔岩的问题了。 不过，这玩意可不便宜。（奇术秘典：奇术探险）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABAg.desc=好吧，它确实需要一点火之要素的Centivis。但是如果你将它做出来你就再也不需要考虑熔岩的问题了。 不过，这玩意可不便宜。（奇术秘典：奇术探索）
 
 # Quest: Infinite Water!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABAw.name=无限的水源！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABAw.desc=你的努力终于迎来了结果！你再也不用为了水源而发愁了。通过魔法你终于找到了一种获得无限水源的方法！（奇术秘典：奇术探险）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABAw.desc=你的努力终于迎来了结果！你再也不用为了水源而发愁了。通过魔法你终于找到了一种获得无限水源的方法！（奇术秘典：奇术探索）
 
 # Quest: Improved Armor: Samurai Style
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABIg.name=强化护甲：武士风格
@@ -12371,7 +12371,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAETQ.desc=你在宝箱中摸到了分割�
 
 # Quest: Cursed Earth
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAETw.name=诅咒之土
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAETw.desc=诅咒之土上会刷出强力的怪物，你可以跟它们大干一场，或者直接上床无视它们。 你可以用带有精准采集魔咒的铲子挖走诅咒之土。 这种被诅咒的土壤上面的刷怪速度很快，你可以将它们带到别的地方来建立你的刷怪装置。 另外，在原版刷怪笼下方放置一块诅咒之土，可使其无需玩家在附近也可以生成怪物。%n%n使用诅咒土在下界建造刷怪屋时，不良的设计会导致严重的TPS问题。%n%n确保诅咒土与下界不要产生一毛钱关系。比如你可以将其放置在大理石上，但大理石不能碰到任何下界相关物品（下界岩，下界砖等），且必须浮空。%n%n同时，诅咒土最大面积要限制在1区块以内，且与区块边缘需保持2格缓冲。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAETw.desc=诅咒之土上会刷出强力的怪物，你可以跟它们大干一场，或者直接上床无视它们。 你可以用带有精准采集魔咒的锹挖走诅咒之土。 这种被诅咒的土壤上面的刷怪速度很快，你可以将它们带到别的地方来建立你的刷怪装置。 另外，在原版刷怪笼下方放置一块诅咒之土，可使其无需玩家在附近也可以生成怪物。%n%n使用诅咒土在下界建造刷怪屋时，不良的设计会导致严重的TPS问题。%n%n确保诅咒土与下界不要产生一毛钱关系。比如你可以将其放置在大理石上，但大理石不能碰到任何下界相关物品（下界岩，下界砖等），且必须浮空。%n%n同时，诅咒土最大面积要限制在1区块以内，且与区块边缘需保持2格缓冲。
 
 # Quest: Silky Jewel
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEUA.name=精致的珠宝
@@ -12407,7 +12407,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFWQ.desc=每个奇术工艺的蕴魔石�
 
 # Quest: Just Tell Me What to Scan Already!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFtQ.name=告诉我要扫描什么！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFtQ.desc=不想再猜测什么物品含有什么要素？只想直接开始工作？那就扫描这些东西吧。第一组需要按顺序扫描。如果其中的某些物品无法扫描出结果，先尝试扫点别的（特别是第三组）。%n%n洒水壶%n火把%n煤%n草方块%n活板门%n箱子%n玻璃%n白骨方块%n鸡%n灵魂沙%n纸%n腐肉%n小麦%n燧石%n黑曜石%n%n灰云%n任意染料%n羊毛%n蜘蛛眼%n雪球%n牛奶%n原版锄%n原版镐%n箭%n原版护甲%n水银%n栅栏门%n铁粒%n金%n僵尸之脑%n末影珍珠%n黏液球%n任意腐化物；你可以往坩埚里塞满物品制造咒波黏浆，以生成奇术史莱姆（别在基地里这么干）%n任意要素的天域之华（小精灵的掉落物，也可以手撸节点）%n%n锌曜钢锭%n铂金属粉%n细铜导线%n磁铁矿粉%n钍粉%n猪%n下界岩%n金制护甲%n床%n拴绳%n恶魂之泪%n时钟%n水晶矩阵锭%n%n剩下5种要素只能通过要素合成/创造节点获取。可以尝试结合以下要素：%n%nCognitio（思维） + Ordo（秩序）%nCognitio（思维） + Vitium（腐化）%nVacuos（虚空） + Motus（移动）%nLux（光明） + Primordium（始源）%nHumanus（人类） + Iter（旅行）%n%n请注意，以上列表仅用于解锁要素，你可能还需要扫描一些特定物品（比如下界传送门），以解锁某些隐藏研究。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFtQ.desc=不想再猜测什么物品含有什么要素？只想直接开始工作？那就扫描这些东西吧。第一组需要按顺序扫描。如果其中的某些物品无法扫描出结果，先尝试扫点别的（特别是第三组）。%n%n洒水壶%n火把%n煤%n草方块%n活板门%n箱子%n玻璃%n白骨方块%n鸡%n灵魂沙%n纸%n腐肉%n小麦%n燧石%n黑曜石%n%n灰云%n任意染料%n羊毛%n蜘蛛眼%n雪球%n牛奶%n原版锄%n原版镐%n箭%n原版护甲%n水银%n栅栏门%n铁粒%n金%n僵尸之脑%n末影珍珠%n黏液球%n任意腐化物；你可以往坩埚里塞满物品制造咒波黏浆，以生成奇术史莱姆（别在基地里这么干）%n任意要素的天域之华（精灵的掉落物，也可以手撸节点）%n%n锌曜钢锭%n铂金属粉%n细铜导线%n磁铁矿粉%n钍粉%n猪%n下界岩%n金制护甲%n床%n拴绳%n恶魂之泪%n时钟%n水晶矩阵锭%n%n剩下5种要素只能通过要素合成/创造节点获取。可以尝试结合以下要素：%n%nCognitio（思维） + Ordo（秩序）%nCognitio（思维） + Vitium（腐化）%nVacuos（虚空） + Motus（移动）%nLux（光明） + Primordium（始源）%nHumanus（人类） + Iter（旅行）%n%n请注意，以上列表仅用于解锁要素，你可能还需要扫描一些特定物品（比如下界传送门），以解锁某些隐藏研究。
 
 # Quest: Warp Warnings
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG8g.name=扭曲警报
@@ -12474,11 +12474,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIEw.name=一切都很模糊？试试镜�
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIEw.desc=在你拥有了揭示之护目镜之后，奇术视界（Thaumic-Horizons）提供了多种有用的镜片。  这个镜片可以提供夜视效果。试试其他的吧。
 
 # Quest: BRRRRAAAAAAAIIIIIIINNNNNNNSSSSS
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIYg.name=脑脑脑脑脑脑脑脑脑脑脑脑脑子
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIYg.desc=自动化魔法非常巧妙，只有“聪明的”法师才需要研究它。制作一些水晶之脑并扫描它们，以解锁下一阶段。你会用到僵尸之脑，通常从凶险节点刷出的危险的红眼巨人僵尸身上收集而来。%n%n译者注：原标题为“BRRRRAAAAAAAIIIIIIINNNNNNNSSSSS”。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIYg.name=脑脑脑脑脑脑子子子子子子
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIYg.desc=自动化魔法对于“聪明”的法师接下来该做什么总是有点含糊其辞。制作一些水晶之脑并扫描它们，以解锁下一阶段。你会想用上至今收集的僵尸之脑，它们来自凶险节点生成的危险狂怒僵尸。
 
 # Quest: Gimme gimme gimme
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIYw.name=给我，给我，给我
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIYw.name=给我给我给我
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIYw.desc=贪婪珍珠是下一个你要互动的对象，以此来解锁自动化魔法的下一部分。制作一个贪婪珍珠，把一些东西扔到地上，然后拿着珍珠一遍又一遍地右键扔向那些物品，直到获得贪婪珍珠碎片，这会解锁更多研究项目。
 
 # Quest: It's Called the Thaumatorium, OK?
@@ -12616,7 +12616,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABCg.desc=由于这些杖柄可以容纳�
 
 # Quest: Best Wand Caps Ever...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABEA.name=史上最好的法杖杖端……
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABEA.desc=当然！奇金锭！ 还有什么东西能比这种神奇的金属能够更好地引导VIS呢？
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABEA.desc=当然是奇金！还有什么比……一种魔法金属更能传导Vis呢？
 
 # Quest: She Let Go
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABEQ.name=她放弃了
@@ -12627,7 +12627,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABEg.name=反应堆材料
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABEg.desc=这个东西挺有趣……也许我可以用它来作为法杖的控制装置。
 
 # Quest: Centi-vis
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABEw.name=Centivis
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABEw.name=Centi-Vis
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABEw.desc=许多高级机器需要提供VIS才可以让它们正常运转。 但是使用法杖来为机器提供VIS并不能达到预期的效果。 如果你能将撕开另一个维度的入口，并通过节点从中抽取能量怎么样？ 这样干§o应该§r不会出问题的对吧？ （奇术秘典奇术页面-掌控魔力）
 
 # Quest: Bring it Home
@@ -12639,8 +12639,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABFQ.name=法杖自动充能
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABFQ.desc=既然你找到了收集节点的方法。 那么再搞一个自动给法杖充能的装置怎么样？那不是很方便吗？ （奇术秘典奇术页面-法杖充能基座）
 
 # Quest: Centi-vis Stuff
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABFg.name=Centivis中继
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABFg.desc=你应该研究一些Centivis装置来传输和使用充能节点中的vis. （奇术秘典-奇术）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABFg.name=Centi-Vis相关物品
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABFg.desc=你真该给自己弄些Centi-Vis装置，用来传输和利用稳定节点中的Vis。（奇术秘典-奇术）
 
 # Quest: The Dark Realm
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABFw.name=黑暗的维度
@@ -12692,7 +12692,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABJQ.desc=要打断你的骨头！这些�
 
 # Quest: The Best of All?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABJg.name=这是最好的？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABJg.desc=很高的耐久，能携带大量的物品。奇金魔像被认为是“顶级”的魔像。不过你确定还有更好的魔像……%n%n注意：直接使用压缩机生产的奇金锭块无法用于炼金制作魔像，你需要使用凿子处理一下。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABJg.desc=很高的耐久，能携带大量的物品。奇金魔像被认为是“顶级”的魔像。不过你确定还有更好的魔像……%n%n注意：直接使用压缩机生产的奇金块无法用于炼金制作魔像，你需要使用凿子处理一下。
 
 # Quest: Essentia Item Storage
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABJw.name=源质物品存储
@@ -12716,7 +12716,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABKw.desc=一个一个去检查你的源�
 
 # Quest: Cleaning the Goo
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABLA.name=清理黏浆
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABLA.desc=如果你经常进行注魔，那么你肯定很讨厌注魔过程中产生的咒波黏浆。净化铲可以帮你清理这些咒波黏浆，所以在注魔过程中这可是一个必不可少的工具！（奇术秘典-伪经）%n%n§3实际上，如果你对所做的注魔有充分的准备的话，可以让这东西完全无用武之地。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABLA.desc=如果你经常进行注魔，那么你肯定很讨厌注魔过程中产生的咒波黏浆。净化之锹可以帮你清理这些咒波黏浆，所以在注魔过程中这可是一个必不可少的工具！（奇术秘典-伪经）%n%n§3实际上，如果你对所做的注魔有充分的准备的话，可以让这东西完全无用武之地。
 
 # Quest: One Does Not Simply...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABLQ.name=都不简单
@@ -12800,7 +12800,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAH5g.desc=不想带着末影箱子然后�
 
 # Quest: A Soul-ution For Warp
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHUw.name=净化你的灵魂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHUw.desc=奇术探险的灵魂火盆会存储你的永久扭曲。%n%n只要有火之要素的Centivis并从下方供应的死亡（Mortuus）源质，灵魂火盆就会一直工作，即使你到了其他维度。把它关闭或是供能不足，所有扭曲就会重新回到你的体内，所以要当心。%n%n存储扭曲也有一个缺点-咒波。你需要想个办法来解决这个问题。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHUw.desc=奇术探索的灵魂火盆会储存你的永久扭曲。%n%n只要在它下方持续供给Ignis Centi-Vis与Mortuus源质，灵魂火盆就会一直工作，即便你身处其他维度也不例外。一旦关闭或能量耗尽，所有储存的扭曲都会重新灌回你体内，因此要多加小心。%n%n收容扭曲确实有个小缺点——腐化。你得想办法阻止它。
 
 # Quest: Wand Enhancements
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHyA.name=法杖强化
@@ -12876,7 +12876,7 @@ betterquesting.quest.Jph4U5ZRTDifVbmAKCp1ug.desc=§5§l注魔种子§r 是生长
 
 # Quest: ...or are they?
 betterquesting.quest.LIZCdBLfQquQpULGmFDixw.name=……还是？
-betterquesting.quest.LIZCdBLfQquQpULGmFDixw.desc=这对杖端比奇金锭还要更好！
+betterquesting.quest.LIZCdBLfQquQpULGmFDixw.desc=这对杖端比奇金还要更好！
 
 # Quest: Dynamism Tablets
 betterquesting.quest.PFguzsBlTrKLXNv9miH-xg.name=活化工具台
@@ -12968,15 +12968,15 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABQg.name=永不磨损的镐
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABQg.desc=用新金属打造的镐永远不会损坏，并且可以更容易的获得高等级的魔咒。不过有什么让你觉得可以更进一步……
 
 # Quest: Unbreakable Shovel
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABQw.name=永不磨损的铲
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABQw.desc=用新金属打造的铲永远不会损坏，并且可以更容易的获得高等级的魔咒。不过有什么让你觉得可以更进一步……
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABQw.name=永不磨损的锹
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABQw.desc=用新金属打造的锹永远不会损坏，并且可以更容易的获得高等级的魔咒。不过有什么让你觉得可以更进一步……
 
 # Quest: Unleashed the Power - Sword
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABRA.name=释放力量-剑
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABRA.desc=为了让你的新工具更加有效率，你需要释放隐藏在其中的力量。这可能很困难，但是值得你付出努力！
 
 # Quest: Unleashed the Power - Shovel
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABRQ.name=释放力量-铲
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABRQ.name=释放力量-锹
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABRQ.desc=为了让你的新工具更加有效率，你需要释放隐藏在其中的力量。这可能很困难，但是值得你付出努力！
 
 # Quest: Unleashed the Power - Axe
@@ -13110,7 +13110,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXg.desc=法杖核心：震击将发射�
 
 # Quest: Trade Offer
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXw.name=来点公平交换？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXw.desc=法杖核心：更替能够使用玩家物品栏中的方块替换世界中的方块。按住 Shift 键并右键单击一个方块，即可将该方块选定为目标方块。然后，左键单击其他方块即可将其替换为选定的目标方块。右键单击将转换连续 5x5x5 区域中的相同露天方块（至少有一面接触了空气），这可能会穿透薄墙或进入洞穴，所以要小心。这对于升级 EBF 线圈或更换其他不易破坏的方块（例如黑曜石）非常有用！它不能用于破坏或放置带有实体的方块，例如箱子。%n%n[note]这个核心可以在核心镶饰台进行以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5增广§r：每升一级，每个方向的最大范围扩大 1 个方块%n§5瑰宝§r（3 级）：与原版“时运”类似%n§5匠心§r（3 级）：允许使用“Misc Wand Toggle”按键绑定调整核心的工作范围。按住Shift和“Misc Wand Toggle”按键可以让你选择横向或者纵向或者一起调整。升级还会将工作区域更改为平面，因此请务必在进行该升级之前测试此升级%n§5丝绸之触§r（5 级）：与原版精准采集类似。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXw.desc=法杖核心：等价交换能够将世界中的方块与玩家物品栏中的方块进行替换。按住Shift右键点击方块，可使核心与该方块共鸣共鸣后，左键点击单个方块会将其替换为替代方块。右键点击则会将一片连续的5x5x5区域内、至少有一面接触空气的同类方块全部替换。该效果可以穿过薄墙或进入洞穴，因此请务必小心。它非常适合用来升级工业高炉线圈，或替换黑曜石等难以破坏的方块！但它无法用于破坏或放置箱子等方块实体。%n%n[note]这个核心可以在核心镶饰台进行以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5增广§r：每升一级，各个方向的最大范围扩展1格%n§5瑰宝§r（3 级）：效果等同于原版时运%n§5匠心§r（3 级）：允许使用“法杖杂项切换”按键调整核心的工作范围。按住Shift和“法杖杂项切换”按键可更改被修改的坐标轴。此升级还会将作用区域变为一个平面，因此请务必在进行该升级之前测试此升级%n§5丝绸之触§r（5 级）：效果等同于原版精准采集
 
 # Quest: Snowball Fight!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYA.name=打雪仗！
@@ -13118,7 +13118,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYA.desc=法杖核心：寒霜，将发�
 
 # Quest: Magical Base Defense
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYQ.name=用魔法保护你的基地
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYQ.desc=法杖核心：守护，可以用来创造“守护方块”。使用一根法杖或权杖右击需要保护的方块，就可以施加守护。这会使方块无法被其他玩家破坏或对其做出更不恰当的行为，直到通过用法杖再次右击它来解除守护。如果你试图对着玻璃使用守护核心，它会破坏玻璃。另有一种被称为守卫者玻璃的方块，请查找“奥术守护”研究。你也无法对实体方块（如GT机器）使用守护核心。请注意，只有对方块进行守护的玩家才能将其保护状态取消。%n%n在手持装有该核心的法杖时，自己守护过的方块会出现一个边框，在其他时候，守护方块与原方块的显示效果无异。守护方块是[note]完全坚不可摧[/note]的，当所有者或其他玩家试图打破它时，会产生类似于符文阻挡的粒子效果。此外，守护方块将失去其自身的特性，例如：受保护的重力方块（沙子和沙砾等）将不再掉落，受保护的草方块上将不再长草，在受保护的浮冰上行走将不会打滑等。守护方块不会受到红石和活塞等外部影响。 破坏守护方块的唯一方法是通过所有者使用手中的法杖右键单击其本身。%n%n[note]特别注意：受守护的方块会发光。大量受保护的方块会造成不小的卡顿。[/note]%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5匠心§r（2级）：允许使用“Misc Wand Toggle”按键绑定调整核心的工作范围。潜行时“Misc Wand Toggle”按键可以让你选择沿某个坐标轴调整范围。基础最大范围为7x7x7%n§5增广§r（需要§5匠心§r升级）§r：每级将匠心升级各方向的最大范围扩展一个方块。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYQ.desc=法杖核心：守护，可以用来创造“守护方块”。使用一根法杖或权杖右击需要保护的方块，就可以施加守护。这会使方块无法被其他玩家破坏或对其做出更不恰当的行为，直到通过用法杖再次右击它来解除守护。如果你试图对着玻璃使用守护核心，它会破坏玻璃。另有一种被称为守卫者玻璃的方块，请查找“奥术守护”研究。你也无法对实体方块（如GT机器）使用守护核心。请注意，只有对方块进行守护的玩家才能将其保护状态取消。%n%n在手持装有该核心的法杖时，自己守护过的方块会出现一个边框，在其他时候，守护方块与原方块的显示效果无异。守护方块是[note]完全坚不可摧[/note]的，当所有者或其他玩家试图打破它时，会产生类似于符文阻挡的粒子效果。此外，守护方块将失去其自身的特性，例如：受保护的重力方块（沙子和沙砾等）将不再掉落，受保护的草方块上将不再长草，在受保护的浮冰上行走将不会打滑等。守护方块不会受到红石和活塞等外部影响。 破坏守护方块的唯一方法是通过所有者使用手中的法杖右键单击其本身。%n%n[note]特别注意：受守护的方块会发光。大量受保护的方块会造成不小的卡顿。[/note]%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5匠心§r（2级）：允许使用“法杖杂项切换”按键绑定调整核心的工作范围。潜行时“法杖杂项切换”按键可以让你选择沿某个坐标轴调整范围。基础最大范围为7x7x7%n§5增广§r（需要§5匠心§r升级）§r：每级将匠心升级各方向的最大范围扩展一个方块。
 
 # Quest: Keep it Away from Bags of Holding
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYg.name=远离次元袋
@@ -13896,8 +13896,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABsg.name=约束工具：镐
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABsg.desc=采矿从未如此简单。只需手持此工具右键，所有石头都消失了！ 像所有约束工具一样，它使用了大量的LP。%n%n[note]当心别掉进熔岩！[/note]
 
 # Quest: Bound Tools: Shovel
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABsw.name=约束工具：铲
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABsw.desc=有没有想过清理一大片有泥土、砾石和沙子的地形？为什么不让魔鬼去做呢？这个铲子，充满了恶魔的灵魂，将通过你的意志释放力量。但是要警告：你要召唤的恶魔是饥渴的，而且使用它将消耗很多LP，所以确保你的LP足够充足！%n%n[note]不会挖掘你的下方。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABsw.name=约束工具：锹
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABsw.desc=有没有想过清理一大片有泥土、砾石和沙子的地形？为什么不让魔鬼去做呢？这把锹，充满了恶魔的灵魂，将通过你的意志释放力量。但是要警告：你要召唤的恶魔是饥渴的，而且使用它将消耗很多LP，所以确保你的LP足够充足！%n%n[note]不会挖掘你的下方。[/note]
 
 # Quest: Bound Tools: Axe
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABtA.name=约束工具：斧
@@ -14357,7 +14357,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALIw.name=杀戮时刻（熔岩怪物）
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALIw.desc=有熔岩的地方，它们到处都是，还会用火球射你。%n从空中用弓箭或弩射杀，它们就是活靶子。
 
 # Quest: Time to Kill (Wisp)
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALJA.name=杀戮时刻（小精灵）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALJA.name=杀戮时刻（精灵）
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALJA.desc=它们会在下界的任何地方出现，同时也有刷怪笼。由于它们的移动速度不慢而且体积较小，所以远程射击可能较为困难。
 
 # Quest: Time to Kill (Nitro Creeper)
@@ -14721,7 +14721,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFWg.desc=奥术灯创造了额外的光�
 
 # Quest: Pimp Your Wand Focus
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFZg.name=升级你的法杖核心
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFZg.desc=核心镶饰台需要经验等级和Centivis以升级核心。每个核心可以升级五次，每次升级的经验消耗等级增加8，Centivis消耗翻倍。%n%n大部分核心均可在任意等级附加“节俭”升级（每级降低10%%Vis消耗）或者“效能”升级（提升核心伤害或者增强非伤害效果）。拥有范围效果的核心（比如法杖核心：更替）可附加“增广”升级，通常使其作用范围在各个方向都扩大一格。某些升级只能在某些级别应用（通常仅在级别3或5），也有一些升级有前置需求。更多核心升级与其效果请查阅“来关注法杖核心&电力魔法工具吧！”章节。%n%n若需要重置升级，你可以在解锁了研究“核心祛魔”后在核心镶饰台中移除升级。它甚至能返还部分经验值！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFZg.desc=核心镶饰台需要经验等级和Centi-Vis才能升级核心。每个核心总共可以升级五次，每次升级的经验消耗等级增加8，Vis消耗翻倍。%n%n大部分核心均可在任意等级附加“节俭”升级（每级降低10%%Vis消耗）或者“效能”升级（增加造成的伤害；如果核心不造成伤害，则以其他方式强化核心）。拥有范围效果的核心（比如法杖核心：等价交换）可附加“增广”升级，通常使其作用范围在各个方向都扩大一格。某些升级只能在某些等级应用（通常是3或5级），也有一些升级有前置需求。有关核心升级及其效果的更多信息，请参阅“来关注法杖核心&电力魔法工具吧！”章节中的核心条目。%n%n如果你后悔过去的决定，在解锁了“核心祛魔”研究后，你可以在核心镶饰台中移除升级。它甚至还会返还部分经验！
 
 # Quest: Mallard Rust Smelly
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFiA.name=§9§l炖屎炉
@@ -15061,7 +15061,7 @@ betterquesting.quest.XKKP2E5ORG-ju42dSDd3sw.desc=为了压缩出无尽催化剂�
 
 # Quest: Matter Manipulator MKI
 betterquesting.quest.Y4bRCOWFTgyxdTJXWXjFfA.name=§9§l物质操纵者 MK-I
-betterquesting.quest.Y4bRCOWFTgyxdTJXWXjFfA.desc=MKI版本是你真正开始利用物质操纵者潜能的起点。它具有§264格§r的方块作用范围和§264方块/秒§r的速度限制。%n%n与其原型机不同，它有§5§l3种模式§r供你使用：%n%n- §5§l几何模式§r：以可选且可配置的形状放置标准方块。%n%n- §5§l线缆模式§r：允许你以直线方式放置AE与GT的线缆及管道（并自动连接它们）。%n%n- §5§l替换模式§r：允许你大面积替换方块，其功能类似于奇术工艺的法杖核心：更替。%n%n此外，MK-I版本现在可以连接到你的AE网络，以实现物品与液体的自动传输。你可在安全终端中链接该工具，并在无线信号范围内使用它。%n%n当方块等被放置进世界中时，工具将按以下顺序从库存中§l提取§r：%n1 - ME系统%n2 - 玩家物品栏%n3 - 上行链路§r%n%n当方块等从世界中被移除时，工具将按以下顺序将物品§l存入§r库存：%n1 - ME系统%n2 - 上行链路%n3 - 玩家物品栏%n4 - 直接扔出（仅物品）%n%n[note]该型号默认已具备移除方块的能力，因此无需再安装额外的挖掘升级。[/note]
+betterquesting.quest.Y4bRCOWFTgyxdTJXWXjFfA.desc=MKI版本是你真正开始利用物质操纵者潜能的起点。它具有§264格§r的方块作用范围和§264方块/秒§r的速度限制。%n%n与其原型机不同，它有§5§l3种模式§r供你使用：%n%n- §5§l几何模式§r：以可选且可配置的形状放置标准方块。%n%n- §5§l线缆模式§r：允许你以直线方式放置AE与GT的线缆及管道（并自动连接它们）。%n%n- §5§l替换模式§r：允许你大面积替换方块，其功能类似于奇术工艺的法杖核心：等价交换。%n%n此外，MK-I版本现在可以连接到你的AE网络，以实现物品与液体的自动传输。你可在安全终端中链接该工具，并在无线信号范围内使用它。%n%n当方块等被放置进世界中时，工具将按以下顺序从库存中§l提取§r：%n1 - ME系统%n2 - 玩家物品栏%n3 - 上行链路§r%n%n当方块等从世界中被移除时，工具将按以下顺序将物品§l存入§r库存：%n1 - ME系统%n2 - 上行链路%n3 - 玩家物品栏%n4 - 直接扔出（仅物品）%n%n[note]该型号默认已具备移除方块的能力，因此无需再安装额外的挖掘升级。[/note]
 
 # Quest: Universal Collapser
 betterquesting.quest.ZUdnzN4GSxmaxY7xZIgNTg.name=§4§l§n宇宙坍缩者

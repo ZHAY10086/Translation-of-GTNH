@@ -2,7 +2,7 @@ tcneiadditions.aspect_from_itemstack.title=物品中的要素
 tcneiadditions.aspect_from_itemstack.still_load=正在加载……（%s/%s）
 tcneiadditions.aspect_combination.title=要素组合
 
-tcneiadditions.research.missing=合成此物品所需的研究还未完成
+tcneiadditions.research.missing=你尚未完成合成此物品所需的研究
 tcneiadditions.research.researchName=研究
 tcneiadditions.research.researchName_rod=杖柄研究
 tcneiadditions.research.researchName_cap=杖端研究
@@ -30,6 +30,6 @@ tcneiadditions.config.general=常规
 
 tcneiadditions.config.general.showLockedRecipes=显示未解锁配方
 tcneiadditions.config.general.showLockedRecipes.tooltip=即使对应研究尚未完成，也显示配方
-tcneiadditions.config.general.showInstabilityNumber=显示注魔不稳定度
-tcneiadditions.config.general.showInstabilityNumber.tooltip=显示注魔的不稳定度
+tcneiadditions.config.general.showInstabilityNumber=显示不稳定度数值
+tcneiadditions.config.general.showInstabilityNumber.tooltip=显示注魔的不稳定度数值
 tcneiadditions.config.general.showResearchKey=显示研究的键名

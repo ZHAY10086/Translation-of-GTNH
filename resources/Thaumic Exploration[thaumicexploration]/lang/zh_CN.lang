@@ -46,7 +46,7 @@ item.thaumicexploration:discountRing:5.name=混沌指环
 tc.aspect.Necromantic Energy=亡灵的力量
 
 ----Creative Tab----
-itemGroup.thaumicExploration=奇术探险
+itemGroup.thaumicExploration=奇术探索
 
 ----Death Messages----
 death.attack.witherMask=%1$s因%2$s枯萎了
@@ -175,7 +175,7 @@ tile.thaumicexploration:autoSorter.name=自动分拣器
 te.researchPrefix=[TX]
 tc.research_category.TAINT=腐化技艺
 tc.research_category.NECROMANCY=死灵学
-tc.research_category.TX=奇术探险
+tc.research_category.TX=奇术探索
 
 --Oblivion Jar
 te.name.TRASHJAR=泯灭之罐

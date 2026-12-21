@@ -5,15 +5,15 @@ tooltip.wawla.leggings=护腿
 tooltip.wawla.chestplate=胸甲
 tooltip.wawla.helmet=头盔
 tooltip.wawla.item=物品
-tooltip.wawla.owner=主人
-tooltip.wawla.jumpStrength=跳跃力
+tooltip.wawla.owner=所有者
+tooltip.wawla.jumpStrength=跳跃力度
 tooltip.wawla.speed=速度
 tooltip.wawla.canHarvest=可采集
-tooltip.wawla.toolType=所需工具
+tooltip.wawla.toolType=正确工具
 tooltip.wawla.yes=是
 tooltip.wawla.no=否
 tooltip.wawla.burnTime=燃烧时间
-tooltip.wawla.seconds=秒
+tooltip.wawla.seconds=剩余秒数
 tooltip.wawla.input=烧制物品
 tooltip.wawla.output=成品
 tooltip.wawla.fuel=燃料
@@ -27,13 +27,13 @@ tooltip.wawla.lightLevel=亮度等级
 tooltip.wawla.sit=待命
 tooltip.wawla.birth=产仔冷却时间
 tooltip.wawla.age=成年期	
-tooltip.wawla.tooltype.shovel=铲
+tooltip.wawla.tooltype.shovel=锹
 tooltip.wawla.tooltype.pickaxe=镐
 tooltip.wawla.tooltype.axe=斧
 tooltip.wawla.armorprot=保护
 tooltip.wawla.armor=护甲值
 tooltip.wawla.progress=工作时间
-tooltip.wawla.missingEnch=未找到这种附魔的描述. 
+tooltip.wawla.missingEnch=未找到此魔咒的描述。
 tooltip.wawla.tnt.fuse=爆炸时间
 tooltip.wawla.profession=职业
 tooltip.wawla.unknownplayer=未知玩家
@@ -43,7 +43,7 @@ tooltip.wawla.resistance=爆炸抗性
 tooltip.wawla.enchPower=附魔点数
 
 #Fixed/Missing Strings
-tile.null.name=未命名方块,请报告给作者.
+tile.null.name=未命名方块，请向模组作者报告。
 entity.ItemFrame.name=物品展示框
 
 #Vanilla Module Options
@@ -78,30 +78,30 @@ option.wawla.info.showHardness=是否显示方块硬度?
 option.wawla.info.showResistance=是否显示爆炸抗性?
 
 #Vanilla Enchantment Descriptions
-description.enchantment.protect.all=该附魔减少装备者从诸多伤害源获得的伤害.它可以与火焰保护和摔落保护这样的附魔叠加,但它减少的伤害也是有限的. 该附魔能用于所有种类的护甲.
-description.enchantment.protect.fire=该附魔减少装备者从火源获得的伤害,如火,烈焰人和熔岩.也会减少玩家着火的时间.能用于所有种类的护甲.
-description.enchantment.protect.fall=该附魔减少装备者从摔落获得的伤害,也会减少使用末影珍珠时的伤害.仅用于靴子.
-description.enchantment.protect.explosion=该附魔减少装备者从爆炸获得的伤害,如TNT或苦力怕.它也会减弱爆炸的冲击效果.能用于所有种类的护甲.
-description.enchantment.protect.projectile=该附魔减少装备者从弹射物获得的伤害,如箭矢和火焰弹.能用于所有种类的护甲.
-description.enchantment.oxygen=该附魔改善了装备者在水下的视野.每级也会额外增加15秒水下呼吸时间.每级也会增加1秒窒息伤害的间隔时间.仅用于头盔.
-description.enchantment.waterWorker=该附魔提升了装备者在水下破坏方块的速度.仅用于头盔.
-description.enchantment.thorns=该附魔每级会增加15%使攻击装备者的怪物受到1.5心到2心反伤的几率.能用于所有种类的护甲.
-description.enchantment.damage.all=该附魔每级增加物品1.25的额外伤害.可用于许多工具,但主要用于剑.
-description.enchantment.damage.undead=该附魔每级增加2.5对亡灵生物造成的伤害,如骷髅射手,僵尸和凋灵.可用于许多工具,但主要用于剑.
-description.enchantment.damage.arthropods=该附魔每级增加2.5对以蜘蛛为基础的怪物的伤害,如蜘蛛,洞穴蜘蛛,蠹虫和末影螨.可用于许多工具,但主要用于剑.
-description.enchantment.knockback=该附魔使被击中的生物从玩家面前击退.仅用于剑.
-description.enchantment.fire=该附魔时会引燃被攻击的生物.初始3点火焰伤害,之后每级增加4点.仅用于剑.
-description.enchantment.lootBonus=该附魔使生物掉落更多物品.最多掉落数每级增加1个.稀有物掉落率增加3%,之后每级增加0.5%.仅用于剑.
-description.enchantment.digging=该附魔使方块被破坏的速度增加30%/69%/120%/186%/271%.加速效果只有在采集正确的方块时才有效.可用于镐,铲,斧和剪刀.
-description.enchantment.untouching=该附魔使原本不能获取的方块变得可以获取,如冰,草方块和原矿.可用于镐,铲,斧和剪刀.
-description.enchantment.durability=该附魔会增加工具或护甲的平均耐久.可用于游戏中几乎所有拥有耐久度的物品.如打火石,鱼竿,所有的护甲和工具.
-description.enchantment.lootBonusDigger=该附魔使特定方块有几率成倍掉落物品.成功率会降低而掉落量会增加.成功率33%/25%/20%同时掉落倍数2/3/4.对于掉落多物品的方块,如西瓜,最大掉落量每级增加1.沙砾掉落燧石的几率依次为14%/25/100%.可用于镐,铲和斧.
-description.enchantment.arrowDamage=该附魔每级会提升25%弓箭造成的伤害.数值精度为半颗心.仅对弓有效.
-description.enchantment.arrowKnockback=该附魔会使怪物在被射中时击退一段距离.仅对弓有效.
-description.enchantment.arrowFire=该附魔会在箭发射时点燃它,同时引燃击中的目标.火箭只会影响到生物,玩家和tnt方块.仅对弓有效.
-description.enchantment.arrowInfinite=该附魔使得箭在射出去时不会被消耗.需要玩家身上至少带着一只箭.仅对弓有效.
-description.enchantment.lootBonusFishing=该附魔每级会增加1%玩家获得宝物的几率.该附魔仅对鱼竿有效.
-description.enchantment.fishingSpeed=该附魔每级会减少5秒鱼咬钩的间隔时间.每级也会增加1%钓到垃圾和宝物的几率.
+description.enchantment.protect.all=该魔咒可减少穿戴者受到的多种伤害来源造成的伤害。它可以与Fire Resistance、摔落缓冲等魔咒叠加，但伤害减免量存在上限。该魔咒可适用于所有盔甲类型。
+description.enchantment.protect.fire=该魔咒可减少火焰、烈焰人和熔岩等火焰来源造成的伤害。该魔咒还能缩短穿戴者身上的着火时间。该魔咒可适用于所有盔甲类型。
+description.enchantment.protect.fall=该魔咒可减少摔落时受到的伤害，还能减少使用末影珍珠时受到的伤害。该魔咒仅适用于靴子。
+description.enchantment.protect.explosion=该魔咒能减少受到爆炸（如TNT或苦力怕）造成的伤害，同时还能减少爆炸造成的击退。该魔咒可适用于所有盔甲类型。
+description.enchantment.protect.projectile=该魔咒可减少弹射物（如箭矢和火焰弹等）造成的伤害。该魔咒可适用于所有盔甲类型。
+description.enchantment.oxygen=该魔咒能改善佩戴者在水中时的视野。每级该魔咒还会使佩戴者的空气总量增加15秒。窒息伤害的间隔时间也会每级增加1秒。该魔咒仅适用于头盔。
+description.enchantment.waterWorker=该魔咒可提升佩戴者在水下的方块破坏速度。该魔咒仅适用于头盔。
+description.enchantment.thorns=该魔咒每提升一级，就有15%的概率对伤害穿戴者的生物造成半颗心到两颗心的伤害。该魔咒适用于所有护甲类型。
+description.enchantment.damage.all=该魔咒每级使物品的伤害提高1.25点。该魔咒可适用于多种工具类型，但主要适用于剑。
+description.enchantment.damage.undead=该魔咒使对骷髅、僵尸和凋灵等亡灵生物造成的伤害每级提高2.5点。该魔咒可适用于多种工具类型，但主要适用于剑。
+description.enchantment.damage.arthropods=该魔咒使对蜘蛛、洞穴蜘蛛、蠹虫和末影螨等“蜘蛛”类生物造成的伤害每级提高2.5点。该魔咒可适用于多种工具类型，但主要适用于剑。
+description.enchantment.knockback=该魔咒会使被击中的生物被击退，远离玩家。该魔咒仅适用于剑。
+description.enchantment.fire=该魔咒会使被击中的生物着火。目标会受到3点火焰伤害，此后魔咒每提升一级，额外增加4点火焰伤害。该魔咒仅适用于剑。
+description.enchantment.lootBonus=该魔咒会使生物掉落更多战利品。每提升一级，掉落战利品的最大数量增加1。稀有掉落物的概率增加3%，之后每提升一级再额外增加0.5%。该魔咒仅适用于剑。
+description.enchantment.digging=该魔咒可使方块被破坏的速度提升30%/69%/120%/186%/271%。要触发此效果，必须用工具挖掘对应的方块。该效果适用于镐、锹、斧和剪刀。
+description.enchantment.untouching=该魔咒使通常无法获得的方块变得可以获取，例如冰、草方块和矿石方块。此魔咒可适用于镐、锹、斧和剪刀。
+description.enchantment.durability=该魔咒可提高工具或盔甲的平均耐久度。只要物品具有耐久度，此效果几乎可应用于游戏中的任何物品，例如打火石、鱼竿、所有类型的盔甲和工具。
+description.enchantment.lootBonusDigger=该魔咒使某些方块有机会掉落双倍数量的物品。每提升一级，可触发的掉落倍率选项会增多；触发概率会降低，但掉落倍率会提高。对应2/3/4倍掉落时，概率分别为33%/25%/20%。对于西瓜等会掉落多个物品的方块，每级会使最大掉落数量增加1。砂砾掉落燧石的概率也会提高，分别为14%/25%/100%。该魔咒可适用于镐、锹和斧。
+description.enchantment.arrowDamage=该魔咒使弓造成的伤害提高25% * (等级 + 1)。伤害四舍五入到最近的半颗心。该魔咒仅适用于弓。
+description.enchantment.arrowKnockback=该魔咒会使被击中的生物被击退，远离玩家。该魔咒适用于弓。
+description.enchantment.arrowFire=该魔咒会使射出的箭矢着火。被击中的生物也会着火。这种火焰只会影响生物、玩家和TNT方块。该魔咒仅适用于弓。
+description.enchantment.arrowInfinite=该魔咒可防止射出的箭被消耗。此效果要求玩家物品栏中至少有一支箭。该魔咒仅适用于弓。
+description.enchantment.lootBonusFishing=该魔咒每级可使玩家钓鱼时获得宝藏的几率提高1%。该魔咒仅适用于鱼竿。
+description.enchantment.fishingSpeed=该魔咒每级可使鱼咬钩所需的时间减少5秒，同时每级使获得垃圾和宝藏的概率提高1%。
 
 #Jewelrycraft Tooltips
 tooltip.wawla.jewelry.molten=融化的
@@ -126,13 +126,13 @@ option.wawla.tinkers.showFurnace=是否显示半砖熔炉内容物?
 option.wawla.tinkers.showBurnTime=是否显示燃烧时间?
 
 #AquaCulture Enchantment Descriptions
-description.enchantment.aquacultureAppealing=该附魔给予玩家充足的时间来捕鱼.
-description.enchantment.aquacultureBarbedHook=该附魔会提升玩家捕鱼成功率.
-description.enchantment.aquacultureDoubleHook=该附魔使玩家能一次性获得更多鱼或宝物.
-description.enchantment.aquacultureHeavyLine=该附魔是玩家能捕获更大更重的鱼.
-description.enchantment.aquacultureLongCast=该附魔让鱼钩(浮标)扔得更远.
-description.enchantment.aquacultureMagnetic=该附魔让玩家有更大的几率捕到鱼.
-description.enchantment.aquacultureShortCast=该附魔让鱼钩(浮标)扔得更近.
+description.enchantment.aquacultureAppealing=该魔咒可让玩家有更充裕的时间钓上鱼。
+description.enchantment.aquacultureBarbedHook=该魔咒会提高玩家钓上鱼的几率。
+description.enchantment.aquacultureDoubleHook=该魔咒可让玩家可以钓到不止一条鱼或战利品。
+description.enchantment.aquacultureHeavyLine=该魔咒可让玩家能钓到更大、更重的鱼。
+description.enchantment.aquacultureLongCast=该魔咒可让钓竿的鱼钩（浮标）能抛得更远。
+description.enchantment.aquacultureMagnetic=该魔咒会提高玩家钓到鱼的几率。
+description.enchantment.aquacultureShortCast=该魔咒块可让钓竿的鱼钩（浮标）抛得更近。
 
 #Pixelmon Tooltips
 tooltip.wawla.pixelmon.male=雄
@@ -186,25 +186,25 @@ option.wawla.thaumcraft.pedestalItem=是否显示基座物品?
 option.wawla.thaumcraft.deconAspect=是否显示解构要素?
 
 #Artifice Enchantment Descriptions
-description.enchantment.artifice.invisible=An armour enchantment which makes the equipped piece of armour look invisible.
-description.enchantment.artifice.soulstealing=A weapon enchantment that causes mobs to drop additional experience points. Higher levels causes the amount of exp to increase.
-description.enchantment.artifice.resistance=An armour enchantment which provides protection from magical damage and wither damage. Higher levels offer better resistance.
+description.enchantment.artifice.invisible=一种盔甲魔咒，可使装备的盔甲看起来隐形。
+description.enchantment.artifice.soulstealing=一种武器魔咒，使生物掉落额外的经验值。等级越高，经验值越多。
+description.enchantment.artifice.resistance=一种盔甲魔咒，可提供对魔法伤害和凋零伤害的防护。等级越高，抗性越高。
 
 #Thaumcraft Enchantment Descriptions
-description.enchantment.repair=使物品随着时间的推移修复耐久。此附魔有两个等级，第二级以更快的速度恢复耐久。此附魔可用于武器、法杖核心和别的工具，但不包括剪刀。
-description.enchantment.haste=移动速度提升。此附魔有三个等级，速度依次递增。
-description.enchantment.potency=提升法术效果。此附魔有三个等级，提升效果依次递增。此附魔只能用于法杖核心并且根据核心的类型提升不同的效果。
-description.enchantment.frugal=降低使用法杖核心消耗的Vis数量。此附魔有三个等级，减免效果依次递增。此附魔只能用于法杖核心。
-description.enchantment.wandfortune=此附魔很像时运附魔，能够在采集物品时增加产量，此附魔有三个等级，获得额外产量几率依次递增。此附魔只能用于法杖核心。
+description.enchantment.repair=使物品随时间恢复耐久度。该魔咒有两个等级，第二等级恢复耐久度的速度更快。该魔咒可适用于武器、法杖核心和别的工具，但剪刀除外。
+description.enchantment.haste=提高移动速度。该魔咒共有三个等级，每级都会提升给予的速度加成。
+description.enchantment.potency=提升法术强度。该魔咒有三个等级，每一级都会提高所施放法术的强度。该魔咒仅适用于法杖核心，且根据所使用的核心不同，效果也可能有所差异。
+description.enchantment.frugal=降低使用法杖核心消耗的Vis量。该魔咒有三个等级，每提升一级都会带来更大的消耗减免。此魔咒仅适用于法杖核心。
+description.enchantment.wandfortune=该魔咒与时运魔咒十分相似，能让掉落物品的方块产出更多。该魔咒共有三个等级，每一级都会提高获得额外产出的概率。该魔咒仅适用于法杖核心。
 
 #Thaumic Tinkerer Enchantment Descriptions
-description.enchantment.ttinkerer:slowFall=此附魔会使穿戴者的掉落速度降低，相应减少掉落伤害，但不能免疫掉落伤害。此附魔可用于靴子。
-description.enchantment.ttinkerer:ascentBoost=此附魔会使穿戴者比正常情况跳得高得多. 此附魔可用于护腿.
-description.enchantment.ttinkerer:pounce=此附魔会使玩家在空中时攻击力上升. 此附魔仅能用于护腿.
-description.enchantment.ttinkerer:shockwave=此附魔会使你掉落时对附近的实体造成伤害。若穿戴有降低掉落伤害的物品，此效果将会被削弱。
-description.enchantment.ttinkerer:autoSmelt=当用于工具时，此附魔会使破坏木制品速度更快。此效果将会使工具消耗双倍耐久。
-description.enchantment.ttinkerer:tunnel=当用于工具时，此附魔会提升沿直线挖掘方块时的效率。
-description.enchantment.ttinkerer:shatter=当用于工具时，此工具将显著提升挖掘坚硬方块的速度。
+description.enchantment.ttinkerer:slowFall=该魔咒会使穿戴者的下落速度变慢，并减少摔落伤害，但不会完全抵消。该魔咒可适用于靴子。
+description.enchantment.ttinkerer:ascentBoost=该魔咒能让穿戴者跳得比平时高得多。该魔咒可适用于护腿。
+description.enchantment.ttinkerer:pounce=该魔咒会提升玩家处于空中时的攻击力。该魔咒仅适用于护腿。
+description.enchantment.ttinkerer:shockwave=该魔咒会让你在下落时对附近的实体造成伤害。减少摔落伤害的物品会削弱此效果。
+description.enchantment.ttinkerer:autoSmelt=应用于工具时，该魔咒会让工具更容易破坏木质方块。但也会使工具在破坏其他方块时消耗双倍耐久度。
+description.enchantment.ttinkerer:tunnel=应用于工具时，该魔咒会提高沿直线破坏方块时的挖掘速度。
+description.enchantment.ttinkerer:shatter=应用于工具时，该工具对坚硬方块会具有更快的挖掘速度。
 description.enchantment.ttinkerer:desintegrate=附魔后的工具能够非常轻易地采集泥土、石头、下界岩这些不是非常硬的材料。附魔后的工具会变得难以采集其他方块，而且耐久会双倍减少。
 description.enchantment.ttinkerer:vampirism=此附魔仅能用于武器。当此武器对敌人造成伤害时，会将伤害数值的一部分作为生命值返还给使用者。
 description.enchantment.ttinkerer:dispersedStrike=此附魔仅能用于武器。在对一个目标进行第一次攻击时攻击力翻倍，继续攻击威力会下降。

@@ -281,7 +281,7 @@ item.railcraft.tool.steel.axe.name=钢斧
 item.railcraft.tool.steel.hoe.name=钢锄
 item.railcraft.tool.steel.pickaxe.name=钢镐
 item.railcraft.tool.steel.shears.name=钢剪刀
-item.railcraft.tool.steel.shovel.name=钢铲
+item.railcraft.tool.steel.shovel.name=钢锹
 item.railcraft.tool.steel.sword.name=钢剑
 item.railcraft.tool.surveyor.name=信号域监测仪
 item.railcraft.tool.surveyor.tip=用于连接信号方块
@@ -626,7 +626,7 @@ railcraft.multiblock.state.valid=结构无效
 
 tc.research_category.RAILCRAFT=奇术铁道工
 thaumcraft.research.RC_Crowbar.name=奇金撬棍
-thaumcraft.research.RC_Crowbar.page.1=使用奇金锭代替钢材，并灌注以秩序魔力，你终于研究出如何制作对魔力更加亲和的撬棍。
+thaumcraft.research.RC_Crowbar.page.1=使用奇金代替钢，并灌注以秩序魔力，你终于研究出如何制作对魔力更加亲和的撬棍。
 thaumcraft.research.RC_Crowbar.text=[RC] 我想你东西掉了……
 thaumcraft.research.RC_Crowbar_Void.name=虚空金属撬棍
 thaumcraft.research.RC_Crowbar_Void.page.1=再前进一步，你已用你最熟知的奥术材料打造了一把终极撬棍。

@@ -237,7 +237,7 @@ ingameinfoxml.tag.ridinghorse.desc=如果玩家正在骑马，返回§etrue§r�
 ingameinfoxml.tag.horsehealth.desc=马匹生命值.
 ingameinfoxml.tag.horsemaxhealth.desc=马匹最大生命值.
 ingameinfoxml.tag.horsespeed.desc=马匹速度.
-ingameinfoxml.tag.horsejumpstrength.desc=马匹跳跃强度.
+ingameinfoxml.tag.horsejumpstrength.desc=马匹跳跃力度。
 
 # gui - tag list - time
 ingameinfoxml.tag.day.desc=Minecraft天数,从0开始.

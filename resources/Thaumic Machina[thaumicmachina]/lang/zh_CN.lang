@@ -112,7 +112,7 @@ tm.research.page.WAND_AUGMENTATION_CHARGE_BUFFER.1=对法杖存储实际Vis方�
 # Wand Augmentation: Vis Channel
 tm.research.name.WAND_AUGMENTATION_VIS_CHANNEL=法杖强化：Vis隧道
 tm.research.desc.WAND_AUGMENTATION_VIS_CHANNEL=条条大路通罗马
-tm.research.page.WAND_AUGMENTATION_VIS_CHANNEL.1=你对法杖的研究表明，使用更好的杖端材料可以提高引导Vis的效率。为此你花了大量时间和心思来寻找合适的新材料，但如果你能从现有材料中榨取更多效率呢？你最新的发现表明，大部分损耗都来自杖芯与杖端之间的传输。加入专门的奇金锭-水银通道来连接两者，可以形成低阻通路，从而有效降低法杖使用时的Vis消耗。
+tm.research.page.WAND_AUGMENTATION_VIS_CHANNEL.1=你对法杖的研究表明，使用更好的杖端材料可以提高引导Vis的效率。为此你花了大量时间和心思来寻找合适的新材料，但如果你能从现有材料中榨取更多效率呢？你最新的发现表明，大部分损耗都来自杖芯与杖端之间的传输。加入专门的奇金-水银通道来连接两者，可以形成低阻通路，从而有效降低法杖使用时的Vis消耗。
 tm.research.page.WAND_AUGMENTATION_VIS_CHANNEL.3=在法杖上安装此强化后，杖端的Vis消耗将在基础上乘以90%。例如，奇金杖端的Vis消耗倍率为90%，安装此强化后将变为81%。来自装备、饰品和权杖的额外Vis减免会在此效果之后正常计算。
 
 # Wand Augmentation: Tainted Core

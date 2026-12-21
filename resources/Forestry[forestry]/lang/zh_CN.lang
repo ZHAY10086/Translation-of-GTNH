@@ -407,7 +407,7 @@ for.hints.moistenerproducts.desc=在加湿器中加入合适的材料，能给�
 for.hints.moistenerproducts.tag=需要苔石？
 for.hints.nopowerrequired.desc=这种机器不需要供能。
 for.hints.nopowerrequired.tag=无需能量
-for.hints.peatharvest.desc=水附近的沼泽泥将会变成泥炭。用铲子来挖吧。
+for.hints.peatharvest.desc=水附近的沼泽泥将会变成泥炭。用锹来挖吧。
 for.hints.peatharvest.tag=收获泥炭！
 for.hints.pipette.desc=如果你因机器流体槽中的残留液体而感到困扰，用移液管点击流体槽可以将其清空。
 for.hints.pipette.tag=用移液管清空流体槽
@@ -639,9 +639,9 @@ item.for.beverage.mead.name=蜂蜜陈酿
 item.for.biomeFinder.name=栖息地定位仪
 item.for.bituminousPeat.name=沥青质泥炭
 item.for.brokenBronzePickaxe.name=损坏的镐
-item.for.brokenBronzeShovel.name=损坏的铲
+item.for.brokenBronzeShovel.name=损坏的锹
 item.for.bronzePickaxe.name=幸存者之镐
-item.for.bronzeShovel.name=幸存者之铲
+item.for.bronzeShovel.name=幸存者之锹
 item.for.builderBag.name=建筑师背包
 item.for.builderBagT2.name=建筑师编织背包
 
@@ -742,8 +742,8 @@ item.for.ingotCopper.name=铜锭
 item.for.ingotTin.name=锡锭
 
 item.for.iodineCapsule.name=碘酒胶囊
-item.for.kitPickaxe.name=镐子应急袋
-item.for.kitShovel.name=铲子应急袋
+item.for.kitPickaxe.name=镐应急袋
+item.for.kitShovel.name=锹应急袋
 item.for.letters.name=信件
 
 item.for.minerBag.name=采矿者背包

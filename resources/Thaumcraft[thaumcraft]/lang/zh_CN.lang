@@ -18,23 +18,23 @@ potion.sunscorned=日之辱蔑
 potion.thaumarhia=奇术腹泻
 #
 # Warp
-warp.text.1=你身上涌出古怪的疲乏感.
-warp.text.2=突如其来的反常饥饿感让你感到劳累.
-warp.text.hunger.1=你不再对平常的食物感兴趣.
-warp.text.hunger.2=你的饥饿感开始消退.
-warp.text.3=古怪的耳语向你倾吐着秘密.
-warp.text.4=你的视野变得诡异而模糊.
-warp.text.5=光线突然变得不可抗拒的明亮起来,你的皮肤开始燃烧.
-warp.text.6=浓雾凭空而生,其间鬼影绰绰.
-warp.text.7=它们无处不在!快跑!
-warp.text.8=肯定有什么办法能够遏制这些头疼事!
-warp.text.9=突然之间你厌倦了破坏.
-warp.text.10=你的感觉猛地膨胀开来.
-warp.text.11=那片嘈杂声是怎么回事?有东西在尾随你.
-warp.text.12=有东西在尾随你.
-warp.text.13=冥冥中一道目光注视着你.或许该罢手了.
-warp.text.14=有那么一瞬间你感到头脑无比清晰.
-warp.text.15=你的胃突然发出异常古怪的咕咕声.
+warp.text.1=你感到莫名地虚弱无力。
+warp.text.2=突如其来的反常饥饿感吞噬了你。
+warp.text.hunger.1=普通的食物无法缓解你的饥饿。
+warp.text.hunger.2=你的饥饿感开始消退。
+warp.text.3=古怪的耳语向你倾吐着秘密。
+warp.text.4=你的视野变得怪异而阴森。
+warp.text.5=光线骤然变得刺眼无比，灼烧着你的皮肤。
+warp.text.6=浓雾凭空而生，其间鬼影绰绰。
+warp.text.7=它们无处不在！快跑！
+warp.text.8=一定有什么办法能止住这些头痛吧？
+warp.text.9=你突然不忍心破坏东西了。
+warp.text.10=你的感知骤然扩张。
+warp.text.11=那是什么声音？你身后有什么东西。
+warp.text.12=有什么东西在跟着你。
+warp.text.13=有什么东西在盯着你。也许该停手了。
+warp.text.14=你获得了片刻的清醒。
+warp.text.15=你的肚子突然发出非常奇怪的咕噜声。
 #
 # Entities
 entity.Thaumcraft.Golem.name=魔像
@@ -48,8 +48,8 @@ entity.Thaumcraft.BottleTaint.name=腐化瓶
 entity.Thaumcraft.Firebat.name=九狱焱蝠
 entity.Thaumcraft.Wisp.name=精灵
 entity.Thaumcraft.Alumentum.name=源动之焰
-entity.Thaumcraft.GiantBrainyZombie.name=红眼僵尸巨人
-entity.Thaumcraft.BrainyZombie.name=红眼僵尸
+entity.Thaumcraft.GiantBrainyZombie.name=狂怒僵尸
+entity.Thaumcraft.BrainyZombie.name=愤怒僵尸
 entity.Thaumcraft.FollowItem.name=跟随物品
 entity.Thaumcraft.SpecialItem.name=魔法物品
 entity.Thaumcraft.FallingTaint.name=腐化泥土
@@ -313,7 +313,7 @@ item.FocusPouch.name=法杖核心手袋
 item.FocusFire.name=法杖核心：火焰
 item.FocusHellbat.name=法杖核心：九狱
 item.FocusShock.name=法杖核心：震击
-item.FocusTrade.name=法杖核心：更替
+item.FocusTrade.name=法杖核心：等价交换
 item.FocusFrost.name=法杖核心：寒霜
 item.FocusExcavation.name=法杖核心：采掘
 item.FocusPortableHole.name=法杖核心：便携式洞穴
@@ -428,7 +428,7 @@ item.BlockJarFilledItem.name=源质罐子
 item.BlockJarFilledItem.void.name=源质虚空罐子
 item.BlockJarNodeItem.name=缸中节点
 item.TripleMeatTreat.name=三层肉饼
-item.ItemShovelElemental.name=后土铲
+item.ItemShovelElemental.name=后土锹
 item.ItemPickaxeElemental.name=炽心镐
 item.ItemAxeElemental.name=奔流斧
 item.ItemHoeElemental.name=句芒锄
@@ -447,7 +447,7 @@ item.ItemHelmetThaumium.name=奇金头盔
 item.ItemChestplateThaumium.name=奇金胸甲
 item.ItemLeggingsThaumium.name=奇金护腿
 item.ItemBootsThaumium.name=奇金靴子
-item.ItemShovelThaumium.name=奇金铲
+item.ItemShovelThaumium.name=奇金锹
 item.ItemAxeThaumium.name=奇金斧
 item.ItemSwordThaumium.name=奇金剑
 item.ItemPickThaumium.name=奇金镐
@@ -460,7 +460,7 @@ item.ItemWispEssence.name=天域之华
 item.ItemCrystalEssence.name=晶化源质
 item.ItemEssence.0.name=玻璃安瓿
 item.ItemEssence.1.name=源质安瓿
-item.ItemGolemCore.name=魔像运转核心
+item.ItemGolemCore.name=魔像活化核心
 item.ItemGolemCore.0.name=填充
 item.ItemGolemCore.1.name=空置
 item.ItemGolemCore.2.name=聚集
@@ -551,7 +551,7 @@ item.ItemHelmetVoid.name=虚空头盔
 item.ItemChestplateVoid.name=虚空胸甲
 item.ItemLeggingsVoid.name=虚空护腿
 item.ItemBootsVoid.name=虚空靴
-item.ItemShovelVoid.name=虚空铲
+item.ItemShovelVoid.name=虚空锹
 item.ItemAxeVoid.name=虚空斧
 item.ItemSwordVoid.name=虚空剑
 item.ItemPickVoid.name=虚空镐
@@ -1000,7 +1000,7 @@ tc.research_page.CAP_gold.1=金是远比铁优越的聚焦媒介，用这种材�
 #
 tc.research_name.CAP_thaumium=奇金杖端
 tc.research_text.CAP_thaumium=奇金法杖核心
-tc.research_page.CAP_thaumium.1=奇金锭以其优良的法力吸纳能力而著称，因此使用它来制作杖端是非常明智的选择。它在汇聚各种种类的Vis时都非常高效。<BR>仅仅在奥术工作台中制做出的法杖杖端还不能马上投入使用 - 还需要灌注额外的Vis使其激活。
+tc.research_page.CAP_thaumium.1=奇金以其优良的魔法吸纳能力而著称，因此使用它来制作杖端是非常明智的选择。它在汇聚各种种类的Vis时都非常高效。<BR>仅仅在奥术工作台中制做出的法杖杖端还不能马上投入使用 - 还需要灌注额外的Vis使其激活。
 #
 tc.research_name.CAP_silver=银杖端
 tc.research_text.CAP_silver=低调做事
@@ -1100,7 +1100,7 @@ tc.research_name.FOCUSEXCAVATION=法杖核心：采掘
 tc.research_text.FOCUSEXCAVATION=大地惊骇
 tc.research_page.FOCUSEXCAVATION.1=这种法杖核心能够将法杖变成可以轻松移动泥土砂岩的工具。<BR>将这种工具指向你想挖掘的地方，让魔法完成剩下的所有事情。更坚硬的材料将会花费更长的时间，除了泥土，石头和常见材料外的东西也会更花时间。
 #
-tc.research_name.FOCUSTRADE=法杖核心：更替
+tc.research_name.FOCUSTRADE=法杖核心：等价交换
 tc.research_text.FOCUSTRADE=这个换成那个
 tc.research_page.FOCUSTRADE.1=这种法杖核心能够将法杖变成能够用魔法来使得转换你放置的方块与你口袋中的方块的工具。<BR>按住潜行(shift)右击选中某种方块。当你的口袋中有这种方块的时候，点击你面前的方块，你之前选中的方块就会与之发生替换。若右击则会对一片方块发生作用。<BR>你必须携带足够多的替换用方块，被替换的方块会被放置到你的物品栏中。只有至少有一面暴露在外的方块或者非实体能够被替换。
 #
@@ -1118,7 +1118,7 @@ tc.research_page.FOCUSWARDING.1=这种强大的核心有种非常有趣的能力
 #
 tc.research_name.FOCUSPRIMAL=法杖核心：元始
 tc.research_text.FOCUSPRIMAL=原始魔法
-tc.research_page.FOCUSPRIMAL.1=要疯到什么程度你才会去做出这个玩意儿啊？这个核心看起来就极其危险，除非是在最受控的环境下，否则只有疯子才会尝试去使用它。<BR>诚然，它制造出的元始能量球的确所向披靡。但其飞行轨迹最好的时候是全然漂忽不定，最糟的时候则透着彻头彻尾的恶意。<BR>然而它尚需更进一步研究：这些能量球显露出一些有趣的次元特性，且它的能量模式你仅仅在小精灵和灵气及节点那里见到过。
+tc.research_page.FOCUSPRIMAL.1=要疯到什么程度你才会去做出这个玩意儿啊？这个核心看起来就极其危险，除非是在最受控的环境下，否则只有疯子才会尝试去使用它。<BR>诚然，它制造出的元始能量球的确所向披靡。但其飞行轨迹最好的时候是全然漂忽不定，最糟的时候则透着彻头彻尾的恶意。<BR>然而它尚需更进一步研究：这些能量球显露出一些有趣的次元特性，且它的能量模式你仅仅在精灵和灵气及节点那里见到过。
 #
 tc.research_name.FOCUSPOUCH=法杖核心手袋
 tc.research_text.FOCUSPOUCH=法杖核心的便携口袋
@@ -1180,10 +1180,10 @@ tc.research_name.ELEMENTALSWORD=风雷剑
 tc.research_text.ELEMENTALSWORD=一朝鼓角鸣地中
 tc.research_page.ELEMENTALSWORD.1=将风之碎片与奇金剑融合，你打造出一柄蕴含风雷之力的魔剑。<BR>用这柄魔剑攻击敌人时可以触发连锁闪电特性，弹射的电弧将会波及次要目标。<BR>右键格挡的时候则会召唤出一道缠绕你自身的旋风，将你的敌人以及任何实体目标吹开。<BR>格挡时持有者也会缓慢腾升至空中。
 #
-tc.research_name.ELEMENTALSHOVEL=后土铲
+tc.research_name.ELEMENTALSHOVEL=后土锹
 tc.research_text.ELEMENTALSHOVEL=中央土，其神后土
-tc.research_page.ELEMENTALSHOVEL.1=将地之碎片与奇金铲融合，你打造出一柄洋溢着大地气息的魔铲。<BR>当你用来它挖掘沙子，泥土以及类似物品的时候能够一次性挖掘3x3范围内的相同方块。<BR>如果你右击某方块时，它会试图放置3x3的相同方块。当然你的物品栏中必须有足够的同种方块。<BR>它的挖掘和放置方向取决于你所挖或点击的面。
-tc.research_page.ELEMENTALSHOVEL.2=在游戏中，你可以通过按下键盘上的‘G’键来改变方块的放置方向。方块既可以平行于所选的面放置，也可以垂直于该面水平或竖直延伸。  <BR>当你按住潜行则可以抑制其特效，将其作为普通铲子使用。
+tc.research_page.ELEMENTALSHOVEL.1=将地之碎片与奇金锹融合，你便创造出了一件无与伦比的挖掘工具。<BR>用它挖掘泥土、沙子及类似材料时，可以一次挖出3x3的范围。<BR>如果右击方块的侧面，只要你物品栏中有足够的方块，它就会尝试在世界中放置一片同样材质的3x3区域。<BR>无论是挖掘还是搭建，其朝向都取决于你挖掘或点击的那个面。<BR>按住Shift时，你可以看到方块将会被放置在哪些位置，
+tc.research_page.ELEMENTALSHOVEL.2=并且你可以按键盘上的‘G’来改变方块的放置朝向。方块既可以与所选方块的表面平行放置，也可以沿该表面垂直或水平向外延伸放置。<BR>使用该工具时，若按住Shift，它的所有特殊功能都会停用，此时它就像一把普通的锹一样工作。
 #
 tc.research_name.ELEMENTALHOE=句芒锄
 tc.research_text.ELEMENTALHOE=盛放玫瑰不胜娇
@@ -1255,8 +1255,8 @@ tc.research_page.TALLOW.1=在坩埚中熬炼肉块，你制作出一种具有多
 #
 tc.research_name.GOLEMSTRAW=稻草魔像
 tc.research_text.GOLEMSTRAW=简易魔法仆从
-tc.research_page.GOLEMSTRAW.1=你已发现制作魔像仆从的奥秘。尽管铁傀儡令人印象深刻，但其应用有限，难以控制。你需要设法解决这些弊端。<BR>你的魔像工人们具备足够的意志和自我意识来成为有用的工具，却又不至于使得他们难以掌控。对其使用法杖能够将其回收。<LINE>你同样学会了如何制作 §5魔像使铃铛§0以及§5魔像运转核心§0（参阅各自条目查看更详细的内容）。
-tc.research_page.GOLEMSTRAW.2=魔像可以被放置到世界之中，但如果未安装运转核心，它们将不会被激活。<BR>放置魔像时需要仔细考虑相关问题 - 如果你想将它与某物品栏绑定，则需要手持它右击（或左击）对应的容器方块的对应一端。<BR>大部分类型的魔像能够在以放置位置为中心16格范围内活动和工作。
+tc.research_page.GOLEMSTRAW.1=你已发现制作魔像仆从的奥秘。尽管铁傀儡令人印象深刻，但其应用有限，难以控制。你需要设法解决这些弊端。<BR>你的魔像工人们具备足够的意志和自我意识来成为有用的工具，却又不至于使得他们难以掌控。对其使用法杖能够将其回收。<LINE>你同样学会了如何制作 §5魔像使铃铛§0以及§5魔像活化核心§0（参阅各自条目查看更详细的内容）。
+tc.research_page.GOLEMSTRAW.2=魔像可以被放置到世界之中，但如果未安装活化核心，它们将不会被激活。<BR>放置魔像时需要仔细考虑相关问题 - 如果你想将它与某物品栏绑定，则需要手持它右击（或左击）对应的容器方块的对应一端。<BR>大部分类型的魔像能够在以放置位置为中心16格范围内活动和工作。
 tc.research_page.GOLEMSTRAW.3=你能够制作的第一个魔像使用干草垛以及稻草为材料。这种魔像身体孱弱，易受伤害，但非常轻便灵魂。<BR>§l§n稻草魔像属性§r<BR>§l耐久：§r 极低 <BR>§l力量：§r 极低<BR>§l回复：§r一般<BR>§l运载量：§r 1<BR>§l速度：§r 快捷<BR>§l升级：§r 1
 #
 tc.research_name.GOLEMWOOD=木头魔像
@@ -1670,7 +1670,7 @@ tc.research_page.LIQUIDDEATH.1=这种液体是一直极其危险的试剂，销�
 tc.research_name.ARMORFORTRESS=奇金要塞甲胄
 tc.research_text.ARMORFORTRESS=百害莫侵
 tc.research_page.ARMORFORTRESS.1=奇金要塞甲胄优点虽多，但基础的构材等级却逊于钻石护甲。在提升其构材性能以及复杂性的同时，你逐渐发展出一门额外提升护甲的工艺，耐久和强度的技术。<BR>每个独立的奇金要塞甲胄部件都有和钻石护甲同等程度的防护能力，不仅如此，它们还具有更加卓绝的耐久值，并且对火焰和魔法伤害有特别的额外防护效果。<BR>但它们最不可思议的奇妙之处在于独立的护甲部件如果同时穿戴将会激活套装效果：
-tc.research_page.ARMORFORTRESS.2=每多穿戴一件部件，都会提升其他部件的防护效果，外观造型也会变得更加炫酷。<BR>由于构材中使用的大量奇金锭，这种护甲很容易附魔。
+tc.research_page.ARMORFORTRESS.2=每多穿戴一件部件，都会提升其他部件的防护效果，外观造型也会变得更加炫酷。<BR>由于构材中使用的大量奇金，这种护甲很容易附魔。
 #
 tc.research_name.HELMGOGGLES=揭示之盔
 tc.research_text.HELMGOGGLES=奇金要塞兜鍪改装
@@ -1700,7 +1700,7 @@ tc.research_page.ELDRITCHMAJOR.2=<IMG>thaumcraft:textures/misc/eldritchajor2.png
 tc.research_name.VOIDMETAL=虚空金属
 tc.research_text.VOIDMETAL=奇怪，它摸起来应该是凉的……
 tc.research_page.VOIDMETAL.1=通过将魔法注入金属，你成功制造出了奇金。这是一项值得的发现，但现在是时候把奇金留给业余爱好者和浅尝辄止者了。<BR>一个奇异而模糊的梦促使你去尝试一些……不同的东西。如果你注入金属的不仅仅是魔法，而是魔法所汲取的精华本身：黑暗以及栖息于星辰之间的虚空，会怎样呢？<BR>如此所得的金属摸起来异常光滑而温热。它软如黄金，因此易于加工，但一旦被加工成型，便会变得犹如奇金一般坚硬，有时甚至犹有过之。
-tc.research_page.VOIDMETAL.2=令人印象更加深刻的是，哪怕是毁灭性的损坏它也能够很快地自动复原，金属会自动流向它原本所在的位置。<BR>唯一的劣势是它不再像奇金锭那样易被附魔，但即使如此它的附魔性能也胜过铁这样的世俗材料。<BR>使用这种金属时你发现有一点必须加以关注 - 被它伤害到似乎会暂时性地陷入疲弱无力的状态。
+tc.research_page.VOIDMETAL.2=令人印象更加深刻的是，哪怕是毁灭性的损坏它也能够很快地自动复原，金属会自动流向它原本所在的位置。<BR>唯一的劣势是它不再像奇金那样易被附魔，但即使如此它的附魔性能也胜过铁这样的世俗材料。<BR>使用这种金属时你发现有一点必须加以关注 - 被它伤害到似乎会暂时性地陷入疲弱无力的状态。
 #
 tc.research_name.ARMORVOIDFORTRESS=虚空奇术使法袍
 tc.research_text.ARMORVOIDFORTRESS=外域风情
@@ -1788,7 +1788,7 @@ tc.research_page.SINSTONE.1=研究节点的过程中你有一个有趣的发现�
 #
 tc.research_name.PRIMALCRUSHER=元始杵
 tc.research_text.PRIMALCRUSHER=破尽万物
-tc.research_page.PRIMALCRUSHER.1=注魔合成背后的原理并不复杂 - 向一件物品中灌注源质以及其他物品的特性。这种工艺的效果尽管有其局限，但是，在发现元始珍珠后，这些局限似乎变得越来越少。<BR>你试图将完全不同的物品的特性注入珍珠的实验获得了惊人的成功。元始杵是这项发现结出的第一枚硕果。<BR>通过将后土铲，炽心镐的特性融入虚空金属你制成了一柄具备无可比拟的破坏能力的工具，
-tc.research_page.PRIMALCRUSHER.2=它拥有组成部件大多数的能力。<BR>元始杵挖土掘石都视若等闲，并且能够一次作用于3X3的范围。类似炽心镐，它有时会挖出原矿簇而非天然的矿石。<BR>它能够随着时间推移恢复耐久，具有良好的附魔性，揍人打怪时也是不可多得的好武器。<BR>遗憾的是由于追求纯碎的破坏力，它似乎没能保留其原型所具有的建造和探测的能力。
+tc.research_page.PRIMALCRUSHER.1=注魔合成的原理很简单——向单个物品注入源质以及其他物品的特性。这种工艺的效果尽管有其极限，但随着元始珍珠的发现，这些限制似乎正变得越来越少。<BR>作为实验，你尝试将截然不同物品的特性注入珍珠，结果获得了惊人的成功。元始杵是这一发现的首个实际应用。<BR>通过将后土铲，炽心镐与它们对应的虚空金属工具相结合，你创造出了
+tc.research_page.PRIMALCRUSHER.2=一件拥有无可匹敌破坏力、兼具其各组成部分大部分功能的工具。<BR>元始杵能同样轻松地挖掘泥土和石头，且作用范围为3x3区域。与炽心镐一样，它偶尔会采出原矿簇而非原矿。<BR>它会随时间自行修复，兼具良好的附魔能力高，在紧要关头也能充当相当不错的武器。<BR>遗憾的是，它似乎只具有纯粹的破坏性，失去了其组成工具所具备的建造与探测能力。
 
 #

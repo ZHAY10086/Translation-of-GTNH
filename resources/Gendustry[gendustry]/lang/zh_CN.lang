@@ -397,5 +397,5 @@ item.gendustry.GeneSample.magicbees.effectTEBlitz.tooltip=在GTNH中无作用（
 item.gendustry.GeneSample.magicbees.effectTEBlizzy.tooltip=在GTNH中无作用（若安装了热力膨胀则会生成暴雪怪）
 item.gendustry.GeneSample.magicbees.effectTransmuting.tooltip=在沙漠中，将沙子转化为砂岩，或在自然生成区域将石头/圆石转化为深渊圆石/采掘砖块。\n注意：启用圆石替换功能时，采矿场也会将相关矿石替换为这些材料。
 item.gendustry.GeneSample.magicbees.effectVisRecharge.tooltip=为能量不足的节点补充未满的要素
-item.gendustry.GeneSample.magicbees.effectWispy.tooltip=生成奇术工艺的小精灵，其源质类型为从1到47（包含两端）中均匀随机选取的一种\n（似乎已损坏，请尝试使用充能刷怪笼）
+item.gendustry.GeneSample.magicbees.effectWispy.tooltip=生成奇术工艺的精灵，其源质类型为从1到47（包含两端）中均匀随机选取的一种\n（似乎已损坏，请尝试使用电动刷怪笼）
 item.gendustry.GeneSample.magicbees.effectWithering.tooltip=赋予玩家凋零

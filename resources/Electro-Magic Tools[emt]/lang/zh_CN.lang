@@ -282,7 +282,7 @@ emt.text.Chainsaw of the Stream=在研究了奔雷斧和奇金电锯后,你试�
 
 emt.rsname.Drill of the Rockbreaker=岩石粉碎者
 emt.tag.Drill of the Rockbreaker=疯狂挖矿
-emt.text.Drill of the Rockbreaker=在研究了炽心镐,后土铲和奇金电钻后,你试着将他们的能力结合而得到一个能开采3X3X1区域材料的电子工具,开采十分迅速.<BR><BR>这个非凡的设备能通过右击找出最近的矿物,当然那会消耗一些电力.
+emt.text.Drill of the Rockbreaker=在研究了炽心镐、后土锹和奇金电钻后，你成功整合了它们的大部分能力，制造出一种电动工具，能够极快地挖掘3x3x1范围内的镐类方块与泥土类方块。<BR><BR>这件奇妙的装置可以在按住Shift的同时右击，以找出最近的矿簇，不过会消耗一些EU。
 
 emt.rsname.Shield Block=护盾方块
 emt.tag.Shield Block=魔法保护
@@ -325,7 +325,7 @@ emt.tag.Diamond Chainsaw=更硬，更好，更快，更强
 emt.text.Diamond Chainsaw=你不知道为何用钻石升级电锯就像钻石升级电钻那样的想法从未出现在脑海中.这个升级使得电锯能储存更多的电力并且更快的破坏方块.
 
 emt.rsname.Thaumium Plate=奇金板
-emt.tag.Thaumium Plate=奇金锭的工业处理
+emt.tag.Thaumium Plate=奇金的工业处理
 emt.text.Thaumium Plate=就如每个电子工程师所知道的，板材是许多设备的基础。我们知道把奇金锭压制成板材将会是把魔法方便地融入工具的必要途径，但这让奇术学派的魔法师们十分心烦。他们不愿意让我们对珍贵的金属材料瞎捣鼓。你可以像所示的那样制作出这些贵重的板材，或是在金属成型机内制作，只需要一个奇金锭，但别让那些恼火的魔法师们看见。
 
 emt.rsname.Macerating Native Ore Clusters=矿簇粉碎工艺
@@ -416,11 +416,11 @@ emt.text.Feather Wings=把羽毛黏上硬纸板再做成翅膀的形状听着是
 
 emt.rsname.Thaumium Reinforced Wings=奇金强化羽翼
 emt.tag.Thaumium Reinforced Wings=好多了
-emt.text.Thaumium Reinforced Wings=注入Vis的奇金锭是众所周知的.因此,用奇金锭来强化你的纸板翼是个好主意.按住空格键会将你推得更高,如果一直按住则会缓慢下降.潜行则会快速下降.摔落伤害减免:50%.
+emt.text.Thaumium Reinforced Wings=众所周知，奇金蕴含魔法。因此，用奇金来强化你的纸板翼听起来是个不错的主意。按下空格键时，你能向上推进得更高；按住空格键时，则可减缓下落速度。潜行则可以稳定的速度下降。附带：50%摔落伤害减免。
 
 emt.rsname.Nanosuit Wings=纳米羽翼
 emt.tag.Nanosuit Wings=纳米大法好!
-emt.text.Nanosuit Wings=利用奇金锭将魔法与纳米科技结合到你的飞行翼上..听着很符合逻辑.现在你可以推的比之前还要高,按住空格下落的也比之前要慢.摔落伤害减免:75%.
+emt.text.Nanosuit Wings=将奇金所拥有的魔法与翅膀中的纳米技术相结合……似乎是合乎逻辑的选择。按住空格键时，你能把自己推向更高的地方，下落也会更慢。附带：75%摔落伤害减免。
 
 emt.rsname.Quantum Wings=量子羽翼
 emt.tag.Quantum Wings=量子科技

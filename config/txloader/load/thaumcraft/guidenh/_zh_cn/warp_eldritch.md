@@ -312,7 +312,7 @@ boss房大门
 
 **虚空金属**
 
-邪术揭谛与奇金锭研究之后,可以继续研究虚空金属.<ItemLink id="Thaumcraft:ItemResource:17" showIcon="left" />参与制造<ItemLink id="Thaumcraft:ItemResource:16" showIcon="left" />,还会被用于邪术之眼、符文石板和多种附属设备.
+在完成邪术揭谛与奇金研究之后,可以继续研究虚空金属.<ItemLink id="Thaumcraft:ItemResource:17" showIcon="left" />参与制造<ItemLink id="Thaumcraft:ItemResource:16" showIcon="left" />,还会被用于邪术之眼、符文石板和多种附属设备.
 
 虚空金属的发展方向包括：
 
@@ -343,7 +343,7 @@ boss房大门
 
 **元始杵**
 
-<ItemLink id="Thaumcraft:ItemPrimalCrusher" showIcon="left" />整合后土铲、炽心镐和虚空金属工具的能力,可在 **3×3** 范围内挖掘土石,并有机会从符合转化条件的矿石中取得原矿簇.<br>
+<ItemLink id="Thaumcraft:ItemPrimalCrusher" showIcon="left" />整合后土锹、炽心镐和虚空金属工具的能力,可在 **3×3** 范围内挖掘土石,并有机会从符合转化条件的矿石中取得原矿簇.<br>
 它能自行恢复耐久,适合大范围挖掘,也具有战斗用途.
 
 **元始手套与附属设备**
