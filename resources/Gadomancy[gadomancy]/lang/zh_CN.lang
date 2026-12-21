@@ -181,7 +181,7 @@ gadomancy.research_page.REVEALER.1=在进一步研究揭示护目镜后，你最
 tc.research_name.GADOMANCY.ARMORDISGUISE=护甲伪装术
 tc.research_text.GADOMANCY.ARMORDISGUISE=让我们来玩玩吧！
 gadomancy.research_page.ARMORDISGUISE.1=你发现了一种可以改变你的护甲外观的方法。经过此法处理后的，原有护甲效果不变，但它的外观会变成伪装用的护甲。<BR>注魔时，将最初的护甲置于中央的基座上，而伪装用的护甲则置于外侧的基座环上。<BR>然而，用于伪装的护甲将会被融合，其存在会被留下，但它的实体却会消失。
-gadomancy.research_page.ARMORDISGUISE.4=在思考了数秒后，你觉得如果把护甲换成隐身药水的话，药水会合并入护甲中，从而打造出穿着时完全透明的护甲。<LINE>将伪装过的护甲丢入净化之水中可移除伪装效果。伪装用的护甲将会被剥离并奇迹般地在被伪装护甲附近重现。
+gadomancy.research_page.ARMORDISGUISE.4=在思考了数秒后，你觉得如果把护甲换成隐身药水的话，药水会合并入护甲中，从而打造出穿着时完全透明的护甲。<LINE>将伪装过的护甲丢入净化流体中可移除伪装效果。伪装用的护甲将会被剥离并奇迹般地在被伪装护甲附近重现。
 
 gadomancy.golemblurb.default=??
 gadomancy.golemblurb.breakcore=吾主,吾应粉碎万物,又或仅何种方块？
@@ -213,7 +213,7 @@ tile.BlockInfusionClaw.name=注魔爪
 tile.BlockRemoteJar.name=镜像罐子
 item.nodePlacer.name=灵气节点
 tile.BlockNode.name=灵气节点
-tile.BlockExtendedNodeJar.name=缸中节点
+tile.BlockExtendedNodeJar.name=罐中节点
 tile.BlockNodeManipulator.name=节点调节器
 tile.BlockNodeManipulator.5.name=节点操纵仪
 tile.BlockStoneMachine.0.name=随机化核心

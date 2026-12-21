@@ -195,7 +195,7 @@ neicustomdiagram.generators.gregtech5.lenses.colour.black=黑色
 neicustomdiagram.generators.gregtech5.lenses.colour.unique=特殊
 
 neicustomdiagram.generators.gregtech5.materialparts.groupname=GT材料零件
-neicustomdiagram.generators.gregtech5.materialparts.blastfurnaceinfo=需要工业高炉！
+neicustomdiagram.generators.gregtech5.materialparts.blastfurnaceinfo=需要电动高炉！
 neicustomdiagram.generators.gregtech5.materialparts.blastfurnaceinfotemp=炉温：%,dK
 neicustomdiagram.generators.gregtech5.materialparts.blastfurnaceinfocoils=可用线圈:
 neicustomdiagram.generators.gregtech5.materialparts.materiallabel=材料：%s
@@ -288,7 +288,7 @@ neicustomdiagram.generators.gregtech5.oreprocessing.electromagneticseparatorslot
 neicustomdiagram.generators.gregtech5.oreprocessing.thermalcentrifugelabel=热力离心机
 neicustomdiagram.generators.gregtech5.oreprocessing.thermalcentrifugeslot=热力离心机输出
 neicustomdiagram.generators.gregtech5.oreprocessing.furnacelabel=附加熔炉合成表
-neicustomdiagram.generators.gregtech5.oreprocessing.electricblastfurnacelabel=附加工业高炉合成表
+neicustomdiagram.generators.gregtech5.oreprocessing.electricblastfurnacelabel=附加电动高炉合成表
 neicustomdiagram.generators.gregtech5.oreprocessing.chemicalreactorlabel=附加化学反应釜合成表
 neicustomdiagram.generators.gregtech5.oreprocessing.mixerlabel=扩展搅拌配方
 neicustomdiagram.generators.gregtech5.oreprocessing.autoclavelabel=附加高压釜合成表
@@ -334,7 +334,7 @@ neicustomdiagram.generators.gregtech5.recipedebugger.unpackagerlabel=解包机�
 neicustomdiagram.generators.gregtech5.recipedebugger.fusionreactorlabel=核聚变反应堆合成表
 neicustomdiagram.generators.gregtech5.recipedebugger.centrifugelabel=离心机合成表
 neicustomdiagram.generators.gregtech5.recipedebugger.electrolyzerlabel=电解机合成表
-neicustomdiagram.generators.gregtech5.recipedebugger.electricblastfurnacelabel=工业高炉合成表
+neicustomdiagram.generators.gregtech5.recipedebugger.electricblastfurnacelabel=电动高炉合成表
 neicustomdiagram.generators.gregtech5.recipedebugger.plasmaforgelabel=等离子锻炉配方
 neicustomdiagram.generators.gregtech5.recipedebugger.transcendentplasmamixerlabel=超维度等离子搅拌机配方
 neicustomdiagram.generators.gregtech5.recipedebugger.brickedblastfurnacelabel=砖高炉合成表

@@ -6,7 +6,7 @@
 工作结束后灭弧
 {hr}
 {color_mode:高炉模式}：
-以 {color_amount:{var:blast_power_multiplier}倍}的能耗处理{color_name:工业高炉}配方
+以 {color_amount:{var:blast_power_multiplier}倍}的能耗处理{color_name:电动高炉}配方
 {hr}
 {color_mode:矿石模式}：
 将金属矿石加工为熔融金属

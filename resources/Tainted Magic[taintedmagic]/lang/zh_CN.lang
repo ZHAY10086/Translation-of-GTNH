@@ -47,7 +47,7 @@ tile.BlockWarpwoodPlanks.name=扭曲木板
 item.ItemMaterial.name=资源
 item.ItemMaterial.0.name=暗影金属锭
 item.ItemMaterial.1.name=暗影灌注布匹
-item.ItemMaterial.2.name=血腥浸染布匹
+item.ItemMaterial.2.name=猩红浸染布匹
 item.ItemMaterial.3.name=扭曲碎片
 item.ItemMaterial.4.name=咒波碎片
 
@@ -56,7 +56,7 @@ text.shard=这种神奇魔法布匹能在你的意志下弯曲
 
 item.ItemMaterial.6.name=奇术合金
 item.ItemMaterial.7.name=瓶装结晶血液
-item.ItemMaterial.8.name=血腥装甲片
+item.ItemMaterial.8.name=猩红装甲片
 
 item.ItemVoidsentBlood.name=瓶装虚空血液
 
@@ -71,8 +71,8 @@ text.sash.mode=速度提升:
 
 item.ItemVoidwalkerBoots.name=虚空旅行者之靴
 
-item.ItemWarpedGoggles.name=扭曲揭示之护目镜
-item.ItemVoidmetalGoggles.name=虚空金属揭示之护目镜
+item.ItemWarpedGoggles.name=扭曲揭示护目镜
+item.ItemVoidmetalGoggles.name=虚空金属揭示护目镜
 
 item.ItemKatana.name=要塞之刃
 item.ItemKatana.0.name=奇金要塞之刃
@@ -124,14 +124,14 @@ item.ItemWandRod.1.name=扭曲之木杖芯
 item.ItemWandCap.name=杖端
 item.ItemWandCap.0.name=暗影金属杖端
 item.ItemWandCap.1.name=附魔布匹杖端
-item.ItemWandCap.2.name=血腥浸染布匹杖端
+item.ItemWandCap.2.name=猩红浸染布匹杖端
 item.ItemWandCap.3.name=暗影灌注布匹杖端
 
 item.Wand.warpwood.rod=扭曲之木
 
 item.Wand.shadowmetal.cap=暗影金属调谐的
 item.Wand.cloth.cap=锦缎缠绕的
-item.Wand.crimsoncloth.cap=血腥浸染的
+item.Wand.crimsoncloth.cap=猩红浸染的
 item.Wand.shadowcloth.cap=暗影纠缠的
 
 item.Focus.cost3=Vis每次攻击
@@ -183,9 +183,9 @@ tm.text.EVILSHARDS.1=将某些要素作用于平衡碎片后，产生了相当�
 
 #CRIMSONROBES
 
-tm.name.CRIMSONROBES=血腥工艺
+tm.name.CRIMSONROBES=猩红缝纫术
 tm.tag.CRIMSONROBES=永不褪色
-tm.text.CRIMSONROBES.1=在对结晶血液进行了很长一段时间的研究后，你意识到其与血腥邪徒长袍具有相似的特性。<BR>通过用结晶血液浸染附魔布匹，你能够完美复制血腥邪徒用于其服饰的材料。<BR>使用血腥浸染布匹（详见右图）作为原材料，你可以制作全套长袍，它们的配方铭刻在接下来的页面中。
+tm.text.CRIMSONROBES.1=在对结晶血液进行了很长一段时间的研究后，你意识到其与猩红教团长袍具有相似的特性。<BR>通过用结晶血液浸染附魔布匹，你成功复制出了猩红教团用来制作服饰的材料。<BR>使用猩红浸染布匹（见右图），你可以制作全套长袍，它们的配方记载在接下来的页面中。
 
 #VOIDFORTRESS
 
@@ -195,9 +195,9 @@ tm.text.VOIDFORTRESS.1=以奇金要塞套装的发现作为基础，你对之做
 
 #WARPEDGOGGLES
 
-tm.name.WARPEDGOGGLES=扭曲揭示之护目镜
+tm.name.WARPEDGOGGLES=扭曲揭示护目镜
 tm.tag.WARPEDGOGGLES=泄密之心
-tm.text.WARPEDGOGGLES.1=将暗影金属注入揭示之护目镜后，你终于解决了长久以来一直困扰你的问题……<BR>像你这样的奇术使，往往必须在功能与防护之间做出选择。通过用暗影金属强化你的护目镜，你获得了几点额外的护甲值——但代价不菲。<BR>其中一片镜片似乎扭曲所笼罩，导致你时不时产生奇怪的幻象。但没问题，情况本可能更糟，对吧？
+tm.text.WARPEDGOGGLES.1=将暗影金属注入揭示护目镜后，你终于解决了长久以来一直困扰你的问题……<BR>像你这样的奇术使，往往必须在功能与防护之间做出选择。通过用暗影金属强化你的护目镜，你获得了几点额外的护甲值——但代价不菲。<BR>其中一片镜片似乎扭曲所笼罩，导致你时不时产生奇怪的幻象。但没问题，情况本可能更糟，对吧？
 
 #TAINTFOCUS
 
@@ -214,15 +214,15 @@ tm.text.ELDRITCHFOCUS.2=因为使用了创世碎片，这些邪术球已被验�
 
 #KNIGHTROBES
 
-tm.name.KNIGHTROBES=血腥仿制
+tm.name.KNIGHTROBES=猩红仿制
 tm.tag.KNIGHTROBES=血誓骑士
-tm.text.KNIGHTROBES.1=有了想法，便有了方法……<BR>看来创造血腥骑士套装并不如血腥长袍那般容易。不过你最终找到的合适的方法。<BR>你需要的是一种被称为血腥甲片（详见右图）的物品，这种坚硬、血腥的甲片就是为血腥骑士套装而生的。<BR>不同部分装甲的合成表被写在后面几页。
+tm.text.KNIGHTROBES.1=有志者，事竟成……<BR>看来打造猩红骑士盔甲并不像制作法袍那么容易。不过，你已经找到了答案。<BR>猩红装甲片正是你所需要的材料。这种染血的坚固金属与猩红骑士盔甲的材质完全相同。<BR>装甲片和盔甲的配方已抄录在接下来的页面中。
 
 #PRAETORARMOR
 
-tm.name.PRAETORARMOR=血腥主教套装
+tm.name.PRAETORARMOR=高级猩红仿制
 tm.tag.PRAETORARMOR=带我去见你的领袖！
-tm.text.PRAETORARMOR.1=奇怪的耳语比平时更频繁地对你说话。它们谈到了血腥邪徒的领袖——而你希望成为击败他们的人。你一直看到幻象，你以为凭借发现的血腥浸染布匹和血腥装甲片，复制主教的盔甲不会太难。<BR>但你错了。你以为这很简单，但事实并非如此。你不得不用比预期更多的装甲片和布匹，但最终你还是成功打造出了这套盔甲。
+tm.text.PRAETORARMOR.1=奇怪的耳语比平时更频繁地与你交谈。它们谈到了猩红教团的领袖——而你希望成为击败他们的人。你一直看到幻象，你以为凭借发现的猩红浸染布匹和猩红装甲片，复制禁卫的盔甲不会太难。<BR>但你错了。你以为这很简单，但事实并非如此。你不得不用比预期更多的装甲片和布匹，但最终你还是成功打造出了这套盔甲。它们的配方写在接下来的几页上。
 
 #WARPTREE
 
@@ -299,7 +299,7 @@ tm.text.MAGICFUNGUAR.1=Vis菇。每位奇术使的眼中钉。每当你穿过魔
 
 tm.name.CRYSTALDAGGER=结晶血液
 tm.tag.CRYSTALDAGGER=滴……滴……滴……
-tm.text.CRYSTALDAGGER.1=在发现了源质结晶器之后，你已成功地制造了一个匕首去结晶化你敌人的血……<BR>每当一个怪物——任何怪物——被这把匕首杀死，几滴怪物的血将被抽走并结晶。这是因为这把匕首带有嗜血效果，而怪物被任何拥有嗜血效果的武器杀死时都会掉落瓶装结晶血液。<BR>这绝非普通血液，其与血腥长袍套装具有相似的性质。
+tm.text.CRYSTALDAGGER.1=在发现源质结晶器之后，你成功打造出了一把能将敌人血液结晶化的匕首。<BR>每当有生物被这把刀刃杀死时，几滴血液就会被结晶化。似乎任何拥有相同嗜血效果的刀刃，也会在生物死亡时将其血液结晶化。<BR>确信这并不是普通的血液，它尤其有趣，因为猩红教团的服饰似乎具有类似的性质。
 
 #MACEFOCUS
 
@@ -309,9 +309,9 @@ tm.text.MACEFOCUS.1=随着法杖核心被发现，你注意到大多数核心都
 
 #CRIMSONBLADE
 
-tm.name.CRIMSONBLADE=血腥之刃
+tm.name.CRIMSONBLADE=猩红之刃
 tm.tag.CRIMSONBLADE=杀戮即是仁慈
-tm.text.CRIMSONBLADE.1=经过对血腥邪徒的广泛研究和结晶血滴的发现，你已经能够创造被称为血腥之刃的传奇武器。<BR>这把剑会对被攻击者造成虚弱效果，并且其如结晶匕首般拥有使怪物血液结晶的能力。
+tm.text.CRIMSONBLADE.1=看来你对猩红教团与结晶血液的研究终于告一段落，你成功了。你创造出了传说中的武器——猩红之刃，那是教团领袖所挥舞的剑刃。<BR>这把剑会使它击中的任何目标陷入虚弱，并且还拥有使血液结晶的能力——就像结晶匕首一样。
 
 #SHADOWFORTRESSARMOR
 
@@ -327,9 +327,9 @@ tm.text.CAP_cloth.1=随着对法杖工艺的深入研究和附魔布匹的发现
 
 #CAP_crimsoncloth
 
-tm.name.CAP_crimsoncloth=血腥浸染布匹杖端
+tm.name.CAP_crimsoncloth=猩红浸染布匹杖端
 tm.tag.CAP_crimsoncloth=我喜欢这红色
-tm.text.CAP_crimsoncloth.1=沿用布匹杖端的概念，你用血腥浸染布匹制作了一个相似的杖端。不过，你需要一些世界盐来将它们全部绑定在一起。<BR>匹上浸染的结晶血液，似乎可以帮助杖端更高效地引导vis。血腥布匹杖端将给予15%的Vis减免。
+tm.text.CAP_crimsoncloth.1=沿用布匹杖端的概念，你用猩红浸染布匹制作了一个相似的杖端。不过，你需要一些世界盐来将它们全部绑定在一起。<BR>看来，用于给布料染色的结晶血液，能帮助这些杖端以远高得多的效率引导Vis。猩红布匹杖端将给予15%的Vis减免。
 
 #CAP_shadowcloth
 
@@ -359,7 +359,7 @@ tm.text.BLOODLUSTUPGRADE.1=这个升级仅适用于法杖核心：法师之锤�
 
 tm.name.VOIDSENTBLOOD=瓶装虚空血液
 tm.tag.VOIDSENTBLOOD=阿芒迪娜女士的最爱
-tm.text.VOIDSENTBLOOD.1=当你喜欢上这些红色的邪术长袍时，却发现它们还不如虚空金属做的装备，因为它们不会自动恢复耐久。<BR>直到现在。<BR>你发现了虚空血液这一简单的混合物，它只是注入了虚空要素的水晶血液。<BR>将此血液与血腥护甲结合起来，它们就会拥有虚空金属自我恢复的能力了。
+tm.text.VOIDSENTBLOOD.1=虽然你喜欢猩红教团法袍，但它们还是不如由虚空金属制成的盔甲，因为它们无法自我修复。<BR>直到现在。<BR>虚空血液是一种简单的混合制剂，它只是注入了虚空要素的结晶血液。<BR>通过合成网格将这种灵药应用到猩红教团服饰上，会使盔甲开始自我修复。
 
 #THAUMIUMKATANA
 
@@ -399,9 +399,9 @@ tm.text.INSCRIPTIONUNDEAD.1=你利用在要塞之刃上铭刻符文增强了它�
 
 #VOIDGOGGLES
 
-tm.name.VOIDGOGGLES=虚空金属揭示之护目镜
+tm.name.VOIDGOGGLES=虚空金属揭示护目镜
 tm.tag.VOIDGOGGLES=谁还需要20/20的视觉？
-tm.text.VOIDGOGGLES.1=在你向扭曲揭示之护目镜中注入了虚空金属后， 你创造了一副可以自我修复并具有很高的Vis减免的护目镜。<BR>不幸的是，它的防护能力只有暗影揭示之护目镜的一半。<BR>戴着这个护目镜你的视觉会变得越来越扭曲， 但是那还好吧……扭曲是个好东西，对吧？
+tm.text.VOIDGOGGLES.1=在你向扭曲揭示护目镜中注入了虚空金属后， 你创造了一副可以自我修复并具有很高的Vis减免的护目镜。<BR>不幸的是，它的防护能力只有暗影揭示护目镜的一半。<BR>戴着这个护目镜你的视觉会变得越来越扭曲， 但是那还好吧……扭曲是个好东西，对吧？
 
 #FOCUSSHARD
 tm.name.FOCUSSHARD=法杖核心：Vis碎片

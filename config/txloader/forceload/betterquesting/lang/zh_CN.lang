@@ -770,7 +770,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHYA.desc=穿着防化服时得格外小�
 
 # Quest: Lucifer's Little Helper
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHdA.name=§c§l路西法的小帮手
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHdA.desc=有了一台合金炉和一些下界岩粉之后，你就可以制作下界熔炉了，这是一种效率很高的烘烤机器。对需要短时间烧制大量物品的玩家来说很有用。%n%n它的冶炼速度只有高炉的一半，但是它消耗的燃料也只有高炉的一半。也就是说，相比于高炉，它的燃料效率相同但是速度更慢。它的另一个缺点是将来你不能用它来合成工业高炉，而高炉可以。%n%n（译者注：多半是任务书作者数学不太好，经实测，下界熔炉用相同的燃料能烧两倍的物品，燃料效率其实翻倍了，只不过速度比较慢而已。）%n%n但话又说回来，下界岩粉也不要钱，而且不同于高炉，它可以烧制所有熔炉配方，你又有什么损失呢？再说了，你还可以用它烤成吨的面包呢！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHdA.desc=有了一台合金炉和一些下界岩粉之后，你就可以制作下界熔炉了，这是一种效率很高的烘烤机器。对需要短时间烧制大量物品的玩家来说很有用。%n%n它的冶炼速度只有高炉的一半，但是它消耗的燃料也只有高炉的一半。也就是说，相比于高炉，它的燃料效率相同但是速度更慢。它的另一个缺点是将来你不能用它来合成电动高炉，而高炉可以。%n%n（译者注：多半是任务书作者数学不太好，经实测，下界熔炉用相同的燃料能烧两倍的物品，燃料效率其实翻倍了，只不过速度比较慢而已。）%n%n但话又说回来，下界岩粉也不要钱，而且不同于高炉，它可以烧制所有熔炉配方，你又有什么损失呢？再说了，你还可以用它烤成吨的面包呢！
 
 # Quest: Mud, Can Also be Used For Facials
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHew.name=§c§l泥巴，还能用来敷面膜
@@ -915,7 +915,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAZg.desc=绝对必备的机器。它能�
 
 # Quest: Getting Ready for Tier 2, MV
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAZw.name=§2§l准备好，第2阶段，MV
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAZw.desc=想要进一步发展，你需要生铝，非常多的生铝。但现在只需要8个铝锭就可以完成这个任务。%n%n你的第一个选择是氧化铝粉。黏土或者从峡谷生物群系找到的陶瓦可能是最好的氧化铝来源，但那需要MV级机器，所以在攒够第一轮氧化铝粉之前，你需要寻找替代方案。目前，你可以通过离心多种来自矿石的含杂粉，或是通过在工业高炉中把红宝石、蓝宝石或绿色蓝宝石与碳粉一起熔炼来获得它。请查看多方块任务栏内的工业高炉任务。%n%n你还需要用工业高炉将氧化铝转化为铝锭。为了这一步你需要冰晶石，去暮色森林找个冰晶石矿脉吧。相关任务是奇术学徒页面中的“铅、方铅、银和冰晶石”。%n%n你的第二个选择是使用铝粉。但是你还不能直接冶炼铝粉，即便有工业高炉也不行，因为熔炼铝粉需要更高的炉温。现在，你要先用匠魂的冶炼炉或者GT的压缩机将粉处理成生铝，然后将其在工业高炉中熔炼成锭。%n%n等你把这些都完成了之后，这个阶段也就差不多了，不过你还需要优质电子电路（MV）才能解锁下一阶段。%n%n不要忘了看看“摆脱死亡”和“游历四方”任务栏里解锁的新任务。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAZw.desc=想要进一步发展，你需要生铝，非常多的生铝。但现在只需要8个铝锭就可以完成这个任务。%n%n你的第一个选择是氧化铝粉。黏土或者从峡谷生物群系找到的陶瓦可能是最好的氧化铝来源，但那需要MV级机器，所以在攒够第一轮氧化铝粉之前，你需要寻找替代方案。目前，你可以通过离心多种来自矿石的含杂粉，或是通过在电动高炉中把红宝石、蓝宝石或绿色蓝宝石与碳粉一起熔炼来获得它。请查看多方块任务栏内的电动高炉任务。%n%n你还需要用电动高炉将氧化铝转化为铝锭。为了这一步你需要冰晶石，去暮色森林找个冰晶石矿脉吧。相关任务是奇术学徒页面中的“铅、方铅、银和冰晶石”。%n%n你的第二个选择是使用铝粉。但是你还不能直接冶炼铝粉，即便有电动高炉也不行，因为熔炼铝粉需要更高的炉温。现在，你要先用匠魂的冶炼炉或者GT的压缩机将粉处理成生铝，然后将其在电动高炉中熔炼成锭。%n%n等你把这些都完成了之后，这个阶段也就差不多了，不过你还需要优质电子电路（MV）才能解锁下一阶段。%n%n不要忘了看看“摆脱死亡”和“游历四方”任务栏里解锁的新任务。
 
 # Quest: Your Magic Progression
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAaA.name=§2§l你的魔法之路
@@ -959,7 +959,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAC6Q.desc=为了获得“进阶电路基�
 
 # Quest: Diodes
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC6w.name=§2§l二极管
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC6w.desc=优质电子电路板需要二极管。有两种主要方法可以制造它们。你可以将砷化镓晶体打粉后与细铜导线和熔融玻璃结合来获得二极管。等到你拥有了太阳能级硅后，你就能在工业高炉中用砷化镓制造硅晶圆，从而生产更多二极管。请注意，晶圆可以大大提高镓和砷的利用效率，因此即使单个晶圆产出的二极管减少了，这也是值得的。%n%n老生常谈，时时检查NEI（特别是解锁了新材料后），不要一个配方用一辈子。有了聚乙烯之后，你就能用细退火铜导线替代细铜导线，实现再次增产。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC6w.desc=优质电子电路板需要二极管。有两种主要方法可以制造它们。你可以将砷化镓晶体打粉后与细铜导线和熔融玻璃结合来获得二极管。等到你拥有了太阳能级硅后，你就能在电动高炉中用砷化镓制造硅晶圆，从而生产更多二极管。请注意，晶圆可以大大提高镓和砷的利用效率，因此即使单个晶圆产出的二极管减少了，这也是值得的。%n%n老生常谈，时时检查NEI（特别是解锁了新材料后），不要一个配方用一辈子。有了聚乙烯之后，你就能用细退火铜导线替代细铜导线，实现再次增产。
 
 # Quest: Empty Circuit Board
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC7A.name=§2§l空的电路基板
@@ -1055,7 +1055,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACVQ.desc=你可能会疑惑为何需要�
 
 # Quest: Antimony
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACVg.name=§2§l锑
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACVg.desc=要得到电池所需的锑，最有效率的方法是用砖高炉或工业高炉处理辉锑粉，烧掉其中的杂质（硫），获得更多的锑。如果想留着这些硫的话，你也可以离心辉锑粉。要是辉锑实在不够，离心黝铜矿粉也可以。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACVg.desc=要得到电池所需的锑，最有效率的方法是用砖高炉或电动高炉处理辉锑粉，烧掉其中的杂质（硫），获得更多的锑。如果想留着这些硫的话，你也可以离心辉锑粉。要是辉锑实在不够，离心黝铜矿粉也可以。
 
 # Quest: Thermal Centrifuge
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACVw.name=§2§l热力离心机
@@ -1135,7 +1135,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAClg.desc=电弧炉是粉碎机将物品�
 
 # Quest: Faster Steel Production
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAClw.name=§2§l更快地生产钢
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAClw.desc=一种更快的钢铁生产替代方案是使用电弧炉，将铁锭（或铁粉）冶炼成铸铁锭。然后将其粉碎成粉，并在工业高炉中快速冶炼成钢。%n%n当然，你需要足够的碳粉、煤粉或木炭粉来完成这一过程。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAClw.desc=一种更快的钢铁生产替代方案是使用电弧炉，将铁锭（或铁粉）冶炼成铸铁锭。然后将其粉碎成粉，并在电动高炉中快速冶炼成钢。%n%n当然，你需要足够的碳粉、煤粉或木炭粉来完成这一过程。
 
 # Quest: LV Extruder
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACoQ.name=§2§lLV压模机
@@ -1147,7 +1147,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACzA.desc=为了制造发射器和传感�
 
 # Quest: Good Circuits
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACzQ.name=§2§l优质电子电路板
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACzQ.desc=优质电子电路板是基础电子电路板的升级版。它们属于 MV 级电路板，是所有 MV 级 GT 机器的组件。%n%n想要开启 MV 阶段，你还需要建造一台工业高炉，并完成铝任务（如果还没做的话），因为§o所有东西§r都需要铝。%n%n此任务也会解锁红石计划的任务线，这是早期的自动化方案之一。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACzQ.desc=优质电子电路板是基础电子电路板的升级版。它们属于 MV 级电路板，是所有 MV 级 GT 机器的组件。%n%n想要开启 MV 阶段，你还需要建造一台电动高炉，并完成铝任务（如果还没做的话），因为§o所有东西§r都需要铝。%n%n此任务也会解锁红石计划的任务线，这是早期的自动化方案之一。
 
 # Quest: Dust to Crystals
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADAw.name=§2§l化尘为晶
@@ -1159,7 +1159,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADGw.desc=高级电路板（HV）需要�
 
 # Quest: Gallium Arsenide Crystal
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADRA.name=§2§l砷化镓晶体
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADRA.desc=二极管需要砷化镓，你可能会好奇在游戏早期如何获得镓或砷。%n%n在当前阶段，闪锌和锌是镓的主要来源。%n%n你可以在Y轴 5-20 的硫矿脉中找到闪锌矿石。也可以在主世界或者下界Y轴 80-210 内找到贫瘠的锌矿石，从而得到粉碎的锌矿石。出于显而易见的原因，你在主世界很难找到太多。想要获得更多粉碎的锌矿石掉落，可以使用打上时运附魔的匠魂工具，这大概是你在寻找方解石时挖到的那些青金石的最佳用途。或者你可以使用采矿机，如果不介意它有多慢的话。%n%n- 电解闪锌矿有小概率产出镓粉。最好一次放很多，否则运气不好就一无所获了。%n- 粉碎的锌矿石可以洗矿后再热力离心，或者用锻造锤处理后再离心。但贫瘠矿不会总是掉落粉碎矿，含杂矿粉是出不了镓的。%n%n你可以在下界Y轴 15-85 内找到贫瘠的雄黄矿石。离心雄黄粉可获得砷。%n%n砷的其他来源包括下界的匠魂钴矿，以及暮色森林中的辉钴矿，你可以用工业高炉来处理它们。你还需要把镐的采掘等级至少升级到阿迪特，要么制作一把铁木镐，或一台LV采矿机，才能开采钴矿石。%n%n如果你真的走投无路，也可以用经验桶合成镓和砷。%n%n将这两种粉在工业高炉中煅烧结合，即可制得砷化镓晶体。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADRA.desc=二极管需要砷化镓，你可能会好奇在游戏早期如何获得镓或砷。%n%n在当前阶段，闪锌和锌是镓的主要来源。%n%n你可以在Y轴 5-20 的硫矿脉中找到闪锌矿石。也可以在主世界或者下界Y轴 80-210 内找到贫瘠的锌矿石，从而得到粉碎的锌矿石。出于显而易见的原因，你在主世界很难找到太多。想要获得更多粉碎的锌矿石掉落，可以使用打上时运附魔的匠魂工具，这大概是你在寻找方解石时挖到的那些青金石的最佳用途。或者你可以使用采矿机，如果不介意它有多慢的话。%n%n- 电解闪锌矿有小概率产出镓粉。最好一次放很多，否则运气不好就一无所获了。%n- 粉碎的锌矿石可以洗矿后再热力离心，或者用锻造锤处理后再离心。但贫瘠矿不会总是掉落粉碎矿，含杂矿粉是出不了镓的。%n%n你可以在下界Y轴 15-85 内找到贫瘠的雄黄矿石。离心雄黄粉可获得砷。%n%n砷的其他来源包括下界的匠魂钴矿，以及暮色森林中的辉钴矿，你可以用电动高炉来处理它们。你还需要把镐的采掘等级至少升级到阿迪特，要么制作一把铁木镐，或一台LV采矿机，才能开采钴矿石。%n%n如果你真的走投无路，也可以用经验桶合成镓和砷。%n%n将这两种粉在电动高炉中煅烧结合，即可制得砷化镓晶体。
 
 # Quest: Handle Tiny Piles Like a K1ng
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADRw.name=§2§l王牌小堆粉末处理法
@@ -1179,7 +1179,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADew.desc=新一代GT储罐可以储存64
 
 # Quest: GT MV Tank...Already?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADfA.name=§2§lGT MV储罐……这就能做了？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADfA.desc=中压流体储罐可以储存128,000L流体。玄钢板和LV电动泵会让制造过程有些麻烦，因为前者需要用到工业高炉。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADfA.desc=中压流体储罐可以储存128,000L流体。玄钢板和LV电动泵会让制造过程有些麻烦，因为前者需要用到电动高炉。
 
 # Quest: Simple Ore Washer
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADgg.name=§2§l简易洗矿池
@@ -1227,7 +1227,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAE_w.desc=BC里面的建筑机和填充�
 
 # Quest: Ardite and Cobalt
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEaw.name=§2§l阿迪特和钴
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEaw.desc=如果你有时间，可以去下界找找钴和阿迪特。%n%n你听说过一个传闻，在另一片被称为暮色森林的神秘土地上，有一种特殊的木材，由它打造的工具足够坚固，足以开采这些矿石。%n%n请记住，你需要工业高炉来处理这些材料，然后才能用它们制作工具。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEaw.desc=如果你有时间，可以去下界找找钴和阿迪特。%n%n你听说过一个传闻，在另一片被称为暮色森林的神秘土地上，有一种特殊的木材，由它打造的工具足够坚固，足以开采这些矿石。%n%n请记住，你需要电动高炉来处理这些材料，然后才能用它们制作工具。
 
 # Quest: LV Advanced Steam Boiler
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEbg.name=§2§l进阶锅炉［LV］
@@ -1235,11 +1235,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAEbg.desc=相比于此前的其他单方�
 
 # Quest: Lossless LV Cables
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEcA.name=§2§l无损LV线缆
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEcA.desc=无损的32 EU线缆怎么样？红石合金是一种超导材料，可以无损传输你的能量。%n%n红石合金是一种需要工业高炉才能冶炼的新合金。将红石、硅粉和煤粉手动混合，或者使用搅拌机获得更多产出。%n%n[note]别把它和红色合金弄混了，那是ULV的材料。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEcA.desc=无损的32 EU线缆怎么样？红石合金是一种超导材料，可以无损传输你的能量。%n%n红石合金是一种需要电动高炉才能冶炼的新合金。将红石、硅粉和煤粉手动混合，或者使用搅拌机获得更多产出。%n%n[note]别把它和红色合金弄混了，那是ULV的材料。[/note]
 
 # Quest: A New Alloy - Magnalium
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEfQ.name=§2§l新的合金——镁铝合金
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEfQ.desc=想知道为什么现在需要镁铝合金吗？不是为了制造GT的机器，而是用来给你的弩升级材料。%n%n只要有了工业高炉或MV电解机，获取铝就会变得更容易。%n如果你找不到铝，就去暮色森林里翻找箱子，或者杀几只怪物。%n%n在你的合金炉中把铝和镁结合，就可以得到镁铝合金了。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEfQ.desc=想知道为什么现在需要镁铝合金吗？不是为了制造GT的机器，而是用来给你的弩升级材料。%n%n只要有了电动高炉或MV电解机，获取铝就会变得更容易。%n如果你找不到铝，就去暮色森林里翻找箱子，或者杀几只怪物。%n%n在你的合金炉中把铝和镁结合，就可以得到镁铝合金了。
 
 # Quest: Basic Fluid Solidifier
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEgw.name=§2§l基础流体固化器
@@ -1263,7 +1263,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAEkA.desc=通过洗矿厂洗涤海绿石�
 
 # Quest: Cheaper Annealed Production
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAElA.name=§2§l量产退火铜
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAElA.desc=相比在工业高炉中生产退火铜，使用电弧炉在耗能和速度上都要出色很多。%n%n你会发现退火铜是一种优良的MV导线材料，每格只会损失1EU。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAElA.desc=相比在电动高炉中生产退火铜，使用电弧炉在耗能和速度上都要出色很多。%n%n你会发现退火铜是一种优良的MV导线材料，每格只会损失1EU。
 
 # Quest: Personal Chunkloading
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAF-A.name=§2§l个人区块加载
@@ -1339,7 +1339,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHcw.desc=还是四百万归一？想要�
 
 # Quest: Craftsman Used to Mean Quality
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHdw.name=§2§lCraftsman曾是品质的代名词
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHdw.desc=现在你有了一台工业高炉，可以制作钒钢GT工具了。钒钢工具有192k的耐久，将伴随你很长时间。%n%n译者注：CRAFTSMAN是美国知名的工具品牌，长期内一直以品质著称，但近些年评价有所下滑。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHdw.desc=现在你有了一台电动高炉，可以制作钒钢GT工具了。钒钢工具有192k的耐久，将伴随你很长时间。%n%n译者注：CRAFTSMAN是美国知名的工具品牌，长期内一直以品质著称，但近些年评价有所下滑。
 
 # Quest: Too Much Fluid??
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHfg.name=§2§l流体太多了？？
@@ -1387,7 +1387,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALSw.desc=厌倦了跟着矿石或者其�
 
 # Quest: Cobalt and Arsenic from Cobaltite
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALYg.name=§2§l钴和砷从辉钴来
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALYg.desc=在下界找不到钴矿石？不想在暮色森林枯燥地寻找铁木（其实这很简单）？%n%n现在你可以借助工业高炉，使用暮色森林里的辉钴矿与氧气获取钴了。这个过程稍微有些复杂，不过你还可以同时获得砷。%n%nMV之后你可以，同时也§o应该§r通过电解来生产钴，但如果你真的很需要它的话，前一方法产量更高（当然，需要消耗一些碳）。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALYg.desc=在下界找不到钴矿石？不想在暮色森林枯燥地寻找铁木（其实这很简单）？%n%n现在你可以借助电动高炉，使用暮色森林里的辉钴矿与氧气获取钴了。这个过程稍微有些复杂，不过你还可以同时获得砷。%n%nMV之后你可以，同时也§o应该§r通过电解来生产钴，但如果你真的很需要它的话，前一方法产量更高（当然，需要消耗一些碳）。
 
 # Quest: Damascus Steel
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALYw.name=§2§l大马士革钢
@@ -1399,7 +1399,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALow.desc=如果你的双层铝板有富�
 
 # Quest: Mica Ore
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALpw.name=§2§l云母矿
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALpw.desc=云母是一种非常稀有的矿石，用于制作工业高炉的加热线圈。白铜线圈同时有一个替代配方。%n%n如果你找不到云母矿脉，等你有探矿仪的时候可以试着用它找一找。%n%n如果你已经解锁了暮色森林，在Y轴20-32的位置寻找锡和锡石矿脉。留一块锡石矿石，把它放在寻矿魔杖中以在主世界定位云母矿脉。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALpw.desc=云母是一种非常稀有的矿石，用于制作电动高炉的加热线圈。白铜线圈同时有一个替代配方。%n%n如果你找不到云母矿脉，等你有探矿仪的时候可以试着用它找一找。%n%n如果你已经解锁了暮色森林，在Y轴20-32的位置寻找锡和锡石矿脉。留一块锡石矿石，把它放在寻矿魔杖中以在主世界定位云母矿脉。
 
 # Quest: Steam Regulator
 betterquesting.quest.Hbe7iUTjQM-w7QX0Mr9clw.name=§2§l蒸汽校准器
@@ -1423,7 +1423,7 @@ betterquesting.quest.kYGqUPpnQqq4aQJJTQakqw.desc=垃圾桶另一个好用途就�
 
 # Quest: Refined Firestone
 betterquesting.quest.njE33db1TxaiJhEBA16E4A.name=§2§l精炼火石
-betterquesting.quest.njE33db1TxaiJhEBA16E4A.desc=使用切割火石作为原料，你就能制作出精炼火石。%n使用钻石或火石透镜进一步切割它。%n接着，在工业高炉里将其和熔岩一起煅烧。%n%n最后将它丢进熔岩，它会吸收周围的熔岩源并充能。%n想要将其充满，一共需要5000桶熔岩，所以你需要寻找一个大型的熔岩湖，下界就是一个不错的选择。%n%n它通常用于快速预热蒸汽锅炉或作为蒸汽锅炉燃料。此外它还能用作打火石。%n%n[note]如果精炼火石碎裂，你可以将其放回工业高炉中煅烧来修复它，并用熔岩再次充能。[/note]
+betterquesting.quest.njE33db1TxaiJhEBA16E4A.desc=使用切割火石作为原料，你就能制作出精炼火石。%n使用钻石或火石透镜进一步切割它。%n接着，在电动高炉里将其和熔岩一起煅烧。%n%n最后将它丢进熔岩，它会吸收周围的熔岩源并充能。%n想要将其充满，一共需要5000桶熔岩，所以你需要寻找一个大型的熔岩湖，下界就是一个不错的选择。%n%n它通常用于快速预热蒸汽锅炉或作为蒸汽锅炉燃料。此外它还能用作打火石。%n%n[note]如果精炼火石碎裂，你可以将其放回电动高炉中煅烧来修复它，并用熔岩再次充能。[/note]
 
 # Quest: Precision Laser Engraver
 betterquesting.quest.vV8Pw_lTTSiMmWOLqkyIWg.name=§2§l精密激光蚀刻机
@@ -1484,7 +1484,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAjg.desc=这种机器不仅能够酿造�
 
 # Quest: Smelting All-Joy
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAjw.name=§6§l熔炼合金（alloy）（熔炼所有乐趣（all-joy））
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAjw.desc=这种合金炉可以帮你生产各种石英玻璃和纯净玻璃。%n%n但是它§o不能§r制造EIO的各种合金，你需要搅拌机和（可能还需要）工业高炉才能制造它们。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAjw.desc=这种合金炉可以帮你生产各种石英玻璃和纯净玻璃。%n%n但是它§o不能§r制造EIO的各种合金，你需要搅拌机和（可能还需要）电动高炉才能制造它们。
 
 # Quest: Ore Processing, Kind Of...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAkQ.name=§6§l矿物处理，算是吧……
@@ -1556,7 +1556,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAC5A.desc=我知道你已经垂涎这个�
 
 # Quest: Solar Grade Ingots
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC6g.name=§6§l太阳能级硅锭
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC6g.desc=想要将你的太阳能级硅粉转化为太阳能级硅锭，你需要一台至少坎塔尔合金线圈的工业高炉，并将产出的热锭在化学浸洗机中冷却。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC6g.desc=想要将你的太阳能级硅粉转化为太阳能级硅锭，你需要一台至少坎塔尔合金线圈的电动高炉，并将产出的热锭在化学浸洗机中冷却。
 
 # Quest: Are You Prepared For HV?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC7Q.name=§6§l你准备好迈向HV了吗？
@@ -1575,12 +1575,12 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAC8A.name=§6§l硅板
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC8A.desc=高级电路板需要晶体管，由高纯硅板、细锡导线，及熔融聚乙烯制成。
 
 # Quest: Stainless Steel EBF processing
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC8Q.name=§6§l不锈钢与工业高炉
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC8Q.desc=不锈钢锭需要在工业高炉中进行烧制方可获得，炉温要求1700K。%n%n需要480EU/t烧制80秒，如果加入氧气则需要60秒。 如果条件允许，请尽量为高炉提供保护气，这可以节省大量的能源，另外你也需要用到大量的不锈钢。 石油裂化机、大型蒸汽涡轮、蒸馏塔都是吃不锈钢大户。单单一座蒸馏塔就会消耗几组不锈钢，而你需要远远不止一座蒸馏塔。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC8Q.name=§6§l不锈钢与电动高炉
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC8Q.desc=不锈钢锭需要在电动高炉中进行烧制方可获得，炉温要求1700K。%n%n需要480EU/t烧制80秒，如果加入氧气则需要60秒。 如果条件允许，请尽量为高炉提供保护气，这可以节省大量的能源，另外你也需要用到大量的不锈钢。 石油裂化机、大型蒸汽涡轮、蒸馏塔都是吃不锈钢大户。单单一座蒸馏塔就会消耗几组不锈钢，而你需要远远不止一座蒸馏塔。
 
 # Quest: MV Energy Hatch
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC8g.name=§6§lMV级能源仓
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC8g.desc=有些原料如不锈钢，需要480EU/t。你的LV级能源仓已经不敷使用。制造至少两个MV级能源仓，来将你的工业高炉升级到HV。%n如果你没有所需的超低功率IC，先做点晶圆吧。%n%n[note]顺便一提，如果多方块的配方哪怕只超过了某个电压等级1A功率1V，你也必须使用第二个能源仓为其供能。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC8g.desc=有些原料如不锈钢，需要480EU/t。你的LV级能源仓已经不敷使用。制造至少两个MV级能源仓，来将你的电动高炉升级到HV。%n如果你没有所需的超低功率IC，先做点晶圆吧。%n%n[note]顺便一提，如果多方块的配方哪怕只超过了某个电压等级1A功率1V，你也必须使用第二个能源仓为其供能。[/note]
 
 # Quest: Ruby Electrolyzing
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC9Q.name=§6§l电解红宝石
@@ -1608,7 +1608,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADBQ.desc=这种制造碳板的方法需�
 
 # Quest: Bio Organic Mesh
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADBg.name=§6§l生物有机网
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADBg.desc=如果你想保护环境，可以用高压釜将16个植物球制成未加工的生物纤维。可以使用下列液体：%n%n-生物质：33%%几率。%n-甲醇：50%%几率。%n-柴油：90%%几率。%n-高十六烷值柴油：100%%几率。 %n%n§r然而，想要通过这种方法制造碳板，你还需要工业高炉。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADBg.desc=如果你想保护环境，可以用高压釜将16个植物球制成未加工的生物纤维。可以使用下列液体：%n%n-生物质：33%%几率。%n-甲醇：50%%几率。%n-柴油：90%%几率。%n-高十六烷值柴油：100%%几率。 %n%n§r然而，想要通过这种方法制造碳板，你还需要电动高炉。
 
 # Quest: Carbon Plates
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADCg.name=§6§l碳板
@@ -1616,11 +1616,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADCg.desc=碳板可用于合成一堆东�
 
 # Quest: Organic Way
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADDA.name=§6§l有机之道
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADDA.desc=生物碳板由生物有机网制成。将生碳板放入工业高炉来制造碳板。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADDA.desc=生物碳板由生物有机网制成。将生碳板放入电动高炉来制造碳板。
 
 # Quest: Monocrystalline Silicon Boules
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADDg.name=§6§l单晶硅
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADDg.desc=制造晶圆之前，你必须先制造单晶硅。这一工序需要在工业高炉加入太阳能级硅粉以及一个小型砷化镓晶体，用时450秒。每个单晶硅可以制成16个晶圆。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADDg.desc=制造晶圆之前，你必须先制造单晶硅。这一工序需要在电动高炉加入太阳能级硅粉以及一个小型砷化镓晶体，用时450秒。每个单晶硅可以制成16个晶圆。
 
 # Quest: Transistor
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADEQ.name=§6§l晶体管
@@ -1744,7 +1744,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAERQ.desc=你已经用完了你的黄金�
 
 # Quest: Tier 2 (MV)
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEfA.name=§6§l第2阶段（MV）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEfA.desc=MV机器外壳需要铝，每个MV机器的组件也需要铝，所以请让你的工业高炉保持运行。%n%n这里有一些起步的建议：%n- MV电解机可以让铝的获取更容易。%n- MV压模机让制作组件更加便宜。%n- MV采矿机可以节约你的时间。  %n%n不知道你是否还记得‘安全第一’这个任务，关于接错电压的细节描述？ %n简而言之就是把MV电送到LV机器会把它炸掉。%n让MV电流通过LV线缆会熔毁线缆，造成的火焰也可能引发机器爆炸。 %n另外，用高电压机器加工低电压配方（不包括ULV,ULV配方视为LV），会进行超频。 超频会消耗4倍的功率，缩短一半的加工时间。%n%n[note]中文wiki MV阶段：  §1§n[url]https://gtnh.huijiwiki.com/p/94720[/url]§r[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEfA.desc=MV机器外壳需要铝，每个MV机器的组件也需要铝，所以请让你的电动高炉保持运行。%n%n这里有一些起步的建议：%n- MV电解机可以让铝的获取更容易。%n- MV压模机让制作组件更加便宜。%n- MV采矿机可以节约你的时间。  %n%n不知道你是否还记得‘安全第一’这个任务，关于接错电压的细节描述？ %n简而言之就是把MV电送到LV机器会把它炸掉。%n让MV电流通过LV线缆会熔毁线缆，造成的火焰也可能引发机器爆炸。 %n另外，用高电压机器加工低电压配方（不包括ULV,ULV配方视为LV），会进行超频。 超频会消耗4倍的功率，缩短一半的加工时间。%n%n[note]中文wiki MV阶段：  §1§n[url]https://gtnh.huijiwiki.com/p/94720[/url]§r[/note]
 
 # Quest: Passive Chunkloading
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEnA.name=§6§l区块加载
@@ -1764,7 +1764,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAF1A.desc=在第二个化学反应釜中�
 
 # Quest: Stainless Taking Too Long?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAF1g.name=§6§l不锈钢太难烧了？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAF1g.desc=是时候起第二台高炉了！%n%n你可以通过3种方式更快地制造锭： 更好的线圈，更高等级的能源仓或更多的高炉。%n%n工业高炉（EBF）可以共用机械方块、消声仓、输入/输出仓（总线）和维护仓。在电力足以供给共用的每一台多方块机器的前提下，可以尝试共用能源仓。%n%n请记住，高炉的污染非常严重，如果同时有两台工业高炉（EBF）运行，很快你家的污染就会爆表！ 请注意高污染效应。使用最好的消声仓，不要将工业高炉（EBF）放在农田附近，也不要与其他高污染机器（如热解炉和大型锅炉）放在相同区块中。或许你还可以对污染采取一些更主动的手段？%n%n你可以使用手头现有的任何线圈，但要是手头还缺云母的话，你肯定需要着手开始寻找了。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAF1g.desc=是时候起第二台高炉了！%n%n你可以通过3种方式更快地制造锭： 更好的线圈，更高等级的能源仓或更多的高炉。%n%n电动高炉（EBF）可以共用机械方块、消声仓、输入/输出仓（总线）和维护仓。在电力足以供给共用的每一台多方块机器的前提下，可以尝试共用能源仓。%n%n请记住，高炉的污染非常严重，如果同时有两台电动高炉（EBF）运行，很快你家的污染就会爆表！ 请注意高污染效应。使用最好的消声仓，不要将电动高炉（EBF）放在农田附近，也不要与其他高污染机器（如热解炉和大型锅炉）放在相同区块中。或许你还可以对污染采取一些更主动的手段？%n%n你可以使用手头现有的任何线圈，但要是手头还缺云母的话，你肯定需要着手开始寻找了。
 
 # Quest: All the Crops You Could Want
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAF7g.name=§6§l你想要的所有作物
@@ -1800,7 +1800,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFLA.desc=MV流体提取机的速度是LV
 
 # Quest: MV Superconductors (128 EU/t)
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFfA.name=§6§lMV超导（128 EU/t）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFfA.desc=无损的128 V导线怎么样？六氧化一镁五镉（Pentacadmiummagnesiumhexaoxide）是一种超导材料，可以无损传输你的能量。后面的每个电压等级都有零线损的超导体导线。%n%n在MV搅拌机中混合镉、镁和氧。制得的粗胚粉需要用带有坎塔尔合金线圈的工业高炉烧制。然后制作一些MV超导粗胚导线，并使用组装机将这些导线与氦、不锈钢流体管道和MV泵组合在一起，即可得到128 V的超导导线。%n%n[note]当然，是否值得为了节省一点电力而制作这些导线，完全取决于你自己。另外请注意，虽然它们是导线，但碰到它们并不会触电受伤。[/note]%n%n译者注：如果你试图在互联网上搜索GTNH的超导材料，可能会找到一个叫做“Superconductors”的网站，其中给出了很多种高温超导材料，这正是GTNH前期超导的灵感来源。但是最好别相信那上面的“研究成果”，因为这是个民科网站。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFfA.desc=无损的128 V导线怎么样？六氧化一镁五镉（Pentacadmiummagnesiumhexaoxide）是一种超导材料，可以无损传输你的能量。后面的每个电压等级都有零线损的超导体导线。%n%n在MV搅拌机中混合镉、镁和氧。制得的粗胚粉需要用带有坎塔尔合金线圈的电动高炉烧制。然后制作一些MV超导粗胚导线，并使用组装机将这些导线与氦、不锈钢流体管道和MV泵组合在一起，即可得到128 V的超导导线。%n%n[note]当然，是否值得为了节省一点电力而制作这些导线，完全取决于你自己。另外请注意，虽然它们是导线，但碰到它们并不会触电受伤。[/note]%n%n译者注：如果你试图在互联网上搜索GTNH的超导材料，可能会找到一个叫做“Superconductors”的网站，其中给出了很多种高温超导材料，这正是GTNH前期超导的灵感来源。但是最好别相信那上面的“研究成果”，因为这是个民科网站。
 
 # Quest: Cough Cough - Something Needs to Be Done About the Smell
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFiQ.name=§6§l咳咳咳-需要处理下污染了！
@@ -1864,7 +1864,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAH3g.desc=有时你不需要加载3x3区�
 
 # Quest: Silicon Dioxide
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHGw.name=§6§l二氧化硅
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHGw.desc=为自己准备一些二氧化硅吧！ 将其配合碳粉在工业高炉中熔炼，是获取生硅锭的最佳方式。生硅锭有多种用途，不过最重要的用途就是将其再次打粉，获得生硅粉。 你还可以借助铝或镁，对二氧化硅进行化学处理，将其转化为生硅粉。%n%n离心玻璃粉或是电解沙子都可以轻易获得二氧化硅。%n%n如果你手上只有生硅粉，又急需二氧化硅，可以使用电弧炉或高压釜。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHGw.desc=为自己准备一些二氧化硅吧！ 将其配合碳粉在电动高炉中熔炼，是获取生硅锭的最佳方式。生硅锭有多种用途，不过最重要的用途就是将其再次打粉，获得生硅粉。 你还可以借助铝或镁，对二氧化硅进行化学处理，将其转化为生硅粉。%n%n离心玻璃粉或是电解沙子都可以轻易获得二氧化硅。%n%n如果你手上只有生硅粉，又急需二氧化硅，可以使用电弧炉或高压釜。
 
 # Quest: Tantalum Ore
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHKw.name=§6§l钽矿石
@@ -1956,7 +1956,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALnw.desc=处理红宝石矿石最有效�
 
 # Quest: First Kanthal
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMAA.name=§6§l第一块坎塔尔合金锭
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMAA.desc=你制成了你的第一块坎塔尔合金锭。是时候多造一些，升级你的工业高炉了。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMAA.desc=你制成了你的第一块坎塔尔合金锭。是时候多造一些，升级你的电动高炉了。
 
 # Quest: Coolant
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMAQ.name=§6§l冷却液
@@ -2097,7 +2097,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAD3Q.desc=振动合金是将充能合金�
 
 # Quest: Energetic Alloy
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAD3g.name=§5§l充能合金
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAD3g.desc=充能合金是将导电铁、黑钢和金搅拌而成的一种新型合金。在制造双层电容和HV能源仓的时候需要用到它。 在得到充能合金粉末后需要将它放入工业高炉中熔炼成充能合金锭。%n%n[note]单步搅拌的配方用到了7种原料，所以需要EV+或者多方块搅拌机。现阶段你得用另一个配方。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAD3g.desc=充能合金是将导电铁、黑钢和金搅拌而成的一种新型合金。在制造双层电容和HV能源仓的时候需要用到它。 在得到充能合金粉末后需要将它放入电动高炉中熔炼成充能合金锭。%n%n[note]单步搅拌的配方用到了7种原料，所以需要EV+或者多方块搅拌机。现阶段你得用另一个配方。[/note]
 
 # Quest: RF Solar Panel
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAD6A.name=§5§lRF太阳能板
@@ -2113,7 +2113,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAD8w.desc=铝土矿脉蕴涵两种可以�
 
 # Quest: Rutile
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAD9A.name=§5§l金红石
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAD9A.desc=你已经从副产物中获得了一些金红石了对吧？ 或者直接‘工业高炉’了一些钛铁？%n%n使用金红石、氯和碳可以制成四氯化钛，以及一些一氧化碳。如果你想的话你可以电解一氧化碳回收碳粉。最好使用大型化学反应釜的完整配方来回收碳。%n%n使用HV电压的工业高炉将四氯化钛与镁结合煅烧，你就能获得热钛锭，以及氯化镁。 同样，你可以用钠将这些氯化镁处理后，回收所有的镁和氯。%n%n[note]中文wiki 钛处理：  §1§n[url]https://gtnh.huijiwiki.com/p/91548[/url]§r[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAD9A.desc=你已经从副产物中获得了一些金红石了对吧？ 或者直接‘电动高炉’了一些钛铁？%n%n使用金红石、氯和碳可以制成四氯化钛，以及一些一氧化碳。如果你想的话你可以电解一氧化碳回收碳粉。最好使用大型化学反应釜的完整配方来回收碳。%n%n使用HV电压的电动高炉将四氯化钛与镁结合煅烧，你就能获得热钛锭，以及氯化镁。 同样，你可以用钠将这些氯化镁处理后，回收所有的镁和氯。%n%n[note]中文wiki 钛处理：  §1§n[url]https://gtnh.huijiwiki.com/p/91548[/url]§r[/note]
 
 # Quest: SMD Diodes
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAD9Q.name=§5§l贴片二极管
@@ -2161,7 +2161,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADVw.desc=要制造一氧化氮你需要�
 
 # Quest: Titanium, Finally
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADXA.name=§5§l总算能炼钛了
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADXA.desc=金红石、氯和碳粉可制成四氯化钛。 把它与镁放入HV工业高炉，你将获得热钛锭。将其冷冻，你就能获得你的第一块钛锭了。%n%n如果你足够欧，在月球上还能找到钛铁矿石，稍稍简化制取钛的工序。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADXA.desc=金红石、氯和碳粉可制成四氯化钛。 把它与镁放入HV电动高炉，你将获得热钛锭。将其冷冻，你就能获得你的第一块钛锭了。%n%n如果你足够欧，在月球上还能找到钛铁矿石，稍稍简化制取钛的工序。
 
 # Quest: Auto Mining HV
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADpA.name=§5§lHV自动采矿机
@@ -2357,7 +2357,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHbQ.desc=GT++的进阶锅炉［HV］可�
 
 # Quest: HV Energy Hatch
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHbw.name=§5§lHV能源仓
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHbw.desc=HV能源仓是一台更快的工业高炉的关键，还能解锁更高级的配方。你大概会想要做至少两个。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHbw.desc=HV能源仓是一台更快的电动高炉的关键，还能解锁更高级的配方。你大概会想要做至少两个。
 
 # Quest: Recycle for the Environment
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHcg.name=§5§l为了环境循环利用
@@ -2425,7 +2425,7 @@ betterquesting.quest.EnwtQDaiQEWhwc7G6oJHWQ.desc=§2氟金云母§2§r是云母�
 
 # Quest: Melting and Refreezing
 betterquesting.quest.RSeerR8bQ6advk1NkOU8NQ.name=§5§l融化后再凝固§r§r
-betterquesting.quest.RSeerR8bQ6advk1NkOU8NQ.desc=产线的另一半就有点不同了：首先，我们需要用一些苦土和粗制氟金云母粉在工业高炉内加热得到熔融未定型氟金云母。然后，我们发现流体固化器不能胜任这一任务，所以我们需要使用真空冷冻机并放入铸件（板）来凝固。%n%n然后你只需要用HV卷板机来把板加工成箔就大功告成了！再也不用满世界的找云母矿来做线圈了！
+betterquesting.quest.RSeerR8bQ6advk1NkOU8NQ.desc=产线的另一半就有点不同了：首先，我们需要用一些苦土和粗制氟金云母粉在电动高炉内加热得到熔融未定型氟金云母。然后，我们发现流体固化器不能胜任这一任务，所以我们需要使用真空冷冻机并放入铸件（板）来凝固。%n%n然后你只需要用HV卷板机来把板加工成箔就大功告成了！再也不用满世界的找云母矿来做线圈了！
 
 # Quest: Ender Fluid Conduits
 betterquesting.quest.Tccv2-B9QaS_8tS8kteSSg.name=末影流体导管
@@ -2454,7 +2454,7 @@ betterquesting.quest.0fzaxas8R8OJzvYvqX5d9w.desc=或者，你可以使用生碳�
 
 # Quest: Pulverize the Planet
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA1A.name=§8§l粉碎星球
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA1A.desc=就是字面的意思。 你可以把大部分的行星岩石扔到粉碎机里打碎，这些被打碎的粉通过离心有一定几率产出很多有用的金属或其他玩意。基于星球不同而产出不同。 这需要不少能量，但是我确信可以帮助到你。%n%n想要获得钨酸锂，你可以离心之前粉碎的月尘，或是用HV以上的粉碎机粉碎末地石并将其离心，也可以离心末影黏浆（然后发现离心后不返还桶...）。%n%n如果想要制造火箭的话，在能够去出产此矿石的星球之前，你得通过以上方式获取一点。然而，请注意你需要一台具有钛铂钒线圈的工业高炉来将钨钢粉熔炼为锭！%n%n[note]完成任务之一即可.[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA1A.desc=就是字面的意思。 你可以把大部分的行星岩石扔到粉碎机里打碎，这些被打碎的粉通过离心有一定几率产出很多有用的金属或其他玩意。基于星球不同而产出不同。 这需要不少能量，但是我确信可以帮助到你。%n%n想要获得钨酸锂，你可以离心之前粉碎的月尘，或是用HV以上的粉碎机粉碎末地石并将其离心，也可以离心末影黏浆（然后发现离心后不返还桶...）。%n%n如果想要制造火箭的话，在能够去出产此矿石的星球之前，你得通过以上方式获取一点。然而，请注意你需要一台具有钛铂钒线圈的电动高炉来将钨钢粉熔炼为锭！%n%n[note]完成任务之一即可.[/note]
 
 # Quest: Tier 4 (EV)
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAsA.name=§8§l第4阶段（EV）
@@ -2598,7 +2598,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAEzg.desc=制作环氧树脂的下一步�
 
 # Quest: HSS-G
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAF0w.name=§8§l高速钢-G
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAF0w.desc=在制造了IV组装机后，你可以用高速钢-G锭为你的工业高炉换上新的线圈了。这种锭在LuV阶段会更重要。但是目前这两样东西都还很遥远。你只需要为下一个火箭做一点。%n%n为了找到钼矿脉，你可能会想制作一个质量好的，范围大的探矿仪，
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAF0w.desc=在制造了IV组装机后，你可以用高速钢-G锭为你的电动高炉换上新的线圈了。这种锭在LuV阶段会更重要。但是目前这两样东西都还很遥远。你只需要为下一个火箭做一点。%n%n为了找到钼矿脉，你可能会想制作一个质量好的，范围大的探矿仪，
 
 # Quest: EV Assembler
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFfg.name=§8§lEV组装机
@@ -2666,7 +2666,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAH4g.desc=既然已经到达EV阶段了�
 
 # Quest: More Power Needed, Sir!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAH5w.name=§8§l需要更多的电力，先生！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAH5w.desc=工业高炉和大型化学反应釜的配方需要越来越多的电力。  你需要合成EV能源仓供电，以保持它们持续运行。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAH5w.desc=电动高炉和大型化学反应釜的配方需要越来越多的电力。  你需要合成EV能源仓供电，以保持它们持续运行。
 
 # Quest: Portable Hole? How About Portable Chunk!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHNw.name=§8§l便携式洞穴？不如试试便携式区块！
@@ -2714,7 +2714,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAI_Q.desc=氯化铵是一种化学物质�
 
 # Quest: Back to Step 1
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI_g.name=§8§l回到步骤1
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI_g.desc=可以通过加热精炼铂盐以蒸发掉最后剩余的杂质。现在，你再一次获得了铂金属粉，又可以再次回到第一步，进行溶解了。%n%n[note]在你的工业高炉底层添加一个输出仓，用于回收氯再利用。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI_g.desc=可以通过加热精炼铂盐以蒸发掉最后剩余的杂质。现在，你再一次获得了铂金属粉，又可以再次回到第一步，进行溶解了。%n%n[note]在你的电动高炉底层添加一个输出仓，用于回收氯再利用。[/note]
 
 # Quest: Dealing with Radiation
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIog.name=§8§l处理辐射
@@ -2722,7 +2722,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIog.desc=放射性材料会造成两种�
 
 # Quest: Just Enough Tungstensteel For Your Rocket
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJVg.name=§8§l积少成钨钢
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJVg.desc=好吧，现在你可以：%n%n1) 配合一些碳粉，将三氧化钨在工业高炉中处理成热钨锭%n2) 继续制成钨钢%n%n我们需要的是钨钢，所以将三氧化钨与氢气在工业高炉中煅烧，脱去氧。%n%n再将获得的纯钨与钢搅拌混合，获得钨钢粉。钨钢粉在工业高炉中熔炼后再冷冻，获得钨钢锭。%n%n你不需要熔炼全部的钨钢粉，因为你需要它们用来做高速钢-G!%n%n[note]请注意，三氧化钨->钨锭，这一处理可以缩短烧制时间。纯钨粉没法这么做。 到IV阶段你需要成吨的钨和钨钢，所以记清楚这一点.[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJVg.desc=好吧，现在你可以：%n%n1) 配合一些碳粉，将三氧化钨在电动高炉中处理成热钨锭%n2) 继续制成钨钢%n%n我们需要的是钨钢，所以将三氧化钨与氢气在电动高炉中煅烧，脱去氧。%n%n再将获得的纯钨与钢搅拌混合，获得钨钢粉。钨钢粉在电动高炉中熔炼后再冷冻，获得钨钢锭。%n%n你不需要熔炼全部的钨钢粉，因为你需要它们用来做高速钢-G!%n%n[note]请注意，三氧化钨->钨锭，这一处理可以缩短烧制时间。纯钨粉没法这么做。 到IV阶段你需要成吨的钨和钨钢，所以记清楚这一点.[/note]
 
 # Quest: Bigger Drums
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJVw.name=§8§l更大的筒
@@ -2770,7 +2770,7 @@ betterquesting.quest.EYcEN-yhRDyXfOGtQjWyLg.desc=铌钛合金用处不是很多�
 
 # Quest: Four fluids in the one Hatch!
 betterquesting.quest.JkWQZxq_TECWjHhjywrZZA.name=§8§l四种流体在一个仓里！
-betterquesting.quest.JkWQZxq_TECWjHhjywrZZA.desc=现在你已经进入了EV级别，可以使用四重输入仓。这些仓室可以在一个仓室中容纳四种不同的液体，从而节省了多方块机器中的宝贵空间。%n%n非常适合放在你的工业高炉中。
+betterquesting.quest.JkWQZxq_TECWjHhjywrZZA.desc=现在你已经进入了EV级别，可以使用四重输入仓。这些仓室可以在一个仓室中容纳四种不同的液体，从而节省了多方块机器中的宝贵空间。%n%n非常适合放在你的电动高炉中。
 
 # Quest: EV Field Generator
 betterquesting.quest.Jna1jgAySNSs8nS0YMXpLw.name=§8§lEV力场发生器
@@ -2795,7 +2795,7 @@ betterquesting.quest.6ENNFc4RS3u2sQFL5fnz1A.desc=快看，是最新最棒的力�
 
 # Quest: Tier 5 (IV)
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA1Q.name=§9§l第5阶段（IV）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA1Q.desc=IV阶段。你需要钨钢制造机器。推荐造访的行星和卫星：火星、火卫一和火卫二。%n%n记得将你的工业高炉线圈升级为钛铂钒线圈。%n%n你现在应该已经搞明白“如何玩GregTech”了。如果没有的话，去清理基地里面机器炸的坑吧……%n%n很多多方块结构都在这个阶段解锁。记得先准备一台合金冶炼炉，然后检查大批量加工任务页。%n%n[note]中文wiki IV阶段：  §1§n[url]https://gtnh.huijiwiki.com/p/79133[/url]§r[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA1Q.desc=IV阶段。你需要钨钢制造机器。推荐造访的行星和卫星：火星、火卫一和火卫二。%n%n记得将你的电动高炉线圈升级为钛铂钒线圈。%n%n你现在应该已经搞明白“如何玩GregTech”了。如果没有的话，去清理基地里面机器炸的坑吧……%n%n很多多方块结构都在这个阶段解锁。记得先准备一台合金冶炼炉，然后检查大批量加工任务页。%n%n[note]中文wiki IV阶段：  §1§n[url]https://gtnh.huijiwiki.com/p/79133[/url]§r[/note]
 
 # Quest: On Your Way to Asteroids and Other Rocket Tier 3 DIMs
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA1w.name=§9§l踏上前往小行星带和其他3阶星球的征程
@@ -2843,7 +2843,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAGgg.desc=要处理一些你以后会发�
 
 # Quest: Your First Naquadah Ingot
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGgw.name=§9§l你的第一块硅岩锭
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAGgw.desc=你可能已经注意到，现在你无法直接从硅岩矿石中获得硅岩粉了，它只能出产氧化硅岩混合物（NOM）粉，真让人恼火。%n%n完整的硅岩处理线非常复杂，不适合放在IV阶段。我相信在完成了铂系处理线、聚苯并咪唑（PBI）线，以及镧系处理线之后，你不会想在短时间内再搭一条线。%n%n幸好，你可以在工业高炉中直接熔炼氧化硅岩混合物粉，获得硅岩粒，但这样没什么效率，且会损失其中的副产物。%n%n[note]PS：氧化硅岩混合物有时候也叫“氧化硅岩金属混合物”，有些人将其缩写为Nq-MOM。 [/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAGgw.desc=你可能已经注意到，现在你无法直接从硅岩矿石中获得硅岩粉了，它只能出产氧化硅岩混合物（NOM）粉，真让人恼火。%n%n完整的硅岩处理线非常复杂，不适合放在IV阶段。我相信在完成了铂系处理线、聚苯并咪唑（PBI）线，以及镧系处理线之后，你不会想在短时间内再搭一条线。%n%n幸好，你可以在电动高炉中直接熔炼氧化硅岩混合物粉，获得硅岩粒，但这样没什么效率，且会损失其中的副产物。%n%n[note]PS：氧化硅岩混合物有时候也叫“氧化硅岩金属混合物”，有些人将其缩写为Nq-MOM。 [/note]
 
 # Quest: IV Circuit Assembler
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGhQ.name=§9§lIV电路组装机
@@ -2851,7 +2851,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAGhQ.desc=IV电路组装机可以让你�
 
 # Quest: Naquadah Doped Monocrystalline Silicon
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGhg.name=§9§l硅岩掺杂的单晶硅
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAGhg.desc=要制造更先进的晶圆，首先需要制作硅岩掺杂的单晶硅。 该过程需要750秒，并且需要将太阳能级硅块、硅岩锭和砷化镓晶体放入工业高炉中进行熔炼。 你可以从每个单晶硅中切割获得64个晶圆。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAGhg.desc=要制造更先进的晶圆，首先需要制作硅岩掺杂的单晶硅。 该过程需要750秒，并且需要将太阳能级硅块、硅岩锭和砷化镓晶体放入电动高炉中进行熔炼。 你可以从每个单晶硅中切割获得64个晶圆。
 
 # Quest: Naquadah Doped Wafer
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGhw.name=§9§l硅岩掺杂的晶圆
@@ -2963,7 +2963,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAGtQ.desc=金星有3种新矿脉，量子
 
 # Quest: Yttrium Barium Cuprate
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGtg.name=§9§l钇钡铜氧合金
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAGtg.desc=在LuV阶段中，钇钡铜氧合金变得更加重要。 它需要EV搅拌机和钛铂钒线圈的工业高炉。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAGtg.desc=在LuV阶段中，钇钡铜氧合金变得更加重要。 它需要EV搅拌机和钛铂钒线圈的电动高炉。
 
 # Quest: IV Assembler
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHYg.name=§9§lIV组装机
@@ -2979,7 +2979,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJAA.desc=目前为止，你已经使用�
 
 # Quest: First Separation - Rhodium
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJAQ.name=§9§l第一次分离-铑
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJAQ.desc=铂系处理线（简称铂线）是一个多步的、复杂的处理链。鉴于它的复杂性，以及对铂系金属的大量需求，建议搭建一个一直运行的自动化生产线。看了这些任务之后，你应该能更好地理解这一点。也有可能你已经搭好了，正在拿点产物完成任务？随你吧。%n%n作为获取铑、钌、铱和锇的第一步，我们需要用之前生产的焦硫酸钾，在工业高炉中将铑与其他金属分离。%n%n这一步处理所用的流体量非常烦人，都怪Bart。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJAQ.desc=铂系处理线（简称铂线）是一个多步的、复杂的处理链。鉴于它的复杂性，以及对铂系金属的大量需求，建议搭建一个一直运行的自动化生产线。看了这些任务之后，你应该能更好地理解这一点。也有可能你已经搭好了，正在拿点产物完成任务？随你吧。%n%n作为获取铑、钌、铱和锇的第一步，我们需要用之前生产的焦硫酸钾，在电动高炉中将铑与其他金属分离。%n%n这一步处理所用的流体量非常烦人，都怪Bart。
 
 # Quest: Second Separation - Ruthenium
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJAg.name=§9§l第二次分离-钌
@@ -3103,7 +3103,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAL-g.desc=这条任务线将会指导你�
 
 # Quest: Compounding With Oxalic Acid
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAL-w.name=§9§l与草酸结合
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAL-w.desc=将获得的氯化铈与草酸进行反应，即可制得草酸铈。而草酸铈可以在稍后进行煅烧（当然，是在工业高炉中进行），转化成§o另一种§r铈的氧化物--氧化铈（III）。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAL-w.desc=将获得的氯化铈与草酸进行反应，即可制得草酸铈。而草酸铈可以在稍后进行煅烧（当然，是在电动高炉中进行），转化成§o另一种§r铈的氧化物--氧化铈（III）。
 
 # Quest: Monazite
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAL4w.name=§9§l独居石
@@ -3130,12 +3130,12 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAL6A.name=§9§l锆处理线
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAL6A.desc=锆处理线的开端，同样是将氧化锆与氢氯酸进行反应。%n%n氧化锆粉本身基本没用，不过……做成溶液就有相当多的可能了。
 
 # Quest: EBF Time
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAL6Q.name=§9§l工业高炉时间
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAL6Q.desc=处理的下一步，就是将你制得的溶液配合镁粉，放入工业高炉中进行煅烧。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAL6Q.name=§9§l电动高炉时间
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAL6Q.desc=处理的下一步，就是将你制得的溶液配合镁粉，放入电动高炉中进行煅烧。
 
 # Quest: Zirconium Ingots
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAL6g.name=§9§l锆锭
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAL6g.desc=只需要将四氯化锆溶液配合镁粉，放入工业高炉中进行煅烧，然后就大功告成了！%n%n锆在很多不同多方块机器中都有用到，例如你可能已经做过了的合金冶炼炉。它还可以用于制造浓缩棒，为你的核反应堆提供额外的提升。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAL6g.desc=只需要将四氯化锆溶液配合镁粉，放入电动高炉中进行煅烧，然后就大功告成了！%n%n锆在很多不同多方块机器中都有用到，例如你可能已经做过了的合金冶炼炉。它还可以用于制造浓缩棒，为你的核反应堆提供额外的提升。
 
 # Quest: We Ain't Running a Farm!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAL6w.name=§9§l我们不是在经营农场！
@@ -3183,7 +3183,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAL9Q.desc=……再筛选它以获得铀�
 
 # Quest: Dry It Real Good
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAL9g.name=§9§l烘干真棒
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAL9g.desc=你的浓缩粉实在太潮湿了！需要在工业高炉中烘干它们。%n%n谢天谢地，这个配方并不困难。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAL9g.desc=你的浓缩粉实在太潮湿了！需要在电动高炉中烘干它们。%n%n谢天谢地，这个配方并不困难。
 
 # Quest: Nitration Time... Again
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAL9w.name=§9§l硝化时间……再一次
@@ -3299,7 +3299,7 @@ betterquesting.quest.n22vWzZHSu6Gn63EBV1FUw.desc=恭喜！你已经完成了铂�
 
 # Quest: Thorium 232?
 betterquesting.quest.nNTmwkdsQgyE6QAfmIwcvg.name=§9§l钍-232？
-betterquesting.quest.nNTmwkdsQgyE6QAfmIwcvg.desc=所以你正在查看钍-232，并想知道如何制造它？%n%n你可以用很长的配方以可怕的几率将其离心，但有更好的方法来获得它。%n%n钍-232共有三条处理路线，不过第三条路线需要在解锁聚变，并能够使用中子活化器之后才能解锁。%n%n第一条路径需要你可能还不熟悉的化工厂。此路径是最快的，只需两个步骤即可获得钍-232，但需要硼砂。硼砂可以通过开采盐矿脉时作为副产获得，也可以通过蜜蜂或CropsNH获取。%n%n第二条路径是一条六步的处理链，需要化学反应釜，离心机和工业高炉。尽管处理过程更长，但它提供了更好的转化率（75%%，而不是化工厂的25%%），这条路线不使用硼砂，而是每份钍-232需要消耗 100 L 氟；其中使用的硝酸可以完全回收，因此相比硼砂路线，这条路线更适合扩大生产规模。
+betterquesting.quest.nNTmwkdsQgyE6QAfmIwcvg.desc=所以你正在查看钍-232，并想知道如何制造它？%n%n你可以用很长的配方以可怕的几率将其离心，但有更好的方法来获得它。%n%n钍-232共有三条处理路线，不过第三条路线需要在解锁聚变，并能够使用中子活化器之后才能解锁。%n%n第一条路径需要你可能还不熟悉的化工厂。此路径是最快的，只需两个步骤即可获得钍-232，但需要硼砂。硼砂可以通过开采盐矿脉时作为副产获得，也可以通过蜜蜂或CropsNH获取。%n%n第二条路径是一条六步的处理链，需要化学反应釜，离心机和电动高炉。尽管处理过程更长，但它提供了更好的转化率（75%%，而不是化工厂的25%%），这条路线不使用硼砂，而是每份钍-232需要消耗 100 L 氟；其中使用的硝酸可以完全回收，因此相比硼砂路线，这条路线更适合扩大生产规模。
 
 # Quest: Getting Samarium in LuV
 betterquesting.quest.tu5Lk_jKQR-qgTYD1o3sLg.name=§9§l在LuV阶段获取钐
@@ -3444,15 +3444,15 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKKg.desc=既然你终于获得了制造�
 
 # Quest: Fetching Tellurium
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKKw.name=§d§l获取碲
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKKw.desc=碲有以下几种获取方式：%n%n1）用工业高炉处理粉碎的铅矿石可获得2个碲粒；%n2）用最强的酸处理稀土获取稀土（III），分离出的硫碲金锗矿可以产出碲；%n3）进入废土世界；%n4）等你有了虚空采矿场，可以将其布置在主世界以获取碲。%n5）通过艾萨研磨机、工业浮选机和真空干燥炉处理铂矿石。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKKw.desc=碲有以下几种获取方式：%n%n1）用电动高炉处理粉碎的铅矿石可获得2个碲粒；%n2）用最强的酸处理稀土获取稀土（III），分离出的硫碲金锗矿可以产出碲；%n3）进入废土世界；%n4）等你有了虚空采矿场，可以将其布置在主世界以获取碲。%n5）通过艾萨研磨机、工业浮选机和真空干燥炉处理铂矿石。
 
 # Quest: Fetching Cubic Zirconia
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKLA.name=§d§l获取立方氧化锆
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKLA.desc=将锆和氧化钇在工业高炉内结合可获得立方氧化锆。幸运的是你只需要粉末。%n%n获得锆的方法有：%n1）罗斯128b上的红锆石矿石%n2）筛选锡石、锡、或钛铁（要是你讨厌罗斯的话）%n%n氧气很容易就能获得，但是钇就不那么简单了。你有多种选择：%n1）将稀土处理成稀土（I）（查阅MV的任务）%n2）使用更强的酸将稀土处理成稀土（II），然后从分离出的钇矿粉中获得%n3）在你拥有了T6火箭以后，就可以在海卫一直接挖到纯钇矿石，简单得令人尖叫！%n4）在ZPM阶段，可以尝试前往废土世界以获取一些奇怪的GT++矿石，其中的一些矿石中含有钇（随机矿石的世界生成，泰裤辣！）%n5）通过艾萨研磨机、工业浮选机和真空干燥炉处理铁铝榴石矿石%n%n你§o可以§r通过红石或者陨石获得稀土，但你也能直接从独居石或者其他矿石的副产物中获得。希望你没把它们扔了？
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKLA.desc=将锆和氧化钇在电动高炉内结合可获得立方氧化锆。幸运的是你只需要粉末。%n%n获得锆的方法有：%n1）罗斯128b上的红锆石矿石%n2）筛选锡石、锡、或钛铁（要是你讨厌罗斯的话）%n%n氧气很容易就能获得，但是钇就不那么简单了。你有多种选择：%n1）将稀土处理成稀土（I）（查阅MV的任务）%n2）使用更强的酸将稀土处理成稀土（II），然后从分离出的钇矿粉中获得%n3）在你拥有了T6火箭以后，就可以在海卫一直接挖到纯钇矿石，简单得令人尖叫！%n4）在ZPM阶段，可以尝试前往废土世界以获取一些奇怪的GT++矿石，其中的一些矿石中含有钇（随机矿石的世界生成，泰裤辣！）%n5）通过艾萨研磨机、工业浮选机和真空干燥炉处理铁铝榴石矿石%n%n你§o可以§r通过红石或者陨石获得稀土，但你也能直接从独居石或者其他矿石的副产物中获得。希望你没把它们扔了？
 
 # Quest: Fetching Prasiolite
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKLQ.name=§d§l获取堇云石
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKLQ.desc=将石英岩和紫水晶在工业高炉内结合可以获得有瑕的堇云石。接下来需要通过聚爆压缩机或是精密激光蚀刻机提高宝石质量，制成精致的堇云石。堇云石粉还有其他用途，所以不要将它们全部转化完。%n%n你可以在主世界的矿洞里找到紫水晶，但要满足紫水晶的大量需求，你可能需要在金星上停留一下。%n%n如果拥有T5火箭，罗斯128ba可以直接出产堇云石，只需要筛选一下。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKLQ.desc=将石英岩和紫水晶在电动高炉内结合可以获得有瑕的堇云石。接下来需要通过聚爆压缩机或是精密激光蚀刻机提高宝石质量，制成精致的堇云石。堇云石粉还有其他用途，所以不要将它们全部转化完。%n%n你可以在主世界的矿洞里找到紫水晶，但要满足紫水晶的大量需求，你可能需要在金星上停留一下。%n%n如果拥有T5火箭，罗斯128ba可以直接出产堇云石，只需要筛选一下。
 
 # Quest: Imprint Supporting Boards
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKLg.name=§d§l压印基板
@@ -3511,7 +3511,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALbw.name=§d§l酸中之王
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALbw.desc=这就是氟锑酸，目前世界上最强的酸。它几乎可以溶解地球上的任何物质，所以它是我们处理氧化硅岩混合物粉的最佳选择。%n%n当然，还有氟锑酸无法处理的东西，比如“空单元”。 x)
 
 # Quest: EBF Time
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALcA.name=§d§l工业高炉时间
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALcA.name=§d§l电动高炉时间
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALcA.desc=将氧化硅岩混合物粉与氟锑酸一起加热，氟锑酸就能溶解Nq、Ga、Ad，而钛将会变为沉淀。
 
 # Quest: Neutralization
@@ -3528,7 +3528,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALcw.desc=‘废液’在某些方面其�
 
 # Quest: Recycle Titanium
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALdA.name=§d§l回收钛
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALdA.desc=至于三氟化钛，你可以在工业高炉中处理它，以回收钛和一些氢氟酸。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALdA.desc=至于三氟化钛，你可以在电动高炉中处理它，以回收钛和一些氢氟酸。
 
 # Quest: Recycle Gallium
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALdQ.name=§d§l回收镓
@@ -3556,11 +3556,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALfg.desc=你可以直接在化学反应�
 
 # Quest: Naquadah Ingot
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALfw.name=§d§l硅岩锭
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALfw.desc=如果想要硅岩锭的话，可以将其与碳粉一起在工业高炉中熔炼。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALfw.desc=如果想要硅岩锭的话，可以将其与碳粉一起在电动高炉中熔炼。
 
 # Quest: Silicon Boule
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALgA.name=§d§l硅岩掺杂的单晶硅
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALgA.desc=你还可以用氧化硅岩粉在工业高炉中直接生产硅岩掺杂的单晶硅，比用硅岩锭耗时更短。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALgA.desc=你还可以用氧化硅岩粉在电动高炉中直接生产硅岩掺杂的单晶硅，比用硅岩锭耗时更短。
 
 # Quest: Molecular Transformer, Finally!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMBQ.name=§d§l最后，分子重组仪！
@@ -3620,7 +3620,7 @@ betterquesting.quest.x79CeO4ORDWIbPLtdtp1wQ.desc=你是否曾在漫游下界时�
 
 # Quest: Intensely Bonded Netherite Nanoparticles
 betterquesting.quest.zb1nbwNuSFKuSEyW3mVj-Q.name=§d§l强键合下界合金纳米颗粒
-betterquesting.quest.zb1nbwNuSFKuSEyW3mVj-Q.desc=终于到了……制作下界合金材料前的最后一味原料。%n%n通过在§5§l工业高炉§r里结合下界合金纳米颗粒和地狱金属，你可以获得§4强键合下界合金纳米颗粒§r。作为给养蜂人们的一个福利，使用下界合金蜂后搭建的蜂窝，你可以得到§2§l2倍§r产物。%n%n它们并不只是致密下界合金板（用于搭建§3§l聚变反应堆§r）所需的主要前置材料，也是制作其他下界合金部件（在你制作了其中一个后）的前置材料。所以一定要生产尽可能多的下界合金纳米颗粒，并将它们囤积起来。%n%n[note]记住，这个配方需要硅岩线圈！[/note]
+betterquesting.quest.zb1nbwNuSFKuSEyW3mVj-Q.desc=终于到了……制作下界合金材料前的最后一味原料。%n%n通过在§5§l电动高炉§r里结合下界合金纳米颗粒和地狱金属，你可以获得§4强键合下界合金纳米颗粒§r。作为给养蜂人们的一个福利，使用下界合金蜂后搭建的蜂窝，你可以得到§2§l2倍§r产物。%n%n它们并不只是致密下界合金板（用于搭建§3§l聚变反应堆§r）所需的主要前置材料，也是制作其他下界合金部件（在你制作了其中一个后）的前置材料。所以一定要生产尽可能多的下界合金纳米颗粒，并将它们囤积起来。%n%n[note]记住，这个配方需要硅岩线圈！[/note]
 
 
 ## Quest Line: Tier 7 - ZPM
@@ -3761,7 +3761,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKYg.desc=想要制造三钛，首先需�
 
 # Quest: Wasn't This Only Found in the Center of Neutron Stars?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKbQ.name=§b§l这不是只有中子星核心才有的吗？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKbQ.desc=UV阶段你需要用到中子素，T7火箭也是，所以来做点吧。%n%n首先寻找拥有中子素贫瘠矿的星球。然后将其与氦等离子体混合制成粗制中子素粉。你需要一台炉温9000K且功率491,520EU/t的高炉，而且此配方会消耗大量的时间和电力，你最好另起一座工业高炉或者炽焱高炉。当然你多起几台，或者升级到放热壁炉都行。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKbQ.desc=UV阶段你需要用到中子素，T7火箭也是，所以来做点吧。%n%n首先寻找拥有中子素贫瘠矿的星球。然后将其与氦等离子体混合制成粗制中子素粉。你需要一台炉温9000K且功率491,520EU/t的高炉，而且此配方会消耗大量的时间和电力，你最好另起一座电动高炉或者炽焱高炉。当然你多起几台，或者升级到放热壁炉都行。
 
 # Quest: Data Bank
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKbw.name=§b§l数据库
@@ -3785,7 +3785,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKqg.desc=激光仓是发送大电流能�
 
 # Quest: Enriched Naquadah Ingot
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALZw.name=§b§l富集硅岩锭
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALZw.desc=啊哈，你做到了。%n%n你可以选择将其与锌一起在工业高炉中熔炼，或是将其电解。两种方式均可以获得富集硅岩，并完全回收锌，所以如果你要的是锭，工业高炉会更好。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALZw.desc=啊哈，你做到了。%n%n你可以选择将其与锌一起在电动高炉中熔炼，或是将其电解。两种方式均可以获得富集硅岩，并完全回收锌，所以如果你要的是锭，电动高炉会更好。
 
 # Quest: Enriched Naquadah Time
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALaA.name=§b§l富集硅岩时间
@@ -3829,7 +3829,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALig.desc=与硅岩类似，P-507和超�
 
 # Quest: Naquadria Ingot
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALiw.name=§b§l超能硅岩锭
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALiw.desc=将其与镁粉一起在工业高炉中进行熔炼。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALiw.desc=将其与镁粉一起在电动高炉中进行熔炼。
 
 # Quest: The Final Goal
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMsw.name=§b§l最终的目标
@@ -3898,7 +3898,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAErg.desc=MK-II型反应堆很好，但�
 
 # Quest: I Put Fusion in Your Fusion so you Can Fusion While You Fusion
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEsg.name=§2§l§n套娃聚变（I Put Fusion in Your Fusion so you Can Fusion While You Fusion）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEsg.desc=想要制造鿫，你首先需要制造锎。锎由铍和钚-239聚变而来。在两步聚变反应之后，你得到了在整个整合包中最好的惰性气体，可以用于很多场合。%n%n在这个阶段，你可以将它输入虚空采矿场来增加采矿速度，或是将其输入工业高炉来使其运行的更快。以后，鿫可以被用于其他地方，比如光学电路板，或是制造亚稳态鿫，亚稳态鿫会在日后大量使用。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEsg.desc=想要制造鿫，你首先需要制造锎。锎由铍和钚-239聚变而来。在两步聚变反应之后，你得到了在整个整合包中最好的惰性气体，可以用于很多场合。%n%n在这个阶段，你可以将它输入虚空采矿场来增加采矿速度，或是将其输入电动高炉来使其运行的更快。以后，鿫可以被用于其他地方，比如光学电路板，或是制造亚稳态鿫，亚稳态鿫会在日后大量使用。
 
 # Quest: Time for Another Reactor
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEsw.name=§2§l§n再来一个聚变堆
@@ -4103,7 +4103,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKOg.desc=记得每小时休息一次（�
 
 # Quest: UHV Superconductors (2,097,152 EU/t)
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKPQ.name=§4§l§nUHV超导（2,097,152 EU/t）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKPQ.desc=在这之上还有UEV、UIV、UMV超导线。你可以选用UHV超导线，也可以使用超便宜的材料并承受一些损耗来输送电力。同时也有其他选择，比如AE的EU-P2P或者现场供电。%n%n什么，UHV超导线？你不是已经做了吗？%n%n别忘了工业高炉基于功率等级的炉温调节特性，所以你可以用通流琥珀金线圈配合UV能源仓达到10501K炉温，处理UHV超导粗胚。但炽焱高炉就做不到这一点。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKPQ.desc=在这之上还有UEV、UIV、UMV超导线。你可以选用UHV超导线，也可以使用超便宜的材料并承受一些损耗来输送电力。同时也有其他选择，比如AE的EU-P2P或者现场供电。%n%n什么，UHV超导线？你不是已经做了吗？%n%n别忘了电动高炉基于功率等级的炉温调节特性，所以你可以用通流琥珀金线圈配合UV能源仓达到10501K炉温，处理UHV超导粗胚。但炽焱高炉就做不到这一点。
 
 # Quest: UHV Field Generator
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKQA.name=§4§l§nUHV力场发生器
@@ -4493,7 +4493,7 @@ betterquesting.quest.GHobGJFEQzK1q96l6oC8wQ.desc=它的最大并行为8，并且
 
 # Quest: Helioflux Melting Core my Beloved
 betterquesting.quest.GslQBIW9QKaCz7FFpkrv6g.name=§9§l太阳射流融化核心，我的挚爱
-betterquesting.quest.GslQBIW9QKaCz7FFpkrv6g.desc=随着神锻的不断使用，你收集到了关于引力子碎片的更多数据。研究发现，它们能稳定神锻的输出，允许你直接提取尚且还接近中子星中心的熔融材料。%n%n[note]太阳射流融化核心是神锻的第二个模块。它可以用直接输出熔融金属（如果可能的话）的形式执行工业高炉配方。这种方法未必总是和其它方法一样高效，但是在堆真空冷冻机这一步上节省的时间往往能够补偿这一缺陷。[/note]%n%n[note]使用此模块需要“流力集成”升级。[/note]%n%n[warn]太阳射流融化核心<3[/warn]
+betterquesting.quest.GslQBIW9QKaCz7FFpkrv6g.desc=随着神锻的不断使用，你收集到了关于引力子碎片的更多数据。研究发现，它们能稳定神锻的输出，允许你直接提取尚且还接近中子星中心的熔融材料。%n%n[note]太阳射流融化核心是神锻的第二个模块。它可以用直接输出熔融金属（如果可能的话）的形式执行电动高炉配方。这种方法未必总是和其它方法一样高效，但是在堆真空冷冻机这一步上节省的时间往往能够补偿这一缺陷。[/note]%n%n[note]使用此模块需要“流力集成”升级。[/note]%n%n[warn]太阳射流融化核心<3[/warn]
 
 # Quest: A Diode, But For Condensate
 betterquesting.quest.HvtY6xu3RAKjwhAZCTwK8A.name=§9§l§n凝聚态物质专用二极管
@@ -4556,8 +4556,8 @@ betterquesting.quest.fnDuNiloR6iXAea0Lhjgtg.name=§9§l§nUIV能源仓
 betterquesting.quest.fnDuNiloR6iXAea0Lhjgtg.desc=哇，又一种能源仓。%n%n你或许应该优先考虑升级你的装配线和精密组装机。
 
 # Quest: An Even More Mega EBF
-betterquesting.quest.g0oiNbRuQpWrzFOS8l-DtA.name=§9§l一台甚至更巨型的工业高炉
-betterquesting.quest.g0oiNbRuQpWrzFOS8l-DtA.desc=随着计划的最终完成，以及一种能够掌握中子星能量的新材料的问世，你自然决定这种伟力的首次应用是一台更为卓越的高炉。稍作思考之后，你决定有必要再来一台，因为这个模块也可以很容易地被改造成一个普通熔炉。%n%n[note]太阳烈焰能量锻炉是神锻的第一个模块。在不同模式下，它分别可以运行工业高炉和熔炉的配方。可以在UI中切换模式，注意：熔炉模式不会被计入“转换”里程碑！[/note]%n%n[note]使用此模块需要“由此开始”升级。[/note]
+betterquesting.quest.g0oiNbRuQpWrzFOS8l-DtA.name=§9§l一台甚至更巨型的电动高炉
+betterquesting.quest.g0oiNbRuQpWrzFOS8l-DtA.desc=随着计划的最终完成，以及一种能够掌握中子星能量的新材料的问世，你自然决定这种伟力的首次应用是一台更为卓越的高炉。稍作思考之后，你决定有必要再来一台，因为这个模块也可以很容易地被改造成一个普通熔炉。%n%n[note]太阳烈焰能量锻炉是神锻的第一个模块。在不同模式下，它分别可以运行电动高炉和熔炉的配方。可以在UI中切换模式，注意：熔炉模式不会被计入“转换”里程碑！[/note]%n%n[note]使用此模块需要“由此开始”升级。[/note]
 
 # Quest: Energised Tesseract
 betterquesting.quest.j4pFVWCCSBGZsTyI7wpCYA.name=§9§l§n充能超立方体
@@ -5056,7 +5056,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFzA.desc=下一步是把这个难看的�
 
 # Quest: Glowing Marshmallow
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFzg.name=热棉花糖
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFzg.desc=下一步是在工业高炉内通入稀有气体，并以4500K的炉温加热生糖浆，使其闪闪发光。%n%n现在，你又获得了麻痹II效果。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFzg.desc=下一步是在电动高炉内通入稀有气体，并以4500K的炉温加热生糖浆，使其闪闪发光。%n%n现在，你又获得了麻痹II效果。
 
 # Quest: Cooling Your Marshmallow
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFzw.name=冷却你的棉花糖
@@ -5249,7 +5249,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAGyQ.desc=简单而清晰的红石小姐�
 
 # Quest: Tools Of The Trade 6 - Electronic Scanning
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHAg.name=金刚钻 5 - 电子化扫描
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHAg.desc=便携式扫描仪是植物透镜的直接升级版。%n%n和植物透镜一样，扫描仪能显示作物架上生长的作物的所有信息，但和植物透镜不同，它还能显示作物架提供的精确营养值。%n%n[note]便携式扫描仪并非仅用于作物，它实际上能显示几乎所有东西的详细信息！查看“多方块结构”章节中工业高炉任务后面的便携式扫描仪任务以获得更多信息！[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHAg.desc=便携式扫描仪是植物透镜的直接升级版。%n%n和植物透镜一样，扫描仪能显示作物架上生长的作物的所有信息，但和植物透镜不同，它还能显示作物架提供的精确营养值。%n%n[note]便携式扫描仪并非仅用于作物，它实际上能显示几乎所有东西的详细信息！查看“多方块结构”章节中电动高炉任务后面的便携式扫描仪任务以获得更多信息！[/note]
 
 # Quest: New Threads
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHBQ.name=新“线”程
@@ -5325,7 +5325,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHng.desc=想要些绿宝石用来买东�
 
 # Quest: Deep Blue Sea of Sapphires
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI2Q.name=深蓝色的蓝宝石之海
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI2Q.desc=你需要在下方放个蓝宝石块才能让这美丽的植物成熟。在LV阶段获得工业高炉后它是铝和氧的优秀来源，但还有更优的选择……
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI2Q.desc=你需要在下方放个蓝宝石块才能让这美丽的植物成熟。在LV阶段获得电动高炉后它是铝和氧的优秀来源，但还有更优的选择……
 
 # Quest: Red Touch Yellow
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI2g.name=红配黄
@@ -6251,11 +6251,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADIw.desc=量子装甲是高阶且非常�
 
 # Quest: Better Bolts
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAF9A.name=§6§l更好的弩箭
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAF9A.desc=如果你在MV阶段并且具有工业高炉(EBF)，那么你可以使用钒钢作为箭头，制造新的镁铝合金弩箭。你的敌人会为你的力量而战栗。%n%n在NEI下搜索“箭羽”，看看是否还有别的箭羽选择。%n%n祝你狩猎愉快！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAF9A.desc=如果你在MV阶段并且具有电动高炉(EBF)，那么你可以使用钒钢作为箭头，制造新的镁铝合金弩箭。你的敌人会为你的力量而战栗。%n%n在NEI下搜索“箭羽”，看看是否还有别的箭羽选择。%n%n祝你狩猎愉快！
 
 # Quest: Best Bolts?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAF9Q.name=§a§l最好的弩箭？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAF9Q.desc=你在月球上发现的陨铁，当通过工业高炉(EBF)冶炼后，变成了这种惊人的陨钢，边缘非常锋利。 将陨钢固化在充能合金杆上以制作一种很棒的弩箭。再下一种弩箭你就得自己解决了。%n%n选用何种箭羽这个问题，就交给你自己了。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAF9Q.desc=你在月球上发现的陨铁，当通过电动高炉(EBF)冶炼后，变成了这种惊人的陨钢，边缘非常锋利。 将陨钢固化在充能合金杆上以制作一种很棒的弩箭。再下一种弩箭你就得自己解决了。%n%n选用何种箭羽这个问题，就交给你自己了。
 
 # Quest: Best Crossbow?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAF9g.name=§9§l最好的弩？
@@ -7066,7 +7066,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAATg.desc=更好的材料需要更高的�
 
 # Quest: Nichrome Coil Upgrade
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAATw.name=§6§l升级镍铬合金线圈
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAATw.desc=为了使你的工业高炉达到3600K，以便处理钨等高级材料，你需要镍铬合金制成的加热线圈。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAATw.desc=为了使你的电动高炉达到3600K，以便处理钨等高级材料，你需要镍铬合金制成的加热线圈。
 
 # Quest: Compress All the Things
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAUA.name=§6§l压缩万物
@@ -7074,7 +7074,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAUA.desc=DreamMasterXXL（GTNH作者）�
 
 # Quest: At the End of...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAUQ.name=§6§l终结……
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAUQ.desc=……宇宙终将热寂。但要等待宇宙的死亡未免需要太长的时间了。因此，我们向你推荐真空冷冻机。它应该足以冷却你炽热的材料。%n%n经过工业高炉熔炼的各种锭，相当一部分会以热x锭的形式输出，而它需要冷冻。%n%n你需要至少16个防冻机械方块，剩下的部分取决于你配置的仓室。%n%n[note]中文wiki 真空冷冻机：  §1§n[url]https://gtnh.huijiwiki.com/p/154[/url]§r[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAUQ.desc=……宇宙终将热寂。但要等待宇宙的死亡未免需要太长的时间了。因此，我们向你推荐真空冷冻机。它应该足以冷却你炽热的材料。%n%n经过电动高炉熔炼的各种锭，相当一部分会以热x锭的形式输出，而它需要冷冻。%n%n你需要至少16个防冻机械方块，剩下的部分取决于你配置的仓室。%n%n[note]中文wiki 真空冷冻机：  §1§n[url]https://gtnh.huijiwiki.com/p/154[/url]§r[/note]
 
 # Quest: An Unexpected Bonus
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAUg.name=§6§l意想不到的福利
@@ -7094,11 +7094,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAVw.desc=想要双倍容量的蓄水器�
 
 # Quest: HSS-G Coil Upgrade
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAB2w.name=§6§l升级高速钢-G线圈
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAB2w.desc=要处理更高级的材料，比如高速钢-E、高速钢-S、硅岩，你需要超过4500K的温度。是时候将你的工业高炉温度提高到5400K了。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAB2w.desc=要处理更高级的材料，比如高速钢-E、高速钢-S、硅岩，你需要超过4500K的温度。是时候将你的电动高炉温度提高到5400K了。
 
 # Quest: Naquadah Coil Upgrade
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAB3A.name=§6§l升级硅岩线圈
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAB3A.desc=要处理更高级的材料，比如硅岩合金，你需要超过6300K的温度。将你的工业高炉温度提高到7200K。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAB3A.desc=要处理更高级的材料，比如硅岩合金，你需要超过6300K的温度。将你的电动高炉温度提高到7200K。
 
 # Quest: Naquadah Alloy Coil Upgrade
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAB3Q.name=§6§l升级硅岩合金线圈
@@ -7213,8 +7213,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADug.name=§6§l解决‘用水问题’
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADug.desc=进入高压时代后，你找到了一种解决水资源的方法。 制造一些石英玻璃、HV泵和坩埚。
 
 # Quest: EBF Info
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEmw.name=§6§l监控你的工业高炉
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEmw.desc=以前你可能会不停地用扫描仪来检查你工业高炉的生产进度。而现在你可以使用工业信息屏来实时监控这些信息了。制作一个GT传感器工具，扫描一下你的工业高炉，将传感器卡片放到信息屏的控制方块内，最后提供一个红石信号。%n%nGT传感器卡片可以监控所有GT机器，比如工业高炉、涡轮、热解炉等。这可以让你很方便地关注这些多方块机器的维护问题（尤其是超净间！！！）。%n%n如果信息屏离需要监控的机器较远，就需要范围升级。%n%n[note]它还有一个更高级的版本。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEmw.name=§6§l监控你的电动高炉
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEmw.desc=以前你可能会不停地用扫描仪来检查你电动高炉的生产进度。而现在你可以使用工业信息屏来实时监控这些信息了。制作一个GT传感器工具，扫描一下你的电动高炉，将传感器卡片放到信息屏的控制方块内，最后提供一个红石信号。%n%nGT传感器卡片可以监控所有GT机器，比如电动高炉、涡轮、热解炉等。这可以让你很方便地关注这些多方块机器的维护问题（尤其是超净间！！！）。%n%n如果信息屏离需要监控的机器较远，就需要范围升级。%n%n[note]它还有一个更高级的版本。[/note]
 
 # Quest: Assembly Line
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFhA.name=§6§l装配线
@@ -7234,7 +7234,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAH6w.desc=如果你想获得熔岩中的�
 
 # Quest: Electrum Flux Coil Upgrade
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHGQ.name=§6§l升级通流琥珀金线圈
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHGQ.desc=要处理更高级的材料，比如宇宙中子素、三钛、觉醒龙，你需要超过9000K的温度。将你的工业高炉温度提高到9900K。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHGQ.desc=要处理更高级的材料，比如宇宙中子素、三钛、觉醒龙，你需要超过9000K的温度。将你的电动高炉温度提高到9900K。
 
 # Quest: Grinding With Wind
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHKA.name=§6§l用风来研磨
@@ -7242,7 +7242,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHKA.desc=风车可以利用风力研磨�
 
 # Quest: Awakened Draconium Coil Upgrade
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHKQ.name=§6§l升级觉醒龙线圈
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHKQ.desc=要处理最高级的材料，比如无尽催化剂、无尽，你需要超过9900K的温度。将你的工业高炉温度提高到10800K。%n%n[note]算上炉温调节的话，用双UHV能源仓超频可以把炉温提高到11601K，不过你未必需要就是了。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHKQ.desc=要处理最高级的材料，比如无尽催化剂、无尽，你需要超过9900K的温度。将你的电动高炉温度提高到10800K。%n%n[note]算上炉温调节的话，用双UHV能源仓超频可以把炉温提高到11601K，不过你未必需要就是了。[/note]
 
 # Quest: Helium is Not Just for Balloons
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHcA.name=§6§l氦气可不仅仅能用来充气球
@@ -7302,7 +7302,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKzQ.desc=TFFT非常有用，只要你不
 
 # Quest: Expert MB-Construction
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAL1g.name=§6§l专业多方块搭建
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAL1g.desc=在潜行时用全息投影仪右击多方块控制器，会调用名为§o“生存模式自动搭建”§r的动作。如果多方块结构占据的区域内没有障碍物，自动搭建就会试图使用你物品栏中的物品搭建结构。并且，正如全息投影显示一样，对于支持多种等级机械方块或者可变体积的多方块结构，你手中拿着的全息投影仪数量决定了放置的方块等级。它会为你放置正确数量的仓室（译者注：如无特殊要求，就是每种1个），不过一般会将仓室口朝向你自己，而不是垂直于所在面的方向。如果物品栏中没有可用的仓室，就只会放置所需的机械方块，除非是在某些必须放置仓室的点（如工业高炉的顶部中心点，必须放置消声仓）%n%n生存模式自动搭建也可以从其它形式的“物品栏”，或是某些自带/能连接存储空间的物品中，拿取需要的方块。 目前支持：%n- 冒险背包（穿在身上或是放在物品栏里都行）%n- AE2便携元件%n- 通过任何具有访问物品功能的AE2无线终端连接ME网络。%n- 林业mod背包%n- 末影箱的库存（如果身上带着Backpack-mod的末影背包） （译者注：末影背包没有合成表。不是末影袋子！） 注意：目前还不支持Backpack-mod的普通背包。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAL1g.desc=在潜行时用全息投影仪右击多方块控制器，会调用名为§o“生存模式自动搭建”§r的动作。如果多方块结构占据的区域内没有障碍物，自动搭建就会试图使用你物品栏中的物品搭建结构。并且，正如全息投影显示一样，对于支持多种等级机械方块或者可变体积的多方块结构，你手中拿着的全息投影仪数量决定了放置的方块等级。它会为你放置正确数量的仓室（译者注：如无特殊要求，就是每种1个），不过一般会将仓室口朝向你自己，而不是垂直于所在面的方向。如果物品栏中没有可用的仓室，就只会放置所需的机械方块，除非是在某些必须放置仓室的点（如电动高炉的顶部中心点，必须放置消声仓）%n%n生存模式自动搭建也可以从其它形式的“物品栏”，或是某些自带/能连接存储空间的物品中，拿取需要的方块。 目前支持：%n- 冒险背包（穿在身上或是放在物品栏里都行）%n- AE2便携元件%n- 通过任何具有访问物品功能的AE2无线终端连接ME网络。%n- 林业mod背包%n- 末影箱的库存（如果身上带着Backpack-mod的末影背包） （译者注：末影背包没有合成表。不是末影袋子！） 注意：目前还不支持Backpack-mod的普通背包。
 
 # Quest: You Are Not Prepared!!!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAL1w.name=§6§l你们这是自寻死路！！
@@ -7318,15 +7318,15 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAL4g.desc=基本上就是专为稀释而�
 
 # Quest: Advanced MB Construction
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALKA.name=§6§l多方块机器结构-进阶
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALKA.desc=我们把旋转多方块机器、显示其全息图的功能从§9Tec§1Tech§r那儿偷——呃，§o借§r来了，使你拥有更高的建造自由度！§5（至少在我们削弱多方块机器共用方块之前）§r%n%n与TecTech不同的是，你可以用普通扳手做到这一点，只需要瞄准控制器正面中心（或者是其他面——只要瞄准网格上带有旋转标记的部分就好），然后右键或Shift+右键。前者会将其顺时针旋转，而后者会把它翻转。改变控制器朝向的方式和以前一样。%n%n多方块机器全息投影仪（MSHP）能够可视化多方块机器结构，请注意左下角聊天栏显示的结构细节。对于支持多等级机械方块或是体积可变的多方块结构，你手中拿着的投影仪数量决定了全息投影显示的等级。%n%n[note]如果你没弄懂，试着放置一个控制器，用扳手转转它，然后对它使用全息投影仪试验一下。[/note]%n%n虽然现在你可以搭一个躺着的工业高炉，甚至可以把它埋到地板里，但不是所有多方块机器都支持旋转。%n%n[note]PS：我们确实得到了授权，那只是个小玩笑。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALKA.desc=我们把旋转多方块机器、显示其全息图的功能从§9Tec§1Tech§r那儿偷——呃，§o借§r来了，使你拥有更高的建造自由度！§5（至少在我们削弱多方块机器共用方块之前）§r%n%n与TecTech不同的是，你可以用普通扳手做到这一点，只需要瞄准控制器正面中心（或者是其他面——只要瞄准网格上带有旋转标记的部分就好），然后右键或Shift+右键。前者会将其顺时针旋转，而后者会把它翻转。改变控制器朝向的方式和以前一样。%n%n多方块机器全息投影仪（MSHP）能够可视化多方块机器结构，请注意左下角聊天栏显示的结构细节。对于支持多等级机械方块或是体积可变的多方块结构，你手中拿着的投影仪数量决定了全息投影显示的等级。%n%n[note]如果你没弄懂，试着放置一个控制器，用扳手转转它，然后对它使用全息投影仪试验一下。[/note]%n%n虽然现在你可以搭一个躺着的电动高炉，甚至可以把它埋到地板里，但不是所有多方块机器都支持旋转。%n%n[note]PS：我们确实得到了授权，那只是个小玩笑。[/note]
 
 # Quest: HSS-S Coil Upgrade
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALTA.name=§6§l升级高速钢-S线圈
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALTA.desc=理论上你可以跳过这一级线圈。但下一级（硅岩）线圈需要等到LuV才能制造，所以你还是应当做些高速钢-S线圈。%n%n要处理更高级的材料，比如LuV超导粗胚，你需要超过5400K的温度。是时候将你的工业高炉温度提高到6300K了。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALTA.desc=理论上你可以跳过这一级线圈。但下一级（硅岩）线圈需要等到LuV才能制造，所以你还是应当做些高速钢-S线圈。%n%n要处理更高级的材料，比如LuV超导粗胚，你需要超过5400K的温度。是时候将你的电动高炉温度提高到6300K了。
 
 # Quest: Trinium Coil Upgrade
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALTQ.name=§6§l升级三元金属线圈
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALTQ.desc=要处理更先进的材料，比如中子素、通流琥珀金，你需要超过8100K的温度。将你的工业高炉温度提高到9001K。（超过9000！！！）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALTQ.desc=要处理更先进的材料，比如中子素、通流琥珀金，你需要超过8100K的温度。将你的电动高炉温度提高到9001K。（超过9000！！！）
 
 # Quest: Neutron Activator
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALeA.name=§6§l中子活化器
@@ -7382,7 +7382,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMSA.desc=研磨处理线是另一种可�
 
 # Quest: Infinity Coil Upgrade
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMkQ.name=§6§l升级无尽线圈
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMkQ.desc=以宇宙自身的伟力熔炼。%n%n这种不可思议的材料在此前似乎根本无法加工成线圈方块。其特性极为理想，即便在极端温度下也非常稳定，可也正是这一点，导致它无法被卷绕成线圈。%n%n不过，当你开始考虑引入更“智能”的东西时，情况便发生了改变。通过集成一个湿件主机或更高级的UHV电路板，无尽线圈终于问世，由你耗费数月创造出的电路板上那永不倦怠的智慧之眼所掌控。从此，这些眼睛将守护你的多方块机器。%n%n提供11701K的基础炉温。你可以用它来升级工业高炉，不过到了这个阶段，它更可能是用在放热壁炉或超维度等离子锻炉上。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMkQ.desc=以宇宙自身的伟力熔炼。%n%n这种不可思议的材料在此前似乎根本无法加工成线圈方块。其特性极为理想，即便在极端温度下也非常稳定，可也正是这一点，导致它无法被卷绕成线圈。%n%n不过，当你开始考虑引入更“智能”的东西时，情况便发生了改变。通过集成一个湿件主机或更高级的UHV电路板，无尽线圈终于问世，由你耗费数月创造出的电路板上那永不倦怠的智慧之眼所掌控。从此，这些眼睛将守护你的多方块机器。%n%n提供11701K的基础炉温。你可以用它来升级电动高炉，不过到了这个阶段，它更可能是用在放热壁炉或超维度等离子锻炉上。
 
 # Quest: Eternal Coil Upgrade
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMkw.name=§9§l§n§6§l升级永恒线圈
@@ -7571,7 +7571,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAH7A.desc=用多方块采矿场获得的�
 
 # Quest: Bask In The Currents
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAH7Q.name=§9§l沐浴在电流中
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAH7Q.desc=§r[warn]这个多方块结构总是按照结构中能源仓的等级运行配方。如果机器没有获得足够的能量供应，它将无法启动。[/warn]%n%n虽然这个多方块结构在IV阶段就可以制作，但我们建议§n完成硅岩线之后再建造§r。%n%n%n该多方块结构有3种不同模式：§3常规§r、§4工业高炉§r和§6矿石§r。%n%n%n在§3常规§r模式下，该多方块结构会§3处理普通的电弧炉配方§r。%n%n在§4工业高炉§r模式下，该多方块结构可以处理§4所有工业高炉配方，无视线圈等级需求§r。这项功能的代价是§l配方的基础电压等级提高2级§r。可运行配方等级由能源仓等级决定。%n%n在§6矿石§r模式下，这台机器仅能处理可在普通熔炉中冶炼的矿石和粗矿，直接产出熔融金属。%n%n%n除了这些模式外，这台机器还有3个不同的处理阶段。%n%n§l起弧阶段：§r在开始运行配方前，机器需要花费6秒起弧。启动耗能由安装的电极参数决定：§6最大并行数§r × §2耗电倍率§r ×（1 + §4启动惩罚§r）。启动所需的电流以电极tooltip中的“§l启动电流§r”参数形式展示。%n%n§l处理阶段：§r在此阶段，机器按安装的电极的速度、并行、OC系数与耗电倍率运行配方。如果机器无法找到可用的配方，则会进入停机阶段。%n%n§l停机阶段：§r机器进入6秒钟的阶段，期间不处理任何配方，也不消耗任何能量。在停机阶段之后，需要再次经过启动阶段才能处理配方。%n%n%n电极同样具有耐久，并可能提供特殊效果。某些电极可以改变正常的起弧、处理和停机阶段的行为，所以一定要经常查看电极的tooltip。%n%n如果所用电极的耐久度降至§c25%%§r以下，则每次运行配方有§c5%%§r的几率引发一次电弧涌流，此时机器需要再次起弧。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAH7Q.desc=§r[warn]这个多方块结构总是按照结构中能源仓的等级运行配方。如果机器没有获得足够的能量供应，它将无法启动。[/warn]%n%n虽然这个多方块结构在IV阶段就可以制作，但我们建议§n完成硅岩线之后再建造§r。%n%n%n该多方块结构有3种不同模式：§3常规§r、§4电动高炉§r和§6矿石§r。%n%n%n在§3常规§r模式下，该多方块结构会§3处理普通的电弧炉配方§r。%n%n在§4电动高炉§r模式下，该多方块结构可以处理§4所有电动高炉配方，无视线圈等级需求§r。这项功能的代价是§l配方的基础电压等级提高2级§r。可运行配方等级由能源仓等级决定。%n%n在§6矿石§r模式下，这台机器仅能处理可在普通熔炉中冶炼的矿石和粗矿，直接产出熔融金属。%n%n%n除了这些模式外，这台机器还有3个不同的处理阶段。%n%n§l起弧阶段：§r在开始运行配方前，机器需要花费6秒起弧。启动耗能由安装的电极参数决定：§6最大并行数§r × §2耗电倍率§r ×（1 + §4启动惩罚§r）。启动所需的电流以电极tooltip中的“§l启动电流§r”参数形式展示。%n%n§l处理阶段：§r在此阶段，机器按安装的电极的速度、并行、OC系数与耗电倍率运行配方。如果机器无法找到可用的配方，则会进入停机阶段。%n%n§l停机阶段：§r机器进入6秒钟的阶段，期间不处理任何配方，也不消耗任何能量。在停机阶段之后，需要再次经过启动阶段才能处理配方。%n%n%n电极同样具有耐久，并可能提供特殊效果。某些电极可以改变正常的起弧、处理和停机阶段的行为，所以一定要经常查看电极的tooltip。%n%n如果所用电极的耐久度降至§c25%%§r以下，则每次运行配方有§c5%%§r的几率引发一次电弧涌流，此时机器需要再次起弧。
 
 # Quest: Bate Bate Chocolate
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAH7g.name=§9§l搅拌/搅拌/巧克力
@@ -7594,8 +7594,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAH8w.name=§9§l冻僵了……
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAH8w.desc=凛冰冷冻机是§5§l真空冷冻机§r的直接升级版。它提供§6§l16§r并行，§2§l3倍§r运行速度，以及§3§l10%%§rEU减免。%n%n和炽焱高炉类似，它也有运行开销。它在处理配方时每秒消耗§c§l10L§r极寒之凛冰。它必须由凛冰输入仓供应极寒之凛冰。
 
 # Quest: Hephaestus' EBF
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAH9A.name=§9§l赫菲斯托斯的工业高炉
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAH9A.desc=炽焱高炉能以难以置信的速度处理物品。想要正常使用这台机器，你需要给它持续供应烈焰之炽焱，还得配上好的线圈。%n%n[note]这台多方块机器可以在IV阶段制造，但需要两个ZPM电路板。[/note]%n%n译者注：炽焱高炉没有电压等级带来的额外炉温奖励，其余机制和工业高炉一致。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAH9A.name=§9§l赫菲斯托斯的电动高炉
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAH9A.desc=炽焱高炉能以难以置信的速度处理物品。想要正常使用这台机器，你需要给它持续供应烈焰之炽焱，还得配上好的线圈。%n%n[note]这台多方块机器可以在IV阶段制造，但需要两个ZPM电路板。[/note]%n%n译者注：炽焱高炉没有电压等级带来的额外炉温奖励，其余机制和电动高炉一致。
 
 # Quest: Spools and Spools
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAH9Q.name=§9§l绕了一圈又一圈
@@ -7675,7 +7675,7 @@ betterquesting.quest.Plg8vg0gS9Ks2Ddc5sIVOg.desc=你在蒸汽时代是怎么压�
 
 # Quest: Insane Voltage Multiblocks
 betterquesting.quest.RFgYQ7LAQD-p1gHMaeg5Sg.name=§9§lIV阶段的多方块机器
-betterquesting.quest.RFgYQ7LAQD-p1gHMaeg5Sg.desc=当你到达IV机械国度，你可以组装更多的多方块机器并加速你的自动化！%n%n从IV阶段开始，大多数多方块机器都需要特殊的合金，其中有些需要像你之前用过的金属一样（在熔炉或者工业高炉中）冶炼，但也有些合金必须在合金冶炼炉中制成流体，然后需要固化。%n%n需要合金冶炼炉的多方块机器在更后面。为了解锁它们的任务，你需要首先合成合金冶炼炉。然而，有许多机器不需要合金冶炼炉，只需要对应的IV单方块机器以及一些其他资源就能制作。%n%n都在这里了……但如果你仔细查看NEI,也许还能找到更多。祝你好运！
+betterquesting.quest.RFgYQ7LAQD-p1gHMaeg5Sg.desc=当你到达IV机械国度，你可以组装更多的多方块机器并加速你的自动化！%n%n从IV阶段开始，大多数多方块机器都需要特殊的合金，其中有些需要像你之前用过的金属一样（在熔炉或者电动高炉中）冶炼，但也有些合金必须在合金冶炼炉中制成流体，然后需要固化。%n%n需要合金冶炼炉的多方块机器在更后面。为了解锁它们的任务，你需要首先合成合金冶炼炉。然而，有许多机器不需要合金冶炼炉，只需要对应的IV单方块机器以及一些其他资源就能制作。%n%n都在这里了……但如果你仔细查看NEI,也许还能找到更多。祝你好运！
 
 # Quest: L.A.T.E.X. Cable Coater
 betterquesting.quest.RV7RYWwgRSaI4oNfhfZljw.name=§5§lL.A.T.E.X.包线机
@@ -7763,7 +7763,7 @@ betterquesting.quest.uP_FwHb_QTyAPaoZ80u74A.desc=厌倦了不停更换透镜，�
 
 # Quest: Extreme Voltage Multiblocks
 betterquesting.quest.w5O5rPL_Q_GDp8lxWMd0DQ.name=§8§lEV阶段的多方块机器
-betterquesting.quest.w5O5rPL_Q_GDp8lxWMd0DQ.desc=你可能已经用上了蒸汽多方块设备或者工业筛选机。但在EV、IV以及之后的电压等级中，你将解锁许多多方块机器，它们对应几乎所有的GT单方块机器。甚至还有更强大的设备。%n%n它们中的大多数和你之前的GT的处理流程相同，但是速度更快。多方块机器有三个好处：节省能源、更快的配方处理时间以及并行。并行意味着在能量供应足够的情况下，配方单次的处理时间里一次可以同时合成多个物品。%n%n这些新的多方块机器的多样性和复杂性远远超出了工业高炉、大型化学反应釜或者真空冷冻机等简单的多方块机器。虽然有些是简单的立方体，但有些则具有更多样化的机制和工作条件。作为回报，它们是非常强大的，因此务必留意他们。
+betterquesting.quest.w5O5rPL_Q_GDp8lxWMd0DQ.desc=你可能已经用上了蒸汽多方块设备或者工业筛选机。但在EV、IV以及之后的电压等级中，你将解锁许多多方块机器，它们对应几乎所有的GT单方块机器。甚至还有更强大的设备。%n%n它们中的大多数和你之前的GT的处理流程相同，但是速度更快。多方块机器有三个好处：节省能源、更快的配方处理时间以及并行。并行意味着在能量供应足够的情况下，配方单次的处理时间里一次可以同时合成多个物品。%n%n这些新的多方块机器的多样性和复杂性远远超出了电动高炉、大型化学反应釜或者真空冷冻机等简单的多方块机器。虽然有些是简单的立方体，但有些则具有更多样化的机制和工作条件。作为回报，它们是非常强大的，因此务必留意他们。
 
 # Quest: Pressure Washing!
 betterquesting.quest.zorY0c3BQuqLJp7ThOLG-g.name=§c§l气压洗涤！
@@ -8236,11 +8236,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALlw.desc=LuV阶段的化学燃料发电�
 
 # Quest: Advanced Xeninol
 betterquesting.quest.D0JaazeIQ8qctaMx9xTqEw.name=高级镍钛诺
-betterquesting.quest.D0JaazeIQ8qctaMx9xTqEw.desc=在这部分，你可以在发电之余获得一些有用的东西。氙和高级镍钛诺，其中多亏了保护气配方的改革，氙在工业高炉中变得十分有用。而至于高级镍钛诺，如果你还没为它专设一个量子反常，可以试一下这个配方。谁知道将来还有些什么。%n%n由于就在最后一步聚变之前，这些配方也是和之前一样的0.144:1的比例，成为你使用压缩核聚变反应堆的障碍。需要重点关注的是倒数第二个聚变配方，高级镍钛诺等离子体，你需要9.216或者说是10台MK3聚变反应堆来供给一台聚变天体钨等离子体的MK3压缩核聚变反应堆。而如果使用压缩核聚变反应堆制作高级镍钛诺等离子体，并且只要能够为其提供充足的原料，那就可以供给6台聚变天体钨等离子体的MK3压缩核聚变反应堆。
+betterquesting.quest.D0JaazeIQ8qctaMx9xTqEw.desc=在这部分，你可以在发电之余获得一些有用的东西。氙和高级镍钛诺，其中多亏了保护气配方的改革，氙在电动高炉中变得十分有用。而至于高级镍钛诺，如果你还没为它专设一个量子反常，可以试一下这个配方。谁知道将来还有些什么。%n%n由于就在最后一步聚变之前，这些配方也是和之前一样的0.144:1的比例，成为你使用压缩核聚变反应堆的障碍。需要重点关注的是倒数第二个聚变配方，高级镍钛诺等离子体，你需要9.216或者说是10台MK3聚变反应堆来供给一台聚变天体钨等离子体的MK3压缩核聚变反应堆。而如果使用压缩核聚变反应堆制作高级镍钛诺等离子体，并且只要能够为其提供充足的原料，那就可以供给6台聚变天体钨等离子体的MK3压缩核聚变反应堆。
 
 # Quest: Runite Plasma - The Mk2 Conclusion
 betterquesting.quest.DPl-UUZfTAa-ezdD_m8Huw.name=虚恩等离子体 - MK-II之末
-betterquesting.quest.DPl-UUZfTAa-ezdD_m8Huw.desc=要完成这条聚变产线，你需要用一种特殊的材料，也是GT++的材料：泰坦精钢，来激发你的星体钛等离子体。泰坦精钢可是耗电大头，这也是为什么只需要2L这么低的输入量，你也不得不将一台冶炼泰坦精钢的合金冶炼炉贡献给一台聚变虚恩等离子体的MK2反应堆。如果你想扩大这条产线的规模，最佳方案就是建造一台巨型合金冶炼炉，并利用工业高炉的线圈来节省一些电力消耗，进而提高发电产线效率。%n%n虚恩等离子体有着350M的热值，也就可以很好地运行在三元金属巨型涡轮而没有惩罚，但锡等离子体由于其热值不及虚恩等离子体的一半，在相同的涡轮配置下会有74.5%%的惩罚。如果你想大规模扩大等离子发电量，可以选择MK2聚变产线，但MK3聚变产线可能是个更好的选择。%n%n0.144:1的反应堆比例也同样适用于这步。
+betterquesting.quest.DPl-UUZfTAa-ezdD_m8Huw.desc=要完成这条聚变产线，你需要用一种特殊的材料，也是GT++的材料：泰坦精钢，来激发你的星体钛等离子体。泰坦精钢可是耗电大头，这也是为什么只需要2L这么低的输入量，你也不得不将一台冶炼泰坦精钢的合金冶炼炉贡献给一台聚变虚恩等离子体的MK2反应堆。如果你想扩大这条产线的规模，最佳方案就是建造一台巨型合金冶炼炉，并利用电动高炉的线圈来节省一些电力消耗，进而提高发电产线效率。%n%n虚恩等离子体有着350M的热值，也就可以很好地运行在三元金属巨型涡轮而没有惩罚，但锡等离子体由于其热值不及虚恩等离子体的一半，在相同的涡轮配置下会有74.5%%的惩罚。如果你想大规模扩大等离子发电量，可以选择MK2聚变产线，但MK3聚变产线可能是个更好的选择。%n%n0.144:1的反应堆比例也同样适用于这步。
 
 # Quest: I'll teach you... how to Praise the Sun!
 betterquesting.quest.Hn_igsosSbKsnATeYgvPgw.name=§9§l我来教你……怎么赞美太阳！
@@ -8365,7 +8365,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACaw.desc=电池直接装在机器的电�
 
 # Quest: 16 Slot LV Battery Buffer
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACmA.name=16槽LV级电池箱
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACmA.desc=把你的电池箱升级成16槽，作为主要存电设备。%n%n你可以为你的工业高炉、热力离心机等机器使用不同的电池箱——大概只会用到更少的电池。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACmA.desc=把你的电池箱升级成16槽，作为主要存电设备。%n%n你可以为你的电动高炉、热力离心机等机器使用不同的电池箱——大概只会用到更少的电池。
 
 # Quest: Energy Crystals
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADFQ.name=能量水晶
@@ -8562,7 +8562,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAL0g.desc=欢迎你，石油大亨。对�
 
 # Quest: Ultimate Distillation
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAL0w.name=终极蒸馏
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAL0w.desc=丹格特蒸馏厂显然还不能满足石油大亨的处理需求。你可能对“巨型”多方块机器有所耳闻，即巨型工业高炉，但你知道还有一个与之相当的蒸馏塔吗？%n%n和丹格特蒸馏厂一样，它会并行处理配方，最高有256并行，而且比你迄今为止建造过的任何东西都大得多得多。我给你的挑战是建造一座最大高度、完整尺寸的巨型蒸馏塔！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAL0w.desc=丹格特蒸馏厂显然还不能满足石油大亨的处理需求。你可能对“巨型”多方块机器有所耳闻，即巨型电动高炉，但你知道还有一个与之相当的蒸馏塔吗？%n%n和丹格特蒸馏厂一样，它会并行处理配方，最高有256并行，而且比你迄今为止建造过的任何东西都大得多得多。我给你的挑战是建造一座最大高度、完整尺寸的巨型蒸馏塔！
 
 # Quest: Hyperheated Steam
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAL1A.name=过热蒸汽
@@ -8602,7 +8602,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALrw.desc=蒸馏后，出产的流体还�
 
 # Quest: Light Fuel Power
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALsA.name=轻燃油发电
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALsA.desc=由于各方面原因，轻燃油在LV阶段是一种强大的能源。其中之一就是它的能量密度远超蒸汽，这意味着产生相同EU所需的轻燃油量远低于蒸汽量；而且内燃发电机的燃料效率也高于蒸汽发电机。 就算用木制流体管道也能轻松供给这种燃料！%n%n不过你的旧发电机无法接受轻燃油，所以你得制造一些内燃发电机才能用轻燃油发电。每台发电机可以输出1安培LV电力，这意味着如果你想同时运行多台机器的话，一台发电机可就满足不了供能需求了。 而等到建造你的第一台工业高炉时，你还会需要4台发电机为其供能。%n%n[note]中文wiki 石油工业/轻燃油：  §1§n[url]https://gtnh.huijiwiki.com/p/96438[/url]§r[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALsA.desc=由于各方面原因，轻燃油在LV阶段是一种强大的能源。其中之一就是它的能量密度远超蒸汽，这意味着产生相同EU所需的轻燃油量远低于蒸汽量；而且内燃发电机的燃料效率也高于蒸汽发电机。 就算用木制流体管道也能轻松供给这种燃料！%n%n不过你的旧发电机无法接受轻燃油，所以你得制造一些内燃发电机才能用轻燃油发电。每台发电机可以输出1安培LV电力，这意味着如果你想同时运行多台机器的话，一台发电机可就满足不了供能需求了。 而等到建造你的第一台电动高炉时，你还会需要4台发电机为其供能。%n%n[note]中文wiki 石油工业/轻燃油：  §1§n[url]https://gtnh.huijiwiki.com/p/96438[/url]§r[/note]
 
 # Quest: Basic Cracking
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALsQ.name=裂化概论
@@ -8670,7 +8670,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALwA.desc=在硝酸和乙烯酮完成自�
 
 # Quest: Cetane-Boosted Diesel
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALwQ.name=高十六烷值柴油
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALwQ.desc=到了这个任务，你应该已经准备好了将高十六烷值柴油通入发电机了。祝贺你！%n%n在HV阶段，柴油类燃料仍然是最好的发电选择，虽然从LV阶段开始就一直是这样。 制备出的高十六烷值柴油可以帮助你为工业高炉供能，造出火箭送你上天，然后解锁EV阶段新的发电方式，再被你抛弃……不过EV阶段还是非常有诱惑力的，尤其是解锁的AE系统，可以大大加快自动化进程。 在这个阶段，你的单方块发电机的燃料效率已经低至85%%，不过你现在使用的燃料燃值每桶可达一百万EU，与你之前用过的燃料比起来，这是一种非常强大的燃料。%n%n我在EV阶段等你。祝你的上天之旅一切顺利。%n%n[note]中文wiki 石油工业/高十六烷值柴油：  §1§n[url]https://gtnh.huijiwiki.com/p/96440[/url]§r[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALwQ.desc=到了这个任务，你应该已经准备好了将高十六烷值柴油通入发电机了。祝贺你！%n%n在HV阶段，柴油类燃料仍然是最好的发电选择，虽然从LV阶段开始就一直是这样。 制备出的高十六烷值柴油可以帮助你为电动高炉供能，造出火箭送你上天，然后解锁EV阶段新的发电方式，再被你抛弃……不过EV阶段还是非常有诱惑力的，尤其是解锁的AE系统，可以大大加快自动化进程。 在这个阶段，你的单方块发电机的燃料效率已经低至85%%，不过你现在使用的燃料燃值每桶可达一百万EU，与你之前用过的燃料比起来，这是一种非常强大的燃料。%n%n我在EV阶段等你。祝你的上天之旅一切顺利。%n%n[note]中文wiki 石油工业/高十六烷值柴油：  §1§n[url]https://gtnh.huijiwiki.com/p/96440[/url]§r[/note]
 
 # Quest: Superpowered Fuel
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALwg.name=超能燃料
@@ -8779,11 +8779,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMHg.desc=将此前几步的三种化学�
 
 # Quest: Advanced Coke Oven
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMHw.name=高级焦炉
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMHw.desc=随着科技阶段的提升，你的能源需求不止x4，似乎木炭的供应速度已经显得捉襟见肘。 比起再修建大量的焦炉，何不试试它们的升级版？%n%n注意：高级焦炉不再生产杂酚油。也就意味着你会失去一部分的能量，也不能再用它来生产润滑油了。 话虽如此，不过不用太担心，在这条任务线的下一步处理中，你仍能获得杂酚油。 这样就没有疑虑了吧，让我们继续前进--高级焦炉（ACO）。%n%n怎么建造呢？相比普通焦炉，高级焦炉的工序会多出不少，主要工序围绕着下界材料，在工业高炉中煅烧再冷却。 正如你稍后的处理中会看到，冷却这部分一般来说是真空冷冻机的工作，但目前你还没有能力建造它；因此，你不得不使用IC2的冷却液来完成高级焦炉砖的最后一步处理。 等到全部所需的焦炉砖都制造完毕后，你就可以把它们组装起来，搭建出高级焦炉了，让我们来看看与之前有什么不同吧。%n%n高级焦炉生产木炭的速度为1秒1个，换句话说相当于90台普通焦炉。如此高速的代价之一是损失了杂酚油，另外还它需要燃料才能正常工作，这也会损失大约1/16的木炭。 幸好，高级焦炉依然支持物品管道自动化，而使用物品导管的话会更简单。输入原木、输入木炭、输出木炭。%n%n制造这些多方块之一即可继续任务。但请注意，你需要的可能不止一台！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMHw.desc=随着科技阶段的提升，你的能源需求不止x4，似乎木炭的供应速度已经显得捉襟见肘。 比起再修建大量的焦炉，何不试试它们的升级版？%n%n注意：高级焦炉不再生产杂酚油。也就意味着你会失去一部分的能量，也不能再用它来生产润滑油了。 话虽如此，不过不用太担心，在这条任务线的下一步处理中，你仍能获得杂酚油。 这样就没有疑虑了吧，让我们继续前进--高级焦炉（ACO）。%n%n怎么建造呢？相比普通焦炉，高级焦炉的工序会多出不少，主要工序围绕着下界材料，在电动高炉中煅烧再冷却。 正如你稍后的处理中会看到，冷却这部分一般来说是真空冷冻机的工作，但目前你还没有能力建造它；因此，你不得不使用IC2的冷却液来完成高级焦炉砖的最后一步处理。 等到全部所需的焦炉砖都制造完毕后，你就可以把它们组装起来，搭建出高级焦炉了，让我们来看看与之前有什么不同吧。%n%n高级焦炉生产木炭的速度为1秒1个，换句话说相当于90台普通焦炉。如此高速的代价之一是损失了杂酚油，另外还它需要燃料才能正常工作，这也会损失大约1/16的木炭。 幸好，高级焦炉依然支持物品管道自动化，而使用物品导管的话会更简单。输入原木、输入木炭、输出木炭。%n%n制造这些多方块之一即可继续任务。但请注意，你需要的可能不止一台！
 
 # Quest: Pyrolyse Oven
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMIA.name=热解炉
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMIA.desc=某些产线确实占用了你基地中的大量空间。当你完成了焦炉自动化后，可能也曾考虑过这个问题，不过在本阶段，还有另外一个选项，只需要一台巨大的多方块机器，即可满足所需的木炭生产速度，这台多方块机器就是：热解炉。%n%n从本质上来说，热解炉就是原版GT的大型原木处理机器。 它是一台巨大的机器，可能比你之前建造的任何其他多方块机器都要大，不过它的主要材料较为简单，只是青铜和钢而已。如果你愿意为主方块花上几组青铜和钢的话，等你组装起这台庞然大物之后，就可以享受完全不逊于高级焦炉的速度，还有一些额外收益。 不同于其他炉子，这台热解炉由EU驱动，所以你得拉条电线过来，它才能处理你喂给它的原木。%n%n热解炉的最大价值何在？ 除了木炭以外，热解炉还会输出副产流体，可以进一步处理得到额外的能量，有可能还有副产物。请查看NEI，以获知所有可用的选择，这台多方块通常可以输出多种流体，不过一次只能输出一种，输出流体的种类取决于内部的编程电路。 当前阶段的最佳选择是木焦油，这也是木炭的提取产物。 首次建造热解炉时，你就可以获得一个永久性的小增益，这实在是太棒了。%n%n另外，热解炉与工业高炉一样都需要用到线圈，而不同等级的线圈也会赋予热解炉相应的速度增益：使用白铜线圈时，加工时间为NEI所示时间的2倍！这相比你的需求来说就太慢了，所以请算清楚你能从热解炉获得多少木炭。 坎塔尔线圈在MV即可合成，使用IC2的冷却液替代真空冷冻机吧。%n%n为其提供氮气也可以加速热解炉。在NEI中有其独立配方。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMIA.desc=某些产线确实占用了你基地中的大量空间。当你完成了焦炉自动化后，可能也曾考虑过这个问题，不过在本阶段，还有另外一个选项，只需要一台巨大的多方块机器，即可满足所需的木炭生产速度，这台多方块机器就是：热解炉。%n%n从本质上来说，热解炉就是原版GT的大型原木处理机器。 它是一台巨大的机器，可能比你之前建造的任何其他多方块机器都要大，不过它的主要材料较为简单，只是青铜和钢而已。如果你愿意为主方块花上几组青铜和钢的话，等你组装起这台庞然大物之后，就可以享受完全不逊于高级焦炉的速度，还有一些额外收益。 不同于其他炉子，这台热解炉由EU驱动，所以你得拉条电线过来，它才能处理你喂给它的原木。%n%n热解炉的最大价值何在？ 除了木炭以外，热解炉还会输出副产流体，可以进一步处理得到额外的能量，有可能还有副产物。请查看NEI，以获知所有可用的选择，这台多方块通常可以输出多种流体，不过一次只能输出一种，输出流体的种类取决于内部的编程电路。 当前阶段的最佳选择是木焦油，这也是木炭的提取产物。 首次建造热解炉时，你就可以获得一个永久性的小增益，这实在是太棒了。%n%n另外，热解炉与电动高炉一样都需要用到线圈，而不同等级的线圈也会赋予热解炉相应的速度增益：使用白铜线圈时，加工时间为NEI所示时间的2倍！这相比你的需求来说就太慢了，所以请算清楚你能从热解炉获得多少木炭。 坎塔尔线圈在MV即可合成，使用IC2的冷却液替代真空冷冻机吧。%n%n为其提供氮气也可以加速热解炉。在NEI中有其独立配方。
 
 # Quest: Large Steel Boiler
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMIQ.name=大型钢锅炉
@@ -8835,7 +8835,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMLA.desc=木炭气的产物有相当部�
 
 # Quest: No Benzene Yet
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMLQ.name=还没有苯
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMLQ.desc=这个任务章节应该是用来讲解苯环发电生产线，但你可能已经注意到了，你还没有制造出1mB的苯。这是因为从木炭中获取苯的合成表是MV的，但在青铜时代你能生产的蒸汽还太少，无法借此直接跳到MV时代。%n%n在本章节中，还有其他可再生能源方面的路线。它们的来源有的相似，有的相同，只是处理线不同，就像一棵树的不同分支，最终产出不同的产物。 一氧化碳路线就是一个例子，而未来还有更多。%n%n无论你选择哪种方式从木炭获取电力，现在应该都可以舒舒服服地维持工业高炉的运行，并能够更有效率地获取能量。建议下一阶段就逐步抛弃蒸汽吧，因为在MV阶段想要获取大电流的MV电能，你需要传输的蒸汽量实在太大了。幸好，到时候你就根本不需要蒸汽了！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMLQ.desc=这个任务章节应该是用来讲解苯环发电生产线，但你可能已经注意到了，你还没有制造出1mB的苯。这是因为从木炭中获取苯的合成表是MV的，但在青铜时代你能生产的蒸汽还太少，无法借此直接跳到MV时代。%n%n在本章节中，还有其他可再生能源方面的路线。它们的来源有的相似，有的相同，只是处理线不同，就像一棵树的不同分支，最终产出不同的产物。 一氧化碳路线就是一个例子，而未来还有更多。%n%n无论你选择哪种方式从木炭获取电力，现在应该都可以舒舒服服地维持电动高炉的运行，并能够更有效率地获取能量。建议下一阶段就逐步抛弃蒸汽吧，因为在MV阶段想要获取大电流的MV电能，你需要传输的蒸汽量实在太大了。幸好，到时候你就根本不需要蒸汽了！
 
 # Quest: Green Nitric Acid
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMLg.name=绿色硝酸
@@ -8891,7 +8891,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMOw.desc=在当前阶段，合成这两�
 
 # Quest: Titanium Chemical Plant
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMPA.name=钛化工厂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMPA.desc=这是整个处理过程中的难点。合成硝基苯所需的多方块机器为埃克森美孚化工厂，通常简称为化工厂，这台多方块机器拥有一个巨大的7x7x7结构，同时有4个独立的可升级部分。更麻烦的是，它的外部结构使用了一系列的特殊机械方块，与之相比蒸馏塔的洁净不锈钢机械方块就显得非常廉价；而它的内部结构则需要大量制造单方块机器的机械方块。%n%n外部结构与内部结构的区别就是，外部结构限制了化工厂所能执行的配方等级，且会在NEI中提到；而内部结构的等级通常与配方的EU/t相关，减一等级。这是因为，与工业高炉和大型化学反应釜类似，你可以使用两个能源仓，所以这个HV配方可以用MV能源仓供能。由于内部结构等级决定了化工厂可接受的最高仓室等级，因此对于这个配方，你可以使用铝制的MV机械方块。%n%n外部结构仍需许多组钛，这也是你的大部分工作量，祝你好运！%n%n[note]从技术上讲，你也可以在大型化学反应釜而不是化工厂中制造硝基苯。但它的能源效率较低，并且会稀释你的酸。该选项仅适用于那些无法制造化工厂的弱者。[/note]%n%n[note]中文wiki 埃克森美孚化工厂：  §1§n[url]https://gtnh.huijiwiki.com/p/182[/url]§r[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMPA.desc=这是整个处理过程中的难点。合成硝基苯所需的多方块机器为埃克森美孚化工厂，通常简称为化工厂，这台多方块机器拥有一个巨大的7x7x7结构，同时有4个独立的可升级部分。更麻烦的是，它的外部结构使用了一系列的特殊机械方块，与之相比蒸馏塔的洁净不锈钢机械方块就显得非常廉价；而它的内部结构则需要大量制造单方块机器的机械方块。%n%n外部结构与内部结构的区别就是，外部结构限制了化工厂所能执行的配方等级，且会在NEI中提到；而内部结构的等级通常与配方的EU/t相关，减一等级。这是因为，与电动高炉和大型化学反应釜类似，你可以使用两个能源仓，所以这个HV配方可以用MV能源仓供能。由于内部结构等级决定了化工厂可接受的最高仓室等级，因此对于这个配方，你可以使用铝制的MV机械方块。%n%n外部结构仍需许多组钛，这也是你的大部分工作量，祝你好运！%n%n[note]从技术上讲，你也可以在大型化学反应釜而不是化工厂中制造硝基苯。但它的能源效率较低，并且会稀释你的酸。该选项仅适用于那些无法制造化工厂的弱者。[/note]%n%n[note]中文wiki 埃克森美孚化工厂：  §1§n[url]https://gtnh.huijiwiki.com/p/182[/url]§r[/note]
 
 # Quest: Nitrobenzene
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMPQ.name=硝基苯
@@ -9056,11 +9056,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMaQ.desc=假设你已经建造了液态�
 
 # Quest: First Steps in Reprocessing
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMag.name=再处理的第一步
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMag.desc=现在你从反应堆中获得了4中不同的流体输出。每种都需要特别注意，而且它们都是有用的。%n%n从哪里开始看起呢？最好的方法就是从后向前倒推，也就是从燃料精炼厂开始。你想要尽快升级到更好的燃料，而每种燃料都有两个配方：一个配方是4输入的，类似于你已经完成的配方；而另一个是2输入的，专注于液态氟钍反应堆基燃料。 这个2输入的配方可以生产10倍燃料，显然要好多了，但你不能单独使用这个配方。基燃料只能通过再处理枯竭燃料获得，而你从中制得的燃料量不足以匹配消耗的燃料量。如果你完美地再处理前两种燃料，准备以此获取所有的基燃料的话，那么你就会出现燃料短缺并耗尽的情况。%n%n鉴于以上原因，你的策略就是使用两座燃料精炼厂，其中一座用于燃料2配方，等你修建完成装配线（需要在其中合成所需的最后一台多方块机器）后还能再将其更换为生产燃料3。 对于燃料2，你可以从这条处理线中获得尽可能多的基燃料-工业高炉<-蒸馏塔<-反应堆处理单元<-液态氟钍反应堆，然后再将其产物输入其中一座燃料精炼厂，同时使用第二座精炼厂补充你需要的剩余燃料，以保证液态氟钍反应堆可以持续运行。 你可以限制第二座精炼厂的四氟化铀，使其不生产出太多燃料，或是间歇性地开启或关闭，并尽可能使用更好的配方。 只有在修建气涤塔之后，你才能100%%使用更好的配方。%n%n你可以从再处理过程获得的其他输出还有些细节，可在增殖反应堆那一侧的分支找到相关任务。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMag.desc=现在你从反应堆中获得了4中不同的流体输出。每种都需要特别注意，而且它们都是有用的。%n%n从哪里开始看起呢？最好的方法就是从后向前倒推，也就是从燃料精炼厂开始。你想要尽快升级到更好的燃料，而每种燃料都有两个配方：一个配方是4输入的，类似于你已经完成的配方；而另一个是2输入的，专注于液态氟钍反应堆基燃料。 这个2输入的配方可以生产10倍燃料，显然要好多了，但你不能单独使用这个配方。基燃料只能通过再处理枯竭燃料获得，而你从中制得的燃料量不足以匹配消耗的燃料量。如果你完美地再处理前两种燃料，准备以此获取所有的基燃料的话，那么你就会出现燃料短缺并耗尽的情况。%n%n鉴于以上原因，你的策略就是使用两座燃料精炼厂，其中一座用于燃料2配方，等你修建完成装配线（需要在其中合成所需的最后一台多方块机器）后还能再将其更换为生产燃料3。 对于燃料2，你可以从这条处理线中获得尽可能多的基燃料-电动高炉<-蒸馏塔<-反应堆处理单元<-液态氟钍反应堆，然后再将其产物输入其中一座燃料精炼厂，同时使用第二座精炼厂补充你需要的剩余燃料，以保证液态氟钍反应堆可以持续运行。 你可以限制第二座精炼厂的四氟化铀，使其不生产出太多燃料，或是间歇性地开启或关闭，并尽可能使用更好的配方。 只有在修建气涤塔之后，你才能100%%使用更好的配方。%n%n你可以从再处理过程获得的其他输出还有些细节，可在增殖反应堆那一侧的分支找到相关任务。
 
 # Quest: Second Half of LFTR Breeding
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMaw.name=液态氟钍反应堆增殖的下半部分
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMaw.desc=气涤塔接受两种气体输入：氦和氟。两者针对不同的枯竭盐（枯竭铀熔盐，枯竭钍熔盐，枯竭钍铍熔盐），分别有特定的效果。 用氦气涤枯竭铀熔盐，可以得到最有价值的副产物；而用氟气涤另外两种盐，可以得到其他副产物以及四氟化钍（用于合成液态氟钍反应堆燃料3）。 在这里，我们将重点介绍氦和枯竭铀熔盐，而其余配方会在发电那边的分支提到。%n%n你从液态氟钍反应堆中，通过任意燃料获得的所有枯竭熔铀盐，都可以通入气涤塔中。这是一个缓慢但有益的额外步骤。配方是HV等级的，不过建议你对其超频，抑或建造多座气涤塔加速这一步。 你应该将自己拥有的所有枯竭铀熔盐都通入气涤塔，因为它可以输出几乎所有的惰性气体！氙、氖、氩以及氡都将随着时间的推移而输出，这些珍贵的气体可以加速工业高炉配方并节省大量电能，还可以用于虚空采矿场增产。 另一方面，氡是制造量子之眼、量子之星以及许多其他重要物品所必需的。%n%n即便你能在此获得许多气体，不过生产速度不太行，因为它的产速取决于液态氟钍反应堆消耗燃料的速度。你不应该将气涤塔作为你获得这些气体的唯一来源，不过考虑到液态氟钍反应堆产生的大量能量，这也可以算是一种完全免EU的获取方式吧。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMaw.desc=气涤塔接受两种气体输入：氦和氟。两者针对不同的枯竭盐（枯竭铀熔盐，枯竭钍熔盐，枯竭钍铍熔盐），分别有特定的效果。 用氦气涤枯竭铀熔盐，可以得到最有价值的副产物；而用氟气涤另外两种盐，可以得到其他副产物以及四氟化钍（用于合成液态氟钍反应堆燃料3）。 在这里，我们将重点介绍氦和枯竭铀熔盐，而其余配方会在发电那边的分支提到。%n%n你从液态氟钍反应堆中，通过任意燃料获得的所有枯竭熔铀盐，都可以通入气涤塔中。这是一个缓慢但有益的额外步骤。配方是HV等级的，不过建议你对其超频，抑或建造多座气涤塔加速这一步。 你应该将自己拥有的所有枯竭铀熔盐都通入气涤塔，因为它可以输出几乎所有的惰性气体！氙、氖、氩以及氡都将随着时间的推移而输出，这些珍贵的气体可以加速电动高炉配方并节省大量电能，还可以用于虚空采矿场增产。 另一方面，氡是制造量子之眼、量子之星以及许多其他重要物品所必需的。%n%n即便你能在此获得许多气体，不过生产速度不太行，因为它的产速取决于液态氟钍反应堆消耗燃料的速度。你不应该将气涤塔作为你获得这些气体的唯一来源，不过考虑到液态氟钍反应堆产生的大量能量，这也可以算是一种完全免EU的获取方式吧。
 
 # Quest: Faster Lutetium Excitement
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMbA.name=更快的镥-激发
@@ -9096,7 +9096,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMdw.desc=星体钛 - 力量与氪聚变�
 
 # Quest: Optional Tier 3 Fusion
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMeQ.name=MK-III聚变的可选配方
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMeQ.desc=天体钨 - 高级镍钛诺与熔火之石聚变。这是一种可以在等离子体线大后期，以等离子体形式制取的GT++材料。它可以提供很多能量，不过重要的是这种材料本身在超维度等离子锻炉配方、制作机器部件和其他场合都很有用。你可以在“如何发电”任务章节查阅该任务线的细节，从[quest]欢迎来到等离子体系列任务[/quest]开始。%n%n铟 - 锂与银聚变。考虑到获取铟的麻烦程度，这是可选的聚变配方中很不错的一个。铟的获取方法有：复制、聚变、超能硅岩产线、闪锌矿处理。%n%n（你当然可以通过其他方式获取铟，不过这是个相对流行的、非必需的聚变配方）%n%n鿫（Og） - 钙与锎聚变。这是最优秀的稀有气体。与大多数配方相比，它的配方也非常耗电。但是，鿫（Og）可以帮助你减少工业高炉的耗电，比其他保护气缩短更长的配方时间，还可以将虚空采矿场的速度提升至最快。如果你用GT++多方块机器搭建了适当的产线，复制它可能会更好一些。%n%n镅 - 氢与钚-241聚变。这就是MK-II任务中提到的更便宜的镅配方，它不再需要镥。你应该能很轻松地获得这两种原料，所以，享受更便宜的镅吧！%n%n中子素 - 超能硅岩与镅聚变。聚变中子素？这个配方挺快的，你或许会想尝试一下！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMeQ.desc=天体钨 - 高级镍钛诺与熔火之石聚变。这是一种可以在等离子体线大后期，以等离子体形式制取的GT++材料。它可以提供很多能量，不过重要的是这种材料本身在超维度等离子锻炉配方、制作机器部件和其他场合都很有用。你可以在“如何发电”任务章节查阅该任务线的细节，从[quest]欢迎来到等离子体系列任务[/quest]开始。%n%n铟 - 锂与银聚变。考虑到获取铟的麻烦程度，这是可选的聚变配方中很不错的一个。铟的获取方法有：复制、聚变、超能硅岩产线、闪锌矿处理。%n%n（你当然可以通过其他方式获取铟，不过这是个相对流行的、非必需的聚变配方）%n%n鿫（Og） - 钙与锎聚变。这是最优秀的稀有气体。与大多数配方相比，它的配方也非常耗电。但是，鿫（Og）可以帮助你减少电动高炉的耗电，比其他保护气缩短更长的配方时间，还可以将虚空采矿场的速度提升至最快。如果你用GT++多方块机器搭建了适当的产线，复制它可能会更好一些。%n%n镅 - 氢与钚-241聚变。这就是MK-II任务中提到的更便宜的镅配方，它不再需要镥。你应该能很轻松地获得这两种原料，所以，享受更便宜的镅吧！%n%n中子素 - 超能硅岩与镅聚变。聚变中子素？这个配方挺快的，你或许会想尝试一下！
 
 # Quest: Smaller Fusion Is Bigger
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMeg.name=似小实大
@@ -9144,7 +9144,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMhQ.desc=你的第一台MK-I核聚变反
 
 # Quest: Establishment of Fusion
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMhg.name=建立聚变
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMhg.desc=聚变处在游戏后期，但并不是整个后期都是聚变，虽说有几个阶段都必须依靠聚变合成关键材料，而随着时间的推移，新的发电方式正被解锁（开发）。无论你是从发电还是生产材料方面走过来的，都肯定已经感受到了这个甜甜圈对你基地的重要性了对吧？我只希望，当你开始依靠巨型工业高炉处理大量材料后，你的电力存储能够坚持住。%n%n如果你足够了解NEI，你可能已经发现了力量等离子体，或一些它的制作步骤。这种等离子体是致力于发电的三个聚变反应链中第一个的终点，尽管其中一些特殊等离子体会转化为等离子涡轮机或超大热交换机中的实用材料，例如后期的天体钨。这个聚变反应链共有三步，并且依次构建在另一个之上：一个用于MK-I反应堆，另一个用于MK-II，最后一个用于MK-III。%n%n你可以随时构建这条反应链，它们提供比氦等离子体更多的EU/t，但你不太可能这么早就需要它们。它们直到后期有了更大的反应堆和等离子涡轮的MK3阶段才变得真正有用。尽管这三种等离子体都可以发电，但只有最后一种——天体钨等离子的数值足够高，值得用于你的集中发电。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMhg.desc=聚变处在游戏后期，但并不是整个后期都是聚变，虽说有几个阶段都必须依靠聚变合成关键材料，而随着时间的推移，新的发电方式正被解锁（开发）。无论你是从发电还是生产材料方面走过来的，都肯定已经感受到了这个甜甜圈对你基地的重要性了对吧？我只希望，当你开始依靠巨型电动高炉处理大量材料后，你的电力存储能够坚持住。%n%n如果你足够了解NEI，你可能已经发现了力量等离子体，或一些它的制作步骤。这种等离子体是致力于发电的三个聚变反应链中第一个的终点，尽管其中一些特殊等离子体会转化为等离子涡轮机或超大热交换机中的实用材料，例如后期的天体钨。这个聚变反应链共有三步，并且依次构建在另一个之上：一个用于MK-I反应堆，另一个用于MK-II，最后一个用于MK-III。%n%n你可以随时构建这条反应链，它们提供比氦等离子体更多的EU/t，但你不太可能这么早就需要它们。它们直到后期有了更大的反应堆和等离子涡轮的MK3阶段才变得真正有用。尽管这三种等离子体都可以发电，但只有最后一种——天体钨等离子的数值足够高，值得用于你的集中发电。
 
 # Quest: A Second Reactor?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMhw.name=第二座反应堆？
@@ -9281,7 +9281,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADWA.desc=使用甲醛催化剂来制作�
 
 # Quest: Formaldehyde
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADWQ.name=§9§l甲醛
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADWQ.desc=在化工厂中将甲醛催化剂、氧气和甲醇进行反应会产生一些甲醛。%n%n你可以使用热解炉，从几种来源中蒸馏出甲醇，也可以使用你在工业高炉中收集的二氧化碳气体制取甲醇。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADWQ.desc=在化工厂中将甲醛催化剂、氧气和甲醇进行反应会产生一些甲醛。%n%n你可以使用热解炉，从几种来源中蒸馏出甲醇，也可以使用你在电动高炉中收集的二氧化碳气体制取甲醇。
 
 # Quest: Space Station
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEKw.name=空间站
@@ -9943,7 +9943,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAG4w.desc=好吧，你有了台电脑，�
 
 # Quest: Basic Power Display
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5A.name=基础能量显示
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5A.desc=在这一部分，我们将学习如何使用适配器。将它放在你工业高炉连着的电池箱旁边，并用线缆将它连接到计算机。%n现在让我们在计算机上键入“lua”以打开LUA环境，在LUA环境中可以直接进行测试，不需要担心反复保存调试程序的麻烦。%n%n键入“component.list()”，会显示一个包含组件中所有.list的表。我们正在寻找的是gt_batterybuffer。%n如果附近有太多东西，可能无法显示完全，而搜索整个组件列表的方式对于初学者来说太高级了。%n%n现在为它分配一个变量，例如“a = component.gt_batterybuffer”。现在我们可以调用“a”来查看batteryBuffer有哪些方法。%n我们在这个例子中将使用的是“getBatteryCharge”方法。因此输入“a.getBatteryCharge(1)”，就会从组件gt_batterybuffer存储空间的第一格调用方法getBatteryCharge。%n%n因此，如果我们使用的是2x2电池箱，就可以键入“for i=1, 4 do print(a.getBatteryCharge(i)) end”%n现在你就能看到所有电池的EU值了。那我们可以做些什么呢？%n%n试着定义变量“batteryCharge = 0”，然后执行“for i = 1,4 for batteryCharge = batteryCharge + a.getBatteryCharge(i) end”%n%n现在键入“print(batteryCharge)”就会显示总电量。%n%n这儿有一个使用它的程序示例。把它放入磁盘驱动器，然后键入“install”，然后按照提示将其安装到C:中。然后编辑、测试，确定它是如何工作的。%n%n我想这就足够了。恭喜！多多实验学习，不要忘记尽可能多地查查谷歌（或是别的搜索引擎）！%n这个任务线将来会再次更新，但我想目前为止这是一个很好的结束点。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5A.desc=在这一部分，我们将学习如何使用适配器。将它放在你电动高炉连着的电池箱旁边，并用线缆将它连接到计算机。%n现在让我们在计算机上键入“lua”以打开LUA环境，在LUA环境中可以直接进行测试，不需要担心反复保存调试程序的麻烦。%n%n键入“component.list()”，会显示一个包含组件中所有.list的表。我们正在寻找的是gt_batterybuffer。%n如果附近有太多东西，可能无法显示完全，而搜索整个组件列表的方式对于初学者来说太高级了。%n%n现在为它分配一个变量，例如“a = component.gt_batterybuffer”。现在我们可以调用“a”来查看batteryBuffer有哪些方法。%n我们在这个例子中将使用的是“getBatteryCharge”方法。因此输入“a.getBatteryCharge(1)”，就会从组件gt_batterybuffer存储空间的第一格调用方法getBatteryCharge。%n%n因此，如果我们使用的是2x2电池箱，就可以键入“for i=1, 4 do print(a.getBatteryCharge(i)) end”%n现在你就能看到所有电池的EU值了。那我们可以做些什么呢？%n%n试着定义变量“batteryCharge = 0”，然后执行“for i = 1,4 for batteryCharge = batteryCharge + a.getBatteryCharge(i) end”%n%n现在键入“print(batteryCharge)”就会显示总电量。%n%n这儿有一个使用它的程序示例。把它放入磁盘驱动器，然后键入“install”，然后按照提示将其安装到C:中。然后编辑、测试，确定它是如何工作的。%n%n我想这就足够了。恭喜！多多实验学习，不要忘记尽可能多地查查谷歌（或是别的搜索引擎）！%n这个任务线将来会再次更新，但我想目前为止这是一个很好的结束点。
 
 # Quest: Online Shopping - Tier 1
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5Q.name=在线购物？
@@ -11321,7 +11321,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABag.desc=一只非同寻常的蜜蜂。�
 
 # Quest: Gassy Bees
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABaw.name=气体蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABaw.desc=这有一大群的产气蜜蜂，让我们先来培育其中的一种吧。查查NEI吧，也许你能找到些目标。%n%n[note]氙蜂也许是最有用的一个，你可以把它用于虚空采矿机，或者工业高炉的保护气以减少烧制时间。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABaw.desc=这有一大群的产气蜜蜂，让我们先来培育其中的一种吧。查查NEI吧，也许你能找到些目标。%n%n[note]氙蜂也许是最有用的一个，你可以把它用于虚空采矿机，或者电动高炉的保护气以减少烧制时间。[/note]
 
 # Quest: Naga
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABbA.name=娜迦
@@ -12419,7 +12419,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAGHQ.desc=真实黑夜（Hardcore-darknes
 
 # Quest: Source of Nickel
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGTQ.name=§5§l镍的来源
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAGTQ.desc=工业高炉的合成材料之一就是镍。 现在你已经打开了暮色传送门，是时候收集一些镍了。 镍矿脉中有硅镁镍矿石、镍矿石、辉钴矿石和镍黄铁矿石，它们都可以出产镍，镍矿脉可在暮色森林Y=10-40找到。 在MV阶段，你需要成吨的镍来制作白铜，所以囤积一些吧。%n%n处理辉钴矿（洗矿或热离）时，会出产一些钴。而想要电解辉钴，至少需要MV的电解机。 不过要是你的工业高炉比较闲的话，也可以用高炉来处理辉钴。 请记住，回收获得的二氧化硫量是基于你的消声仓等级的。 这么获取钴，可能比在下界到处找要方便一些。%n%n§3你也可以在主世界找到少量的镍黄铁矿。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAGTQ.desc=电动高炉的合成材料之一就是镍。 现在你已经打开了暮色传送门，是时候收集一些镍了。 镍矿脉中有硅镁镍矿石、镍矿石、辉钴矿石和镍黄铁矿石，它们都可以出产镍，镍矿脉可在暮色森林Y=10-40找到。 在MV阶段，你需要成吨的镍来制作白铜，所以囤积一些吧。%n%n处理辉钴矿（洗矿或热离）时，会出产一些钴。而想要电解辉钴，至少需要MV的电解机。 不过要是你的电动高炉比较闲的话，也可以用高炉来处理辉钴。 请记住，回收获得的二氧化硫量是基于你的消声仓等级的。 这么获取钴，可能比在下界到处找要方便一些。%n%n§3你也可以在主世界找到少量的镍黄铁矿。
 
 # Quest: So Thirsty 
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAH-g.name=太渴了
@@ -12427,7 +12427,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAH-g.desc=听这储罐里水的咕噜声�
 
 # Quest: Ardite and Cobalt Mining
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHLQ.name=开采阿迪特和钴
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHLQ.desc=铁木比你想象的还要坚固耐用。用它制作的工具和装甲有优越的性能。用它制作镐，采掘等级能达到钴，这意味着你可以不用工业高炉也能获得阿迪特和钴。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHLQ.desc=铁木比你想象的还要坚固耐用。用它制作的工具和装甲有优越的性能。用它制作镐，采掘等级能达到钴，这意味着你可以不用电动高炉也能获得阿迪特和钴。
 
 # Quest: Low on Sticks?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHLg.name=苍穹树
@@ -12451,7 +12451,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHzQ.desc=也用来游泳……在环游�
 
 # Quest: I Can See Everything
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHzg.name=我可以看到一切
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHzg.desc=有了新法杖，你就可以制作揭示之护目镜了。  更妙的是，护目镜还会为你提供5%%的Vis减免。%n%n简单的镜片升级也可以让你拥有各种视觉能力。%n%n稍后你可以制作更先进的护目镜，甚至可以将护目镜与护甲结合起来。%n%n结合奇术节点追踪器，寻找节点那都不是事儿。 奇术节点追踪器的默认快捷键是“I”。你可以在列表中选择你扫描过的节点，然后箭头会告诉你怎么走的。你还可以对此列表排序。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHzg.desc=有了新法杖，你就可以制作揭示护目镜了。  更妙的是，护目镜还会为你提供5%%的Vis减免。%n%n简单的镜片升级也可以让你拥有各种视觉能力。%n%n稍后你可以制作更先进的护目镜，甚至可以将护目镜与护甲结合起来。%n%n结合奇术节点追踪器，寻找节点那都不是事儿。 奇术节点追踪器的默认快捷键是“I”。你可以在列表中选择你扫描过的节点，然后箭头会告诉你怎么走的。你还可以对此列表排序。
 
 # Quest: Infinite Bats! Wait, What??
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI0w.name=无限蝙蝠！等等，什么？？
@@ -12471,7 +12471,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIEQ.desc=巫师宝具（Witching-Gadgets
 
 # Quest: Everything Fuzzy? Try Some Lenses
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIEw.name=一切都很模糊？试试镜片吧
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIEw.desc=在你拥有了揭示之护目镜之后，奇术视界（Thaumic-Horizons）提供了多种有用的镜片。  这个镜片可以提供夜视效果。试试其他的吧。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIEw.desc=在你拥有了揭示护目镜之后，奇术视界（Thaumic-Horizons）提供了多种有用的镜片。  这个镜片可以提供夜视效果。试试其他的吧。
 
 # Quest: BRRRRAAAAAAAIIIIIIINNNNNNNSSSSS
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIYg.name=脑脑脑脑脑脑子子子子子子
@@ -12608,7 +12608,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABBw.desc=我尝试把巫妖之骨和这�
 
 # Quest: Creating a Better Wand
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABCQ.name=创造更好的法杖
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABCQ.desc=虽然你的宏伟之木法杖很不错，但是它的缺点也很明显-只能存储50点Vis。我试图使用缸中节点这个魔法来移动节点，但是失败了。 但是我发现了一些其他比较常见的材料可以用来制造一些新的法杖杖芯。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABCQ.desc=虽然你的宏伟之木法杖很不错，但是它的缺点也很明显-只能存储50点Vis。我试图使用罐中节点这个魔法来移动节点，但是失败了。 但是我发现了一些其他比较常见的材料可以用来制造一些新的法杖杖芯。
 
 # Quest: More Energetic Screws to Finish the New Wand
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABCg.name=完成新法杖所需的更具活性的螺丝
@@ -12652,7 +12652,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABGA.desc=眼睛。对，眼睛！ 宝贝
 
 # Quest: Really (Really!) Dark Magic
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABGQ.name=真的（真的！）黑暗魔法
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABGQ.desc=傻瓜。我说他们是一群傻瓜！ 他们什么都不知道！这本书会指引我。是的！是的！我的宝贝。 它将让我们拥有更加强大的力量！%n%n可在本地的书商买到，或击杀血腥骑士、血腥主教掉落获得。%n%n[note]注意：如果你打算狩猎血腥骑士和血腥主教，你可能需要一个刷怪笼，因为你很可能需要击杀很多才能获得这本书。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABGQ.desc=蠢货。蠢货！他们什么都不知道！这本书会指引我，没错。会的，我的宝贝。它会带领我们获得更强大的力量！%n%n当地书店有售，偶尔也能从猩红骑士和教士身上找到。%n%n[note]注意：如果你打算猎杀猩红腥骑士和猩红教士，你可能需要一个刷怪笼，因为你可能需要击杀很多这类生物才能获得这本书。[/note]
 
 # Quest: Find the Key
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABGw.name=找到钥匙
@@ -12824,7 +12824,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAI3A.desc=行李箱总比笨重老旧的�
 
 # Quest: Healing Your Nodes
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIEA.name=治疗你的节点
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIEA.desc=许多野生节点都有损伤，同时打碎缸中节点也可能会造成损伤。节点操纵仪可以帮助你将节点恢复到最大强度，并提升它们的再充能速度。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIEA.desc=许多野生节点都有损伤，同时打碎罐中节点也可能会造成损伤。节点操纵仪可以帮助你将节点恢复到最大强度，并提升它们的再充能速度。
 
 # Quest: Disenchanted 
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIFA.name=祛魔 
@@ -12832,7 +12832,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIFA.desc=如果你发现一个物品或�
 
 # Quest: Fool's Gold
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJaw.name=唾手可得的财富？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJaw.desc=手持着元始符咒，你突然明白了耳语中的某些内容！它向你描述了一片土地，那片土地蕴含了无限的财富，只等你去攫取。你嘲笑这种无稽之谈，但显然如果你“睁开眼睛”并制作出某种錾制石刻，你就能在此处打开传送门。但是这只眼睛在说……这是什么？也许是钻研更高深黑暗魔法的钥匙！只有傻子才会相信这种胡言乱语。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJaw.desc=在手持元始符咒一段时间后，你突然听懂了它的一些低语！它诉说着一片充满无尽财富的土地，正静待有人去攫取。你对这种说法嗤之以鼻，但显然，如果你“睁开眼睛”并制作出某种錾制石刻，就能打开通往那里的传送门。可它口中的这只“眼”……究竟是什么？或许只要深入钻研魔法更黑暗的领域……呸！只有傻瓜才会相信这种胡言乱语。
 
 # Quest: Gen XXXXXXXXXX...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJbA.name=淦XXXXXXXXXX...
@@ -12868,7 +12868,7 @@ betterquesting.quest.IU6FR1ikR2iDES8JOyklMg.desc=§5§l元始护甲§r是要塞�
 
 # Quest: The BEST Soap!
 betterquesting.quest.Jl453zbkSfC4pl9kglgy6A.name=最好的肥皂！
-betterquesting.quest.Jl453zbkSfC4pl9kglgy6A.desc=总算，你现在可以减少你的永久扭曲值了。%n%n减少永久扭曲值的几率为10%%，若拥有扭曲防护效果则提升至25%%，若处于净化之水中则进一步提升至40%%。%n%n[warn]此肥皂存在一些副作用。请确保你有办法消除一般（及临时）扭曲值。[/warn]
+betterquesting.quest.Jl453zbkSfC4pl9kglgy6A.desc=总算，你现在可以减少你的永久扭曲值了。%n%n减少永久扭曲值的几率为10%%，若拥有扭曲防护效果则提升至25%%，若处于净化流体中则进一步提升至40%%。%n%n[warn]此肥皂存在一些副作用。请确保你有办法消除一般（及临时）扭曲值。[/warn]
 
 # Quest: Infused Seeds
 betterquesting.quest.Jph4U5ZRTDifVbmAKCp1ug.name=注魔种子
@@ -12888,7 +12888,7 @@ betterquesting.quest.TBMfXgORRHuggrozS7vsVA.desc=不想再把你的世界盐浪�
 
 # Quest: Who Came Up With This Name??
 betterquesting.quest.lMDEhTDISSG1u2HYaZVg9w.name=谁想出的这个名字？？
-betterquesting.quest.lMDEhTDISSG1u2HYaZVg9w.desc=祛邪肥皂的效力不够强？%n%n这款肥皂有50%%的几率降低你的常规扭曲值，若持有扭曲防护效果（通过净化浴盐获得）则提升至75%%，若身处净化之水中则提升至100%%。%n该肥皂还能100%%清除§l所有§r临时扭曲值！%n%n要是你好奇这个英文单词怎么读：建议直接放弃。（译者注：Sanitizing / ˈsænɪtaɪzɪŋ / 消毒的）
+betterquesting.quest.lMDEhTDISSG1u2HYaZVg9w.desc=祛邪肥皂的效力不够强？%n%n这款肥皂有50%%的几率降低你的常规扭曲值，若持有扭曲防护效果（通过净化浴盐获得）则提升至75%%，若身处净化流体中则提升至100%%。%n该肥皂还能100%%清除§l所有§r临时扭曲值！%n%n要是你好奇这个英文单词怎么读：建议直接放弃。（译者注：Sanitizing / ˈsænɪtaɪzɪŋ / 消毒的）
 
 # Quest: Research Completer
 betterquesting.quest.q9PTMZlaR-GCnyoGNoO8Pw.name=奥法研究阐释者
@@ -13029,7 +13029,7 @@ betterquesting.quest.B8wl-jDeRKurSwRIOFwxWA.desc=还记得我之前提过，这�
 
 # Quest: Large Essentia Smeltery
 betterquesting.quest.GoTATpPcQAuqGyfJG_dI-Q.name=大型源质冶炼厂
-betterquesting.quest.GoTATpPcQAuqGyfJG_dI-Q.desc=§5§l大型源质冶炼厂§r是GT版本的炼金炉，作为荒古炼金炉的继任者，在将物品冶炼为源质上速度极快。%n%n不像它的前一版本只需要centi-vis作为能源，它还需要电能。所需的电量取决于源质扩散单元的等级和机器的并行数。%n%n新手 -> EV%n达人 -> IV%n大师 -> LuV%n宗师 -> ZPM%n%n机器的可用并行数同时取决于源质扩散单元的等级和长度：%n§3并行数 = (2^等级 * (长度-1))§r
+betterquesting.quest.GoTATpPcQAuqGyfJG_dI-Q.desc=§5§l大型源质冶炼厂§r是GT版本的炼金炉，作为高级炼金炉的继任者，在将物品冶炼为源质上速度极快。%n%n不像它的前一版本只需要centi-vis作为能源，它还需要电能。所需的电量取决于源质扩散单元的等级和机器的并行数。%n%n新手 -> EV%n达人 -> IV%n大师 -> LuV%n宗师 -> ZPM%n%n机器的可用并行数同时取决于源质扩散单元的等级和长度：%n§3并行数 = (2^等级 * (长度-1))§r
 
 # Quest: Runeforged Thaumaturge's Ring
 betterquesting.quest.LEdLGZmUQRajQVkXPr9HgQ.name=符文锻造的奇术使指环
@@ -13110,7 +13110,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXg.desc=法杖核心：震击将发射�
 
 # Quest: Trade Offer
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXw.name=来点公平交换？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXw.desc=法杖核心：等价交换能够将世界中的方块与玩家物品栏中的方块进行替换。按住Shift右键点击方块，可使核心与该方块共鸣共鸣后，左键点击单个方块会将其替换为替代方块。右键点击则会将一片连续的5x5x5区域内、至少有一面接触空气的同类方块全部替换。该效果可以穿过薄墙或进入洞穴，因此请务必小心。它非常适合用来升级工业高炉线圈，或替换黑曜石等难以破坏的方块！但它无法用于破坏或放置箱子等方块实体。%n%n[note]这个核心可以在核心镶饰台进行以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5增广§r：每升一级，各个方向的最大范围扩展1格%n§5瑰宝§r（3 级）：效果等同于原版时运%n§5匠心§r（3 级）：允许使用“法杖杂项切换”按键调整核心的工作范围。按住Shift和“法杖杂项切换”按键可更改被修改的坐标轴。此升级还会将作用区域变为一个平面，因此请务必在进行该升级之前测试此升级%n§5丝绸之触§r（5 级）：效果等同于原版精准采集
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXw.desc=法杖核心：等价交换能够将世界中的方块与玩家物品栏中的方块进行替换。按住Shift右键点击方块，可使核心与该方块共鸣共鸣后，左键点击单个方块会将其替换为替代方块。右键点击则会将一片连续的5x5x5区域内、至少有一面接触空气的同类方块全部替换。该效果可以穿过薄墙或进入洞穴，因此请务必小心。它非常适合用来升级电动高炉线圈，或替换黑曜石等难以破坏的方块！但它无法用于破坏或放置箱子等方块实体。%n%n[note]这个核心可以在核心镶饰台进行以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5增广§r：每升一级，各个方向的最大范围扩展1格%n§5瑰宝§r（3 级）：效果等同于原版时运%n§5建筑师§r（3 级）：允许使用“法杖杂项切换”按键绑定调整核心的工作范围。潜行时“法杖杂项切换”按键可以让你选择沿某个坐标轴调整范围。此升级还会将作用区域变为一个平面，因此请务必在进行该升级之前测试此升级%n§5丝绸之触§r（5 级）：效果等同于原版精准采集
 
 # Quest: Snowball Fight!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYA.name=打雪仗！
@@ -13118,7 +13118,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYA.desc=法杖核心：寒霜，将发�
 
 # Quest: Magical Base Defense
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYQ.name=用魔法保护你的基地
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYQ.desc=法杖核心：守护，可以用来创造“守护方块”。使用一根法杖或权杖右击需要保护的方块，就可以施加守护。这会使方块无法被其他玩家破坏或对其做出更不恰当的行为，直到通过用法杖再次右击它来解除守护。如果你试图对着玻璃使用守护核心，它会破坏玻璃。另有一种被称为守卫者玻璃的方块，请查找“奥术守护”研究。你也无法对实体方块（如GT机器）使用守护核心。请注意，只有对方块进行守护的玩家才能将其保护状态取消。%n%n在手持装有该核心的法杖时，自己守护过的方块会出现一个边框，在其他时候，守护方块与原方块的显示效果无异。守护方块是[note]完全坚不可摧[/note]的，当所有者或其他玩家试图打破它时，会产生类似于符文阻挡的粒子效果。此外，守护方块将失去其自身的特性，例如：受保护的重力方块（沙子和沙砾等）将不再掉落，受保护的草方块上将不再长草，在受保护的浮冰上行走将不会打滑等。守护方块不会受到红石和活塞等外部影响。 破坏守护方块的唯一方法是通过所有者使用手中的法杖右键单击其本身。%n%n[note]特别注意：受守护的方块会发光。大量受保护的方块会造成不小的卡顿。[/note]%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5匠心§r（2级）：允许使用“法杖杂项切换”按键绑定调整核心的工作范围。潜行时“法杖杂项切换”按键可以让你选择沿某个坐标轴调整范围。基础最大范围为7x7x7%n§5增广§r（需要§5匠心§r升级）§r：每级将匠心升级各方向的最大范围扩展一个方块。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYQ.desc=法杖核心：守护，可以用来创造“守护方块”。使用一根法杖或权杖右击需要保护的方块，就可以施加守护。这会使方块无法被其他玩家破坏或对其做出更不恰当的行为，直到通过用法杖再次右击它来解除守护。如果你试图对着玻璃使用守护核心，它会破坏玻璃。另有一种被称为守卫者玻璃的方块，请查找“奥术守护”研究。你也无法对实体方块（如GT机器）使用守护核心。请注意，只有对方块进行守护的玩家才能将其保护状态取消。%n%n在手持装有该核心的法杖时，自己守护过的方块会出现一个边框，在其他时候，守护方块与原方块的显示效果无异。守护方块是[note]完全坚不可摧[/note]的，当所有者或其他玩家试图打破它时，会产生类似于符文阻挡的粒子效果。此外，守护方块将失去其自身的特性，例如：受保护的重力方块（沙子和沙砾等）将不再掉落，受保护的草方块上将不再长草，在受保护的浮冰上行走将不会打滑等。守护方块不会受到红石和活塞等外部影响。 破坏守护方块的唯一方法是通过所有者使用手中的法杖右键单击其本身。%n%n[note]特别注意：受守护的方块会发光。大量受保护的方块会造成不小的卡顿。[/note]%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5建筑师§r（2级）：允许使用“法杖杂项切换”按键绑定调整核心的工作范围。潜行时“法杖杂项切换”按键可以让你选择沿某个坐标轴调整范围。基础最大范围为7x7x7%n§5增广§r（需要§5匠心§r升级）§r：每级将匠心升级各方向的最大范围扩展一个方块。
 
 # Quest: Keep it Away from Bags of Holding
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYg.name=远离次元袋
@@ -13884,7 +13884,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABrw.name=约束装甲
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABrw.desc=是时候组装你的盔甲了。按照在工作台中合成胸甲的摆放方式，在地上放置方块。 灵魂装甲锻造石必须在至少两侧连接到结构。 然后，用空手右键锻造石来制作盔甲。
 
 # Quest: A Bloodmage's Sword
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABsA.name=血腥之剑
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABsA.name=血法师之剑
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABsA.desc=钻石和绿宝石存储LP的能力有限。有了这把剑，你就可以从你的敌人身上获得灵魂碎片。是时候去打猎了。%n%n[warn]激活时，所有约束工具（包括这把剑）都会从网络中主动抽取LP。LP耗尽将会带来致命的后果，所以确保你有可靠的LP来源。[/warn]
 
 # Quest: Rituals
@@ -13977,11 +13977,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACyw.desc=有了这些新的碎片，你�
 
 # Quest: Blood Altar Tier 3
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADng.name=3阶血之祭坛
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADng.desc=为了让你的祭坛更强大，你需要升级它。 你需要用血腥奇金块建造两格高的柱子，并在每个柱子的顶部放一块荧石。%n%n在NEI中可以查看祭坛结构，或者去[url]https://wiki.gtnewhorizons.com/wiki/Blood_Altar[/url]看看祭坛应该怎么搭建
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADng.desc=为了让你的祭坛更强大，你需要升级它。 你需要用浸血奇金块建造两格高的柱子，并在每个柱子的顶部放一块荧石。%n%n在NEI中可以查看祭坛结构，或者去[url]https://wiki.gtnewhorizons.com/wiki/Blood_Altar[/url]看看祭坛应该怎么搭建
 
 # Quest: Blood Altar Tier 4
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADnw.name=4阶血之祭坛
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADnw.desc=如果你想制作4阶石板，你需要一个四阶祭坛。它的搭建方法与三阶祭坛相似，你需要四格高的血腥虚空块柱子，柱子顶部为大血石砖。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADnw.desc=如果你想制作4阶石板，你需要一个四阶祭坛。它的搭建方法与三阶祭坛相似，你需要四格高的浸血虚空块柱子，柱子顶部为大血石砖。
 
 # Quest: Blood Altar Tier 5
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADoA.name=5阶血之祭坛
@@ -13989,7 +13989,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADoA.desc=如果你想制作5阶石板，
 
 # Quest: Blood Altar Tier 6
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADoQ.name=6阶血之祭坛
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADoQ.desc=血祭坛的最高等级是6级。你需要7格高的血腥灵宝块柱子，并且顶部放置碎片集晶。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADoQ.desc=血祭坛的最高等级是6级。你需要7格高的浸血灵宝块柱子，并且顶部放置碎片集晶。
 
 # Quest: Dagger of Sacrifice
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFLQ.name=献祭刀
@@ -14057,8 +14057,8 @@ betterquesting.questline.AAAAAAAAAAAAAAAAAAAAJQ.name=杀戮时刻
 betterquesting.questline.AAAAAAAAAAAAAAAAAAAAJQ.desc=这世界充满了污秽的东西。是时候杀了它们提高你的声望了。
 
 # Quest: Time To Kill (Crimson Knight)
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABGg.name=杀戮时刻（血腥骑士）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABGg.desc=我感觉到了！是的，是的是的是的是的！！！！！！ 我们将获得更大的力量，力量！！！！我的宝贝！。 这些声音给了我一个线索，有一个难以置信充满了魔法力量的维度。 我必须去那，我必须去！ 邪术教徒们知道这个秘密。我会将他们撕成碎片……嘿嘿嘿他们会告诉我的！%n%n§3注意：血腥骑士由邪术祭坛生成，且不会再生。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABGg.name=杀戮时刻（猩红骑士）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABGg.desc=我能感觉到。是的。没——错。我们很快就会获得更强大的力量。很快！是的。我的宝贝。那些声音给了我提示，有一个维度充满了难以置信的魔法能量。我必须去那里。必须！猩红教徒们知道这个秘密。我会把他们撕碎……他们一定会告诉我！%n%n§3注意：骑士由教士生成，但教士被击杀后不会重生。
 
 # Quest: Kill Baba Yaga
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABjg.name=猎杀芭芭雅嘎
@@ -14444,8 +14444,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAARg.name=§c§l蒸蒸日上！
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAARg.desc=你快熬出头了！只需要再做一步合成，就能挺进第1阶段！继续前进吧！%n%n这种蒸汽轮机可以将蒸汽转化为EU。虽然使用的动力源仍然是蒸汽，但从此刻开始，你会产出EU，并通过线缆输送给你的机器，不需要把蒸汽直接通入机器了。幸运的是，电力机器不需要什么排气口，效率也比那些青铜家伙高得多。%n%n不过，以后你多半还是会把蒸汽换成其他的发电燃料。%n%n[note]如果你想现在就立刻用蒸汽以外的能源发电，还有其他方式来完成这个任务。[/note]%n%n[note]中文wiki 基础蒸汽轮机：§1§n[url]https://gtnh.huijiwiki.com/p/94780[/url]§r[/note]
 
 # Quest: EBF-Time
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAATQ.name=§2§l工业高炉时代
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAATQ.desc=为了得到铝锭，你需要一个工业高炉。这是通向胜利的另一重要步骤。让我们开始吧。%n%n制作加热线圈所需的云母可能会有些棘手，但一阶线圈有一个不需要云母的替代配方。%n%n为了不被镍卡住，查看“奇术学徒”任务栏的“镍的来源”任务。%n%n为了处理最初的这些配方，你需要两个LV级能源仓，接收至少4A的LV电流。这机器是一台电能大胃袋，所以你需要做好准备：%n%n1. 如同tooltip中显示的那样，线缆有一定的能量损耗。尽量让发电靠近用电。未绝缘的导线损失能量高于绝缘版本。用管道将蒸汽或燃料运送到能量输入附近。%n2. 如果高炉需要维护，每个维护问题都会损失效率并导致完成配方需要更多能量。能量消耗的公式是1/(1-0.1x)，其中x是维护问题个数。%n%n如果运行过程中能量耗尽，高炉将销毁正在运行的配方输入！%n%n对于有流体产物的配方，你需要在工业高炉控制器的GUI中启用销毁过量流体，或者添加一个输出仓。否则工业高炉将无法启动。%n%n启动之前，别忘了修复所有的维护问题，并在需要时放入正确的编程电路。%n%n如果你需要一台完美的工业高炉，你可以添加更多的输入仓，在其中存储不同的流体。%n%n工业高炉还会根据电压调整炉温，从MV开始，每提升一个电压等级，实际炉温将提高100K（LV则会降低100K）。虽然目前你只能制造LV能源仓，但同时安装两个LV能源仓即可将高炉超频到MV，从而避免降低100K的惩罚，并且初始炉温可以达到1801K。%n%n随着游戏的进程，你的工业高炉不断升级，你就可以获得更多的炉温奖励。两个MV能源仓（超频到HV）可以增加100K，两个HV能源仓（超频到EV）可以增加200K……线圈本身只决定基础炉温。这种炉温调整不适用于炽焱高炉。%n%n如果污染变得非常严重，请查看GT++的污染清理机，或者升级你的消声仓。%n%n[note]如需了解更多实用信息，请在“多方块结构”章节查看此任务，或是访问 GuideNH 内的 EBF 页面。%n中文wiki 工业高炉：  §1§n[url]https://gtnh.huijiwiki.com/p/117[/url]§r[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAATQ.name=§2§l电动高炉时代
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAATQ.desc=为了得到铝锭，你需要一个电动高炉。这是通向胜利的另一重要步骤。让我们开始吧。%n%n制作加热线圈所需的云母可能会有些棘手，但一阶线圈有一个不需要云母的替代配方。%n%n为了不被镍卡住，查看“奇术学徒”任务栏的“镍的来源”任务。%n%n为了处理最初的这些配方，你需要两个LV级能源仓，接收至少4A的LV电流。这机器是一台电能大胃袋，所以你需要做好准备：%n%n1. 如同tooltip中显示的那样，线缆有一定的能量损耗。尽量让发电靠近用电。未绝缘的导线损失能量高于绝缘版本。用管道将蒸汽或燃料运送到能量输入附近。%n2. 如果高炉需要维护，每个维护问题都会损失效率并导致完成配方需要更多能量。能量消耗的公式是1/(1-0.1x)，其中x是维护问题个数。%n%n如果运行过程中能量耗尽，高炉将销毁正在运行的配方输入！%n%n对于有流体产物的配方，你需要在电动高炉控制器的GUI中启用销毁过量流体，或者添加一个输出仓。否则电动高炉将无法启动。%n%n启动之前，别忘了修复所有的维护问题，并在需要时放入正确的编程电路。%n%n如果你需要一台完美的电动高炉，你可以添加更多的输入仓，在其中存储不同的流体。%n%n电动高炉还会根据电压调整炉温，从MV开始，每提升一个电压等级，实际炉温将提高100K（LV则会降低100K）。虽然目前你只能制造LV能源仓，但同时安装两个LV能源仓即可将高炉超频到MV，从而避免降低100K的惩罚，并且初始炉温可以达到1801K。%n%n随着游戏的进程，你的电动高炉不断升级，你就可以获得更多的炉温奖励。两个MV能源仓（超频到HV）可以增加100K，两个HV能源仓（超频到EV）可以增加200K……线圈本身只决定基础炉温。这种炉温调整不适用于炽焱高炉。%n%n如果污染变得非常严重，请查看GT++的污染清理机，或者升级你的消声仓。%n%n[note]如需了解更多实用信息，请在“多方块结构”章节查看此任务，或是访问 GuideNH 内的 EBF 页面。%n中文wiki 电动高炉：  §1§n[url]https://gtnh.huijiwiki.com/p/117[/url]§r[/note]
 
 # Quest: A Quite Different Storage
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAdw.name=§c§l别具一格的存储
@@ -14461,7 +14461,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAmA.desc=使用天域之剑，你的杀�
 
 # Quest: Appropriate Power
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAvg.name=§8§l合适的能源
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAvg.desc=不管你之前在使用魔法、蒸汽、石油还是沼气发电，在进入更高阶段时你都会碰到问题。所以你需要升级你的电网——至少包括工业高炉的那部分。所以，让我们来使用一种更强大的能源：核能！%n%n如果你想了解反应堆的工作原理，请参阅互联网，或是 [url]https://github.com/MauveCloud/Ic2ExpReactorPlanner/releases[/url] 这里的核电计算器。%n%n注：本整合包中核反应堆的EU产出系数为10倍。这意味着反应堆的效率比原本高10倍。使用计算器时，请确保在“高级”中将其设置为GTNH模式。另外，所有部件悬停显示的都是（x10之前的）基础数据。%n%n如果你只是想使用反应堆，可以参见 [url]https://wiki.gtnewhorizons.com/wiki/Nuclear_Reactors[/url] 上的反应堆设计。目前1920EU/t的钍堆应该是最佳选择。%n%n[note]中文wiki 核反应堆：  §1§n[url]https://gtnh.huijiwiki.com/p/977[/url]§r[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAvg.desc=不管你之前在使用魔法、蒸汽、石油还是沼气发电，在进入更高阶段时你都会碰到问题。所以你需要升级你的电网——至少包括电动高炉的那部分。所以，让我们来使用一种更强大的能源：核能！%n%n如果你想了解反应堆的工作原理，请参阅互联网，或是 [url]https://github.com/MauveCloud/Ic2ExpReactorPlanner/releases[/url] 这里的核电计算器。%n%n注：本整合包中核反应堆的EU产出系数为10倍。这意味着反应堆的效率比原本高10倍。使用计算器时，请确保在“高级”中将其设置为GTNH模式。另外，所有部件悬停显示的都是（x10之前的）基础数据。%n%n如果你只是想使用反应堆，可以参见 [url]https://wiki.gtnewhorizons.com/wiki/Nuclear_Reactors[/url] 上的反应堆设计。目前1920EU/t的钍堆应该是最佳选择。%n%n[note]中文wiki 核反应堆：  §1§n[url]https://gtnh.huijiwiki.com/p/977[/url]§r[/note]
 
 # Quest: Basic Nuclear Fuel: Thorium
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAwQ.name=§8§l基础核燃料：钍
@@ -14657,7 +14657,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAEgA.desc=为什么不顺便升级一下�
 
 # Quest: Ardite Crossbow Body
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEgQ.name=§2§l阿迪特弩身
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEgQ.desc=要让你的弩更加强大，那就制作一个阿迪特弩身吧。你之前获得过任务奖励的一些阿迪特锭，但之后就得前往下界，找到矿石，用工业高炉加工成锭。%n%n你还可以使用红石提升弩的射速。不过这需要你的弩上有一个空闲的升级槽位。%n%n不要用下界石英升级弩，这只会提高其近战伤害。你需要用下界石英升级的是弩箭。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEgQ.desc=要让你的弩更加强大，那就制作一个阿迪特弩身吧。你之前获得过任务奖励的一些阿迪特锭，但之后就得前往下界，找到矿石，用电动高炉加工成锭。%n%n你还可以使用红石提升弩的射速。不过这需要你的弩上有一个空闲的升级槽位。%n%n不要用下界石英升级弩，这只会提高其近战伤害。你需要用下界石英升级的是弩箭。
 
 # Quest: Magnalium Crossbow Bolts
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEgg.name=§2§l镁铝合金弩箭
@@ -14725,7 +14725,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFZg.desc=核心镶饰台需要经验等�
 
 # Quest: Mallard Rust Smelly
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFiA.name=§9§l炖屎炉
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFiA.desc=……其实学名叫合金冶炼炉。嗯，这名字科学多了。这台多方块机器可以生产更高级的合金，用于制作更先进的多方块机器，还能满足你的焊料需求。这台机器会直接将原料熔炼成液体。它甚至可以更快地熔化钨之类的金属！——至少在你的工业高炉有更好的线圈之前是这样的。%n%n[note]现在你解锁的大部分多方块机器都是可选的，但它们相较于你现有的单方块机器有大幅增强。它们不仅处理速度更快，还具备一些高级功能，比如无需单元即可电解化合物，或是集多种模头于一身。它们还自带超净间环境。[/note]%n%n[note]译者注：标题原文是Mallard Rust Smelly（直译为“野鸭生锈臭臭”），是合金冶炼炉（Alloy Blast Smelter）的英文谐音。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFiA.desc=……其实学名叫合金冶炼炉。嗯，这名字科学多了。这台多方块机器可以生产更高级的合金，用于制作更先进的多方块机器，还能满足你的焊料需求。这台机器会直接将原料熔炼成液体。它甚至可以更快地熔化钨之类的金属！——至少在你的电动高炉有更好的线圈之前是这样的。%n%n[note]现在你解锁的大部分多方块机器都是可选的，但它们相较于你现有的单方块机器有大幅增强。它们不仅处理速度更快，还具备一些高级功能，比如无需单元即可电解化合物，或是集多种模头于一身。它们还自带超净间环境。[/note]%n%n[note]译者注：标题原文是Mallard Rust Smelly（直译为“野鸭生锈臭臭”），是合金冶炼炉（Alloy Blast Smelter）的英文谐音。[/note]
 
 # Quest: Shake That Booty...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFjA.name=§5§l摇起来……
@@ -14760,8 +14760,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHMQ.name=§9§l怪物屠宰傻瓜指南
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHMQ.desc=可能你还没注意，这个世界简直就是地狱，到处都是精英怪和Special Mobs的怪物。与原版不同，在这里玩家必须保持清醒，留意你在跟什么怪物战斗。以下是几条建议。%n%n如果精英怪有“复仇”词条，不要用你的高伤害弩去射它！%n%n高血量且带有“再生”词条的怪物很难杀死。要是再碰上会自我治疗的女巫，那更是雪上加霜。遇到这种情况，要么死命跑开，要么掏出灵魂瓶捕捉它，丢进事先准备好的陷阱里。%n%n当心那些拿着钓竿的僵尸——它们能把你拉过去。不要小看拿着弓的僵尸——它们会射你！
 
 # Quest: Moron's Manual for Effective EBFing
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHPQ.name=§6§l高效工业高炉傻瓜指南
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHPQ.desc=欢迎阅读最新一期傻瓜指南——高效工业高炉篇！本指南解答了使用格雷科技1000型工业高炉时常见的一些问题。%n%n搭建%n搭建工业高炉时，请务必把它放在会受污染影响的设施（如农田）几个区块之外。没有人会喜欢污染的！%n%n请确保工业高炉内部是中空的。有些东西可能会偷偷溜进去，比如奇术工艺的光球！%n%n确保你的消声仓位于顶层中央。如果工业高炉不能释放它那迷人的气味，它就无法工作！%n%n在放置能源仓时，应尽可能减少发电机到工业高炉的距离。尤其是在LV电压时，短短几米就能产生很大影响！每安电流经过一格线缆都会损失一小点能量，而你需要尽可能多的能量！最佳方案是在每个能源仓旁边放置两台发电机，并用2A线缆相连。如果你比较穷，可以使用两个各有两颗电池的电池箱直供能源仓。记得让为电池箱充电的发电机维持运转。如果你使用9格的电池箱，你可以逐步在里面塞满电池，以获得更长的持续运行时间，直到有了稳定的电力供应。%n%n输出仓和输出总线会自动向相邻的储罐（比如BC储罐）或储物空间（比如箱子）输出流体或物品（译者注：仅输出口方向）。%n%n建造多个高炉时，它们可以共用机械方块、线圈、仓室、总线。这么做也能省下几个输入、输出和维护仓。但不建议共用能源仓！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHPQ.name=§6§l高效电动高炉傻瓜指南
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHPQ.desc=欢迎阅读最新一期傻瓜指南——高效电动高炉篇！本指南解答了使用格雷科技1000型电动高炉时常见的一些问题。%n%n搭建%n搭建电动高炉时，请务必把它放在会受污染影响的设施（如农田）几个区块之外。没有人会喜欢污染的！%n%n请确保电动高炉内部是中空的。有些东西可能会偷偷溜进去，比如奇术工艺的光球！%n%n确保你的消声仓位于顶层中央。如果电动高炉不能释放它那迷人的气味，它就无法工作！%n%n在放置能源仓时，应尽可能减少发电机到电动高炉的距离。尤其是在LV电压时，短短几米就能产生很大影响！每安电流经过一格线缆都会损失一小点能量，而你需要尽可能多的能量！最佳方案是在每个能源仓旁边放置两台发电机，并用2A线缆相连。如果你比较穷，可以使用两个各有两颗电池的电池箱直供能源仓。记得让为电池箱充电的发电机维持运转。如果你使用9格的电池箱，你可以逐步在里面塞满电池，以获得更长的持续运行时间，直到有了稳定的电力供应。%n%n输出仓和输出总线会自动向相邻的储罐（比如BC储罐）或储物空间（比如箱子）输出流体或物品（译者注：仅输出口方向）。%n%n建造多个高炉时，它们可以共用机械方块、线圈、仓室、总线。这么做也能省下几个输入、输出和维护仓。但不建议共用能源仓！
 
 # Quest: Circuit Programming
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAH_w.name=§2§l电路编程
@@ -15077,7 +15077,7 @@ betterquesting.quest.a-g__0y_SGyed_E6IkIrsg.desc=还在为够不到基地的管�
 
 # Quest: Powerfail Notifications
 betterquesting.quest.a59175-ZS16kxwUW_BCuEQ.name=§6§l电力故障提醒
-betterquesting.quest.a59175-ZS16kxwUW_BCuEQ.desc=恭喜你获得了第一个工业高炉！%n%n在你的GTNH之旅中，你会制造数百个多方块结构，也很可能会在某个时刻面对大量的电力故障（跳电）。%n%n幸运的是，我们特意加入了一个系统，用于帮助你了解何时何地发生了电力故障§3（不过，“为何发生”仍需你自行排查！）§r。%n%n当某个多方块结构发生电力故障时，你会在§5聊天栏§r中收到通知，同时§5屏幕§r上会显示一个图标，§5地图§r上则会有一个图标显示。%n%n§l你可以通过以下方式清空这些通知§r：%n- 点击查看发生电力故障的多方块结构（控制器）%n- 删除JourneyMap中的提醒%n- 输入§4/powerfails clear§r命令%n%n对§2多人游戏§r玩家，在你§2队伍§r中的所有人都会收到§2相同的提醒§r。§2§n一个玩家§r清空通知应该就能清除§2§n所有玩家§r收到的通知。%n%n[note]这个功能使用和无线EU相同的队伍系统。使用<§c/gtnhteam invite§r§1 [玩家名称]§r>来组队。[/note]%n%n这些功能都可在GregTech设置中被关闭。如果你想禁用屏幕上的图标，可用§4§l/powerfails hide§r命令。可用§4§l/powerfails help§r命令查询所有游戏内选项。
+betterquesting.quest.a59175-ZS16kxwUW_BCuEQ.desc=恭喜你获得了第一个电动高炉！%n%n在你的GTNH之旅中，你会制造数百个多方块结构，也很可能会在某个时刻面对大量的电力故障（跳电）。%n%n幸运的是，我们特意加入了一个系统，用于帮助你了解何时何地发生了电力故障§3（不过，“为何发生”仍需你自行排查！）§r。%n%n当某个多方块结构发生电力故障时，你会在§5聊天栏§r中收到通知，同时§5屏幕§r上会显示一个图标，§5地图§r上则会有一个图标显示。%n%n§l你可以通过以下方式清空这些通知§r：%n- 点击查看发生电力故障的多方块结构（控制器）%n- 删除JourneyMap中的提醒%n- 输入§4/powerfails clear§r命令%n%n对§2多人游戏§r玩家，在你§2队伍§r中的所有人都会收到§2相同的提醒§r。§2§n一个玩家§r清空通知应该就能清除§2§n所有玩家§r收到的通知。%n%n[note]这个功能使用和无线EU相同的队伍系统。使用<§c/gtnhteam invite§r§1 [玩家名称]§r>来组队。[/note]%n%n这些功能都可在GregTech设置中被关闭。如果你想禁用屏幕上的图标，可用§4§l/powerfails hide§r命令。可用§4§l/powerfails help§r命令查询所有游戏内选项。
 
 # Quest: Absolute Purity
 betterquesting.quest.bNVzOxCORxuo_lhAh13r0A.name=§5§l§n绝对纯净

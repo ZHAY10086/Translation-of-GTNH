@@ -167,9 +167,9 @@ item.mortar.name=杵与臼
 item.voidSeed.name=虚空植物种子
 
 item.resourcebloodycloth.name=染血附魔布匹
-item.bloodyChest.name=血腥奇术使法袍
-item.bloodyLegs.name=血腥奇术使护腿
-item.bloodyBoots.name=血腥奇术使之靴
+item.bloodyChest.name=染血奇术使法袍
+item.bloodyLegs.name=染血奇术使护腿
+item.bloodyBoots.name=染血奇术使之靴
 
 item.concentratedTaint.name=浓缩腐化瓶
 item.activationFoci.name=法杖核心：激活
@@ -750,6 +750,6 @@ tb.rec.bracelet.primal.page.0=利用对元始杖芯的研究，你打造了一�
 #Chat notifications
 tb.txt.linkStarted=连接开始
 tb.txt.linkEstablished=连接已建立
-tile.spikeiron_bloody.name=血腥铁钉
-tile.spikethaumic_bloody.name=血腥奇术钉
-tile.spikevoid_bloody.name=血腥虚空钉
+tile.spikeiron_bloody.name=染血铁钉
+tile.spikethaumic_bloody.name=染血奇术钉
+tile.spikevoid_bloody.name=染血虚空钉

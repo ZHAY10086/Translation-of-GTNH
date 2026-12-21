@@ -129,7 +129,7 @@ tm.research.page.WAND_AUGMENTATION_TAINT_CAPPING.3=将这个强化应用到法�
 # Wand Augmentation: Contact Discharge
 tm.research.name.WAND_AUGMENTATION_CONTACT_DISCHARGE=法杖强化：接触放能
 tm.research.desc.WAND_AUGMENTATION_CONTACT_DISCHARGE=Vis武器化
-tm.research.page.WAND_AUGMENTATION_CONTACT_DISCHARGE.1=你对血腥教徒们的发现进行的研究获得了一定的收获。当物体被Vis穿过原子晶格时，Vis在晶格中感应出魔子。这不是什么新鲜事，但随之而来的是，如果Vis穿过的速度足够快并且足够致密，那么就会造成Vis变异成为热动能，从而剧烈振动晶格。在生物体内，这会引起一些痛苦。
+tm.research.page.WAND_AUGMENTATION_CONTACT_DISCHARGE.1=你对猩红教团研究成果的钻研带来了一项发现。当一股Vis穿过物体的原子晶格时，Vis会在晶格中诱发电荷。这对你来说并不新鲜，但接下来的内容才是关键。如果这股Vis速度足够高，且足够致密，就可能使Vis变异为热动能，从而剧烈振动晶格。在生物体内，这会造成一定疼痛。
 tm.research.page.WAND_AUGMENTATION_CONTACT_DISCHARGE.3=将这个强化应用到法杖中将使其在击中实体时造成2心伤害，同时消耗法杖中所有种类Vis0.15点。此伤害可以穿过通常护甲，但某些奇术类保护和附魔可能可以抵消此伤害。
 
 # Life and Living
@@ -148,20 +148,20 @@ tm.research.desc.SOUL=[WIP]生物的控制中枢
 tm.research.page.SOUL.1=对于许多人来说，灵魂是一个有争议的主题，但这是一个没有很好记录的主题。许多人认为我们都有一个与我们身体相关的灵魂，但也有许多人觉得没有。通过对奇术神奇艺术的研究，你会遇到无数的发现和经验，这些发现和经验指向灵魂确实存在的事实。你推论它可能是一种Vis体，被包含在宇宙中局部灵气场中。<BR>你在物理状态下操纵它的程度目前还不得而知。
 
 # Crimson Philosophy
-tm.research.name.CRIMSON_PHILOSOPHY=血腥教徒们的哲学
+tm.research.name.CRIMSON_PHILOSOPHY=猩红哲学
 tm.research.desc.CRIMSON_PHILOSOPHY=进入宇宙黑暗面的切入点……
-tm.research.page.CRIMSON_PHILOSOPHY.1=作为一名奇术使，你听过很多关于一群被称为血腥邪徒的邪教徒的消息。绝大多数消息都将它们粉饰为一群相信仪式式宗教信仰的傻子，其终极目标是一个称为“开眼”的仪式。在亲自阅读了血腥仪式之后，你发现看起来他们对宇宙的了解比你那些思维封闭的同行们想象的要多得多。
-tm.research.page.CRIMSON_PHILOSOPHY.2=虽然它们尚未触及奇术的秘密，血腥仪式中的许多页面似乎致力于某些非常细节的理论和公式。不幸的是，书中的行文难以置信地晦涩，很多条目不进行进一步研究就无法理解。
+tm.research.page.CRIMSON_PHILOSOPHY.1=身为一名奇术使，你早已听过许多传闻，说有一群被称为猩红教团的狂信徒。大多数来源都只把他们描绘成一群毫无头脑的疯子，信奉着某种仪式化的宗教，而他们的最终目标是举行一场名为“Apertis Oculis”——即“洞开之眼”的仪式。在亲自读过他们的《猩红仪典》之后，你发现他们对于宇宙的了解，似乎远比那些思想狭隘的同侪想象的要多得多。
+tm.research.page.CRIMSON_PHILOSOPHY.2=尽管尚未揭开奇术的秘密，但他们的《猩红仪典》中许多篇章似乎都致力于非常详尽的理论与公式。遗憾的是，这些语言极其晦涩，若不进一步研究，你无法理解其中许多条目。
 
 # Crimson Astronomy
-tm.research.name.CRIMSON_ASTRONOMY=血腥天文学
+tm.research.name.CRIMSON_ASTRONOMY=猩红天文学
 tm.research.desc.CRIMSON_ASTRONOMY=对宇宙的不同看法
-tm.research.page.CRIMSON_ASTRONOMY.1=血腥仪式中的许多条目似乎在谈论天体和整个宇宙。你不确定这些条目到底反映了什么样的宏大图景，但你确信它们会对你对宇宙基本力的研究有所帮助。
+tm.research.page.CRIMSON_ASTRONOMY.1=《猩红仪典》中的许多条目似乎都在探讨宇宙与万象整体。你尚不确定这些条目究竟勾勒出怎样的宏大图景，但可以肯定的是，它们对研究宇宙的基本力大有裨益。
 
 # Crimson - Realisation
 tm.research.name.CRIMSON_REALISATION=认识
 tm.research.desc.CRIMSON_REALISATION=揭开破碎的真相……
-tm.research.page.CRIMSON_REALISATION.1=血腥教徒和他们的发现让你了解了奇术的强大而黑暗的一面。你读过的所有条目，从最基本到最高级的每一个条目，似乎都在谈论宇宙中的“缺失环节”，一个让血腥教徒陷入困境、打乱了哪怕最简单的计算的缺失概念。<BR>依靠你的奇术背景知识，你意识到答案其实在他们的鼻子底下：他们缺失的正是灵气场。
+tm.research.page.CRIMSON_REALISATION.1=猩红教团以及他们的发现，为你开启了一股强大、尽管也更为黑暗的奇术力量。你读过的所有条目，无一例外，从最基础的到最高深的，似乎都在谈论宇宙中缺失的“关键一环”——这个缺失的因素让猩红教团困惑不已，甚至打乱了他们最简单的计算。<BR>凭借你在奇术方面的背景，你意识到答案一定就在他们眼皮底下：他们所忽略的，正是灵气场！
 tm.research.page.CRIMSON_REALISATION.2=然而，只依靠你对灵气场的理解并不能完美地解释你解读出的理论中的所有错误。你越是思考，就越开始怀疑这是否是完整的图景。或许你并不像你想的那样了解宇宙？<LINE>现在看来得从头开始了……
 
 # Crimson - Celestial Fields
@@ -170,13 +170,13 @@ tm.research.desc.CRIMSON_CELESTIAL_FIELD=缺失的环节！
 tm.research.page.CRIMSON_CELESTIAL_FIELD.1=经过数小时艰苦的学习和研究，你对灵气和灵气场有了新的发现。似乎灵气场最终控制的不仅仅是通过宇宙的Vis流。你的研究暗示或许灵气是从另一重存在中进入我们的世界的。很有可能在那个维度中的不同于我们世界的法则才最终控制着宇宙。<LINE>灵气场这个名字不再适合这种现象了。因此，你给它起了新的名字：天体场。
 
 # Crimson - Thaumaturgy
-tm.research.name.CRIMSON_THAUMATURGY=血腥奇术
+tm.research.name.CRIMSON_THAUMATURGY=猩红奇术
 tm.research.desc.CRIMSON_THAUMATURGY=进一步研究
-tm.research.page.CRIMSON_THAUMATURGY.1=尽管血腥教徒不了解奇术，但他们确实对能量的管理很了解。。很多条目都谈到了一种非常强大的能量，在宇宙中无处不在，并且这种能量常常会引起物质中的“正向充能”，并且有时会进入我们的物质世界。在自己整理了他们的理论后，你意识到那些教士实际上已经发现了操纵Vis的基础，即使它们将其称为“天体能量”。
+tm.research.page.CRIMSON_THAUMATURGY.1=尽管猩红教团并不理解奇术，但他们非常了解能量管理。许多条目都提到了一种遍布宇宙的强大能量，这种能量常会在物质中引发“正电荷”，有时还会进入我们的物质世界。在将他们的理论与你的理论结合后，你意识到他们的牧师已经发现了操控Vis的基础方法，尽管他们将其称为“宇宙能量”。
 tm.research.page.CRIMSON_THAUMATURGY.2=一些条目似乎包括了Vis注入不同材料的实验的详细分析，并且得出了你意料之外的结果。其中许多都包含了对非自愿的实验对象的Vis使用……或许研究这些信息可以让你获得关于武器化Vis的更深理解。
 
 # Crimson - Wand Augmentation
 tm.research.name.CRIMSON_WAND_AUGMENTATION=鲜血法杖强化
 tm.research.desc.CRIMSON_WAND_AUGMENTATION=更进一步！
-tm.research.page.CRIMSON_WAND_AUGMENTATION.1=研究血腥教徒们对Vis的实验极大地加深了你的理解。你在法杖强化领域有了一些新的想法，或许能让你在使用法杖时进行更强力的攻击……
+tm.research.page.CRIMSON_WAND_AUGMENTATION.1=研究猩红教团关于Vis的实验，极大地加深了你对它的理解。你在法杖强化领域产生了几个新想法，或许能让你在使用法杖时发动更强大的攻击……
 

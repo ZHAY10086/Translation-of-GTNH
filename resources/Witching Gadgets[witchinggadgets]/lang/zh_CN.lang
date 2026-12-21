@@ -132,10 +132,10 @@ item.WG_Baubles.charmDoublejump.name=炽天使护符
 item.WG_Baubles.charmKnockback.name=磐石护符
 item.WG_Baubles.vambraceStrength.name=狂战士护腕
 item.WG_Baubles.vambraceHaste.name=迅捷护腕
-item.WG_Baubles.titleCrimsonCult.name=称号：血腥教徒
-wg.title.crimsonCultist=§4血腥信徒
-wg.title.crimsonKnight=§4血腥骑士
-wg.title.crimsonPraetor=§6血腥主教
+item.WG_Baubles.titleCrimsonCult.name=称号：猩红教团
+wg.title.crimsonCultist=§4猩红教徒
+wg.title.crimsonKnight=§4猩红骑士
+wg.title.crimsonPraetor=§6猩红禁卫
 item.WG_Baubles.ringLuck.name=贪婪指环
 item.WG_Baubles.ringSniper.name=狙击指环
 
@@ -352,7 +352,7 @@ witchinggadgets_research_page.CLOAK_RAVEN.1=在穿过暮色森林的旅行中，
 witchinggadgets_research_name.CLOAK_SPECTRAL=幽灵斗篷
 witchinggadgets_research_text.CLOAK_SPECTRAL=[WG]现在你看到我了……
 witchinggadgets_research_page.CLOAK_SPECTRAL.1=对于大多数普通人来说，幽灵生物位面是个谜，幸运的是，你不是这大多数人。在为斗篷灌注邪术与幽灵能量后，它将使你能够“转移”自己到那个位面。在那个位面中行走，相对于那些正常位面的普通生物，你将是隐形的。敌人不会看到或瞄准你，除非他们是邪术生物，豁免者或戴着揭示护目镜。<BR>这种能力是以无法与物质世界互动为代价的。你不能攻击，使用物品，破坏或激活方块。此外，它会每隔5秒从你的库存中消耗1点风Vis。
-witchinggadgets_research_page.CLOAK_SPECTRAL.2=§o免责声明： 仍然可以看到你的生物包括：邪术守卫，邪术典狱官，邪术魔像，血腥主教，以及boss怪比如凋灵或末影龙。由于即使是最狡猾的奇术使也不知道的原因，蜘蛛和史莱姆似乎能够以不同的方式探测到你。任何使用相同斗篷的人也能看见你。§r
+witchinggadgets_research_page.CLOAK_SPECTRAL.2=§o免责声明： 仍然可以看到你的生物包括：邪术守卫，邪术典狱官，邪术魔像，猩红禁卫，以及凋灵或末影龙这类Boss生物。出于连最狡诈的奇术使也无法知晓的原因，蜘蛛和史莱姆似乎能够以不同的方式探测到你。任何使用相同斗篷的人也能看见你。§r
 #
 witchinggadgets_research_name.CLOAK_WOLF=野狼斗篷
 witchinggadgets_research_text.CLOAK_WOLF=[WG]你有这么大一个嘴！
@@ -455,7 +455,7 @@ witchinggadgets_research_page.ENCH_INVISIBLEGEAR.1=每个人都会认同护甲�
 #
 witchinggadgets_research_name.ENCH_UNVEILING=魔咒：揭示
 witchinggadgets_research_text.ENCH_UNVEILING=[WG]X光眼镜
-witchinggadgets_research_page.ENCH_UNVEILING.1=每个奇术使都有过这样的经历：总感觉有人或什么东西在盯着自己。但四下张望却又什么都没有。有了正确的眼镜，你就能看见这些家伙，然后盯回去！<BR>这个魔咒能用于揭示之护目镜或其他拥有相同功能的头部装备。穿戴着附魔的装备时你就能看见隐身的生物。其次，被其他人使用时会失效，装备了幽灵斗篷的人则会显示得更清晰。
+witchinggadgets_research_page.ENCH_UNVEILING.1=每个奇术使都有过这样的经历：总感觉有人或什么东西在盯着自己。但四下张望却又什么都没有。有了正确的眼镜，你就能看见这些家伙，然后盯回去！<BR>这个魔咒能用于揭示护目镜或其他拥有相同功能的头部装备。穿戴着附魔的装备时你就能看见隐身的生物。其次，被其他人使用时会失效，装备了幽灵斗篷的人则会显示得更清晰。
 #
 witchinggadgets_research_name.ENCH_STEALTH=魔咒：潜行
 witchinggadgets_research_text.ENCH_STEALTH=[WG]潜伏！
@@ -548,7 +548,7 @@ witchinggadgets_research_page.PRIMORDIALGREATAXE.1=元始巨斧可以轻而易�
 
 witchinggadgets_research_name.PRIMORDIALARMOR=元始护甲
 witchinggadgets_research_text.PRIMORDIALARMOR=[WG]双足坦克
-witchinggadgets_research_page.PRIMORDIALARMOR.1=元始护甲能为你提供绝佳的保护。它不仅能抵御许多伤害，还能接受符文附魔，让你能进一步强化它。它们的特殊效果取决于其元始亲和，这些效果也能来回切换。§o（默认键位：Shift+右击）§r<BR>和要塞盔甲一样，它也能装上揭示之护目镜和其他的面具。
+witchinggadgets_research_page.PRIMORDIALARMOR.1=元始护甲能为你提供绝佳的保护。它不仅能抵御许多伤害，还能接受符文附魔，让你能进一步强化它。它们的特殊效果取决于其元始亲和，这些效果也能来回切换。§o（默认键位：Shift+右击）§r<BR>和要塞盔甲一样，它也能装上揭示护目镜和其他的面具。
 witchinggadgets_research_page.PRIMORDIALARMOR.2=§l§n     元始亲和：     §r<BR>§nAer§r：任何射向你的弹射物都会被一阵气流捕获并原路弹回射击者。<BR>§nTerra§r：对通常能穿透你护甲的伤害提供更强防护。<BR>§nIgnis§r：你受到的火焰与爆炸伤害大幅降低，并在需要时自动熄灭火焰。<BR>§nAqua§r：能治愈腐化之毒、中毒、失明，凋零和反胃这类轻微症状。对扭曲效果无效。<BR>§nOrdo§r：所有扭曲类状态效果的严重程度与持续时间都会降低。<BR>§nPerditio§r：对使用者的大部分攻击都会让攻击者陷入失明和缓慢效果。
 #witchinggadgets_research_name.PRIMORDIALHELMET=Primordial Helm
 #witchinggadgets_research_text.PRIMORDIALHELMET=[WG] 

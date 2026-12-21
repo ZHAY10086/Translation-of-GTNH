@@ -93,7 +93,7 @@ item.focusSmelt.name=法杖核心：伊夫利特之辉
 item.focusHeal.name=法杖核心：愈合
 item.focusEnderChest.name=法杖核心：末影裂痕
 item.bloodSword.name=咒灵之剑
-item.revealingHelm.name=揭示之头盔
+item.revealingHelm.name=揭示头盔
 item.infusedInkwell.name=注魔抄写工具（NYI）
 item.focusDeflect.name=法杖核心：扭曲
 item.shareBook.name=知识共享之书
@@ -440,14 +440,14 @@ ttresearch.lore.DISLOCATOR=无需血魔法
 ttresearch.page.DISLOCATOR.0=通过研究Motion源质，你设法制造出一台能够交换方块空间位置的设备。<BR><BR>这台设备用起来类似矢量变换接口，必须使用矢量变换接口绑定器将它绑定到另一个位置，你可以通过法杖设置它的朝向，当接收到红石信号后它会将朝向的方块与绑定位置的方块交换位置。它也能够传输这些位置上的实体（生物，船，矿车等）。<BR><BR>可以像伪装矢量变换接口那样伪装它。但它有更远的工作范围：高达16格。
 
 # -- HELMET OF REVEALING
-ttresearch.name.REVEALING_HELM=揭示之头盔
+ttresearch.name.REVEALING_HELM=揭示头盔
 ttresearch.lore.REVEALING_HELM=这就是我不用PS的原因
-ttresearch.page.REVEALING_HELM.0=事实表明，揭示之护目镜没办法防御袭击而来的僵尸。你认为已经有了解决方案：将护目镜和奇金头盔合二为一。好吧，事实证明不是看上去那么简单。需要施加一点点魔法来避免反馈循环，还需要再施加一点点魔法来防止脱落，但总的来说，它基本可以投入使用了。
+ttresearch.page.REVEALING_HELM.0=事实表明，揭示护目镜没办法防御袭击而来的僵尸。你认为已经有了解决方案：将护目镜和奇金头盔合二为一。好吧，事实证明不是看上去那么简单。需要施加一点点魔法来避免反馈循环，还需要再施加一点点魔法来防止脱落，但总的来说，它基本可以投入使用了。
 
 # -- THAUMIC REHABILITATOR
 ttresearch.name.REPAIRER=奇术修复台
 ttresearch.lore.REPAIRER=比用棍子穿过马铃薯的伤害还小
-ttresearch.page.REPAIRER.0=你制造出一台能够修复破损工具的新设备。拿着破损工具右击设备，该设备就会通过与之相连的源质管道汇集源质来修复物品。<BR><BR>修复物品需要消耗Instrumentum源质。<BR><BR>戴着护目镜或者揭示之头盔能够看见完全修复该物品还需要多少源质。<BR><BR>物品可通过某些自动化手段输入或输出。物品仅会在修复完成时输出。
+ttresearch.page.REPAIRER.0=你制造出一台能够修复破损工具的新设备。拿着破损工具右击设备，该设备就会通过与之相连的源质管道汇集源质来修复物品。<BR><BR>修复物品需要消耗Instrumentum源质。<BR><BR>戴着护目镜或者揭示头盔能够看见完全修复该物品还需要多少源质。<BR><BR>物品可通过某些自动化手段输入或输出。物品仅会在修复完成时输出。
 
 # -- WAND FOCUS: DISTORTION
 ttresearch.name.FOCUS_DEFLECT=法杖核心：扭曲
@@ -504,7 +504,7 @@ ttresearch.page.ICHORCLOTH_ARMOR.0=你研究出如何将灵布编织成衣服。
 # -- COWL OF THE ABYSSAL DEPTHS
 ttresearch.name.ICHORCLOTH_HELM_GEM=无尽深渊之帽
 ttresearch.lore.ICHORCLOTH_HELM_GEM=只是些友好的甲壳动物
-ttresearch.page.ICHORCLOTH_HELM_GEM.0=你研究出一种方法，能够改造灵布头巾，让它变得更加强大。<BR><BR>首先，它兼具揭示之护目镜的法用。<BR>其次，穿戴者将会获得水下呼吸的能力，水下视野也将如水晶般澄澈。<BR>最后，戴上这顶头巾的人会发现即使饿着肚子，生命值也依旧会自动回复，就像不戴头巾但饱腹度却满着时那样。按U可关闭护甲特殊效果。
+ttresearch.page.ICHORCLOTH_HELM_GEM.0=你研究出一种方法，能够改造灵布头巾，让它变得更加强大。<BR><BR>首先，它兼具揭示护目镜的法用。<BR>其次，穿戴者将会获得水下呼吸的能力，水下视野也将如水晶般澄澈。<BR>最后，戴上这顶头巾的人会发现即使饿着肚子，生命值也依旧会自动回复，就像不戴头巾但饱腹度却满着时那样。按U可关闭护甲特殊效果。
 
 # -- ROBES OF THE STRATOSPHERE
 ttresearch.name.ICHORCLOTH_CHEST_GEM=云霄塔法袍

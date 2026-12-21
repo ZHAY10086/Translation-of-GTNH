@@ -201,7 +201,7 @@ emt.text.Energy Ball Focus=要使用此法杖核心必须装备电池背包或�
 
 emt.rsname.Electric Cloud=雷云之光
 emt.tag.Electric Cloud=闪耀之光?
-emt.text.Electric Cloud.1=所有奇术使(除了血腥邪徒,我猜)享受着魔法火焰：闪耀之光的光明和温暖,不是么? 你决定将其变得更...有活力.很好,你成功了.<BR><BR>你创造了一种新的魔法火焰—雷云之光.它与普通闪耀之光类似,但它是紫色的并且在它周围生成淡紫色的闪电.要使其电子化,你需要手持强化充电电池(或更高级的)右键闪耀之光.
+emt.text.Electric Cloud.1=所有奇术使（我猜那些猩红教徒除外）都喜欢名为闪耀之光的魔法火焰所散发的光辉与热量，不是吗？你决定让它变得更……有活力。好吧，你做到了。<BR><BR>你创造了一种新的魔法火焰——雷云之光。它的行为和外观都像普通的闪耀之光，但呈紫色，并会在自身周围产生淡紫色的闪电电荷。要使其电子化，需要手持强化充电电池（或更好的电池）对闪耀之光右键点击。
 emt.text.Electric Cloud.2=<IMG>emt:textures/researches/electric_cloud.png:0:0:255:255:0.6</IMG>
 
 emt.rsname.Thaumium Drill=奇金钻头
@@ -382,7 +382,7 @@ emt.text.UU-Matter Infusion=你总是觉得UU物质拥有的力量十分奇特,�
 
 emt.rsname.Portable Node=便携式节点
 emt.tag.Portable Node=处处实用
-emt.text.Portable Node=在对缸中节点进行深入研究后,你成功制作出了一个能生成随机节点的道具.然而,由于你无法理解节点的一些魔法部分所以这个便携及节点将会是凋零且不稳定的.<BR><BR>你只能通过shift+右键去除它,并且你觉得你应该早些处理它,因为不稳定节点是...十分无法预料的.
+emt.text.Portable Node=在对罐中节点进行深入研究后,你成功制作出了一个能生成随机节点的道具.然而,由于你无法理解节点的一些魔法部分所以这个便携及节点将会是凋零且不稳定的.<BR><BR>你只能通过shift+右键去除它,并且你觉得你应该早些处理它,因为不稳定节点是...十分无法预料的.
 
 emt.rsname.Electric Hoe of Growth=电子句芒锄
 emt.tag.Electric Hoe of Growth=惊人的自然力量

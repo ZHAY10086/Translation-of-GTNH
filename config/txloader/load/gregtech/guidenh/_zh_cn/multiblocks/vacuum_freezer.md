@@ -14,7 +14,7 @@ navigation:
   <ImportStructureLib controller="gregtech:gt.blockmachines:1002" />
 </GameScene>
 
-<ItemLink id="gregtech:gt.blockmachines:1002" showIcon="left" />（Vacuum Freezer，简称 VF，俗称“冰箱”）是 HV 阶段的多方块加工机器。它常与[工业高炉](electric_blast_furnace.md)配套使用，把高炉产出的热锭冷却成可继续加工的普通锭。
+<ItemLink id="gregtech:gt.blockmachines:1002" showIcon="left" />（Vacuum Freezer，简称 VF，俗称“冰箱”）是 HV 阶段的多方块加工机器。它常与[电动高炉](electric_blast_furnace.md)配套使用，把高炉产出的热锭冷却成可继续加工的普通锭。
 
 并非所有高炉产物都需要冷却。安排生产线前，先在 NEI 中查看产物的用途；如果产出的是普通锭，就不必送入冷冻机。
 
@@ -56,7 +56,7 @@ navigation:
 
 真空冷冻机的用途不止冷却热锭，还包括部分气体液化、冷却单元恢复，以及等离子体冷却配方。不同配方需要的电压和输入输出形式不同，不能只凭物品名称判断能否加工。
 
-- **热锭冷却**：把工业高炉的热锭转为对应普通锭，例如镍铬合金热锭。
+- **热锭冷却**：把电动高炉的热锭转为对应普通锭，例如镍铬合金热锭。
 - **流体冷却**：通过输入仓加入配方要求的气体或等离子体，并用输出仓接收产物。
 - **冷却单元恢复**：只有存在相应冷冻配方的单元或部件才能处理，并非所有反应堆部件都能在这里修复。
 
@@ -66,7 +66,7 @@ navigation:
 
 HV 是取得机器的阶段，不代表它只能使用 HV 电力。升级能源仓可以提高可用电压，并对符合条件的配方进行[超频](../tierskipping_overcloking_parallels/overclocking.md)。它也遵循普通多方块的[升压规则](../tierskipping_overcloking_parallels/tierskipping.md)。
 
-冷冻机没有加热线圈，因此不会获得工业高炉的高温折扣或高温无损超频。标准有损超频每次将功率提高到 4 倍、时间缩短为一半，单次加工的总耗电量也随之增加。
+冷冻机没有加热线圈，因此不会获得电动高炉的高温折扣或高温无损超频。标准有损超频每次将功率提高到 4 倍、时间缩短为一半，单次加工的总耗电量也随之增加。
 
 扩建高炉生产线后，要检查冷冻机输入端是否持续积压热锭。高炉的并行数量、线圈加成和配方耗时都会影响实际产量，不能仅凭两台机器使用同级能源仓就认为吞吐量一定匹配。
 

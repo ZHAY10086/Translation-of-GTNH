@@ -94,7 +94,7 @@ NH 重写了许多研究前置和配方,具体材料以当前 NEI 为准.本页�
 
 <ItemLink id="ThaumicTinkerer:repairer" showIcon="left" />使用<Color color="#B7A0D6">工具源质(Instrumentum)</Color>修复放入的物品.每点工具源质可以恢复 **8 点耐久**.
 
-源质从修复台的连接面供入,适合通过源质管道接入工具源质库存.佩戴揭示之护目镜时可以查看剩余损伤；修复期间会输出红石信号.
+源质从修复台的连接面供入,适合通过源质管道接入工具源质库存.佩戴揭示护目镜时可以查看剩余损伤；修复期间会输出红石信号.
 
 自动化可以插入需要修复的物品,并在修复完成后抽出,用于建立装备回收、修复与重新供给的循环.<br>
 它按物品的可修复属性接受对象,**匠魂工具无法被修复**.
@@ -151,7 +151,7 @@ NH 重写了许多研究前置和配方,具体材料以当前 NEI 为准.本页�
 - <ItemLink id="ThaumicTinkerer:focusFlight" showIcon="left" />消耗 Vis 使施法者升空,提供短距离移动与越过障碍的能力.
 - <ItemLink id="ThaumicTinkerer:focusEnderChest" showIcon="left" />可以远程访问末影存储.与 EnderStorage 联动时,还可以绑定对应颜色的末影箱.
 - <ItemLink id="ThaumicTinkerer:xpTalisman" showIcon="left" />佩戴并启用后收集附近经验球,可以借助背包中的玻璃瓶将经验转为附魔之瓶,用于储存和转移.
-- <ItemLink id="ThaumicTinkerer:revealingHelm" showIcon="left" />将奇金头盔的防护与揭示之护目镜的观察能力结合,适合保留头部防护时使用.
+- <ItemLink id="ThaumicTinkerer:revealingHelm" showIcon="left" />将奇金头盔的防护与揭示护目镜的观察能力结合,适合保留头部防护时使用.
 
 ## 元素之焰
 
