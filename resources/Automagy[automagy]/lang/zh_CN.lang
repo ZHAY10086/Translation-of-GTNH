@@ -34,7 +34,7 @@ item.focusCrafting.name=法杖核心：合成
 item.tallyLens.0.name=计数盒透镜：透明
 item.tallyLens.1.name=计数盒透镜：零散
 item.tallyLens.2.name=计数盒透镜：产物
-item.glyph.0.name=水之印泥
+item.glyph.0.name=水相混合剂
 item.glyph.1.name=符石：虚空
 item.glyph.2.name=符石：泯灭
 item.glyph.3.name=符石：虹吸
@@ -50,7 +50,7 @@ item.golemWorkbenchUpgrade.2.name=工作台升级：水
 item.golemWorkbenchUpgrade.3.name=工作台升级：地
 item.golemWorkbenchUpgrade.4.name=工作台升级：秩序
 item.golemWorkbenchUpgrade.5.name=工作台升级：混沌
-item.phialExtra.name=玻璃安瓿（附魔精华液）
+item.phialExtra.name=安瓿（附魔师浓缩液）
 
 item.bucketMushroom.name=桶装蘑菇汤
 item.bucketVishroom.name=桶装Vis菇汤
@@ -117,19 +117,19 @@ tile.blockNetherRuneMob.2.name=符文黑曜石（恶魂）
 tile.blockNetherRuneMob.3.name=符文黑曜石（骷髅）
 tile.blockNetherRuneMob.4.name=符文黑曜石（史莱姆）
 tile.blockNetherRuneMob.5.name=符文黑曜石（蝙蝠）
-tile.blockNetherRuneMob.6.name=符文黑曜石（精灵）
+tile.blockNetherRuneMob.6.name=符文黑曜石（游灵）
 tile.blockNetherRuneMob.8.name=符文黑曜石（僵尸）
 tile.blockNetherRuneMob.9.name=符文黑曜石（烈焰人）
 tile.blockNetherRuneMob.10.name=符文黑曜石（恶魂）
 tile.blockNetherRuneMob.11.name=符文黑曜石（骷髅）
 tile.blockNetherRuneMob.12.name=符文黑曜石（史莱姆）
 tile.blockNetherRuneMob.13.name=符文黑曜石（蝙蝠）
-tile.blockNetherRuneMob.14.name=符文黑曜石（精灵）
+tile.blockNetherRuneMob.14.name=符文黑曜石（游灵）
 tile.blockAmnesiac.name=遗忘之石
 tile.blockXPStone.name=灵魂之石
-tile.blockXPJar.name=罐装附魔精华液
+tile.blockXPJar.name=罐装附魔师浓缩液
 tile.blockMobLure.name=塞壬之饵
-tile.blockDimensionLure.name=异界之饵
+tile.blockDimensionLure.name=维度诱饵
 tile.blockTranslucent.0.name=闪耀琥珀方块
 tile.blockTranslucent.1.name=闪耀琥珀砖块
 tile.blockMetalGlow.0.name=记忆方块
@@ -149,7 +149,7 @@ fluid.fluidVishroom=Vis菇汤
 # Entities
 entity.Automagy.XPOrbSuppressed.name=遗忘的经验
 entity.Automagy.EntityItemDelayedFall.name=悬浮物品
-entity.Automagy.WispNether.name=地狱精灵
+entity.Automagy.WispNether.name=狱火游灵
 
 # Research
 tc.research_category.AUTOMAGY=自动化魔法
@@ -229,7 +229,7 @@ Automagy.research_page.THIRSTYTANK.2=比如用桶或特定的魔像。<BR>如果
 
 Automagy.research_name.THIRSTYTANK_GLYPH=渴饮符石
 Automagy.research_text.THIRSTYTANK_GLYPH=水之印记
-Automagy.research_page.THIRSTYTANK_GLYPH.1=渴饮储罐能做的事可不仅仅是收集并储存几桶的流体。为了挖掘它的潜力，你开发了一系列符石和注入水之魔力的颜料。当这种“水之印泥”被塑造为正确的形状时就会产生特殊的效果，它能被印在石板上，然后装在渴饮储罐的一侧。<BR>一个渴饮储罐最多能拥有六个符石，每个面一个。面的选择很重要，因为某些符石的效果是指向性的。
+Automagy.research_page.THIRSTYTANK_GLYPH.1=渴饮储罐能做的事可不仅仅是收集并储存几桶的流体。为了挖掘它的潜力，你开发了一系列符石和注入水之魔力的颜料。当这种“水相混合剂”被塑造为正确的形状时就会产生特殊的效果，它能被印在石板上，然后装在渴饮储罐的一侧。<BR>一个渴饮储罐最多能拥有六个符石，每个面一个。面的选择很重要，因为某些符石的效果是指向性的。
 Automagy.research_page.THIRSTYTANK_GLYPH.2=若要移除一个符石，只需在潜行时用法杖右击安装的那一侧。<BR>目前能制作的符石及其效果如下：<BR>§l虚空：§r 储罐会吸收远多于容量的流体。超出的部分将会被销毁。<BR>§l泯灭：§r 储罐将会逐渐消耗（销毁）它所储存的一切流体。增加数量可以提升消耗速度。<BR>§l虹吸：§r 流体将会从储罐中沿着符石的朝向输入另一个容器。<BR>§l嫉妒：§r 储罐将会从指定方向的容器抽取流体
 Automagy.research_page.THIRSTYTANK_GLYPH.3=，每次抽取一桶的量。<BR>§l节制：§r 储罐仅在受到红石信号时才会将流体吸入其中。<BR>§l贮存：§r 储罐会避免自身流体被抽光。你可以用它来确保储罐总是存有定量的流体。<BR>§l狂饮：§r 储罐吸取流体的速度加快。该种符石越多速度越快。<BR>§l库容：§r 每个符石会使储罐的流体容量提升16桶。
 
@@ -400,7 +400,7 @@ Automagy.research_page.NETHERRUNE_SOUL.1=在下界之核构造中放入这种符
 Automagy.research_name.NETHERRUNE_CELERITY=符文黑曜石：迅捷
 Automagy.research_text.NETHERRUNE_CELERITY=煽动火势
 Automagy.research_page.NETHERRUNE_CELERITY.1=如果你用迅捷符文替换了一些基础符文黑曜石，生成方块所需的时间就会减少。12个符文时速度封顶<BR>此外，每4个迅捷符文也会减少抽取源质的时间，进一步加快这个过程。
-Automagy.research_page.NETHERRUNE_CELERITY.DIMENSIONLURE=§l      §n异界之饵§r<BR>这些符文会像加速方块那样加快生物生成的速度。然而每个迅捷符文都会让这个过程更加不稳定。
+Automagy.research_page.NETHERRUNE_CELERITY.DIMENSIONLURE=§l      §n维度诱饵§r<BR>这些符文会像加速方块那样加快生物生成的速度。然而每个迅捷符文都会让这个过程更加不稳定。
 
 Automagy.research_name.GOLEMWORKBENCH=魔像工作台
 Automagy.research_text.GOLEMWORKBENCH=需要装配么？
@@ -425,44 +425,44 @@ Automagy.research_page.AMNESIASTONE.2=让它一次性释放出所有储存的经
 Automagy.research_name.MOBLURE=塞壬之饵
 Automagy.research_text.MOBLURE=热切的渴求
 Automagy.research_page.MOBLURE.1=在研究下界之核所用的符文时，火注魔水晶之脑的另一项能力初露头角。当它的能量潜入周围生物的精神中时，就会灌输一种强烈的情绪。<BR>在此之上你做出了一个能吸引周围生物的设备。所灌输的情绪让这些生物忽视周围的环境，即便途中会从高处落下也要向它靠近。<BR>尽管制作时使用了符文黑曜石，但产物却截然不同。不能用于下界之核的构建。
-Automagy.research_page.MOBLURE.2=事实上就其自身而言，用已知的黑曜石还不能达到你想要的效果。幸运的是，古人们留下了一些可用的工艺品。<BR>要让它生效，你需要将石头作为一根竖直§l黑曜石图腾§r柱（最少使用2块图腾）的一部分来放置。这样一来水平方向范围内的敏感生物就会被其所吸引，竖直的范围由柱子的高度决定。（最大为向上或向下4格）。<BR>水平的范围可以扩大，如果附近有§4Fames§0源质罐子的话。<BR>用你的§l法杖§r轻击来激活它。
+Automagy.research_page.MOBLURE.2=事实上就其自身而言，用已知的黑曜石还不能达到你想要的效果。幸运的是，古人们留下了一些可用的工艺品。<BR>要让它生效，你需要将石头作为一根竖直§l黑曜石图腾§r柱（最少使用2块图腾）的一部分来放置。这样一来水平方向范围内的敏感生物就会被其所吸引，竖直的范围由柱子的高度决定。（最大为向上或向下4格）。<BR>水平的范围可以扩大，如果附近有罐装§4Fames§0的话。<BR>用你的§l法杖§r轻击来激活它。
 Automagy.research_page.MOBLURE.3=<BR>不同的生物对塞壬的呼唤反应也不同。大部分会盲目的走向它。其他的如末影人则会陷入混乱，甚至在快要摔落的时候试着逃离，但这也是短暂的。事实上，受其影响的§l末影人§r会§l瞬移得更近§r而不是更远。<BR>部分生物对它完全免疫，包括你的魔像，一些强大的生物，以及头脑简单的史莱姆。<BR>如果一个生物所在的区域内有多个塞壬之饵，它就会转向最强的那一个。图腾柱越高，塞壬之饵就越强。
 Automagy.research_page.MOBLURE.4=将强度使用得巧妙的话，也能让生物按你所想的路线被吸引而来。<BR>塞壬之饵不会永久的吸引生物的注意力。如果一段时间内它无法接近石头，那么效果就会消失，再次吸引该生物就又要消耗一些时间了。最后，忙于战斗的生物能摆脱它的蛊惑。
 
-Automagy.research_name.DIMENSIONLURE=异界之饵
+Automagy.research_name.DIMENSIONLURE=维度诱饵
 Automagy.research_text.DIMENSIONLURE=来自远方的呼唤
-Automagy.research_page.DIMENSIONLURE.1=下界之核与塞壬之饵的共性是你发现两者可以共同运行。经过对塞壬之饵和下界反应堆结构的调整，你就能让其生成生物而不是方块。<BR>The §l异界之饵§r会探入下界那些无人所知的角落寻找目标，开启跨越空间的裂痕并吸引那里的生物们。为了实现这个过程，下界之核与异界之饵都需要消耗相当量的源质。下界之核所需的§cIgnis§0 Centi-Vis也会增加。<BR>需求的源质类型取决于目标生物，
-Automagy.research_page.DIMENSIONLURE.2=倘若不指定目标，就只会随机吸引生物而来。（简单来说就是所用的诱饵必须为生物量身定做）<BR>生物类型通过在下界之核结构中放入基础符文黑曜石以及对应生物的特殊符文黑曜石来确定。可使用多种类型的生物指定符文，但需要§l至少四个§r该种类型的符文。你不能将生物指定符文与方块指定符文装在同一个结构内。<BR>异界之饵方块必须放在下界之核下方6~8格，中间不能有固体方块阻隔。周围还需要放置一圈基础的符文黑曜石，
+Automagy.research_page.DIMENSIONLURE.1=下界之核与塞壬之饵的共性是你发现两者可以共同运行。经过对塞壬之饵和下界反应堆结构的调整，你就能让其生成生物而不是方块。<BR>The §l维度诱饵§r会探入下界那些无人所知的角落寻找目标，开启跨越空间的裂痕并吸引那里的生物们。为了实现这个过程，下界之核与维度诱饵都需要消耗相当量的源质。下界之核所需的§cIgnis§0 Centi-Vis也会增加。<BR>需求的源质类型取决于目标生物，
+Automagy.research_page.DIMENSIONLURE.2=倘若不指定目标，就只会随机吸引生物而来。（简单来说就是所用的诱饵必须为生物量身定做）<BR>生物类型通过在下界之核结构中放入基础符文黑曜石以及对应生物的特殊符文黑曜石来确定。可使用多种类型的生物指定符文，但需要§l至少四个§r该种类型的符文。你不能将生物指定符文与方块指定符文装在同一个结构内。<BR>维度诱饵方块必须放在下界之核下方6~8格，中间不能有固体方块阻隔。周围还需要放置一圈基础的符文黑曜石，
 Automagy.research_page.DIMENSIONLURE.3=如前一页所示的那样。生成的生物会出项在该平台与下界之核的结构之间。<BR>搭建完毕后，先用法杖右击饵石，之后再右击下界之核就会开始吸引生物出现。<LINE>不幸的是，该过程不是那么稳定。有几率产生各种负面效果，甚至会影响到召唤的生物。为了解决这个问题，你可以在圆的四个角上放置§l黑曜石图腾§r柱。柱子越高，越稳定。
 Automagy.research_page.DIMENSIONLURE.4=（每个柱子做多四格高。）为了起到最好的效果，四根柱子要高度相同。<BR>在柱顶或下界之核结构的四臂下方放上§l闪耀之光§r也能提升稳定性。<IMG>automagy:textures/gui/dimensional-lure.png:0:0:255:235:.5</IMG>
-Automagy.research_page.DIMENSIONLURE.5=§l   §n符文黑曜石（烈焰人）§r<BR>既然灰烬之心已经注入了下界之核，那么或许最容易吸引的就是烈焰人了。事实上，有时候也会§o制造§r出额外的烈焰人(无消耗那种情况下也会有些不稳定。<BR>下界之核与异界之饵都会消耗源质，具体信息如下。<BR>§l下界之核§r - 每次生成消耗： %s。<BR>§l异界之饵§r - 每%s次生成消耗： %s。<BR>§l不稳定性§r： §9微量§0。
+Automagy.research_page.DIMENSIONLURE.5=§l   §n符文黑曜石（烈焰人）§r<BR>既然灰烬之心已经注入了下界之核，那么或许最容易吸引的就是烈焰人了。事实上，有时候也会§o制造§r出额外的烈焰人(无消耗那种情况下也会有些不稳定。<BR>下界之核与维度诱饵都会消耗源质，具体信息如下。<BR>§l下界之核§r - 每次生成消耗： %s。<BR>§l维度诱饵§r - 每%s次生成消耗： %s。<BR>§l不稳定性§r： §9微量§0。
 Automagy.research_page.DIMENSIONLURE.6=<LINE>你确信自己还能做出其他一些符文黑曜石来吸引下界的各种生物。这只需要一点点的研究即可。<BR>用你的奇术测量仪扫描目标生物，然后在战斗中将其击败。你应该就会知道你所要了解的。<LINE>
 
 Automagy.research_name.NETHERRUNE_ZOMBIE=符文黑曜石：僵尸
 Automagy.research_text.NETHERRUNE_ZOMBIE=我喜欢金子！
-Automagy.research_page.NETHERRUNE_ZOMBIE.1=僵尸猪人不愧为一群头脑简单的生物。从裂痕中吸引他们只需要一些闪光的东西和多汁的大脑……<BR>不过你要小心：尽管它们十分愚钝，但也可能会发现自己被愚弄了然后变得非常，非常生气。<BR>§l下界之核§r - 每次生成消耗： %s。<BR>§l异界之饵§r - 每%s次生成消耗： %s。<BR>§l不稳定性§r： §9微量§0。
+Automagy.research_page.NETHERRUNE_ZOMBIE.1=僵尸猪人不愧为一群头脑简单的生物。从裂痕中吸引他们只需要一些闪光的东西和多汁的大脑……<BR>不过你要小心：尽管它们十分愚钝，但也可能会发现自己被愚弄了然后变得非常，非常生气。<BR>§l下界之核§r - 每次生成消耗： %s。<BR>§l维度诱饵§r - 每%s次生成消耗： %s。<BR>§l不稳定性§r： §9微量§0。
 
 Automagy.research_name.NETHERRUNE_GHAST=符文黑曜石：恶魂
 Automagy.research_text.NETHERRUNE_GHAST=将他们从痛苦中解放
-Automagy.research_page.NETHERRUNE_GHAST.1=谈到恶魂就不得不想到两个问题： 首先，它们很冷淡，难以被吸引。其次让它们通过的裂痕必须很大才行。所需的源质类型截然不同，召唤的过程也不会像平常那样稳定。<BR>此外，还是由于它们的体型，整个结构的构造也有特别的需求。下界之核与异界之饵之间的距离必须至少8格（而不是平常的6格）。
-Automagy.research_page.NETHERRUNE_GHAST.2=§l下界之核§r - 每次生成消耗： %s。<BR>§l异界之饵§r - 每%s次生成消耗： %s。<BR>§l不稳定性§r： §5高§0。
+Automagy.research_page.NETHERRUNE_GHAST.1=谈到恶魂就不得不想到两个问题： 首先，它们很冷淡，难以被吸引。其次让它们通过的裂痕必须很大才行。所需的源质类型截然不同，召唤的过程也不会像平常那样稳定。<BR>此外，还是由于它们的体型，整个结构的构造也有特别的需求。下界之核与维度诱饵之间的距离必须至少8格（而不是平常的6格）。
+Automagy.research_page.NETHERRUNE_GHAST.2=§l下界之核§r - 每次生成消耗： %s。<BR>§l维度诱饵§r - 每%s次生成消耗： %s。<BR>§l不稳定性§r： §5高§0。
 
 Automagy.research_name.NETHERRUNE_SKELETON=符文黑曜石：骷髅
 Automagy.research_text.NETHERRUNE_SKELETON=血与骨。除去血。
-Automagy.research_page.NETHERRUNE_SKELETON.1=凋灵骷髅常见于下界那奇术的堡垒之中，因此要掌握这个符文不仅需要找到骷髅还需要找到它们的堡垒。<BR>不幸的是，这些骷髅和堡垒直接的联系也会产生一些干扰，使得召唤更加不稳定。<BR>§l下界之核§r - 每次生成消耗： %s。<BR>§l异界之饵§r - 每%s次生成消耗： %s。<BR>§l不稳定性§r： §5适量§0。
+Automagy.research_page.NETHERRUNE_SKELETON.1=凋灵骷髅常见于下界那奇术的堡垒之中，因此要掌握这个符文不仅需要找到骷髅还需要找到它们的堡垒。<BR>不幸的是，这些骷髅和堡垒直接的联系也会产生一些干扰，使得召唤更加不稳定。<BR>§l下界之核§r - 每次生成消耗： %s。<BR>§l维度诱饵§r - 每%s次生成消耗： %s。<BR>§l不稳定性§r： §5适量§0。
 
 Automagy.research_name.NETHERRUNE_SLIME=符文黑曜石：史莱姆
 Automagy.research_text.NETHERRUNE_SLIME=就像一个凝胶块但是带有酸性，还有一些火的特性。
-Automagy.research_page.NETHERRUNE_SLIME.1=能吸引岩浆怪的东西除了食物就是它们的同类了。<BR>§l下界之核§r - 每次生成消耗： %s。<BR>§l异界之饵§r - 每%s次生成消耗： %s。<BR>§l不稳定性§r： §9微量§0。
+Automagy.research_page.NETHERRUNE_SLIME.1=能吸引岩浆怪的东西除了食物就是它们的同类了。<BR>§l下界之核§r - 每次生成消耗： %s。<BR>§l维度诱饵§r - 每%s次生成消耗： %s。<BR>§l不稳定性§r： §9微量§0。
 
 Automagy.research_name.NETHERRUNE_BAT=符文黑曜石：蝙蝠
 Automagy.research_text.NETHERRUNE_BAT=爆炸即艺术
-Automagy.research_page.NETHERRUNE_BAT.1=炎蝠那自我毁灭的天性使得它十分容易被吸引。只需要提供一个类似人类的目标即可。<BR>§l下界之核§r - 每次生成消耗： %s。<BR>§l异界之饵§r - 每%s次生成消耗： %s。<BR>§l不稳定性§r： §9微量§0。
+Automagy.research_page.NETHERRUNE_BAT.1=炎蝠那自我毁灭的天性使得它十分容易被吸引。只需要提供一个类似人类的目标即可。<BR>§l下界之核§r - 每次生成消耗： %s。<BR>§l维度诱饵§r - 每%s次生成消耗： %s。<BR>§l不稳定性§r： §9微量§0。
 
-Automagy.research_name.NETHERRUNE_WISP=符文黑曜石：精灵
+Automagy.research_name.NETHERRUNE_WISP=符文黑曜石：游灵
 Automagy.research_text.NETHERRUNE_WISP=火之化身
-Automagy.research_page.NETHERRUNE_WISP.1=尽管你已在下界发现了许多类型的精灵，其中大部分都能通过异界之饵所创造的裂痕。但它们的魔法能量会相互影响使得各自消散。你最终发现了一种完全不同于这些精灵的下界变种。<BR>将你的装置连接到它们的领地，加上其与生俱来的稳定性，你相信这样一来便能召唤它们了 - 但你需要一个十分稳定的结构来进行。
-Automagy.research_page.NETHERRUNE_WISP.2=§l下界之核§r - 每次生成消耗： %s。<BR>§l异界之饵§r - 每%s次生成消耗： %s。<BR>§l不稳定性§r： §4危险§0。
+Automagy.research_page.NETHERRUNE_WISP.1=尽管你已在下界发现了多种游灵，但其中大多数都无法撑过次元诱饵制造的裂隙之旅。它们的魔法能量会以某种方式相互作用，导致双方直接消散。不过，你发现了一种常见游灵的近亲，它已更具地狱般的特质。<BR>凭借你的装置与其故乡领域的联系，再加上这些狱火游灵比同类更坚韧，你应该能够召唤它们——但你需要非常稳定的装置配置才能高效地做到这一点。
+Automagy.research_page.NETHERRUNE_WISP.2=§l下界之核§r - 每次生成消耗： %s。<BR>§l维度诱饵§r - 每%s次生成消耗： %s。<BR>§l不稳定性§r： §4危险§0。
 
 Automagy.research_name.FOCUSCRAFTING=法杖核心：合成
 Automagy.research_text.FOCUSCRAFTING=把它们放到一起
@@ -496,21 +496,21 @@ Automagy.research_page.ENTROPICREFINING.1=从蕴魔石中获得的碎片只含�
 
 Automagy.research_name.XPSTONE=灵魂之石
 Automagy.research_text.XPSTONE=全面回忆
-Automagy.research_page.XPSTONE.1=罐中之脑的经验储存容量是有限的。尽管遗忘之石能将这些记忆提取出来，但没法在不损失旧有经验的前提下为新的经验腾出空间。为了解决这一问题，你创造了一种新的石头。<BR>当一块§l灵魂之石§r放置在罐中之脑下端的遗忘之石旁边时，会从脑中抽取经验，存入灵魂之石自身中。<BR>如果石头中储存的经验超过了罐中之脑的量，那么
-Automagy.research_page.XPSTONE.2=遗忘之石就会改变运行的方向，转而从灵魂之石中向罐中之脑输送经验，除非后者被装满。<BR>这个组合就能满足你对于增加罐中之脑储存容量的需求了，但这里的灵魂之石并没有解决便携性的问题。如果直接破坏就会损失一部分储存的经验，掉落剩下的。幸运的是，还有解决的方法。<BR>灵魂之石在某种意义上来说算是多孔的疏松结构。记忆能缓慢渗入石头中，石头起到了类似于滤网的作用，这些经验会随着流动而凝聚起来。<BR>最终，这种精华液将浓缩到足以装入其他的容器。
-Automagy.research_page.XPSTONE.3=在石头的下方放置一个未标签的§l源质罐子§r（一两格以内-再往下的话流体就会失效了），之后“附魔精华液”就会滴入其中。这个罐子可以安全地转移到别处，或用§l安瓿§r装取其中的精华液以饮用。<BR>要注意的是，除非有固体方块的阻隔，即便没有罐子流体也会缓慢地从灵魂之石中滴落。不得不说这样做实在是浪费。<BR>倘若下方直接放置了一个物品格栅，那么它在打开时能让浓缩液流出。你也可以用活塞（举例）来控制附魔精华液是否能从石头流出。
-Automagy.research_page.XPSTONE.4=比较器能检测灵魂之石的经验储量。如果比较器读取的是遗忘之石，那么它就会检测整个结构的容量，而不仅仅是罐中之脑的。（如果你只想要检测罐中之脑的储量，直接用比较器读取即可。）<BR>§l玻璃瓶§r也能用于从罐中取出精华液，但它无法保持流体的稳定性和密度，这就意味着它们不仅装取更少的量，在饮用时也不太安全。其次，安瓿能将流体重新倒回罐中而玻璃瓶则不能，因为流体本身已经发生了变化。
+Automagy.research_page.XPSTONE.1=罐中之脑储存经验的容量相当有限。（考虑到你找到关键原料的地方，这并不奇怪。）尽管遗忘之石能将这些记忆提取出来，但它无法在不失去旧记忆的情况下为新记忆腾出空间。为了解决这个问题，你创造了一种新的石头。<BR>当一块§l灵魂之石§r被放置在位于罐中之脑下方的遗忘之石旁边时，经验会从大脑中被抽出，渗入灵魂之石中。<BR>如果石头中储存的经验比上方的罐中之脑更多，
+Automagy.research_page.XPSTONE.2=遗忘之石便会开始反向工作，从灵魂之石中抽取经验，直到罐中之脑无法容纳为止。<BR>这个简单的装置足以提升你罐中之脑的有效容量，但灵魂之石最终也会被填满，而且单靠它们并不能解决便携性问题。破坏灵魂之石会损失其中一部分储存的经验，剩下的则会掉落。幸运的是，还有更多办法。<BR>从某种意义上说，灵魂之石算是多孔的疏松结构。记忆会缓慢渗入石头中，而石头就像某种过滤器，在记忆流过时将其浓缩。<BR>最终，精华会被浓缩到足以容纳在更
+Automagy.research_page.XPSTONE.3=方便的容器中。如果将一个空的、未标记的§l源质罐子§r放在石头下方（一两格之内——再往下流体就会失去效能），“附魔师浓缩液”就会滴入其中。随后这个罐子可以安全地转移到别处，或用§l安瓿§r盛取以供饮用。<BR>但请注意，除非有固体方块阻挡，否则即使没有罐子接取，液体也会缓慢从灵魂之石中滴落。不用说，这相当浪费。<BR>注意，正下方放置的物品格栅在打开时会让浓缩液通过。它或活塞（举个例子）之类的装置可以帮助控制附魔师浓缩液何时从石头中落下。
+Automagy.research_page.XPSTONE.4=可以用比较器查看灵魂之石的填充程度。读取与灵魂之石相连的遗忘之石时，比较器会评估整个结构的容量，而不仅仅是罐中之脑的容量。（如果你只想读取罐中之脑的容量，可以将比较器直接指向它。）<BR>§l玻璃瓶§r也可以从罐子中装取液体，但它们无法保持液体的稳定性和密度，这意味着它们不仅容量少得多，在饮用时也不安全。此外，安瓿可以用来给罐子补充液体，但玻璃瓶不行，因为液体已经不再完全相同。
 
-Automagy.research_name.ADVNODEJAR=高级罐中节点
+Automagy.research_name.ADVNODEJAR=高级罐中装罐
 Automagy.research_text.ADVNODEJAR=仔细想想，两者貌似越来越违和
-Automagy.research_page.ADVNODEJAR.1=最终你找到了将节点无损装罐的方法。利用你在守护魔法研究上的突破，你就能稳定化装罐的过程中，使压力最小化以保证节点不受损伤。<BR>围绕节点搭建的结构保持不变，只是所用的普通玻璃和木台阶被替换成了守卫者玻璃和银树原木。接着，对§l原木§r使用§l守护核心§r。<BR>最后，再用没有安装核心的法杖（或类似的工具）右击守护原木之一。
-Automagy.research_page.ADVNODEJAR.2=如果你的Vis充足，那么节点就会立即被装罐，真是安全又可靠。
+Automagy.research_page.ADVNODEJAR.1=你终于找到了一种在不损伤节点的情况下将其装罐的方法。利用你在守护魔法上的突破，你可以构建出极其稳定的罐体结构，使该过程产生的正常压力降至最低，从而确保节点在整个过程中毫发无损。<BR>像往常一样在节点周围搭建结构，但将普通玻璃替换为守卫者玻璃，将木台阶替换为银木原木。接着，使用§l守护核心§r来§l守护原木§r。<BR>最后，用未装备核心的法杖（或类似工具）右键点击其中一根被守护的原木。
+Automagy.research_page.ADVNODEJAR.2=如果你拥有足够的Vis，节点将立即被装罐，安然无恙。
 
 Automagy.research_name.MIRRORINPUT=聚合魔镜
-Automagy.research_text.MIRRORINPUT=交汇光束
+Automagy.research_text.MIRRORINPUT=交汇流光
 Automagy.research_page.MIRRORINPUT.1=魔镜是将物品从此处送往彼处的绝佳方式，但它们只能成对连接。如果一个系统需要大量镜子，才能把各处的物品输送到同一个目的地，那么成本也未免太高了。你对虚空的新见解，再加上虚空金属的独特性质，可以在这方面帮到你。<BR>§l聚合魔镜§r是一种特殊的“单向”镜子：它能接收物品，却不会把物品吐出去。它不需要和另一面镜子相连，而是要把一枚§l水晶之眼§r装入镜框（右键点击）。如果这枚水晶之眼已经用一面魔镜设定了监视的位置（任意地点、任意维度）
-Automagy.research_page.MIRRORINPUT.2=且目标镜子也已正确与另一面镜子配对，那么聚合魔镜就会找到连接这对镜子的跨维度溪流，并借助某种神秘汇流，用它把物品送到目标位置。<BR>若要取下镜座中的水晶之眼，在潜行时用法杖右键点击它即可。<LINE>让镜子能够这样操纵虚空中的连接的关键部件是§l汇流圆盘§r。这个圆盘占据了镜框的大部分，而它源自虚空金属的特性，使其能够以一种其他金属无法做到的方式与玻璃结合，因此它可以按需适应
-Automagy.research_page.MIRRORINPUT.3=拦截溪流在虚空中可能走过的任何混乱路径。<BR>汇流圆盘初始的制作成本相当高，但只要有了一个，再制作后续圆盘就相对容易了。因此，建议始终留一个在手里备用。
+Automagy.research_page.MIRRORINPUT.2=且目标镜子也已正确与另一面镜子配对，那么聚合魔镜就会找到连接这对镜子的跨维度流光，并借助某种神秘汇流，用它把物品送到目标位置。<BR>若要取下镜座中的水晶之眼，在潜行时用法杖右键点击它即可。<LINE>让镜子能够这样操纵虚空中的连接的关键部件是§l汇流圆盘§r。这个圆盘占据了镜框的大部分，而它源自虚空金属的特性，使其能够以一种其他金属无法做到的方式与玻璃结合，因此它可以按需适应
+Automagy.research_page.MIRRORINPUT.3=拦截流光在虚空中可能走过的任何混乱路径。<BR>汇流圆盘初始的制作成本相当高，但只要有了一个，再制作后续圆盘就相对容易了。因此，建议始终留一个在手里备用。
 
 Automagy.research_name.MIRRORMULTIDEST=分发魔镜
 Automagy.research_text.MIRRORMULTIDEST=定向投递
@@ -519,7 +519,7 @@ Automagy.research_page.MIRRORMULTIDEST.2=在库存核心附近放置秩序魔晶
 Automagy.research_page.MIRRORMULTIDEST.3=拾取掉落物品并将它们带到默认目的地或将它们丢弃。)
 
 # Chat messages
-Automagy.chat.newVersionAvailable=自动化魔法有 v%s 现已发布。（当前运行的是 v%s。）
+Automagy.chat.newVersionAvailable=自动化魔法v%s现已发布。（当前使用的是v%s。）
 Automagy.chat.newVersionLink=["点此 [",{"text":"link","color":"green","hoverEvent":{"action":"show_text","value":{"text":"Click to go to Automagy's webpage","color":"green"}},"clickEvent":{"action":"open_url","value":"http://everburningtorch.com/minecraft/automagy/"}},"] 查看详情和下载."]
 Automagy.chat.redcrystalDim.setCap=红石信号强度上限设为 %s.
 Automagy.chat.redcrystalDense.setMin=最小红石信号强度设为 %s.
@@ -536,8 +536,8 @@ Automagy.chat.unseenScribe.alreadyLinked=容器记录桌已连接至库存核心
 Automagy.chat.thaumostaticSpire.setSuction=该侧设为输入%s源质.
 Automagy.chat.nethermind.yTooLow=下界之核不能在这么低的高度被激活.
 Automagy.chat.nethermind.invalidMix=下界之核启动失败.你不能将方块指定符文与生物指定符文混合使用.
-Automagy.chat.nethermind.missingLure=下界之核启动失败.生物指定符文需要一个激活的异界之饵.
-Automagy.chat.nethermind.missingLureExtraDistance=由于所选符文,下界之核与异界之饵的距离需要增大.
+Automagy.chat.nethermind.missingLure=下界之核启动失败.生物指定符文需要一个激活的维度诱饵.
+Automagy.chat.nethermind.missingLureExtraDistance=由于所选符文,下界之核与维度诱饵的距离需要增大.
 Automagy.chat.nethermind.needMoreMobRunes=下界之核启动失败.生物指定符文需要使用至少4个.
 Automagy.chat.inventarium.statusSlots=库存容量: %s/%s.
 Automagy.chat.inventarium.statusScribes= 记录桌: %s/%s.

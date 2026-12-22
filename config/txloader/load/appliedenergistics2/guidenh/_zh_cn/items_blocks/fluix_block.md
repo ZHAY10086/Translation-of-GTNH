@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: 福鲁伊克斯块
+  title: 流变块
   icon: appliedenergistics2:tile.BlockFluix
 categories:
 - misc ingredients blocks
@@ -9,7 +9,7 @@ item_ids:
 - appliedenergistics2:tile.BlockFluix
 ---
 
-# 福鲁伊克斯块
+# 流变块
 
 <BlockImage id="appliedenergistics2:tile.BlockFluix" scale="4" />
 

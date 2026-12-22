@@ -1,6 +1,6 @@
 ---
 navigation:
-  title: 天域使魔配方整合
+  title: 空灵使魔配方整合
   parent: magic_nei.md
   icon: Thaumcraft:ItemWispEssence
 categories:

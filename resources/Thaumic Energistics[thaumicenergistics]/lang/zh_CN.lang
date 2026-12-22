@@ -25,27 +25,27 @@ thaumicenergistics.aeparts.vis.interface_creative.name=创造模式Vis中继接�
 #Items
 item.itemCraftingAspect.name=要素
 thaumicenergistics.item.essentia.cell.name=ME源质存储元件
-thaumicenergistics.item.essentia.cell.1k.name=§61k§r-ME源质存储元件
-thaumicenergistics.item.essentia.cell.4k.name=§e4k§r-ME源质存储元件
-thaumicenergistics.item.essentia.cell.16k.name=§a16k§r-ME源质存储元件
-thaumicenergistics.item.essentia.cell.64k.name=§b64k§r-ME源质存储元件
-thaumicenergistics.item.essentia.cell.256k.name=§9256k§r-ME源质存储元件
-thaumicenergistics.item.essentia.cell.1024k.name=§d1024k§r-ME源质存储元件
-thaumicenergistics.item.essentia.cell.4096k.name=§c4096k§r-ME源质存储元件
-thaumicenergistics.item.essentia.cell.16384k.name=§516384k§r-ME源质存储元件
+thaumicenergistics.item.essentia.cell.1k.name=§61k§r ME源质存储元件
+thaumicenergistics.item.essentia.cell.4k.name=§e4k§r ME源质存储元件
+thaumicenergistics.item.essentia.cell.16k.name=§a16k§r ME源质存储元件
+thaumicenergistics.item.essentia.cell.64k.name=§b64k§r ME源质存储元件
+thaumicenergistics.item.essentia.cell.256k.name=§9256k§r ME源质存储元件
+thaumicenergistics.item.essentia.cell.1024k.name=§d1024k§r ME源质存储元件
+thaumicenergistics.item.essentia.cell.4096k.name=§c4096k§r ME源质存储元件
+thaumicenergistics.item.essentia.cell.16384k.name=§516384k§r ME源质存储元件
 thaumicenergistics.item.essentia.cell.quantum.name=ME源质量子存储元件
 thaumicenergistics.item.essentia.cell.singularity.name=ME源质数字奇点元件
 thaumicenergistics.item.essentia.cell.creative.name=奇术度量源质存储元件
 thaumicenergistics.item.storage.casing.name=ME源质存储外壳
 thaumicenergistics.item.storage.component.name=ME源质存储组件
-thaumicenergistics.item.storage.component.1k.name=§61k§r-ME源质存储组件
-thaumicenergistics.item.storage.component.4k.name=§e4k§r-ME源质存储组件
-thaumicenergistics.item.storage.component.16k.name=§a16k§r-ME源质存储组件
-thaumicenergistics.item.storage.component.64k.name=§b64k§r-ME源质存储组件
-thaumicenergistics.item.storage.component.256k.name=§9256k§r-ME源质存储组件
-thaumicenergistics.item.storage.component.1024k.name=§d1024k§r-ME源质存储组件
-thaumicenergistics.item.storage.component.4096k.name=§c4096k§r-ME源质存储组件
-thaumicenergistics.item.storage.component.16384k.name=§516384k§r-ME源质存储组件
+thaumicenergistics.item.storage.component.1k.name=§61k§r ME源质存储组件
+thaumicenergistics.item.storage.component.4k.name=§e4k§r ME源质存储组件
+thaumicenergistics.item.storage.component.16k.name=§a16k§r ME源质存储组件
+thaumicenergistics.item.storage.component.64k.name=§b64k§r ME源质存储组件
+thaumicenergistics.item.storage.component.256k.name=§9256k§r ME源质存储组件
+thaumicenergistics.item.storage.component.1024k.name=§d1024k§r ME源质存储组件
+thaumicenergistics.item.storage.component.4096k.name=§c4096k§r ME源质存储组件
+thaumicenergistics.item.storage.component.16384k.name=§516384k§r ME源质存储组件
 thaumicenergistics.item.material.name=材料
 thaumicenergistics.item.material.diffusion.core.name=扩散核心
 thaumicenergistics.item.material.coalescence.core.name=聚集核心
@@ -118,7 +118,7 @@ thaumicenergistics.research_page.TECORES.2=§l扩散核心§r<BR>源质液体相
 # Research storage
 tc.research_name.thaumicenergistics.TESTORAGE=数位化源质存储
 tc.research_text.thaumicenergistics.TESTORAGE=这货真的能储存源质？
-thaumicenergistics.research_page.TESTORAGE.1=检查了现有的数字化存储媒介后你总结出确实可以储存这些数字化的源质。<BR>§l赛特斯石英§r通过注入浓缩的物质，就会获得存储源质的能力，在数字化的格式下也是十分有效的。<BR>你总结了注入的物质越浓缩储存空间就越大的结论。但这不会大于石英本身所能承受的储存大小。
+thaumicenergistics.research_page.TESTORAGE.1=检查了现有的数字化存储媒介后你总结出确实可以储存这些数字化的源质。<BR>§l定质石英§r通过注入浓缩的物质，就会获得存储源质的能力，在数字化的格式下也是十分有效的。<BR>你总结了注入的物质越浓缩储存空间就越大的结论。但这不会大于石英本身所能承受的储存大小。
 thaumicenergistics.research_page.TESTORAGE.2=§l组件§r<BR>存储组件以数位格式存储源质。单独是无法操作的，它们需要元件外壳才能与数字网络进行交互。<LINE>§l元件外壳§r<BR>为存储组件提供了接口以及保护。
 
 # Research IO
@@ -140,7 +140,7 @@ thaumicenergistics.research_page.TEESSPROV.1=尽管输入和输出总线适用�
 # Research Infusion Provider
 tc.research_name.thaumicenergistics.TEINFPROV=注魔供应器
 tc.research_text.thaumicenergistics.TEINFPROV=注魔易矣
-thaumicenergistics.research_page.TEINFPROV.1=通过研究源质注魔的过程，你发现了能用于注魔的源质瞬间数字化与数字瞬间源质化的方法。<BR>将§l注魔供应器§r邻近奇术装置放置，装置就能直接从网络中抽取源质，就像是源质罐子一样。<BR>如果供应器试图抽取网络中不存在的要素源质，它将一批尝试合成32个（前提是存在样板和合成CPU）。<BR>这可能对注魔祭坛来说这十分实用。
+thaumicenergistics.research_page.TEINFPROV.1=通过研究源质注魔过程，你发现了一种在数字源质与源质之间瞬时转换的方法。<BR>将§l注魔供应器§r放置在奇术设备附近后，该设备便能像从源质罐子中一样，直接从网络中抽取源质。如果供应器尝试抽取网络中不存在的要素，且有样板和合成CPU可用，它会尝试合成一批32个。<BR>这对注魔祭坛可能非常有用。
 
 
 # Research Advanced Infusion Provider
@@ -164,12 +164,12 @@ thaumicenergistics.research_page.TEIRONGEARBOX.2=驱动多个设备时如两个�
 # Research Thaumium Gear Box
 tc.research_name.thaumicenergistics.TETHAUMGBOX=奇金齿轮箱
 tc.research_text.thaumicenergistics.TETHAUMGBOX=蠢萌的免费劳力
-thaumicenergistics.research_page.TETHAUMGBOX.1=既然魔像能代替你右击操作，是时候把齿轮箱改造成适合它们的版本了。加上一点金属和魔法，你就成功地将§l铁齿轮箱§r改造成了§l奇金齿轮箱§r。<BR>改良后的齿轮箱可让任意装有§l使用运转核心§r的魔像驱动。
+thaumicenergistics.research_page.TETHAUMGBOX.1=既然魔像能代替你右击操作，是时候把齿轮箱升级成适配它们的版本了。加入一点金属与魔法，你就成功地将§l铁齿轮箱§r改造成了§l奇金齿轮箱§r。<BR>重新设计的齿轮箱可以被任何拥有§l使用核心§r的魔像转动。
 
 # Research Certus Quartz Duplication
-tc.research_name.thaumicenergistics.TECERTUSDUPE=赛特斯石英复制
+tc.research_name.thaumicenergistics.TECERTUSDUPE=定质石英复制
 tc.research_text.thaumicenergistics.TECERTUSDUPE=吃我炼金术
-thaumicenergistics.research_page.TECERTUSDUPE.1=你现在能用炼金术复制§l赛特斯石英§r和§l下界石英§r了。
+thaumicenergistics.research_page.TECERTUSDUPE.1=你现在能用炼金术复制§l定质石英§r和§l下界石英§r了。
 
 # Research Knowledge Inscriber + Core
 tc.research_name.thaumicenergistics.TEKNOWLEDGEINSCRIBER=知识记录仪
@@ -204,8 +204,8 @@ thaumicenergistics.research_page.TEDISTILLATIONPATTERNENCODER.1=将AE自动合�
 # Research Golem Wifi Backpack
 tc.research_name.thaumicenergistics.TEGOLEMWIFIBACKPACK=无线魔像背包
 tc.research_text.thaumicenergistics.TEGOLEMWIFIBACKPACK=DigitalGolem423@ae2.net
-thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.1=你的魔像不断地奔波于各个箱子之间，帮你储存收集到的物品，以供不时之需。在看到这一切后，你开始思考一个问题：有没有可能把这个中间人裁掉？ 而当你想到你的ME网络可以做到无线访问后，你恍然大悟：你完全可以用一样的方法完成这个任务。<BR>在热火朝天地奋斗数小时后，你终于做出来了一个特制背包，魔像可以通过这个背包访问ME网络。然而这个背包也有一些局限。魔像必须处在§lAccess Point§r的范围内方可访问网络。天线上的福鲁伊克斯珍珠可以告诉你魔像是否能访问ME网络。
-thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.2=有鉴于连接网络也需要耗能，你对充能器做了些修改，使得它可以从两个内嵌的闪耀之光中吸取能量。充能后，背包仅有一小段可与网络建立连接的时间。在这段宝贵的时间里魔像便可与网络进行无线交互。<BR>要将背包与你的网络连接，将其置于安全终端中即可。<LINE>随着你对魔像术研究的不断深入，请不要忘记继续浏览本页以查看新的用法。
+thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.1=你的魔像不断地奔波于各个箱子之间，帮你储存收集到的物品，以供不时之需。在看到这一切后，你开始思考一个问题：有没有可能把这个中间人裁掉？ 而当你想到你的ME网络可以做到无线访问后，你恍然大悟：你完全可以用一样的方法完成这个任务。<BR>在热火朝天地奋斗数小时后，你终于做出来了一个特制背包，魔像可以通过这个背包访问ME网络。然而这个背包也有一些局限。魔像必须处在§lAccess Point§r的范围内方可访问网络。天线上的流变珍珠可以告诉你魔像是否能访问ME网络。
+thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.2=有鉴于连接网络也需要耗能，你对充能器做了些修改，使得它可以从两个内嵌的闪耀之光中吸取能量。充能后，背包仅有一小段可与网络建立连接的时间。在这段宝贵的时间里魔像便可与网络进行无线交互。<BR>要将背包与你的网络连接，将其置于安全终端中即可。<LINE>随着你对魔像学研究的不断深入，请不要忘记继续浏览本页以查看新的用法。
 thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.3=§n迷彩§r<BR>各种迷彩可以为背包带来各种不同的风格。可用的伪装材质有：奇金块（默认），宏伟之木，砖，草垛，油脂块，腐肉块，石头，铁块，金块以及钻石块。<BR>手持目标方块右击背有背包的魔像以改变迷彩。
 thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.COREGATHER=§n聚集核心已解锁§r<IMG>thaumicenergistics:textures/gui/states.png:16:0:16:16:1.0</IMG>装备有§l聚集核心§r的魔像可将收集到的物品直接存入网络。单次存储物品之最大数取决于魔像管理每次充能的效率。
 thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.COREFILL=§n填充核心已解锁§r<IMG>thaumicenergistics:textures/gui/states.png:32:0:16:16:1.0</IMG>装备有§l填充核心§r的魔像可直接从网络中抽取物品。单次提取物品之最大数取决于魔像的GUI以及魔像管理每次充能的效率。

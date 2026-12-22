@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: 赛特斯石英矿石
+  title: 定质石英矿石
   icon: gregtech:gt.blockores2:516
 categories:
 - misc ingredients blocks
@@ -14,7 +14,7 @@ item_ids:
 - appliedenergistics2:tile.OreQuartzCharged
 ---
 
-# 赛特斯石英矿石
+# 定质石英矿石
 
 <Row>
   <BlockImage id="appliedenergistics2:tile.OreQuartz" scale="4" />

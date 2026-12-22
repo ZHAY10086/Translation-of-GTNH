@@ -1,8 +1,8 @@
 item.ItemGolemPlacer.silverwood.name=银树魔像
 item.ItemGolemPlacer.obsidian.name=黑曜石魔像
 item.ItemTransformationFocus.name=[WIP]法杖核心：变形
-item.ItemFamiliar.name=天域使魔
-item.ItemEtherealFamiliar.name=天域使魔
+item.ItemFamiliar.name=空灵使魔
+item.ItemEtherealFamiliar.name=空灵使魔
 item.ItemAuraCore.name=灵气核心
 item.ItemArcanePackage.name=奥术包裹
 item.ItemElement.name=元素
@@ -35,9 +35,9 @@ tc.research_name.GADOMANCY.GOLEMCOREBREAK=魔像核心：破坏
 tc.research_text.GADOMANCY.GOLEMCOREBREAK=爆炸性新闻！
 gadomancy.research_page.GOLEMCOREBREAK.1=挂载了这个核心的魔像会监视并破坏标记过的方块。<BR>你可以于其物品栏中指定其所用工具之种类。<BR>你还可以在其物品栏里放置方块，以指定它所允许破坏的方块之种类。破坏的速度将取决于工具本身的强度和采掘速度。<BR>你可以为其安装魔像升级：秩序，以指定使用何种工具来采集被标记方块。<BR>你还可以安装魔像升级：混沌，这样可以忽略工具的附加值。
 
-tc.research_name.GADOMANCY.GOLEMCOREBODYGUARD=魔像核心：护法
-tc.research_text.GADOMANCY.GOLEMCOREBODYGUARD=绝不攻击主人
-gadomancy.research_page.GOLEMCOREBODYGUARD.1=守护魔像本身兢兢业业，但即便是有升级，他们也不能完全懂得如何集中保护主人。给魔像运转核心：护卫做出一些修改后，这个问题得到了改善。挂载有魔像运转核心：护法的魔像会时刻追随其主人，犹如被驯化的野狼一般保护奇术使。
+tc.research_name.GADOMANCY.GOLEMCOREBODYGUARD=魔像核心：保镖
+tc.research_text.GADOMANCY.GOLEMCOREBODYGUARD=可别想随便攻击我的主人
+gadomancy.research_page.GOLEMCOREBODYGUARD.1=守卫魔像固然不错，但即使经过升级，它们仍然不明白如何专门保护主人。给魔像核心：守卫稍作改造，就能轻松解决这个问题。装备了魔像核心：保镖的魔像会足够聪明，能像已驯服的狼一样跟随主人。
 
 tc.research_name.GADOMANCY.INFUSIONCLAW=自动注魔
 tc.research_text.GADOMANCY.INFUSIONCLAW=悬浮的玩意！
@@ -46,14 +46,14 @@ gadomancy.research_page.INFUSIONCLAW.2=将此设备置于符文矩阵正上方�
 
 tc.research_name.GADOMANCY.REMOTEJAR=镜像罐子
 tc.research_text.GADOMANCY.REMOTEJAR=镜像运输
-gadomancy.research_page.REMOTEJAR.1=源质镜子可谓是注魔时极好的源质移动方式，但你，却不可思议地认为，它还有未发掘的潜力。两面源质镜子连接在一起时，源质会高效地在两点之间流动。若是将源质镜子置于特殊改装过的源质罐子中，那么罐子中的空间就可以与镜中虚空相连接。要连接两个罐子，只需将一个镜像罐子放下来，并手持源质魔镜右击即可。
+gadomancy.research_page.REMOTEJAR.1=源质之镜非常适合在注魔过程中搬运源质，但你有一种奇妙的感觉：它还有未发掘的潜力。两面源质之镜连接后，可以有效地让源质在空间中的两点之间移动。将一面源质之镜放入经过特殊改造的源质罐子中，就能让其内部空间有效地与另一个罐子相连。要连接两个罐子，只需将其中一个放置在世界中，然后用另一个镜像罐子击它即可。
 gadomancy.research_page.REMOTEJAR.2=若已有既存网络，罐子将会加入这个网络中。和源质魔镜不同，镜像罐子网络可以容纳多个罐子。各个罐子彼此共享并平摊其空间，简单来说就是一个有两个罐子的网络会有两个罐子共同持有源质，若有三个罐子那就是三个，以此类推。另外，若镜像罐子满了，它就会试图将源质分摊到同网络中的别的罐子中去。
 
-tc.research_name.GADOMANCY.ETHEREAL_FAMILIAR=天域使魔
+tc.research_name.GADOMANCY.ETHEREAL_FAMILIAR=空灵使魔
 tc.research_text.GADOMANCY.ETHEREAL_FAMILIAR=一位奥术追随者
-gadomancy.research_page.ETHEREAL_FAMILIAR.1=那些飞舞的鬼火已经吸引你好久了。一般来说这样的永恒魔力都应该是被动存在的，但这些精灵受到攻击时却会以惊人的速度和效率发起反击。不仅如此，甚至仅仅是快速接近精灵都会惹怒她们。<LINE>这种行为给了你一个意想不到的灵感。通过开发精灵这种异常敏捷的天性，你也许可以将其防御本能转化为个人护卫。不幸的是，野生的精灵行踪过于诡异，极难捕捉。
-gadomancy.research_page.ETHEREAL_FAMILIAR.3=向天域之华注以大量魔力以及少量魔力物质，你成功得到了人造天域精灵。天域“使魔”将会自动跟随主人的灵气，并在装备于护符栏时以类似浮游炮台的方式向靠近其主人的敌对生物发射火花。很明显，人造精灵相比于天然精灵来说还是很虚弱，并且移动速度也不快，但你确信有办法可以增强她。
-gadomancy.research_page.ETHEREAL_FAMILIAR.4=制作天域使魔时，可以使用任意要素的天域之华，只要两者相匹配即可。同时还需要10点对应要素的源质。所选要素会影响使魔的颜色，同时使魔的升级配方也需要相同要素的天域之华与源质。所有使魔配方默认显示选用地要素时地源质的消耗量（注意：除了地要素使魔，升级配方也默认不需要地源质）
+gadomancy.research_page.ETHEREAL_FAMILIAR.1=游灵已经让你好奇了一段时间。这些有感知能力的空灵魔法碎片大多似乎都很被动，但一旦受到攻击，它们就会以惊人的速度和效率反击。不仅如此，有时只是过快靠近游灵也会引发攻击。<LINE>这种行为给了你意想不到的灵感。通过利用游灵异常敏锐的特性，或许可以扭转它的防御本能，让它成为你的私人护卫。可惜的是，野生游灵已被证明太过难以捉摸，无法捕捉。
+gadomancy.research_page.ETHEREAL_FAMILIAR.3=通过向一份空灵精粹中注入大量魔法和少量绑定剂，可以创造出人造游灵。这个空灵“使魔”会锚定在佩戴者的灵气场中，当装备在护符栏位时，它的作用类似于炮塔，会向任何攻击佩戴者的敌对生物发射火花。不过，它比野生同类要弱得多，也慢得多；但你确信一定有办法强化它。
+gadomancy.research_page.ETHEREAL_FAMILIAR.4=制作空灵使魔时，可以使用任意要素的空灵精粹，只要两者相匹配即可。同时还需要10点对应要素的源质。所选要素会影响使魔的颜色，同时使魔的升级配方也需要相同要素的空灵精粹与源质。所有使魔配方默认显示选用地要素时地源质的消耗量（注意：除了地要素使魔，升级配方也默认不需要地源质）
 
 tc.research_name.GADOMANCY.AI_SHUTDOWN=无
 tc.research_text.GADOMANCY.AI_SHUTDOWN=无
@@ -81,11 +81,11 @@ gadomancy.research_page.FAMILIAR_DAMAGE.1=通过向使魔中注入更多奥术�
 
 tc.research_name.GADOMANCY.FAMILIAR_RANGE=使魔升级：范围提升
 tc.research_text.GADOMANCY.FAMILIAR_RANGE=下一步进攻
-gadomancy.research_page.FAMILIAR_RANGE.1=辅以外部的改造，精灵的敏感度得到了提升，她的攻击范围也随之有少许提升。<LINE>每次攻击将消耗0.02单位的风Vis与0.01单位的秩序Vis。
+gadomancy.research_page.FAMILIAR_RANGE.1=通过增强游灵对外部影响的感知能力，你可以略微提升其作用范围。<LINE>每次攻击每级额外消耗0.02 Aer Vis和0.01 Ordo Vis。
 
 tc.research_name.GADOMANCY.FAMILIAR_SPEED=使魔升级：超速攻击
 tc.research_text.GADOMANCY.FAMILIAR_SPEED=某科学的超电磁炮
-gadomancy.research_page.FAMILIAR_SPEED.1=某些使魔在同时面对大量敌人时可能会吃不消。此项升级可强化天域使魔，使其攻击速度提升至原来的两倍。第二阶段不仅会进一步提高攻击速度，还能使其一击同时命中多个敌人。<LINE>每次攻击消耗0.02单位的秩序Vis和0.01单位的火焰Vis，且消耗随等级提升。
+gadomancy.research_page.FAMILIAR_SPEED.1=某些使魔在同时面对大量敌人时可能会吃不消。此项升级可强化空灵使魔，使其攻击速度提升至原来的两倍。第二阶段不仅会进一步提高攻击速度，还能使其一击同时命中多个敌人。<LINE>每次攻击消耗0.02单位的秩序Vis和0.01单位的火焰Vis，且消耗随等级提升。
 
 tc.research_name.GADOMANCY.KNOWLEDGE_BOOK=知识之书
 tc.research_text.GADOMANCY.KNOWLEDGE_BOOK=知识又是力量
@@ -124,69 +124,69 @@ gadomancy.research_page.BLOCK_PROTECTOR.4=发射器覆盖的范围可由红石�
 
 tc.research_name.GADOMANCY.ANCIENT_STONES=荒古之石
 tc.research_text.GADOMANCY.ANCIENT_STONES=邪术装饰
-gadomancy.research_page.ANCIENT_STONES.1=邪术迷宫中隐藏的秘密远不止表面所见。邪术师或许算不上出色的房间设计师，但他们用来建造的石头却展现出极强的魔法潜能。<BR>将普通的奥术石头暴露于邪术能量之下，会改变石头的魔法特性，使其反应方式更接近邪术亲属。
-gadomancy.research_page.E_DECO_BLOCKS.1=其中一些石头具有独特的性质，也许我们可以利用它们，或者也可以用它们来装饰……
+gadomancy.research_page.ANCIENT_STONES.1=邪术迷宫的奥秘远不止表面所见。邪术生物或许算不上出色的房间设计师，但它们用来建造的石头却蕴含着巨大的魔法潜力。<BR>将普通的奥术石头暴露于邪术能量之下，会改变石头的魔法特性，使其反应更接近它们的邪术同类。
+gadomancy.research_page.E_DECO_BLOCKS.1=其中一些石头具有独特的性质，也许我们可以加以利用；即便不行，也总能把它们当作装饰品来发挥价值……
 
 tc.research_name.GADOMANCY.GROWING=生长中的节点
 tc.research_text.GADOMANCY.GROWING=喂饱我西摩
-gadomancy.research_page.GROWING.1=这节点……与众不同。<BR>你之前确实认为充能节点是我们与所有Vis源头之间唯一的稳定连接，但这灵气节点似乎也十分稳定。为灵气节点充能会直接将Vis从其源头抽取到这个世界中，并将其分解为最纯净的原始要素。<BR>但是……这节点的行为确实和别的不一样。它看上去似乎在找什么……它看上去……躁动不安。这种行为在某些方面令人极度不安。
-gadomancy.research_page.GROWING.2=它究竟在找什么？就我有限的学识来说，这很像是一个饥饿的灵气节点，但总觉得有些令人非常不安的地方。
+gadomancy.research_page.GROWING.1=这个节点有些……与众不同。<BR>你原本以为，充能节点是我们与所有Vis源头之间唯一稳定的连接，但这个灵气节点似乎也非常稳定。为灵气节点充能会将其源头中的Vis引导到世界中，并将其分解为最纯净的元始要素。<BR>但是……这个节点的表现与其他节点大不相同。感觉它仿佛在寻找什么东西……它似乎……躁动不安。这种行为在某些方面令人极度不安。
+gadomancy.research_page.GROWING.2=它可能在寻找什么？根据我目前所知，它类似于饕餮灵气节点，但它身上就是有某种非常令人不安的特质。
 
-tc.research_name.GADOMANCY.GROWING_AGGRESSION=侵略行为
-tc.research_text.GADOMANCY.GROWING_AGGRESSION=有人呼叫特斯拉
-gadomancy.research_page.GROWING_AGGRESSION.1=忽然，也不知从何而来，节点突然放出了巨大的能量球。<BR>这也许是因为灵气节点不稳定导致的Vis流泄漏，并形成的能量弧。这些能量球似乎会被各种类似鲜活实体的物体吸引。<BR>你或许应该倒回去研究一下如何解决这个问题……
+tc.research_name.GADOMANCY.GROWING_AGGRESSION=攻击性行为
+tc.research_text.GADOMANCY.GROWING_AGGRESSION=快叫特斯拉来
+gadomancy.research_page.GROWING_AGGRESSION.1=突然之间，节点毫无征兆地释放出一道巨大的能量闪电。<BR>这可能是大量Vis流经灵气节点后失稳，并以能量电弧的形式释放了出来。这些闪电似乎会被任何哪怕只是稍微像生物实体的东西吸引。<BR>研究时你最好站远一点，免得再差点出事……
 
 tc.research_name.GADOMANCY.GROWING_GROWTH=生长行为
-tc.research_text.GADOMANCY.GROWING_GROWTH=捉摸不定
-gadomancy.research_page.GROWING_GROWTH.1=节点开始展现出类似饕餮节点的行为，换句话说，它开始生长了。<BR>但，和普通饕餮节点的不同似乎在于，它似乎只会吸引含有纯净源质的物体，例如精灵和天域之华。<LINE>随着研究深入，你发现这些纯净的源质似乎会和节点融为一体。要素球和精灵被吸收得最多，因为它们也最纯净。
-gadomancy.research_page.GROWING_GROWTH.2=以源质形式存在的物质化或固态Vis，比如魔豆，天域之华或者晶化源质，也可以被吸收，但是你觉得你给节点扔这些东西时应当小心谨慎……<BR>不过这个节点仍然比饕餮节点好得多。和身为哥哥的饕餮节点相比，这节点似乎会保留所有的复合要素，而不是将其分解为元始要素。似乎有什么东西在对抗元始要素……
+tc.research_text.GADOMANCY.GROWING_GROWTH=真是个挑食的家伙。
+gadomancy.research_page.GROWING_GROWTH.1=这个节点开始表现出与饕餮节点相似的特征，即它已经开始生长了。<BR>与普通饕餮节点的最大区别似乎在于，它只会吸引含有纯粹要素的东西，例如游灵和空灵精粹。<LINE>根据你的研究来看，要素越纯粹，就越可能与节点融合。要素球和游灵最容易被吸收，因为它们最为纯粹。
+gadomancy.research_page.GROWING_GROWTH.2=以源质形式物质化或固态化的Vis，比如魔豆，空灵精粹或者晶化源质，可能也有效，但你觉得往这东西里扔东西时还是得小心点……<BR>不过，它仍然远比饕餮节点更令人着迷。与它那个饥饿的兄弟不同，这个节点似乎会保留所获得复合要素的复杂性，而不是将其分解为元始要素。它似乎对元始要素有些反感……
 
 tc.research_name.GADOMANCY.GROWING_ATTACK=破坏行为
 tc.research_text.GADOMANCY.GROWING_ATTACK=停止欺凌！
-gadomancy.research_page.GROWING_ATTACK.1=似乎生长中的节点不会欺负其它节点，等等，是直接彻底摧毁其它节点！若是一个生长节点的攻击范围内有另一个节点，那么后一个节点将会遭到无情的攻击，并被撕成要素球。<BR>进一步研究显示，节点稳定器并不能阻止生长节点摧毁别的节点的过程，但是它似乎很识相，不会攻击比自己大的节点。
+gadomancy.research_page.GROWING_ATTACK.1=看来生长节点不只是欺负其他节点，而是会彻底摧毁它们！如果生长中的节点在范围内找到了另一个节点，它就会发起攻击，并将对方节点打碎成要素球。<BR>进一步研究表明，节点稳定器无法阻止生长节点摧毁其他节点，但它似乎不会攻击比自身更大的节点。
 
 tc.research_name.GADOMANCY.GROWING_GROWTHCLUE=生长的秘密
-tc.research_text.GADOMANCY.GROWING_GROWTHCLUE=解释清楚的生长
-gadomancy.research_page.GROWING_GROWTHCLUE.1=最终你终于弄清楚了节点生长背后掩藏的秘密和它潜在的危险！<LINE>以多种要素喂养的节点会变得稳定。若只反复用同一种要素喂养节点，节点最终会停止生长，变得不稳定，因为它已经过于饱和。<BR>不过它只接受纯净的要素。天域之华，晶化源质和魔豆只是弱物质化的Vis而已，节点和它们的反应并不明显……
-gadomancy.research_page.GROWING_GROWTHCLUE.2=节点除了会吞噬天域之华外，它似乎还很喜欢精灵和要素球。似乎最好的选择是拿其他灵气节点来喂它……然而这开销也太高了。<LINE>同时也伴随着巨大风险。节点越是饱和，其攻击也越频繁，伤害也越大。你现在开始思考，当节点完全饱和的时候会发生什么……
+tc.research_text.GADOMANCY.GROWING_GROWTHCLUE=生长详解
+gadomancy.research_page.GROWING_GROWTHCLUE.1=终于，你弄明白了生长的秘密，以及生长节点所潜藏的危险！<LINE>当节点被喂食多种不同的要素时，它会变得更加稳定。如果只让它反复消耗同一种要素，它就会因过度饱和而变得不稳定，并停止生长。<BR>不过，它只接受纯净的要素。空灵精粹，晶化源质和魔豆都是物质化Vis的微弱形态。节点对它们的反应并不大……
+gadomancy.research_page.GROWING_GROWTHCLUE.2=尽管节点会消耗空灵精粹，但它似乎远远更喜欢有生命的游灵和要素球。献给节点的最佳祭品之一，似乎就是其他灵气节点……不过这种方法确实代价高昂。<LINE>风险也很高。节点越饱和，它攻击周围环境的频率就越高，攻击也越猛烈。你想知道当节点完全饱和时会发生什么……
 
 tc.research_name.GADOMANCY.AURA_CORE=灵气核心
-tc.research_text.GADOMANCY.AURA_CORE=你周围的物质！
-gadomancy.research_page.AURA_CORE.1=那元始符咒所拥有的奇怪性质已困扰你多时了。它奇异的性质在你的脑海中时刻挥之不去。那符咒的性质与众不同：它不停地迸出元始能量的火花，不停地改变着颜色，这一切都使得其难以利用。在将它封印在晶化的奇金中后，它那近乎暴怒的脾气被遏制了，同时也变成了相当有用的东西：灵气核心。
-gadomancy.research_page.AURA_CORE.3=和一开始的元始符咒不同，合成灵气核心时，大部分元始能量都被去掉了。这使得灵气核心对于周围环境的灵气场异常敏感。将一个灵气核心丢在不同的魔晶簇附近并以法杖激活魔晶簇，即可将核心封装在一层水晶之中，使得核心只亲和于一种元始要素。一共有六种互不相同的核心可以制作。<BR> 想要知道各种灵气核心的作用，你需要制造灵气核心并扫描它。
+tc.research_text.GADOMANCY.AURA_CORE=周围的环境很重要！
+gadomancy.research_page.AURA_CORE.1=长久以来，元始符咒的奇异特性一直令人困惑。它不断喷出细小的元始能量火花，并以完全不稳定的方式变换颜色，其行为与其他任何东西都不同，使得元始符咒极难使用。通过将符咒包裹在一层晶化的奇金中，可以平息这些奇异的倾向，从而得到一种更加实用的物品，称为灵气核心。
+gadomancy.research_page.AURA_CORE.3=与制造它的符咒不同，灵气核心在制作过程中已经去除了大部分元始能量。这使得灵气核心极易受到环境中灵气场的影响。将其扔到元始魔晶簇附近的地面上，然后用法杖为魔晶簇充能，会使核心表面覆盖一层额外的晶体，迫使核心调谐至某一种元始要素。一共可以制作六种元始核心。<BR> 要想找到各个元始核心的用途，需要先制作它们，然后扫描它。
 
-tc.research_name.GADOMANCY.CLEAN_AURA_CORE=核心清理
-tc.research_text.GADOMANCY.CLEAN_AURA_CORE=犯错
-gadomancy.research_page.CLEAN_AURA_CORE.1=将灵气核心变回原来的样子已经证明是极为简单的过程。将要素核心丢入特制的源质浴池中即可让过多的元始能量结晶自动脱落，全程不会损伤灵气核心。
+tc.research_name.GADOMANCY.CLEAN_AURA_CORE=核心净化
+tc.research_text.GADOMANCY.CLEAN_AURA_CORE=犯了错误
+gadomancy.research_page.CLEAN_AURA_CORE.1=事实证明，将灵气核心恢复至原始状态非常简单。将要素核心投入特制的源质浴池中，即可去除多余的元始魔晶外层，而不会损坏灵气核心。
 
-tc.research_name.GADOMANCY.AURA_PYLON=灵气法柱
+tc.research_name.GADOMANCY.AURA_PYLON=灵气塔
 tc.research_text.GADOMANCY.AURA_PYLON=扩散源质
-gadomancy.research_page.AURA_PYLON.1=灵气法柱是个可以发挥火系灵气核心特性的设备。这个设备可以让源质变得不稳定并蒸发到周围的灵气场中。这个过程有点缓慢，而且源质也需要时间来达到最大浓度。当浓度足够时，这灵气场就能影响周围的环境了。
-gadomancy.research_page.AURA_PYLON.4=在你完成了灵气尖柱的组合之后，在其附近丢下一块所需要素的晶化源质。灵气法柱将会吸收该晶化源质并调节出相应的灵气光团。一旦法柱顶部的光团颜色改变，那么就能将相应颜色的源质输入到法柱的底部。若要移除晶化源质，只需要接近灵气尖柱，那块碎片会自动流进你的手中。<BR>至于从何得知不同源质的不同效果，你只能靠自己亲自动手实验了。
+gadomancy.research_page.AURA_PYLON.1=灵气塔是一种利用调谐至Ignis的灵气核心特性的装置。该装置能够使源质失稳并将其蒸发到周围的灵气场中。这个过程有些缓慢，源质需要时间才能达到完全浓度。达标后，灵气浓度应足以对环境产生实际影响。
+gadomancy.research_page.AURA_PYLON.4=组装好灵气塔后，将一块所需要素的晶化源质。丢在附近地面上，灵气塔便会自行调谐。一旦灵气塔吸入结晶，且顶部的火焰改变颜色，就可以从底部输入液态源质。移除晶化源质很简单，只需靠近到能够拾取它的距离即可。<BR>至于发现每种不同源质的作用，你认为唯一的办法就是逐一测试。
 
 tc.research_name.GADOMANCY.AURA_EFFECTS=灵气场效果
-tc.research_text.GADOMANCY.AURA_EFFECTS=那些扩散的源质究竟有何效果
-gadomancy.research_page.AURA_EFFECTS.1=大多数源质都有其独特的效果，但有些没有。不论如何，时刻保持一份各要素效果的记录是个不错的主意。
+tc.research_text.GADOMANCY.AURA_EFFECTS=扩散源质究竟有什么作用
+gadomancy.research_page.AURA_EFFECTS.1=大多数种类的源质都有各自独特的效果，但也有一些没有。无论如何，记录下每种要素的作用似乎是个好主意。
 
 tc.research_name.GADOMANCY.ARCANE_PACKAGER=奥术封包器
 tc.research_text.GADOMANCY.ARCANE_PACKAGER=把它们包起来！
-gadomancy.research_page.ARCANE_PACKAGER.1=在各种地牢，神庙和废墟中散布着大量被人称作战利品袋子的奇异物品。它们看上去坚实而轻盈，但打开后它的布衣会即刻消散，并留下大量珍贵的物品。甚至，有些从中掉落的物品看上去根本不可能装进去。<BR>进一步的研究揭开了这个谜团：这些袋子根本就不是布匹或者纤维材料制成的，而是用更稳定的Pannus源质编织而成的。
-gadomancy.research_page.ARCANE_PACKAGER.3=不仅如此，这些源质组成的纤维在有风之灵气核心的压力影响下，会自发地与其它纤维织在一起，从而更好地贴合在一起，变得更加紧密。<BR>奥术封包器便是一台模仿Pannus源质自发织成布料的过程而设计出的机械。它可以织出一种小包裹，其外观与普通战利品袋子近乎一致。它们甚至可以伪装为普通的战利品袋。当然这个过程也可以用皮革和线还原，但这样还原出的产物看起来并不是很精美。
-gadomancy.research_page.ARCANE_PACKAGER.4=一个包裹最多能装九组物品，打开时包裹会自动解体，其中物品也会自动进入打开它的人的物品栏中。袋子甚至还可以装进别的袋子中。然而，风之灵气核心对袋子的支撑有一定极限。袋子若做得太大，也许会压坏里面的袋子。为了避免这种情况，你需要调整封包器，让里面的物品掉出来，以释放压力。奥术封包器可接受红石信号控制。
+gadomancy.research_page.ARCANE_PACKAGER.1=在世界各地的地牢、神殿和遗迹中，散落着一种名为战利品袋的奇特物品。它们看起来小巧，且相对结实、轻便，但打开时，布料便会直接瓦解，留下一堆有价值的零碎物件。有时里面的东西数量甚至似乎超出了袋子本身的容量。<BR>进一步检查后发现，这种袋子其实根本不是布料制成的，而是由稳定的Pannus源质构成的细密网格。
+gadomancy.research_page.ARCANE_PACKAGER.3=不仅如此，当这些源质纤维接触到由Aer调谐的灵气核心所产生的压力时，似乎会相互编织得更加紧密。<BR>奥术封包器是一种能够复现Pannus源质形成丝线所需条件的装置。其成果是一个小小的包裹，行为表现与其他战利品袋几乎完全相同。这些小包裹甚至可以伪装成普通的战利品袋。该过程也可以用皮革和线来复现，但成品看起来实在很廉价。
+gadomancy.research_page.ARCANE_PACKAGER.4=一个包裹最多可容纳九组物品，打开时袋子会瓦解，并将其内容物掉入持有者的物品栏。甚至其他战利品袋也能被装进另一个战利品袋里。不过，Aer调谐的灵气核心只能在某种程度上稳定这些丝线。如果包裹过大，可能会导致打包机内部压力过高。为防止这种情况发生，你调整了奥术封包器，使其在内压升高到一定程度时直接将物品掉落到世界中。奥术封包器可以通过红石信号启动。
 
-tc.research_name.GADOMANCY.REVEALER=奇术视觉
-tc.research_text.GADOMANCY.REVEALER=看着那已经看到的东西
-gadomancy.research_page.REVEALER.1=在进一步研究揭示护目镜后，你最终创造出了一种新魔咒，可以为任何头盔赋予与揭示护目镜相同的效果。<BR>佩戴有此魔咒的头盔的玩家可直接看到灵气节点以及源质罐子中的源质数量。但这个附魔并不能带来Vis减免。
+tc.research_name.GADOMANCY.REVEALER=奇术视界
+tc.research_text.GADOMANCY.REVEALER=洞见已见之物
+gadomancy.research_page.REVEALER.1=在深入研究了揭示护目镜之后，你设计出一种魔咒，能让任意头盔拥有相同的效果。<BR> 这种魔咒能让任意头盔的佩戴者看见灵气节点以及罐子中的源质数量。不过，它不会提供揭示护目镜的Vis减免。
 
-tc.research_name.GADOMANCY.ARMORDISGUISE=护甲伪装术
-tc.research_text.GADOMANCY.ARMORDISGUISE=让我们来玩玩吧！
-gadomancy.research_page.ARMORDISGUISE.1=你发现了一种可以改变你的护甲外观的方法。经过此法处理后的，原有护甲效果不变，但它的外观会变成伪装用的护甲。<BR>注魔时，将最初的护甲置于中央的基座上，而伪装用的护甲则置于外侧的基座环上。<BR>然而，用于伪装的护甲将会被融合，其存在会被留下，但它的实体却会消失。
-gadomancy.research_page.ARMORDISGUISE.4=在思考了数秒后，你觉得如果把护甲换成隐身药水的话，药水会合并入护甲中，从而打造出穿着时完全透明的护甲。<LINE>将伪装过的护甲丢入净化流体中可移除伪装效果。伪装用的护甲将会被剥离并奇迹般地在被伪装护甲附近重现。
+tc.research_name.GADOMANCY.ARMORDISGUISE=盔甲伪装
+tc.research_text.GADOMANCY.ARMORDISGUISE=好戏开场！
+gadomancy.research_page.ARMORDISGUISE.1=你找到了一种改变盔甲外观的方法。原本盔甲的效果会保留，而穿戴时显示的外观则会变成伪装用的盔甲。<BR> 原盔甲放在注魔仪式的中央基座上，用于伪装原盔甲的盔甲放在外圈基座上。<BR>不过，作为伪装材料的物品会与原盔甲融合，最终只会留下它的外观。
+gadomancy.research_page.ARMORDISGUISE.4=经过再次思考，你认为如果把想要作为新外观的盔甲替换成隐身药水，药水也许会与盔甲融合，使盔甲穿戴时完全透明。<LINE>将伪装后的盔甲投入净化流体会引发反应，移除伪装效果。作为伪装的盔甲会从另一件盔甲上剥离，并奇迹般地重新出现在原先被伪装盔甲的附近。
 
 gadomancy.golemblurb.default=??
-gadomancy.golemblurb.breakcore=吾主,吾应粉碎万物,又或仅何种方块？
+gadomancy.golemblurb.breakcore=主人，我是该破坏任何东西，还是某个特定的东西？另外，我该使用工具还是不用工具？
 gadomancy.golem.breakcore=魔像核心：破坏
-gadomancy.golem.bodyguardcore=魔像核心：护法
+gadomancy.golem.bodyguardcore=魔像核心：保镖
 
 gadomancy.upgrades.runicshield=符文护盾
 
@@ -203,9 +203,9 @@ gadomancy.eldritch.noflyCreative=(甚至是在创造模式)
 gadomancy.eldritch.nobreakPortalNothing=该传送门不可破坏。
 
 gadomancy.eldritch.maze.portalSpawned=你感觉到迷宫各处都有传送门打开。
-gadomancy.eldritch.maze.first=你在%s内完成了诡异迷宫。
-gadomancy.eldritch.maze.newBest=新的最快诡异迷宫通关时间：%s。先前最佳时间：%s。
-gadomancy.eldritch.maze.default=你在%s内完成了诡异迷宫。最佳时间：%s。
+gadomancy.eldritch.maze.first=你在%s内完成了邪术迷宫。
+gadomancy.eldritch.maze.newBest=新的邪术迷宫最速通关时间：%s。此前最佳时间：%s。
+gadomancy.eldritch.maze.default=你在%s内完成了邪术迷宫。最佳时间：%s。
 
 tile.BlockStickyJar.name=黏性罐子
 tile.BlockArcaneDropper.name=奥术投掷器
@@ -224,16 +224,16 @@ tile.BlockStoneMachine.4.name=奥术封包器
 tile.BlockStoneMachine.5.name=关闭AI（WIP）
 tile.BlockStoneMachine.11.name=魔法柱
 tile.BlockStoneMachine.15.name=魔法柱
-tile.BlockAuraPylon.name=灵气法柱
-tile.BlockAuraPylon.0.name=灵气法柱
-tile.BlockAuraPylon.1.name=灵气法柱拱顶石
+tile.BlockAuraPylon.name=灵气塔
+tile.BlockAuraPylon.0.name=灵气塔
+tile.BlockAuraPylon.1.name=灵气塔尖顶
 tile.BlockKnowledgeBook.name=知识之书
 tile.BlockEssentiaCompressor.name=源质冷凝器
 
 gadomancy.nodes.GROWING=微光
 gadomancy.nodes.STARVING=饥饿
 
-gadomancy.auracore.unused=(暂无用途)
+gadomancy.auracore.unused=（暂无用途）
 gadomancy.auracore.blank=空
 
 gadomancy.aura.research.unlock=今,汝始知%s源质之功效.
@@ -334,4 +334,4 @@ potion.achromatic=大惊失色
 potion.eldritch=邪术
 potion.visdiscount=Vis亲和
 
-gadomancy.enchantment.revealer=奇术视觉
+gadomancy.enchantment.revealer=奇术视界

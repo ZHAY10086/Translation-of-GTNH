@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: 装饰性赛特斯石英方块
+  title: 装饰性定质石英方块
   icon: appliedenergistics2:tile.QuartzStairBlock
 categories:
 - misc ingredients blocks
@@ -17,7 +17,7 @@ item_ids:
 - appliedenergistics2:tile.QuartzPillarSlabBlock
 ---
 
-# 赛特斯石英装饰方块
+# 定质石英装饰方块
 <Row>
 <BlockImage id="appliedenergistics2:tile.BlockQuartz" scale="4" />
 <BlockImage id="appliedenergistics2:tile.BlockQuartzChiseled" scale="4" />

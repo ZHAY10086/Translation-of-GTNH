@@ -117,11 +117,11 @@ tile.TaintLeaves.name=腐化树叶
 tile.TaintSapling.name=腐化树苗
 tile.TaintStone_Smooth.name=腐化石头
 tile.TaintStone_Brick.name=腐化石砖
-darkflower.euclidaisy.name=天域菊
+darkflower.euclidaisy.name=欧氏菊
 darkflower.whisperweed.name=细语草
 darkflower.tainthistle.name=腐化蓟
 darkflower.bloodthorn.name=血荆棘
-tile.botania:flower.euclidaisy.name=天域菊
+tile.botania:flower.euclidaisy.name=欧氏菊
 tile.botania:flower.whisperweed.name=细语草
 tile.botania:flower.tainthistle.name=腐化蓟
 tile.botania:flower.bloodthorn.name=血荆棘
@@ -298,7 +298,7 @@ forbidden.research_page.MORPHTOOLS.1=避役工具是种三合一的工具。当�
 #
 forbidden.research_name.CLUSTER=魔咒：炽心
 forbidden.research_text.CLUSTER=核心之避役
-forbidden.research_page.CLUSTER.1=你研究出一种能让避役镐模仿炽心镐效果的魔咒。进行炽心附魔后的避役镐在采掘某种矿石时有几率掉落原矿簇。原矿簇是一种比天然矿石纯度更高的矿藏，冶炼时相比普通矿石能够翻倍得到产物。炽心魔咒等级越高掉落原矿簇几率越大。
+forbidden.research_page.CLUSTER.1=你研究出一种能让避役镐模仿熔核之镐效果的魔咒。进行炽心附魔后的避役镐在采掘某种矿石时有几率掉落原矿簇。原矿簇是一种比天然矿石纯度更高的矿藏，冶炼时相比普通矿石能够翻倍得到产物。炽心魔咒等级越高掉落原矿簇几率越大。
 #
 forbidden.research_name.IMPACT=魔咒：冲击
 forbidden.research_text.IMPACT=有一天墙壁轰然倒塌。
@@ -374,9 +374,9 @@ forbidden.research_name.HELLFIRE=地狱火领主
 forbidden.research_text.HELLFIRE=从此势不可挡
 forbidden.research_page.HELLFIRE.1=身陷下界是最糟糕的体验。当你克服了你所需要克服的重重困难，终于就要能回到家园的时候，一些愚蠢的幽魂却打算耀武扬威地对你轰炸一通，以至于传送门都被关掉了。当然，若随身携带着打火石再重新修好也并不费事，但谁会一直随身带这些玩意儿？<BR><BR>你研究出一种利用法杖中的Vis点燃某些材料的方法。手持未安装核心的法杖，右击下界岩或黑曜石的上方，就会消耗法杖中的一些Ignis Vis并点燃一团火焰。
 #
-forbidden.research_name.EUCLIDAISY=天域菊
+forbidden.research_name.EUCLIDAISY=欧氏菊
 forbidden.research_text.EUCLIDAISY=俺の嫁，以月亮的名义，能量超⑨千！我反正信了！
-forbidden.research_page.EUCLIDAISY.1=天域之华是源质的重要来源，也是世界盐配方中非常重要的材料。不幸的是它们很难获得。精灵并不常见，而有自尊心的奇术使很少会想要去敲碎节点。<BR><BR>融汇奇术与植物魔法的知识你研究出一种花，能够耗费大量法力打破现实世界的藩篱。尽管这道裂隙不足以形成一个节点，但却能够维持一段时间，足以让单个的天域之华漏出。通入红石信号能够让这朵花停止运作。
+forbidden.research_page.EUCLIDAISY.1=空灵精粹是获取稀有Auram源质的极佳来源。可惜的是，它们非常难以获得。游灵并不常见，而稍有自尊的奇术使也不愿屈尊去砸开节点。<BR><BR>通过将奇术与树篱魔法结合，你创造出一种能够利用Mana撕裂现实结构的花朵。这道裂口并不足以稳定形成节点，但能维持足够长的时间，落下一缕游丝般的精粹。对花朵施加红石信号会使其停止运作。
 #
 forbidden.research_name.WHISPERWEED=细语草
 forbidden.research_text.WHISPERWEED=这是外号，不是替身
@@ -395,8 +395,8 @@ forbidden.research_text.CONSUMPTIONCINCTURE=节食，是弱者才会做的事
 forbidden.research_page.CONSUMPTIONCINCTURE.1=最近，你总觉得腰带有点紧。你试着换了几条更大的，可它们准是哪里出了问题，怎么每条洗过之后都像是缩水了？一天夜里，你正吃着宵夜，忽然灵光一闪：何不做一条能让自己放开胃口的腰带？<BR><BR>戴上饕餮腰带，你就能一口吞下食物，转眼喝完饮料和药水。更妙的是，哪怕你的胃已经抗议道一口也塞不下了，你居然总能腾出地方再吃点。<BR><BR>多吃一小份甜点，能有什么坏处呢？
 #
 # Lexicon
-forbidden.lexicon.euclidaisy=天域菊
-forbidden.lexicon.euclidaisy.0=那古怪的粉色&1天域菊&0十分不可 思议.它耗费大量魔力变幻出 一些看来只有奇术使用得着的 天域之华.<br>这种手法似乎并非寻常的知识. 试试查阅奇术秘典?
+forbidden.lexicon.euclidaisy=欧氏菊
+forbidden.lexicon.euclidaisy.0=那古怪的粉红色&1欧氏菊&0十分不可 思议.它耗费大量魔力变幻出 一些看来只有奇术使用得着的 空灵精粹.<br>这种手法似乎并非寻常的知识. 试试查阅奇术秘典?
 forbidden.lexicon.whisperweed=细语草
 forbidden.lexicon.whisperweed.0=&1细语草&0是种不开心的植物,它 总是会向那些愿意聆听的人 倾吐秘密.关于这个植物似乎 并没有什么要说的,因为那些 秘密和植物学的联系不大.<br>&o比万事通知道的秘密还要多&r
 forbidden.lexicon.tainthistle=腐化蓟

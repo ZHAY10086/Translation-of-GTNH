@@ -69,7 +69,7 @@ item.crystalBrain.name=水晶之脑
 item.edible.name=交易汞剂
 item.enchantedPaper.name=附魔纸
 item.foodstuff.name=Vis菇汤
-item.glyph.name=水之印泥
+item.glyph.name=水相混合剂
 item.golemWorkbenchUpgrade.name=工作台升级
 item.horizontal.name=贪婪珍珠碎片
 item.ingredient.name=汇流圆盘
@@ -545,7 +545,7 @@ ic2.itemCellLava=熔岩单元
 ic2.itemCellPahoehoelava=绳状熔岩单元
 
 # Thaumcraft
-item.ArcaneDoorKey.name=钥匙
+item.ArcaneDoorKey.name=奥术钥匙
 item.ItemAmuletRunic.name=符文护盾护身符
 item.ItemAmuletVis.name=Vis石
 item.ItemBaubleBlanks.name=凡人护身符/指环/腰带

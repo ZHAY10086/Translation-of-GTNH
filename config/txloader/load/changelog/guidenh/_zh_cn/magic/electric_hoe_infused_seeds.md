@@ -1,6 +1,6 @@
 ---
 navigation:
-  title: 电子句芒锄 × 蕴魔种子
+  title: 电子丰饶之锄 × 蕴魔种子
   parent: magic.md
   icon: EMT:ElectricHoeGrowth
 categories:

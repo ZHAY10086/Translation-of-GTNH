@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: 装饰性福鲁伊克斯方块
+  title: 装饰性流变方块
   icon: appliedenergistics2:tile.FluixStairBlock
 categories:
 - misc ingredients blocks
@@ -10,7 +10,7 @@ item_ids:
 - appliedenergistics2:tile.FluixSlabBlock
 ---
 
-# 福鲁伊克斯装饰方块
+# 流变装饰方块
 
 <Row gap="20">
 <BlockImage id="appliedenergistics2:tile.FluixStairBlock" perspective="isometric-north-west" scale="4" /> 

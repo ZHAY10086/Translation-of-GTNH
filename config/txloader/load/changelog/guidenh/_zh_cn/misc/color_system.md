@@ -68,7 +68,7 @@ date: 2026-05-20
 | `\&#FF6B4A` | <Color color="#FF6B4A">珊瑚橙</Color> |
 | `\&#4ECDC4` | <Color color="#4ECDC4">柔和青绿</Color> |
 | `\&#7B68EE` | <Color color="#7B68EE">岩板蓝</Color> |
-| `\&#FF69B4` | <Color color="#FF69B4">亮粉色</Color> |
+| `\&#FF69B4` | <Color color="#FF69B4">亮粉红色</Color> |
 
 ## 渐变：
 

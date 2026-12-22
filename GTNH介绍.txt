@@ -34,7 +34,7 @@
 你做的每件事，你所合成的每一个物品，都是与格雷科技有关的。我用我自己制作的GT New Horizons Core和GTTweaker Mod两个Mod魔改了各种GT机器。你也可以游玩TiC, Railcraft, Forestry, Extra Utilities, Openblocks, AE2, Buildcraft, Galacticraft with many addons, Gendustry, Steve's Carts, Open Computers和其他Mod。
 
 魔法
-许多Mod都与奇术工艺Mod进行了紧密联动。它的扩展，如禁忌魔法，自动化魔法，奇术工匠，奇术能源和奇术视野等奇术工艺扩展我全部进行了魔改。如果你已经游玩了一段时间的话，如果你的魔力足够的话，那么你完全可以体验到巫术,甚至血魔法Mod的游戏内容。
+许多Mod都与奇术工艺Mod进行了紧密联动。它的扩展，如禁忌魔法，自动化魔法，奇术工匠，奇术能源和奇术疆界等奇术工艺扩展我全部进行了魔改。如果你已经游玩了一段时间的话，如果你的魔力足够的话，那么你完全可以体验到巫术,甚至血魔法Mod的游戏内容。
 
 探索
 你可以使用超多生物群系，真实地形生成来创建一个及其真实的地形。暮色森林(通关它才代表着奇术工艺的通关),星系Mod和其他Mod添加了超过八个维度。

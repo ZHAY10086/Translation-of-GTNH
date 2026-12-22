@@ -13,7 +13,7 @@ item_ids:
 
 <BlockImage id="appliedenergistics2:tile.BlockQuartzGrowthAccelerator" scale="4"/>
 
-用以加速福鲁伊克斯种子、赛特斯石英种子以及下界石英种子的生长的过程：
+用以加速流变种子、定质石英种子以及下界石英种子的生长的过程：
 
 当某格水(包括流动的水)接触到工作中的晶体催生器的表面时，在这格水中生长的种子会受到加速作用。
 
@@ -27,7 +27,7 @@ item_ids:
 
 如需手动供能，可在设备顶部或底部放置<ItemLink id="appliedenergistics2:item.ItemMultiMaterial:46" />（木质曲柄）并右键点击。
 
-该设备仅通过两端带有粉色福鲁伊克斯装饰的部位连接线缆。
+该设备仅通过两端带有粉红色流变装饰的部位连接线缆。
 
 <GameScene width="300" zoom="6" interactive={true}>
   <ImportStructure src="../assets/structures/growth_accelerator.snbt" />

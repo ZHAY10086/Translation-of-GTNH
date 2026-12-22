@@ -53,7 +53,7 @@ navigation:
   </BoxAnnotation>
 
   <BoxAnnotation color="#dddddd" min="4 5 0" max="4.3 4 1">
-  （5）输出总线#3：过滤赛特斯石英水晶，装有2张加速卡。
+  （5）输出总线#3：过滤定质石英水晶，装有2张加速卡。
   <Row><ItemImage id="appliedenergistics2:item.ItemMultiMaterial:10" scale="2" /> <ItemImage id="appliedenergistics2:item.ItemMultiMaterial:30" scale="2" /></Row>
   </BoxAnnotation>
 
@@ -170,7 +170,7 @@ navigation:
 ## 工作原理
 
 1. <ItemLink id="appliedenergistics2:tile.BlockInterface" />将材料存入木桶。
-2. 第一个[管道子网络](pipe_subnet.md)（橙色）从木桶中抽取硅、红石粉，以及相应压印器的材料（金锭、赛特斯石英水晶、钻石）并存入相应<ItemLink id="appliedenergistics2:tile.BlockInscriber" />。
+2. 第一个[管道子网络](pipe_subnet.md)（橙色）从木桶中抽取硅、红石粉，以及相应压印器的材料（金锭、定质石英水晶、钻石）并存入相应<ItemLink id="appliedenergistics2:tile.BlockInscriber" />。
 3. 前四个<ItemLink id="appliedenergistics2:tile.BlockInscriber" />制造<ItemLink id="appliedenergistics2:item.ItemMultiMaterial:20" />、<ItemLink id="appliedenergistics2:item.ItemMultiMaterial:22" />、<ItemLink id="appliedenergistics2:item.ItemMultiMaterial:23" />、<ItemLink id="appliedenergistics2:item.ItemMultiMaterial:24" />。
 4. 第二个和第三个[管道子网络](pipe_subnet.md)（绿色）将电路板和硅板从前四个<ItemLink id="appliedenergistics2:tile.BlockInscriber" />中取出并放入第五个也是最终工序<ItemLink id="appliedenergistics2:tile.BlockInscriber" />。
 5. 第五个<ItemLink id="appliedenergistics2:tile.BlockInscriber" />组装[处理器](../items_blocks/processors.md)。

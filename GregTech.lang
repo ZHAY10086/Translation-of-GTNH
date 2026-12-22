@@ -269,12 +269,12 @@ languagefile {
     S:Material.ceriumextractingnanoresin=铈萃取纳米树脂
     S:Material.ceriumoxalate=草酸铈
     S:Material.ceriumoxalate.ChemicalFormula=Ce₂(C₂O₄)₃
-    S:Material.certusquartz=赛特斯石英
+    S:Material.certusquartz=定质石英
     S:Material.ceruclase=暗影秘银
     S:Material.chalcopyrite=黄铜矿
     S:Material.charcoal=木炭
     S:Material.charcoalbyproducts=木炭副产
-    S:Material.chargedcertusquartz=充能赛特斯石英
+    S:Material.chargedcertusquartz=充能定质石英
     S:Material.cheese=奶酪
     S:Material.chili=辣椒
     S:Material.chimerite=精灵矿
@@ -572,7 +572,7 @@ languagefile {
     S:Material.flint=燧石
     S:Material.flocculationwasteliquid=絮凝废液
     S:Material.florencite=磷铝铈矿
-    S:Material.fluix=福鲁伊克斯
+    S:Material.fluix=流变
     S:Material.fluor-buergerite=氟铁电气石
     S:Material.fluor-buergerite.ChemicalFormula=NaFe₃Al₆(Si₆O₁₈)(BO₃)₃O₃F
     S:Material.fluorcaphite=氟碳铈矿
@@ -1857,7 +1857,7 @@ languagefile {
     S:comb.caelestis_red=纯色红蜂窝
     S:comb.callisto_ice=木卫四冰蜂窝
     S:comb.centauri=半人马蜂窝
-    S:comb.certus=赛特斯蜂窝
+    S:comb.certus=定质蜂窝
     S:comb.chrome=铬蜂窝
     S:comb.coal=煤蜂窝
     S:comb.conductive_iron=导电铁蜂窝
@@ -1889,7 +1889,7 @@ languagefile {
     S:comb.europium=铕蜂窝
     S:comb.fire_essence=火焰精华蜂窝
     S:comb.firestone=火石蜂窝
-    S:comb.fluix=福鲁伊克斯蜂窝
+    S:comb.fluix=流变蜂窝
     S:comb.fluorine=氟蜂窝
     S:comb.gaia_spirit=盖亚之魂蜂窝
     S:comb.gallium=镓蜂窝

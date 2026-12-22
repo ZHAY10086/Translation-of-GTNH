@@ -100,7 +100,7 @@ item.EMT.omnitool.diamond.name=钻石钻锯
 item.EMT.omnitool.thaumium.name=奇金钻锯
 item.EMT.chainsaw.stream.name=奔雷电锯
 item.EMT.drill.rockbreaker.name=岩石粉碎者
-item.EMT.hoeofgrowth.electric.name=电子句芒锄
+item.EMT.hoeofgrowth.electric.name=电子丰饶之锄
 item.EMT.focus.explosion.name=法杖核心：爆炸
 item.EMT.focus.christmas.name=法杖核心：圣诞
 item.EMT.focus.shield.name=法杖核心：护盾
@@ -233,7 +233,7 @@ emt.tag.Diamond Omnitool=万能的工具
 emt.text.Diamond Omnitool=铁制钻锯的发现让你试着将同样的结合用在一些更强力的设备上.你已发现了一种结合钻石电锯和电钻的方法,结果得到了一个拥有砍树和挖矿并御敌的工具,同时保持着钻石工具的特性.由于钻石在被制成电钻电锯这样的工具后很难被重塑,所以你将需要一点魔法的力量来融合它们.
 
 emt.rsname.Thaumium Omnitool=奇金钻锯
-emt.tag.Thaumium Omnitool=奇金复合工具
+emt.tag.Thaumium Omnitool=神秘复合工具
 emt.text.Thaumium Omnitool=在创作了钻石钻锯和铁钻锯之后,下一步就是用在奇术材料上了.不幸的是,这不是一个容易事,你发现了一种结合奇金电钻和奇金电锯的方法,而得到了一个有挖矿和砍树能力的工具.这些工具已被注入Vis.你不确定下次注入时将会发生什么.
 
 emt.rsname.Explosion Focus=法杖核心：爆炸
@@ -282,7 +282,7 @@ emt.text.Chainsaw of the Stream=在研究了奔雷斧和奇金电锯后,你试�
 
 emt.rsname.Drill of the Rockbreaker=岩石粉碎者
 emt.tag.Drill of the Rockbreaker=疯狂挖矿
-emt.text.Drill of the Rockbreaker=在研究了炽心镐、后土锹和奇金电钻后，你成功整合了它们的大部分能力，制造出一种电动工具，能够极快地挖掘3x3x1范围内的镐类方块与泥土类方块。<BR><BR>这件奇妙的装置可以在按住Shift的同时右击，以找出最近的矿簇，不过会消耗一些EU。
+emt.text.Drill of the Rockbreaker=在研究了熔核之镐、撼地之锹和奇金电钻后，你成功整合了它们的大部分能力，制造出一种电动工具，能够极快地挖掘3x3x1范围内的镐类方块与泥土类方块。<BR><BR>这件奇妙的装置可以在按住Shift的同时右击，以找出最近的矿簇，不过会消耗一些EU。
 
 emt.rsname.Shield Block=护盾方块
 emt.tag.Shield Block=魔法保护
@@ -306,7 +306,7 @@ emt.text.Lightning Summoner=这个物品是你的死敌:高压苦力怕所掉落
 
 emt.rsname.Supercharged Mjolnir=高压雷神之锤
 emt.tag.Supercharged Mjolnir=将它据为己有
-emt.text.Supercharged Mjolnir=在对各个世界和维度中的地牢进行探索之后，你已经成功地找到了一种方法来压制托尔(雷神)的力量，使得他的锤子变为你的所有物。此外，你可以用你的锤子召唤守卫(类似雪傀儡的奇怪生物)来保护你。然而，这把锤子失去了在你所指之处召唤闪电的力量，并且使用时会在你的周围召唤一圈闪电。
+emt.text.Supercharged Mjolnir=在对遍布各个世界与维度的地牢进行了更多探索后，你终于找到了一种能够压过托尔力量的方法，使他的锤子归你所有。此外，你还设法让自己的锤子召唤出守卫（类似雪傀儡的奇异生物）来保护你。然而，这把锤子失去了在你所指之处召唤闪电的力量，并且使用时会在你的周围召唤一圈闪电。
 
 emt.rsname.Industrial Wand Charging Station=工业法杖充能站
 emt.tag.Industrial Wand Charging Station=用工业的方式为你的法杖充能
@@ -350,7 +350,7 @@ emt.text.Electric Scribing Tools=你不想再杀墨鱼了.因此你研究出了�
 
 emt.rsname.Etheral Processor=天域加工机
 emt.tag.Etheral Processor=天空如此湛蓝...
-emt.text.Etheral Processor=在你为了处理众多矿物而开发炼狱熔炉的地狱能量后，你脑子中出现了一些完全不同的想法。现在你使用名为"古德"的力量，来自天空和叫做天堂的这些。这个天域加工机使得每个冶炼的产物双倍，并且有10%的几率产生一个奇金粒作为奖励。你知道他有两个缺点：尽管它使冶炼产物双倍，但这也要双倍于一个物品的冶炼时间。并且由于它是高级魔法的发明，一些普通的冶炼合成会失效。你相信圆石不能在这个奇妙的机器里被烧成石头。
+emt.text.Etheral Processor=在借助地狱熔炉汲取地狱之力、从采矿过程中获得一些回报之后，你现在脑海里有了截然不同的想法。如今，你正运用着来自“善”、天空以及所谓“天堂”的力量。这台天域加工机能使熔炼配方的产量翻倍，并有10%的概率额外获得一个奇金粒。你知道它有两个缺点：由于熔炼产量翻倍，处理物品所需的时间也会加倍。由于它是一台高度魔法化的设备，一些普通的熔炼配方似乎无法工作。你确信将圆石熔炼成石头的配方在这台奇迹机器上是行不通的。
 
 emt.rsname.Water Infused Solar Panels=水注魔太阳能
 emt.tag.Water Infused Solar Panels=该死又下雨了!
@@ -384,9 +384,9 @@ emt.rsname.Portable Node=便携式节点
 emt.tag.Portable Node=处处实用
 emt.text.Portable Node=在对罐中节点进行深入研究后,你成功制作出了一个能生成随机节点的道具.然而,由于你无法理解节点的一些魔法部分所以这个便携及节点将会是凋零且不稳定的.<BR><BR>你只能通过shift+右键去除它,并且你觉得你应该早些处理它,因为不稳定节点是...十分无法预料的.
 
-emt.rsname.Electric Hoe of Growth=电子句芒锄
+emt.rsname.Electric Hoe of Growth=电子丰饶之锄
 emt.tag.Electric Hoe of Growth=惊人的自然力量
-emt.text.Electric Hoe of Growth=你试着升级你的句芒锄.现在它对土地和植物就像之前的句芒锄一样工作.<BR><BR>然而,对你来说这个工具里的魔力过于强力难以全部转为使用一般电力的性能,在它用坏前你还会有几次使用的次数,它是可充电的.
+emt.text.Electric Hoe of Growth=你试着升级你的丰饶之锄.现在它对土地和植物就像之前的丰饶之锄一样工作.<BR><BR>然而,对你来说这个工具里的魔力过于强力难以全部转为使用一般电力的性能,在它用坏前你还会有几次使用的次数,它是可充电的.
 
 emt.rsname.Wand Focus: Charging=法杖核心：充电
 emt.tag.Wand Focus: Charging=从电力到Vis

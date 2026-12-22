@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: 赛特斯石英粉
+  title: 定质石英粉
   icon: gregtech:gt.metaitem.01:2516
 categories:
 - misc ingredients blocks
@@ -9,7 +9,7 @@ item_ids:
 - gregtech:gt.metaitem.01:2516
 ---
 
-# 赛特斯石英粉
+# 定质石英粉
 
 <ItemImage id="gregtech:gt.metaitem.01:2516" scale="4" />
 

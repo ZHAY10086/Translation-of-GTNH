@@ -115,7 +115,7 @@ tile.saplings.firSapling.name=杉树树苗
 tile.saplings.etherealSapling.name=空灵树苗
 tile.saplings.orangeautumnSapling.name=橙色秋天树苗
 tile.saplings.originSapling.name=起源树苗
-tile.saplings.pinkcherrySapling.name=粉色樱花树苗
+tile.saplings.pinkcherrySapling.name=粉红色樱花树苗
 tile.saplings.mapleSapling.name=枫树树苗
 tile.saplings.whitecherrySapling.name=白色樱花树苗
 tile.saplings.hellbarkSapling.name=地狱皮树苗
@@ -259,7 +259,7 @@ tile.leaves2.ethereal.name=空灵树叶
 tile.leaves2.orangeautumn.name=橙色秋天树叶
 
 tile.leaves3.origin.name=起源树叶
-tile.leaves3.pinkcherry.name=粉色樱花树叶
+tile.leaves3.pinkcherry.name=粉红色樱花树叶
 tile.leaves3.maple.name=枫树树叶
 tile.leaves3.whitecherry.name=白色樱花树叶
 

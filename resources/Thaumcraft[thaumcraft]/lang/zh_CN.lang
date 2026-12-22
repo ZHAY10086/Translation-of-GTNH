@@ -46,7 +46,7 @@ entity.Thaumcraft.ShockOrb.name=电球
 entity.Thaumcraft.GolemOrb.name=能量法球
 entity.Thaumcraft.BottleTaint.name=腐化瓶
 entity.Thaumcraft.Firebat.name=九狱焱蝠
-entity.Thaumcraft.Wisp.name=精灵
+entity.Thaumcraft.Wisp.name=游灵
 entity.Thaumcraft.Alumentum.name=源动之焰
 entity.Thaumcraft.GiantBrainyZombie.name=狂怒僵尸
 entity.Thaumcraft.BrainyZombie.name=愤怒僵尸
@@ -150,7 +150,7 @@ tile.blockCustomPlant.0.name=宏伟之木树苗
 tile.blockCustomPlant.1.name=银树树苗
 tile.blockCustomPlant.2.name=微光叶
 tile.blockCustomPlant.3.name=火焰草
-tile.blockCustomPlant.4.name=天域花
+tile.blockCustomPlant.4.name=空灵花
 tile.blockCustomPlant.5.name=Vis菇
 tile.blockMetalDevice.0.name=坩埚
 tile.blockMetalDevice.1.name=奥术蒸馏器
@@ -181,7 +181,7 @@ tile.blockCandle.2.name=品红色油脂蜡烛
 tile.blockCandle.3.name=淡蓝色油脂蜡烛
 tile.blockCandle.4.name=黄色油脂蜡烛
 tile.blockCandle.5.name=黄绿色油脂蜡烛
-tile.blockCandle.6.name=粉色油脂蜡烛
+tile.blockCandle.6.name=粉红色油脂蜡烛
 tile.blockCandle.7.name=灰色油脂蜡烛
 tile.blockCandle.8.name=淡灰色油脂蜡烛
 tile.blockCandle.9.name=青色油脂蜡烛
@@ -206,7 +206,7 @@ tile.blockWoodenDevice.8.2.name=品红色旗帜
 tile.blockWoodenDevice.8.3.name=淡蓝色旗帜
 tile.blockWoodenDevice.8.4.name=黄色旗帜
 tile.blockWoodenDevice.8.5.name=黄绿色旗帜
-tile.blockWoodenDevice.8.6.name=粉色旗帜
+tile.blockWoodenDevice.8.6.name=粉红色旗帜
 tile.blockWoodenDevice.8.7.name=灰色旗帜
 tile.blockWoodenDevice.8.8.name=淡灰色旗帜
 tile.blockWoodenDevice.8.9.name=青色旗帜
@@ -252,7 +252,7 @@ tile.blockTaintFibres.4.name=成熟孢子梗
 tile.blockFluxGoo.name=咒波黏浆
 tile.blockFluxGas.name=咒波瓦斯
 tile.blockFluidPure.name=净化流体
-tile.blockFluidDeath.name=死亡之水  
+tile.blockFluidDeath.name=液态死亡
 tile.blockStoneDevice.0.name=炼金炉
 tile.blockStoneDevice.1.name=奥术基座
 tile.blockStoneDevice.2.name=符文矩阵
@@ -424,20 +424,20 @@ item.ItemNuggetChicken.name=鸡肉粒
 item.ItemNuggetBeef.name=牛肉粒
 item.ItemNuggetPork.name=猪肉粒
 item.ItemNuggetFish.name=鱼肉粒
-item.BlockJarFilledItem.name=源质罐子
-item.BlockJarFilledItem.void.name=源质虚空罐子
+item.BlockJarFilledItem.name=罐装源质
+item.BlockJarFilledItem.void.name=虚空罐装源质
 item.BlockJarNodeItem.name=罐中节点
-item.TripleMeatTreat.name=三层肉饼
-item.ItemShovelElemental.name=后土锹
-item.ItemPickaxeElemental.name=炽心镐
-item.ItemAxeElemental.name=奔流斧
-item.ItemHoeElemental.name=句芒锄
-item.ItemSwordElemental.name=风雷剑
+item.TripleMeatTreat.name=三拼蜜肉
+item.ItemShovelElemental.name=撼地之锹
+item.ItemPickaxeElemental.name=熔核之镐
+item.ItemAxeElemental.name=奔流之斧
+item.ItemHoeElemental.name=丰饶之锄
+item.ItemSwordElemental.name=西风之剑
 item.ItemChestplateRobe.name=奇术使法袍
 item.ItemLeggingsRobe.name=奇术使护腿
 item.ItemBootsRobe.name=奇术使之靴
-item.ArcaneDoorKey.0.name=铁钥匙
-item.ArcaneDoorKey.1.name=金钥匙
+item.ArcaneDoorKey.0.name=铁奥术钥匙
+item.ArcaneDoorKey.1.name=金奥术钥匙
 item.HandMirror.name=魔法手镜
 item.ItemInkwell.name=抄写工具
 item.ItemThaumometer.name=奇术测量仪
@@ -456,7 +456,7 @@ item.researchnotes.name=研究笔记
 item.researchnotes.unknown.1=未知知识
 item.researchnotes.unknown.2=<右击以揭晓> 
 item.discovery.name=发现
-item.ItemWispEssence.name=天域之华
+item.ItemWispEssence.name=空灵精粹
 item.ItemCrystalEssence.name=晶化源质
 item.ItemEssence.0.name=玻璃安瓿
 item.ItemEssence.1.name=源质安瓿
@@ -528,7 +528,7 @@ item.ItemAmuletVis.0.name=Vis石
 item.ItemAmuletVis.1.name=Vis存储护身符
 item.ItemGirdleHover.name=奇术静力腰带
 item.ItemBathSalts.name=净化浴盐
-item.ItemBucketDeath.name=桶装死亡之水
+item.ItemBucketDeath.name=桶装液态死亡
 item.ItemBucketPure.name=桶装净化流体
 item.ItemHelmetFortress.name=奇金要塞兜鍪
 item.ItemChestplateFortress.name=奇金要塞胸铠
@@ -560,7 +560,7 @@ item.ItemHelmetVoidRobe.name=虚空奇术使兜帽
 item.ItemChestplateVoidRobe.name=虚空奇术使法袍
 item.ItemLeggingsVoidRobe.name=虚空奇术使护腿
 item.ItemSanitySoap.name=祛邪肥皂
-item.ItemSanityChecker.name=神智检测仪
+item.ItemSanityChecker.name=神智检定仪
 item.ItemHelmetCultistRobe.name=猩红教团兜帽
 item.ItemChestplateCultistRobe.name=猩红教团法袍
 item.ItemLeggingsCultistRobe.name=猩红教团护腿
@@ -584,7 +584,7 @@ item.ItemPrimalCrusher.name=元始杵
 fluid.fluxGoo=咒波黏浆
 fluid.fluxGas=咒波瓦斯
 fluid.fluidPure=净化流体
-fluid.fluidDeath=死亡之水
+fluid.fluidDeath=液态死亡
 #
 # General Focus Upgrades
 focus.upgrade.potency.name=效能
@@ -866,7 +866,7 @@ tc.research_category.BASICS=基本信息
 tc.research_category.THAUMATURGY=奇术
 tc.research_category.ALCHEMY=炼金术
 tc.research_category.ARTIFICE=造物
-tc.research_category.GOLEMANCY=魔像术
+tc.research_category.GOLEMANCY=魔像学
 tc.research_category.ELDRITCH=邪术学
 #  
 # Special formatting codes:
@@ -999,7 +999,7 @@ tc.research_text.CAP_gold=高调做事
 tc.research_page.CAP_gold.1=金是远比铁优越的聚焦媒介，用这种材料封端的法杖在引导Vis时不会有损失。
 #
 tc.research_name.CAP_thaumium=奇金杖端
-tc.research_text.CAP_thaumium=奇金法杖核心
+tc.research_text.CAP_thaumium=魔法杖端
 tc.research_page.CAP_thaumium.1=奇金以其储存和吸收魔法的能力而闻名，因此用它来制作杖端是合乎逻辑的选择。它在汇聚各类Vis方面非常高效。<BR>仅在奥术工作台中合成这些杖端还不够——还需要向它们注入额外的魔法能量，才能使其可用。
 #
 tc.research_name.CAP_silver=银杖端
@@ -1118,7 +1118,7 @@ tc.research_page.FOCUSWARDING.1=这种强大的核心有种非常有趣的能力
 #
 tc.research_name.FOCUSPRIMAL=法杖核心：元始
 tc.research_text.FOCUSPRIMAL=原始魔法
-tc.research_page.FOCUSPRIMAL.1=是什么疯病让你造出了这东西？这个核心看起来极其危险，除了在最受控制的环境里，只有疯子才会尝试使用它。<BR>诚然，它产生的元始能量球破坏力惊人，但其飞行轨迹，往好了说是飘忽不定，往坏了说简直是存心作恶。<BR>不过它确实值得进一步研究：这能量球展现出一些有趣的维度特性，并且呈现出你只在精灵和灵气节点中见过的能量模式。
+tc.research_page.FOCUSPRIMAL.1=是什么疯病让你造出了这东西？这个核心看起来极其危险，除了在最受控制的环境里，只有疯子才会尝试使用它。<BR>诚然，它产生的元始能量球破坏力惊人，但其飞行轨迹，往好了说是飘忽不定，往坏了说简直是存心作恶。<BR>不过它确实值得进一步研究：这能量球展现出一些有趣的维度特性，并且呈现出你只在游灵和灵气节点中见过的能量模式。
 #
 tc.research_name.FOCUSPOUCH=法杖核心手袋
 tc.research_text.FOCUSPOUCH=法杖核心的便携口袋
@@ -1166,28 +1166,28 @@ tc.research_text.ENCHANT=新附魔技术
 tc.research_page.ENCHANT.1=奇术使懂得许多独特的附魔技术。§n急迫§r<BR>附有该魔咒的鞋子能够让穿戴者在地上行走时健步如飞，魔咒等级越高，速度增幅越大。<BR>§n修复§r<BR>该魔咒能够从物品栏中的法杖里吸取Vis来缓慢地修复物品耐久。
 tc.research_page.ENCHANT.2=附魔等级越高，修复速度越快。这种附魔只能对部分奇术物品生效。
 #
-tc.research_name.ELEMENTALAXE=奔流斧
+tc.research_name.ELEMENTALAXE=奔流之斧
 tc.research_text.ELEMENTALAXE=木材的河流
 tc.research_page.ELEMENTALAXE.1=将水之碎片与奇金斧融合，你打造出一柄拥有运动与流动要素的魔斧。<BR>这把斧头除了对木材和原木使用外，与普通斧头相比无甚特殊之处。当用它来采伐木头的时候，它会首先将与这个方块相连最远的方块采掘并吸收过来。<BR>因此你可以用这柄斧头砍掉整颗树，即使你敲击的是树干最低端的位置。
 tc.research_page.ELEMENTALAXE.2=如此砍下的原木都会自动地流向你。<BR>而按住右键时，附近所有的可拾取物品，包括但不限于你砍伐的木头，都会自动流向你。<BR>当你按住潜行键则可以抑制其特效，将其作为普通斧头使用，
 #
-tc.research_name.ELEMENTALPICK=炽心镐
+tc.research_name.ELEMENTALPICK=熔核之镐
 tc.research_text.ELEMENTALPICK=熔岩之心
-tc.research_page.ELEMENTALPICK.1=将火之碎片与奇金镐融合，你打造出一柄冒着熊熊火光的魔镐。<BR>使用炽心镐采掘矿物时有一定几率掉落原矿簇而非矿石。冶炼原矿簇能得到双倍的产出。<BR>持有炽心镐右击任意方块表面，能够探测并显示附近的水，熔岩或者最有价值的矿物。
+tc.research_page.ELEMENTALPICK.1=将火之碎片与奇金镐融合，你打造出一柄冒着熊熊火光的魔镐。<BR>使用熔核之镐采掘矿物时有一定几率掉落原矿簇而非矿石。冶炼原矿簇能得到双倍的产出。<BR>持有熔核之镐右击任意方块表面，能够探测并显示附近的水，熔岩或者最有价值的矿物。
 tc.research_page.ELEMENTALPICK.2=按住潜行则可以抑制其特效，将其作为普通镐子使用。
 #
-tc.research_name.ELEMENTALSWORD=风雷剑
+tc.research_name.ELEMENTALSWORD=西风之剑
 tc.research_text.ELEMENTALSWORD=一朝鼓角鸣地中
 tc.research_page.ELEMENTALSWORD.1=将风之碎片与奇金剑融合，你打造出一柄蕴含风雷之力的魔剑。<BR>用这柄魔剑攻击敌人时可以触发连锁闪电特性，弹射的电弧将会波及次要目标。<BR>右键格挡的时候则会召唤出一道缠绕你自身的旋风，将你的敌人以及任何实体目标吹开。<BR>格挡时持有者也会缓慢腾升至空中。
 #
-tc.research_name.ELEMENTALSHOVEL=后土锹
+tc.research_name.ELEMENTALSHOVEL=撼地之锹
 tc.research_text.ELEMENTALSHOVEL=中央土，其神后土
 tc.research_page.ELEMENTALSHOVEL.1=将地之碎片与奇金锹融合，你便创造出了一件无与伦比的挖掘工具。<BR>用它挖掘泥土、沙子及类似材料时，可以一次挖出3x3的范围。<BR>如果右击方块的侧面，只要你物品栏中有足够的方块，它就会尝试在世界中放置一片同样材质的3x3区域。<BR>无论是挖掘还是搭建，其朝向都取决于你挖掘或点击的那个面。<BR>按住Shift时，你可以看到方块将会被放置在哪些位置，
 tc.research_page.ELEMENTALSHOVEL.2=并且你可以按键盘上的‘G’来改变方块的放置朝向。方块既可以与所选方块的表面平行放置，也可以沿该表面垂直或水平向外延伸放置。<BR>使用该工具时，若按住Shift，它的所有特殊功能都会停用，此时它就像一把普通的锹一样工作。
 #
-tc.research_name.ELEMENTALHOE=句芒锄
+tc.research_name.ELEMENTALHOE=丰饶之锄
 tc.research_text.ELEMENTALHOE=盛放玫瑰不胜娇
-tc.research_page.ELEMENTALHOE.1=将秩序碎片与奇金锄融合，你打造出一柄农业方面近乎全能的锄头。<BR>使用它可以一次开垦3x3的田地而不像普通锄头那样一次只能开垦一块地。<BR>手持句芒镐对作物或者其他植物右键，将发挥类似使用骨粉的效果，尽管这种功能会更快消耗其耐久。即使对一些普通骨粉不能催化的植物句芒锄也可能能够进行催发。<BR>当你按住潜行则可以抑制其特效，将其作为普通锄头使用。
+tc.research_page.ELEMENTALHOE.1=将秩序碎片与奇金锄融合，你打造出一柄农业方面近乎全能的锄头。<BR>使用它可以一次开垦3x3的田地而不像普通锄头那样一次只能开垦一块地。<BR>手持句芒镐对作物或者其他植物右键，将发挥类似使用骨粉的效果，尽管这种功能会更快消耗其耐久。即使对一些普通骨粉不能催化的植物丰饶之锄也可能能够进行催发。<BR>当你按住潜行则可以抑制其特效，将其作为普通锄头使用。
 #
 tc.research_name.ALCHEMICALDUPLICATION=炼金复制
 tc.research_text.ALCHEMICALDUPLICATION=好东西不可能拥有太多
@@ -1255,7 +1255,7 @@ tc.research_page.TALLOW.1=在坩埚中熬炼肉块，你制作出一种具有多
 #
 tc.research_name.GOLEMSTRAW=稻草魔像
 tc.research_text.GOLEMSTRAW=简易魔法仆从
-tc.research_page.GOLEMSTRAW.1=你已发现制作魔像仆从的奥秘。尽管铁傀儡令人印象深刻，但其应用有限，难以控制。你需要设法解决这些弊端。<BR>你的魔像工人们具备足够的意志和自我意识来成为有用的工具，却又不至于使得他们难以掌控。对其使用法杖能够将其回收。<LINE>你同样学会了如何制作 §5魔像使铃铛§0以及§5魔像活化核心§0（参阅各自条目查看更详细的内容）。
+tc.research_page.GOLEMSTRAW.1=你已经发现了创造魔像工人的秘密。尽管铁傀儡令人印象深刻，但其应用有限，且无法控制。你已经设法解决了这两个问题。<BR>你的魔像工人刚好拥有足够的意志和自我意识，这使它们得以成为有用的工具，但又不会变得无法控制。<LINE>你还发现了如何制作§5魔像使铃铛§0以及§5魔像活化核心§0（更多细节见各自的研究条目）。
 tc.research_page.GOLEMSTRAW.2=魔像可以被放置到世界之中，但如果未安装活化核心，它们将不会被激活。<BR>放置魔像时需要仔细考虑相关问题 - 如果你想将它与某物品栏绑定，则需要手持它右击（或左击）对应的容器方块的对应一端。<BR>大部分类型的魔像能够在以放置位置为中心16格范围内活动和工作。
 tc.research_page.GOLEMSTRAW.3=你能够制作的第一个魔像使用干草垛以及稻草为材料。这种魔像身体孱弱，易受伤害，但非常轻便灵魂。<BR>§l§n稻草魔像属性§r<BR>§l耐久：§r 极低 <BR>§l力量：§r 极低<BR>§l回复：§r一般<BR>§l运载量：§r 1<BR>§l速度：§r 快捷<BR>§l升级：§r 1
 #
@@ -1280,7 +1280,7 @@ tc.research_text.GOLEMSTONE=壮硕而迟钝
 tc.research_page.GOLEMSTONE.1=石头魔像结实抗用，还能高负重，但相比大多数其他类型的魔像要更加迟钝缓慢。<BR>§l§n石头魔像属性§r<BR>§l耐久：§r 高于均值<BR>§l力量：§r 高于均值<BR>§l回复：§r 缓慢<BR>§l运载量：§r 16<BR>§l速度：§r 缓慢<BR>§l升级：§r 1
 #
 tc.research_name.GOLEMIRON=铁卫魔像
-tc.research_text.GOLEMIRON=肖似村庄铁傀儡，但更小也更好
+tc.research_text.GOLEMIRON=肖似村庄铁傀儡，只是更小……而且更好
 tc.research_page.GOLEMIRON.1=铁卫魔像极其坚韧强壮，且能够荷载巨大的负重，但受累于体重，它移动起来相当缓慢迟钝。<BR>§l§n铁卫魔像属性§r<BR>§l耐久：§r 高<BR>§l力量§r 高<BR>§l回复：§r 非常低<BR>§l运载量：§r 32<BR>§l速度：§r 非常缓慢<BR>§l升级：§r 1
 #
 tc.research_name.GOLEMTHAUMIUM=奇金魔像
@@ -1290,7 +1290,7 @@ tc.research_page.GOLEMTHAUMIUM.1=奇金魔像尤胜于铁卫魔像，且能够�
 tc.research_name.GOLEMBELL=魔像使铃铛
 tc.research_text.GOLEMBELL=投以目光
 tc.research_page.GOLEMBELL.1=魔像难以服从口头指令的劣习广为人知，而这个铃铛可以帮助你避免这种窘况。<BR>使用铃铛右击魔像就能选择它。之后魔像的放置位置以及绑定位置会亮起一道齿轮状的光环。<BR>然后你便可以使用铃铛右击世界上的任意位置来将魔像链接到某方块，某位置或者某个将与之交互的容器上。再次点击相同位置会解除链接，如果魔像能够同多种颜色的标记互动也可能会出现在不同颜色中循环切换的情况。
-tc.research_page.GOLEMBELL.2=<BR>在标记位置潜行(Shift)右键会清除标记，而按下F键则会清除所有标记位置。<LINE>左击魔像则会完好无损地卸载当前安装的全部升级。潜行(Shift )左键能够拾取魔像，但其魔像运转核心以及升级会分别独立掉落。然后这样做有很大几率丢失掉升级。
+tc.research_page.GOLEMBELL.2=<BR>Shift+右键点击已标记的位置将始终清除该标记，按F可清除所有标记位置。<LINE>左键点击魔像会将其拾起，并保留其当前所有升级和设置。Shift+左键点击会拾起魔像，但会移除其核心和所有已安装的升级，这些会单独掉落。不过，这样做很有可能会丢失升级。
 #
 tc.research_name.COREGATHER=魔像核心：聚集
 tc.research_text.COREGATHER=拾取你放下的物品
@@ -1503,9 +1503,9 @@ tc.research_name.WANDPEDFOC=复合充能核心
 tc.research_text.WANDPEDFOC=物尽其用
 tc.research_page.WANDPEDFOC.1=在旅途中，你发现了一些含有复合要素的节点，但此前一直无法利用这丰富的Vis来源。直到现在。<BR>该核心可以放在法杖充能基座的顶部，使其中的法杖能从附近的节点中汲取复合Vis。可惜的是，每一点复合Vis都会被分解成一点元始Vis，多余的能量则会全部流失。不过这是个不错的开始，你确信自己还会发现更好的方法来利用这种资源。
 #
-tc.research_name.ETHEREALBLOOM=天域花
+tc.research_name.ETHEREALBLOOM=空灵花
 tc.research_text.ETHEREALBLOOM=净化之花
-tc.research_page.ETHEREALBLOOM.1=微光叶常被它神秘的邻居银树抢尽风头，但它自身也拥有魔法特性。<BR>与银树一样，微光叶的花朵也蕴含着沉睡的净化之力。你找到了唤醒这种力量的方法，并将其制成天域花。<BR>天域花能缓慢而切实地让遭到神秘力量侵蚀的土地恢复昔日荣光——其中也包括被称为“腐化”的侵蚀。虽然它无法直接对抗腐化，但很少有腐化增生能在原生环境之外长期存活，往往会逐渐枯萎。
+tc.research_page.ETHEREALBLOOM.1=微光叶常被它神秘的邻居银树抢尽风头，但它自身也拥有魔法特性。<BR>与银树一样，微光叶的花朵也蕴含着沉睡的净化之力。你找到了唤醒这种力量的方法，并将其制成空灵花。<BR>空灵花能缓慢而切实地让遭到神秘力量侵蚀的土地恢复昔日荣光——其中也包括被称为“腐化”的侵蚀。虽然它无法直接对抗腐化，但很少有腐化增生能在原生环境之外长期存活，往往会逐渐枯萎。
 tc.research_page.ETHEREALBLOOM.2=这种花只能净化沐浴在其光芒之下的大约8格范围内的土地。
 #
 tc.research_name.PECH=岩精
@@ -1538,7 +1538,7 @@ tc.research_page.TUBES.4=可以通过用法杖点击一段管道来连接或断�
 tc.research_name.CENTRIFUGE=炼金离心机
 tc.research_text.CENTRIFUGE=分离物品
 tc.research_page.CENTRIFUGE.1=炼金离心机是一项奇妙的发明，它能将源质分解为其组成成分。<BR>当复合源质从下方流入离心机时，它会被缓慢分解成构成它的基础源质或复合源质。每分解一点源质，只会生成其中一种成分。<BR>生成的源质需要从离心机顶部抽取。由于管道压力系统的特性，最好在离心机顶部连接一个§5源质缓冲器§0（参见下一页）。
-tc.research_page.CENTRIFUGE.2=源质缓冲器可以让你储存有限数量的源质——总共8点，并且可以由任意种类的源质任意组合而成。它和源质罐子一样具有吸力，不过只会施加可能的最小吸力（1）。<BR>这意味着它通常只能从直接相连的源质来源处抽取源质。不过管道可以连接到它的所有侧面，因此在从离心机这类可能含有多种源质的设备中导出源质时，它非常有用。<BR>你可以在缓冲器上安装风箱——每安装一个风箱，其吸力增加32。
+tc.research_page.CENTRIFUGE.2=源质缓冲器可以让你储存有限数量的源质——总共8点，并且可以由任意种类的源质任意组合而成。它和罐子一样具有吸力，不过只会施加可能的最小吸力（1）。<BR>这意味着它通常只能从直接相连的源质来源处抽取源质。不过管道可以连接到它的所有侧面，因此在从离心机这类可能含有多种源质的设备中导出源质时，它非常有用。<BR>你可以在缓冲器上安装风箱——每安装一个风箱，其吸力增加32。
 tc.research_page.CENTRIFUGE.3=此外，你可以像普通管道那样单独开关每个连接；但如果按住Shift点击某个连接，该侧的吸力就会被压低至1（蓝色标记）或0（红色标记）。<BR>这为源质的路由带来了许多有趣的可能性。
 #
 tc.research_name.TRAVELTRUNK=旅行箱
@@ -1558,11 +1558,11 @@ tc.research_page.LAMPGROWTH.1=与制作它的原料奥术灯不同，除非供�
 #
 tc.research_name.LAMPFERTILITY=育种灯
 tc.research_text.LAMPFERTILITY=为万物洒上一层浪漫的光辉
-tc.research_page.LAMPFERTILITY.1=任何沐浴在这盏灯柔和粉色光芒中的生物都会立刻陷入情爱的氛围。若条件允许，它们会寻找同类进行交配。<BR>如果某一物种的数量已达到8只或更多，这盏灯将不会生效。<BR>它需要Victus源质才能运作，可通过将灯直接连接到源质管道系统来供给。
+tc.research_page.LAMPFERTILITY.1=任何沐浴在这盏灯柔和粉红色光芒中的生物都会立刻陷入情爱的氛围。若条件允许，它们会寻找同类进行交配。<BR>如果某一物种的数量已达到8只或更多，这盏灯将不会生效。<BR>它需要Victus源质才能运作，可通过将灯直接连接到源质管道系统来供给。
 #
 tc.research_name.JARVOID=虚空罐子
 tc.research_text.JARVOID=源质太多？不可能！
-tc.research_page.JARVOID.1=虚空罐子的功能与普通源质罐子大体相同，但有一个重要区别——即使已满，它们仍能接受源质，只是多余的源质会直接销毁。这样你就可以始终保有一定数量的该类型源质，同时清除可能积累的多余部分。<BR>与普通罐子一样，虚空罐也可以贴标签，但贴有标签时的吸力低于普通带标签的罐子（大约介于无标签罐子与带标签罐子之间）。
+tc.research_page.JARVOID.1=虚空罐子的功能与普通源质罐子大体相同，但有一个重要区别——即使已满，它们仍能接受源质，只是多余的源质会直接销毁。这样你就可以始终保有一定数量的该类型源质，同时清除可能积累的多余部分。<BR>与普通罐子一样，虚空罐子也可以贴标签，但贴有标签时的吸力低于普通带标签的罐子（大约介于无标签罐子与带标签罐子之间）。
 #
 tc.research_name.TUBEFILTER=高级源质管道
 tc.research_text.TUBEFILTER=你需要什么，需要用它干什么
@@ -1663,7 +1663,7 @@ tc.research_name.BATHSALTS=净化浴盐
 tc.research_text.BATHSALTS=舒缓心绪
 tc.research_page.BATHSALTS.1=即便是对最谨慎的奇术使，扭曲也是一种危险。对那些涉猎稍多的人而言，扭曲效果大概早已不只是烦人的小麻烦。净化浴盐正是应对这一问题的良方。<BR>只需将这些盐撒入水中，水就会化为银光闪闪的净化流体，能够抚平一日的疲惫，并暂时缓解扭曲的影响。不过要注意的是，奇术使所受的扭曲越深，这种防护的持续时间就越短。<BR>这些盐相当脆弱，如果随意抛撒，很快就会溶解。
 #
-tc.research_name.LIQUIDDEATH=死亡之水
+tc.research_name.LIQUIDDEATH=液态死亡
 tc.research_text.LIQUIDDEATH=仅限外敷
 tc.research_page.LIQUIDDEATH.1=这种液体具有极其危险的强绝毒性，几乎没有任何东西能阻止它溶解血肉、骨骼乃至更坚硬的物质。任何活物，甚至任何仅仅呈现出生命表象的存在，都无法在其中存活。<BR>除了显而易见的应用外，这种邪恶的物质还有另一个有趣的特性：被溶解的生物所拥有的源质会凝聚成可以收集的结晶。<BR>至于这些结晶能用来做什么，就留给读者自行想象了。
 #
@@ -1788,7 +1788,7 @@ tc.research_page.SINSTONE.1=你在研究节点时有了一个有趣的发现。�
 #
 tc.research_name.PRIMALCRUSHER=元始杵
 tc.research_text.PRIMALCRUSHER=破尽万物
-tc.research_page.PRIMALCRUSHER.1=注魔合成的原理很简单——向单个物品注入源质以及其他物品的特性。这种工艺的效果尽管有其极限，但随着元始珍珠的发现，这些限制似乎正变得越来越少。<BR>作为实验，你尝试将截然不同物品的特性注入珍珠，结果获得了惊人的成功。元始杵是这一发现的首个实际应用。<BR>通过将后土铲，炽心镐与它们对应的虚空金属工具相结合，你创造出了
-tc.research_page.PRIMALCRUSHER.2=一件拥有无可匹敌破坏力、兼具其各组成部分大部分功能的工具。<BR>元始杵能同样轻松地挖掘泥土和石头，且作用范围为3x3区域。与炽心镐一样，它偶尔会采出原矿簇而非原矿。<BR>它会随时间自行修复，兼具良好的附魔能力高，在紧要关头也能充当相当不错的武器。<BR>遗憾的是，它似乎只具有纯粹的破坏性，失去了其组成工具所具备的建造与探测能力。
+tc.research_page.PRIMALCRUSHER.1=注魔合成的原理很简单——向单个物品注入源质以及其他物品的特性。这种工艺的效果尽管有其极限，但随着元始珍珠的发现，这些限制似乎正变得越来越少。<BR>作为实验，你尝试将截然不同物品的特性注入珍珠，结果获得了惊人的成功。元始杵是这一发现的首个实际应用。<BR>通过将后土铲，熔核之镐与它们对应的虚空金属工具相结合，你创造出了
+tc.research_page.PRIMALCRUSHER.2=一件拥有无可匹敌破坏力、兼具其各组成部分大部分功能的工具。<BR>元始杵能同样轻松地挖掘泥土和石头，且作用范围为3x3区域。与熔核之镐一样，它偶尔会采出原矿簇而非原矿。<BR>它会随时间自行修复，兼具良好的附魔能力高，在紧要关头也能充当相当不错的武器。<BR>遗憾的是，它似乎只具有纯粹的破坏性，失去了其组成工具所具备的建造与探测能力。
 
 #

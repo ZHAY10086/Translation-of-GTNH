@@ -81,7 +81,7 @@ navigation:
 
 **灵气(Aura)**是世界中存在的魔法能量,**灵气节点(Aura Node)**则是这些能量的集中点.节点不只是一个供扫描的特殊方块,它包含一定种类和数量的要素,也是法杖取得 Vis 的重要来源.
 
-<ItemLink id="Thaumcraft:ItemGoggles" showIcon="left" />可以很好的帮你提供奇术视野,以查找灵气节点.
+<ItemLink id="Thaumcraft:ItemGoggles" showIcon="left" />可以很好的帮你提供奇术视界,以查找灵气节点.
 
 > [!NOTE]
 > 扫描过的节点可以通过 I 键查询

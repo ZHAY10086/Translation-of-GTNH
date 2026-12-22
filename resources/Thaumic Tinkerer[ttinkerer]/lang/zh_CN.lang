@@ -180,7 +180,7 @@ tile.funnel.name=源质漏斗
 tile.dislocator.name=矢量转位仪
 tile.repairer.name=奇术修复台
 tile.aspectAnalyzer.name=源质分析仪
-tile.platform.name=仙域平台
+tile.platform.name=空灵平台
 tile.spawner.name=死灵祭坛
 tile.bedrockPortal.name=基岩传送门
 tile.Levitational Locomotive.name=悬浮平台
@@ -288,7 +288,7 @@ ttresearch.page.ANIMATION_TABLET.0=你决定进一步研究魔像活化核心，
 # -- WAND FOCUS: UPRISING
 ttresearch.name.FOCUS_FLIGHT=法杖核心：升腾
 ttresearch.lore.FOCUS_FLIGHT=这难道就是精灵国度使用的技术？
-ttresearch.page.FOCUS_FLIGHT.0=研究风雷剑过程中积累的丰富知识让你能够制作这种新型的法杖核心，安装它的法杖将能够以视线方向推进持有者。<BR><BR>当使用该法杖核心飞行时，将不会计算重力势能积累，且会重置玩家可能受到的掉落伤害。
+ttresearch.page.FOCUS_FLIGHT.0=研究西风之剑过程中积累的丰富知识让你能够制作这种新型的法杖核心，安装它的法杖将能够以视线方向推进持有者。<BR><BR>当使用该法杖核心飞行时，将不会计算重力势能积累，且会重置玩家可能受到的掉落伤害。
 
 # -- WAND FOCUS: DISLOCATION
 ttresearch.name.FOCUS_DISLOCATION=法杖核心：转移
@@ -460,7 +460,7 @@ ttresearch.lore.LEVITATOR_LOCOMOTIVE=忽左忽右
 ttresearch.page.LEVITATOR_LOCOMOTIVE.0=你制造出一台将东西移来移去的巧妙设备。将两个悬浮平台中继呈直线放置，它们之间会发出一道力场光束。如若粒子效果开启能显示出炫酷的视觉效果。<BR><BR> 将悬浮平台放置于它们所发出的光束上。悬浮平台会连同放置于其上的方块，沿着直线来回移动。
 
 # -- ETHEREAL PLATFORM
-ttresearch.name.PLATFORM=天域平台
+ttresearch.name.PLATFORM=空灵平台
 ttresearch.lore.PLATFORM=隐藏于溴化钡显影术
 ttresearch.page.PLATFORM.0=你设计出一种方块，仅对伫立于其上的人才实在存在。如若未站立于上，或者处于潜行，则该方块对他们不会有碰撞体积。<BR><BR>拿着其他方块右击能够对这种方块的样子进行伪装。<BR><BR>你觉得配合奥术悬浮台你能够达成许多有趣的效果。
 

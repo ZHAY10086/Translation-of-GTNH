@@ -93,7 +93,7 @@ item.thaumicexploration:blankSeal:Magenta.name=品红色空封蜡
 item.thaumicexploration:blankSeal:Light Blue.name=淡蓝色空封蜡
 item.thaumicexploration:blankSeal:Yellow.name=黄色空封蜡
 item.thaumicexploration:blankSeal:Lime.name=黄绿色空封蜡
-item.thaumicexploration:blankSeal:Pink.name=粉色空封蜡
+item.thaumicexploration:blankSeal:Pink.name=粉红色空封蜡
 item.thaumicexploration:blankSeal:Gray.name=灰色空封蜡
 item.thaumicexploration:blankSeal:Light Gray.name=淡灰色空封蜡
 item.thaumicexploration:blankSeal:Cyan.name=青色空封蜡
@@ -105,47 +105,47 @@ item.thaumicexploration:blankSeal:Red.name=红色空封蜡
 item.thaumicexploration:blankSeal:Dark.name=黑色空封蜡
 
 ----Chest Seals----
-item.thaumicexploration:chestSeal.name=箱子封蜡
-item.thaumicexploration:chestSeal:Pale.name=白色箱子封蜡
-item.thaumicexploration:chestSeal:Orange.name=橙色箱子封蜡
-item.thaumicexploration:chestSeal:Magenta.name=品红色箱子封蜡
-item.thaumicexploration:chestSeal:Light Blue.name=淡蓝色箱子封蜡
-item.thaumicexploration:chestSeal:Yellow.name=黄色箱子封蜡
-item.thaumicexploration:chestSeal:Lime.name=黄绿色箱子封蜡
-item.thaumicexploration:chestSeal:Pink.name=粉色箱子封蜡
-item.thaumicexploration:chestSeal:Gray.name=灰色箱子封蜡
-item.thaumicexploration:chestSeal:Light Gray.name=淡灰色箱子封蜡
-item.thaumicexploration:chestSeal:Cyan.name=青色箱子封蜡
-item.thaumicexploration:chestSeal:Purple.name=紫色箱子封蜡
-item.thaumicexploration:chestSeal:Blue.name=蓝色箱子封蜡
-item.thaumicexploration:chestSeal:Brown.name=棕色箱子封蜡
-item.thaumicexploration:chestSeal:Green.name=绿色箱子封蜡
-item.thaumicexploration:chestSeal:Red.name=红色箱子封蜡
-item.thaumicexploration:chestSeal:Dark.name=黑色箱子封蜡
+item.thaumicexploration:chestSeal.name=箱子绑定封蜡
+item.thaumicexploration:chestSeal:Pale.name=白色箱子绑定封蜡
+item.thaumicexploration:chestSeal:Orange.name=橙色箱子绑定封蜡
+item.thaumicexploration:chestSeal:Magenta.name=品红色箱子绑定封蜡
+item.thaumicexploration:chestSeal:Light Blue.name=淡蓝色箱子绑定封蜡
+item.thaumicexploration:chestSeal:Yellow.name=黄色箱子绑定封蜡
+item.thaumicexploration:chestSeal:Lime.name=黄绿色箱子绑定封蜡
+item.thaumicexploration:chestSeal:Pink.name=粉红色箱子绑定封蜡
+item.thaumicexploration:chestSeal:Gray.name=灰色箱子绑定封蜡
+item.thaumicexploration:chestSeal:Light Gray.name=淡灰色箱子绑定封蜡
+item.thaumicexploration:chestSeal:Cyan.name=青色箱子绑定封蜡
+item.thaumicexploration:chestSeal:Purple.name=紫色箱子绑定封蜡
+item.thaumicexploration:chestSeal:Blue.name=蓝色箱子绑定封蜡
+item.thaumicexploration:chestSeal:Brown.name=棕色箱子绑定封蜡
+item.thaumicexploration:chestSeal:Green.name=绿色箱子绑定封蜡
+item.thaumicexploration:chestSeal:Red.name=红色箱子绑定封蜡
+item.thaumicexploration:chestSeal:Dark.name=黑色箱子绑定封蜡
 
 ----Jar Seals----
-item.thaumicexploration:jarSeal.name=罐子封蜡
-item.thaumicexploration:jarSeal:Pale.name=白色罐子封蜡
-item.thaumicexploration:jarSeal:Orange.name=橙色罐子封蜡
-item.thaumicexploration:jarSeal:Magenta.name=品红色罐子封蜡
-item.thaumicexploration:jarSeal:Light Blue.name=淡蓝色罐子封蜡
-item.thaumicexploration:jarSeal:Yellow.name=黄色罐子封蜡
-item.thaumicexploration:jarSeal:Lime.name=黄绿色罐子封蜡
-item.thaumicexploration:jarSeal:Pink.name=粉色罐子封蜡
-item.thaumicexploration:jarSeal:Gray.name=灰色罐子封蜡
-item.thaumicexploration:jarSeal:Light Gray.name=淡灰色罐子封蜡
-item.thaumicexploration:jarSeal:Cyan.name=青色罐子封蜡
-item.thaumicexploration:jarSeal:Purple.name=紫色罐子封蜡
-item.thaumicexploration:jarSeal:Blue.name=蓝色罐子封蜡
-item.thaumicexploration:jarSeal:Brown.name=棕色罐子封蜡
-item.thaumicexploration:jarSeal:Green.name=绿色罐子封蜡
-item.thaumicexploration:jarSeal:Red.name=红色罐子封蜡
-item.thaumicexploration:jarSeal:Dark.name=黑色罐子封蜡
+item.thaumicexploration:jarSeal.name=罐子绑定封蜡
+item.thaumicexploration:jarSeal:Pale.name=白色罐子绑定封蜡
+item.thaumicexploration:jarSeal:Orange.name=橙色罐子绑定封蜡
+item.thaumicexploration:jarSeal:Magenta.name=品红色罐子绑定封蜡
+item.thaumicexploration:jarSeal:Light Blue.name=淡蓝色罐子绑定封蜡
+item.thaumicexploration:jarSeal:Yellow.name=黄色罐子绑定封蜡
+item.thaumicexploration:jarSeal:Lime.name=黄绿色罐子绑定封蜡
+item.thaumicexploration:jarSeal:Pink.name=粉红色罐子绑定封蜡
+item.thaumicexploration:jarSeal:Gray.name=灰色罐子绑定封蜡
+item.thaumicexploration:jarSeal:Light Gray.name=淡灰色罐子绑定封蜡
+item.thaumicexploration:jarSeal:Cyan.name=青色罐子绑定封蜡
+item.thaumicexploration:jarSeal:Purple.name=紫色罐子绑定封蜡
+item.thaumicexploration:jarSeal:Blue.name=蓝色罐子绑定封蜡
+item.thaumicexploration:jarSeal:Brown.name=棕色罐子绑定封蜡
+item.thaumicexploration:jarSeal:Green.name=绿色罐子绑定封蜡
+item.thaumicexploration:jarSeal:Red.name=红色罐子绑定封蜡
+item.thaumicexploration:jarSeal:Dark.name=黑色罐子绑定封蜡
 
 ----Block Names----
 tile.thaumicexploration:thinkTankJar.name=冥想之缸
-tile.thaumicexploration:everfullUrn.name=无尽之壶
-tile.thaumicexploration:everburnUrn.name=炼狱之壶
+tile.thaumicexploration:everfullUrn.name=无尽之瓮
+tile.thaumicexploration:everburnUrn.name=永燃之瓮
 tile.thaumicexploration:crucibleSouls.name=灵魂坩埚
 tile.thaumicexploration:replicator.name=奇术复制器
 tile.thaumicexploration:trashJar.name=泯灭之罐
@@ -159,7 +159,7 @@ tile.thaumicexploration:floatCandle.2.name=品红色浮烛
 tile.thaumicexploration:floatCandle.3.name=淡蓝色浮烛
 tile.thaumicexploration:floatCandle.4.name=黄色浮烛
 tile.thaumicexploration:floatCandle.5.name=黄绿色浮烛
-tile.thaumicexploration:floatCandle.6.name=粉色浮烛
+tile.thaumicexploration:floatCandle.6.name=粉红色浮烛
 tile.thaumicexploration:floatCandle.7.name=灰色浮烛
 tile.thaumicexploration:floatCandle.8.name=淡灰色浮烛
 tile.thaumicexploration:floatCandle.9.name=青色浮烛
@@ -197,7 +197,7 @@ te.text.TENTACLERING.1=你找到了一种方法利用从研究腐化之地所得
 --Discount Rings
 te.name.DISCOUNTRINGS=碎片指环
 te.tag.DISCOUNTRINGS=Vis减免
-te.text.DISCOUNTRINGS.1=你发现一种方法可以减少施放法杖消耗的Vis。只需将你在地下找到的奇金碎片雕琢为指环的形式，再给它们施予魔力。<BR><BR>可以制作六种元始要素对应的指环。最多可以同时佩戴两个指环，两个同种要素指环的减免效果会叠加。
+te.text.DISCOUNTRINGS.1=你找到了一种减少法杖施法所消耗Vis的方法。只需将你在地下找到的神秘碎片雕刻成指环的形状，再赋予它们一点魔法即可。<BR><BR>六种元始要素各对应一种指环。你同时最多可以佩戴两枚这样的指环。两枚同种要素指环的减免效果会叠加。
 
 --Thaumostatic Stabilizer
 te.name.STABILIZERBELT=奇术静力稳定腰带
@@ -227,28 +227,28 @@ te.text.THINKTANK.1=自动化研究的探索最终结束了。你发现净化的
 te.text.THINKTANK.2=冥想之缸有着很特别的放置要求。要创建一个工作的冥想之缸，你必须将它放在书架上，以它为中心3x3x3范围内没有其它占位的东西除了书架。注意安装冥想之缸的时候不需要用到法杖。
 
 --Chest Sealing
-te.name.CHESTSEAL=箱子封蜡
+te.name.CHESTSEAL=箱子绑定封蜡
 te.tag.CHESTSEAL=神奇的容器连接
-te.text.CHESTSEAL.1=将普通的油脂制成的封蜡浸泡在各种源质的混合物中，你发现了一种方法让箱子相互绑定从而共享所有物品。出于区分的目的可以给封蜡染上不同的颜色，而可创建的箱子绑定网络数量是无限制的。<BR><BR>用箱子封蜡右击箱子，你能创建一个网络。右击绑定箱子会将封蜡与该网络关联。再用已关联的封蜡右击未绑定的箱子会将它他加入连接网络。注意只有空箱子才能被绑定。
+te.text.CHESTSEAL.1=将油脂制成的普通封蜡浸泡在混合源质中，你发现了一种绑定箱子的方法，使它们能够共享物品内容。这些封蜡可以染成各种颜色以便分类，而且可以创建无限数量的绑定箱子网络。<BR><BR>用箱子封蜡Shift+右键点击箱子，可以创建一个新网络。右键点击已绑定的箱子，会将封蜡链接到该网络。用已链接的封蜡Shift+右键点击未绑定的箱子，会将该箱子加入当前网络。注意，只有空箱子能够被绑定。
 
 --Jar Sealing
-te.name.JARSEAL=罐子封蜡
+te.name.JARSEAL=罐子绑定封蜡
 te.tag.JARSEAL=源质，无处不在的源质
-te.text.JARSEAL.1=通过调整油脂封蜡浸泡的要素混合来探究源质的奇术性质，使你能绑定源质容器，尤其是，源质罐子。就像之前的封蜡一样，罐子封蜡也能染色并且有无限制的网络数量。<BR><BR>如何创建网络参见箱子封蜡绑定相关页面。注意只有空的罐子才能绑定。你无法绑定虚空罐子或是标签罐子。<BR><BR>封蜡罐子有比未贴标签的罐子强，比标签罐子弱的吸力。
+te.text.JARSEAL.1=通过调整浸泡封蜡所用要素的混合比例，以考虑源质的神秘特性，你发现自己能够绑定源质容器，尤其是源质罐子。与你之前的封蜡非常相似，罐子封蜡可以染色，并且可以创建无限数量的网络。<BR><BR>用罐子封蜡Shift+右键点击罐子，可以创建一个新网络。右键点击已绑定的罐子，会将封蜡链接到该网络。用已链接的封蜡Shift+右键点击未绑定的罐子，会将该罐子加入当前网络。注意，只有空罐子能够被绑定。你不能绑定虚空罐子或带有标签的罐子。<BR><BR>封蜡罐子的吸力高于未贴标签的罐子，但低于贴有标签的罐子。
 
 --Everfull Urn
-te.name.URN=无尽之壶
+te.name.URN=无尽之瓮
 te.tag.URN=似曾相识……
-te.text.URN.1=你在研究中读到了许多关于'无尽之壶'的东西，一个由伟大的奇术使Azanor创作的奇术装置，作为一个无限水源而工作。你终于做出了一个能那样工作并有其他功能的装置。<BR><BR>你的无尽之壶不仅可以装满无限桶水，它也能从顶部用管道导出水到外部容器。你的壶也能主动填满附近的坩埚，给着火的玩家灭火。
-te.text.URN.1B=你在研究中读到了许多关于'无尽之壶'的东西，一个由伟大的奇术使Azanor创作的奇术装置，作为一个无限水源而工作。你终于做出了一个能那样工作并有其他功能的装置。<BR><BR>你的无尽之壶不仅可以装满无限桶水，它也能从顶部用管道导出水到外部容器。你的壶也能主动填满附近的坩埚，给着火的玩家灭火。<BR><BR>若是你选择涉猎植物魔法的话，这个壶也能主动填满附近的花药台。
+te.text.URN.1=你在研究中读到了许多关于'无尽之瓮'的东西，一个由伟大的奇术使Azanor创作的奇术装置，作为一个无限水源而工作。你终于做出了一个能那样工作并有其他功能的装置。<BR><BR>你的无尽之瓮不仅可以装满无限桶水，它也能从顶部用管道导出水到外部容器。你的瓮也能主动填满附近的坩埚，给着火的玩家灭火。
+te.text.URN.1B=你在研究中读到了许多关于'无尽之瓮'的东西，一个由伟大的奇术使Azanor创作的奇术装置，作为一个无限水源而工作。你终于做出了一个能那样工作并有其他功能的装置。<BR><BR>你的无尽之瓮不仅可以装满无限桶水，它也能从顶部用管道导出水到外部容器。你的瓮也能主动填满附近的坩埚，给着火的玩家灭火。<BR><BR>若是你选择涉猎植物魔法的话，这个瓮也能主动填满附近的花药台。
 
 
 
 
 --Everburn Urn
-te.name.BURN=炼狱之壶
+te.name.BURN=永燃之瓮
 te.tag.BURN=为什么我要用火做？？
-te.text.BURN.1=在研究无尽之壶之后，你找到一种生成熔岩的方法。<BR><BR>你发现它和水有所不同，熔岩需要能源，所以你将其称之为炼狱之罐，它需要Centi-Vis驱动。你的炼狱之壶不仅能够用桶来装熔岩，它也能够从顶部输出到外部的储罐。
+te.text.BURN.1=在研究无尽之瓮之后，你找到一种生成熔岩的方法。<BR><BR>你发现它和水有所不同，熔岩需要能源，所以你将其称之为炼狱之罐，它需要Centi-Vis驱动。你的永燃之瓮不仅能够用桶来装熔岩，它也能够从顶部输出到外部的储罐。
 
 --Crucible of Souls
 te.name.CRUCSOULS=灵魂坩埚

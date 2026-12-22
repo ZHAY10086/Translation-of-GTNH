@@ -17,7 +17,7 @@ item_id: "appliedenergistics2:item.ItemMultiPart 0-16,20-36,40-56,60-76,520-536"
 
 虽然相邻的ME机器也可创建ME网络，大面积扩展ME网络的主要方式仍是线缆。
 
-线缆异色可避免相邻的线缆连接，使得[频道](../ae2_mechanics/channels.md)的分布更有效率。它们也会影响其上终端的颜色，就不会只出现紫色的终端了。福鲁伊克斯色线缆可与所有颜色的线缆相连。
+线缆异色可避免相邻的线缆连接，使得[频道](../ae2_mechanics/channels.md)的分布更有效率。它们也会影响其上终端的颜色，就不会只出现紫色的终端了。流变色线缆可与所有颜色的线缆相连。
 
 需要注意，**频道和线缆颜色没有关系**。
 
@@ -33,13 +33,13 @@ item_id: "appliedenergistics2:item.ItemMultiPart 0-16,20-36,40-56,60-76,520-536"
 
 <ItemImage id="appliedenergistics2:item.ItemMultiPart:16" scale="4" />
 
-<ItemLink id="appliedenergistics2:item.ItemMultiPart:16" />是最简单的线缆，能传输能量，最多可传输8个[频道](../ae2_mechanics/channels.md)。它共有17种颜色，默认为福鲁伊克斯色，且可用16种染料染成相应颜色。
+<ItemLink id="appliedenergistics2:item.ItemMultiPart:16" />是最简单的线缆，能传输能量，最多可传输8个[频道](../ae2_mechanics/channels.md)。它共有17种颜色，默认为流变色，且可用16种染料染成相应颜色。
 
 在合成方格内用8个线缆包围染料以合成染色线缆（合成用线缆的颜色不要求一致，但必须是同种线缆，如玻璃，智能等）。也可用任意Forge兼容的颜料刷给世界中的线缆染色。
 
 可将任意染色线缆放入工作台以洗去染料。
 
-可用福鲁伊克斯水晶包裹线缆制得<ItemLink id="appliedenergistics2:item.ItemMultiPart:36" />，也可合成<ItemLink id="appliedenergistics2:item.ItemMultiPart:56" />（以更好观察[频道](../ae2_mechanics/channels.md)的行为。
+可用流变水晶包裹线缆制得<ItemLink id="appliedenergistics2:item.ItemMultiPart:36" />，也可合成<ItemLink id="appliedenergistics2:item.ItemMultiPart:56" />（以更好观察[频道](../ae2_mechanics/channels.md)的行为。
 
 <RecipeFor id="appliedenergistics2:item.ItemMultiPart:16" />
 

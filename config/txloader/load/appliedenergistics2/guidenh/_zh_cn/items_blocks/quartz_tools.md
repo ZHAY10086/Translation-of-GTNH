@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: 赛特斯石英镐
+  title: 定质石英镐
   icon: appliedenergistics2:item.ToolCertusQuartzPickaxe
 categories:
 - tools
@@ -35,7 +35,7 @@ item_ids:
   <ItemImage id="appliedenergistics2:item.ToolNetherQuartzSword" scale="4" />
 </Row>
 
-石英工具与铁工具完全一致：两者的攻击伤害、耐久度、挖掘速度等均完全一致。有下界石英和[赛特斯石英](fluix_crystal.md)的变种。
+石英工具与铁工具完全一致：两者的攻击伤害、耐久度、挖掘速度等均完全一致。有下界石英和[定质石英](fluix_crystal.md)的变种。
 
 ## 配方
 
