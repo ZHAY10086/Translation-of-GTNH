@@ -3,10 +3,11 @@
 本文件汇总 `Personal-Customization` 分支上人工完成的译名修改，便于回溯、复查与后续统一。
 
 - 仓库：`Translation-of-GTNH`，分支 `Personal-Customization`
-- 统计截至：2026-12-20，HEAD `11b1b989`（工作区干净）
+- 统计截至：2026-12-22，HEAD `7892cc7d`（工作区干净）
 - 不含：夜间自动同步提交（`[自动化] ...`）、CI / 脚本 / 文档搬运类提交
 - 统计口径：按提交累计（同一词条多轮修订会重复计数）；`.lang` 按「文件 + 键」去重，指南 `.md` 按改动行统计
 - 原文对照：`docs/reference/paratranz-source/`（从 ParaTranz 拉取的英文原文）
+- 当前译名对照：`docs/TERMINOLOGY.md`（按主题列出「初始译名 → 当前最终译名」的全部人工更改，不含提交过程）
 
 ## 总览
 
@@ -17,7 +18,8 @@
 | 三、GT 材料 / 机械 / 工具（早期） | 13 | 321 | 16 行 | 末地钢、压缩、振动合金 等 |
 | 四、键名 / 冲突 / 杂项（早期） | 4 | 945 | 14 行 | 其中 669 条为键名/键结构改动，276 条为译名修改 |
 | 五、奇术术语体系重构（2026-12-18 ~ 12-20） | 12 | 1049 | 262 行 | Aspect / Vis / Essentia 统一，补齐附属模组、任务书与指南 |
-| **合计** | **60** | **4164** | **753 行** | 译名修改约 3495 条（已扣除键名/键结构改动） |
+| 六、术语与文案统一（2026-12-21） | 2 | 683 | 79 行 | 电动高炉、猩红教团、罐中系列、揭示护目镜、铲 → 锹 等 |
+| **合计** | **62** | **4847** | **832 行** | 译名修改约 4178 条（已扣除键名/键结构改动） |
 
 ---
 
@@ -197,7 +199,84 @@
 
 ---
 
-## 附录 A：后续提交索引（2026-12-18 ~ 12-20）
+## 六、术语与文案统一（2026-12-21）
+
+2 次提交（`dba309f2`、`c1cf12ee`）、683 处词条改动、79 行指南 Markdown；覆盖 48 个文件，以全仓术语替换 + 研究文本按英文重写为主。
+
+### 6.1 核心术语对照
+
+| 原译（混用） | 现译 | 英文 | 范围 / 说明 |
+| --- | --- | --- | --- |
+| 工业高炉 | **电动高炉** | Electric Blast Furnace（EBF） | 全仓约 210 处：GT 语言文件、任务书、指南、NEI 图、提示、沉思 |
+| 血腥邪徒 / 血腥教徒 / 血腥主教 | **猩红教团 / 猩红教徒·教士 / 猩红禁卫** | Crimson Cult / Cultist / Praetor | 实体、装备、任务书、指南 |
+| 血腥仪式 / 血腥之刃 / 血腥浸染布匹 / 血腥工艺 | **猩红仪典 / 猩红之刃 / 猩红浸染布匹 / 猩红裁缝术** | Crimson Rites / Blade / Cloth / Robes | |
+| 血腥骑士套装 / 血腥主教套装 | **猩红仿制 / 高级猩红仿制** | Crimson Knight / Praetor armor | |
+| 血腥奇金块 / 血腥虚空块 / 血腥灵宝块 | **浸血…**（dreamcraft）/ **染血…**（血魔法说明） | Bloody Thaumium / Void / Ichorium | 两个来源用词不同，暂未统一 |
+| 缸中之脑 / 缸中节点 | **罐中之脑 / 罐中节点** | Brain in a Jar / Node in a Jar | 含「高级罐中节点」 |
+| 揭示之护目镜 / 揭示之盔 | **揭示护目镜 / 揭示头盔** | Goggles of Revealing / Revealing Helm | 含扭曲、虚空金属、暗影等变体 |
+| 荒古炼金炉 | **高级炼金炉** | Advanced Alchemy Furnace | 荒古石头、荒古锁具等另见下 |
+| 陈年石头 | **结壳石头** | Crusty Stone | 发光荒古石头 → 发光结壳石头 |
+| 荒古楼梯 / 荒古台阶 / 荒古锁孔 | **荒古石楼梯 / 荒古石台阶 / 结壳开口** | Eldritch Stairs / Slab / Lock | |
+| 结痂腐化 / 腐化泥土 | **结壳腐化 / 腐化结壳** | Crust Taint / Falling Taint | |
+| 净化之水 | **净化流体** | Purifying Fluid | |
+| 魔像脚镣 / 魔像运转核心 | **魔像束缚器 / 魔像活化核心** | Golem Fetter / Golem Core | 少数模组文案仍残留「运转核心」 |
+| 邪术揭谛 / 邪术启示录 / 开眼仪式 | **邪术顿悟 / 邪术启示 / 洞开之眼** | Eldritch Epiphany / Revelation / Opening the Eye | |
+| 神智检测仪（研究名） | **神智检定** | Sanity Check | 物品名仍为「神智检测仪」 |
+| 源质结晶器（研究名） | **源质结晶** | Essentia Crystallizer | |
+| 五阶升级 | **5级升级** | | |
+| 能珠 / 邪术球 / 邪术爪牙 / 行尸走肉 | **能量法球 / 邪术法球 / 邪术寄蟹 / 蹒跚空壳** | Golem Orb / Eldritch Orb / Eldritch Crab / Inhabited Zombie | |
+| 岩精强盗 / 魔像垂钓浮子 | **岩精采集者 / 魔像钓鱼浮标** | Pech / Golem Bobber | |
+| 腐化触手怪、腐化触手 / 腐化孢子巢穴、腐化孢子群 | **腐化触手、腐化卷须 / 腐化孢子集群、腐化集群** | Taintacle / Taintacle Tiny / Taint Swarmer / Swarm | |
+| 小精灵（奇术语境） | **精灵** | Wisp | Botania 的 Pixie 仍作「小精灵」 |
+| 奇术探险 | **奇术探索** | Thaumic Exploration | 模组成就页签与研究分类 |
+| 法杖核心：更替 | **法杖核心：等价交换** | Focus: Trade | 含 Extra Cells「等价交换模式」 |
+| 红眼僵尸 / 红眼僵尸巨人 | **愤怒僵尸 / 狂怒僵尸** | Brainy Zombie / Giant Brainy Zombie | |
+| 摔落保护 | **摔落缓冲** | Feather Falling | 新增覆写文件 `____gtnhoverridenames_zhcn/lang/zh_CN.lang` |
+| 附魔（WAWLA 描述等） | **魔咒** | Enchantment | 奇术附魔描述同步改写 |
+| 铲 | **锹** | Shovel | 全仓约 124 行：后土锹、奇金锹、虚空锹、秘晶锹、灵宝锹、觉醒灵宝锹、净化之锹、避役锹、魔钢锹、源质钢锹、青铜锹等 |
+| 奇金锭（材料表述） | **奇金** | Thaumium | 物品名「奇金锭」保留；研究、任务书与指南正文改称「奇金」 |
+
+### 6.2 分提交说明
+
+#### `dba309f2` update（12-21 12:53，48 文件 / 270 词条 / 6 行指南）
+
+- 全仓工具名 `铲 → 锹`，覆盖任务书、WAWLA、Botania、匠魂、Thaumcraft 及 Thaumic Bases / Forbidden Magic / Thaumic Tinkerer 等附属模组与指南。
+- 材料表述 `奇金锭 → 奇金`（任务书、dreamcraft、Thaumcraft、EMT、Magic Bees、Railcraft、Tainted Magic、botanichorizons 等）。
+- `法杖核心：更替 → 法杖核心：等价交换`；`魔像运转核心 → 魔像活化核心`；`红眼僵尸 → 愤怒僵尸`、`红眼僵尸巨人 → 狂怒僵尸`；`小精灵 → 精灵`；`奇术探险 → 奇术探索`。
+- 原版附魔：`摔落保护 → 摔落缓冲`，并新增 `____gtnhoverridenames_zhcn/lang/zh_CN.lang` 强制覆写。
+- WAWLA 提示与附魔描述整体重写（`附魔 → 魔咒`，修正「所有者 / 跳跃力度 / 正确工具 / 剩余秒数」等）。
+- Thaumcraft：`warp.text` 15 条扭曲事件文本重写；若干研究页按英文重写（奇金杖端、后土锹、魔像、奇金要塞、虚空金属、元始杵等）；Botania 与 Thaumcraft Research Tweaks 教学文本重写。
+
+#### `c1cf12ee` update（12-21 23:55，48 文件 / 413 词条 / 73 行指南）
+
+- `工业高炉 → 电动高炉` 约 210 处：GT / GT++ / BartWorks / Tectech 语言文件、任务书、GTNH 指南、Guide Pack、NEI 自定义图表、定制提示与奖杯。
+- Crimson 系列：`血腥 → 猩红`（教团、教徒/教士、骑士、禁卫、仪典、传送门、之刃、浸染布匹、装甲片、裁缝术等），涉及 Thaumcraft、Tainted Magic、Thaumic Machina、Thaumic Bases、Witching Gadgets、dreamcraft、任务书与指南。
+- `缸中之脑 / 缸中节点 → 罐中之脑 / 罐中节点`；`揭示之护目镜 / 揭示之盔 → 揭示护目镜 / 揭示头盔`。
+- `荒古炼金炉 → 高级炼金炉`；`陈年石头 → 结壳石头`、`结痂腐化 → 结壳腐化`、`腐化泥土 → 腐化结壳`、`荒古楼梯 / 台阶 → 荒古石楼梯 / 荒古石台阶`、`荒古锁孔 → 结壳开口`；`净化之水 → 净化流体`；`魔像脚镣 → 魔像束缚器`。
+- `邪术揭谛 → 邪术顿悟`、`邪术启示录 → 邪术启示`、`开眼仪式 → 洞开之眼`、`神智检测仪 → 神智检定`、`源质结晶器 → 源质结晶`。
+- 实体定名：`邪术爪牙 → 邪术寄蟹`、`行尸走肉 → 蹒跚空壳`、`能珠 → 能量法球`、`邪术球 → 邪术法球`、`岩精强盗 → 岩精采集者`、`腐化触手怪 → 腐化触手`、`腐化触手 → 腐化卷须`、`腐化孢子巢穴 → 腐化孢子集群`、`腐化孢子群 → 腐化集群`、`魔像垂钓浮子 → 魔像钓鱼浮标`；冠军词缀改为短词（悍勇、铁壁、秘盾等）。
+- Thaumcraft 主文件 150 条 + 大量研究页按英文重写（WARP、虚空金属、奇金要塞、元始珍珠、节点稳定器、充能节点、净化浴盐、祛邪肥皂、神智检定、猩红教团、洞开之眼、高级炼金炉、咒波洗涤器等）；Tainted Magic 22 条、dreamcraft 21 条、Automagy 7 条、Thaumic Bases 6 条、Witching Gadgets 7 条等同步。
+
+### 6.3 指南 Markdown 改动（79 行）
+
+| 范围 | 文件 | 主要改动 |
+| --- | --- | --- |
+| GT 指南 | `gregtech/guidenh/_zh_cn/gtnh_basics/multiblocks.md`、`multiblocks/*.md`、`tierskipping_overcloking_parallels/*.md`、`lang/zh_CN/tooltip/*.md`、`changelog/...` | `工业高炉 → 电动高炉` |
+| 奇术指南 | `thaumcraft/guidenh/_zh_cn/warp_eldritch.md`（32 行） | 猩红教团、洞开之眼、邪术顿悟、邪术启示、净化流体、高级炼金炉、邪术寄蟹、揭示护目镜、罐中节点 |
+| 奇术指南 | `wands_vis_nodes.md`、`index.md`、`thaumic_tinkerer.md`、`alchemy_essentia.md` | 罐中节点、洞开之眼、揭示护目镜、高级炼金炉 |
+| 其他 | `changelog/guidenh/_zh_cn/{ae2,misc,multis,reworks}/*.md`、`thaumcraft_basics.md`、`warp_theory_events_timer.md`、`better_graves.md` | 电动高炉、狂怒僵尸、奇金、锹 |
+
+### 6.4 备注
+
+- 12-22 仅有夜间自动同步（`ebfb973d`、`cebe3c80` 与合并提交 `7892cc7d`，改动 `GregTech[gregtech]/lang/zh_CN.lang` 1 处），按口径不计入统计；人工译名提交仍截至 `c1cf12ee`。
+- `c1cf12ee` 的「血腥 → 浸血/染血」仅针对血魔法方块（`Bloody Thaumium/Void/Ichorium`）：dreamcraft 用「浸血」，Blood Magic 说明用「染血」，尚未完全统一。
+- 残留旧译：`血腥` 26 处（多为血魔法 / Fether 的普通形容词，如血腥叶、血腥抄写工具）；`缸中` 18 处（ThaumicHorizons 的缸中灵魂、治愈之缸等「缸/槽」语境，非罐中之脑/节点）；`运转核心` 5 处（个别附属模组文案）；`小精灵` 6 处（Botania 的 Pixie）。
+- 物品「神智检测仪」`item.ItemSanityChecker` 仍保留原名，仅研究名改为「神智检定」。
+- 物品「奇金锭」`item.ItemResource.2` 仍保留原名，正文材料表述改用「奇金」。
+
+---
+
+## 附录 A：后续提交索引（2026-12-18 ~ 12-21）
 
 | 提交 | 日期 | 标题 | 变更词条 | 文件 | 摘要 |
 | --- | --- | --- | ---: | ---: | --- |
@@ -213,6 +292,8 @@
 | `fbe07452` | 12-20 | work work | 163 | 18 | 节俭/效能升级、抄写工具、微光叶、结界裂片等 |
 | `97119973` | 12-20 | work work | 75 | 2 | 旅行箱、神秘能源、风长火势及主文件 148 行润色 |
 | `11b1b989` | 12-20 | work | 165 | 16 | 魔晶簇、Vis菇、蕴魔尘、邪术杀手，Thaumic Bases / Automagy 研究文本重写，指南回退为法杖 |
+| `dba309f2` | 12-21 | update | 270 | 48 | 铲 → 锹、奇金锭 → 奇金、等价交换、活化核心、精灵、摔落缓冲、附魔 → 魔咒 |
+| `c1cf12ee` | 12-21 | update | 413 | 48 | 电动高炉、猩红教团、罐中系列、揭示护目镜、高级炼金炉、结壳系列、邪术顿悟 / 洞开之眼 |
 
 > 同一提交中的 `.lang` 与指南 `.md` 改动合并计入；变更词条按「文件 + 键」去重。
 
@@ -288,5 +369,5 @@
 
 ## 维护说明
 
-- 新增人工译名提交后，可用 `git log --oneline f2b5291c..HEAD` 与 `git show --stat <sha>` 复核并补充本文件。
+- 新增人工译名提交后，可用 `git log --oneline f2b5291c..HEAD` 与 `git show --stat <sha>` 复核并补充本文件；同时把新的「初始译名 → 当前最终译名」对照补入 `docs/TERMINOLOGY.md`。
 - 术语对照可配合 `docs/reference/paratranz-source/` 中的英文原文与本地 CAT（`gtnh-local-cat` 仓库的术语表 `glossary.json`）交叉检查。
