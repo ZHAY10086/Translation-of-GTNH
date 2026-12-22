@@ -3,10 +3,11 @@
 本文件汇总 `Personal-Customization` 分支上人工完成的译名修改，便于回溯、复查与后续统一。
 
 - 仓库：`Translation-of-GTNH`，分支 `Personal-Customization`
-- 统计截至：2026-12-21，HEAD `c1cf12ee`（工作区干净）
+- 统计截至：2026-12-22，HEAD `7892cc7d`（工作区干净）
 - 不含：夜间自动同步提交（`[自动化] ...`）、CI / 脚本 / 文档搬运类提交
 - 统计口径：按提交累计（同一词条多轮修订会重复计数）；`.lang` 按「文件 + 键」去重，指南 `.md` 按改动行统计
 - 原文对照：`docs/reference/paratranz-source/`（从 ParaTranz 拉取的英文原文）
+- 当前译名对照：`docs/TERMINOLOGY.md`（按主题列出「初始译名 → 当前最终译名」的全部人工更改，不含提交过程）
 
 ## 总览
 
@@ -267,6 +268,7 @@
 
 ### 6.4 备注
 
+- 12-22 仅有夜间自动同步（`ebfb973d`、`cebe3c80` 与合并提交 `7892cc7d`，改动 `GregTech[gregtech]/lang/zh_CN.lang` 1 处），按口径不计入统计；人工译名提交仍截至 `c1cf12ee`。
 - `c1cf12ee` 的「血腥 → 浸血/染血」仅针对血魔法方块（`Bloody Thaumium/Void/Ichorium`）：dreamcraft 用「浸血」，Blood Magic 说明用「染血」，尚未完全统一。
 - 残留旧译：`血腥` 26 处（多为血魔法 / Fether 的普通形容词，如血腥叶、血腥抄写工具）；`缸中` 18 处（ThaumicHorizons 的缸中灵魂、治愈之缸等「缸/槽」语境，非罐中之脑/节点）；`运转核心` 5 处（个别附属模组文案）；`小精灵` 6 处（Botania 的 Pixie）。
 - 物品「神智检测仪」`item.ItemSanityChecker` 仍保留原名，仅研究名改为「神智检定」。
@@ -367,5 +369,5 @@
 
 ## 维护说明
 
-- 新增人工译名提交后，可用 `git log --oneline f2b5291c..HEAD` 与 `git show --stat <sha>` 复核并补充本文件。
+- 新增人工译名提交后，可用 `git log --oneline f2b5291c..HEAD` 与 `git show --stat <sha>` 复核并补充本文件；同时把新的「初始译名 → 当前最终译名」对照补入 `docs/TERMINOLOGY.md`。
 - 术语对照可配合 `docs/reference/paratranz-source/` 中的英文原文与本地 CAT（`gtnh-local-cat` 仓库的术语表 `glossary.json`）交叉检查。

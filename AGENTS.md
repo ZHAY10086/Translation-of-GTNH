@@ -19,7 +19,7 @@
 | `config/txloader/.../_zh_cn/*.md` | 指南 / 任务书相关 Markdown |
 | `docs/reference/paratranz-source/` | 从 ParaTranz 拉取的**英文原文**，判断译名的第一依据 |
 | `docs/TRANSLATION-NOTES.md` | 历次人工译名修改的分类汇总与提交索引（记录过程历史）；做批量术语改动后应更新 |
-| `docs/TERMINOLOGY.md` | 当前最终术语定名快照（只记录现状，不含历史）；查询当前译名以此为准 |
+| `docs/TERMINOLOGY.md` | 人工翻译更改对照（按主题列出「初始译名 → 当前最终译名」，不含提交过程）；查某词的初始与最终写法以此为准 |
 | `.github/workflows/0-nightly-commit-to-branch.yml` | 夜间从 ParaTranz 同步 + 构建个人 Release |
 | `.github/scripts/nightly-merge.sh` | 夜间同步的「净变更逐条应用」逻辑 |
 | `scripts/fetch-paratranz-source.mjs` | 从 ParaTranz 拉取英文原文到本地参考目录 |
@@ -89,7 +89,7 @@
 
 1. 接到术语/译文任务：确定范围 → 读英文原文 → 列出命中清单并人工排除误报 → 小批量修改 → 校验格式 → 汇报或提交。
 2. 提交信息用中文简述改动范围，例如 `统一奇术术语：补全附属模组与指南译名`。
-3. 大批量术语工作完成后，更新 `docs/TRANSLATION-NOTES.md`（新术语对照、提交索引、统计口径）。
+3. 大批量术语工作完成后，更新 `docs/TRANSLATION-NOTES.md`（分提交说明、提交索引、统计口径）与 `docs/TERMINOLOGY.md`（「初始译名 → 当前最终译名」对照、保留与例外）。
 4. 工作区中若存在用户自己的未提交改动，不要 `add -A` 或覆盖；只暂存/提交本次任务涉及的文件。
 5. 本地 CAT 是独立仓库 `gtnh-local-cat`，不属于本项目；不要把 CAT 代码或草稿文件放进本仓库。
 
