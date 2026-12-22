@@ -38,6 +38,8 @@ tile.sandStone.smooth.name=平滑砂岩
 tile.stairsSandStone.name=砂岩楼梯
 tile.stoneSlab.sand.name=砂岩台阶
 
+enchantment.protect.fall=摔落缓冲
+
 # 模组内容
 
 item.fieryIngot.name=炽热的钢锭
