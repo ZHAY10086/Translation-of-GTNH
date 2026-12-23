@@ -4388,7 +4388,7 @@ betterquesting.quest.n8PKF63sSSi0y8ZBb2RIKQ.desc=在完成绝对重子完美净�
 
 # Quest: Biocatalyzed Propulsion Fluid
 betterquesting.quest.omilMDAFTVWzvZwo0SmnMw.name=§5§l§n生物催化推进液
-betterquesting.quest.omilMDAFTVWzvZwo0SmnMw.desc=既然你抵达了马赫斯，也就是那颗环绕塞赫美特运行的卫星，你终于能开始制造§5§l生物催化推进液§r（BPF）了。%n%n生物催化推进液是§9离心中枢-2737§r所需的高级燃料，提供额外§2§l1.25倍§r的并行数，并且你终于能够处理需求§a§l重模式§r的配方了。%n%n[note]如果你正好在做不上天挑战，请查看§n卢米坡德树苗§r的配方或是使用含有Herba要素的注魔种子。[/note]
+betterquesting.quest.omilMDAFTVWzvZwo0SmnMw.desc=既然你抵达了马赫斯，也就是那颗环绕塞赫美特运行的卫星，你终于能开始制造§5§l生物催化推进液§r（BPF）了。%n%n生物催化推进液是§9离心中枢-2737§r所需的高级燃料，提供额外§2§l1.25倍§r的并行数，并且你终于能够处理需求§a§l重模式§r的配方了。%n%n[note]如果你正好在做不上天挑战，请查看§n卢米坡德树苗§r的配方或是使用含有Herba要素的蕴魔种子。[/note]
 
 # Quest: NAC™: Optical Package
 betterquesting.quest.oyyde6hbRUOyVcAf7IP5HA.name=§5§l§n纳米芯片组装综合体§r§5§n™§r§5§n§l：光学电路扩展包
@@ -4654,7 +4654,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMrA.desc=量子电路，光学主机与�
 
 # Quest: What is this, Tekxit?
 betterquesting.quest.C0erucWORuCA_neG7VCkvg.name=§c§l§n技术玄晶（Tekxit）？这啥？
-betterquesting.quest.C0erucWORuCA_neG7VCkvg.desc=利用诸神之锻炉产生的炽热高温，它的模块足以熔解概念本身。%n%n两种冲突的概念，被迫共存。由此诞生了§3咒源玄晶§r。%n%n融合了§d魔法§r与§6科技§f§r，终极的聚合物，却又极不稳定。即便是诸神之锻炉也难以将其完美结合。一个混乱的概念需要一个载体，需要相似的物品来将它们凝聚在一起。%n%n§3§r[note]需在诸神之锻炉中熔炼红石等离子体，并用流体提取机提取灵宝。至于灵宝，玩到现在你的太空采矿机肯定积攒了大量灵宝粉。%n%n建议在异星铸造塔中浇铸这些材料，因为大规模固化器解决不了该配方漫长的耗时和海量的需求问题。[/note]
+betterquesting.quest.C0erucWORuCA_neG7VCkvg.desc=利用诸神之锻炉产生的炽热高温，它的模块足以熔解概念本身。%n%n两种冲突的概念，被迫共存。由此诞生了§3咒源玄晶§r。%n%n融合了§d魔法§r与§6科技§f§r，终极的聚合物，却又极不稳定。即便是诸神之锻炉也难以将其完美结合。一个混乱的概念需要一个载体，需要相似的物品来将它们凝聚在一起。%n%n§3§r[note]需在诸神之锻炉中熔炼红石等离子体，并用流体提取机提取灵髓。至于灵髓，玩到现在你的太空采矿机肯定积攒了大量灵髓粉。%n%n建议在异星铸造塔中浇铸这些材料，因为大规模固化器解决不了该配方漫长的耗时和海量的需求问题。[/note]
 
 # Quest: White Dwarf Matter
 betterquesting.quest.DVLahVNUQ-CvjYwmvkUn-Q.name=§c§l§n白矮星物质
@@ -5942,15 +5942,15 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHwQ.desc=电梯非常适合在你的基�
 
 # Quest: Better Boots with a little pizzazz
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI1A.name=更炫酷的靴子
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI1A.desc=电子旅行者之靴有2%%的魔力减免，以及普通旅行者之靴的所有优点。%n%n此外，感谢我们超绝的魔法开发者，它还具备一系列新功能：%n%n- 可配置的跳跃提升：你可以选择0%%、25%%、50%%、75%%或者100%%的跳跃提升。%n%n- 可配置的速度提升：与跳跃提升类似，你可以根据自己的喜好调整速度提升百分比。%n%n-飞行惯性：开启时，该功能可以在飞行时取消惯性，即使在高速移动时也能精确控制方向。%n%n- 全方位移动：此选项允许你决定速度提升应用于所有方向，还是仅在直线奔跑时生效。%n%n[note]这些快捷键默认未设置。最简单的配置方式是进入“选项”->“控制”，开启“类别”按钮，输入“Thaumic Boots”。然后根据需要为各功能分配快捷键。[/note]%n%n[note]如果你想在黑魔法之中深入下去可以将其升级为虚空旅行者之靴。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI1A.desc=电子旅行者之靴有2%%的Vis减免，以及普通旅行者之靴的所有优点。%n%n此外，感谢我们超绝的魔法开发者，它还具备一系列新功能：%n%n- 可配置的跳跃提升：你可以选择0%%、25%%、50%%、75%%或者100%%的跳跃提升。%n%n- 可配置的速度提升：与跳跃提升类似，你可以根据自己的喜好调整速度提升百分比。%n%n-飞行惯性：开启时，该功能可以在飞行时取消惯性，即使在高速移动时也能精确控制方向。%n%n- 全方位移动：此选项允许你决定速度提升应用于所有方向，还是仅在直线奔跑时生效。%n%n[note]这些快捷键默认未设置。最简单的配置方式是进入“选项”->“控制”，开启“类别”按钮，输入“Thaumic Boots”。然后根据需要为各功能分配快捷键。[/note]%n%n[note]如果你想在黑魔法之中深入下去可以将其升级为虚空行者之靴。[/note]
 
 # Quest: Walk all over you
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI1Q.name=蹬鼻子上脸
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI1Q.desc=纳米旅行者之靴有电子旅行者之靴的所有优点，还拥有更高的魔力减免，跑得更快，跳得更高。对大师级的魔法工程师来说，这是双完美的靴子。%n%n[note]如果你想在黑魔法之中深入下去可以将其升级为纳米虚空旅行者之靴。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI1Q.desc=纳米旅行者之靴有电子旅行者之靴的所有优点，还拥有更高的Vis减免，跑得更快，跳得更高。对大师级的魔法工程师来说，这是双完美的靴子。%n%n[note]如果你想在黑魔法之中深入下去可以将其升级为纳米虚空行者之靴。[/note]
 
 # Quest: Walking across the stars
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI1g.name=跨越星河
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI1g.desc=量子旅行者之靴，让你跑起来迅疾如风。可能会出问题让你站着不动！%n%n[note]如果你想在黑魔法之中深入下去可以将其升级为量子虚空旅行者之靴。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI1g.desc=量子旅行者之靴，让你跑起来迅疾如风。可能会出问题让你站着不动！%n%n[note]如果你想在黑魔法之中深入下去可以将其升级为量子虚空行者之靴。[/note]
 
 # Quest: Flying Like....Mary Poppins?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIDA.name=像……玛丽·波平斯一样飞？
@@ -12210,7 +12210,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAA4g.name=见所未见
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA4g.desc=万物都由6种元始要素构成。这些要素可以组合成复合要素，但归根结底都是这6种本源，有点像你找到的那些蕴魔碎片。你注意到，当靠近由相应要素构成的物品时，这些碎片就会开始振动。也许你可以制作一个装置来真正地“扫描”物品，揭示它们的要素成分？这在以后可能会非常有用。
 
 # Quest: A Table to Work On
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA4w.name=奥法工作台
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA4w.name=用来工作的台子
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA4w.desc=现在你需要一个台子，可以在其上制造魔法物品。它可能也是一个小小的魔法物品。 让我们来看看书上是怎么说的。%n%n§3或许我需要趁此机会，好好研读一下奇术秘典，了解那些未知的知识，而不是在Discord上东问西问显得像一个傻子。
 
 # Quest: Infused Stones
@@ -12455,7 +12455,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHzg.desc=有了新法杖，你就可以�
 
 # Quest: Infinite Bats! Wait, What??
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI0w.name=无限蝙蝠！等等，什么？？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI0w.desc=厌倦了扭曲招来的成千上万的蝙蝠在你耳边尖叫？用这台设备把它们吸引到一个能集中处理它们的地方吧。奥术生物磁铁可以设置吸引或排斥生物，其作用范围为收到的红石信号除以2。%n%n你可以使用灵魂模具来过滤磁铁吸引或排斥的生物。这让你有了一些自动化的思路……
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI0w.desc=厌倦了扭曲招来的成千上万的蝙蝠在你耳边尖叫？用这台设备把它们吸引到一个能集中处理它们的地方吧。形体牵引仪可以设置吸引或排斥生物，其作用范围为收到的红石信号除以2。%n%n你可以使用灵魂模具来过滤牵引仪吸引或排斥的生物。这让你有了一些自动化的思路……
 
 # Quest: Greedy Chest
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIAg.name=贪婪箱子
@@ -12644,7 +12644,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABFg.desc=你真该给自己弄些Centi-V
 
 # Quest: The Dark Realm
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABFw.name=黑暗的维度
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABFw.desc=我找到去那个维度的方法了……我的宝贝。我找到啦！！！！！！ 只要4个美味的眼睛，还有一些魔法力量来打开传送门。那扇秘密的传送门，他们一直没有发现。 那扇门一直在哪里！一直在哪里…… 哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈%n%n[note]邪术传送门是前往外域的传统方法，但你也可以通过奇械魔法的虚空漫步者之门（一次性）到达。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABFw.desc=我找到去那个维度的方法了……我的宝贝。我找到啦！！！！！！ 只要4个美味的眼睛，还有一些魔法力量来打开传送门。那扇秘密的传送门，他们一直没有发现。 那扇门一直在哪里！一直在哪里…… 哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈%n%n[note]邪术传送门是前往外域的传统方法，但你也可以通过奇械魔法的虚空行者之门（一次性）到达。[/note]
 
 # Quest: They See Me, They Watch Me
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABGA.name=他们看到我，他们看着我！
@@ -12871,8 +12871,8 @@ betterquesting.quest.Jl453zbkSfC4pl9kglgy6A.name=最好的肥皂！
 betterquesting.quest.Jl453zbkSfC4pl9kglgy6A.desc=总算，你现在可以减少你的永久扭曲值了。%n%n减少永久扭曲值的几率为10%%，若拥有扭曲防护效果则提升至25%%，若处于净化流体中则进一步提升至40%%。%n%n[warn]此肥皂存在一些副作用。请确保你有办法消除一般（及临时）扭曲值。[/warn]
 
 # Quest: Infused Seeds
-betterquesting.quest.Jph4U5ZRTDifVbmAKCp1ug.name=注魔种子
-betterquesting.quest.Jph4U5ZRTDifVbmAKCp1ug.desc=§5§l注魔种子§r 是生长极为缓慢的魔法作物。每种种子都与奇术工艺的一种要素相关联，完全成熟的植株可以产出与该要素相关的资源。其中一些产出出乎意料地有用。例如，完全成熟的Venenum注魔种子会掉落 16 个流沙，Iter注魔种子会掉落奥术砖块，而Herba注魔种子则会给予你随机树苗。%n%n你可以使用 NEI 查看不同种子的产物。%n%n需要注意：注魔祭坛只能直接创造六种基础要素的种子。要创造复合要素的种子，你需要通过耕作来组合其组成要素。%n%n让我们以 §cVenenum注魔种子§r 为例。§cVenenum§r 由 §3Aqua§r + §dPerditio§r 构成，所以首先需要制作一颗 §3Aqua注魔种子§r 和一颗 §dPerditio注魔种子§r。%n%n将 §3Aqua注魔种子§r 种植在普通的原版耕地上，让其生长。当种子生长时，它会在耕地中留下部分其所含的要素。一旦耕地被注入了 §3Aqua§r 要素，移除 §3Aqua§r 种子，并在同一格耕地上种植你的 §dPerditio注魔种子§r。%n%n种子中的 §dPerditio§r 要素会与耕地中已有的 §3Aqua§r 要素结合，生成 §cVenenum§r。耕地和种子将被注入新要素，一旦 §cVenenum§r 种子成熟，就可以收获了。%n%n当然，等待这些作物生长并不是特别有趣。丰饶之锄对注魔种子有效，可以大幅加速这一过程，但每次使用会消耗 25 点耐久。如果拥有一把足够耐久或可修复的丰饶之锄，你甚至可能找到一些有趣的自动化方式。%n%n[warn]在你深入魔法农业之前，有一个警告：接触和研究注魔种子会带来大量扭曲。在你觉得“无限魔法小麦”听起来无害之前，最好先掂量掂量。[/warn]
+betterquesting.quest.Jph4U5ZRTDifVbmAKCp1ug.name=蕴魔种子
+betterquesting.quest.Jph4U5ZRTDifVbmAKCp1ug.desc=§5§l蕴魔种子§r 是生长极为缓慢的魔法作物。每种种子都与奇术工艺的一种要素相关联，完全成熟的植株可以产出与该要素相关的资源。其中一些产出出乎意料地有用。例如，完全成熟的Venenum蕴魔种子会掉落 16 个流沙，Iter蕴魔种子会掉落奥术砖块，而Herba蕴魔种子则会给予你随机树苗。%n%n你可以使用 NEI 查看不同种子的产物。%n%n需要注意：注魔祭坛只能直接创造六种基础要素的种子。要创造复合要素的种子，你需要通过耕作来组合其组成要素。%n%n让我们以 §cVenenum蕴魔种子§r 为例。§cVenenum§r 由 §3Aqua§r + §dPerditio§r 构成，所以首先需要制作一颗 §3Aqua蕴魔种子§r 和一颗 §dPerditio蕴魔种子§r。%n%n将 §3Aqua蕴魔种子§r 种植在普通的原版耕地上，让其生长。当种子生长时，它会在耕地中留下部分其所含的要素。一旦耕地被注入了 §3Aqua§r 要素，移除 §3Aqua§r 种子，并在同一格耕地上种植你的 §dPerditio蕴魔种子§r。%n%n种子中的 §dPerditio§r 要素会与耕地中已有的 §3Aqua§r 要素结合，生成 §cVenenum§r。耕地和种子将被注入新要素，一旦 §cVenenum§r 种子成熟，就可以收获了。%n%n当然，等待这些作物生长并不是特别有趣。丰饶之锄对蕴魔种子有效，可以大幅加速这一过程，但每次使用会消耗 25 点耐久。如果拥有一把足够耐久或可修复的丰饶之锄，你甚至可能找到一些有趣的自动化方式。%n%n[warn]在你深入魔法农业之前，有一个警告：接触和研究蕴魔种子会带来大量扭曲。在你觉得“无限魔法小麦”听起来无害之前，最好先掂量掂量。[/warn]
 
 # Quest: ...or are they?
 betterquesting.quest.LIZCdBLfQquQpULGmFDixw.name=……还是？
@@ -12916,11 +12916,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABNQ.name=相反世界的碎片
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABNQ.desc=今天早上，你只想往死里打自己的脸。在你过去的旅程中，你已经见过了许多不同颜色的神奇的碎片。但是和你每天使用的那些基础要素的碎片不同，这两种碎片似乎包含了它们所在世界的原始本质。天堂和地狱……两个截然相反的世界。%n%n你认为可以用它们来制造一些……强力的东西。%n%n[note]PS：对，我知道合成时不会消耗珍珠，不过接受这个故事设定，好吗？[/note]
 
 # Quest: Unleashed the Power - Cowl
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABNg.name=释放力量-头巾
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABNg.name=释放力量-兜帽
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABNg.desc=为了让你的盔甲在最大程度上保护你，你需要释放隐藏在其中的力量。这可能很困难，但是值得你付出努力！
 
 # Quest: Unbreakable Cowl
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABNw.name=永不磨损的头巾
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABNw.name=永不磨损的兜帽
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABNw.desc=它永远不会损坏。多么方便啊。
 
 # Quest: Unleashed the Power - Leggings
@@ -12956,7 +12956,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABPw.name=永不磨损的斧头
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABPw.desc=用新金属打造的斧头永远不会损坏，并且可以更容易的获得高等级的魔咒。不过有什么让你觉得可以更进一步……
 
 # Quest: Ichorium
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABQA.name=灵宝
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABQA.name=灵髓
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABQA.desc=将灵液和虚空金属以及铱锇合金结合，我们可以转换出一种新型的金属。 这种金属十分柔软，但是却超级耐用。 并且这种金属有着令人难以置信的魔力传导性！
 
 # Quest: Unbreakable Sword
@@ -13008,11 +13008,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJag.name=地心之旅
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJag.desc=在得到一把新镐子并清理了一两座山之后，你想知道自己能否挖得……§o更深§r。在给了基岩一镐子后，你看到一条深入地心的路。探索这个新世界后，你发现它：%n%nA）似乎没有生命%nB）充满了基岩，需要用新镐子才能清理%nC）到处都是一条条上下贯通的矿脉%nD）某些矿石很奇怪，§o不同于§r你习惯的矿石%nE）由于矿机无法破坏基岩，所以你想使用它的话，得先为它打通一条路%nF）离开此世界后，你出现在了附近的地表，你的记忆缺失大概是缺氧造成的。§o大概是§r。（离开基岩世界后，你会被传送到附近某处，希望那里是地表的开阔处，而不是方块内部——没有保障！）%n%n在你带回来的矿石样品中，你找到了大量“基础”和“中级”的矿石和宝石，还有一些你不认识的！也许应该再去一趟？%n%n另外，由于某种原因，你似乎闻起来像奶酪？
 
 # Quest: Ichor Core
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKpg.name=灵宝杖芯
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKpg.name=灵髓杖芯
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKpg.desc=你现在可以制作最好的法杖杖芯了，那就动手做一个吧。
 
 # Quest: Ichor Caps
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKpw.name=灵宝杖端
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKpw.name=灵髓杖端
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKpw.desc=与暗影金属有关，不过它们更棒。
 
 # Quest: Best Wand
@@ -13165,8 +13165,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFbw.name=知识就是力量
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFbw.desc=法杖核心：经验抽取可以以15XP每tick的速度吸取玩家的经验，并以可观的速率回复Vis。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低1点每tick经验消耗 %n§5效能§r：每级产生多20%%的vis
 
 # Quest: Wand Focus Shadow Beam
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcA.name=法杖核心：阴影之束
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcA.desc=法杖核心：阴影之束可发射暗影能量束，遇方块反射，穿透实体造成约100点伤害，射程约40格。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级提高造成的伤害
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcA.name=法杖核心：暗影射线
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcA.desc=法杖核心：暗影射线会射出一束暗影能量束，会被任意方块反射，并对穿过的一切目标造成伤害。射线大约可行进40格，造成约100点伤害。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级提高造成的伤害
 
 # Quest: Weaponized Blight
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcQ.name=腐化武器
@@ -13174,15 +13174,15 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcQ.desc=法杖核心：腐化风暴可�
 
 # Quest: Tainted Nuclear Detonation
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcg.name=腐化核爆
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcg.desc=法杖核心：腐化激波将在施法者周围释放出一股强大的冲击波，可传出10个方块并伤害半径内的所有怪物，并将怪物击飞至空中。使用此核心后，施法者在6s内无法使用法杖核心。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r每级提升伤害%n§5增广§r每级增加2格冲击波半径，这个升级每级会增加2.5Vis每次的混沌、地和水的额外消耗
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcg.desc=法杖核心：腐化激波将在施法者周围释放出一股强大的冲击波，可传出10个方块并伤害半径内的所有怪物，并将怪物击飞至空中。使用此核心后，施法者在6s内无法使用法杖核心。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级提高造成的伤害%n§5增广§r每级增加2格冲击波半径，这个升级每级会增加2.5Vis每次的混沌、地和水的额外消耗
 
 # Quest: Heat-Seeking Vis-sile
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcw.name=热追踪魔弹
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcw.desc=法杖核心：魔力碎片可以发射一个具有自动追踪功能的魔力碎片，在命中时造成35点伤害。这种投掷物可以在固体方块上反弹。如果10s内没有击中目标，该碎片将会消失。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级增加伤害%n§5持续§r（5级）：当目标死亡或者超出范围后，碎片将会自动寻找另一个目标%n%n译者注：任务名原文为“Heat-Seeking Vis-sile”，与热追踪导弹“heat-seeking missile”谐音
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcw.desc=法杖核心：魔力碎片可以发射一个具有自动追踪功能的魔力碎片，在命中时造成35点伤害。这种投掷物可以在固体方块上反弹。如果10s内没有击中目标，该碎片将会消失。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级提高造成的伤害%n§5持续§r（5级）：当目标死亡或者超出范围后，碎片将会自动寻找另一个目标%n%n译者注：任务名原文为“Heat-Seeking Vis-sile”，与热追踪导弹“heat-seeking missile”谐音
 
 # Quest: A Taste of Their Own Medicine
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdA.name=以彼之道还施彼身
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdA.desc=法杖核心：邪术允许使用者发射与邪术守卫相同的邪术球。每次发射都有概率让施术者获得一般扭曲。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级提升造成的伤害%n§5腐蚀§r（3级）：邪术球会给目标造成凋零效果%n§5明晰§r（5级）：施术者使用该核心时不再获得扭曲值
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdA.desc=法杖核心：邪术允许使用者发射与邪术守卫相同的邪术球。每次发射都有概率让施术者获得一般扭曲。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级提高造成的伤害%n§5腐蚀§r（3级）：邪术球会给目标造成凋零效果%n§5明晰§r（5级）：施术者使用该核心时不再获得扭曲值
 
 # Quest: So Take Me Back in Time...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdQ.name=So Take Me Back in Time...
@@ -13194,7 +13194,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdg.desc=法杖核心：天气可以随�
 
 # Quest: A Battlemage's Best Friend
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdw.name=战斗法师的最佳伴侣
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdw.desc=法杖核心：法师之锤可以被任何法杖装备，并且可以增加最多15颗心的攻击伤害。将其装备在手杖上会造成双倍的伤害。%n%n[note]该核心可以在核心镶饰台上进行以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级都会增加造成的伤害%n§5嗜血§r（等级5）：击杀生物时可能如水晶匕首般掉落结晶血液
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdw.desc=法杖核心：法师之锤可以被任何法杖装备，并且可以增加最多15颗心的攻击伤害。将其装备在手杖上会造成双倍的伤害。%n%n[note]该核心可以在核心镶饰台上进行以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级提高造成的伤害%n§5嗜血§r（等级5）：击杀生物时可能如水晶匕首般掉落结晶血液
 
 # Quest: Walking is Too Hard...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFeA.name=行路难……
@@ -13989,7 +13989,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADoA.desc=如果你想制作5阶石板，
 
 # Quest: Blood Altar Tier 6
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADoQ.name=6阶血之祭坛
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADoQ.desc=血祭坛的最高等级是6级。你需要7格高的浸血灵宝块柱子，并且顶部放置碎片集晶。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADoQ.desc=血祭坛的最高等级是6级。你需要7格高的浸血灵髓块柱子，并且顶部放置碎片集晶。
 
 # Quest: Dagger of Sacrifice
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFLQ.name=献祭刀
@@ -14917,7 +14917,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMRg.desc=§W欢迎来到我的TED演讲�
 
 # Quest: UV Power Per Turbine
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMXQ.name=§b§l单涡轮UV发电
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMXQ.desc=当你的进度推进到可以制造ZPM动力仓后，你可以将每台涡轮的输出功率提升至524,288 EU/t。在这么高的数值下，对涡轮材料选择的限制会少很多，并且单个聚变反应堆的输出总功率也能得到显著提升。只要选择合适的涡轮材料，你就可以用3台大型等离子涡轮消化掉单堆输出的所有氦离子，推荐材料如下：%n%n大型高耐久性复合钢涡轮：效率235%%，输出功率473,759 EU/t%n大型原子分离催化剂涡轮：效率206%%，输出功率409,663 EU/t%n大型精金涡轮：效率206%%，输出功率413,280 EU/t%n大型龙锭涡轮：效率175%%，输出功率220,500 EU/t（耐久高）%n大型中子素涡轮：效率165%%，输出功率249,480 EU/t（耐久极高）%n%n根据你使用涡轮的不同，最终的效率与输出功率会有很大差异。一些涡轮（例如灵宝和中子素涡轮）耐久极高，可近于永久使用，而另一些涡轮效率更高但需要时不时进行更换。如果你想要单涡轮输出尽可能高的功率，尽可能迫近动力仓的极限的话，可以提高等离子体的流量，但一定要小心！千万不要超出动力仓的极限，而且在超过最佳流量后，随着流量的增加，涡轮的效率会逐渐降低。更具体的效率损失值，可以在LuV任务章节中的“涡轮时间”任务内找到。%n%n[note]此外，还可以看看特大等离子涡轮。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMXQ.desc=当你的进度推进到可以制造ZPM动力仓后，你可以将每台涡轮的输出功率提升至524,288 EU/t。在这么高的数值下，对涡轮材料选择的限制会少很多，并且单个聚变反应堆的输出总功率也能得到显著提升。只要选择合适的涡轮材料，你就可以用3台大型等离子涡轮消化掉单堆输出的所有氦离子，推荐材料如下：%n%n大型高耐久性复合钢涡轮：效率235%%，输出功率473,759 EU/t%n大型原子分离催化剂涡轮：效率206%%，输出功率409,663 EU/t%n大型精金涡轮：效率206%%，输出功率413,280 EU/t%n大型龙锭涡轮：效率175%%，输出功率220,500 EU/t（耐久高）%n大型中子素涡轮：效率165%%，输出功率249,480 EU/t（耐久极高）%n%n根据你使用涡轮的不同，最终的效率与输出功率会有很大差异。一些涡轮（例如灵髓和中子素涡轮）耐久极高，可近于永久使用，而另一些涡轮效率更高但需要时不时进行更换。如果你想要单涡轮输出尽可能高的功率，尽可能迫近动力仓的极限的话，可以提高等离子体的流量，但一定要小心！千万不要超出动力仓的极限，而且在超过最佳流量后，随着流量的增加，涡轮的效率会逐渐降低。更具体的效率损失值，可以在LuV任务章节中的“涡轮时间”任务内找到。%n%n[note]此外，还可以看看特大等离子涡轮。[/note]
 
 # Quest: High Temperature Gas-cooled Reactor
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMbg.name=§6§l高温气冷反应堆
@@ -14925,7 +14925,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMbg.desc=你听说过气冷反应堆吗�
 
 # Quest: Two Million Turbines
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMcw.name=§2§l§n2M涡轮
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMcw.desc=希望一只手能把握得住。现在的目标是让每台涡轮都能输出接近2M EU/t。%n%n怎么做到呢？看看UV动力仓的合成表吧，然后你就有了新的目标。等你制造出UV动力仓后，每台配备它的涡轮都可以将输出功率上限提升为2,097,152 EU/t，这再次拓展了你选择涡轮的范围。以下有一些不错的选择：%n%n大型宇宙中子素涡轮：效率225%%，输出功率1,360,800 EU/t%n大型灵宝涡轮：效率225%%，输出功率1,360,800 EU/t（耐久极高）%n大型觉醒龙涡轮：效率195%%，输出功率491,400 EU/t%n大型三元金属涡轮：效率185%%，输出功率1,451,840 EU/t%n%n也许现在你正在考虑修建更多的1级核聚变反应堆，用以处理其他材料。其实，即便你停下生产等离子体的反应堆，重启它所消耗的EU也不到1桶等离子体，所以应该没什么大不了的。%n%n[note]到这个份上，你实在该去看看特大等离子涡轮线，从特大超临界蒸汽涡轮到高压蒸汽，再到普通蒸汽。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMcw.desc=希望一只手能把握得住。现在的目标是让每台涡轮都能输出接近2M EU/t。%n%n怎么做到呢？看看UV动力仓的合成表吧，然后你就有了新的目标。等你制造出UV动力仓后，每台配备它的涡轮都可以将输出功率上限提升为2,097,152 EU/t，这再次拓展了你选择涡轮的范围。以下有一些不错的选择：%n%n大型宇宙中子素涡轮：效率225%%，输出功率1,360,800 EU/t%n大型灵髓涡轮：效率225%%，输出功率1,360,800 EU/t（耐久极高）%n大型觉醒龙涡轮：效率195%%，输出功率491,400 EU/t%n大型三元金属涡轮：效率185%%，输出功率1,451,840 EU/t%n%n也许现在你正在考虑修建更多的1级核聚变反应堆，用以处理其他材料。其实，即便你停下生产等离子体的反应堆，重启它所消耗的EU也不到1桶等离子体，所以应该没什么大不了的。%n%n[note]到这个份上，你实在该去看看特大等离子涡轮线，从特大超临界蒸汽涡轮到高压蒸汽，再到普通蒸汽。[/note]
 
 # Quest: Infinite Turbines
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMeA.name=§4§l§n无尽涡轮
@@ -15073,7 +15073,7 @@ betterquesting.quest._zwtTNh-SG6B4wp221XPcQ.desc=MK-III是物质操纵者系列�
 
 # Quest: Creative Flight With MagLev
 betterquesting.quest.a-g__0y_SGyed_E6IkIrsg.name=§6§l借助磁悬浮实现创造飞行
-betterquesting.quest.a-g__0y_SGyed_E6IkIrsg.desc=还在为够不到基地的管道和电缆而抓狂吗？§5§l磁浮缰绳§r是你的不二之选！%n%n当你装备磁浮缰绳并处在磁悬浮能量塔的范围内时，你可以随时进行创造飞行。%n%n即使未通电，该能量塔依旧可以以一半的范围正常工作，若是为其提供§21A§r对应电压的电力，它便能解锁完整的工作范围。磁悬浮仅在你处于能量塔作用范围内才会耗电，而非持续的被动耗电。一副磁浮缰绳仅可与一台能量塔绑定，但是一台能量塔可以同时绑定多人的磁浮缰绳。§n无论§r能量塔绑定多少副磁浮缰绳，它的功耗始终为1A§r。%n%n§6MV能量塔§r拥有§c16§r格半径（能量塔为中心的33x33x33立方体范围）%n%n§5HV能量塔§r拥有§c32§r格半径（能量塔为中心的65x65x65立方体范围）%n%n§8EV能量塔§r拥有§c48§r格半径（能量塔为中心的97x97x97立方体范围）
+betterquesting.quest.a-g__0y_SGyed_E6IkIrsg.desc=还在为够不到基地的管道和电缆而抓狂吗？§5§l磁悬浮束具§r是你的不二之选！%n%n当你装备磁悬浮束具并处在磁悬浮能量塔的范围内时，你可以随时进行创造飞行。%n%n即使未通电，该能量塔依旧可以以一半的范围正常工作，若是为其提供§21A§r对应电压的电力，它便能解锁完整的工作范围。磁悬浮仅在你处于能量塔作用范围内才会耗电，而非持续的被动耗电。一副磁悬浮束具仅可与一台能量塔绑定，但是一台能量塔可以同时绑定多人的磁悬浮束具。§n无论§r能量塔绑定多少副磁悬浮束具，它的功耗始终为1A§r。%n%n§6MV能量塔§r拥有§c16§r格半径（能量塔为中心的33x33x33立方体范围）%n%n§5HV能量塔§r拥有§c32§r格半径（能量塔为中心的65x65x65立方体范围）%n%n§8EV能量塔§r拥有§c48§r格半径（能量塔为中心的97x97x97立方体范围）
 
 # Quest: Powerfail Notifications
 betterquesting.quest.a59175-ZS16kxwUW_BCuEQ.name=§6§l电力故障提醒

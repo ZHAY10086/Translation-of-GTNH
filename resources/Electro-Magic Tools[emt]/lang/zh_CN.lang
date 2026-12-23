@@ -73,7 +73,7 @@ item.EMT.wyvernSchematic.name=[弃用]双足飞龙核心图纸
 item.EMT.awakenedSchematic.name=[弃用]觉醒核心图纸
 item.EMT.chaoticSchematic.name=[弃用]混沌核心图纸
 item.EMT.bauble.euMaker.armor.name=装备充电指环
-item.EMT.bauble.euMaker.inventory.name=物品充能指环
+item.EMT.bauble.euMaker.inventory.name=物品栏充能指环
 item.EMT.bauble.oneRing.name=魔戒
 item.EMT.goggles.electric.name=电子揭示护目镜
 item.EMT.goggles.nano.name=纳米揭示护目镜
@@ -98,7 +98,7 @@ item.EMT.chainsaw.thaumium.name=奇金链锯
 item.EMT.omnitool.iron.name=铁制钻锯
 item.EMT.omnitool.diamond.name=钻石钻锯
 item.EMT.omnitool.thaumium.name=奇金钻锯
-item.EMT.chainsaw.stream.name=奔雷电锯
+item.EMT.chainsaw.stream.name=奔流电锯
 item.EMT.drill.rockbreaker.name=岩石粉碎者
 item.EMT.hoeofgrowth.electric.name=电子丰饶之锄
 item.EMT.focus.explosion.name=法杖核心：爆炸
@@ -276,13 +276,13 @@ emt.rsname.Aer Generator=风之源质发电机
 emt.tag.Aer Generator=压缩周围的风
 emt.text.Aer Generator=你已经发现了蕴藏在风中的巨大能量,并试着修改最初的能量源质发电机,使其具有压缩风源质的能力,并提供300EU的电力.
 
-emt.rsname.Chainsaw of the Stream=奔雷电锯
+emt.rsname.Chainsaw of the Stream=奔流电锯
 emt.tag.Chainsaw of the Stream=你只需要一个劲的砍树
-emt.text.Chainsaw of the Stream=在研究了奔雷斧和奇金电锯后,你试着将它们两者的能力结合,得到了一个能轻松砍完一棵树的电子工具.
+emt.text.Chainsaw of the Stream=在研究了奔流之斧和奇金电锯后，你成功将二者的大部分能力合二为一，打造出一把能轻松砍倒整棵树的电动工具。
 
 emt.rsname.Drill of the Rockbreaker=岩石粉碎者
 emt.tag.Drill of the Rockbreaker=疯狂挖矿
-emt.text.Drill of the Rockbreaker=在研究了熔核之镐、撼地之锹和奇金电钻后，你成功整合了它们的大部分能力，制造出一种电动工具，能够极快地挖掘3x3x1范围内的镐类方块与泥土类方块。<BR><BR>这件奇妙的装置可以在按住Shift的同时右击，以找出最近的矿簇，不过会消耗一些EU。
+emt.text.Drill of the Rockbreaker=在研究了炽心之镐、撼地之锹和奇金电钻后，你成功整合了它们的大部分能力，制造出一种电动工具，能够极快地挖掘3x3x1范围内的镐类方块与泥土类方块。<BR><BR>这件奇妙的装置可以在按住Shift的同时右击，以找出最近的矿簇，不过会消耗一些EU。
 
 emt.rsname.Shield Block=护盾方块
 emt.tag.Shield Block=魔法保护
@@ -396,9 +396,9 @@ emt.rsname.Wand Focus: Wand Charging=法杖核心：化魔
 emt.tag.Wand Focus: Wand Charging=从电力到Vis
 emt.text.Wand Focus: Wand Charging=你发现了一种方法利用工业充能站的能力并将其嵌入法杖核心,逆转原有的过程.现在它会从物品中抽取电力给你的法杖充能,尽管消耗率很高.此外,你意识到你需要一整套符文护甲才能启动法杖充能的过程.
 
-emt.rsname.Inventory Charging Ring=物品充能指环
+emt.rsname.Inventory Charging Ring=物品栏充能指环
 emt.tag.Inventory Charging Ring=被动充电
-emt.text.Inventory Charging Ring=尽管其他奇术使使用指环给符文护盾充能,你觉得它们还有更好的应用.给凡人指环注入能量源,你就能对物品栏里的耗电物品使用它的充电效果.它的发电效率仅有32EU/t,但那不就说明还有提升的空间么.
+emt.text.Inventory Charging Ring=尽管其他奇术使只使用指环给符文护盾充能，但你觉得它们还有更好的应用。通过给凡俗指环注入能量源，你就能使用它对物品栏里的耗电物品进行充电。它的发电效率仅有32 EU/t，但这不正说明它还有提升的空间么。
 
 item.EMT.bauble.name=装备充电指环
 emt.rsname.Armor Charging Ring=装备充电指环

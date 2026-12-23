@@ -988,7 +988,7 @@ gt.blockmachines.basicmachine.macerator.tier.12.name=史诗形态毁灭者 IV
 gt.blockmachines.basicmachine.maglev.tier.02.name=进阶磁悬浮能量塔
 gt.blockmachines.basicmachine.maglev.tier.03.name=进阶磁悬浮能量塔 II
 gt.blockmachines.basicmachine.maglev.tier.04.name=进阶磁悬浮能量塔 III
-gt.blockmachines.basicmachine.maglev.tooltip=允许装备磁浮缰绳的玩家进行创造飞行\n范围是以能量塔为中心的立方体\n未供能时范围：§f%s格\n供能时范围：§f%s格（§a%sEU/t§f）\n只在托起玩家时消耗能量
+gt.blockmachines.basicmachine.maglev.tooltip=允许装备磁悬浮束具的玩家进行创造飞行\n范围是以能量塔为中心的立方体\n未供能时范围：§f%s格\n供能时范围：§f%s格（§a%sEU/t§f）\n只在托起玩家时消耗能量
 gt.blockmachines.basicmachine.massfab.tier.01.name=基础质量发生器
 gt.blockmachines.basicmachine.massfab.tier.02.name=进阶质量发生器
 gt.blockmachines.basicmachine.massfab.tier.03.name=进阶质量发生器 II
@@ -9724,7 +9724,7 @@ gt.blockcasings12.7.name=终极静态机械方块
 gt.blockcasings12.9.name=防震机械方块
 gt.blockcasings12.10.name=炼金抵抗奇金机械方块
 gt.blockcasings12.11.name=炼金惰性虚空机械方块
-gt.blockcasings12.12.name=炼金免疫灵宝机械方块
+gt.blockcasings12.12.name=炼金免疫灵髓机械方块
 gt.blockcasings12.13.name=搅拌机机械方块
 gt.blockcasings12.14.name=冲压核心
 gt.blockcasings12.15.name=藻类机械方块
@@ -10051,7 +10051,7 @@ gt.integrated_circuit.configuration=%1$s %2$s
 gt.WirelessHeadphones.name=无线耳机
 
 # ItemMagLevHarness
-gt.MaglevHarness.name=磁浮缰绳
+gt.MaglevHarness.name=磁悬浮束具
 
 # Items — BartWorks
 gt.BWCircuitProgrammer.name=电路编程器

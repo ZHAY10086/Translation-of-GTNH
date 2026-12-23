@@ -97,7 +97,7 @@
 | Crimson-Stained Cloth / Crimson Plating | 血腥布匹 / 血腥装甲片 | **猩红浸染布匹 / 猩红装甲片** | |
 | Crimson Seamstry | 血腥工艺 | **猩红裁缝术 / 猩红缝纫术** | dreamcraft 与 Tainted Magic 分别定名 |
 | Crimson Forgery / Advanced Crimson Forgery | 血腥仿制 / 血腥主教套装 | **猩红仿制 / 高级猩红仿制** | 研究条目名 |
-| Blood-Soaked Thaumium / Void / Ichorium Block | 血腥神秘块 / 虚空块 / 灵宝块 | **浸血奇金块 / 浸血虚空块 / 浸血灵宝块** | dreamcraft；Blood Magic / Thaumic Bases 用「染血…」 |
+| Blood-Soaked Thaumium / Void / Ichorium Block | 血腥神秘块 / 虚空块 / 灵髓块 | **浸血奇金块 / 浸血虚空块 / 浸血灵髓块** | dreamcraft；Blood Magic / Thaumic Bases 用「染血…」 |
 | Blood Warded / Blood-infused（普通语境） | 血腥杖柄 / 杖芯 / 法杖强化 | **鲜血杖柄 / 鲜血杖芯 / 鲜血法杖强化** | Forbidden Magic、Thaumic Machina 等 |
 | Eldritch Epiphany / Revelation / Opening the Eye | 邪术揭谛 / 邪术启示录 / 开眼仪式 | **邪术顿悟 / 邪术启示 / 洞开之眼** | 扭曲研究节点与仪式名 |
 | Sanity Check / Sanity Checker | 神智检测仪 | **神智检定 / 神智检定仪** | 研究名与物品名分别定名 |

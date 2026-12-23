@@ -296,9 +296,9 @@ forbidden.research_name.MORPHTOOLS=避役工具
 forbidden.research_text.MORPHTOOLS=对此有对应的魔咒……
 forbidden.research_page.MORPHTOOLS.1=避役工具是种三合一的工具。当第一次附魔后，手持这柄工具在潜行状态下按下右键，会将其切换成没有经过附魔的状态，这使得你可以为其附上一套完全不同的魔咒。每件工具最多可容纳三套独立的魔咒组合，可通过潜行并右键点击在它们之间切换。<BR><BR>但这种工具一经附魔便无法抹去效果，因此应利用好每一次附魔机会！
 #
-forbidden.research_name.CLUSTER=魔咒：炽核
-forbidden.research_text.CLUSTER=熔核避役
-forbidden.research_page.CLUSTER.1=你发现了一种魔咒，能让避役镐模仿熔核之镐的效果。带有炽核魔咒的避役镐在挖掘某些矿石时，有几率掉落矿簇。矿簇比原矿纯净得多，熔炼后可获得两份该矿石的正常熔炼产物。炽核的等级越高，掉落矿簇的几率越高。
+forbidden.research_name.CLUSTER=魔咒：炽心
+forbidden.research_text.CLUSTER=炽心避役
+forbidden.research_page.CLUSTER.1=你发现了一种魔咒，能让避役镐模仿炽心之镐的效果。带有炽心魔咒的避役镐在挖掘某些矿石时，有几率掉落矿簇。矿簇比原矿纯净得多，熔炼后可获得两份该矿石的正常熔炼产物。炽心的等级越高，掉落矿簇的几率越高。
 #
 forbidden.research_name.IMPACT=魔咒：冲击
 forbidden.research_text.IMPACT=总有一天，那堵墙终将倒塌。

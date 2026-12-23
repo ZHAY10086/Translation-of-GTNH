@@ -31,7 +31,7 @@ item.infinity_axe.name=自然荒芜之斧
 item.infinity_bow.name=天堂陨落长弓
 item.skullfire_sword.name=炽焰之啄颅剑
 item.akashic_record.name=阿卡西记录
-item.orb_armok.name=阿蒙克鲜血宝珠
+item.orb_armok.name=阿莫克鲜血宝珠
 item.avaritia_stew.name=超级煲
 item.avaritia_meatballs.name=寰宇肉丸
 item.avaritia_endest_pearl.name=终望珍珠
@@ -73,7 +73,7 @@ tile.cluster_opener.name=物质团解压器
 # Tooltips
 tooltip.armok.desc=当手持或置于祭坛中时
 tooltip.armok.desc2=始终存储有等同上限的原始生命源质。
-tooltip.armok.capacity=容量: %,d LP
+tooltip.armok.capacity=容量：%,d LP
 tooltip.crystal_matrix_ingot.desc=这甚至不是最终形态。
 tooltip.neutron_pile.desc=尽量不要去想它。
 tooltip.neutron_nugget.desc=大约3560万吨吧。
@@ -111,10 +111,10 @@ achievement.avaritia:catalyst=所有厨房的水池
 achievement.avaritia:catalyst.desc=制造你第一个无尽催化剂
 achievement.avaritia:infinity=无尽的力量!
 achievement.avaritia:infinity.desc=制造你第一个无尽之锭
-achievement.avaritia:armok=无尽的LP!
-achievement.avaritia:armok.desc=制造那属于阿蒙克的鲜血宝珠
-achievement.avaritia:creative_kill=甚至上帝也会流血
-achievement.avaritia:creative_kill.desc="因罪而堕落的天使"
+achievement.avaritia:armok=☺♦
+achievement.avaritia:armok.desc=合成阿莫克鲜血宝珠
+achievement.avaritia:creative_kill=诸神亦会流血
+achievement.avaritia:creative_kill.desc=“天使因那罪而堕落”
 #
 # Misc
 itemGroup.avaritia=无尽贪婪

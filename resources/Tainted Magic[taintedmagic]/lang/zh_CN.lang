@@ -64,12 +64,12 @@ item.ItemCrystalDagger.name=结晶匕首
 
 item.ItemMagicFunguar.name=魔法魔菇
 
-item.ItemVoidwalkerSash.name=虚空旅行者符文腰带
+item.ItemVoidwalkerSash.name=虚空行者符文腰带
 text.sash.on=启用
 text.sash.off=禁用
 text.sash.mode=速度提升:
 
-item.ItemVoidwalkerBoots.name=虚空旅行者之靴
+item.ItemVoidwalkerBoots.name=虚空行者之靴
 
 item.ItemWarpedGoggles.name=扭曲揭示护目镜
 item.ItemVoidmetalGoggles.name=虚空金属揭示护目镜
@@ -238,9 +238,9 @@ tm.text.SHADOWCLOTH.1=当发现暗影金属时，你用它进行了几次实验�
 
 #VOIDWALKERBOOTS
 
-tm.name.VOIDWALKERBOOTS=虚空旅行者之靴
-tm.tag.VOIDWALKERBOOTS=徘徊之影
-tm.text.VOIDWALKERBOOTS.1=你一直在艰难地寻找，寻找着能完善你的虚空奇术使套装的东西。经过漫长的研究，你终于找到了一双完美的靴子去完善你的套装。<BR>虚空旅行者之靴为你提供出色的防护，并极大的提升了你的步行和飞行速度。它还会在你行走时制造粒子效果，就像邪术守卫一样，并且它会完全减免掉落伤害。<BR>假如你想取消虚空旅行者之靴的粒子效果，请按 “切换护甲粒子效果” 键（默认键：P）。
+tm.name.VOIDWALKERBOOTS=虚空行者之靴
+tm.tag.VOIDWALKERBOOTS=异界之靴
+tm.text.VOIDWALKERBOOTS.1=你一直在艰难地寻找，寻找着能完善你的虚空奇术使套装的东西。经过漫长的研究，你终于找到了一双完美的靴子去完善你的套装。<BR>虚空行者之靴为你提供出色的防护，并极大的提升了你的步行和飞行速度。它还会在你行走时制造粒子效果，就像邪术守卫一样，并且它会完全减免掉落伤害。<BR>假如你想取消虚空行者之靴的粒子效果，请按 “切换护甲粒子效果” 键（默认键：P）。
 
 #CREATIONSHARD
 
@@ -283,11 +283,11 @@ tm.text.FOCUSWEATHER.1=利用创世之法的基本原理，制造掌控天气的
 
 #VOIDSASH
 
-tm.name.VOIDSASH=虚空旅行者符文护盾腰带
+tm.name.VOIDSASH=虚空行者符文护盾腰带
 
 tm.tag.VOIDSASH=跑得飞起
 
-tm.text.VOIDSASH.1=通过对符文护盾的大量研究，你已经创造了虚空旅行者符文护盾腰带。<BR>将虚空金属、暗影金属、元始珍珠和些许暗影布匹与一些源质的混合物结合起来，你已经获得了一条拥有比你以往的想象更强大的符文护盾腰带。虚空旅行者符文护盾腰带提供了§6符文护盾+20§0并且可以装备在腰带的插槽里。<BR>如果你穿着虚空旅行者符文护盾腰带和虚空旅行者之靴，你的速度和跳跃高度将会大幅度提高。（拿着该物品潜行+单击可开启/禁用此速度提升）。
+tm.text.VOIDSASH.1=通过对符文护盾的大量研究，你已经创造了虚空行者符文护盾腰带。<BR>将虚空金属、暗影金属、元始珍珠和些许暗影布匹与一些源质的混合物结合起来，你已经获得了一条拥有比你以往的想象更强大的符文护盾腰带。虚空行者符文护盾腰带提供了§6符文护盾+20§0并且可以装备在腰带的插槽里。<BR>如果你穿着虚空行者符文护盾腰带和虚空行者之靴，你的速度和跳跃高度将会大幅度提高。（拿着该物品潜行+单击可开启/禁用此速度提升）。
 
 #MAGICFUNGUAR
 

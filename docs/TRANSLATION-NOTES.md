@@ -215,7 +215,7 @@
 | The Crimson Cult / Crimson Cleric / Praetor | 血腥邪徒 / 血腥教徒 / 血腥主教 | **猩红教团 / 猩红教徒·教士 / 猩红禁卫** | 实体、装备、任务书、指南 |
 | Crimson Rites / Blade / Cloth / Seamstry | 血腥仪式 / 血腥之刃 / 血腥浸染布匹 / 血腥工艺 | **猩红仪典 / 猩红之刃 / 猩红浸染布匹 / 猩红裁缝术** | |
 | Crimson Forgery / Advanced Crimson Forgery | 血腥骑士套装 / 血腥主教套装 | **猩红仿制 / 高级猩红仿制** | 研究条目名 |
-| Blood-Soaked Thaumium / Void / Ichorium Block | 血腥奇金块 / 血腥虚空块 / 血腥灵宝块 | **浸血…**（dreamcraft）/ **染血…**（血魔法说明） | 两个来源用词不同，暂未统一 |
+| Blood-Soaked Thaumium / Void / Ichorium Block | 血腥奇金块 / 血腥虚空块 / 血腥灵髓块 | **浸血…**（dreamcraft）/ **染血…**（血魔法说明） | 两个来源用词不同，暂未统一 |
 | Brain in a Jar / Node in a Jar | 缸中之脑 / 缸中节点 | **罐中之脑 / 罐中节点** | 含「高级罐中节点」 |
 | Goggles / Helmet of Revealing | 揭示之护目镜 / 揭示之盔 | **揭示护目镜 / 揭示头盔** | 含扭曲、虚空金属、暗影等变体 |
 | Advanced Alchemical Furnace | 荒古炼金炉 | **高级炼金炉** | 荒古石头、荒古锁具等另见下 |
@@ -237,7 +237,7 @@
 | Angry Zombie / Furious Zombie | 红眼僵尸 / 红眼僵尸巨人 | **愤怒僵尸 / 狂怒僵尸** | |
 | Feather Falling | 摔落保护 | **摔落缓冲** | 新增覆写文件 `____gtnhoverridenames_zhcn/lang/zh_CN.lang` |
 | Enchantment | 附魔（WAWLA 描述等） | **魔咒** | 奇术附魔描述同步改写 |
-| Shovel | 铲 | **锹** | 全仓约 124 行：后土锹、奇金锹、虚空锹、秘晶锹、灵宝锹、觉醒灵宝锹、净化之锹、避役锹、魔钢锹、源质钢锹、青铜锹等 |
+| Shovel | 铲 | **锹** | 全仓约 124 行：后土锹、奇金锹、虚空锹、秘晶锹、灵髓锹、觉醒灵髓锹、净化之锹、避役锹、魔钢锹、源质钢锹、青铜锹等 |
 | Thaumium | 奇金锭（材料表述） | **奇金** | 物品名「奇金锭」保留；研究、任务书与指南正文改称「奇金」 |
 
 ### 6.2 分提交说明

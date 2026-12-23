@@ -429,7 +429,7 @@ item.BlockJarFilledItem.void.name=虚空罐装源质
 item.BlockJarNodeItem.name=罐中节点
 item.TripleMeatTreat.name=三拼蜜肉
 item.ItemShovelElemental.name=撼地之锹
-item.ItemPickaxeElemental.name=熔核之镐
+item.ItemPickaxeElemental.name=炽心之镐
 item.ItemAxeElemental.name=奔流之斧
 item.ItemHoeElemental.name=丰饶之锄
 item.ItemSwordElemental.name=西风之剑
@@ -518,9 +518,9 @@ item.ItemGirdleRunic.0.name=符文护盾腰带
 item.ItemGirdleRunic.1.name=冲击符文护盾腰带
 item.runic.charge=符文护盾
 item.warping=扭曲
-item.ItemBaubleBlanks.0.name=凡人护身符
-item.ItemBaubleBlanks.1.name=凡人指环
-item.ItemBaubleBlanks.2.name=凡人腰带
+item.ItemBaubleBlanks.0.name=凡俗护身符
+item.ItemBaubleBlanks.1.name=凡俗指环
+item.ItemBaubleBlanks.2.name=凡俗腰带
 item.ItemBaubleBlanks.3.name=%TYPE之学徒指环
 item.capacity.text=容量
 item.ItemAmuletVis.text=缓慢为所持法杖充能
@@ -588,15 +588,15 @@ fluid.fluidDeath=液态死亡
 #
 # General Focus Upgrades
 focus.upgrade.potency.name=效能
-focus.upgrade.potency.text=这种升级能够提升法杖核心的威力或伤害.额外的伤害效果视核心类型而有所差异,但一般来说增幅为每级20%.
+focus.upgrade.potency.text=此升级会提高核心能力的伤害或强度。具体伤害增幅因核心而异，但通常为每级约20%。
 focus.upgrade.frugal.name=节俭
-focus.upgrade.frugal.text=这种升级能够减免使用法杖核心时的部分Vis消耗，每级减免10%。
+focus.upgrade.frugal.text=此升级能够减免使用法杖核心时的部分Vis消耗，每级减免10%。
 focus.upgrade.treasure.name=瑰宝
-focus.upgrade.treasure.text=这种升级效果类似时运或抢夺附魔,战利品将来得又好又多.
+focus.upgrade.treasure.text=此升级效果类似时运/抢夺魔咒，可提高获得更多/更好战利品的概率。
 focus.upgrade.enlarge.name=增广
-focus.upgrade.enlarge.text=这种升级能够增加法杖核心作用的范围,或者增加其影响的目标数量.
+focus.upgrade.enlarge.text=此升级可增大核心能力的作用范围，或增加受影响的目标数量。
 focus.upgrade.extend.name=固本
-focus.upgrade.extend.text=这种升级能够增加升级可能造成的各种效果的持续时间.
+focus.upgrade.extend.text=此升级可延长其他升级可能产生的任何效果的持续时间。
 focus.upgrade.architect.name=建筑师
 focus.upgrade.architect.text=这种升级能够使得某些法杖核心的效果范围更具可控性.额外的生效范围将会被显示出来,而且你可以使用法杖控制快捷键(默认为G)来切换其大小,同时按下潜行则可以调整你每次能够切换多大范围.
 #
@@ -1171,9 +1171,9 @@ tc.research_text.ELEMENTALAXE=木材的河流
 tc.research_page.ELEMENTALAXE.1=将水之碎片与奇金斧融合，你打造出一柄拥有运动与流动要素的魔斧。<BR>这把斧头除了对木材和原木使用外，与普通斧头相比无甚特殊之处。当用它来采伐木头的时候，它会首先将与这个方块相连最远的方块采掘并吸收过来。<BR>因此你可以用这柄斧头砍掉整颗树，即使你敲击的是树干最低端的位置。
 tc.research_page.ELEMENTALAXE.2=如此砍下的原木都会自动地流向你。<BR>而按住右键时，附近所有的可拾取物品，包括但不限于你砍伐的木头，都会自动流向你。<BR>当你按住潜行键则可以抑制其特效，将其作为普通斧头使用，
 #
-tc.research_name.ELEMENTALPICK=熔核之镐
+tc.research_name.ELEMENTALPICK=炽心之镐
 tc.research_text.ELEMENTALPICK=熔岩之心
-tc.research_page.ELEMENTALPICK.1=将火之碎片与奇金镐融合，你打造出一柄冒着熊熊火光的魔镐。<BR>使用熔核之镐采掘矿物时有一定几率掉落原生矿簇而非矿石。冶炼原生矿簇能得到双倍的产出。<BR>持有熔核之镐右击任意方块表面，能够探测并显示附近的水，熔岩或者最有价值的矿物。
+tc.research_page.ELEMENTALPICK.1=将火之碎片与奇金镐融合，你打造出一柄冒着熊熊火光的魔镐。<BR>使用炽心之镐采掘矿物时有一定几率掉落原生矿簇而非矿石。冶炼原生矿簇能得到双倍的产出。<BR>持有炽心之镐右击任意方块表面，能够探测并显示附近的水，熔岩或者最有价值的矿物。
 tc.research_page.ELEMENTALPICK.2=按住潜行则可以抑制其特效，将其作为普通镐子使用。
 #
 tc.research_name.ELEMENTALSWORD=西风之剑
@@ -1788,7 +1788,7 @@ tc.research_page.SINSTONE.1=你在研究节点时有了一个有趣的发现。�
 #
 tc.research_name.PRIMALCRUSHER=元始杵
 tc.research_text.PRIMALCRUSHER=破尽万物
-tc.research_page.PRIMALCRUSHER.1=注魔合成的原理很简单——向单个物品注入源质以及其他物品的特性。这种工艺的效果尽管有其极限，但随着元始珍珠的发现，这些限制似乎正变得越来越少。<BR>作为实验，你尝试将截然不同物品的特性注入珍珠，结果获得了惊人的成功。元始杵是这一发现的首个实际应用。<BR>通过将后土铲，熔核之镐与它们对应的虚空金属工具相结合，你创造出了
-tc.research_page.PRIMALCRUSHER.2=一件拥有无可匹敌破坏力、兼具其各组成部分大部分功能的工具。<BR>元始杵能同样轻松地挖掘泥土和石头，且作用范围为3x3区域。与熔核之镐一样，它偶尔会采出原生矿簇而非原矿。<BR>它会随时间自行修复，兼具良好的附魔能力高，在紧要关头也能充当相当不错的武器。<BR>遗憾的是，它似乎只具有纯粹的破坏性，失去了其组成工具所具备的建造与探测能力。
+tc.research_page.PRIMALCRUSHER.1=注魔合成的原理很简单——向单个物品注入源质以及其他物品的特性。这种工艺的效果尽管有其极限，但随着元始珍珠的发现，这些限制似乎正变得越来越少。<BR>作为实验，你尝试将截然不同物品的特性注入珍珠，结果获得了惊人的成功。元始杵是这一发现的首个实际应用。<BR>通过将后土铲，炽心之镐与它们对应的虚空金属工具相结合，你创造出了
+tc.research_page.PRIMALCRUSHER.2=一件拥有无可匹敌破坏力、兼具其各组成部分大部分功能的工具。<BR>元始杵能同样轻松地挖掘泥土和石头，且作用范围为3x3区域。与炽心之镐一样，它偶尔会采出原生矿簇而非原矿。<BR>它会随时间自行修复，兼具良好的附魔能力高，在紧要关头也能充当相当不错的武器。<BR>遗憾的是，它似乎只具有纯粹的破坏性，失去了其组成工具所具备的建造与探测能力。
 
 #
