@@ -22,7 +22,7 @@ tile.appliedenergistics2.BlockQuantumLinkChamber.name=ME量子链接仓
 tile.appliedenergistics2.BlockQuantumRing.name=ME量子环
 tile.appliedenergistics2.BlockFluix.name=流变块
 tile.appliedenergistics2.BlockQuartz.name=定质石英块
-tile.appliedenergistics2.BlockQuartzChiseled.name=錾制定质石英块
+tile.appliedenergistics2.BlockQuartzChiseled.name=雕纹定质石英块
 tile.appliedenergistics2.BlockQuartzGlass.name=石英玻璃
 tile.appliedenergistics2.BlockQuartzLamp.name=聚能石英玻璃
 tile.appliedenergistics2.BlockQuartzPillar.name=定质竖纹石英块
@@ -78,7 +78,7 @@ tile.appliedenergistics2.BlockWirelessHub.name=无线集线器
 tile.appliedenergistics2.BlockCrystalGrowthChamber.name=晶体催生仓
 
 # Stairs
-tile.appliedenergistics2.ChiseledQuartzStairBlock.name=錾制定质石英楼梯
+tile.appliedenergistics2.ChiseledQuartzStairBlock.name=雕纹定质石英楼梯
 tile.appliedenergistics2.FluixStairBlock.name=流变楼梯
 tile.appliedenergistics2.QuartzPillarStairBlock.name=竖纹定质石英楼梯
 tile.appliedenergistics2.QuartzStairBlock.name=定质石英楼梯
@@ -88,8 +88,8 @@ tile.appliedenergistics2.SkyStoneSmallBrickStairBlock.name=陨石砖块楼梯
 tile.appliedenergistics2.SkyStoneStairBlock.name=陨石楼梯
 
 # Slabs
-tile.appliedenergistics2.ChiseledQuartzSlabBlock.name=錾制定质石英台阶
-tile.appliedenergistics2.ChiseledQuartzSlabBlock.double.name=錾制定质石英台阶
+tile.appliedenergistics2.ChiseledQuartzSlabBlock.name=雕纹定质石英台阶
+tile.appliedenergistics2.ChiseledQuartzSlabBlock.double.name=雕纹定质石英台阶
 tile.appliedenergistics2.FluixSlabBlock.name=流变台阶
 tile.appliedenergistics2.FluixSlabBlock.double.name=流变台阶
 tile.appliedenergistics2.QuartzPillarSlabBlock.name=竖纹定质石英台阶

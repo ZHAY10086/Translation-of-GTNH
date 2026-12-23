@@ -1,7 +1,7 @@
 #Key localizations
 
 #Stat localizations
-stat.blockChiseled=錾制方块
+stat.blockChiseled=雕纹方块
 
 #Entity localizations
 entity.chisel.snowman.name=雪傀儡
@@ -98,7 +98,7 @@ tile.diorite.0.desc=会生成在世界中
 tile.diorite.1.desc=磨制闪长岩
 tile.diorite.2.desc=竖纹闪长岩
 tile.diorite.3.desc=闪长岩砖块
-tile.diorite.4.desc=錾制闪长岩
+tile.diorite.4.desc=华丽闪长岩
 tile.diorite.5.desc=棱角闪长岩
 tile.diorite.6.desc=小方砖闪长岩
 tile.diorite.7.desc=碎石闪长岩
@@ -114,7 +114,7 @@ tile.andesite.0.desc=会生成在世界中
 tile.andesite.1.desc=抛光安山岩
 tile.andesite.2.desc=竖纹安山岩
 tile.andesite.3.desc=安山岩砖块
-tile.andesite.4.desc=錾制安山岩
+tile.andesite.4.desc=华丽安山岩
 tile.andesite.5.desc=棱角安山岩
 tile.andesite.6.desc=小方砖安山岩
 tile.andesite.7.desc=碎石安山岩
@@ -129,7 +129,7 @@ tile.granite.0.desc=会生成在世界中
 tile.granite.1.desc=抛光花岗岩
 tile.granite.2.desc=竖纹花岗岩
 tile.granite.3.desc=花岗岩砖块
-tile.granite.4.desc=錾制花岗岩
+tile.granite.4.desc=华丽花岗岩
 tile.granite.5.desc=棱角花岗岩
 tile.granite.6.desc=小方砖花岗岩
 tile.granite.7.desc=碎石花岗岩
@@ -261,7 +261,7 @@ tile.arcane.11.desc=邪术裂隙石
 
 #Thaumium
 tile.chisel.thaumium.name=奇金块
-tile.thaumium.0.desc=錾制奇金块
+tile.thaumium.0.desc=华丽奇金块
 tile.thaumium.1.desc=图腾刻纹
 tile.thaumium.2.desc=奇金砖块
 tile.thaumium.3.desc=小方砖奇金块
@@ -278,7 +278,7 @@ tile.chisel.bloodRune.name=鲜血符文石
 tile.bloodRune.0.desc=齐纹鲜血符文石
 tile.bloodRune.1.desc=鲜血符文砖块
 tile.bloodRune.2.desc=刻纹鲜血符文石
-tile.bloodRune.3.desc=放射状刻纹鲜血符文石
+tile.bloodRune.3.desc=径向刻纹鲜血符文石
 tile.bloodRune.4.desc=古典式镶板鲜血符文石
 tile.bloodRune.5.desc=方砖鲜血符文石
 
@@ -346,7 +346,7 @@ tile.chisel.grimstone.name=阴森石
 tile.grimstone.0.desc=阴森石块
 tile.grimstone.1.desc=抛光阴森石
 tile.grimstone.2.desc=神秘符号
-tile.grimstone.3.desc=錾制阴森石
+tile.grimstone.3.desc=雕纹阴森石
 tile.grimstone.4.desc=方砖阴森石
 tile.grimstone.5.desc=粗雕方砖阴森石
 tile.grimstone.6.desc=阴森石砖
@@ -386,7 +386,7 @@ tile.hardened_clay.20.desc=陶瓦砖块精致排布
 tile.hardened_clay.21.desc=陶瓦镶板
 tile.hardened_clay.22.desc=小陶瓦方块
 tile.hardened_clay.23.desc=小陶瓦瓷砖
-tile.hardened_clay.24.desc=放射状雕刻陶瓦
+tile.hardened_clay.24.desc=径向刻纹陶瓦
 tile.hardened_clay.25.desc=雕刻陶瓦块
 
 #Hardened Clay (Black Terracotta)
@@ -416,7 +416,7 @@ tile.hardened_clay_black.20.desc=黑色陶瓦砖块精致排布
 tile.hardened_clay_black.21.desc=黑色陶瓦镶板
 tile.hardened_clay_black.22.desc=小黑色陶瓦方块
 tile.hardened_clay_black.23.desc=小黑色陶瓦瓷砖
-tile.hardened_clay_black.24.desc=黑色放射状雕刻陶瓦
+tile.hardened_clay_black.24.desc=黑色径向刻纹陶瓦
 tile.hardened_clay_black.25.desc=雕刻黑色陶瓦块
 
 #Hardened Clay (Blue Terracotta)
@@ -446,7 +446,7 @@ tile.hardened_clay_blue.20.desc=蓝色陶瓦砖块精致排布
 tile.hardened_clay_blue.21.desc=蓝色陶瓦镶板
 tile.hardened_clay_blue.22.desc=小蓝色陶瓦方块
 tile.hardened_clay_blue.23.desc=小蓝色陶瓦瓷砖
-tile.hardened_clay_blue.24.desc=蓝色放射状雕刻陶瓦
+tile.hardened_clay_blue.24.desc=蓝色径向刻纹陶瓦
 tile.hardened_clay_blue.25.desc=雕刻蓝色陶瓦块
 
 #Hardened Clay (Brown Terracotta)
@@ -476,7 +476,7 @@ tile.hardened_clay_brown.20.desc=棕色陶瓦砖块精致排布
 tile.hardened_clay_brown.21.desc=棕色陶瓦镶板
 tile.hardened_clay_brown.22.desc=小棕色陶瓦方块
 tile.hardened_clay_brown.23.desc=小棕色陶瓦瓷砖
-tile.hardened_clay_brown.24.desc=棕色放射状雕刻陶瓦
+tile.hardened_clay_brown.24.desc=棕色径向刻纹陶瓦
 tile.hardened_clay_brown.25.desc=雕刻棕色陶瓦块
 
 #Hardened Clay (Cyan Terracotta)
@@ -506,7 +506,7 @@ tile.hardened_clay_cyan.20.desc=青色陶瓦砖块精致排布
 tile.hardened_clay_cyan.21.desc=青色陶瓦镶板
 tile.hardened_clay_cyan.22.desc=小青色陶瓦方块
 tile.hardened_clay_cyan.23.desc=小青色陶瓦瓷砖
-tile.hardened_clay_cyan.24.desc=青色放射状雕刻陶瓦
+tile.hardened_clay_cyan.24.desc=青色径向刻纹陶瓦
 tile.hardened_clay_cyan.25.desc=雕刻青色陶瓦块
 
 #Hardened Clay (Gray Terracotta)
@@ -536,7 +536,7 @@ tile.hardened_clay_gray.20.desc=灰色陶瓦砖块精致排布
 tile.hardened_clay_gray.21.desc=灰色陶瓦镶板
 tile.hardened_clay_gray.22.desc=小灰色陶瓦方块
 tile.hardened_clay_gray.23.desc=小灰色陶瓦瓷砖
-tile.hardened_clay_gray.24.desc=灰色放射状雕刻陶瓦
+tile.hardened_clay_gray.24.desc=灰色径向刻纹陶瓦
 tile.hardened_clay_gray.25.desc=雕刻灰色陶瓦块
 
 #Hardened Clay (Green Terracotta)
@@ -566,7 +566,7 @@ tile.hardened_clay_green.20.desc=绿色陶瓦砖块精致排布
 tile.hardened_clay_green.21.desc=绿色陶瓦镶板
 tile.hardened_clay_green.22.desc=小绿色陶瓦方块
 tile.hardened_clay_green.23.desc=小绿色陶瓦瓷砖
-tile.hardened_clay_green.24.desc=绿色放射状雕刻陶瓦
+tile.hardened_clay_green.24.desc=绿色径向刻纹陶瓦
 tile.hardened_clay_green.25.desc=雕刻绿色陶瓦块
 
 #Hardened Clay (Light Blue Terracotta)
@@ -596,7 +596,7 @@ tile.hardened_clay_lightblue.20.desc=淡蓝色陶瓦砖块精致排布
 tile.hardened_clay_lightblue.21.desc=淡蓝色陶瓦镶板
 tile.hardened_clay_lightblue.22.desc=小淡蓝色陶瓦方块
 tile.hardened_clay_lightblue.23.desc=小淡蓝色陶瓦瓷砖
-tile.hardened_clay_lightblue.24.desc=淡蓝色放射状雕刻陶瓦
+tile.hardened_clay_lightblue.24.desc=淡蓝色径向刻纹陶瓦
 tile.hardened_clay_lightblue.25.desc=雕刻淡蓝色陶瓦块
 
 #Hardened Clay (Light Gray Terracotta)
@@ -626,7 +626,7 @@ tile.hardened_clay_lightgray.20.desc=淡灰色陶瓦砖块精致排布
 tile.hardened_clay_lightgray.21.desc=淡灰色陶瓦镶板
 tile.hardened_clay_lightgray.22.desc=小淡灰色陶瓦方块
 tile.hardened_clay_lightgray.23.desc=小淡灰色陶瓦瓷砖
-tile.hardened_clay_lightgray.24.desc=淡灰色放射状雕刻陶瓦
+tile.hardened_clay_lightgray.24.desc=淡灰色径向刻纹陶瓦
 tile.hardened_clay_lightgray.25.desc=雕刻淡灰色陶瓦块
 
 #Hardened Clay (Lime Terracotta)
@@ -656,7 +656,7 @@ tile.hardened_clay_lime.20.desc=黄绿色陶瓦砖块精致排布
 tile.hardened_clay_lime.21.desc=黄绿色陶瓦镶板
 tile.hardened_clay_lime.22.desc=小黄绿色陶瓦方块
 tile.hardened_clay_lime.23.desc=小黄绿色陶瓦瓷砖
-tile.hardened_clay_lime.24.desc=黄绿色放射状雕刻陶瓦
+tile.hardened_clay_lime.24.desc=黄绿色径向刻纹陶瓦
 tile.hardened_clay_lime.25.desc=雕刻黄绿色陶瓦块
 
 #Hardened Clay (Magenta Terracotta)
@@ -686,7 +686,7 @@ tile.hardened_clay_magenta.20.desc=品红色陶瓦砖块精致排布
 tile.hardened_clay_magenta.21.desc=品红色陶瓦镶板
 tile.hardened_clay_magenta.22.desc=小品红色陶瓦方块
 tile.hardened_clay_magenta.23.desc=小品红色陶瓦瓷砖
-tile.hardened_clay_magenta.24.desc=品红色放射状雕刻陶瓦
+tile.hardened_clay_magenta.24.desc=品红色径向刻纹陶瓦
 tile.hardened_clay_magenta.25.desc=雕刻品红色陶瓦块
 
 #Hardened Clay (Orange Terracotta)
@@ -716,7 +716,7 @@ tile.hardened_clay_orange.20.desc=橙色陶瓦砖块精致排布
 tile.hardened_clay_orange.21.desc=橙色陶瓦镶板
 tile.hardened_clay_orange.22.desc=小橙色陶瓦方块
 tile.hardened_clay_orange.23.desc=小橙色陶瓦瓷砖
-tile.hardened_clay_orange.24.desc=橙色放射状雕刻陶瓦
+tile.hardened_clay_orange.24.desc=橙色径向刻纹陶瓦
 tile.hardened_clay_orange.25.desc=雕刻橙色陶瓦块
 
 #Hardened Clay (Pink Terracotta)
@@ -746,7 +746,7 @@ tile.hardened_clay_pink.20.desc=粉红色陶瓦砖块精致排布
 tile.hardened_clay_pink.21.desc=粉红色陶瓦镶板
 tile.hardened_clay_pink.22.desc=小粉红色陶瓦方块
 tile.hardened_clay_pink.23.desc=小粉红色陶瓦瓷砖
-tile.hardened_clay_pink.24.desc=粉红色放射状雕刻陶瓦
+tile.hardened_clay_pink.24.desc=粉红色径向刻纹陶瓦
 tile.hardened_clay_pink.25.desc=雕刻粉红色陶瓦块
 
 #Hardened Clay (Purple Terracotta)
@@ -776,7 +776,7 @@ tile.hardened_clay_purple.20.desc=紫色陶瓦砖块精致排布
 tile.hardened_clay_purple.21.desc=紫色陶瓦镶板
 tile.hardened_clay_purple.22.desc=小紫色陶瓦方块
 tile.hardened_clay_purple.23.desc=小紫色陶瓦瓷砖
-tile.hardened_clay_purple.24.desc=紫色放射状雕刻陶瓦
+tile.hardened_clay_purple.24.desc=紫色径向刻纹陶瓦
 tile.hardened_clay_purple.25.desc=雕刻紫色陶瓦块
 
 #Hardened Clay (Red Terracotta)
@@ -806,7 +806,7 @@ tile.hardened_clay_red.20.desc=红色陶瓦砖块精致排布
 tile.hardened_clay_red.21.desc=红色陶瓦镶板
 tile.hardened_clay_red.22.desc=小红色陶瓦方块
 tile.hardened_clay_red.23.desc=小红色陶瓦瓷砖
-tile.hardened_clay_red.24.desc=红色放射状雕刻陶瓦
+tile.hardened_clay_red.24.desc=红色径向刻纹陶瓦
 tile.hardened_clay_red.25.desc=雕刻红色陶瓦块
 
 #Hardened Clay (White Terracotta)
@@ -836,7 +836,7 @@ tile.hardened_clay_white.20.desc=白色陶瓦砖块精致排布
 tile.hardened_clay_white.21.desc=白色陶瓦镶板
 tile.hardened_clay_white.22.desc=小白色陶瓦方块
 tile.hardened_clay_white.23.desc=小白色陶瓦瓷砖
-tile.hardened_clay_white.24.desc=白色放射状雕刻陶瓦
+tile.hardened_clay_white.24.desc=白色径向刻纹陶瓦
 tile.hardened_clay_white.25.desc=雕刻白色陶瓦块
 
 #Hardened Clay (Yellow Terracotta)
@@ -866,7 +866,7 @@ tile.hardened_clay_yellow.20.desc=黄色陶瓦砖块精致排布
 tile.hardened_clay_yellow.21.desc=黄色陶瓦镶板
 tile.hardened_clay_yellow.22.desc=小黄色陶瓦方块
 tile.hardened_clay_yellow.23.desc=小黄色陶瓦瓷砖
-tile.hardened_clay_yellow.24.desc=黄色放射状雕刻陶瓦
+tile.hardened_clay_yellow.24.desc=黄色径向刻纹陶瓦
 tile.hardened_clay_yellow.25.desc=雕刻黄色陶瓦块
 
 #Technical Block
@@ -1018,7 +1018,7 @@ tile.marble.5.desc=大理石块
 tile.marble.6.desc=深色苦力怕雕纹
 tile.marble.7.desc=浅色苦力怕雕纹
 tile.marble.8.desc=刻纹大理石
-tile.marble.9.desc=放射状刻纹大理石
+tile.marble.9.desc=径向刻纹大理石
 tile.marble.10.desc=凹面大理石
 tile.marble.11.desc=大块凹面大理石
 tile.marble.12.desc=大理石瓷砖
@@ -1037,7 +1037,7 @@ tile.marbleSlab.5.desc=大理石块台阶
 tile.marbleSlab.6.desc=深色苦力怕雕纹台阶
 tile.marbleSlab.7.desc=浅色苦力怕雕纹台阶
 tile.marbleSlab.8.desc=刻纹大理石台阶
-tile.marbleSlab.9.desc=放射状刻纹大理石台阶
+tile.marbleSlab.9.desc=径向刻纹大理石台阶
 tile.marbleSlab.10.desc=凹面大理石台阶
 tile.marbleSlab.11.desc=大块凹面大理石台阶
 tile.marbleSlab.12.desc=大理石瓷砖台阶
@@ -1051,7 +1051,7 @@ tile.marblePillarOld.0.desc=大理石柱
 tile.marblePillarOld.1.desc=大理石柱顶石
 tile.marblePillarOld.2.desc=大理石柱基石
 tile.marblePillarOld.3.desc=小型大理石柱
-tile.marblePillarOld.4.desc=雕刻大理石柱
+tile.marblePillarOld.4.desc=刻纹大理石柱
 tile.marblePillarOld.5.desc=装饰大理石柱
 tile.marblePillarOld.6.desc=希腊大理石柱
 tile.marblePillarOld.7.desc=简朴大理石柱
@@ -1079,7 +1079,7 @@ tile.marblePillar.10.desc=简朴石柱
 tile.marblePillar.11.desc=有着精雕顶石的宽纹石柱
 tile.marblePillar.12.desc=有着希腊式顶石的宽纹石柱
 tile.marblePillar.13.desc=有着简朴顶石的宽纹石柱
-tile.marblePillar.14.desc=雕纹柱顶石
+tile.marblePillar.14.desc=刻纹柱顶石
 tile.marblePillar.15.desc=华丽刻纹柱顶石
 
 #Marble Slabs (old)
@@ -1088,7 +1088,7 @@ tile.marblePillarSlabOld.0.desc=大理石柱板
 tile.marblePillarSlabOld.1.desc=大理石柱顶石板
 tile.marblePillarSlabOld.2.desc=大理石柱底板
 tile.marblePillarSlabOld.3.desc=小型大理石柱板
-tile.marblePillarSlabOld.4.desc=雕刻大理石柱板
+tile.marblePillarSlabOld.4.desc=刻纹大理石柱板
 tile.marblePillarSlabOld.5.desc=装饰大理石柱板
 tile.marblePillarSlabOld.6.desc=希腊大理石柱板
 tile.marblePillarSlabOld.7.desc=简朴大理石柱板
@@ -1116,7 +1116,7 @@ tile.marblePillarSlab.10.desc=简朴竖纹台阶
 tile.marblePillarSlab.11.desc=宽竖纹台阶(精雕顶石)
 tile.marblePillarSlab.12.desc=宽竖纹台阶(希腊式顶石)
 tile.marblePillarSlab.13.desc=宽竖纹台阶(简朴顶石)
-tile.marblePillarSlab.14.desc=雕纹顶石台阶
+tile.marblePillarSlab.14.desc=刻纹顶石台阶
 tile.marblePillarSlab.15.desc=华丽刻纹顶石台阶
 
 #Marble Stairs
@@ -1141,7 +1141,7 @@ tile.marbleStairs.5.desc=大理石块楼梯
 tile.marbleStairs.6.desc=深色苦力怕雕纹楼梯
 tile.marbleStairs.7.desc=浅色苦力怕雕纹楼梯
 tile.marbleStairs.8.desc=刻纹大理石楼梯
-tile.marbleStairs.9.desc=放射状刻纹大理石楼梯
+tile.marbleStairs.9.desc=径向刻纹大理石楼梯
 tile.marbleStairs.10.desc=凹面大理石楼梯
 tile.marbleStairs.11.desc=大块凹面大理石楼梯
 tile.marbleStairs.12.desc=大理石瓷砖楼梯
@@ -1258,7 +1258,7 @@ tile.diamond.11.desc=塞尔达钻石块
 tile.diamond.12.desc=华丽金框钻石块
 tile.diamond.13.desc=现代钻石块
 tile.diamond.14.desc=钻石矿石砖块
-tile.diamond.15.desc=錾制钻石矿石砖块
+tile.diamond.15.desc=雕纹钻石矿石砖块
 
 #Snakestone
 tile.chisel.snakestoneSand.name=蛇纹砂岩
@@ -1312,7 +1312,7 @@ tile.sandstone.16.desc=砂岩砖块
 tile.sandstone.17.desc=光滑平整的砂岩
 tile.sandstone.18.desc=镶金砂岩
 tile.sandstone.19.desc=镶金砂岩柱
-tile.sandstone.20.desc=錾制镶金砂岩
+tile.sandstone.20.desc=雕纹镶金砂岩
 
 #Sandstone scribbles
 tile.chisel.sandstone_scribbles.name=刻文砂岩
@@ -1461,7 +1461,7 @@ tile.emerald.11.desc=精雕绿宝石块
 tile.emerald.12.desc=现代绿宝石块
 tile.emerald.13.desc=绿宝石矿石砖块
 tile.emerald.14.desc=裂纹绿宝石矿石砖块
-tile.emerald.15.desc=錾制绿宝石矿石砖块
+tile.emerald.15.desc=雕纹绿宝石矿石砖块
 
 #Nether Brick
 tile.chisel.nether_brick.name=下界砖
@@ -1578,7 +1578,7 @@ tile.icePillar.0.desc=有着简朴顶石的简朴冰柱
 tile.icePillar.1.desc=有着希腊式顶石的简朴冰柱
 tile.icePillar.2.desc=有着简朴顶石的希腊式冰柱
 tile.icePillar.3.desc=有着希腊式顶石的希腊式冰柱
-tile.icePillar.4.desc=精雕柱顶石
+tile.icePillar.4.desc=刻纹柱顶石
 tile.icePillar.5.desc=雕纹柱顶石
 tile.icePillar.6.desc=华丽刻纹柱顶石
 
@@ -1633,7 +1633,7 @@ tile.packedice_pillar.0.desc=有着简朴顶石的简朴浮冰柱
 tile.packedice_pillar.1.desc=有着希腊式顶石的简朴浮冰柱
 tile.packedice_pillar.2.desc=有着简朴顶石的希腊式浮冰柱
 tile.packedice_pillar.3.desc=有着希腊式顶石的希腊式浮冰柱
-tile.packedice_pillar.4.desc=精雕柱顶石
+tile.packedice_pillar.4.desc=刻纹柱顶石
 tile.packedice_pillar.5.desc=雕纹柱顶石
 tile.packedice_pillar.6.desc=华丽刻纹柱顶石
 
@@ -1668,7 +1668,7 @@ tile.packedice_stairs.15.desc=雕纹浮夸的浮冰楼梯
 tile.chisel.obsidian.name=黑曜石
 tile.obsidian.1.desc=粗竖纹黑曜石
 tile.obsidian.2.desc=细竖纹黑曜石
-tile.obsidian.3.desc=錾制黑曜石
+tile.obsidian.3.desc=雕纹黑曜石
 tile.obsidian.4.desc=亮色镶板黑曜石
 tile.obsidian.5.desc=磨面黑曜石
 tile.obsidian.6.desc=有机块状黑曜石
@@ -1741,7 +1741,7 @@ tile.redstone_block.3.desc=方砖红石块
 tile.redstone_block.4.desc=红石砖块
 tile.redstone_block.5.desc=小块红石砖
 tile.redstone_block.6.desc=小碎石红石砖
-tile.redstone_block.7.desc=錾制红石块
+tile.redstone_block.7.desc=雕纹红石块
 tile.redstone_block.8.desc=希腊式雕纹红石块
 tile.redstone_block.9.desc=精雕红石瓷砖
 tile.redstone_block.10.desc=竖纹红石块
@@ -1756,7 +1756,7 @@ tile.chisel.holystone.name=神圣石
 tile.holystone.0.desc=神圣石块
 tile.holystone.1.desc=抛光神圣石
 tile.holystone.2.desc=神秘图案
-tile.holystone.3.desc=錾制神圣石
+tile.holystone.3.desc=雕纹神圣石
 tile.holystone.4.desc=方砖神圣石
 tile.holystone.5.desc=粗雕方砖神圣石
 tile.holystone.6.desc=神圣石砖
@@ -1936,15 +1936,15 @@ tile.fantasyblock.0.desc=幻想石砖
 tile.fantasyblock.1.desc=褪色的幻想石
 tile.fantasyblock.2.desc=磨损的幻想石
 tile.fantasyblock.3.desc=破损的幻想石
-tile.fantasyblock.4.desc=錾制幻想石
-tile.fantasyblock.5.desc=錾制幻想石块
+tile.fantasyblock.4.desc=纹饰幻想石
+tile.fantasyblock.5.desc=纹饰幻想石块
 tile.fantasyblock.6.desc=竖纹幻想石
-tile.fantasyblock.7.desc=竖纹錾制幻想石
+tile.fantasyblock.7.desc=竖纹纹饰幻想石
 tile.fantasyblock.8.desc=金蛇雕纹幻想石
 tile.fantasyblock.9.desc=十字雕纹幻想石
 tile.fantasyblock.10.desc=波浪雕纹幻想石
 tile.fantasyblock.11.desc=锁链雕纹幻想石
-tile.fantasyblock.12.desc=镶板錾制幻想石
+tile.fantasyblock.12.desc=镶板纹饰幻想石
 tile.fantasyblock.13.desc=幻想石块
 tile.fantasyblock.14.desc=杂乱砌成的幻想石砖
 tile.fantasyblock.15.desc=杂乱砌成的磨损幻想石砖
@@ -1955,15 +1955,15 @@ tile.fantasyblock2.0.desc=幻想石砖
 tile.fantasyblock2.1.desc=褪色的幻想石
 tile.fantasyblock2.2.desc=磨损的幻想石
 tile.fantasyblock2.3.desc=破损的幻想石
-tile.fantasyblock2.4.desc=錾制幻想石
-tile.fantasyblock2.5.desc=錾制幻想石块
+tile.fantasyblock2.4.desc=纹饰幻想石
+tile.fantasyblock2.5.desc=纹饰幻想石块
 tile.fantasyblock2.6.desc=竖纹幻想石
-tile.fantasyblock2.7.desc=竖纹錾制幻想石
+tile.fantasyblock2.7.desc=竖纹纹饰幻想石
 tile.fantasyblock2.8.desc=金蛇雕纹幻想石
 tile.fantasyblock2.9.desc=十字雕纹幻想石
 tile.fantasyblock2.10.desc=波浪雕纹幻想石
 tile.fantasyblock2.11.desc=锁链雕纹幻想石
-tile.fantasyblock2.12.desc=镶板錾制幻想石
+tile.fantasyblock2.12.desc=镶板纹饰幻想石
 tile.fantasyblock2.13.desc=幻想石块
 tile.fantasyblock2.14.desc=杂乱砌成的幻想石砖
 tile.fantasyblock2.15.desc=杂乱砌成的磨损幻想石砖
@@ -2933,11 +2933,11 @@ tile.album3.34.desc=Monomi
 tile.album3.35.desc=Ursine
 tile.album3.36.desc=Hexie Mountains
 tile.album3.37.desc=Melancholy Hill
-tile.album3.38.desc=Triple Blocka
+tile.album3.38.desc=三色方块
 tile.album3.39.desc=Ya Ya Ya Ya Ya Ya Ya Ya
 tile.album3.40.desc=Phantom Island
 tile.album3.41.desc=Alligator Bites Never Heal
-tile.album3.42.desc=Chiseled Triple Blocka
+tile.album3.42.desc=雕纹三色方块
 tile.album3.43.desc=Magnet
 tile.album3.44.desc=Digital Girl
 tile.album3.45.desc=Digital World
@@ -3017,7 +3017,7 @@ tile.chisel.dripstoneBlock.name=滴水石
 tile.chisel.basaltBlock.name=玄武岩
 tile.stones.0.desc=原始
 tile.stones.1.desc=砖块
-tile.stones.2.desc=錾制
+tile.stones.2.desc=雕纹
 tile.stones.3.desc=圆石
 tile.stones.4.desc=苔石
 tile.stones.5.desc=竖纹
@@ -3102,17 +3102,17 @@ tile.bone_block.9.desc=现代式骨块
 
 tile.calcite.0.desc=方解石砖
 tile.calcite.1.desc=方解石柱
-tile.calcite.2.desc=錾制方解石
+tile.calcite.2.desc=雕纹方解石
 
 tile.flint.0.desc=燧石块
-tile.flint.1.desc=錾制燧石
+tile.flint.1.desc=雕纹燧石
 tile.flint.2.desc=燧石柱
 tile.flint.3.desc=燧石地砖
 tile.flint.4.desc=光滑燧石块
 
 tile.sunstone.0.desc=日耀金属
 tile.sunstone.1.desc=日耀金属柱
-tile.sunstone.2.desc=錾制日耀金属
+tile.sunstone.2.desc=雕纹日耀金属
 tile.sunstone.3.desc=熄光日长石
 tile.sunstone.4.desc=耀阳日长石
 tile.sunstone.5.desc=日蚀日长石
@@ -3124,7 +3124,7 @@ tile.moonstone.3.desc=月页岩
 tile.moonstone.4.desc=月页岩砖
 tile.moonstone.5.desc=裂纹月页岩砖
 tile.moonstone.6.desc=月页岩铺石
-tile.moonstone.7.desc=錾制月长石
+tile.moonstone.7.desc=雕纹月长石
 tile.moonstone.8.desc=镶边月长石
 tile.moonstone.9.desc=陨坑月页岩
 tile.moonstone.10.desc=星云石
@@ -3132,7 +3132,7 @@ tile.moonstone.11.desc=磨制星云石
 
 tile.entwine.0.desc=末影珍珠块
 tile.entwine.1.desc=珠光末影块
-tile.entwine.2.desc=錾制珠光末影块
+tile.entwine.2.desc=雕纹珠光末影块
 tile.entwine.3.desc=珠光末影柱
 
 tile.oracle.0.desc=灵能石块
@@ -3143,7 +3143,7 @@ tile.oracle.4.desc=灵能石柱
 tile.oracle.5.desc=灵能石地砖
 
 tile.algal.0.desc=藻石砖
-tile.algal.1.desc=錾制藻石砖
+tile.algal.1.desc=雕纹藻石砖
 tile.algal.2.desc=裂纹藻石砖
 tile.algal.3.desc=覆藻石砖
 
@@ -3168,10 +3168,10 @@ tile.wardstone.0.desc=结界石
 tile.wardstone.1.desc=结界石砖
 tile.wardstone.2.desc=结界石柱
 tile.wardstone.3.desc=板纹结界石
-tile.wardstone.4.desc=錾制结界石
+tile.wardstone.4.desc=雕纹结界石
 tile.wardstone.5.desc=结界圆纹
 
-tile.olivestone.0.desc=錾制纯橄榄岩
+tile.olivestone.0.desc=雕纹纯橄榄岩
 tile.olivestone.1.desc=裂纹纯橄榄岩砖
 tile.olivestone.2.desc=裂纹纯橄榄岩地砖
 tile.olivestone.3.desc=饰金纯橄榄岩
@@ -3195,7 +3195,7 @@ tile.abyssaline.6.desc=深渊石地砖
 tile.abyssaline.7.desc=充能深渊石地砖
 tile.abyssaline.8.desc=深渊石覆板
 tile.abyssaline.9.desc=充能深渊石覆板
-tile.abyssaline.10.desc=錾制深渊石砖
+tile.abyssaline.10.desc=雕纹深渊石砖
 
 tile.hadaline.0.desc=超深渊石砖
 tile.hadaline.1.desc=充能超深渊石砖
@@ -3207,4 +3207,4 @@ tile.hadaline.6.desc=超深渊石地砖
 tile.hadaline.7.desc=充能超深渊石地砖
 tile.hadaline.8.desc=超深渊石覆板
 tile.hadaline.9.desc=充能超深渊石覆板
-tile.hadaline.10.desc=錾制超深渊石砖
+tile.hadaline.10.desc=雕纹超深渊石砖

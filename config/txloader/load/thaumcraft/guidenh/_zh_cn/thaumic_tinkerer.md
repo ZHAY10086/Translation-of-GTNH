@@ -155,13 +155,13 @@ NH 重写了许多研究前置和配方,具体材料以当前 NEI 为准.本页�
 
 ## 元素之焰
 
-奇术工匠的六种元素之焰会参与环境转化和后续蕴魔种子研究.
+奇术工匠的六种元素之焰会参与环境转化和后续注魔种子研究.
 
 - <ItemLink id="ThaumicTinkerer:fireFire" showIcon="left" />: 将部分普通环境方块转为下界对应物,例如石头转为下界岩.
 - <ItemLink id="ThaumicTinkerer:fireWater" showIcon="left" />: 提供水与冰雪方向的环境转化,可以改变部分下界地形.
 - <ItemLink id="ThaumicTinkerer:fireAir" showIcon="left" />: 将部分方块转为沙漠环境对应物.
 - <ItemLink id="ThaumicTinkerer:fireEarth" showIcon="left" />: 将石头、圆石等方块转为泥土,也有沙砾转黏土等转化.
-- <ItemLink id="ThaumicTinkerer:fireOrder" showIcon="left" />: 当前版本没有可用的方块转化结果,其研究仍是蕴魔种子的前置.
+- <ItemLink id="ThaumicTinkerer:fireOrder" showIcon="left" />: 当前版本没有可用的方块转化结果,其研究仍是注魔种子的前置.
 - <ItemLink id="ThaumicTinkerer:fireChaos" showIcon="left" />: 解除其他元素之焰的魔法效果,将它们转回普通火焰.
 
 > [!WARNING]
@@ -171,7 +171,7 @@ NH 重写了许多研究前置和配方,具体材料以当前 NEI 为准.本页�
 
 <ItemLink id='ThaumicTinkerer:infusedSeeds:0:{mainAspect:{Aspects:[{key:"aer",amount:1}]},aspectTendencies:{Aspects:[]}}' showIcon="left" />携带主导要素和元始要素倾向.不同主导要素对应不同的产物池,可以利用要素组合培育出提供特定材料的作物.
 
-蕴魔种子研究需要完成六种元素之焰研究.六种元始种子都通过注魔取得,以小麦种子为中心材料,加入 **4 个对应要素的水晶簇**.<br>
+注魔种子研究需要完成六种元素之焰研究.六种元始种子都通过注魔取得,以小麦种子为中心材料,加入 **4 个对应要素的水晶簇**.<br>
 每次需要**作物源质 32、收获源质 32、对应元始源质 16**,不稳定度为 **4**.复合要素种子需要通过后续培育取得.
 
 种子可以种在普通耕地上,种植时会将其转为蕴魔耕地.生长需要至少 **9 级光照**,成熟后收获会产生种子、对应产物,并给土壤留下要素残留.
@@ -198,7 +198,7 @@ NH 重写了许多研究前置和配方,具体材料以当前 NEI 为准.本页�
 
 **产物与 NEI**
 
-当前奇术工匠提供了蕴魔种子的 NEI 产物查询,可以查看某种要素作物的候选产物与概率.这些概率来自对应的产物池,秩序倾向还会影响收获时抽取产物的次数.
+当前奇术工匠提供了注魔种子的 NEI 产物查询,可以查看某种要素作物的候选产物与概率.这些概率来自对应的产物池,秩序倾向还会影响收获时抽取产物的次数.
 
 - **四种自然元素**的作物可以产出对应蕴魔谷物,继续通过炼金制作风、火、水、地元药水.
 - **秩序与混沌**作物分别提供玻璃与沙子.

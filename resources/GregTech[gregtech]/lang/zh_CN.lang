@@ -9836,7 +9836,7 @@ gt.blockgranites.2.name=苔藓黑花岗岩圆石
 gt.blockgranites.3.name=黑花岗岩砖
 gt.blockgranites.4.name=裂纹黑花岗岩砖
 gt.blockgranites.5.name=苔藓黑花岗岩砖
-gt.blockgranites.6.name=錾制黑花岗岩
+gt.blockgranites.6.name=雕纹黑花岗岩
 gt.blockgranites.7.name=平滑黑花岗岩
 gt.blockgranites.8.name=红花岗岩
 gt.blockgranites.9.name=红花岗岩圆石
@@ -9844,7 +9844,7 @@ gt.blockgranites.10.name=苔藓红花岗岩圆石
 gt.blockgranites.11.name=红花岗岩砖
 gt.blockgranites.12.name=裂纹红花岗岩砖
 gt.blockgranites.13.name=苔藓红花岗岩砖
-gt.blockgranites.14.name=錾制红花岗岩
+gt.blockgranites.14.name=雕纹红花岗岩
 gt.blockgranites.15.name=平滑红花岗岩
 
 # Block Long Distance Pipe
@@ -9859,7 +9859,7 @@ gt.blockconcretes.2.name=苔藓深色混凝土圆石
 gt.blockconcretes.3.name=深色混凝土砖
 gt.blockconcretes.4.name=裂纹深色混凝土砖
 gt.blockconcretes.5.name=苔藓深色混凝土砖
-gt.blockconcretes.6.name=錾制深色混凝土
+gt.blockconcretes.6.name=雕纹深色混凝土
 gt.blockconcretes.7.name=平滑深色混凝土
 gt.blockconcretes.8.name=浅色混凝土
 gt.blockconcretes.9.name=浅色混凝土圆石
@@ -9867,7 +9867,7 @@ gt.blockconcretes.10.name=苔藓浅色混凝土圆石
 gt.blockconcretes.11.name=浅色混凝土砖
 gt.blockconcretes.12.name=裂纹浅色混凝土砖
 gt.blockconcretes.13.name=苔藓浅色混凝土砖
-gt.blockconcretes.14.name=錾制浅色混凝土
+gt.blockconcretes.14.name=雕纹浅色混凝土
 gt.blockconcretes.15.name=平滑浅色混凝土
 
 # BlockReinforced
@@ -9893,7 +9893,7 @@ gt.blockstones.2.name=苔藓大理石圆石
 gt.blockstones.3.name=大理石砖
 gt.blockstones.4.name=裂纹大理石砖
 gt.blockstones.5.name=苔藓大理石砖
-gt.blockstones.6.name=錾制大理石
+gt.blockstones.6.name=雕纹大理石
 gt.blockstones.7.name=平滑大理石
 gt.blockstones.8.name=玄武岩
 gt.blockstones.9.name=玄武岩圆石
@@ -9901,7 +9901,7 @@ gt.blockstones.10.name=苔藓玄武岩圆石
 gt.blockstones.11.name=玄武岩砖
 gt.blockstones.12.name=裂纹玄武岩砖
 gt.blockstones.13.name=苔藓玄武岩砖
-gt.blockstones.14.name=錾制玄武岩
+gt.blockstones.14.name=雕纹玄武岩
 gt.blockstones.15.name=平滑玄武岩
 
 #Fences

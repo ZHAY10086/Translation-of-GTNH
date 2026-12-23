@@ -17,11 +17,11 @@ tc.research_category.gadomancy=奇械魔法
 
 tc.research_name.GADOMANCY.GOLEMSILVERWOOD=银树魔像
 tc.research_text.GADOMANCY.GOLEMSILVERWOOD=只是一点点化学物质X
-gadomancy.research_page.GOLEMSILVERWOOD.1=这种魔像由银树雕刻而就，继承了银树对魔法亲和的本性，由此可携带更多升级。<BR>§l§n银树魔像属性：§r<BR>§l耐久：§r一般<BR>§l力量：§r低<BR>§l回复：§r一般<BR>§l运载量：§r8<BR>§l速度：§r快捷<BR>§l升级：§r3
+gadomancy.research_page.GOLEMSILVERWOOD.1=这种魔像由银树纹刻而就，继承了银树对魔法亲和的本性，由此可携带更多升级。<BR>§l§n银树魔像属性：§r<BR>§l耐久：§r一般<BR>§l力量：§r低<BR>§l回复：§r一般<BR>§l运载量：§r8<BR>§l速度：§r快捷<BR>§l升级：§r3
 
 tc.research_name.GADOMANCY.GOLEMRUNICSHIELD=魔像守护符文
 tc.research_text.GADOMANCY.GOLEMRUNICSHIELD=现已支持你的小朋友！
-gadomancy.research_page.GOLEMRUNICSHIELD.1=经过进一步对守护魔法的测验，你已发现了为魔像附加符文护盾的方法。<BR>如同力量在你身上凝聚成防卫盾一般，符文护盾会在魔像身上形成一道魔法壁垒，可以免疫绝大多数类型的伤害。<BR>然而它并不能免疫溺水以及一些自然伤害。
+gadomancy.research_page.GOLEMRUNICSHIELD.1=经过进一步对防护魔法的测验，你已发现了为魔像附加符文护盾的方法。<BR>如同力量在你身上凝聚成防卫盾一般，符文护盾会在魔像身上形成一道魔法壁垒，可以免疫绝大多数类型的伤害。<BR>然而它并不能免疫溺水以及一些自然伤害。
 
 tc.research_name.GADOMANCY.STICKYJAR=黏性罐子
 tc.research_text.GADOMANCY.STICKYJAR=把它们粘起来！

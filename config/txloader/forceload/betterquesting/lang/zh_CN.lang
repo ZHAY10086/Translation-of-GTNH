@@ -2669,7 +2669,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAH5w.name=§8§l需要更多的电力，�
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAH5w.desc=电动高炉和大型化学反应釜的配方需要越来越多的电力。  你需要合成EV能源仓供电，以保持它们持续运行。
 
 # Quest: Portable Hole? How About Portable Chunk!
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHNw.name=§8§l便携式洞穴？不如试试便携式区块！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHNw.name=§8§l次元洞？不如试试便携式区块！
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHNw.desc=经过进一步研究，我发现一把由灵魂之铁制成的钥匙，可以打开通往口袋维度（通灵世界）的传送门。这个维度只有一个区块大小，但非常适合用来存放我在探索遥远星球时可能需要的物资，或者作为历经艰难战斗后的安静避难所。把它当作传送枢纽或许也是个不错的主意……
 
 # Quest: Data Orbs
@@ -4388,7 +4388,7 @@ betterquesting.quest.n8PKF63sSSi0y8ZBb2RIKQ.desc=在完成绝对重子完美净�
 
 # Quest: Biocatalyzed Propulsion Fluid
 betterquesting.quest.omilMDAFTVWzvZwo0SmnMw.name=§5§l§n生物催化推进液
-betterquesting.quest.omilMDAFTVWzvZwo0SmnMw.desc=既然你抵达了马赫斯，也就是那颗环绕塞赫美特运行的卫星，你终于能开始制造§5§l生物催化推进液§r（BPF）了。%n%n生物催化推进液是§9离心中枢-2737§r所需的高级燃料，提供额外§2§l1.25倍§r的并行数，并且你终于能够处理需求§a§l重模式§r的配方了。%n%n[note]如果你正好在做不上天挑战，请查看§n卢米坡德树苗§r的配方或是使用含有Herba要素的蕴魔种子。[/note]
+betterquesting.quest.omilMDAFTVWzvZwo0SmnMw.desc=既然你抵达了马赫斯，也就是那颗环绕塞赫美特运行的卫星，你终于能开始制造§5§l生物催化推进液§r（BPF）了。%n%n生物催化推进液是§9离心中枢-2737§r所需的高级燃料，提供额外§2§l1.25倍§r的并行数，并且你终于能够处理需求§a§l重模式§r的配方了。%n%n[note]如果你正好在做不上天挑战，请查看§n卢米坡德树苗§r的配方或是使用含有Herba要素的注魔种子。[/note]
 
 # Quest: NAC™: Optical Package
 betterquesting.quest.oyyde6hbRUOyVcAf7IP5HA.name=§5§l§n纳米芯片组装综合体§r§5§n™§r§5§n§l：光学电路扩展包
@@ -9044,7 +9044,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMZg.desc=大多数情况下，解锁聚�
 
 # Quest: MOX Nukes
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMZw.name=MOX核反应堆
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMZw.desc=在收集了更多钚之后，你可以尝试修建一座MOX核反应堆，它是基础核反应堆中最强的一种。 一如既往，MOX核反应堆也是6腔室的，使用铀-238和钚-239作为燃料，不过它的输出接近6820 EU/t，且只需要5个四联铀燃料棒，而非之前4200堆的7个。这怎么可能？答案就是……MOX。%n%nMOX的全称是混合氧化物燃料，即Mixed-oxide-fuel，在这里指铀-钚混合氧化物核燃料。 使用这种燃料制成的燃料棒比较特殊，它不像常规核反应堆机制，单棒输出的EU/t不是一个定值，而是会根据堆温而变化的，堆温越高，输出功率也越高。作为交换，这种燃料棒的持续时间只有普通铀燃料棒的一半，但如果堆温可观的话，它的总产能还是更高。但是，堆温越高也意味着核反应堆对你基地的威胁性越高。%n%n有一种标准方法处理这个问题：恒温反应堆。意思就是在反应堆运行过程中，堆温不会发生变化，控制内部部件不与堆温发生交互，只与其他部件相互传热、散热。这种原理限制了可使用的部件类型，你会发现现在需要用到高级散热片（超频散热片会与反应堆本体相互作用）。 不过，在使用MOX核反应堆时，你需要首先通过燃料棒将反应堆加热到目标温度，再摆出恒温摆法，从而在确保安全的前提下兼顾MOX核反应堆的发电效率。%n%n不过，还有一些更令人兴奋、也更危险的东西。如果你建造一座99%%热量的强冷核电（见任务[quest]最危险的核反应堆[/quest]），你可以获得相当离谱的EU/t数值，而且系统大致上还是安全的。[warn]这些核弹仍然可能爆炸，所以务必使用守卫者玻璃或者类似手段作为保护。[/warn]这类设置空白太小这里写不下，所以请查看Discord服务器#tips-and-tricks频道，或者以下视频：[url]https://www.youtube.com/watch?v=BmwZZ7Z_n-g[/url]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMZw.desc=在收集了更多钚之后，你可以尝试修建一座MOX核反应堆，它是基础核反应堆中最强的一种。 一如既往，MOX核反应堆也是6腔室的，使用铀-238和钚-239作为燃料，不过它的输出接近6820 EU/t，且只需要5个四联铀燃料棒，而非之前4200堆的7个。这怎么可能？答案就是……MOX。%n%nMOX的全称是混合氧化物燃料，即Mixed-oxide-fuel，在这里指铀-钚混合氧化物核燃料。 使用这种燃料制成的燃料棒比较特殊，它不像常规核反应堆机制，单棒输出的EU/t不是一个定值，而是会根据堆温而变化的，堆温越高，输出功率也越高。作为交换，这种燃料棒的持续时间只有普通铀燃料棒的一半，但如果堆温可观的话，它的总产能还是更高。但是，堆温越高也意味着核反应堆对你基地的威胁性越高。%n%n有一种标准方法处理这个问题：恒温反应堆。意思就是在反应堆运行过程中，堆温不会发生变化，控制内部部件不与堆温发生交互，只与其他部件相互传热、散热。这种原理限制了可使用的部件类型，你会发现现在需要用到高级散热片（超频散热片会与反应堆本体相互作用）。 不过，在使用MOX核反应堆时，你需要首先通过燃料棒将反应堆加热到目标温度，再摆出恒温摆法，从而在确保安全的前提下兼顾MOX核反应堆的发电效率。%n%n不过，还有一些更令人兴奋、也更危险的东西。如果你建造一座99%%热量的强冷核电（见任务[quest]最危险的核反应堆[/quest]），你可以获得相当离谱的EU/t数值，而且系统大致上还是安全的。[warn]这些核弹仍然可能爆炸，所以务必使用结界玻璃或者类似手段作为保护。[/warn]这类设置空白太小这里写不下，所以请查看Discord服务器#tips-and-tricks频道，或者以下视频：[url]https://www.youtube.com/watch?v=BmwZZ7Z_n-g[/url]
 
 # Quest: Nuclear Fuel Processing
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMaA.name=核燃料处理
@@ -10467,7 +10467,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ0w.desc=你可以使用此设备将Vis�
 
 # Quest: Storing Essentia in Jars? Why, again?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ1A.name=在罐子里存储源质？ 怎么还来？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ1A.desc=显然，如果你将这个连接到虚空罐子/泯灭之罐然后设置较低的优先级，它们就能自动销毁溢出的源质。 很棒吧？%n%n什么？ 将源质重新存放在罐子里？ 你确定？ 我想你可以……如果确实需要的话……或许可以看看新的更大的罐子……
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ1A.desc=显然，如果你将这个连接到虚空/湮没罐子然后设置较低的优先级，它们就能自动销毁溢出的源质。 很棒吧？%n%n什么？ 将源质重新存放在罐子里？ 你确定？ 我想你可以……如果确实需要的话……或许可以看看新的更大的罐子……
 
 # Quest: Magic Terminals
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ1Q.name=奥术合成终端
@@ -12832,7 +12832,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIFA.desc=如果你发现一个物品或�
 
 # Quest: Fool's Gold
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJaw.name=唾手可得的财富？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJaw.desc=在手持元始符咒一段时间后，你突然听懂了它的一些低语！它诉说着一片充满无尽财富的土地，正静待有人去攫取。你对这种说法嗤之以鼻，但显然，如果你“睁开眼睛”并制作出某种錾制石刻，就能打开通往那里的传送门。可它口中的这只“眼”……究竟是什么？或许只要深入钻研魔法更黑暗的领域……呸！只有傻瓜才会相信这种胡言乱语。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJaw.desc=在手持元始符咒一段时间后，你突然听懂了它的一些低语！它诉说着一片充满无尽财富的土地，正静待有人去攫取。你对这种说法嗤之以鼻，但显然，如果你“睁开眼睛”并制作出某种刻纹石头，就能打开通往那里的传送门。可它口中的这只“眼”……究竟是什么？或许只要深入钻研魔法更黑暗的领域……呸！只有傻瓜才会相信这种胡言乱语。
 
 # Quest: Gen XXXXXXXXXX...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJbA.name=淦XXXXXXXXXX...
@@ -13118,11 +13118,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYA.desc=法杖核心：寒霜，将发�
 
 # Quest: Magical Base Defense
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYQ.name=用魔法保护你的基地
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYQ.desc=法杖核心：守护，可以用来创造“守护方块”。使用一根法杖或权杖右击需要保护的方块，就可以施加守护。这会使方块无法被其他玩家破坏或对其做出更不恰当的行为，直到通过用法杖再次右击它来解除守护。如果你试图对着玻璃使用守护核心，它会破坏玻璃。另有一种被称为守卫者玻璃的方块，请查找“奥术守护”研究。你也无法对实体方块（如GT机器）使用守护核心。请注意，只有对方块进行守护的玩家才能将其保护状态取消。%n%n在手持装有该核心的法杖时，自己守护过的方块会出现一个边框，在其他时候，守护方块与原方块的显示效果无异。守护方块是[note]完全坚不可摧[/note]的，当所有者或其他玩家试图打破它时，会产生类似于符文阻挡的粒子效果。此外，守护方块将失去其自身的特性，例如：受保护的重力方块（沙子和沙砾等）将不再掉落，受保护的草方块上将不再长草，在受保护的浮冰上行走将不会打滑等。守护方块不会受到红石和活塞等外部影响。 破坏守护方块的唯一方法是通过所有者使用手中的法杖右键单击其本身。%n%n[note]特别注意：受守护的方块会发光。大量受保护的方块会造成不小的卡顿。[/note]%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5建筑师§r（2级）：允许使用“法杖杂项切换”按键绑定调整核心的工作范围。潜行时“法杖杂项切换”按键可以让你选择沿某个坐标轴调整范围。基础最大范围为7x7x7%n§5增广§r（需要§5匠心§r升级）§r：每级将匠心升级各方向的最大范围扩展一个方块。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYQ.desc=法杖核心：结界，可以用来创造“结界方块”。使用一根法杖或权杖右击需要保护的方块，就可以施加保护。这会使方块无法被其他玩家破坏或对其做出更不恰当的行为，直到通过用法杖再次右击它来解除保护。如果你试图对着玻璃使用结界核心，它会破坏玻璃。另有一种被称结界者玻璃的方块，请查找“结界奥术”研究。你也无法对实体方块（如GT机器）使用结界核心。请注意，只有对方块进行保护的玩家才能将其保护状态取消。%n%n在手持装有该核心的法杖时，自己保护过的方块会出现一个边框，在其他时候，结界方块与原方块的显示效果无异。结界方块是[note]完全坚不可摧[/note]的，当所有者或其他玩家试图打破它时，会产生类似于符文阻挡的粒子效果。此外，结界方块将失去其自身的特性，例如：受保护的重力方块（沙子和沙砾等）将不再掉落，受保护的草方块上将不再长草，在受保护的浮冰上行走将不会打滑等。结界方块不会受到红石和活塞等外部影响。 破坏结界方块的唯一方法是通过所有者使用手中的法杖右键单击其本身。%n%n[note]特别注意：受保护的方块会发光。大量受保护的方块会造成不小的卡顿。[/note]%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5建筑师§r（2级）：允许使用“法杖杂项切换”按键绑定调整核心的工作范围。潜行时“法杖杂项切换”按键可以让你选择沿某个坐标轴调整范围。基础最大范围为7x7x7%n§5增广§r（需要§5匠心§r升级）§r：每级将匠心升级各方向的最大范围扩展一个方块。
 
 # Quest: Keep it Away from Bags of Holding
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYg.name=远离次元袋
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYg.desc=法杖核心：便携式洞穴，可在目标方块上创建一个临时的3x3x32通道。有些方块无法通过，比如基岩或者被法杖核心：守护所保护的方块。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5增广§r：每级将通道延长8个方块%n§5固本§r：每级将通道持续时间延长3s%n%n译者注：次元袋（Bag of Holding）出自游戏《龙与地下城》，在其设定中，如果将另一个异次元空间物品（如另一个次元袋或类似物品）放入其中，会导致两个物品同时被摧毁，并打开一个通往星界位面的门。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYg.desc=法杖核心：次元洞，会以目标方块为中心生成一个临时的3x3x32空洞。无法穿过特定方块，比如基岩或者被法杖核心：结界所保护的方块。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5增广§r：每级将通道延长8个方块%n§5固本§r：每级将通道持续时间延长3秒%n%n译者注：次元袋（Bag of Holding）出自游戏《龙与地下城》，在其设定中，如果将另一个异次元空间物品（如另一个次元袋或类似物品）放入其中，会导致两个物品同时被摧毁，并打开一个通往星界位面的门。
 
 # Quest: Plague Inc.
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFZA.name=瘟疫公司
@@ -14777,7 +14777,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHbA.desc=燃料棒结束一个周期后�
 
 # Quest: No Boom Tomorrow
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHbg.name=§8§l愿再无爆炸
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHbg.desc=有了核（弹）反应堆之后，你对基地的破坏能力突破了天际……你可以把反应堆放得远远的（20区块远），或是用防爆材料将反应堆围个严严实实。%n%nEIO的石英玻璃不再好用，忘了它们吧。请使用GTNH认证的镀层防爆石系列！  其他的可选防爆材料还包括奇术工艺的守卫者玻璃。根据你的反应堆威力，可能需要多层防爆石，请在创造模式测试。 记得转角部位也需要闭合起来-否则爆炸会从转角的缝隙处漏出来。 至于怎么把电导出来……只要给线缆来几个90°拐弯就好了，因为爆炸是走直线的。%n%n[note]有六种镀层防爆石，具体请查看NEI[/note]。%n%n[note]好吧，好吧，你不必忘记石英玻璃，我会给你一些的。也许你可以用它挡雨。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHbg.desc=有了核（弹）反应堆之后，你对基地的破坏能力突破了天际……你可以把反应堆放得远远的（20区块远），或是用防爆材料将反应堆围个严严实实。%n%nEIO的石英玻璃不再好用，忘了它们吧。请使用GTNH认证的镀层防爆石系列！  其他的可选防爆材料还包括奇术工艺的结界玻璃。根据你的反应堆威力，可能需要多层防爆石，请在创造模式测试。 记得转角部位也需要闭合起来-否则爆炸会从转角的缝隙处漏出来。 至于怎么把电导出来……只要给线缆来几个90°拐弯就好了，因为爆炸是走直线的。%n%n[note]有六种镀层防爆石，具体请查看NEI[/note]。%n%n[note]好吧，好吧，你不必忘记石英玻璃，我会给你一些的。也许你可以用它挡雨。[/note]
 
 # Quest: A Quicker Way to Get Around
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHhg.name=§a§l更快捷的出行方式

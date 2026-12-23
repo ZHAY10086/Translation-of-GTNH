@@ -77,7 +77,7 @@ block.brownstone.smooth.name=褐岩
 block.brownstone.smooth.brick.name=褐岩砖块
 block.brownstone.smooth.road.name=褐岩铺路石
 block.brownstone.smooth.fancy.name=精致褐岩砖块
-block.brownstone.smooth.chiseled.name=錾制褐岩砖块
+block.brownstone.smooth.chiseled.name=雕纹褐岩砖块
 
 tile.SpeedSlab.name=褐岩台阶
 block.brownstone.rough.slab.name=粗质褐岩台阶
@@ -86,7 +86,7 @@ block.brownstone.smooth.slab.name=褐岩台阶
 block.brownstone.smooth.brick.slab.name=褐岩砖块台阶
 block.brownstone.smooth.road.slab.name=褐岩铺路石台阶
 block.brownstone.smooth.fancy.slab.name=精致褐岩砖块台阶
-block.brownstone.smooth.chiseled.slab.name=錾制褐岩砖块台阶
+block.brownstone.smooth.chiseled.slab.name=雕纹褐岩砖块台阶
 
 tile.Decoration.Brick.name=砖
 tile.Decoration.BrickMetal.name=金属砖块
@@ -383,8 +383,8 @@ Smeltery.Paver.name=焦黑盖板石
 Smeltery.Brick.Cracked.name=裂纹焦黑砖块
 Smeltery.Road.name=焦黑铺路石
 Smeltery.Brick.Fancy.name=精致焦黑砖块
-Smeltery.Brick.Square.name=錾制焦黑砖块
-Smeltery.Brick.Creeper.name=錾制焦黑砖块
+Smeltery.Brick.Square.name=雕纹焦黑砖块
+Smeltery.Brick.Creeper.name=雕纹焦黑砖块
 Smeltery.Channel.name=浇注道
 block.slime.soil.dirt.name=史莱姆土
 
@@ -471,8 +471,8 @@ block.searedstone.slab.cobble.name=焦黑圆石台阶
 block.searedstone.slab.paver.name=焦黑盖板石台阶
 block.searedstone.slab.road.name=焦黑铺路石台阶
 block.searedstone.slab.fancy.name=精致焦黑砖块台阶
-block.searedstone.slab.square.name=錾制焦黑砖块台阶
-block.searedstone.slab.creeper.name=錾制焦黑砖块台阶
+block.searedstone.slab.square.name=雕纹焦黑砖块台阶
+block.searedstone.slab.creeper.name=雕纹焦黑砖块台阶
 
 block.soil.slab.dirt.name=泥土台阶
 block.soil.slab.mycelium.name=菌丝台阶

@@ -289,8 +289,8 @@ Automagy.research_page.TALLYBLOCK_LENS.1=将透镜安装到计数盒上，会改
 
 Automagy.research_name.HUNGRYMAW=饕餮之口
 Automagy.research_text.HUNGRYMAW=有口无胃
-Automagy.research_page.HUNGRYMAW.1=你将饕餮箱子的能力提取出来并用在了一种能装在其他容器的洞上。触碰到饕餮之口或是离得近的任何物品都会被吸入它所附着的容器中。<BR>开始时，先将一个黑曜石放在饕餮箱子上方。然后将另三个黑曜石放置在箱子侧面（不需要在箱子下方放置）。最后，用装有便携式洞穴核心的法杖右击箱子上的方块。
-Automagy.research_page.HUNGRYMAW.2=每个黑曜石能产生一个饕餮之口。饕鬄箱子和黑曜石都会被消耗掉;幸运的是，法杖和法杖核心不会消耗。
+Automagy.research_page.HUNGRYMAW.1=你已总结出一套流程，可提取饕餮箱子的贪婪驱动力，并将其束缚到可放置于其他容器上的次元洞中。任何接触或足够靠近饕餮之口的物品，都会被放入与该口所附着方块面相关联的容器中。<BR>开始时，必须在饕餮箱子上方放置一个黑曜石。最多可在箱子旁边再放置三个黑曜石方块（但在其下方放置没有收益）。最后，使用装备了次元洞核心的法杖右键点击箱子上方的方块。
+Automagy.research_page.HUNGRYMAW.2=每使用一块黑曜石都会生成一个饕餮之口。箱子与黑曜石会被消耗；幸运的是，法杖与核心不会。
 
 Automagy.research_name.FINICALMAW=深究之口
 Automagy.research_text.FINICALMAW=更挑剔的味蕾
@@ -332,7 +332,7 @@ Automagy.research_page.ENTITYSIGNAL.3=<BR>它也能做成用于观察人类（�
 Automagy.research_name.THAUMOSTATICREFUELER=奇术静力尖塔
 Automagy.research_text.THAUMOSTATICREFUELER=空中加油
 Automagy.research_page.THAUMOSTATICREFUELER.1=作为一名在各地间忙于飞行的奇术使，漫长的路途也需要给奇术静力束具提供充足的补给，这太麻烦了。现在，你有了更好的方法。<BR>通过结合你在奇术静力领域与产能节点的知识，你可以将其运用到通过隔空传输Potentia源质上。在源质源头与目标对象之间建立并维持连接会让你疲惫不堪，但注入了风源质的水晶之脑更能胜任这项工作。<BR>用其搭建的§l奇术静力尖塔§r在建造时也需要满足一些条件才能生效。
-Automagy.research_page.THAUMOSTATICREFUELER.2=<BR>首先需要制作2个§l奇术静力柱§r方块和1个§l奇术静力控制器§r。还需要1个錾制石英块和1个奇金块。<BR>然后，各个部件必须正确放置。錾制石英块在底部，奇金块在顶部，能量柱和控制器在两者之间随意顺序摆放（无间隔）。奇金块上方必须有空间使其能直视天空。所有的部分都摆放完毕后，用你的法杖右击控制器。
+Automagy.research_page.THAUMOSTATICREFUELER.2=<BR>首先需要制作2个§l奇术静力柱§r方块和1个§l奇术静力控制器§r。还需要1个雕纹石英块和1个奇金块。<BR>然后，各个部件必须正确放置。雕纹石英块在底部，奇金块在顶部，能量柱和控制器在两者之间随意顺序摆放（无间隔）。奇金块上方必须有空间使其能直视天空。所有的部分都摆放完毕后，用你的法杖右击控制器。
 Automagy.research_page.THAUMOSTATICREFUELER.3=尖塔可以作用在很大一片区域内。只要尖塔有足够的源质并且有§6Aer§0 Vis的驱动，范围内任何装备着且装有罐子的奇术静力束具都会有稳定供应的Potentia源质。用源质管道连接到§l控制器§r来提供Potentia源质。<LINE>有效范围可通过向控制器稳定供应Aer源质来扩大。补充Potentia源质的速率则可以通过给其输入Volatus源质来提升。结构中的添加奇术静力柱可以同时增大范围与速率。（最多6个柱子，多余的不会有增益效果。）
 Automagy.research_page.THAUMOSTATICREFUELER.4=<BR>用法杖右击控制器的一侧即可改变该侧可接收的源质类型。
 
@@ -503,7 +503,7 @@ Automagy.research_page.XPSTONE.4=可以用比较器查看灵魂之石的填充�
 
 Automagy.research_name.ADVNODEJAR=高级装罐
 Automagy.research_text.ADVNODEJAR=仔细想想，两者貌似越来越违和
-Automagy.research_page.ADVNODEJAR.1=你终于找到了一种在不损伤节点的情况下将其装罐的方法。利用你在守护魔法上的突破，你可以构建出极其稳定的罐体结构，使该过程产生的正常压力降至最低，从而确保节点在整个过程中毫发无损。<BR>像往常一样在节点周围搭建结构，但将普通玻璃替换为守卫者玻璃，将木台阶替换为银木原木。接着，使用§l守护核心§r来§l守护原木§r。<BR>最后，用未装备核心的法杖（或类似工具）右键点击其中一根被守护的原木。
+Automagy.research_page.ADVNODEJAR.1=你终于找到了一种在不损伤节点的情况下将其装罐的方法。利用你在结界魔法上的突破，你可以构建出极其稳定的罐体结构，使该过程产生的正常压力降至最低，从而确保节点在整个过程中毫发无损。<BR>像往常一样在节点周围搭建结构，但将普通玻璃替换为结界玻璃，将木台阶替换为银木原木。接着，使用§l结界核心§r来§l保护原木§r。<BR>最后，用未装备核心的法杖（或类似工具）右键点击其中一根被保护的原木。
 Automagy.research_page.ADVNODEJAR.2=如果你拥有足够的Vis，节点将立即被装罐，安然无恙。
 
 Automagy.research_name.MIRRORINPUT=聚合魔镜

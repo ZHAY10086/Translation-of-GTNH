@@ -142,7 +142,7 @@ resource.TCwaterDust=水之蕴魔尘
 resource.TCearthDust=地之蕴魔尘
 resource.TCorderDust=秩序蕴魔尘
 resource.TCchaosDust=混沌蕴魔尘
-resource.dimensionalSingularity=奇异维度
+resource.dimensionalSingularity=维度奇点
 resource.startNode=蜜蜂与魔法
 resource.crystalAspect=晶化%s要素
 
@@ -692,13 +692,13 @@ tc.research_name.MB_EssenceTime=迷失之时源质
 tc.research_text.MB_EssenceTime=[MB] 没有须臾喜欢永远
 tc.research_page.MB_EssenceTime.1=时间，无常物也。它来，它去，但它究竟去哪？ 然而作为一个可敬的奇术使，捕获那些流逝的光阴并转存以魔力形式对你来说似乎是可能的。所以，现在从这个世界里回收多余时间不再是天方夜谭，似乎只需要在合适的地方以合适地方式使用它就可以了。若是你自己亲自去获取这些瞬间的话会相当危险， 但若是让你的蜜蜂去获取这些额外的时间块话或许会很简单。<BR> 像往常一样魔法框架和此种源质结合在一起，就将足以延长你饲养的蜜蜂以一段时间的寿命。
 
-tc.research_name.MB_DimensionalSingularity=奇异维度
-tc.research_text.MB_DimensionalSingularity=[MB] 量子之变幻，予汝以无尽之可能
-tc.research_page.MB_DimensionalSingularity.1=虽然它表现出了和便携式洞穴相似的性质，它实质上是连接另一个世界的双向通道，或许这是……荒无人烟的世界。将奇点用于储存你的认知维度之外的材料应该是可能的 - 这意味着它不会把你的物品栏弄得一团糟。就现在来看它们并不是什么特别有用的材料，但是你应该能够找到解封它的特性的方法。
+tc.research_name.MB_DimensionalSingularity=维度奇点
+tc.research_text.MB_DimensionalSingularity=他们得到的是量子咒波，你得到的是无限存储
+tc.research_page.MB_DimensionalSingularity.1=虽然看起来与次元洞相似，但它实际上是通往另一处地点的双向链接——那里……大概没人居住。应当可以利用这些奇点，将物品存放在你所在维度认知之外的地方——当然，这也意味着它们不会塞满你的物品栏。就目前而言，它们还算不上特别有用，不过应该总有办法释放出它们的潜力。
 
 tc.research_name.MB_EssenceOblivion=无尽漠视源质
 tc.research_text.MB_EssenceOblivion=[MB] 封装恶毒于一侧
-tc.research_page.MB_EssenceOblivion.1=杂交蜜蜂可能会非常令人恼火，尤其是在遇到那些长寿的品种的时候。在少许机智和少许自命不凡的帮助下，你发现了应用奇异维度的方式：这种方式将会逐渐削弱你的蜜蜂的生命力。然而，片刻之间削去大量生命也是可能的。也许不会对它们造成太大伤害。<BR> 然而，讽刺的是，为此你需要获得第二个甚至更多的§5龙蛋§0。或许有一种蜜蜂可以帮你突破这个局限。
+tc.research_page.MB_EssenceOblivion.1=杂交蜜蜂可能会非常令人恼火，尤其是在遇到那些长寿的品种的时候。在少许机智和少许自命不凡的帮助下，你发现了应用维度奇点的方式：这种方式将会逐渐削弱你的蜜蜂的生命力。然而，片刻之间削去大量生命也是可能的。也许不会对它们造成太大伤害。<BR> 然而，讽刺的是，为此你需要获得第二个甚至更多的§5龙蛋§0。或许有一种蜜蜂可以帮你突破这个局限。
 
 tc.research_name.MB_VisAuraProvider=Vis蜂箱增幅器
 tc.research_text.MB_VisAuraProvider=[MB] Vis?Bis如何？

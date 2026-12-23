@@ -100,7 +100,7 @@ item.shareBook.name=知识共享之书
 item.mobAspect.name=灵魂要素
 item.mobAspect.condensed.name=稠密灵魂要素
 item.mobAspect.infused.name=注魔灵魂要素
-item.infusedSeeds.name=蕴魔种子
+item.infusedSeeds.name=注魔种子
 item.infusedPotion.name=药水
 item.infusedPotion.Aer.name=风元药水
 item.infusedPotion.Ignis.name=火元药水
@@ -153,7 +153,7 @@ tile.forcefield.name=力场
 tile.travelSlab.name=旅行者台阶
 tile.travelSlabFull.name=旅行铺路石
 tile.travelStairs.name=旅行者楼梯
-tile.wardSlab.name=守卫者台阶
+tile.wardSlab.name=结界铺路石台阶
 tile.wardSlabFull.name=结界铺路石台阶
 tile.infusedFarmland.name=蕴魔耕地
 tile.gaseousLight.name=光明气
@@ -419,8 +419,8 @@ ttresearch.page.FOCUS_HEAL.0=你知道岩精携有一种能够诱发瘟病的核
 # -- WAND FOCUS: ENDER RIFT
 ttresearch.name.FOCUS_ENDER_CHEST=法杖核心： 末影裂痕
 ttresearch.lore.FOCUS_ENDER_CHEST=对第四维度的打包
-ttresearch.page.FOCUS_ENDER_CHEST.0=将便携式洞穴与魔法手镜融合，你做出一种能够用末影力量撕裂空间的法杖核心，使得你能够随时远距离打开自己的末影箱子。
-ttresearch.page.FOCUS_ENDER_CHEST.ES=通过将魔法手镜和便携式洞穴核心结合，你做出了一个能产生撕裂出末影裂痕的核心，让你能远距离使用末影箱子。 <BR> Shift右击末影箱子将核心设定为它的颜色，或shift右击黑曜石块设定为原版的末影箱。
+ttresearch.page.FOCUS_ENDER_CHEST.0=将手镜与次元洞相结合，你成功构筑出一枚可撕裂末影裂隙的核心，使你得以远程存取末影箱中的物品。
+ttresearch.page.FOCUS_ENDER_CHEST.ES=将手镜与次元洞相结合，你成功构筑出一枚可撕裂末影裂隙的核心，使你得以远程存取末影箱中的物品。<BR>Shift右键点击末影箱，即可将该核心设定为对应颜色；若Shift右键点击黑曜石，则会将其设定为原版末影存储空间。
 
 # -- CURSED SPIRIT'S BLADE
 ttresearch.name.BLOOD_SWORD=咒灵之剑
@@ -557,18 +557,18 @@ ttresearch.page.ICHOR_SWORD_GEM.1=魂心相当于一次性的生命值。如角�
 
 # -- BOTTOMLESS POUCH
 ttresearch.name.ICHOR_POUCH=无底袋
-ttresearch.lore.ICHOR_POUCH=哈哈，他说袋子底
-ttresearch.page.ICHOR_POUCH.0=通过灌注便携式洞穴核心的魔力，你可以使核心手袋在容纳核心的基础上获得非常大的内部储物空间，用于容纳任意物品。<BR><BR>无底袋内部能容纳超过4个箱子的物品，同时具有普通核心手袋的功能，允许装入其内的核心参与核心切换操作。和储物空间紧缺问题吻别吧。
+ttresearch.lore.ICHOR_POUCH=小心别把它撕破了
+ttresearch.page.ICHOR_POUCH.0=通过用次元洞核心等物品对核心手袋进行注魔，你将其强化为不仅能存放核心，还能收纳任意种类的物品，内部空间宽敞得惊人。<BR><BR>这个升级后的袋子可装下超过四个箱子的内容物，同时仍可像普通核心手袋一样使用，袋中的任意核心都能照常装备到法杖上。就此告别背包不够用的烦恼吧。
 
 # -- BLACK HOLE RING
 ttresearch.name.BLOCK_TALISMAN=黑洞指环
-ttresearch.lore.BLOCK_TALISMAN=头脑所不能承受之压
-ttresearch.page.BLOCK_TALISMAN.0=这枚指环能够被用来压缩放置任意类型的方块。手持它拿着某种方块右击即可建立绑定关系，此后按住右键就能将物品栏中的数量超过一个堆叠的同类方块收诸其内，并会保留至少一个堆叠于物品栏。收入的物品通过右击可以放回物品栏，也可以直接放置在地上。<BR><BR>它最多能容纳超过2百万同类型的方块，这下子不会存在圆石没地方搁的问题了吧。护身符空置时按住shift右击可以切换绑定对象。
+ttresearch.lore.BLOCK_TALISMAN=超乎心智承受的压强
+ttresearch.page.BLOCK_TALISMAN.0=在世界内手持此指环右键点击任意方块，即可将其设为坍缩该类方块。启用后，右击会吸收你物品栏中该方块超出1组的部分，并确保至少保留1组。存储的内容物可通过右击存入任意容器，或像普通方块一样放置到世界中。<BR><BR>它可储存超过20亿个同种方块。看来圆石塞满背包不再是困扰了。如果戒指为空，可潜行右击另一个方块来更改其绑定对象。
 
 # -- WORLDSHAPER'S LOOKING GLASS
-ttresearch.name.PLACEMENT_MIRROR=世界塑造者的观察镜
-ttresearch.lore.PLACEMENT_MIRROR=水银之眼
-ttresearch.page.PLACEMENT_MIRROR.0=通过研究这个世界，你制造出一枚透镜，能够让你使用意念将大量的方块放置到大地上。<BR><BR>拿着这枚透镜右击某种方块就能将其设置成指定方块。对着空气按住shift右击就能切换要放置的方块数量。<BR><BR>放置前会生成预览幻象，右击则会消耗方块将其放置出来，方块的来源既可以是物品栏，也可以是黑洞护身符，只要装有足够数量的指定方块即可。
+ttresearch.name.PLACEMENT_MIRROR=塑世者之鉴
+ttresearch.lore.PLACEMENT_MIRROR=宇宙构造者
+ttresearch.page.PLACEMENT_MIRROR.0=通过研究世界，你打造出了一面玻璃，能借助意念之力在世界中放置大量方块。<BR><BR>手持这面玻璃对着方块潜行右击，即可设定待放置的方块。对空气中潜行右击，可调整它放置的方块数量。<BR><BR>在世界里放置方块时，会显示方块摆放后的虚影预览。右击后，所需方块将从物品栏，或含有该方块的黑洞指环中取出并放置。
 
 # -- WAND FOCUS: SHADOWBEAM
 ttresearch.name.FOCUS_SHADOWBEAM=法杖核心：阴影之束
@@ -624,7 +624,7 @@ ttresearch.page.FIRE_PERDITIO.0=某种宛如解药的火焰。你可以释放这
 ttresearch.name.INFUSED_POTIONS=蕴魔作物
 ttresearch.lore.INFUSED_POTIONS=谁提起的蜜蜂？没人说过蜜蜂。
 ttresearch.page.INFUSED_POTIONS.0=将魔力碎片注入平凡的作物你便能够创造出全新形式的作物。这些种子生长出的作物能够收获许多种类的物品。每种要素都对应诸多不同类型的物品。
-ttresearch.page.INFUSED_POTIONS.1=你只能直接做出元始要素种子，但其他类型的种子可以通过培育得到。当收获成熟作物时，作物含有的魔法物质会残存于土壤中。在残存大量魔法物质的土壤中种植作物，残存要素与新种植作物所含要素会融合，因而生成新类型的蕴魔种子。
+ttresearch.page.INFUSED_POTIONS.1=你只能直接做出元始要素种子，但其他类型的种子可以通过培育得到。当收获成熟作物时，作物含有的魔法物质会残存于土壤中。在残存大量魔法物质的土壤中种植作物，残存要素与新种植作物所含要素会融合，因而生成新类型的注魔种子。
 ttresearch.page.INFUSED_POTIONS.2=培育作物因不同的要素倾向将会受特定效果影响。Terra要素可以增加土壤中魔法物质的残留量。Ignis要素有助于融合要素的形成。Ordo要素增加产量。Perditio要素增加种子掉落量。Aer要素使得作物受其他要素的影响效果更显著。同一株作物受要素影响所产生的倾向不超过50点。
 ttresearch.page.INFUSED_POTIONS.3=有两种方法能够赋予作物元始要素倾向。首先，作物会偶然地受相邻特定要素作物的影响而产生倾向，然而以这种方式同一株植物最多只能增加同种要素倾向5点。
 ttresearch.page.INFUSED_POTIONS.4=另外，作物还会直接抽走临近作物的要素倾向，被抽走要素倾向的作物必须拥有相等或更多的要素倾向点。
@@ -656,5 +656,5 @@ ttwaila.pushingAdultType=推开:成熟体%s
 ttwaila.pushingChildType=推开:幼体%s
 
 # -- NEI
-tt.nei.category.infusedseeds=蕴魔种子掉落
+tt.nei.category.infusedseeds=注魔种子掉落
 tt.nei.chance=掉落概率

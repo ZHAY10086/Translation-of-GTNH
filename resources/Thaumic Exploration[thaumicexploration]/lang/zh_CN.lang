@@ -148,7 +148,7 @@ tile.thaumicexploration:everfullUrn.name=无尽之瓮
 tile.thaumicexploration:everburnUrn.name=永燃之瓮
 tile.thaumicexploration:crucibleSouls.name=灵魂坩埚
 tile.thaumicexploration:replicator.name=奇术复制器
-tile.thaumicexploration:trashJar.name=泯灭之罐
+tile.thaumicexploration:trashJar.name=湮没罐子
 tile.thaumicexploration:soulBrazier.name=灵魂火盆
 tile.boundJar.name=绑定罐子
 tile.boundChest.name=绑定箱子
@@ -178,10 +178,10 @@ tc.research_category.NECROMANCY=死灵学
 tc.research_category.TX=奇术探索
 
 --Oblivion Jar
-te.name.TRASHJAR=泯灭之罐
+te.name.TRASHJAR=湮没罐子
 te.tag.TRASHJAR=源质销毁
-te.text.TRASHJAR.1=尽管虚空罐子在大量消除某种源质时很有用，多数情况下你的注魔室总是溢满了多种源质。与其浪费时间给每种要素准备一个虚空罐子，你觉得还有更简单的解决方法。显然这个方法就是使用泯灭之罐。<BR><BR>虽然比起作为原料的虚空罐子和守卫着玻璃要昂贵些，但一个管道系统中仅需一个泯灭之罐就可以处理所有过剩的源质。它会像盛满的虚空罐子一样消除所有进入其中的源质。
-te.text.TRASHJAR.2=泯灭之罐的吸力在所有罐子中是最弱的，这意味着它只会接受那些无处可去的源质。魔像也能与它交互，前提是他们找不到其它能放入他们所带源质的罐子。
+te.text.TRASHJAR.1=尽管虚空罐子在大量消除某种源质时很有用，多数情况下你的注魔室总是溢满了多种源质。与其浪费时间给每种要素准备一个虚空罐子，你觉得还有更简单的解决方法。显然这个方法就是使用湮没罐子。<BR><BR>虽然比起作为原料的虚空罐子和结界玻璃要昂贵些，但一个管道系统中仅需一个湮没罐子就可以处理所有过剩的源质。它会像盛满的虚空罐子一样消除所有进入其中的源质。
+te.text.TRASHJAR.2=湮没罐子的吸力在所有罐子中是最弱的，这意味着它只会接受那些无处可去的源质。魔像也能与它交互，前提是他们找不到其它能放入他们所带源质的罐子。
 
 --Soul Brazier
 te.name.SOULBRAZIER=灵魂火盆

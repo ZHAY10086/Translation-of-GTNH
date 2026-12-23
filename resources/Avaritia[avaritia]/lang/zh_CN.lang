@@ -65,9 +65,9 @@ tile.neutronium_compressor.name=中子素压缩机
 tile.infinitato.name=无尽小土豆
 tile.alfheim_deadrock0.name=死岩
 tile.alfheim_deadrock1.name=死岩砖
-tile.alfheim_deadrock2.name=苔死岩砖
-tile.alfheim_deadrock3.name=裂死岩砖
-tile.alfheim_deadrock4.name=錾制死岩砖
+tile.alfheim_deadrock2.name=覆苔死岩砖
+tile.alfheim_deadrock3.name=裂纹死岩砖
+tile.alfheim_deadrock4.name=雕纹死岩砖
 tile.cluster_opener.name=物质团解压器
 #
 # Tooltips

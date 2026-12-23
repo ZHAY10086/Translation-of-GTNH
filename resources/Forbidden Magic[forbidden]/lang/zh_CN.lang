@@ -52,7 +52,7 @@ item.Crystalwell.name=水晶抄写工具
 item.Primewell.name=元始抄写工具
 item.RidingCrop.name=马鞭作物
 item.BoundShears.name=绑定剪刀
-item.BloodRapier.name=血鸮西洋剑
+item.BloodRapier.name=夜鸮刺剑
 item.Boundwell.name=绑定抄写工具
 item.SubCollar.name=苦痛项圈
 item.RingNutrition.name=滋养指环
@@ -218,7 +218,7 @@ forbidden.research_page.ROD_infernal.2=这柄法杖还附加一些针对下界�
 #
 forbidden.research_name.ROD_profane=渎神杖柄
 forbidden.research_text.ROD_profane=在虚线上签名（照单全收）
-forbidden.research_page.ROD_profane.1=众所周知，怪异的村民会售卖这些雕刻着亵渎神灵符号的木制魔杖。渎神魔杖自身的Vis存储相当平庸，但它们似乎能够很快地从一个看不见的来源重新充能。<BR><BR>魔杖上的符文又是会变换和流血，而魔杖自身偶尔会细语恶魔的契约并唆使卑鄙的行为。<BR><BR>不建议长时间使用它。
+forbidden.research_page.ROD_profane.1=众所周知，怪异的村民会售卖这些纹刻着亵渎神灵符号的木制魔杖。渎神法杖自身的Vis存储相当平庸，但它们似乎能够很快地从一个看不见的来源重新充能。<BR><BR>法杖上的符文又是会变换和流血，而法杖自身偶尔会细语恶魔的契约并唆使卑鄙的行为。<BR><BR>不建议长时间使用它。
 #
 forbidden.research_name.ROD_soul=异域杖柄
 forbidden.research_text.ROD_soul=堕落Vis容器
@@ -287,10 +287,10 @@ forbidden.research_page.WRATHCAGE.1=有时候，小打小杀就是不够。诚�
 forbidden.research_page.WRATHCAGE.2=然而，你无法复制天然刷怪笼无限刷怪的特性。每诞下一只生物都会让暴怒笼子消耗一点点用管道导入其内的源质。依据对应生物的不同，暴怒之笼需要不同类型的源质。抑或你可以导入Ira源质来作为燃料。也可以使用Desidia来实现另外一些功能。<BR><BR>拿着妖魔之叉右键暴怒之笼，能够循环切换其使用的燃料类型，切换它抽取哪一种源质。
 forbidden.research_page.WRATHCAGE.3=要使暴怒之笼与某种指定生物绑定，可以使用留影水晶右击笼子。携带空白留影水晶用妖魔之叉杀死生物能够将生物的信息烙印到水晶之中。
 #
-forbidden.research_name.FORK=妖魔之叉
-forbidden.research_text.FORK=奥术匠人之工具
-forbidden.research_page.FORK.1=你制造出一柄工具用以捣鼓数种炼狱装置。石英支撑的叉尖让妖魔之叉能够同奥术能量相谐振。<BR><BR>除了能用以调整设备，妖魔之叉用来做实用武器亦不错。<BR><BR>当你解锁了更多研究后下面几页会出现更重要的信息。
-forbidden.research_page.FORK.wc=如果用妖魔之叉杀死支持的生物类型时物品栏内有空白留影水晶，那么这种生物就会被烙印到水晶中。留影水晶可以用于暴怒之笼，以绑定某种怪物。<BR><BR>这柄叉子还能用来设置暴怒之笼使用哪种源质作为燃料。只需拿着妖魔之叉右键暴怒之笼，就能在三种不同的燃料类型中切换。
+forbidden.research_name.FORK=恶魔学者之叉
+forbidden.research_text.FORK=奥术调校工具
+forbidden.research_page.FORK.1=你制造了一件工具，可帮助你摆弄各种炼狱装置。恶魔学者之叉上的石英叉齿使其能够与奥术能量调谐。<BR><BR>除了用于调校设备外，这把叉子也可作为实用的武器。<BR><BR>随着你解锁更多研究，更多信息应会出现在后续页面中。
+forbidden.research_page.FORK.wc=如果恶魔学者之叉用于击杀兼容的生物，且你的物品栏中有空白印刻水晶，它便会将印记刻入水晶。随后可使用已印刻水晶将暴怒之笼调谐至该怪物。<BR><BR>这把叉子还可用于调整暴怒之笼使用哪种源质作为燃料。只需用恶魔学者之叉右击暴怒之笼，即可在三种不同燃料类型之间循环切换。
 #
 forbidden.research_name.MORPHTOOLS=避役工具
 forbidden.research_text.MORPHTOOLS=对此有对应的魔咒……
@@ -350,59 +350,59 @@ forbidden.research_text.BLOODWELL=“就算要了我的命，我也要完成这�
 forbidden.research_page.BLOODWELL.1=没有什么比研究中途不得不停下来补充墨水瓶更令人沮丧的了。有时，你是如此迫切地想要完成研究，以至于宁愿用自己的血当墨水，也不愿停下来去找补充品。<BR><BR>血腥抄写工具会从主人网络中的LP补充墨水，每点消耗25 LP。此能力需要人类的体温来激活，要求你将工具从研究台上取下，但无需真正离开研究区域。
 #
 forbidden.research_name.ELDRITCHORB=邪术鲜血宝珠
-forbidden.research_text.ELDRITCHORB=噬灵者的宝珠
-forbidden.research_page.ELDRITCHORB.1=即便是神也不敢遥望的星隙之间，奇怪的低语吐诉着黑暗之力。不管其所说是否属实，它让你清楚这些空间能被注入许多东西。<BR><BR>通过给一个鲜血宝珠注入虚空之力，塑以奥术之形，你创造出了一个能储存巨量生命能量的宝珠。足足有80,000,000 LP的储量。将生命能量存于不受欧几里得几何所局限的空间之内是不可能出错的！
+forbidden.research_text.ELDRITCHORB=食魂者的宝珠
+forbidden.research_page.ELDRITCHORB.1=奇异的低语诉说着群星之间的空间中蕴含着力量与暗能，那里连诸神都不敢注视。无论这些低语是否属实，事实证明，那些空间里能塞下许多东西。<BR><BR>通过向鲜血宝珠注入虚空精华与奥术几何结构，你创造出了能够储存巨量生命能量的宝珠。准确地说，是80,000,000 LP。将生命能量储存在不受欧几里得几何约束的空间里，怎么可能出错！
 #
-forbidden.research_name.BLOODRAPIER=血鸮西洋剑
-forbidden.research_text.BLOODRAPIER=血魔法的克星
-forbidden.research_page.BLOODRAPIER.1=还有何物比嗜血成性的血魔法师更加凶险？ 只要对方有着充足的生命源质，就极难穿透他们的防御。<BR><BR>但现在不同了。<BR><BR>有了血鸮西洋剑，只要击打某人，就能从其灵魂网络中直接抽取LP并封存起来，使得他们一时半会儿无法回复LP。或许造成的物理伤害不高，但对血魔法师来说这却是不小的损伤。
+forbidden.research_name.BLOODRAPIER=夜鸮刺剑
+forbidden.research_text.BLOODRAPIER=血魔法克星
+forbidden.research_page.BLOODRAPIER.1=没有什么比饱饮生命源质的血法师更为危险了。只要他们尚存足够的生命能量，便几乎没有什么能击穿他们的防御。<BR><BR>直到现在。<BR><BR>夜鸮刺剑在击中目标时，会直接从其灵魂网络中汲取生命能量LP，并将其封印，使其在一段时间内无法再获取任何LP。它或许造不成多少物理伤害，但对血法师而言，却是一记形而上的重击。
 #
 forbidden.research_name.CRYSTALWELL=水晶抄写工具
-forbidden.research_text.CRYSTALWELL=奥术研究授权
-forbidden.research_page.CRYSTALWELL.1=将元素碎片与你的魔瓶融合会出现有趣的效果。看起来，用水晶抄写工具书写的时候会吸收到知识。当墨水耗尽时，你可以拿起水晶抄写工具右键，吸收到的这些知识就会转变成一些研究点供你使用。遗憾的是，这会耗尽这个小玩意儿上附带的魔力，使得它又变回普通的抄写工具。
-forbidden.research_page.CRYSTALWELL.1b=Research can get boring and tedious sometimes.There's only so many hours you can spend taking apart bits of cobblestone in the sad hope of finding esoteric insights before you start considering a change in careers.<BR><BR>Thankfully,you've devised a way to expedite the process.The Crystal Scribing Tools contain a small pool of esoteric knowledge which will slowly be transferred into your mind as you carry them around.<BR><BR>Your chakras are going to be SO aligned!
+forbidden.research_text.CRYSTALWELL=奥术研究资助
+forbidden.research_page.CRYSTALWELL.1=将元素碎片与你的墨水瓶结合会产生一些有趣的效果。水晶抄写工具似乎会在你用它们书写时吸收知识。一旦墨水耗尽，你就可以手持工具右键点击来吸收这些知识，获得少量研究点。遗憾的是，这会烧坏工具，使其重新变回普通的抄写工具。
+forbidden.research_page.CRYSTALWELL.1b=研究有时会变得枯燥而乏味。你能花上无数个小时拆解圆石，满怀可悲地期待发现深奥见解，直到你开始考虑转行为止。<BR><BR>值得庆幸的是，你已经想出了加快这一过程的办法。水晶抄写工具内含一小池深奥知识，当你随身携带它们时，这些知识会慢慢转移到你的脑海中。<BR><BR>保准让你脉轮通畅！
 #
 forbidden.research_name.PRIMEWELL=元始抄写工具
-forbidden.research_text.PRIMEWELL=超一流的正确选择
-forbidden.research_page.PRIMEWELL.1=你学到了一些人类不曾知晓的东西，看到了人类不曾看到的东西，并来到了人类不曾涉足的领域。<BR><BR>这些不寻常的经历教会了你一种新的装填墨水的方式。<BR><BR>利用元始珍珠的非凡性质，你可以制造出一些永不耗尽的抄写工具。纵使有黑暗且冷酷的时间终结，纵使有百万之恒星的瞬间爆炸，元始抄写工具将始终向前记录着一切。
+forbidden.research_text.PRIMEWELL=炫耀资本
+forbidden.research_page.PRIMEWELL.1=你学会了人类本不该知道的事，看见了人类本不该看见的东西，也去过人类本不该去的地方。<BR><BR>这些经历教会你的，是如何装填墨水瓶。<BR><BR>利用元始珍珠的奇异特性，你可以制造一套永不枯竭的抄写工具。即便在时间的冰冷黑暗尽头，当亿万星辰的光芒都已熄灭，元始抄写工具仍会随时准备继续书写。
 #
 forbidden.research_name.RIDINGCROP=马鞭作物
 forbidden.research_text.RIDINGCROP=鞭策之痛
-forbidden.research_page.RIDINGCROP.1=马鞭，顾名思义，是一种让坐骑跑得更快的工具。手持马鞭骑着马匹或其他坐骑时右击，会让坐骑感到一阵疼痛，鞭策它加速奔跑一阵儿。<BR><BR>当然你也可以用这个鞭子抽打其他生物，但到底你被什么念头占据了身体才会那样子啊？
+forbidden.research_page.RIDINGCROP.1=马鞭，顾名思义，是一种用来促使坐骑移动得更快的工具。骑乘马匹或其他坐骑时，手持它右键点击，会给坐骑带来一阵迅速的痛感，使其短时间内移动得更快。<BR><BR>你也可以用马鞭击打其他生物，但究竟是什么驱使你去做这种事呢？
 #
 forbidden.research_name.HELLFIRE=地狱火领主
 forbidden.research_text.HELLFIRE=从此势不可挡
-forbidden.research_page.HELLFIRE.1=身陷下界是最糟糕的体验。当你克服了你所需要克服的重重困难，终于就要能回到家园的时候，一些愚蠢的幽魂却打算耀武扬威地对你轰炸一通，以至于传送门都被关掉了。当然，若随身携带着打火石再重新修好也并不费事，但谁会一直随身带这些玩意儿？<BR><BR>你研究出一种利用法杖中的Vis点燃某些材料的方法。手持未安装核心的法杖，右击下界岩或黑曜石的上方，就会消耗法杖中的一些Ignis Vis并点燃一团火焰。
+forbidden.research_page.HELLFIRE.1=被困在下界是最糟糕的事。你费尽心机拿到了所需之物，但还没等你回家，某个愚蠢的恶魂就炸毁了传送门，扫了你的兴。当然，带上打火石可以解决这个问题，但谁会真的随身带着那些东西呢？<BR><BR>你发现了一种使用法杖中的Vis点燃特定材料的方法。手中拿着未安装核心的法杖，右击下界岩或黑曜石的顶部，即可消耗法杖中的一些Ignis点燃火焰。
 #
 forbidden.research_name.EUCLIDAISY=欧氏菊
 forbidden.research_text.EUCLIDAISY=俺の嫁，以月亮的名义，能量超⑨千！我反正信了！
 forbidden.research_page.EUCLIDAISY.1=空灵精粹是获取稀有Auram源质的极佳来源。可惜的是，它们非常难以获得。游灵并不常见，而稍有自尊的奇术使也不愿屈尊去砸开节点。<BR><BR>通过将奇术与树篱魔法结合，你创造出一种能够利用Mana撕裂现实结构的花朵。这道裂口并不足以稳定形成节点，但能维持足够长的时间，落下一缕游丝般的精粹。对花朵施加红石信号会使其停止运作。
 #
 forbidden.research_name.WHISPERWEED=细语草
-forbidden.research_text.WHISPERWEED=这是外号，不是替身
-forbidden.research_page.WHISPERWEED.1=相比于为了研究忙得团团转，一位奇术使其实应该去做一些更好的事情。为了拯救你那些浪费在乱七八糟的事情上的时间，你创造了一种花，它可以触碰到宇宙中那超自然的源流。拥有魔力的细语草会消耗Mana，将细碎的奥术知识低声地告诉在一旁聆听的人。<BR><BR>然而，长期暴露在它超自然的咕哝下也许会对你的心理造成负面影响……
+forbidden.research_text.WHISPERWEED=要配音，不要字幕
+forbidden.research_page.WHISPERWEED.1=忙碌的奇术使有比在野外四处奔波研究事物更重要的事要做。为了省下你数小时拆解成堆圆石的功夫，你创造出了一种与宇宙超自然流动相接触的花。细语草是一种魔法植物，它会利用Mana向附近的人低声吐露零碎的奥术知识。<BR><BR>不过，长时间暴露在它那超凡的低语中，可能会对你的精神产生负面影响……
 #
 forbidden.research_name.TAINTHISTLE=腐化蓟
-forbidden.research_text.TAINTHISTLE=它不会扫荡干净你的空百奇盒子的
-forbidden.research_page.TAINTHISTLE.1=在你的指尖拥有无尽的魔法时，像是清理你实验室地板上的咒波黏浆这样的零活就显得有些卑贱了。<BR><BR>幸运的是，现在你找到了一位可以帮你扫地的助手。腐化蓟将会吃掉它附近所有的咒波黏浆和瓦斯，并以此来产生Mana。
+forbidden.research_text.TAINTHISTLE=它可不会帮你收拾空空的百奇盒
+forbidden.research_page.TAINTHISTLE.1=当你指尖掌握着无尽的奥术力量时，像擦洗实验室地板上的咒波黏液这种小事，似乎就配不上你了。<BR><BR>幸运的是，现在你有了一个帮你打扫的助手。腐化蓟会吸走附近的咒波黏液或瓦斯，并用它们生成魔力。
 #
 forbidden.research_name.SUBCOLLAR=苦痛项圈
 forbidden.research_text.SUBCOLLAR=痛苦与魔法
-forbidden.research_page.SUBCOLLAR.1=有时，人类只是想受到伤害。尤其是在有好处的时候……<BR><BR>苦痛项圈拥有作为一个魔力储存护身符的所有能力，但它会在你受到伤害时产生一定量Vis。你受到的伤害越多，产生的Vis就越多。
+forbidden.research_page.SUBCOLLAR.1=有时候，人们就是想受伤。尤其是当这样做有好处的时候……<BR><BR>苦痛项圈拥有Vis储存护身符的全部功能，并且有一个额外好处：每当你受到伤害时，它都会产生Vis。你受伤越多，它产生的Vis就越多。
 #
 forbidden.research_name.CONSUMPTIONCINCTURE=饕餮腰带
-forbidden.research_text.CONSUMPTIONCINCTURE=节食，是弱者才会做的事
-forbidden.research_page.CONSUMPTIONCINCTURE.1=最近，你总觉得腰带有点紧。你试着换了几条更大的，可它们准是哪里出了问题，怎么每条洗过之后都像是缩水了？一天夜里，你正吃着宵夜，忽然灵光一闪：何不做一条能让自己放开胃口的腰带？<BR><BR>戴上饕餮腰带，你就能一口吞下食物，转眼喝完饮料和药水。更妙的是，哪怕你的胃已经抗议道一口也塞不下了，你居然总能腾出地方再吃点。<BR><BR>多吃一小份甜点，能有什么坏处呢？
+forbidden.research_text.CONSUMPTIONCINCTURE=节食是弱者的选择
+forbidden.research_page.CONSUMPTIONCINCTURE.1=最近你的腰带感觉紧了不少。你试过换更大的，但那些腰带肯定有问题，因为它们一洗就好像都缩水了。在享用夜宵时，你突然想明白了解决办法：做一条不是束缚食欲，而是促进食欲的腰带。<BR><BR>佩戴时，饕餮腰带能让你瞬间吞下食物，一饮而尽饮料和药水。更妙的是，即使你的胃坚称自己再也吃不下任何东西，你也总能神奇地腾出空间再来一些。<BR><BR>多吃份甜点能有什么坏处呢。
 #
 # Lexicon
 forbidden.lexicon.euclidaisy=欧氏菊
-forbidden.lexicon.euclidaisy.0=那古怪的粉红色&1欧氏菊&0十分不可 思议.它耗费大量魔力变幻出 一些看来只有奇术使用得着的 空灵精粹.<br>这种手法似乎并非寻常的知识. 试试查阅奇术秘典?
+forbidden.lexicon.euclidaisy.0=这株诡异的粉色&1欧氏菊&0实乃一种奇物。它会消耗大量Mana，凝结出某种似乎唯有奇术使才用得上的空灵物质。<br>&o它可不会火爆术。&r
 forbidden.lexicon.whisperweed=细语草
-forbidden.lexicon.whisperweed.0=&1细语草&0是种不开心的植物,它 总是会向那些愿意聆听的人 倾吐秘密.关于这个植物似乎 并没有什么要说的,因为那些 秘密和植物学的联系不大.<br>&o比万事通知道的秘密还要多&r
+forbidden.lexicon.whisperweed.0=这株令人不快的&1细语草&0会向任何愿意倾听的人耳边呢喃秘密。这株植物似乎并无多大用处，毕竟那些秘密甚至和植物学毫无关系。<br>&o秘密比万事通还多。&r
 forbidden.lexicon.tainthistle=腐化蓟
-forbidden.lexicon.tainthistle.0=那令人厌恶的&1腐化蓟&0原本是 生长于魔法实验后产生的腐化 物质中的植物.它会消灭掉它 能找到的一切物质,并试图 转化为Mana.因为植物学是 一项环境友好型的业务,所以 这里也没什么可以多说的.<br>&o比Spirit Vine更具有入侵性&r
+forbidden.lexicon.tainthistle.0=令人作呕的&1腐化蓟&0以魔法实验排出的腐化废料为食。它会吸取所能找到的任何此类物质，并试图将其转化为Mana。鉴于植物学是一门环境友好的学科，它似乎也并无多大用处。<br>&o比灵藤更具侵扰性。&r
 forbidden.lexicon.bloodthorn=血荆棘
-forbidden.lexicon.bloodthorn.0=源自一些令人作呕并且极度 扭曲的血魔法师的实验,  &1血荆棘&0是一种奇术红色花朵,  长期浸泡于血液之中,直到它 发展出了吞噬一切生命力的 特性.它会消耗魔力并对周围 的所有与炼金术不相配的生物 施加以极高级别的虚弱.<br>&o崖昆(Yakone)的遗产&r
+forbidden.lexicon.bloodthorn.0=源自一些令人作呕并且极度 扭曲的血魔法师的实验,  &1血荆棘&0是一种奇术红色花朵,  长期浸泡于血液之中,直到它 发展出了吞噬一切生命力的 特性.它会消耗魔力并对周围 的所有与炼金术不相配的生物 施加以极高级别的虚弱.<br>&o崖昆(Yakone)的遗产&r<br><br>作为某位病态、扭曲的血魔法师的实验产物，&1血荆棘&0是一株浸泡于鲜血之中、直至对万物生机产生嗜好的赤红神秘花卉。它会消耗Mana，向周遭生物施加常规炼金术望尘莫及的极重度虚弱效果。<br>&o崖昆的遗产。&r
 
 # Rituals
-ritual.SpiteSanity.name=暂抑扭曲
+ritual.SpiteSanity.name=缓发癫狂之辩
