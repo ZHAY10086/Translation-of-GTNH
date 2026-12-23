@@ -10182,7 +10182,7 @@ betterquesting.questline.AAAAAAAAAAAAAAAAAAAAIw.name=应用能源
 betterquesting.questline.AAAAAAAAAAAAAAAAAAAAIw.desc=AE2的重点是如何建立一个紧凑、方便、可无限扩展的，被我们称之为ME网络的超级存储系统。 它同样能实现各种自动化，如果你的目标是毕业的话，AE是必不可少的。
 
 # Quest: 1024k Essentia Component
-betterquesting.quest.-IWmYEgKSGi0M7rtP59zaw.name=1024k-ME源质存储元件
+betterquesting.quest.-IWmYEgKSGi0M7rtP59zaw.name=1024k ME源质存储元件
 betterquesting.quest.-IWmYEgKSGi0M7rtP59zaw.desc=与1k存储元件一样。
 
 # Quest: AE Tier 2 Fluid Storage
@@ -10202,7 +10202,7 @@ betterquesting.quest.5ObFHI5BQ5Oxv0yca7morA.name=需要更多信息？
 betterquesting.quest.5ObFHI5BQ5Oxv0yca7morA.desc=为你准备的全新工具，我的老伙计。%n%n这个小玩意有着比它普通版本更大的卡槽位置，还能显示更详细的网络存储相关信息。%n%n在GUI内点击左侧存储组件图标可以在“物品""流体”和“源质”之间切换展示相关信息。%n%n[warn]NOTE:%n|  单位  |      范围   |%n|    B   |    0~2^10   |%n|   KB   | 2^10~2^20 |%n|   MB   | 2^20~2^30 |%n|   GB   | 2^30~2^40 |%n|   TB   | 2^40~2^50 |%n|   PB   | 2^50~2^60 |%n|   EB   | 2^60~2^70 |%n|   ZB   | 2^70~2^80 |%n|   YB   | 2^80~2^90 |%n|   BB   | 大于 2^90  |[/warn]
 
 # Quest: 16384k Fluid Component
-betterquesting.quest.5PUj-2T3QZOIq4a33qGXlA.name=16384K-ME流体存储组件
+betterquesting.quest.5PUj-2T3QZOIq4a33qGXlA.name=16384K ME流体存储组件
 betterquesting.quest.5PUj-2T3QZOIq4a33qGXlA.desc=最后一个（到目前为止）
 
 # Quest: Pattern Repeater
@@ -10222,7 +10222,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAsw.name=得找到它们
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAsw.desc=地表上有很多陨石，但地下有更多。为了找到这些陨石，你需要一个陨石罗盘。但陨石罗盘只会告诉你当前区块里有一颗陨石，而用你古老的寻矿魔杖，你可以更准确地知道陨石藏在哪里。%n%n想要获知AE2的更多细节，访问 [url]https://wiki.gtnewhorizons.com/wiki/Applied_Energistics_2[/url].
 
 # Quest: 16k Item Storage Cell
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAtA.name=16K-ME存储单元
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAtA.name=16K ME存储单元
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAtA.desc=一个中型存储单元。拥有16,384字节的存储空间。16,384字节可以容纳2,032组单一物品或者63种合计1,040组的不同物品。16K存储单元每存储一类物品需要消耗128字节的存储空间。%n%n存储单元需要和ME驱动器或者ME箱子搭配使用，这个组件将以1.5AE/t的速度消耗能源。%n%n你可以将组件内的所有物品全部取出后，手持存储元件按住SHIFT右击，或者在合成栏里面将它拆分成存储组件和存储外壳。
 
 # Quest: Fluix Crystals
@@ -10282,7 +10282,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAE5g.name=16K合成存储器
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAE5g.desc=合成处理单元的组成部分，可以提供16,384字节的存储空间。
 
 # Quest: 64k Item Storage Cell
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAE5w.name=64K-ME存储单元
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAE5w.name=64K ME存储单元
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAE5w.desc=相对而言最大的存储单元。拥有65,536字节的存储空间。65,536字节可以容纳8,128组单一物品或者63种合计4,160组的不同物品。64K存储单元每存储一类物品需要消耗512字节的存储空间。%n%n放入ME驱动器或者ME箱子中时，它会消耗2AE/t。
 
 # Quest: 64k Component
@@ -10382,11 +10382,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFIA.name=自动合成
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFIA.desc=这是合成处理单元的组成部分之一，这个特殊的方块并没有提供合成处理单元的功能，但是可以作为一个“填充”块存在。 并且也是制造合成监视器、并行处理器和不同规格的合成存储器的基础组件。
 
 # Quest: 1k Item Storage Cell
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFIQ.name=1k-ME存储元件
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFIQ.name=1k ME存储元件
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFIQ.desc=最低等级的存储元件，它拥有1,024字节的存储空间，可以容纳127组单一物品或者63种合计65组的不同物品。1K存储元件每存储一类物品需要消耗8字节的存储空间。%n%n存储元件需要和ME驱动器或者ME箱子搭配使用，这个元件将以0.5AE/t的速度消耗能源。%n%n你可以在取出存储元件内的所有物品后，手持存储元件按住SHIFT右击，或者在合成栏里面将它拆分成存储组件和存储外壳。%n%n此外，你可以在元件工作台中格式化存储元件。
 
 # Quest: 1k Component
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFIg.name=1k-ME存储组件
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFIg.name=1k ME存储组件
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFIg.desc=最小的存储组件，用来制作1K的存储元件，或者作为4K存储组件的零件。 你可以通过清空1K ME存储元件内的数据来回收1K存储单元，手持清空后的1K ME存储元件按住SHIFT右键。
 
 # Quest: 1k Crafting Storage
@@ -10394,11 +10394,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFIw.name=1K合成存储器
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFIw.desc=合成处理单元的组成部分，可以提供1024字节的存储空间。%n%n合成存储器是合成处理单元中唯一不可缺少的组件。每一个合成处理单元都可以完成独立的合成工作（而不是同一个合成工作的子任务）。合成工作包含的所有配方所需的物品越多，你就需要越多的合成存储器。使用一个大容量合成存储器配上一堆小容量的可能是个不错的主意，但要记得当你下单合成时，系统会尝试优先使用最大的那个合成存储器。合成卡请求合成也会用到合成处理单元。所以如果要大量使用合成卡的话，你需要数个独立的合成处理单元。一个合成处理单元多方块结构不论有多大，都只要一个频道。合成处理单元只有为长方体时才能成型。
 
 # Quest: 4k Item Storage Cell
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFJA.name=4K-ME存储单元
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFJA.name=4K ME存储单元
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFJA.desc=第二层的存储单元。拥有4,096字节的存储空间。4,096字节可以容纳508组单一物品或者63种合计260组的不同物品。4K存储单元每存储一类物品需要消耗32字节的存储空间。%n%n存储单元需要和ME驱动器或者ME箱子搭配使用，这个组件将以1AE/t的速度消耗能源。%n%n你可以将组件内的所有物品全部取出后，手持存储元件按住SHIFT右击，或者在合成栏里面将它拆分成存储组件和存储外壳。
 
 # Quest: 4k Component
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFJQ.name=4K-ME存储组件
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFJQ.name=4K ME存储组件
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFJQ.desc=第二小的存储组件，用来制作4K的存储元件，或者作为16K存储组件的零件。 你可以通过清空4K ME存储元件内的数据来回收4K存储单元，手持清空后的4K ME存储元件按住SHIFT右键。
 
 # Quest: 4k Crafting Storage
@@ -10559,38 +10559,38 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ9Q.desc=当魔像在无线范围内时�
 
 # Quest: AE Tier 3 Item Storage
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJnw.name=3阶AE存储
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJnw.desc=这是256K和1024K-ME存储组件所需的3阶物品处理器。 在IV阶段你就能制造它了。%n%n这些存储组件需要结合高级存储外壳才可以投入使用。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJnw.desc=这是256K和1024K ME存储组件所需的3阶物品处理器。 在IV阶段你就能制造它了。%n%n这些存储组件需要结合高级存储外壳才可以投入使用。
 
 # Quest: 256k Component
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJoA.name=256K-ME存储组件
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJoA.name=256K ME存储组件
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJoA.desc=这种组件与之前的组件没什么区别，所不同的是，当将其装入高级存储外壳制成元件后，它能装下更多的东西。
 
 # Quest: 1024k Component
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJoQ.name=1024K-ME存储组件
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJoQ.name=1024K ME存储组件
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJoQ.desc=这种组件与之前的组件没什么区别，所不同的是，当将其装入高级存储外壳制成元件后，它能装下更多的东西。
 
 # Quest: 4096k Component
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJog.name=4096K-ME存储组件
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJog.name=4096K ME存储组件
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJog.desc=这种组件与之前的组件没什么区别，所不同的是，当将其装入高级存储外壳制成元件后，它能装下更多的东西。
 
 # Quest: 16384k Component
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJow.name=16384K-ME存储组件
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJow.name=16384K ME存储组件
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJow.desc=在ExtraCells时代最高级的组件。 现在我们添加了更多！
 
 # Quest: 256k Item Storage Cell
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJpA.name=256k-ME存储元件
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJpA.name=256k ME存储元件
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJpA.desc=更大。
 
 # Quest: 1024k Item Storage Cell
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJpQ.name=1024K-ME存储元件
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJpQ.name=1024K ME存储元件
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJpQ.desc=更更大。
 
 # Quest: 4096k Item Storage Cell
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJpg.name=4096K-ME存储元件
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJpg.name=4096K ME存储元件
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJpg.desc=你还在期待什么？ 更更更大。
 
 # Quest: 16384k Item Storage Cell
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJpw.name=16384K-ME存储元件
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJpw.name=16384K ME存储元件
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJpw.desc=它的材质看起来很花哨，不过它的确能够存储巨量物品。 它能存下133,169,152个单一种类物品，这个数字与量子箱-I一致。 要是你对这玩意还不满意的话，那就用更高级的量子箱配合存储总线吧。
 
 # Quest: 256k Crafting Storage
@@ -10611,42 +10611,42 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJqw.desc=构建合成CPU的组件，可�
 
 # Quest: AE Tier 4 Item Storage
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJrA.name=4阶AE存储
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJrA.desc=这是4096K和16384K-ME存储组件所需的4阶物品处理器。 你得进入LuV阶段才能制造它们。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJrA.desc=这是4096K和16384K ME存储组件所需的4阶物品处理器。 你得进入LuV阶段才能制造它们。
 
 # Quest: AE Tier 1 Fluid Storage
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJrQ.name=1阶AE流体存储
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJrQ.desc=这是1K、4K、16K和64K-ME流体存储元件所需的1阶流体处理器。另外，它还可以用于合成二合一接口以及其它AE2FC的有用工具，比如ME请求器。%n%n还不想丢掉你一直在用的超级缸？ 那就给它们装上流体存储总线来代替流体元件吧。 超级缸每升一级容量变为2倍，但ME流体存储元件每升一级容量会翻4倍，还比超级缸要便宜！ 不过直接用低等级的流体存储元件的话，可能不太划算。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJrQ.desc=这是1K、4K、16K和64K ME流体存储元件所需的1阶流体处理器。另外，它还可以用于合成二合一接口以及其它AE2FC的有用工具，比如ME请求器。%n%n还不想丢掉你一直在用的超级缸？ 那就给它们装上流体存储总线来代替流体元件吧。 超级缸每升一级容量变为2倍，但ME流体存储元件每升一级容量会翻4倍，还比超级缸要便宜！ 不过直接用低等级的流体存储元件的话，可能不太划算。
 
 # Quest: 1k Fluid Component
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJrg.name=1K-ME流体存储组件
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJrg.name=1K ME流体存储组件
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJrg.desc=这些流体存储组件的作用与物品版本差不多，不过存储的是流体。
 
 # Quest: 4k Fluid Component
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJrw.name=4K-ME流体存储组件
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJrw.name=4K ME流体存储组件
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJrw.desc=与1k容量的版本功能一样。
 
 # Quest: 16k Fluid Component
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJsA.name=16K-ME流体存储组件
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJsA.name=16K ME流体存储组件
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJsA.desc=与1k容量的版本功能一样。
 
 # Quest: 64k Fluid Component
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJsQ.name=64K-ME流体存储组件
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJsQ.name=64K ME流体存储组件
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJsQ.desc=与1k容量的版本功能一样。
 
 # Quest: 1k Fluid Storage Cell
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJsg.name=1k-ME流体存储元件
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJsg.name=1k ME流体存储元件
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJsg.desc=与物品元件不同，这些流体存储元件每个只能存储一种流体。这个能存超过2ML的流体。另外还有一个可以存储五种不同流体的版本，但它需要钨钢。你可以在终端中查看存储的流体。
 
 # Quest: 4k Fluid Storage Cell
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJsw.name=4K-ME流体存储元件
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJsw.name=4K ME流体存储元件
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJsw.desc=它们能存储超过8ML的1种流体。
 
 # Quest: 16k Fluid Storage Cell
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJtA.name=16K-ME流体存储元件
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJtA.name=16K ME流体存储元件
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJtA.desc=它们能存储超过32ML的单种流体。相当于一个超级缸IV!
 
 # Quest: 64k Fluid Storage Cell
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJtQ.name=64K-ME流体存储元件
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJtQ.name=64K ME流体存储元件
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJtQ.desc=它们能存储超过128ML的单种流体。
 
 # Quest: Housing for Advanced Components
@@ -10654,27 +10654,27 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJtw.name=高级存储外壳
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJtw.desc=高阶存储组件需要使用此外壳才能制成可用的元件。
 
 # Quest: 256k Fluid Component
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJuQ.name=256K-ME流体存储组件
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJuQ.name=256K ME流体存储组件
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJuQ.desc=与1k容量的版本功能一样。
 
 # Quest: 1024k Fluid Component
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJug.name=1024K-ME流体存储组件
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJug.name=1024K ME流体存储组件
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJug.desc=与1k容量的版本功能一样。
 
 # Quest: 4096k Fluid Component
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJuw.name=4096K-ME流体存储组件
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJuw.name=4096K ME流体存储组件
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJuw.desc=又来一个。
 
 # Quest: 256k Fluid Storage Cell
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJvA.name=256k-ME流体存储元件
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJvA.name=256k ME流体存储元件
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJvA.desc=它们能存储512ML的单种流体。比一个量子缸III多一点。
 
 # Quest: 1024k Fluid Storage Cell
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJvQ.name=1024K-ME流体存储元件
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJvQ.name=1024K ME流体存储元件
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJvQ.desc=它们能存储超过2GL的单种流体。比一个量子缸V多一点。
 
 # Quest: 4096k Fluid Storage Cell
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJvg.name=4096K-ME流体存储元件
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJvg.name=4096K ME流体存储元件
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJvg.desc=它能存储超过8GL的流体。
 
 # Quest: AE Essentia Storage
@@ -10686,35 +10686,35 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJwA.name=ME源质存储外壳
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJwA.desc=这是数字化存储的源质版本，可以用于在你的网络中存储源质。
 
 # Quest: 1k Essentia Component
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJwQ.name=1K-ME源质存储组件
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJwQ.name=1K ME源质存储组件
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJwQ.desc=这些源质存储组件的作用与物品版本差不多，不过存储的是源质。
 
 # Quest: 4k Essentia Component
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJwg.name=4K-ME源质存储组件
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJwg.name=4K ME源质存储组件
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJwg.desc=与1k容量的版本功能一样。
 
 # Quest: 16k Essentia Component
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJww.name=16K-ME源质存储组件
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJww.name=16K ME源质存储组件
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJww.desc=与1k容量的版本功能一样。
 
 # Quest: 64k Essentia Component
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJxA.name=64K-ME源质存储组件
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJxA.name=64K ME源质存储组件
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJxA.desc=与1k容量的版本功能一样。
 
 # Quest: 1k Essentia Storage Cell
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJxQ.name=1K-ME源质存储元件
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJxQ.desc=与存储物品的元件不同，这些源质存储元件每个只能存储12种源质。 1K-ME源质存储元件可以存储2,048单位的源质。 如果存储12种不同源质，那么平均下来每种源质的容量为大约168单位。 如果每种源质都安排一个存储元件的话，那么至少需要69个。 源质元件的耗能与物品元件一致。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJxQ.name=1K ME源质存储元件
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJxQ.desc=与存储物品的元件不同，这些源质存储元件每个只能存储12种源质。 1K ME源质存储元件可以存储2,048单位的源质。 如果存储12种不同源质，那么平均下来每种源质的容量为大约168单位。 如果每种源质都安排一个存储元件的话，那么至少需要69个。 源质元件的耗能与物品元件一致。
 
 # Quest: 4k Essentia Storage Cell
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJxg.name=4K-ME源质存储元件
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJxg.name=4K ME源质存储元件
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJxg.desc=这种元件可以存储8,192单位的源质。
 
 # Quest: 16k Essentia Storage Cell
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJxw.name=16K-ME源质存储元件
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJxw.name=16K ME源质存储元件
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJxw.desc=这种元件可以存储32,768单位的源质。
 
 # Quest: 64k Essentia Storage Cell
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJyA.name=64K-ME源质存储元件
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJyA.name=64K ME源质存储元件
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJyA.desc=这种元件可以存储131,072单位的源质。
 
 # Quest: AE Spatial Storage
@@ -10770,7 +10770,7 @@ betterquesting.quest.CpZ8AYZzT5uEPFIOJQJELg.name=并行处理单元 x256
 betterquesting.quest.CpZ8AYZzT5uEPFIOJQJELg.desc=开始有点贵了……
 
 # Quest: 4096k Essentia Storage Cell
-betterquesting.quest.G5g_5_24RS6sqhmjFEbf8A.name=4096k-ME源质存储元件
+betterquesting.quest.G5g_5_24RS6sqhmjFEbf8A.name=4096k ME源质存储元件
 betterquesting.quest.G5g_5_24RS6sqhmjFEbf8A.desc=“它们”可以存储 8,388,608 点源质。%n%n以及48个种类。
 
 # Quest: Get Your Priorities Straight
@@ -10778,7 +10778,7 @@ betterquesting.quest.Hbq2zJcoQbWK20-2A-kI1Q.name=捋顺优先级
 betterquesting.quest.Hbq2zJcoQbWK20-2A-kI1Q.desc=有时你需要设计复杂的系统，涉及到多个不同优先级的存储总线。使用优先卡可简化操作！%n%n有了优先卡，仅需一次点击便可将总线更改为设定的优先级……而且，它还具备§n递增和递减模式§r！每次点击总线时，其优先级将被设置为比前次的设定值高1/低1。如此，配置大型降序优先级阵列轻而易举。[note]译者注：拿着优先卡对着空气Shift+右键打开gui。[/note]
 
 # Quest: 16384k Essentia Component
-betterquesting.quest.JejpWZ7ATZq-0uomP4c7UA.name=16384k-ME源质存储组件
+betterquesting.quest.JejpWZ7ATZq-0uomP4c7UA.name=16384k ME源质存储组件
 betterquesting.quest.JejpWZ7ATZq-0uomP4c7UA.desc=与1k存储元件一样。
 
 # Quest: Hyper Acceleration!
@@ -10790,7 +10790,7 @@ betterquesting.quest.LsZndSrhSAGSi60QlbnDtg.name=先进中子素科技
 betterquesting.quest.LsZndSrhSAGSi60QlbnDtg.desc=既然你已经解锁了中子素能源元件，你就可以将其和其余组件结合，为您的AE系统制造出强大的升级组件。%n%n与ME控制器合成：你将获得一个有无限能量的ME控制器。%n%n与线缆锚及石英纤维合成：你将获得一个有无限能量的石英纤维。%n%n与高级卡合成：你将获得无限能量升级卡，可为您无线终端赋予无限能量，无论你身处何方。%n%n[note]强烈建议在主网络与子网络中尽可能使用这些工具，它们能大幅缓解TPS压力。[/note]
 
 # Quest: 16384k Fluid Storage Cell
-betterquesting.quest.MJoHkNK0Ta-zKyJAvV_DBg.name=16384k-ME流体存储元件
+betterquesting.quest.MJoHkNK0Ta-zKyJAvV_DBg.name=16384k ME流体存储元件
 betterquesting.quest.MJoHkNK0Ta-zKyJAvV_DBg.desc=它能存储超过32GL的流体。
 
 # Quest: Super Stock Replenisher
@@ -10806,7 +10806,7 @@ betterquesting.quest.QF-_KNlHSnObOPmrJptkwQ.name=又一个数字奇点
 betterquesting.quest.QF-_KNlHSnObOPmrJptkwQ.desc=可能这时候你已经把它们抽干了%n%n[note]……你有听说过YOT储罐吗？[/note]
 
 # Quest: 4096k Essentia Component
-betterquesting.quest.QHyLarPvSnCb30EbaBQdaw.name=4096k-ME源质存储组件
+betterquesting.quest.QHyLarPvSnCb30EbaBQdaw.name=4096k ME源质存储组件
 betterquesting.quest.QHyLarPvSnCb30EbaBQdaw.desc=与1k存储元件一样。
 
 # Quest: Yet Another Singularity?!?!
@@ -10822,7 +10822,7 @@ betterquesting.quest.W4TwVdR1RIqmcYrC2eD2Fg.name=并行处理单元 x1024
 betterquesting.quest.W4TwVdR1RIqmcYrC2eD2Fg.desc=没有描述。
 
 # Quest: 256k Essentia Component
-betterquesting.quest.Wh0yn2MOQhS-X_8NiPiZJw.name=256k-ME源质存储组件
+betterquesting.quest.Wh0yn2MOQhS-X_8NiPiZJw.name=256k ME源质存储组件
 betterquesting.quest.Wh0yn2MOQhS-X_8NiPiZJw.desc=与1k存储元件一样。
 
 # Quest: Vending Uplink Hatch
@@ -10846,7 +10846,7 @@ betterquesting.quest.f6IigSUqTbCofTaJXLnLRg.name=进阶发信器
 betterquesting.quest.f6IigSUqTbCofTaJXLnLRg.desc=进阶发信器是对普通发信器的一项有价值的升级。它允许同时监控多达6种物品。%n%n红石信号的输出取决于哪些物品槽位被开启、是否触发了反转模式，以及当前处于哪种逻辑模式。它可以在AND与OR两种逻辑之间切换。
 
 # Quest: 16384k Essentia Storage Cell
-betterquesting.quest.iwN50p7pSyyCHDkM-O-D7w.name=16384k-ME源质存储元件
+betterquesting.quest.iwN50p7pSyyCHDkM-O-D7w.name=16384k ME源质存储元件
 betterquesting.quest.iwN50p7pSyyCHDkM-O-D7w.desc=“它们”可以存储 33,554,432 点源质。%n%n以及60个种类。
 
 # Quest: Going Superluminal
@@ -10886,7 +10886,7 @@ betterquesting.quest.qvZq59qRQ2C5Uzm7J7B4UA.name=进阶存储输入总线
 betterquesting.quest.qvZq59qRQ2C5Uzm7J7B4UA.desc=更好的存储输入总线！%n%n这个总线可从ME网络中自动拉取前16种物品，对某些自动化来说非常有用。最小堆叠数和刷新时间可在GUI中配置。%n%n[note]在主网络上使用此功能可能不是一个好主意。[/note]
 
 # Quest: 256k Essentia Storage Cell
-betterquesting.quest.s2TL3i06Tb2WvPvdt1utyg.name=256k-ME源质存储元件
+betterquesting.quest.s2TL3i06Tb2WvPvdt1utyg.name=256k ME源质存储元件
 betterquesting.quest.s2TL3i06Tb2WvPvdt1utyg.desc=“它们”可以存储 524,288 点源质。%n%n以及24个种类。
 
 # Quest: Stocking Fluids
@@ -10902,7 +10902,7 @@ betterquesting.quest.tM8pT_W3RCqZNDAovERxFg.name=无线集线器
 betterquesting.quest.tM8pT_W3RCqZNDAovERxFg.desc=无线接入器还新增了升级版本的无线集线器！无线集线器可同时连接多个无线接入器，无需将大量1对1的接入器堆叠在同一位置。值得一提的是，32个频道的限制仍然存在。%n%n[note]非常适合放置在ME控制器表面！[/note]
 
 # Quest: 1024k Essentia Storage Cell
-betterquesting.quest.tUJaqz9uSwajByFi4gNHzQ.name=1024k-ME源质存储元件
+betterquesting.quest.tUJaqz9uSwajByFi4gNHzQ.name=1024k ME源质存储元件
 betterquesting.quest.tUJaqz9uSwajByFi4gNHzQ.desc=“它们”可以存储 2,097,152 点源质。%n%n以及36个种类。
 
 # Quest: Co-Processing x4096
