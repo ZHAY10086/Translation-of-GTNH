@@ -2052,6 +2052,7 @@ languagefile {
     S:for.bees.species.kevlar=凯芙拉
     S:for.bees.species.krypton=氪
     S:for.bees.species.machinist=机械师
+    S:for.bees.species.mechanic=机械
     S:for.bees.species.mica=云母
     S:for.bees.species.neon=氖
     S:for.bees.species.netherite=下界合金
@@ -2429,6 +2430,3 @@ languagefile {
     S:tc.research_text.GT_TRANSZINC=[GT]将金属炼化为锌
     S:tc.research_text.GT_WOOD_TO_CHARCOAL=[GT]将木头变成木炭
 }
-
-
-    S:for.bees.species.mechanic=机械

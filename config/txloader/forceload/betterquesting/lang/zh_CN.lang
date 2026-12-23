@@ -12555,7 +12555,7 @@ betterquesting.quest.bfrxXr1iSpGQS8iV95nJeA.desc=越高级的奇术工艺配方�
 
 # Quest: Essentia Storage
 betterquesting.quest.cbv93MoJQESfsccTQMCwUA.name=源质存储
-betterquesting.quest.cbv93MoJQESfsccTQMCwUA.desc=终于，你拥有了所有工具，可以将物品熔炼成源质保持其稳定，并储存以备后用。%n%n最后一步是制作源质罐子，这是一种相对简单的制品，可以将源质保持在准液态状态，这能够防止源质转化为咒波。与必须精确容纳8个源质以保持稳定的安瓿不同，源质罐子可以存储从1到64任意数量的源质。%n%n这些源质罐子可以随意拾取和携带，而大多数比这些罐子能存储更多源质的容器就不能这样了。使用标签右键点击罐子，可以将该罐子过滤为存储特定类型的源质。如果罐子是空的，可以使用预设标签。%n%n潜行状态下空手右键点击可以从罐子上移除标签，或者如果罐子没有标签，则清空其中的源质。从罐子中清空源质不会产生咒波，这是因为……魔法，我猜的。这非常方便，所以请识趣点不要过多质疑。
+betterquesting.quest.cbv93MoJQESfsccTQMCwUA.desc=终于，你拥有了所有工具，可以将物品熔炼成源质保持其稳定，并储存以备后用。%n%n最后一步是制作结界罐子，这是一种相对简单的制品，可以将源质保持在准液态状态，这能够防止源质转化为咒波。与必须精确容纳8个源质以保持稳定的安瓿不同，结界罐子可以存储从1到64任意数量的源质。%n%n这些结界罐子可以随意拾取和携带，而大多数比这些罐子能存储更多源质的容器就不能这样了。使用标签右键点击罐子，可以将该罐子过滤为存储特定类型的源质。如果罐子是空的，可以使用预设标签。%n%n潜行状态下空手右键点击可以从罐子上移除标签，或者如果罐子没有标签，则清空其中的源质。从罐子中清空源质不会产生咒波，这是因为……魔法，我猜的。这非常方便，所以请识趣点不要过多质疑。
 
 # Quest: Growing your own Knowledge!
 betterquesting.quest.eWOxG-reT9ewlW0CNXgQNQ.name=种出你的知识！
@@ -12579,7 +12579,7 @@ betterquesting.quest.oNdPEYVuQc2t0oqunOovUg.desc=既然你做出了坩埚，你�
 
 # Quest: Tube Madness
 betterquesting.quest.xoH_knd-RV-22QEfLUtuDA.name=我为管道狂
-betterquesting.quest.xoH_knd-RV-22QEfLUtuDA.desc=你把各种源质从炼金炉弄到到源质罐子的时候，不想让它们黏成一团？%n%n那你就来对地方了。使用源质缓存器和法杖，你不需要反复敲掉重放就能让管道里的源质乖乖装满罐子。%n%n一个简单的用法就是，把源质缓存器贴到你的奥术蒸馏器上组成一条缓存器链，用普通源质管道连出来，然后直接进入源质罐子。为了让源质在缓存器里正确流动，用法杖shift右键将缓存器的输出口调成红色。这个红圈会把此方向对源质的吸力调整到最小%n%n源质会从缓存器中被吸入普通管道然后进入源质罐子。根据你需要放置的源质罐子数量延长缓存器链条。%n§4%n注意：这个系统仍然会在某一个罐子装满之后堵住！%n%n§r如果你需要更多信息，可以查看由xlstadal制作的教程‘A Thaumaturge Guide to Laying Pipe’，它提供了更多关于奇术工艺4管道系统的进阶知识。%n%n§9§n[url]https://docs.google.com/document/d/1fMvJ5HbeOdy4UgBMe47cggis02idxWoMDgK81SgowEo[/url]§r
+betterquesting.quest.xoH_knd-RV-22QEfLUtuDA.desc=你把各种源质从炼金炉弄到到结界罐子的时候，不想让它们黏成一团？%n%n那你就来对地方了。使用源质缓存器和法杖，你不需要反复敲掉重放就能让管道里的源质乖乖装满罐子。%n%n一个简单的用法就是，把源质缓存器贴到你的奥术蒸馏器上组成一条缓存器链，用普通源质管道连出来，然后直接进入结界罐子。为了让源质在缓存器里正确流动，用法杖shift右键将缓存器的输出口调成红色。这个红圈会把此方向对源质的吸力调整到最小%n%n源质会从缓存器中被吸入普通管道然后进入结界罐子。根据你需要放置的结界罐子数量延长缓存器链条。%n§4%n注意：这个系统仍然会在某一个罐子装满之后堵住！%n%n§r如果你需要更多信息，可以查看由xlstadal制作的教程‘A Thaumaturge Guide to Laying Pipe’，它提供了更多关于奇术工艺4管道系统的进阶知识。%n%n§9§n[url]https://docs.google.com/document/d/1fMvJ5HbeOdy4UgBMe47cggis02idxWoMDgK81SgowEo[/url]§r
 
 # Quest: Infinite Durability
 betterquesting.quest.yT18iStZRzKem7FYnZoRzw.name=无限耐久
@@ -13793,11 +13793,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABmA.desc=很难看到你的祭坛里有�
 
 # Quest: Basic Rune
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABmQ.name=基础符文
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABmQ.desc=气血符文是构成血之祭坛的基础符文，做好准备，你将需要成吨的气血符文。%n%n你需要8个符文用于你的第2阶祭坛，现在用你的新祭坛造点新玩意吧。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABmQ.desc=鲜血符文是构成血之祭坛的基础符文，做好准备，你将需要成吨的鲜血符文。%n%n你需要8个符文用于你的第2阶祭坛，现在用你的新祭坛造点新玩意吧。
 
 # Quest: Alchemy With Blood
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABmg.name=血之炼金术（Alchemy with blood）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABmg.desc=不像“血炼金术（blood-alchemy）”。你可能稍后需要不止一个，但现在一个就足够了。%n%n在插槽中放入气血宝珠才能开始合成，炼金将会消耗灵魂网络中的LP。制作更复杂的物品将需要更高级的气血宝珠。%n%n如果在炼金过程中，你的灵魂网络中的LP降至0，那么你将获得一个永久的反胃debuff，直到LP重新提升才能消除它。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABmg.desc=不像“血炼金术（blood-alchemy）”。你可能稍后需要不止一个，但现在一个就足够了。%n%n在插槽中放入鲜血宝珠才能开始合成，炼金将会消耗灵魂网络中的LP。制作更复杂的物品将需要更高级的鲜血宝珠。%n%n如果在炼金过程中，你的灵魂网络中的LP降至0，那么你将获得一个永久的反胃debuff，直到LP重新提升才能消除它。
 
 # Quest: Potion Catalysts
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABmw.name=药水催化剂
@@ -13848,12 +13848,12 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABpg.name=第二阶-石板
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABpg.desc=你需要MOOORE。使用更多的血来注入石板。
 
 # Quest: Apprentice Orb
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABpw.name=学徒气血宝珠
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABpw.desc=你的第二阶气血宝珠。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABpw.name=学徒鲜血宝珠
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABpw.desc=你的第二阶鲜血宝珠。
 
 # Quest: Magican's Orb
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABqA.name=法师气血宝珠
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABqA.desc=你的第三阶气血宝珠。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABqA.name=法师鲜血宝珠
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABqA.desc=你的第三阶鲜血宝珠。
 
 # Quest: Elemental Chalk
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABqQ.name=元素铭文
@@ -13940,11 +13940,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACwg.name=元素粉笔
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACwg.desc=顶级的粉笔，用来画花俏的壁画？
 
 # Quest: Archmage Orb. Let Them Come!
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACww.name=贤者气血宝珠。让他们来吧！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACww.name=贤者鲜血宝珠。让他们来吧！
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACww.desc=你的5阶宝珠。
 
 # Quest: Master Orb: Getting Close
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACxA.name=导师气血宝珠：接近了
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACxA.name=导师鲜血宝珠：接近了
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACxA.desc=你的4阶宝珠。
 
 # Quest: Elemental Chalk II
@@ -13969,7 +13969,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACyQ.desc=最后的符文，用于最强�
 
 # Quest: Convocation of the Damned
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACyg.name=恶魔入侵
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACyg.desc=是时候开启一个通向恶魔所在之地的传送门了。能出什么差错呢？（建议在一个行星上进行这个仪式，恶魔的城市会延伸蛮大的范围，最大1000x1000格）%n%n[note]为了更好的效果，你应该在地面进行这个仪式，而不是在空中[/note]你需要：%n-15M LP（需贤者气血宝珠及≥13个宝珠符文）%n-8个玻璃钟罩（分别盛装：magicales、potentia、incendium、terrae、tenebrae、sanctus、aether和aquasalus）%n  [note]译者注：分别对应魔法粉末，效能粉末，火焰粉末，泥土粉末，暗黑粉末，神圣粉末，以太元素和液之粉末[/note]%n-1个祭品（将下位恶魔/元素精灵装入灵魂瓶）%n-1个主仪式石、128个仪式石、1个血之祭坛%n-1枚[觉醒]激活水晶%n%n仪式步骤：%n1.使用仪式推测杖放置所有仪式石%n2.将钟罩置于中央区域环绕的8根立柱顶端%n3.将钟罩与主仪式石链接%n4.将血之祭坛放置于主仪式石上方%n5.用[觉醒]激活水晶启动仪式%n6.钟罩内试剂将逐渐消耗直至耗尽%n7.在祭坛附近使用献祭刀杀死下位恶魔/元素精灵（需要玩家手动召唤或释放）%n8.恶魔传送门开启%n%n详情及图示见：[url]https://wiki.gtnewhorizons.com/wiki/Convocation_of_the_Damned[/url]%n%n[warn]主世界现在被禁止开启恶魔传送门。太多人不听从建议而导致服务器遭受严重的影响。传送门在私人维度中也不能正常工作。（译者注：建议去地狱顶上）[/warn]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACyg.desc=是时候开启一个通向恶魔所在之地的传送门了。能出什么差错呢？（建议在一个行星上进行这个仪式，恶魔的城市会延伸蛮大的范围，最大1000x1000格）%n%n[note]为了更好的效果，你应该在地面进行这个仪式，而不是在空中[/note]你需要：%n-15M LP（需贤者鲜血宝珠及≥13个宝珠符文）%n-8个玻璃钟罩（分别盛装：magicales、potentia、incendium、terrae、tenebrae、sanctus、aether和aquasalus）%n  [note]译者注：分别对应魔法粉末，效能粉末，火焰粉末，泥土粉末，暗黑粉末，神圣粉末，以太元素和液之粉末[/note]%n-1个祭品（将下位恶魔/元素精灵装入灵魂瓶）%n-1个主仪式石、128个仪式石、1个血之祭坛%n-1枚[觉醒]激活水晶%n%n仪式步骤：%n1.使用仪式推测杖放置所有仪式石%n2.将钟罩置于中央区域环绕的8根立柱顶端%n3.将钟罩与主仪式石链接%n4.将血之祭坛放置于主仪式石上方%n5.用[觉醒]激活水晶启动仪式%n6.钟罩内试剂将逐渐消耗直至耗尽%n7.在祭坛附近使用献祭刀杀死下位恶魔/元素精灵（需要玩家手动召唤或释放）%n8.恶魔传送门开启%n%n详情及图示见：[url]https://wiki.gtnewhorizons.com/wiki/Convocation_of_the_Damned[/url]%n%n[warn]主世界现在被禁止开启恶魔传送门。太多人不听从建议而导致服务器遭受严重的影响。传送门在私人维度中也不能正常工作。（译者注：建议去地狱顶上）[/warn]
 
 # Quest: Imbued Spell Upgrades
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACyw.name=灌输法术附属（Imbued spell upgrades）
@@ -14012,8 +14012,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJlg.name=苦难之井
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJlg.desc=苦难之井仪式将对半径6格内的怪物造成伤害，并将获得的血液注入6格之内的祭坛。每个怪物每次伤害消耗2LP，而基础收获是10LP，是不是有点赚头？更棒的是，你还能通过献祭符文提高收获的LP，是不是血赚？更不用说这个仪式可以全自动运行，自动化获取LP！%n%n[note]除了献祭活的怪物之外，你也可以使用仪式模式的工业屠宰场以获得同样的效果[/note]
 
 # Quest: Demon Blood Shards
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJmA.name=恶魔气血碎片
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJmA.desc=想要获得恶魔气血碎片，你得先召唤一只恶魔然后杀死它。 你得先像这样放置奥术基座：%n%nxpxpx%nxxxxx%npxPxp%nxxxxx%nxpxpx%n%nx=空位，p=基座，P=基柱%n%n在基柱上放置一个绑定过的导师气血宝珠（或以上），然后在基座上放上相应的祭品。 祭品需要拥有相同元素。 具体来说，就是：神圣粉末、以太元素、火焰粉末、液之粉末、泥土粉末或暗黑粉末。%n%n启动时会有闪电出现，一次吸收祭品后恶魔将会出现（其实是元素精灵，更多恶魔召唤请参考教程）。 杀死恶魔并不总是掉落碎片，所以最好一次准备多套祭品。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJmA.name=恶魔鲜血碎片
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJmA.desc=想要获得恶魔鲜血碎片，你得先召唤一只恶魔然后杀死它。 你得先像这样放置奥术基座：%n%nxpxpx%nxxxxx%npxPxp%nxxxxx%nxpxpx%n%nx=空位，p=基座，P=基柱%n%n在基柱上放置一个绑定过的导师鲜血宝珠（或以上），然后在基座上放上相应的祭品。 祭品需要拥有相同元素。 具体来说，就是：神圣粉末、以太元素、火焰粉末、液之粉末、泥土粉末或暗黑粉末。%n%n启动时会有闪电出现，一次吸收祭品后恶魔将会出现（其实是元素精灵，更多恶魔召唤请参考教程）。 杀死恶魔并不总是掉落碎片，所以最好一次准备多套祭品。
 
 # Quest: Starter Key
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJmQ.name=启动器
@@ -14025,11 +14025,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJmg.desc=不想让仪式占用太多空�
 
 # Quest: Tier 5 Sigils
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJmw.name=5阶印记
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJmw.desc=它们的实用性严重值得怀疑，所以何不尝试血液兵工厂（Blood-Arsenal）的印记呢？ 把它们收集齐吧！%n%nPS： 闪电印记是制作卓越气血宝珠的必需品……
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJmw.desc=它们的实用性严重值得怀疑，所以何不尝试血液兵工厂（Blood-Arsenal）的印记呢？ 把它们收集齐吧！%n%nPS： 闪电印记是制作卓越鲜血宝珠的必需品……
 
 # Quest: It Holds More, Ok?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJnA.name=它能承载更多，没错吧？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJnA.desc=但是它为什么是透明的？%n%n[note]实际上容量没有提升，也不能正确显示其内的气血，同时无法在祭坛上使用。不过它确实会显示你当前的LP量，且可用于合成下一阶宝珠。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJnA.desc=但它为什么是透明的？%n%n[note]实际上容量没有提升，也不能正确显示其内的血液，同时无法在祭坛上使用。不过它确实会显示你当前的LP量，且可用于合成下一阶宝珠。[/note]
 
 # Quest: Ritual Dismantler
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJng.name=仪式拆解杖
@@ -14841,11 +14841,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJaA.desc=现在你有了MV电路板和�
 
 # Quest: Bringing the Biome to You
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJbw.name=我不去就山，让山来就我
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJbw.desc=你也许找不到适合你的农作物或蜜蜂的沼泽或热带森林，也有可能是离得太远很不方便，你的还可能位于较冷的气候下，不得不经常面对狼群。 别急着打包所有东西，搬到其他地方，何不试试改变生物群系呢？ 在这个整合包中有几种不同的方法可以做到：%n%n§§§r§l使用巫师宝具（Witching-Gadgets）中的奥术群系转化器§r%n-需要EV电路板、钨钢、三阶火箭%n-还需要注魔、虚空金属（足够的扭曲）、提供CV的充能节点、大量源质%n-半径16格%n-只能把生物群系更改为几种特定原版或奇术工艺的生物群系%n-有点慢%n%n§l使用血魔法（Blood-Magic）的盖亚仪式（Ritual-of-Gaia's-Transformation）§r%n-需要虚空金属、注魔、钨钢%n-需要深入研究血魔法（以及随之而来的扭曲）%n-需要1,000,000 LP、导师气血宝珠、4阶祭坛和［觉醒］激活水晶%n-半径10格，可用血石砖（任意类型）精确指定%n-无法指定生物群系，你只能在0.0到2.0的范围内修改温度/湿度，然后听天由命%n-由于范围有限以及范围重叠等问题，某些生物群系无法出现%n-通过主仪式石周围8个基座上的物品来调节温度/湿度%n-需要重新登录才能看到改变%n-文字与解释都很少%n-速度快%n%n§l使用巫术（Witchery）的季节变迁药水§r%n-小范围，范围与药水等级有关（强度等级而不是喷溅等级）%n-可以明确指定生物群系%n-需使用复杂的定制酿造系统制作%n-可以添加不同的成分以改变药水的范围%n-最小修改一个方块%n-最大为半径3格的圆%n-立即生效（你使用后）%n%n§l使用巫术的季节变迁仪式§r%n-需要不锈钢、宏伟之木权杖或更好的法杖来制造巫术的蒸馏器%n-你必须搓一堆巫术配套设备%n-只要完成一次，以后就简单了%n-超大范围，16/32/48格半径的圆%n-可以明确指定生物群系%n-有时在特定的区块中会失败%n-速度很快%n%n如果你想知道巫术的相关教程，请查看“替代魔法”任务栏。%n%n注意：IC2和星系（Galacticraft）的地形转换（改造）机只能改变地表，无法改变生物群系。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJbw.desc=你也许找不到适合你的农作物或蜜蜂的沼泽或热带森林，也有可能是离得太远很不方便，你的还可能位于较冷的气候下，不得不经常面对狼群。 别急着打包所有东西，搬到其他地方，何不试试改变生物群系呢？ 在这个整合包中有几种不同的方法可以做到：%n%n§§§r§l使用巫师宝具（Witching-Gadgets）中的奥术群系转化器§r%n-需要EV电路板、钨钢、三阶火箭%n-还需要注魔、虚空金属（足够的扭曲）、提供CV的充能节点、大量源质%n-半径16格%n-只能把生物群系更改为几种特定原版或奇术工艺的生物群系%n-有点慢%n%n§l使用血魔法（Blood-Magic）的盖亚仪式（Ritual-of-Gaia's-Transformation）§r%n-需要虚空金属、注魔、钨钢%n-需要深入研究血魔法（以及随之而来的扭曲）%n-需要1,000,000 LP、导师鲜血宝珠、4阶祭坛和［觉醒］激活水晶%n-半径10格，可用血石砖（任意类型）精确指定%n-无法指定生物群系，你只能在0.0到2.0的范围内修改温度/湿度，然后听天由命%n-由于范围有限以及范围重叠等问题，某些生物群系无法出现%n-通过主仪式石周围8个基座上的物品来调节温度/湿度%n-需要重新登录才能看到改变%n-文字与解释都很少%n-速度快%n%n§l使用巫术（Witchery）的季节变迁药水§r%n-小范围，范围与药水等级有关（强度等级而不是喷溅等级）%n-可以明确指定生物群系%n-需使用复杂的定制酿造系统制作%n-可以添加不同的成分以改变药水的范围%n-最小修改一个方块%n-最大为半径3格的圆%n-立即生效（你使用后）%n%n§l使用巫术的季节变迁仪式§r%n-需要不锈钢、宏伟之木权杖或更好的法杖来制造巫术的蒸馏器%n-你必须搓一堆巫术配套设备%n-只要完成一次，以后就简单了%n-超大范围，16/32/48格半径的圆%n-可以明确指定生物群系%n-有时在特定的区块中会失败%n-速度很快%n%n如果你想知道巫术的相关教程，请查看“替代魔法”任务栏。%n%n注意：IC2和星系（Galacticraft）的地形转换（改造）机只能改变地表，无法改变生物群系。
 
 # Quest: Unlimited LP
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJlw.name=§4§l§n无限的LP
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJlw.desc=这个终极气血宝珠，可以承载（几乎）无限的LP。放在背包里或者有血液的祭坛中时它会不断的，§o无消耗的§r充满自己。 但你仍然需要血液来进行合成，不是吗？ （查看§o永魂之泣§r（Cry-of-the-Eternal-soul）仪式）%n%n[note]译者注： 此宝珠LP上限为10亿，但注意需要手持此宝珠才能补充灵魂网络中的LP，机制类似的还有创造法杖或中子素法杖。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJlw.desc=这个终极鲜血宝珠，可以承载（几乎）无限的LP。放在背包里或者有血液的祭坛中时它会不断的，§o无消耗的§r充满自己。 但你仍然需要血液来进行合成，不是吗？ （查看§o永魂之泣§r（Cry-of-the-Eternal-soul）仪式）%n%n[note]译者注： 此宝珠LP上限为10亿，但注意需要手持此宝珠才能补充灵魂网络中的LP，机制类似的还有创造法杖或中子素法杖。[/note]
 
 # Quest: Infinity Chest
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKEQ.name=§5§l§n无尽箱子

@@ -25,7 +25,7 @@ gadomancy.research_page.GOLEMRUNICSHIELD.1=经过进一步对守护魔法的测�
 
 tc.research_name.GADOMANCY.STICKYJAR=黏性罐子
 tc.research_text.GADOMANCY.STICKYJAR=把它们粘起来！
-gadomancy.research_page.STICKYJAR.1=源质罐子之于奇术使，有如黄油之于面包一样重要，但如果还要考虑大量潜在的源质管道，情况就又不一样了。你决定给罐子底部加一些黏合剂来缓解管道布线压力。底部涂过黏合剂的罐子被放下时会粘在表面上，即使是方块的侧面，甚至是底面。破坏罐子并不会影响这种黏性，这样黏性罐子就可以回收使用了。另外，很多其它类型的源质罐子也可以加这种黏合剂。
+gadomancy.research_page.STICKYJAR.1=结界罐子之于奇术使，有如黄油之于面包一样重要，但如果还要考虑大量潜在的源质管道，情况就又不一样了。你决定给罐子底部加一些黏合剂来缓解管道布线压力。底部涂过黏合剂的罐子被放下时会粘在表面上，即使是方块的侧面，甚至是底面。破坏罐子并不会影响这种黏性，这样黏性罐子就可以回收使用了。另外，很多其它类型的结界罐子也可以加这种黏合剂。
 
 tc.research_name.GADOMANCY.ARCANEDROPPER=奥术投掷器
 tc.research_text.GADOMANCY.ARCANEDROPPER=淫秽之物终被捕获
@@ -46,7 +46,7 @@ gadomancy.research_page.INFUSIONCLAW.2=将此设备置于符文矩阵正上方�
 
 tc.research_name.GADOMANCY.REMOTEJAR=镜像罐子
 tc.research_text.GADOMANCY.REMOTEJAR=镜像运输
-gadomancy.research_page.REMOTEJAR.1=源质之镜非常适合在注魔过程中搬运源质，但你有一种奇妙的感觉：它还有未发掘的潜力。两面源质之镜连接后，可以有效地让源质在空间中的两点之间移动。将一面源质之镜放入经过特殊改造的源质罐子中，就能让其内部空间有效地与另一个罐子相连。要连接两个罐子，只需将其中一个放置在世界中，然后用另一个镜像罐子击它即可。
+gadomancy.research_page.REMOTEJAR.1=源质之镜非常适合在注魔过程中搬运源质，但你有一种奇妙的感觉：它还有未发掘的潜力。两面源质之镜连接后，可以有效地让源质在空间中的两点之间移动。将一面源质之镜放入经过特殊改造的结界罐子中，就能让其内部空间有效地与另一个罐子相连。要连接两个罐子，只需将其中一个放置在世界中，然后用另一个镜像罐子击它即可。
 gadomancy.research_page.REMOTEJAR.2=若已有既存网络，罐子将会加入这个网络中。和源质魔镜不同，镜像罐子网络可以容纳多个罐子。各个罐子彼此共享并平摊其空间，简单来说就是一个有两个罐子的网络会有两个罐子共同持有源质，若有三个罐子那就是三个，以此类推。另外，若镜像罐子满了，它就会试图将源质分摊到同网络中的别的罐子中去。
 
 tc.research_name.GADOMANCY.ETHEREAL_FAMILIAR=空灵使魔

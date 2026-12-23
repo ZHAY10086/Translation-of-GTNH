@@ -623,7 +623,7 @@ witchinggadgets_research_page.RUNICCLOAK.1=尽管符文护甲的保护很重要�
 #
 witchinggadgets_research_name.LOOM=织机
 witchinggadgets_research_text.LOOM=[WG]编织魔力
-witchinggadgets_research_page.LOOM.1=为了进一步处理纺出的纱线，巫师就需要制作一台魔法织机来纺得魔法布匹。这个装置不仅能纺织丝线，还能给其注入各种§l要素§r，赋予其魔法特性。为此你需要在附近放置装有源质的§l源质罐子§r。<BR>设定好配方后，只要用法杖轻触织机就能开始纺织了。
+witchinggadgets_research_page.LOOM.1=为了进一步处理纺出的纱线，巫师就需要制作一台魔法织机来纺得魔法布匹。这个装置不仅能纺织丝线，还能给其注入各种§l要素§r，赋予其魔法特性。为此你需要在附近放置装有源质的§l结界罐子§r。<BR>设定好配方后，只要用法杖轻触织机就能开始纺织了。
 #
 witchinggadgets_research_name.ARCANEAUTOCRAFTER=奥术合成器
 witchinggadgets_research_text.ARCANEAUTOCRAFTER=[WG]奥术自动合成！

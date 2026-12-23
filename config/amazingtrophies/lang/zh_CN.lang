@@ -1,7 +1,7 @@
 achievement.sacrificial_knife=牺牲
 achievement.sacrificial_knife.desc=获得牺牲匕首
 achievement.weak_blood_orb=血库
-achievement.weak_blood_orb.desc=获得虚弱气血宝珠
+achievement.weak_blood_orb.desc=获得虚弱鲜血宝珠
 achievement.blood_altar=这不太无菌吧...
 achievement.blood_altar.desc=获得血之祭坛
 achievement.bound_pickaxe=挖到你死为止！
@@ -106,7 +106,7 @@ achievement.ice_creams=冰淇淋狂热
 achievement.ice_creams.desc=收集所有的格雷科技冰淇淋
 
 tile.amazingtrophies.trophy.sacrificial_knife.name=牺牲匕首奖杯
-tile.amazingtrophies.trophy.weak_blood_orb.name=虚弱气血宝珠奖杯
+tile.amazingtrophies.trophy.weak_blood_orb.name=虚弱鲜血宝珠奖杯
 tile.amazingtrophies.trophy.blood_altar.name=血之祭坛奖杯
 tile.amazingtrophies.trophy.bound_pickaxe.name=约束之镐奖杯
 tile.amazingtrophies.trophy.minor_demon_grunt.name=格伦魔奖杯

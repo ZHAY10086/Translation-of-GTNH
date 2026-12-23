@@ -216,7 +216,7 @@ tile.blockWoodenDevice.8.12.name=棕色旗帜
 tile.blockWoodenDevice.8.13.name=绿色旗帜
 tile.blockWoodenDevice.8.14.name=红色旗帜
 tile.blockWoodenDevice.8.15.name=黑色旗帜
-tile.blockJar.0.name=源质罐子
+tile.blockJar.0.name=结界罐子
 tile.blockJar.1.name=罐中之脑
 tile.blockJar.2.name=罐中节点
 tile.blockJar.3.name=虚空罐子
@@ -412,13 +412,13 @@ item.ItemNugget.4.name=铅粒
 item.ItemNugget.5.name=水银液滴
 item.ItemNugget.6.name=奇金粒
 item.ItemNugget.7.name=虚空金属粒
-item.ItemNugget.16.name=铁原矿簇
-item.ItemNugget.17.name=铜原矿簇
-item.ItemNugget.18.name=锡原矿簇
-item.ItemNugget.19.name=银原矿簇
-item.ItemNugget.20.name=铅原矿簇
-item.ItemNugget.21.name=朱砂原矿簇
-item.ItemNugget.31.name=金原矿簇
+item.ItemNugget.16.name=铁原生矿簇
+item.ItemNugget.17.name=铜原生矿簇
+item.ItemNugget.18.name=锡原生矿簇
+item.ItemNugget.19.name=银原生矿簇
+item.ItemNugget.20.name=铅原生矿簇
+item.ItemNugget.21.name=朱砂原生矿簇
+item.ItemNugget.31.name=金原生矿簇
 item.BootsTraveller.name=旅行者之靴
 item.ItemNuggetChicken.name=鸡肉粒
 item.ItemNuggetBeef.name=牛肉粒
@@ -630,7 +630,7 @@ focus.upgrade.silktouch.text=类似精准采集附魔,这种升级能够让你�
 focus.upgrade.seeker.name=追踪
 focus.upgrade.seeker.text=该升级使得元始核心产生的光球会追踪最近的活体目标，而不再四处游荡。这让它们稳定得多，也意味着除了爆炸之外，它们不会再有任何独特效果。
 focus.upgrade.dowsing.name=勘探
-focus.upgrade.dowsing.text=这种升级赋予采掘核心小几率挖出原矿簇而非普通矿石的能力.这些原矿簇在冶炼时通常都能得到双倍的金属锭.
+focus.upgrade.dowsing.text=这种升级赋予采掘核心小几率挖出原生矿簇而非普通矿石的能力.这些原生矿簇在冶炼时通常都能得到双倍的金属锭.
 #
 # GUI
 golemblurb.0.text=吾主,您希望吾为您在此处保管何物呢?
@@ -1173,7 +1173,7 @@ tc.research_page.ELEMENTALAXE.2=如此砍下的原木都会自动地流向你。
 #
 tc.research_name.ELEMENTALPICK=熔核之镐
 tc.research_text.ELEMENTALPICK=熔岩之心
-tc.research_page.ELEMENTALPICK.1=将火之碎片与奇金镐融合，你打造出一柄冒着熊熊火光的魔镐。<BR>使用熔核之镐采掘矿物时有一定几率掉落原矿簇而非矿石。冶炼原矿簇能得到双倍的产出。<BR>持有熔核之镐右击任意方块表面，能够探测并显示附近的水，熔岩或者最有价值的矿物。
+tc.research_page.ELEMENTALPICK.1=将火之碎片与奇金镐融合，你打造出一柄冒着熊熊火光的魔镐。<BR>使用熔核之镐采掘矿物时有一定几率掉落原生矿簇而非矿石。冶炼原生矿簇能得到双倍的产出。<BR>持有熔核之镐右击任意方块表面，能够探测并显示附近的水，熔岩或者最有价值的矿物。
 tc.research_page.ELEMENTALPICK.2=按住潜行则可以抑制其特效，将其作为普通镐子使用。
 #
 tc.research_name.ELEMENTALSWORD=西风之剑
@@ -1226,28 +1226,28 @@ tc.research_text.TRANSLEAD=将金属炼化为铅
 tc.research_page.TRANSLEAD.1=你发现了一种增殖铅的方法：将铅粒浸没在从其他金属中提取的§5metallum§0源质中。
 #
 tc.research_name.PUREIRON=金属晶簇化
-tc.research_text.PUREIRON=将金属结晶成原矿簇
-tc.research_page.PUREIRON.1=原矿簇是稀有而最纯净的金属聚合物。你发现一种方法能提纯并聚合铁矿得到原铁矿簇。<BR>冶炼这些原矿簇相比冶炼普通矿石能得到翻倍的铁锭。
+tc.research_text.PUREIRON=将金属结晶成原生矿簇
+tc.research_page.PUREIRON.1=原生矿簇是稀有而最纯净的金属聚合物。你发现一种方法能提纯并聚合铁矿得到原铁矿簇。<BR>冶炼这些原生矿簇相比冶炼普通矿石能得到翻倍的铁锭。
 #
 tc.research_name.PUREGOLD=晶簇化：金
-tc.research_text.PUREGOLD=将金结晶成原矿簇
-tc.research_page.PUREGOLD.1=原矿簇是稀有而最纯净的金属聚合物。你发现一种方法能提纯并聚合金矿得到原金矿簇。<BR>冶炼这些原矿簇相比冶炼普通矿石能得到翻倍的金锭。
+tc.research_text.PUREGOLD=将金结晶成原生矿簇
+tc.research_page.PUREGOLD.1=原生矿簇是稀有而最纯净的金属聚合物。你发现一种方法能提纯并聚合金矿得到原金矿簇。<BR>冶炼这些原生矿簇相比冶炼普通矿石能得到翻倍的金锭。
 #
 tc.research_name.PURECOPPER=晶簇化：铜
-tc.research_text.PURECOPPER=将铜结晶成原矿簇
-tc.research_page.PURECOPPER.1=原矿簇是稀有而最纯净的金属聚合物。你发现一种方法能提纯并聚合铜矿得到原铜矿簇。<BR>冶炼这些原矿簇相比冶炼普通矿石能得到翻倍的铜锭。
+tc.research_text.PURECOPPER=将铜结晶成原生矿簇
+tc.research_page.PURECOPPER.1=原生矿簇是稀有而最纯净的金属聚合物。你发现一种方法能提纯并聚合铜矿得到原铜矿簇。<BR>冶炼这些原生矿簇相比冶炼普通矿石能得到翻倍的铜锭。
 #
 tc.research_name.PURETIN=晶簇化：锡
-tc.research_text.PURETIN=将锡结晶成原矿簇
-tc.research_page.PURETIN.1=原矿簇是稀有而最纯净的金属聚合物。你发现一种方法能提纯并聚合锡矿得到原锡矿簇。<BR>冶炼这些原矿簇相比冶炼普通矿石能得到翻倍的锡锭。
+tc.research_text.PURETIN=将锡结晶成原生矿簇
+tc.research_page.PURETIN.1=原生矿簇是稀有而最纯净的金属聚合物。你发现一种方法能提纯并聚合锡矿得到原锡矿簇。<BR>冶炼这些原生矿簇相比冶炼普通矿石能得到翻倍的锡锭。
 #
 tc.research_name.PURESILVER=晶簇化：银
-tc.research_text.PURESILVER=将银结晶成原矿簇
-tc.research_page.PURESILVER.1=原矿簇是稀有而最纯净的金属聚合物。你发现一种方法能提纯并聚合银矿得到原银矿簇。<BR>冶炼这些原矿簇相比冶炼普通矿石能得到翻倍的银锭。
+tc.research_text.PURESILVER=将银结晶成原生矿簇
+tc.research_page.PURESILVER.1=原生矿簇是稀有而最纯净的金属聚合物。你发现一种方法能提纯并聚合银矿得到原银矿簇。<BR>冶炼这些原生矿簇相比冶炼普通矿石能得到翻倍的银锭。
 #
 tc.research_name.PURELEAD=晶簇化：铅
-tc.research_text.PURELEAD=将铅结晶成原矿簇
-tc.research_page.PURELEAD.1=原矿簇是稀有而最纯净的金属聚合物。你发现一种方法能提纯并聚合铅矿得到原铅矿簇。<BR>冶炼这些原矿簇相比冶炼普通矿石能得到翻倍的铅锭。
+tc.research_text.PURELEAD=将铅结晶成原生矿簇
+tc.research_page.PURELEAD.1=原生矿簇是稀有而最纯净的金属聚合物。你发现一种方法能提纯并聚合铅矿得到原铅矿簇。<BR>冶炼这些原生矿簇相比冶炼普通矿石能得到翻倍的铅锭。
 #
 tc.research_name.TALLOW=魔法油脂
 tc.research_text.TALLOW=魔力熬制的油脂
@@ -1348,7 +1348,7 @@ tc.research_page.COREFISHING.5=    §n魔像升级：混沌已解锁§r<IMG>thau
 #
 tc.research_name.COREALCHEMY=魔像核心：炼金
 tc.research_text.COREALCHEMY=移动源质
-tc.research_page.COREALCHEMY.1=这种核心可谓移液魔像核心的特殊版本，专为运输源质而设计。<BR>炼金魔像通常与炼金炉或者奥术蒸馏器绑定，它们会抽取蒸馏器中的源质并将其运输到源质罐子中。并不需要一一对罐子进行标注，炼金魔像能够自动填充与被标记罐子连成一片的所有罐子。<BR>炼金魔像会优先填充较近的罐子，且在一个罐子被填满前，不会将同类源质填充进其他罐子中。
+tc.research_page.COREALCHEMY.1=这种核心可谓移液魔像核心的特殊版本，专为运输源质而设计。<BR>炼金魔像通常与炼金炉或者奥术蒸馏器绑定，它们会抽取蒸馏器中的源质并将其运输到结界罐子中。并不需要一一对罐子进行标注，炼金魔像能够自动填充与被标记罐子连成一片的所有罐子。<BR>炼金魔像会优先填充较近的罐子，且在一个罐子被填满前，不会将同类源质填充进其他罐子中。
 tc.research_page.COREALCHEMY.2=炼金魔像处理标签罐子的优先级比未贴标签的要高。而虚空罐子的优先级则比普通罐子低，除非你往虚空罐子上贴标签。因此虚空罐子总是最后才填满。<BR>炼金魔像还能够在其他可容纳源质的容器和方块之间运输源质。
 #
 tc.research_name.UPGRADEAIR=魔像升级：风
@@ -1412,9 +1412,9 @@ tc.research_text.DISTILESSENTIA=收获源质
 tc.research_page.DISTILESSENTIA.1=你意识到未来需要使用许多不同类型的要素——而不仅限于法杖中那几种元始要素。<BR>利用基本炼金原理，你已掌握了如何分解物品并将其转化为源质。<BR>首先你需要一台§l炼金炉§r。炼金炉类似普通熔炉那样燃烧燃料获得热量，但并不用于冶炼矿物，而是用以分解物品得到源质黏浆。
 tc.research_page.DISTILESSENTIA.2=该过程的下一步是取出源质黏浆，并用§l奥术蒸馏器§r对其进行蒸馏。<BR>奥术蒸馏器需要放在炼金炉顶部才能工作。源质黏浆会被缓慢吸入蒸馏器，并分离出各要素的源质。<BR>如果炼金炉使用源动之焰作为燃料，这一蒸馏过程会快得多。<BR>在单个炼金炉顶部最多可以叠放5个不同的蒸馏器。<BR>之后可以使用源质安瓿从蒸馏器中提取源质。
 #
-tc.research_name.JARLABEL=源质罐子和标签
+tc.research_name.JARLABEL=结界罐子和标签
 tc.research_text.JARLABEL=存储和整理源质
-tc.research_page.JARLABEL.1=源质可以存储在§l源质罐子§r中。<BR>源质罐子可以放置在世界中，几乎可以无限期地存储源质。罐上的魔咒也让添加或提取源质变得轻而易举。<BR>手持罐子直接点击蒸馏器即可从蒸馏器中灌装源质。也可以使用安瓿进行灌装和排空。<BR>此外，它们还是储存果酱和腌制品的一流容器。
+tc.research_page.JARLABEL.1=源质可以存储在§l结界罐子§r中。<BR>结界罐子可以放置在世界中，几乎可以无限期地存储源质。罐上的魔咒也让添加或提取源质变得轻而易举。<BR>手持罐子直接点击蒸馏器即可从蒸馏器中灌装源质。也可以使用安瓿进行灌装和排空。<BR>此外，它们还是储存果酱和腌制品的一流容器。
 tc.research_page.JARLABEL.2=空手按住Shift点击罐子和蒸馏器会将其清空。<BR>只要罐中含有源质，就可以为其贴上§l罐子标签§r。<BR>标签会将罐子“锁定”为该类型的源质，罐子将无法再接受任何其他类型的源质。<BR>空手按住Shift点击罐子贴有标签的那一面即可取下标签。注意不要按住Shift点击其他面，否则会像平常一样清空罐子。
 tc.research_page.JARLABEL.3=你可以在工作台中将标签与源质安瓿一起合成，为标签指定一种要素；将标签放在空罐子上时，它会自动将该罐子锁定为该要素。合成中使用的源质不会被消耗。<BR>将标签放在装有源质的罐子上，标签会变为该罐子对应的要素类型。<LINE>只需将标签单独放入合成网格，就能让它重新变回空白标签。
 #
@@ -1425,7 +1425,7 @@ tc.research_page.INFERNALFURNACE.2=值得注意的是，偶尔会有少量咒波
 #
 tc.research_name.BELLOWS=奥术风箱
 tc.research_text.BELLOWS=风长火势
-tc.research_page.BELLOWS.1=奥术风箱的功能与普通风箱大同小异，唯一的区别在于它能自动运转，源源不断地输送永不停歇的气流。<BR>将其安装在地狱熔炉侧面和后面的开孔（一个熔炉可以安装3个）后，会出现一些有趣的效果：蕴含元素的气流不仅能助燃火焰、提升熔炼速度，还能让火焰燃烧得更加纯净，从而减少咒波的产生，并提高熔炼时获得额外金属粒和其他材料的概率。
+tc.research_page.BELLOWS.1=奥术风箱的功能与普通风箱大同小异，唯一的区别在于它能自动运转，源源不断地输送永不停歇的气流。<BR>将其安装在炼狱熔炉侧面和后面的开孔（一个熔炉可以安装3个）后，会出现一些有趣的效果：蕴含元素的气流不仅能助燃火焰、提升熔炼速度，还能让火焰燃烧得更加纯净，从而减少咒波的产生，并提高熔炼时获得额外金属粒和其他材料的概率。
 tc.research_page.BELLOWS.2=它们也可以安装在普通熔炉或炼金熔炉上以提高其速度。<BR>还可以安装在坩埚上，缩短水烧开所需的时间。<BR>风箱可以通过施加红石信号来停用。<BR>你确信以后还会发现更多用途。
 #
 tc.research_name.ARCANESTONE=奥术石头
@@ -1435,7 +1435,7 @@ tc.research_page.ARCANESTONE.1=奥术石头是许多复杂神秘构造的基础�
 tc.research_name.INFUSION=注魔
 tc.research_text.INFUSION=神秘融合
 tc.research_page.INFUSION.1=奥术合成与炼金术的能力终究有限。要创造真正强大的神秘物品，还需要更好的方法。<BR>注魔合成能够向单件物品中灌注魔法能量和来自其他物品的特性。比方说，你能够将§6Aer§0 Vis以及羽毛灌注入普通石头，来得到一种非常轻盈的石头。<BR>不过与奇术的一贯情况一样，事情并没有这么简单。要开始注魔，你需要几样东西：符文矩阵、奥术基座，以及以源质形式存在的充足魔法供应。
-tc.research_page.INFUSION.2=将符文矩阵正确放入通常称为注魔祭坛的结构后，你就可以开始注魔了。<BR>位于矩阵下方的中央基座用于放置你要注魔的物品。你还需要在祭坛周围放置若干基座，用来放置你想注入目标物品的方块和物品。最后，你需要装有足量Vis的源质罐子或类似的源质容器。<BR>万事俱备后，用法杖点击符文矩阵即可开始注魔过程。<BR>在注魔的第一阶段，注魔祭坛将会从附近吸取所需的源质。
+tc.research_page.INFUSION.2=将符文矩阵正确放入通常称为注魔祭坛的结构后，你就可以开始注魔了。<BR>位于矩阵下方的中央基座用于放置你要注魔的物品。你还需要在祭坛周围放置若干基座，用来放置你想注入目标物品的方块和物品。最后，你需要装有足量Vis的结界罐子或类似的源质容器。<BR>万事俱备后，用法杖点击符文矩阵即可开始注魔过程。<BR>在注魔的第一阶段，注魔祭坛将会从附近吸取所需的源质。
 tc.research_page.INFUSION.3=如果可用源质不足，注魔就会停滞——你不会希望发生这种事的，后文会解释原因。<BR>当全部所需源质都注入目标物品后，其他物品的本质精髓才会被抽出。只有完成这一步，注魔过程才会结束。<LINE>注魔并非毫无风险。整个过程需要将巨大的能量强行注入单一物品。这种情况下，往往会发生一些不可预测的事情：<BR>通常，某个融合材料会被
 tc.research_page.INFUSION.4=从基座上震落，或产生咒波，但更灾难性事件也并非闻所未闻。<BR>注魔过程被Vis不足或物品掉落等问题拖得越久，发生糟糕事情的概率就越大。<BR>这些影响可以通过多种方式降低。首先，你应当让整个结构尽可能对称——注意基座的摆放位置，确保它们与祭坛对侧的基座保持平衡。往基座上放置融合物品时，你也应当尽量保持平衡。最后，你可以在
 tc.research_page.INFUSION.5=祭坛周围以对称的方式摆放神秘学器具（蜡烛、头骨、水晶等）。这些摆件能够降低不稳定性。<IMG>thaumcraft:textures/misc/research5.png:128:0:128:136:1</IMG>
@@ -1483,7 +1483,7 @@ tc.research_page.MIRRORHAND.1=魔法手镜的作用与其他魔镜大致相同�
 #
 tc.research_name.NODEJAR=罐中节点
 tc.research_text.NODEJAR=专为奔波的奇术使设计
-tc.research_page.NODEJAR.1=源质罐子已被证明能够储存各种世俗与神秘之物，而你认为自己发现了它的另一种用途——捕获灵气节点。<BR>通过在节点周围建造一个大号罐子，并用法杖施展适当的神秘程式，节点便会被捕获在这个构造之中，而它随后会迅速缩小到更易处理的尺寸。之后这个罐子可以安全地拾起并搬运，但最初的捕获法术极有可能损伤节点。<BR>此外，节点会被冻结在捕获时的状态，
+tc.research_page.NODEJAR.1=结界罐子已被证明能够储存各种世俗与神秘之物，而你认为自己发现了它的另一种用途——捕获灵气节点。<BR>通过在节点周围建造一个大号罐子，并用法杖施展适当的神秘程式，节点便会被捕获在这个构造之中，而它随后会迅速缩小到更易处理的尺寸。之后这个罐子可以安全地拾起并搬运，但最初的捕获法术极有可能损伤节点。<BR>此外，节点会被冻结在捕获时的状态，
 tc.research_page.NODEJAR.2=再也无法恢复其缺失的Vis。<BR>节点被捕获期间会保持悬浮状态，不会再生Vis，也无法从中抽取Vis。<BR>将罐子放置在世界中，并用法杖点击它，即可将节点从罐子中释放。罐子会在该过程中被摧毁。
 #
 tc.research_name.PAVETRAVEL=旅行铺路石
@@ -1531,7 +1531,7 @@ tc.research_page.BASICARTIFACE.1=§n元始符咒§r<BR><BR>元始符咒是许多
 tc.research_name.TUBES=源质管道
 tc.research_text.TUBES=源质的传输
 tc.research_page.TUBES.1=你已发现了几种传输源质的方法，但迄今为止没有一种能用于大规模的炼金作业——直到现在。<BR>你已经掌握了制造稳定且相对不易泄漏的管道的诀窍。虽然普通化学物质可以用玻璃输送，但某些类型的源质会溶解玻璃，或者直接穿透它。通过用铁包裹玻璃并用水银处理，你得以成功保护管道免受即使最易挥发的源质侵蚀。黄金配件完善了这套管道系统，并使其外观更美观。
-tc.research_page.TUBES.2=这些管道可以连接到各种各样的炼金设备，不过源质罐子和蒸馏器是它们的主要目标。<BR>只要有能接收源质的设备（比如源质罐子）连接到管道，源质就会流过管道。<BR>装有不同种类源质的罐子只会吸引与其所含种类相同的源质。然而管道一次只能抽取并运输一种源质——抽取强度最高的种类将优先。如果不正确使用阀门，管道网络很容易堵塞。阀门的使用至关重要。<BR>当你看到有气体正从管道中排出时，
+tc.research_page.TUBES.2=这些管道可以连接到各种各样的炼金设备，不过结界罐子和蒸馏器是它们的主要目标。<BR>只要有能接收源质的设备（比如结界罐子）连接到管道，源质就会流过管道。<BR>装有不同种类源质的罐子只会吸引与其所含种类相同的源质。然而管道一次只能抽取并运输一种源质——抽取强度最高的种类将优先。如果不正确使用阀门，管道网络很容易堵塞。阀门的使用至关重要。<BR>当你看到有气体正从管道中排出时，
 tc.research_page.TUBES.3=这意味着不同种类的吸力正在互相干扰。颜色会提示吸力的种类。<LINE>源质阀门的作用与一段普通长度的管道非常相似，只是可以通过手动或红石信号关闭。关闭后，流经它的源质将被切断。<LINE>源质谐振器可用于排查管道网络故障。你可以把它用在管道或其他使用源质的设备上，查看其当前所含的源质以及它正在施加的吸力。
 tc.research_page.TUBES.4=可以通过用法杖点击一段管道来连接或断开它与相邻管道的连接。<BR>法杖也可以用来点击中央部分，以旋转某些管道，例如阀门。
 #
@@ -1562,7 +1562,7 @@ tc.research_page.LAMPFERTILITY.1=任何沐浴在这盏灯柔和粉红色光芒�
 #
 tc.research_name.JARVOID=虚空罐子
 tc.research_text.JARVOID=源质太多？不可能！
-tc.research_page.JARVOID.1=虚空罐子的功能与普通源质罐子大体相同，但有一个重要区别——即使已满，它们仍能接受源质，只是多余的源质会直接销毁。这样你就可以始终保有一定数量的该类型源质，同时清除可能积累的多余部分。<BR>与普通罐子一样，虚空罐子也可以贴标签，但贴有标签时的吸力低于普通带标签的罐子（大约介于无标签罐子与带标签罐子之间）。
+tc.research_page.JARVOID.1=虚空罐子的功能与普通结界罐子大体相同，但有一个重要区别——即使已满，它们仍能接受源质，只是多余的源质会直接销毁。这样你就可以始终保有一定数量的该类型源质，同时清除可能积累的多余部分。<BR>与普通罐子一样，虚空罐子也可以贴标签，但贴有标签时的吸力低于普通带标签的罐子（大约介于无标签罐子与带标签罐子之间）。
 #
 tc.research_name.TUBEFILTER=高级源质管道
 tc.research_text.TUBEFILTER=你需要什么，需要用它干什么
@@ -1733,7 +1733,7 @@ tc.research_page.OCULUS.2=如果你一切都做得没错，仪式应当就会完
 #
 tc.research_name.ESSENTIARESERVOIR=高级源质存储
 tc.research_text.ESSENTIARESERVOIR=别磕着它
-tc.research_page.ESSENTIARESERVOIR.1=多数类型的源质相当容易挥发，储存时必须小心谨慎——正因如此，大多数奇术使都使用源质罐子。不过，你可不是一般的奇术使。<BR>借助一种名为虚空金属的奇妙新物质，你发现了一种能大幅改良源质储存的方法。源质库能够以任意组合储存最多256点源质。<BR>由这种新金属制成的隔间能够动态地改变自身结构，从而防止不同源质混合可能引发的灾难。
+tc.research_page.ESSENTIARESERVOIR.1=多数类型的源质相当容易挥发，储存时必须小心谨慎——正因如此，大多数奇术使都使用结界罐子。不过，你可不是一般的奇术使。<BR>借助一种名为虚空金属的奇妙新物质，你发现了一种能大幅改良源质储存的方法。源质库能够以任意组合储存最多256点源质。<BR>由这种新金属制成的隔间能够动态地改变自身结构，从而防止不同源质混合可能引发的灾难。
 tc.research_page.ESSENTIARESERVOIR.2=与罐子一样，储罐只能从一侧存取，不过你可以自由选择其朝向。遗憾的是，它们无法手动清空或填充，因此你需要依靠管道或魔像来完成。<BR>不推荐挖掉盛有内容的源质库。<BR>你对这一发现欣喜不已，于是向几位奇术使同行展示了一番。奇怪的是，即便你向他们保证，那金属在承受巨大压力时发出的持续声响完全正常，他们中的大多数还是纷纷找地方躲了起来。
 #
 tc.research_name.ESSENTIACRYSTAL=源质结晶
@@ -1789,6 +1789,6 @@ tc.research_page.SINSTONE.1=你在研究节点时有了一个有趣的发现。�
 tc.research_name.PRIMALCRUSHER=元始杵
 tc.research_text.PRIMALCRUSHER=破尽万物
 tc.research_page.PRIMALCRUSHER.1=注魔合成的原理很简单——向单个物品注入源质以及其他物品的特性。这种工艺的效果尽管有其极限，但随着元始珍珠的发现，这些限制似乎正变得越来越少。<BR>作为实验，你尝试将截然不同物品的特性注入珍珠，结果获得了惊人的成功。元始杵是这一发现的首个实际应用。<BR>通过将后土铲，熔核之镐与它们对应的虚空金属工具相结合，你创造出了
-tc.research_page.PRIMALCRUSHER.2=一件拥有无可匹敌破坏力、兼具其各组成部分大部分功能的工具。<BR>元始杵能同样轻松地挖掘泥土和石头，且作用范围为3x3区域。与熔核之镐一样，它偶尔会采出原矿簇而非原矿。<BR>它会随时间自行修复，兼具良好的附魔能力高，在紧要关头也能充当相当不错的武器。<BR>遗憾的是，它似乎只具有纯粹的破坏性，失去了其组成工具所具备的建造与探测能力。
+tc.research_page.PRIMALCRUSHER.2=一件拥有无可匹敌破坏力、兼具其各组成部分大部分功能的工具。<BR>元始杵能同样轻松地挖掘泥土和石头，且作用范围为3x3区域。与熔核之镐一样，它偶尔会采出原生矿簇而非原矿。<BR>它会随时间自行修复，兼具良好的附魔能力高，在紧要关头也能充当相当不错的武器。<BR>遗憾的是，它似乎只具有纯粹的破坏性，失去了其组成工具所具备的建造与探测能力。
 
 #

@@ -10,4 +10,4 @@ tooltip.nodalmechanics.matrix.recipe=可多次调制
 tc.research_name.NODECATALYZATION=节点催生
 tc.research_text.NODECATALYZATION=无中……生有
 
-nodalmechanics.nodecatalyzation.research=通过运用你关于节点和源质罐子的知识，你成功设计出一种催化新节点形成的方法。<BR>通过将一个新制作的节点基体（或已经调谐过的节点基体——这是个递归过程）调谐至任意源质组合，为节点生长提供种子，随后你可以向其注入大量相容的Vis，以激发节点的生长。
+nodalmechanics.nodecatalyzation.research=通过运用你关于节点和结界罐子的知识，你成功设计出一种催化新节点形成的方法。<BR>通过将一个新制作的节点基体（或已经调谐过的节点基体——这是个递归过程）调谐至任意源质组合，为节点生长提供种子，随后你可以向其注入大量相容的Vis，以激发节点的生长。

@@ -124,7 +124,7 @@ thaumicenergistics.research_page.TESTORAGE.2=§l组件§r<BR>存储组件以数�
 # Research IO
 tc.research_name.thaumicenergistics.TEIO=数位化源质运输
 tc.research_text.thaumicenergistics.TEIO=即时运输源质。
-thaumicenergistics.research_page.TEIO.1=现在你已经知道了如何数字化源质，是时候投入实际使用了。<LINE>§l输入&输出§r<BR>通过组合恰当的核心，源质管道与源质罐子你就能输入或输出网络内的源质储存。使用源质过滤管道可以让你指定允许传输的要素。
+thaumicenergistics.research_page.TEIO.1=现在你已经知道了如何数字化源质，是时候投入实际使用了。<LINE>§l输入&输出§r<BR>通过组合恰当的核心，源质管道与结界罐子你就能输入或输出网络内的源质储存。使用源质过滤管道可以让你指定允许传输的要素。
 thaumicenergistics.research_page.TEIO.2=§l存储总线§r<BR>将输入和输出总线并入一个设备中，让你可以将外部的源质容器读取到网络中。<BR>除了存储之外，总线还可以使用虚空罐子或者物质聚合器来清除多余的源质。若使用虚空罐子，你需要在GUI中设定允许使用虚空罐子。在这里强烈建议为存储总线设定低优先级。
 
 # Research Arcane crafting terminal
@@ -140,7 +140,7 @@ thaumicenergistics.research_page.TEESSPROV.1=尽管输入和输出总线适用�
 # Research Infusion Provider
 tc.research_name.thaumicenergistics.TEINFPROV=注魔供应器
 tc.research_text.thaumicenergistics.TEINFPROV=注魔易矣
-thaumicenergistics.research_page.TEINFPROV.1=通过研究源质注魔过程，你发现了一种在数字源质与源质之间瞬时转换的方法。<BR>将§l注魔供应器§r放置在奇术设备附近后，该设备便能像从源质罐子中一样，直接从网络中抽取源质。如果供应器尝试抽取网络中不存在的要素，且有样板和合成CPU可用，它会尝试合成一批32个。<BR>这对注魔祭坛可能非常有用。
+thaumicenergistics.research_page.TEINFPROV.1=通过研究源质注魔过程，你发现了一种在数字源质与源质之间瞬时转换的方法。<BR>将§l注魔供应器§r放置在奇术设备附近后，该设备便能像从结界罐子中一样，直接从网络中抽取源质。如果供应器尝试抽取网络中不存在的要素，且有样板和合成CPU可用，它会尝试合成一批32个。<BR>这对注魔祭坛可能非常有用。
 
 
 # Research Advanced Infusion Provider

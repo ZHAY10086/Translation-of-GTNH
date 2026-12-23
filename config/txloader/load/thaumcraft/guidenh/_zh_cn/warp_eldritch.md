@@ -343,7 +343,7 @@ boss房大门
 
 **元始杵**
 
-<ItemLink id="Thaumcraft:ItemPrimalCrusher" showIcon="left" />整合撼地之锹、熔核之镐和虚空金属工具的能力,可在 **3×3** 范围内挖掘土石,并有机会从符合转化条件的矿石中取得原矿簇.<br>
+<ItemLink id="Thaumcraft:ItemPrimalCrusher" showIcon="left" />整合撼地之锹、熔核之镐和虚空金属工具的能力,可在 **3×3** 范围内挖掘土石,并有机会从符合转化条件的矿石中取得原生矿簇.<br>
 它能自行恢复耐久,适合大范围挖掘,也具有战斗用途.
 
 **元始手套与附属设备**
