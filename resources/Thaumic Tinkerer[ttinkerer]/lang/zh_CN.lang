@@ -5,7 +5,7 @@ ttmisc.keyCategory=奇术工匠
 ttmisc.connector.complete=绑定完成！
 ttmisc.connector.notinterf=不是跨载方块。
 ttmisc.connector.interffail=无法将跨载接口绑定到另一个跨载接口。
-ttmisc.connector.dislfail=无法将跨载转位器绑定到另一个跨载转位器。
+ttmisc.connector.dislfail=无法将跨载置换器绑定到另一个跨载置换器。
 ttmisc.connector.notpresent=跨载方块不存在。
 ttmisc.connector.toofar=起始的跨载方块距离太远。
 ttmisc.golemconnector.set=链接已设定!
@@ -18,15 +18,15 @@ ttmisc.redstoneControl=红石控制
 ttmisc.animationTablet.notRotatable=无法旋转激活状态下的石板。
 ttmisc.bloodSword.activateEssentiaHarvest=已激活源质采集
 ttmisc.bloodSword.deactivateEssentiaHarvest=已关闭源质采集
-ttmisc.focusDislocation.tooltip=当前正在转位
+ttmisc.focusDislocation.tooltip=当前正在置换
 ttmisc.focusDislocation.tooltipExtra=额外内容
 ttmisc.inactive=未激活
 ttmisc.active=已激活
 ttmisc.soulMould.nonAssigned=无模板
-ttmisc.soulMould.pattern=当前模板: %s
+ttmisc.soulMould.pattern=当前模板：%s
 ttmisc.all=全部
 ttmisc.none=无
-ttmisc.child=幼崽
+ttmisc.child=幼体
 ttmisc.adult=成年
 ttmisc.baseCost=基础消耗
 ttmisc.clickToRemove=点击移除
@@ -79,23 +79,23 @@ ttmisc.noTeleport=目标维度中的天域之门不接受传入传送。
 item.darkQuartzItem.name=烟黑石英
 item.connector.name=跨载绑定器
 item.gaseousLightItem.name=气态辉光
-item.gaseousShadowItem.name=暗影气瓶
+item.gaseousShadowItem.name=气态晦暗
 item.gasRemover.name=烟雾驱散器
-item.spellCloth.name=祛魔之布
+item.spellCloth.name=祛魔布匹
 item.focusFlight.name=法杖核心：升腾
-item.focusDislocation.name=法杖核心：转位
+item.focusDislocation.name=法杖核心：置换
 item.cleansingTalisman.name=疗愈护身符
 item.brightNitor.name=超能闪耀之光
 item.focusTelekinesis.name=法杖核心：念力
 item.soulMould.name=灵魂模具
-item.xpTalisman.name=汇魔护身符
+item.xpTalisman.name=留存护身符
 item.focusSmelt.name=法杖核心：伊夫利特之焰
 item.focusHeal.name=法杖核心：愈合
-item.focusEnderChest.name=法杖核心：末影裂痕
+item.focusEnderChest.name=法杖核心：末影裂隙
 item.bloodSword.name=咒灵之剑
 item.revealingHelm.name=揭示头盔
 item.infusedInkwell.name=注魔抄写工具（NYI）
-item.focusDeflect.name=法杖核心：扭曲
+item.focusDeflect.name=法杖核心：偏转
 item.shareBook.name=知识共享之书
 item.mobAspect.name=灵魂要素
 item.mobAspect.condensed.name=稠密灵魂要素
@@ -125,7 +125,7 @@ item.ichorclothBoots.name=灵布靴子
 item.ichorclothHelmGem.name=灵布兜帽「深渊带」
 item.ichorclothChestGem.name=灵布法袍「平流层」
 item.ichorclothLegsGem.name=灵布护腿「燃烧地幔」
-item.ichorclothBootsGem.name=灵布靴子「地平线盾牌」
+item.ichorclothBootsGem.name=灵布靴子「纵地之盾」
 item.catAmulet.name=猫神护身符
 item.ichorPick.name=灵髓镐
 item.ichorShovel.name=灵髓锹
@@ -140,9 +140,9 @@ item.blockTalisman.name=黑洞指环
 item.placementMirror.name=塑世者之鉴
 item.focusShadowbeam.name=法杖核心：暗影射线
 item.focusXPDrain.name=法杖核心：经验抽取
-item.protoclay.name=息壤
+item.protoclay.name=原初黏土
 item.skyPearl.name=天域珍珠
-item.focusRecall.name=法杖核心：天域召唤
+item.focusRecall.name=法杖核心：天域召回
 
 # BLOCK NAMES
 tile.darkQuartz.name=烟黑石英块
@@ -156,8 +156,8 @@ tile.travelStairs.name=旅行铺路石楼梯
 tile.wardSlab.name=结界铺路石台阶
 tile.wardSlabFull.name=结界铺路石台阶
 tile.infusedFarmland.name=蕴魔耕地
-tile.gaseousLight.name=光明气
-tile.gaseousShadow.name=暗影气
+tile.gaseousLight.name=气态之光
+tile.gaseousShadow.name=气态之影
 tile.infusedGrainBlock.name=蕴魔谷物
 tile.nitorGas.name=闪耀之光气体
 
@@ -177,14 +177,14 @@ tile.magnet.name=动力牵引仪
 tile.mobMagnet.name=形体牵引仪
 tile.enchanter.name=渗透附魔台
 tile.funnel.name=源质漏槽
-tile.dislocator.name=跨载转位器
+tile.dislocator.name=跨载置换器
 tile.repairer.name=奇术修复台
 tile.aspectAnalyzer.name=要素分析仪
 tile.platform.name=空灵平台
 tile.spawner.name=死灵石板
 tile.bedrockPortal.name=基岩传送门
-tile.Levitational Locomotive.name=悬浮平台
-tile.Levitational Locomotive Relay.name=悬浮平台中继
+tile.Levitational Locomotive.name=悬浮行进装置
+tile.Levitational Locomotive Relay.name=悬浮行进中继
 tile.golemConnector.name=魔像连接器
 tile.remotePlacer.name=远程放置器
 
@@ -192,18 +192,18 @@ tile.remotePlacer.name=远程放置器
 tile.warpGate.name=天域之门
 
 # ENCHANTMENT NAMES
-enchantment.ttinkerer:ascentBoost=腾迅
-enchantment.ttinkerer:slowFall=落雪
-enchantment.ttinkerer:autoSmelt=燃烧之触
+enchantment.ttinkerer:ascentBoost=腾跃提升
+enchantment.ttinkerer:slowFall=缓降
+enchantment.ttinkerer:autoSmelt=炽热之触
 enchantment.ttinkerer:desintegrate=解离
-enchantment.ttinkerer:quickDraw=即时备战
+enchantment.ttinkerer:quickDraw=快速拉弓
 enchantment.ttinkerer:vampirism=吸血
 
-enchantment.ttinkerer:dispersedStrike=群战
-enchantment.ttinkerer:focusedStrike=单杀
+enchantment.ttinkerer:dispersedStrike=分散打击
+enchantment.ttinkerer:focusedStrike=专注打击
 enchantment.ttinkerer:tunnel=隧道
-enchantment.ttinkerer:finalStrike=致命一击
-enchantment.ttinkerer:pounce=猫爪
+enchantment.ttinkerer:finalStrike=终结一击
+enchantment.ttinkerer:pounce=猛扑
 enchantment.ttinkerer:shatter=碎裂
 enchantment.ttinkerer:shockwave=震荡波
 enchantment.ttinkerer:valiance=英勇
@@ -276,7 +276,7 @@ ttresearch.lore.GAS_REMOVER=危险物质清理
 ttresearch.page.GAS_REMOVER.0=在了解了气态辉光和气态晦暗之后，你觉得处理这些气体越来越麻烦。有了这个物品，按住Shift右键点击，就能驱散周围所有的气体。
 
 # -- SPELLBINDING CLOTH
-ttresearch.name.SPELL_CLOTH=祛魔之布
+ttresearch.name.SPELL_CLOTH=祛魔布匹
 ttresearch.lore.SPELL_CLOTH=悲伤的掌心奇术使
 ttresearch.page.SPELL_CLOTH.0=通过在一块附魔的织物上融合原始的魔力，你制作了一块能够在工作台中擦除物品附魔的神奇之布。
 
@@ -291,10 +291,10 @@ ttresearch.lore.FOCUS_FLIGHT=Up, up and away!
 ttresearch.page.FOCUS_FLIGHT.0=利用在制作西风之剑时学到的以空气推动物体的知识，你创造出了一种能将持有者朝其所看方向推进的法杖核心。<BR><BR>当有人借由该核心被推进时，任何累积的重力势能都会被抵消，从而重置持有者本会受到的摔落伤害。
 
 # -- WAND FOCUS: DISLOCATION
-ttresearch.name.FOCUS_DISLOCATION=法杖核心：转位
+ttresearch.name.FOCUS_DISLOCATION=法杖核心：置换
 ttresearch.lore.FOCUS_DISLOCATION=从彼处至此地
 ttresearch.page.FOCUS_DISLOCATION.0=你基于等价交换核心制作了一枚法杖核心。区别在于，它不只保存物体的“指纹”，而是保存物体本身，使其能够被放置到其他位置。<BR><BR>要搬运某个方块，右击它；要将其放回，右击其他位置。这枚核心几乎能搬运任何东西，包括箱子和刷怪笼。
-ttresearch.page.FOCUS_DISLOCATION.1=只在拾起方块时才会消耗Vis。放置时并无消耗。<BR><BR>由于转位所需的能量较高，方块实体（例如箱子和熔炉）会消耗5倍于平常的Vis。尤其是刷怪笼，高达20倍。
+ttresearch.page.FOCUS_DISLOCATION.1=只在拾起方块时才会消耗Vis。放置时并无消耗。<BR><BR>由于置换所需的能量较高，方块实体（例如箱子和熔炉）会消耗5倍于平常的Vis。尤其是刷怪笼，高达20倍。
 
 # -- TALISMAN OF REMEDIUM
 ttresearch.name.CLEANSING_TALISMAN=疗愈护身符
@@ -315,7 +315,7 @@ ttresearch.page.FOCUS_TELEKINESIS.0=你制作出了一个能以动能移动地�
 ttresearch.name.MAGNETS=动力牵引仪
 ttresearch.lore.MAGNETS=它们究竟是如何运作的？
 ttresearch.page.MAGNETS.0=借助念力核心，你成功将这套知识加以运用，制造出了一种能像磁铁一样吸引物品或生物的设备。<BR><BR>这两个方块有两种状态：北极（红色）与南极（蓝色）。北极模式会将物品或实体推开；南极模式则会将它们拉近。<BR><BR>牵引范围取决于施加给它的红石信号。旁边放一个拉杆可提供7.5格范围，而来自更远处的信号则会让范围变短。一般来说，牵引距离等于红石信号强度的一半（以格计），且作用于各个方向。
-ttresearch.page.MAGNETS.1=你设计出了两种设备：动能牵引仪与形体牵引仪，它们分别作用于物品和生物。<BR><BR>形体牵引仪涉及一些更复杂的机制，可用施法法杖右击来访问。使用灵魂模具时，可右击生物将其保存为样板，再在牵引仪的界面中将其设为过滤条件；若适用，还可设置幼崽或成年动物。
+ttresearch.page.MAGNETS.1=你设计出了两种设备：动力牵引仪与形体牵引仪，它们分别作用于物品和生物。<BR><BR>形体牵引仪涉及一些更复杂的机制，可用施法法杖右击来访问。使用灵魂模具时，可右击生物将其保存为样板，再在牵引仪的界面中将其设为过滤条件；若适用，还可设置幼崽或成年动物。
 
 # -- OSMOTIC ENCHANTER
 ttresearch.name.ENCHANTER=渗透附魔台
@@ -325,7 +325,7 @@ ttresearch.page.ENCHANTER.1=在物品上选好想要的魔咒后，点击界面�
 ttresearch.page.ENCHANTER.2=这些柱子需要由2至12个黑曜石图腾方块垂直堆叠而成，顶部放置闪耀之光。附魔台会从它们那里获取咒波能量，从法杖中汲取Vis，并将二者结合来为物品附魔。<BR><BR>最后，装有铁或铜杖端的法杖无法让附魔台运作，它们太过粗糙、基础，无法满足注魔所需的复杂度。
 
 # -- TALISMAN OF WITHHOLD
-ttresearch.name.XP_TALISMAN=汇魔护身符
+ttresearch.name.XP_TALISMAN=留存护身符
 ttresearch.lore.XP_TALISMAN=我要拿走你的“时间”
 ttresearch.page.XP_TALISMAN.0=在得知僵尸之脑能够储存经验后，你制作了一枚模仿这种能力的护身符，不过效果并不完美。<BR><BR>要切换储存经验的能力，需要潜行右键点击护身符。启用后，护身符会吸收附近的所有经验球；当携带有玻璃瓶时，右键点击护身符即可将玻璃瓶变成附魔之瓶，从而把这些经验转化回可用经验。必须将其佩戴在项链栏中才会生效。
 
@@ -335,225 +335,225 @@ ttresearch.lore.FUNNEL=平滑传输
 ttresearch.page.FUNNEL.0=你厌倦了用安瓿管理各个罐子，于是造出了这个新装置，用来把其中一个罐子里的内容物转移到另一个罐子里。<BR><BR>将此方块放在漏斗上方，并用装满的罐子右键点击它；如果漏斗指向的是一个空罐子，或是指向一个装有相同要素的罐子，那么罐子中的内容物就会被转移过去。
 
 # -- ENCHANTMENT: ASCENT BOOST
-ttresearch.name.TTENCH_ASCENT_BOOST=魔咒：腾迅
-ttresearch.lore.TTENCH_ASCENT_BOOST=高过玛利亚之墙
-ttresearch.page.TTENCH_ASCENT_BOOST.0=你研究出一种能够赋予你卓越弹跳能力的附魔。<BR><BR>这种附魔能够被施加在腿部装备上，穿戴该装备后你就能够比一般情况跳得高得多了。
+ttresearch.name.TTENCH_ASCENT_BOOST=魔咒：腾跃提升
+ttresearch.lore.TTENCH_ASCENT_BOOST=跳得好。
+ttresearch.page.TTENCH_ASCENT_BOOST.0=你已调制出一种能让你跳得比平常更高的魔咒。<BR><BR>该魔咒可应用于腿部盔甲。附魔后，穿戴者将能跳得远高于平常。
 
 # -- ENCHANTMENT: SLOW FALL
-ttresearch.name.TTENCH_SLOW_FALL=魔咒：落雪
-ttresearch.lore.TTENCH_SLOW_FALL=M.A.G.E.
-ttresearch.page.TTENCH_SLOW_FALL.0=你研究出一种让自己可以像雪花那样缓落的附魔。<BR><BR>这种附魔能够被施加在靴子上，穿戴后，在下落的时候按住shift就能缓慢掉落，如果不在乎掉落伤害，则可以不主动激活该功能。
+ttresearch.name.TTENCH_SLOW_FALL=魔咒：缓降
+ttresearch.lore.TTENCH_SLOW_FALL=有型有款地下坠
+ttresearch.page.TTENCH_SLOW_FALL.0=你调制出了一种能让你缓慢下落的魔咒。<BR><BR>该魔咒可应用于靴子。附魔后，穿戴者将以更慢的速度下落，这也会减轻甚至完全抵消摔落伤害。<BR><BR>按住Shift可暂时禁用此效果，让你正常下落。
 
 # -- ENCHANTMENT: FLAMING TOUCH
-ttresearch.name.TTENCH_AUTO_SMELT=魔咒：燃烧之触
-ttresearch.lore.TTENCH_AUTO_SMELT=烈火神焰！
-ttresearch.page.TTENCH_AUTO_SMELT.0=你研究出一种凭空召唤火焰的附魔。<BR><BR>工具被施加该附魔后，能够通过火焰的力量软化木材结果从而轻易采伐任何木质品，且不会将其摧毁。然后，附魔后的工具将难以采集其他方块，且耐久会双倍地减少。
+ttresearch.name.TTENCH_AUTO_SMELT=魔咒：炽热之触
+ttresearch.lore.TTENCH_AUTO_SMELT=热刀切黄油
+ttresearch.page.TTENCH_AUTO_SMELT.0=你已调配出一种能够召唤虚幻火焰的魔咒。<BR><BR>该魔咒可应用于工具。附魔后，持有者能极为灵巧地破坏任何木质物品：火焰会在挖掘过程中软化木材，却不会将其烧毁或损坏。不过，该工具对其他任何东西都无能为力，且耐久度损耗翻倍。
 
 # -- ENCHANTMENT: DISINTEGRATE
 ttresearch.name.TTENCH_DESINTEGRATE=魔咒：解离
-ttresearch.lore.TTENCH_DESINTEGRATE=异界型时崎狂三
-ttresearch.page.TTENCH_DESINTEGRATE.0=你研究出一种能够快速采集柔软材料方块的附魔。<BR><BR>附魔后的工具能够非常轻易地采集泥土，石头，下界岩这种常见的不是非常硬的材料，然后，该工具会变得难以采集其他方块，且耐久双倍减少。
+ttresearch.lore.TTENCH_DESINTEGRATE=空间震警报
+ttresearch.page.TTENCH_DESINTEGRATE.0=你已调制出一种能以惊人速度挖掘柔软材料的魔咒。<BR><BR>该魔咒可应用于工具上。附魔后，使用者能以极高的精巧度破坏该工具擅长的普通方块（泥土、石头、下界岩等）；然而，该工具对其他任何东西都将无能为力，且耐久度损耗翻倍。
 
 # -- ENCHANTMENT: QUICK DRAW
-ttresearch.name.TTENCH_QUICK_DRAW=魔咒：即时战备
+ttresearch.name.TTENCH_QUICK_DRAW=魔咒：快速拉弓
 ttresearch.lore.TTENCH_QUICK_DRAW=愿好运永远眷顾你
-ttresearch.page.TTENCH_QUICK_DRAW.0=你研究出一种让你能够更快地拉弓射箭的附魔。<BR><BR>附魔后的弓能够比普通弓更快地发射箭矢。
+ttresearch.page.TTENCH_QUICK_DRAW.0=你已研制出一种能让你更快拉开弓的魔咒。<BR><BR>该魔咒可应用于弓上。附魔后，弓的满拉速度将比平常更快。
 
 # -- ENCHANTMENT: VAMPIRISM
 ttresearch.name.TTENCH_VAMPIRISM=魔咒：吸血
-ttresearch.lore.TTENCH_VAMPIRISM=我将夺走那些
-ttresearch.page.TTENCH_VAMPIRISM.0=你研究出一种能够吸取敌人生命值为己用的附魔。<BR><BR>这种附魔能够被施加在剑上。当附魔后的剑对敌人造成伤害时，会将伤害数值的一部分作为生命值返回给使用者。
+ttresearch.lore.TTENCH_VAMPIRISM=这个我收下了
+ttresearch.page.TTENCH_VAMPIRISM.0=你已调配出一种魔咒，能让你汲取所攻击敌人的生命值。<BR><BR>该魔咒可应用于剑上。附魔后，使用这把剑对生物造成伤害时，其中一部分会返还给持有者。
 
 # -- ENCHANTMENT: DISPERSED_STRIKES
-ttresearch.name.TTENCH_DISPERSED=魔咒：群战
-ttresearch.lore.TTENCH_DISPERSED=大杀四方
-ttresearch.page.TTENCH_DISPERSED.0=你研究出一种能让你同时挑战许多怪物的附魔。<BR><BR>这种附魔能够被施加在剑上。附魔后的剑在首次命中敌人时威力会翻倍，但命中击打过的目标威力会下降。
+ttresearch.name.TTENCH_DISPERSED=魔咒：分散打击
+ttresearch.lore.TTENCH_DISPERSED=把它们全杀了
+ttresearch.page.TTENCH_DISPERSED.0=你已调制出一种能让你同时与多个生物战斗的魔咒。<BR><BR>该魔咒可应用于剑上。附魔后，首次命中生物时造成的伤害会被放大，但连续攻击同一生物时，后续伤害会逐渐降低。
 
 # -- ENCHANTMENT: FOCUSED_STRIKES
-ttresearch.name.TTENCH_FOCUSED=魔咒：单杀
-ttresearch.lore.TTENCH_FOCUSED=杀死他们中的一个
-ttresearch.page.TTENCH_FOCUSED.0=你研究出一种能让你变得擅长猎杀单个怪物的附魔。<BR><BR>这种附魔能够被施加在剑上。附魔后的剑首次命中敌人威力会下降，但多次攻击同一目标威力会上升。
+ttresearch.name.TTENCH_FOCUSED=魔咒：专注打击
+ttresearch.lore.TTENCH_FOCUSED=盯着一个杀
+ttresearch.page.TTENCH_FOCUSED.0=你已调配出一种能让你擅长对付单一生物的魔咒。<BR><BR>该魔咒可应用于剑上。附魔后，对某只生物首次攻击造成的伤害会降低，但连续攻击同一只生物时造成的伤害会提高。
 
 # -- ENCHANTMENT: FINAL_STRIKE
-ttresearch.name.TTENCH_FINAL=魔咒：致命一击
-ttresearch.lore.TTENCH_FINAL=断头之斩！
-ttresearch.page.TTENCH_FINAL.0=你研究出一种能让你偶尔打出暴击的附魔。<BR><BR>这种附魔能够被施加在剑上。附魔后的剑有几率打出三倍伤害。
+ttresearch.name.TTENCH_FINAL=魔咒：终结一击
+ttresearch.lore.TTENCH_FINAL=直取首级！
+ttresearch.page.TTENCH_FINAL.0=你已调配出一种魔咒，能让你偶尔打出暴击。<BR><BR>该魔咒可应用于剑上。附魔后，攻击时有一定概率造成三倍伤害。
 
 # -- ENCHANTMENT: VALIANCE
 ttresearch.name.TTENCH_VALIANCE=魔咒：英勇
-ttresearch.lore.TTENCH_VALIANCE=临渊而退
-ttresearch.page.TTENCH_VALIANCE.0=你研究出一种能让你在生命濒危时爆发出更强战力的附魔。<BR><BR>这种附魔能够被施加在剑上。附魔后的剑在佩戴者生命垂危时威力会上升。
+ttresearch.lore.TTENCH_VALIANCE=背水一战
+ttresearch.page.TTENCH_VALIANCE.0=你已调制出一种能在生命值较低时提升战斗能力的魔咒。<BR><BR>该魔咒可应用于剑上。附魔后，当持有者生命值较低时，用该剑造成的伤害将会提高。
 
 
 # -- ENCHANTMENT: TUNNEL
 ttresearch.name.TTENCH_TUNNEL=魔咒：隧道
 ttresearch.lore.TTENCH_TUNNEL=挖啊挖的真烦人
-ttresearch.page.TTENCH_TUNNEL.0=你研究出一种能让你更轻松地沿着直线挖掘的附魔。<BR><BR>这种附魔能够被施加在工具上。附魔后的工具，沿着直线挖掘多个方块效率会加快。
+ttresearch.page.TTENCH_TUNNEL.0=你已研究出一种魔咒，能让你在直线挖掘时更有效率。<BR><BR>该魔咒可应用于工具上。附魔后，沿直线连续挖掘多个方块时会提高你的挖掘速度。
 
 # -- ENCHANTMENT: SHATTER
 ttresearch.name.TTENCH_SHATTER=魔咒：碎裂
 ttresearch.lore.TTENCH_SHATTER=谁还需要黑曜石
-ttresearch.page.TTENCH_SHATTER.0=你研究出一种能让你更高效地挖掘坚硬方块的附魔。<BR><BR>这种附魔能够被施加在工具上。附魔后的工具在挖掘坚硬方块时速度会显著提升。
+ttresearch.page.TTENCH_SHATTER.0=你已研制出一种魔咒，能让你更高效地破坏坚硬方块。<BR><BR>该魔咒可应用于工具上。附魔后，在挖掘坚硬方块时速度将大幅提升。
 
 # -- ENCHANTMENT: SHOCKWAVE
 ttresearch.name.TTENCH_SHOCKWAVE=魔咒：震荡波
 ttresearch.lore.TTENCH_SHOCKWAVE=迷你地震
-ttresearch.page.TTENCH_SHOCKWAVE.0=你研究出一种能让你利用落地的振荡杀敌的附魔。<BR><BR>这种附魔能够被施加在靴子上。穿上附魔后的靴子落地时，会发出震荡波杀死附近的怪物或玩家。<BR><BR>不幸的是各种类型的魔法都会让玩家变得更加轻盈，这会削弱震荡波的伤害效果。你觉得今后当你更加了解魔法你应该能找到解决这个问题的方法。
+ttresearch.page.TTENCH_SHOCKWAVE.0=你已调配出一种魔咒，使你在坠落时也能击杀敌人。<BR><BR>该魔咒可应用于靴子。附魔后，穿戴者每次坠落时，都会对周围的生物或玩家造成伤害。<BR><BR>遗憾的是，所有能让玩家变轻、从而避免摔落伤害的魔法，都会使玩家过轻，无法对实体造成伤害。你觉得等日后更了解这种魔法时，或许能找到办法解决这一点。
 
 # -- ENCHANTMENT: POUNCE
-ttresearch.name.TTENCH_POUNCE=魔咒：猫爪
-ttresearch.lore.TTENCH_POUNCE=像只凯蒂猫
-ttresearch.page.TTENCH_POUNCE.0=你研究出一种能让你骑到敌人身上的附魔。<BR><BR>这种附魔能够被施加在护腿上。穿戴上附魔的护腿后，处于空中时你的攻击会变得更加强大。
+ttresearch.name.TTENCH_POUNCE=魔咒：猛扑
+ttresearch.lore.TTENCH_POUNCE=身轻如燕
+ttresearch.page.TTENCH_POUNCE.0=你已调配出一种能让你跃向敌人的魔咒。<BR><BR>该魔咒可应用于护腿。附魔后，处于空中时，你的攻击会更强。
 
 
 # -- WAND FOCUS: EFREET'S FLAME
 ttresearch.name.FOCUS_SMELT=法杖核心：伊夫利特之焰
-ttresearch.lore.FOCUS_SMELT=丝带并没让它与众不同
-ttresearch.page.FOCUS_SMELT.0=向采掘法杖核心灌注烈焰的力量能得到一种兼具两者能力的新型法杖核心。<BR><BR>安装该核心的法杖能够向指向的方块发出采掘之杖那样的光束，并如同将其放入熔炉那样冶炼成其他物品。
+ttresearch.lore.FOCUS_SMELT=尽数焚毁
+ttresearch.page.FOCUS_SMELT.0=你将火焰与采掘核心结合，制成了兼具两者特性的核心。<BR><BR>此核心会像挖掘核心的射线一样，熔炼施法者所指向的世界中方块。只有能在普通熔炉中熔炼成其他方块的方块才会被熔炼。
 
 # -- WAND FOCUS: MENDING
 ttresearch.name.FOCUS_HEAL=法杖核心：愈合
-ttresearch.lore.FOCUS_HEAL=绷带，空洞和感觉
-ttresearch.page.FOCUS_HEAL.0=你知道岩精携有一种能够诱发瘟病的核心。你研究出一种方法来利用它获取好处。<BR><BR>装有这种法杖核心的法杖在挥舞时会抽取法杖中Vis缓慢治疗施法者的伤口。
+ttresearch.lore.FOCUS_HEAL=奶妈不朽
+ttresearch.page.FOCUS_HEAL.0=你知道岩精携带有一种能引发疾病的强力核心，于是你设法将它们化为己用。<BR><BR>使用这枚核心时，它会缓慢治愈施法者的伤口，并在此过程中消耗法杖中的Vis。
 
 # -- WAND FOCUS: ENDER RIFT
-ttresearch.name.FOCUS_ENDER_CHEST=法杖核心： 末影裂痕
-ttresearch.lore.FOCUS_ENDER_CHEST=对第四维度的打包
+ttresearch.name.FOCUS_ENDER_CHEST=法杖核心： 末影裂隙
+ttresearch.lore.FOCUS_ENDER_CHEST=通往第四维度的“口袋”
 ttresearch.page.FOCUS_ENDER_CHEST.0=将手镜与次元洞相结合，你成功构筑出一枚可撕裂末影裂隙的核心，使你得以远程存取末影箱中的物品。
 ttresearch.page.FOCUS_ENDER_CHEST.ES=将手镜与次元洞相结合，你成功构筑出一枚可撕裂末影裂隙的核心，使你得以远程存取末影箱中的物品。<BR>Shift右键点击末影箱，即可将该核心设定为对应颜色；若Shift右键点击黑曜石，则会将其设定为原版末影存储空间。
 
 # -- CURSED SPIRIT'S BLADE
 ttresearch.name.BLOOD_SWORD=咒灵之剑
-ttresearch.lore.BLOOD_SWORD=你又不愉快了
-ttresearch.page.BLOOD_SWORD.0=你打造出一柄威力无双的魔剑。然而要发挥这种威力必须以执剑者的鲜血饲之。<BR><BR>只要挥剑斩中任何东西，剑身都会抽取执剑者一颗心的生命值。而使用该剑格挡则无论受到多大程度的伤害总是固定丢失1.5颗心的伤害。<BR><BR>此外，只要手持该剑就能加持一道坚定的灵气来增加移动速度。
-ttresearch.page.BLOOD_SWORD.1=你也发现了这把剑能收割怪物的灵魂而不是普通的掉落物。该能力可通过shift右击来激活。这些灵魂含有丰富的源质，但你觉得它们还有其他的用途 。
+ttresearch.lore.BLOOD_SWORD=你真让人不快
+ttresearch.page.BLOOD_SWORD.0=你打造出了一把威力无与伦比的魔剑。然而，为了维持这份力量，这把剑需要以挥剑者的鲜血为食。<BR><BR>用此剑造成任何伤害时，攻击者自身也会受到一颗心的伤害。用这把剑格挡时，无论原本伤害是多少，都只会造成1.5颗心的伤害。<BR><BR>此外，仅仅持有这把剑便会赋予持有者坚定的灵气场，使其移动速度比平常更快。
+ttresearch.page.BLOOD_SWORD.1=你还发现，这把剑可以收割生物的灵魂，而非获得常规掉落物。该能力可通过Shift右击触发。这些灵魂富含源质，但你怀疑它们或许还有其他用途。
 
 # -- Mob Summoning
-ttresearch.name.SUMMON=怪物召唤
-ttresearch.lore.SUMMON=近乎死灵法师
-ttresearch.page.SUMMON.0=如今你已能够利用咒灵之剑捕获的灵魂召唤出怪物。在死灵石板附近放置三个基座。于基座上放置三个灵魂要素。不同类型的灵魂要素对应不同类型的怪物。每种怪物的构成都不相同。
-ttresearch.page.SUMMON.1=通过制造注魔灵魂要素，无需消耗灵魂要素就能召唤出怪物。但使用注魔灵魂要素进行召唤，仪式会比平时更加缓慢。
+ttresearch.name.SUMMON=生物召唤
+ttresearch.lore.SUMMON=近乎死灵法术
+ttresearch.page.SUMMON.0=你可以使用从咒灵之剑中获得的灵魂来召唤生物。在死灵石板周围放置三个基座，并在基座上放置三个灵魂要素。不同类型的灵魂要素会召唤出不同类型的生物。每种生物的构成各不相同。
+ttresearch.page.SUMMON.1=通过制作注魔灵魂要素，你可以在不消耗灵魂要素的情况下召唤生物。使用注魔灵魂要素进行召唤比普通方式慢得多。
 
 # -- TRANSVECTOR DISLOCATOR
-ttresearch.name.DISLOCATOR=矢量转位仪
+ttresearch.name.DISLOCATOR=跨载置换器
 ttresearch.lore.DISLOCATOR=无需血魔法
-ttresearch.page.DISLOCATOR.0=通过研究Motion源质，你设法制造出一台能够交换方块空间位置的设备。<BR><BR>这台设备用起来类似矢量变换接口，必须使用矢量变换接口绑定器将它绑定到另一个位置，你可以通过法杖设置它的朝向，当接收到红石信号后它会将朝向的方块与绑定位置的方块交换位置。它也能够传输这些位置上的实体（生物，船，矿车等）。<BR><BR>可以像伪装矢量变换接口那样伪装它。但它有更远的工作范围：高达16格。
+ttresearch.page.DISLOCATOR.0=通过研究运动，你成功创造了一个能够交换空间中两个方块的方块。<BR><BR>这个方块的作用类似跨载接口：必须先用跨载绑定器将它绑定到空间中的另一处位置；可以用法杖设定它的朝向；当接收到红石信号时，置换器会将它前方的方块与通过绑定器链接的方块交换。它还会传送这两个区域内的所有实体。<BR><BR>它可以像跨载接口一样进行伪装。它的作用距离比跨载接口更远，为16格。
 
 # -- HELMET OF REVEALING
 ttresearch.name.REVEALING_HELM=揭示头盔
-ttresearch.lore.REVEALING_HELM=这就是我不用PS的原因
-ttresearch.page.REVEALING_HELM.0=事实表明，揭示护目镜没办法防御袭击而来的僵尸。你认为已经有了解决方案：将护目镜和奇金头盔合二为一。好吧，事实证明不是看上去那么简单。需要施加一点点魔法来避免反馈循环，还需要再施加一点点魔法来防止脱落，但总的来说，它基本可以投入使用了。
+ttresearch.lore.REVEALING_HELM=省事替代方案
+ttresearch.page.REVEALING_HELM.0=事实证明，护目镜对僵尸的攻击起不了多大防护作用。不过你觉得自己有办法解决：把揭示护目镜绑在奇金头盔上，就能同时获得两者的好处。嗯，实际做起来要比这稍微复杂一点。需要一点魔法来避免反馈回路，还需要一点魔法防止它们滑落，但总体来说，多少还是能用的。
 
 # -- THAUMIC REHABILITATOR
 ttresearch.name.REPAIRER=奇术修复台
-ttresearch.lore.REPAIRER=比用棍子穿过马铃薯的伤害还小
-ttresearch.page.REPAIRER.0=你制造出一台能够修复破损工具的新设备。拿着破损工具右击设备，该设备就会通过与之相连的源质管道汇集源质来修复物品。<BR><BR>修复物品需要消耗Instrumentum源质。<BR><BR>戴着护目镜或者揭示头盔能够看见完全修复该物品还需要多少源质。<BR><BR>物品可通过某些自动化手段输入或输出。物品仅会在修复完成时输出。
+ttresearch.lore.REPAIRER=挽回你造成的损坏
+ttresearch.page.REPAIRER.0=你制造了一台新装置，用于修复损坏的工具。手持损坏的工具右键点击该方块，并接入源质管道，它便会收集源质来修复工具。<BR><BR>用于修复物品的源质是Instrumentum。<BR><BR>戴上揭示护目镜查看该方块时，还能看到其中物品的损耗程度。物品修复过程中会发出红石信号。<BR><BR>可通过自动化设备放入和取出物品。只有修复完成后，它才会将物品取出。
 
 # -- WAND FOCUS: DISTORTION
-ttresearch.name.FOCUS_DEFLECT=法杖核心：扭曲
-ttresearch.lore.FOCUS_DEFLECT=我不是天使
-ttresearch.page.FOCUS_DEFLECT.0=你制造出一种法杖核心，能够防护你免遭来袭的火球伤害。<BR><BR>这种核心在使用时会持续抽取其插入的法杖内的Vis，以在施法者附近召唤出一道防护的幕墙，使得穿过它们的寻常炮弹变得毫无伤害。<BR><BR>此处寻常炮弹包括箭矢，雪球以及药水。但似乎这种防护并不足以抵御一些更强力的攻击，比如火球或者凋灵头颅。
+ttresearch.name.FOCUS_DEFLECT=法杖核心：偏转
+ttresearch.lore.FOCUS_DEFLECT=湍流屏障
+ttresearch.page.FOCUS_DEFLECT.0=你制出了一枚用以抵御袭来火力的法杖核心。<BR><BR>该核心在使用时会持续从所嵌入的法杖中抽取Vis，以在施法者周围召出一道护罩，使普通弹射物变得无害。<BR><BR>普通弹射物包括箭矢、雪球或药水。看来这道护罩还不足以偏转更强的攻击，例如火球或凋灵之首。
 
 # -- LEVITATOR LOCOMOTIVE
-ttresearch.name.LEVITATOR_LOCOMOTIVE=悬浮平台
+ttresearch.name.LEVITATOR_LOCOMOTIVE=悬浮行进装置
 ttresearch.lore.LEVITATOR_LOCOMOTIVE=忽左忽右
-ttresearch.page.LEVITATOR_LOCOMOTIVE.0=你制造出一台将东西移来移去的巧妙设备。将两个悬浮平台中继呈直线放置，它们之间会发出一道力场光束。如若粒子效果开启能显示出炫酷的视觉效果。<BR><BR> 将悬浮平台放置于它们所发出的光束上。悬浮平台会连同放置于其上的方块，沿着直线来回移动。
+ttresearch.page.LEVITATOR_LOCOMOTIVE.0=你设计了一套用以令物体往复移动的新型装置。将两个悬浮行进中继沿直线相对布设，二者之间便会投射出一道力场光束。若已启用粒子效果，光束将呈可见状态。<BR><BR>将一台悬浮行进装置放置于该投射光束内，行进装置便会沿光束往复滑行，并运载位于其顶端的方块。
 
 # -- ETHEREAL PLATFORM
 ttresearch.name.PLATFORM=空灵平台
-ttresearch.lore.PLATFORM=隐藏于溴化钡显影术
-ttresearch.page.PLATFORM.0=你设计出一种方块，仅对伫立于其上的人才实在存在。如若未站立于上，或者处于潜行，则该方块对他们不会有碰撞体积。<BR><BR>拿着其他方块右击能够对这种方块的样子进行伪装。<BR><BR>你觉得配合奥术悬浮台你能够达成许多有趣的效果。
+ttresearch.lore.PLATFORM=它真的在那里吗？
+ttresearch.page.PLATFORM.0=你设计出一种只有站在其上的人才会将其视为实体的方块。对于不符合该条件，或正在潜行的人来说，这个方块没有碰撞箱。<BR><BR>用其他方块直接右击，还可以对这个方块进行伪装。<BR><BR>你觉得把它和奥术悬浮台搭配起来，能产生一些有趣的效果。
 
 # KAMI RESEARCH
 
 # -- DIMENSIONAL SHARDS
-ttresearch.name.DIMENSION_SHARDS=次元裂片
-ttresearch.lore.DIMENSION_SHARDS=自新世界的珍奇
-ttresearch.page.DIMENSION_SHARDS.0=类似主世界，下界和末地同样也有独特的水晶碎片，有时候它们会极少见地出现在原住民，比如下界的僵尸猪人或者末地的末影人，手中。或许它们在今后的某些研究里能派得上用场，尽管你还不能非常确定。 <BR><BR><IMG>ttinkerer:textures/items/netherShard.png:0:0:255:255:0.0625</IMG><IMG>ttinkerer:textures/items/enderShard.png:0:0:255:255:0.0625</IMG>
+ttresearch.name.DIMENSION_SHARDS=维度碎片
+ttresearch.lore.DIMENSION_SHARDS=异界稀珍
+ttresearch.page.DIMENSION_SHARDS.0=与主世界类似，下界和末地也各有其特定的碎片，它们偶尔会由栖息在下界的僵尸猪人或末地的末影人持有。这些碎片日后或许会有用处，只是你还不太确定该如何使用。<BR><BR><IMG>ttinkerer:textures/items/netherShard.png:0:0:255:255:0.0625</IMG><IMG>ttinkerer:textures/items/enderShard.png:0:0:255:255:0.0625</IMG>
 
 # -- ICHOR
 ttresearch.name.ICHOR=灵液
 ttresearch.lore.ICHOR=神之血
-ttresearch.page.ICHOR.0=涉猎奇术的全部科类，进行广泛的研究，你发现了一种物质，你认为它将是你今后竭力研究的对象。<BR><BR>这种极端强大的物质，你名之为“灵液”，蕴含着来自下界之星的天然觉醒之力。你确信今后它将会被广泛应用于不计其数的设备。
+ttresearch.page.ICHOR.0=经过对奇术各领域的广泛研究，你发现了一种物质，并认为它是你下一步努力的方向。<BR><BR>你将这种极其强大的物质称为“灵液”，蕴含着下界之星的原始觉醒力量。你确信，未来定能将它用于无数装置之中。
 
 # -- ICHORCLOTH
 ttresearch.name.ICHOR_CLOTH=灵布
-ttresearch.lore.ICHOR_CLOTH=战维同步
-ttresearch.page.ICHOR_CLOTH.0=你研究出一种方法，能够向附魔布匹灌入你新近的研究品灵液。有趣的是，灌注过程无需传统的注魔程序，因为灵液很容易吸收钻石并与布匹融合。<BR><BR>然而，要想顺利完成该步骤，你不仅需要手持完全充能的你之前研究出的最好的法杖，并且还必须身着全套奇术使法袍，只有如此才能提高足够的能量完成注魔。<BR><BR>你觉得是时候考虑设计新的法杖了。
+ttresearch.lore.ICHOR_CLOTH=希望你的针够结实
+ttresearch.page.ICHOR_CLOTH.0=你找到了将附魔布匹与你最新的发现——灵液相融合的方法。说来有趣，这一过程并不需要常规的注魔步骤，因为灵液会轻易吸收钻石，并与布匹融为一体。<BR><BR>不过，要完成此事，不仅需要将你设计过的最强法杖完全充能，还必须穿上一整套奇术使法袍，才能传递足够能量来完成创造。<BR><BR>你觉得，是时候开始设计一根新法杖了。
 
 # -- ICHORIUM
 ttresearch.name.ICHORIUM=灵髓
-ttresearch.lore.ICHORIUM=并非来自第55层
-ttresearch.page.ICHORIUM.0=对灵液更加深入的研究揭示其具有与凡俗物质混合的能力。将灵液与多数凡俗物质混合通常得不到什么好的结果，但你曾经将它与钻石和布匹混合得出成功，而这一次，你尝试了奇金。<BR><BR>新得到的这种合金强度极高，韧性极佳，凡俗的材料从未达到过如此卓绝的指标。你目前尚未研究出它的具体应用，但你知道这应该花不了太长时间。
+ttresearch.lore.ICHORIUM=比钻石更坚硬
+ttresearch.page.ICHORIUM.0=对灵液的进一步研究表明，它能与大多数凡俗材料融合。大多数融合结果都毫无用处，不过你此前曾成功将其与钻石和布匹融合，而这一次，是与奇金融合。<BR><BR>新得到的这种金属极其强韧，坚韧程度远非凡俗材料所能企及。你尚未找到它的用途，但你知道用不了多久就能有所发现。
 
 # -- ICHORCLOTH STRAPPED SILVERWOOD WAND CORE
 ttresearch.name.ROD_ICHORCLOTH=灵液编织银树杖柄
-ttresearch.lore.ROD_ICHORCLOTH=塞满嘴
-ttresearch.page.ROD_ICHORCLOTH.0=干得漂亮。用灵布对银树杖芯注魔，你设法制造出了一支终极杖柄。<BR><BR>这支杖柄对各种Vis的容量都高达1000点。用于加工各种昂贵的奥术材料都绰绰有余，毫无压力。现在摆在你面前的问题反而是，上哪弄那么多Vis充满它呢？ 
+ttresearch.lore.ROD_ICHORCLOTH=名字可真够长的
+ttresearch.page.ROD_ICHORCLOTH.0=你做到了。通过将灵布注魔到银木杖柄中，你成功创造出了一根终极杖柄。<BR><BR>这根杖柄对每种Vis的容量都高达1000点。这肯定能让合成昂贵部件时轻松不少。不过现在问题来了：你要去哪儿弄到这么多Vis呢？
 
 # -- ICHORIUM WAND CAPS
 ttresearch.name.CAP_ICHOR=灵髓杖端
-ttresearch.lore.CAP_ICHOR=类似Steam平台折扣
-ttresearch.page.CAP_ICHOR.0=你将灵髓锭投入了它的第一项应用，用于设计一支能够减免各种Vis消耗30%的杖端。现在你能拿这玩意儿做出一堆能够储存更多Vis的法杖了。
+ttresearch.lore.CAP_ICHOR=有点像Steam平台大促
+ttresearch.page.CAP_ICHOR.0=你首次将灵髓派上用场，设计出了能让你能为各项事务提供30%减免的杖端。现在你需要真正加以利用，制作一根能储存更多Vis的法杖。
 
 # -- ICHORCLOTH ARMOR
 ttresearch.name.ICHORCLOTH_ARMOR=灵布法袍
-ttresearch.lore.ICHORCLOTH_ARMOR=神威千古……等等
-ttresearch.page.ICHORCLOTH_ARMOR.0=你研究出如何将灵布编织成衣服。<BR><BR>这些新织就的服饰皆具有凡俗钻石套抵御伤害之效用。不仅如此，这套衣服没有耐久一说，永远都不会刮擦磨损。
+ttresearch.lore.ICHORCLOTH_ARMOR=无可匹敌，无可摧破，无可企及
+ttresearch.page.ICHORCLOTH_ARMOR.0=你已掌握了将灵布织成衣物的方法。<BR><BR>就保护穿戴者免受伤害而言，这些新衣物的效果大致与凡俗的钻石盔甲相当。不过，这种布料完全无法破坏，连一丝划痕都不会留下。
 
 # -- COWL OF THE ABYSSAL DEPTHS
-ttresearch.name.ICHORCLOTH_HELM_GEM=无尽深渊之帽
-ttresearch.lore.ICHORCLOTH_HELM_GEM=只是些友好的甲壳动物
-ttresearch.page.ICHORCLOTH_HELM_GEM.0=你研究出一种方法，能够改造灵布兜帽，让它变得更加强大。<BR><BR>首先，它兼具揭示护目镜的法用。<BR>其次，穿戴者将会获得水下呼吸的能力，水下视野也将如水晶般澄澈。<BR>最后，戴上这顶兜帽的人会发现即使饿着肚子，生命值也依旧会自动回复，就像不戴兜帽但饱腹度却满着时那样。按U可关闭护甲特殊效果。
+ttresearch.name.ICHORCLOTH_HELM_GEM=灵布兜帽「深渊带」
+ttresearch.lore.ICHORCLOTH_HELM_GEM=只是些友好的甲壳类
+ttresearch.page.ICHORCLOTH_HELM_GEM.0=你找到了将灵布兜帽升级为更强形态的方法。<BR><BR>首先，这顶兜帽同时兼具揭示护目镜的作用。<BR>其次，穿戴者可获得无限的水下呼吸能力，以及清晰无比的水下视野。<BR>最后，穿戴这顶兜帽的人即使饱食度未满，生命值也依旧会自动回复，就如同处于饱腹状态一般。按下U可开关该盔甲的效果。
 
 # -- ROBES OF THE STRATOSPHERE
-ttresearch.name.ICHORCLOTH_CHEST_GEM=云霄塔法袍
-ttresearch.lore.ICHORCLOTH_CHEST_GEM=人们也可以穿穿这个
-ttresearch.page.ICHORCLOTH_CHEST_GEM.0=你研究出一种方法，能够改造灵布法袍，让它变得更加强大。<BR><BR>首先，穿戴上这种法袍会受到飞行能量的护佑，背后生长出燃烧的羽翼，能够让你在短时间内（5分钟内）飞上天任意遨游，并且无视掉落伤害。<BR>不仅如此，类似扭曲法杖核心的威能，穿戴这件法袍后还能抵御箭矢火球等抛射物的袭击。按U可关闭护甲特殊效果。
+ttresearch.name.ICHORCLOTH_CHEST_GEM=灵布法袍「平流层」
+ttresearch.lore.ICHORCLOTH_CHEST_GEM=男孩子们也能穿这个
+ttresearch.page.ICHORCLOTH_CHEST_GEM.0=你找到了将灵布法袍升级为更强形态的方法。<BR><BR>首先，只需穿上这套法袍，穿戴者便会获得永恒飞行的力量（附带不会在5分钟后烧毁的翅膀），并完全免疫摔落伤害。<BR>这件法袍还会被动保护穿戴者免受任何普通投射物的伤害，效果类似偏转核心。按U可开关此盔甲的效果。
 
 # -- LEGGINGS OF THE BURNING MANTLE
-ttresearch.name.ICHORCLOTH_LEGS_GEM=熔岩地幔之护腿
-ttresearch.lore.ICHORCLOTH_LEGS_GEM=暖意
-ttresearch.page.ICHORCLOTH_LEGS_GEM.0=你研究出一种方法，能够改造灵布护腿，让它变得更加强大。<BR><BR>这种护腿被灌入了灵魂的烈焰。<BR>首先，它能散发出亮度犹胜超能闪耀之光的光芒，不但能让穿戴者犹如手持着电筒般视野开阔，还能让他犹如暗夜里的萤火虫般广受瞩目。<BR>其次，这种护腿不但能抵御火焰伤害，还能将其转换为治愈效果。按U可关闭护甲特殊效果。
-ttresearch.page.ICHORCLOTH_LEGS_GEM.1=如你出于某种原因宁可静默于黑暗，只须拿着护腿按住shift右击即可关闭它的照明功能。
+ttresearch.name.ICHORCLOTH_LEGS_GEM=灵布护腿「燃烧地幔」
+ttresearch.lore.ICHORCLOTH_LEGS_GEM=感觉暖暖的
+ttresearch.page.ICHORCLOTH_LEGS_GEM.0=你找到了将灵布护腿升级为更强形态的方法。<BR><BR>这件护腿注入了火焰之魂。<BR>其一，它会在穿戴者周围散发光芒，甚至比超能闪耀之光更明亮。这道光还会向穿戴者注视的方向延伸，犹如手电筒一般；只要创造者仍然存在，其有效范围还会大幅扩展。<BR>此外，这条护腿不仅提供抗火能力，还会将受到的火焰伤害转化为治疗。按U可开关此盔甲的效果。
+ttresearch.page.ICHORCLOTH_LEGS_GEM.1=若你出于任何理由想要身处黑暗之中，只需拿着护腿按住Shift右键点击即可开关照明功能。
 
 # -- BOOTS OF THE HORIZONTAL SHIELD
-ttresearch.name.ICHORCLOTH_BOOTS_GEM=地平线盾牌之靴
-ttresearch.lore.ICHORCLOTH_BOOTS_GEM=离开临冬城来到君临城亦犹如微风迎面
-ttresearch.page.ICHORCLOTH_BOOTS_GEM.0=你研究出一种方法，能够改造灵布靴子，让它变得更加强大。<BR><BR>类似旅行者之靴，这双靴子也能赋予穿戴者卓绝顺畅的运动能力，让穿戴者更更快，更更高，更更远，让运动变得犹如微风迎面般容易。穿戴者将能直接跨过一格高的台阶，除非处于潜行状态。<BR>穿戴后还自带获得急迫II的buff效果，并且会让走过的泥土发芽变成草地，无视一切掉落伤害。按U可关闭护甲特殊效果。
+ttresearch.name.ICHORCLOTH_BOOTS_GEM=灵布靴子「纵地之盾」
+ttresearch.lore.ICHORCLOTH_BOOTS_GEM=九成陆行兽倾情推荐
+ttresearch.page.ICHORCLOTH_BOOTS_GEM.0=你找到了将灵布靴子升级为更强形态的方法。<BR><BR>这双靴子能带来极其平滑的移动体验，类似旅行者之靴。穿上它后，穿戴者的移动速度、跳跃高度和跳跃距离都会得到增强，让行动变得轻而易举。你还可以像走在台阶上一样走过1格高的方块，潜行即可临时禁用该效果。<BR>穿着这双靴子还会持续获得急迫 II效果，还会将下方任意泥土转化为草方块，并免疫所有摔落伤害。按下U可开关此盔甲的效果。
 
 # -- FELINE AMULET
 ttresearch.name.CAT_AMULET=猫神护身符
-ttresearch.lore.CAT_AMULET=别在茶餐厅和猫打架
-ttresearch.page.CAT_AMULET.0=没费多久功夫，你就想出法子让那些你憎恶的苦力怕再也无法近身。<BR><BR>最终，利用苦力怕畏惧猫的知识，你设计出了一枚能让苦力怕避之如虎的护身符。不仅如此，这些可怜的家伙吓得发愣，都聚集不起火力自爆了。赞耶！装备在项链栏才有效。
+ttresearch.lore.CAT_AMULET=就像倒霉日子里的黑猫
+ttresearch.page.CAT_AMULET.0=你没花多久就得出结论：你讨厌所有那些苦力怕悄悄摸到你身边的时刻。<BR><BR>为此，利用你所掌握的“苦力怕害怕猫”的知识，你制作了一枚护符；只要随身携带，所有苦力怕就会因你的存在而惊慌逃窜。不仅如此，它们还会被吓到连引爆所需的蓄力都积攒不起来。太棒了。必须佩戴在项链栏中才会生效。
 
 # -- ICHORIUM TOOLS
 ttresearch.name.ICHOR_TOOLS=灵髓工具
-ttresearch.lore.ICHOR_TOOLS=设计的巅峰
-ttresearch.page.ICHOR_TOOLS.0=你发现了如何利用灵髓制作工具。这些工具非常强大，比钻石做的还了不起，更了不起的是，还不用坏。<BR><BR>要制作这样了不起的工具，木棍当手柄就不太合适了，你决定换成银树杖芯来代替。
+ttresearch.lore.ICHOR_TOOLS=设计之巅
+ttresearch.page.ICHOR_TOOLS.0=你发现了如何用灵髓制作工具。这些工具极为强大，甚至胜过钻石，而且永远不会损坏。<BR><BR>为了制作这些工具，普通木棍已不足以胜任，你决定改用银树杖柄。
 
 # -- AWAKENED ICHORIUM PICKAXE
 ttresearch.name.ICHOR_PICK_GEM=觉醒灵髓镐
-ttresearch.lore.ICHOR_PICK_GEM=谁还会需要采石场？
-ttresearch.page.ICHOR_PICK_GEM.0=你唤醒了灵髓镐真正的力量。这柄镐子不仅将保留沉睡状态下具有的一应能力，还获得了模式切换功能，只需要按住shift右击即可。<BR><BR>在方块模式（绿色）下它按正常方式挖掘。<BR><BR>在正方模式（红色）下它会一次挖出5x5的区域，为方便故，该区域位置会相对挖掘起始位置有所偏移。<BR><BR>在线型模式（蓝色）下
-ttresearch.page.ICHOR_PICK_GEM.1=它会从起始方块开始呈直线挖下10格方块。甚至能破开基岩，让你进入大地之核。你相信在那里挖掘收获会更加丰硕。
+ttresearch.lore.ICHOR_PICK_GEM=谁还需要采石场？
+ttresearch.page.ICHOR_PICK_GEM.0=你唤醒了灵髓镐真正的潜力。这把镐具备普通灵髓镐的全部特质，而且，按住Shift右键点击还可切换模式。<BR><BR>方块模式（绿色）：它会正常破坏方块。<BR><BR>方形模式（红色）：它会破坏起始方块周围5x5的区域。该区域会有所偏移，以便于开采。<BR><BR>线型模式（蓝色）：
+ttresearch.page.ICHOR_PICK_GEM.1=它会从起始方块开始，破坏一条长10格的直线。它还能破坏基岩，带你深入地心。你相信在那里挖掘或许会更有收获。
 
 
 # -- AWAKENED ICHORIUM SHOVEL
 ttresearch.name.ICHOR_SHOVEL_GEM=觉醒灵髓锹
-ttresearch.lore.ICHOR_SHOVEL_GEM=再也不要沙砾！
-ttresearch.page.ICHOR_SHOVEL_GEM.0=你唤醒了灵髓锹真正的力量。这柄锹不仅将保留沉睡状态下具有的一应能力，还获得了模式切换功能，只需要按住Shift右击即可。<BR><BR>在方块模式（绿色）下它按正常方式挖掘。<BR><BR>在正方模式（红色）下它会在起始方块周围一次挖出5x5的区域。<BR><BR>在柱型模式（蓝色）下它会呈柱形在上下各8格的范围内挖掘与起始方块同类型的方块。
+ttresearch.lore.ICHOR_SHOVEL_GEM=再无沙砾！
+ttresearch.page.ICHOR_SHOVEL_GEM.0=你唤醒了灵髓锹真正的潜力。这把锹拥有普通灵髓铲的全部特质，而且，按住Shift右键点它还可切换模式。<BR><BR>方块模式（绿色）：它会正常破坏方块。<BR><BR>方形模式（红色）：它会破坏起始方块周围5x5的区域。<BR><BR>柱型模式（蓝色）：它会破坏与最初破坏的方块同类型的方块柱，向上和向下各8格。
 
 # -- AWAKENED ICHORIUM AXE
 ttresearch.name.ICHOR_AXE_GEM=觉醒灵髓斧
-ttresearch.lore.ICHOR_AXE_GEM=杀人如割草
-ttresearch.page.ICHOR_AXE_GEM.0=你唤醒了灵髓斧真正的力量。这柄斧头不仅将保留沉睡状态下具有的一应能力，还获得了模式切换功能，只需要按住shift右击即可。<BR><BR>在方块模式（绿色）下它按正常方式伐木。<BR><BR>在正方模式（红色）下它能同时伐掉起始木材周围的方块。<BR><BR>在伐木模式（蓝色）下它能伐掉起始木材所在的整棵树。<BR><BR>此外，这柄斧头也非常适合用来收割植物的生命。
+ttresearch.lore.ICHOR_AXE_GEM=称职的伐木手
+ttresearch.page.ICHOR_AXE_GEM.0=你唤醒了灵髓斧真正的潜力。这把斧头拥有普通灵髓斧的全部特质，而且，按住Shift右键点击还可切换模式。<BR><BR>方块模式（绿色）：它会正常破坏方块。<BR><BR>方形模式（红色）：它会破坏起始方块周围5x5的区域。<BR><BR>树木模式（蓝色）：只需砍倒树木的任意一个方块，就能砍倒整棵树。<BR><BR>这把斧头也极其擅长砍伐植物。
 
 # -- AWAKENED ICHORIUM SWORD
 ttresearch.name.ICHOR_SWORD_GEM=觉醒灵髓剑
-ttresearch.lore.ICHOR_SWORD_GEM=来自一个更文明时代的优雅武器
-ttresearch.page.ICHOR_SWORD_GEM.0=你唤醒了灵髓剑真正的力量。这柄剑不仅将保留沉睡状态下具有的一应能力，还获得了模式切换功能，只需要按住shift右击即可。<BR><BR>在单杀模式（绿色）下它按正常方式进行攻击。<BR><BR>在区域模式（红色）下它将会伤害到被击中目标三格范围的所有生物。<BR><BR>在狩魂模式（蓝色）下它的威力将会略微减小，但每一击都能使得持剑者增加一颗魂心。 <BR>[下页]
-ttresearch.page.ICHOR_SWORD_GEM.1=魂心相当于一次性的生命值。如角色拥有魂心，魂心条将会显示在饱腹度上方，状如金属。它们能够代替玩家承受伤害，而它们受到伤害后会随之消失。
+ttresearch.lore.ICHOR_SWORD_GEM=更文明时代的优雅武器
+ttresearch.page.ICHOR_SWORD_GEM.0=你唤醒了灵髓剑真正的潜力。这把剑具备普通灵髓剑的全部特质，而且，按住Shift右键点击还可切换模式。<BR><BR>单体模式（绿色）：它会正常攻击生物。<BR><BR>范围模式（红色）：它会攻击被击中生物周围3格半径内所有同类生物。<BR><BR>狩魂模式（蓝色）：造成的伤害低于平常，但每次命中都会赐予攻击者一颗魂心。<BR>[下页]
+ttresearch.page.ICHOR_SWORD_GEM.1=魂心是一次性的生命值。存在时，它们会显示为饥饿条上方的金属心。它们会抵挡持有者受到的伤害，但也会在此过程中消失。
 
 # -- BOTTOMLESS POUCH
 ttresearch.name.ICHOR_POUCH=无底袋
@@ -581,80 +581,80 @@ ttresearch.lore.FOCUS_XP_DRAIN=环保型Vis
 ttresearch.page.FOCUS_XP_DRAIN.0=在造出一把能容纳海量Vis的法杖后，你得出结论：自己需要另一种Vis来源。<BR><BR>为此，你创造了一种核心，可从你的经验池中汲取经验，并快速将其转化为Vis，可惜效率不高。
 
 # -- PROTOCLAY
-ttresearch.name.PROTOCLAY=息壤
-ttresearch.lore.PROTOCLAY=从造物主那偷来的
-ttresearch.page.PROTOCLAY.0=你厌倦了总是要轮换工具的日子。<BR><BR>这团混有灵髓的物质，能够在你使用错误工具进行操作时自动将手持工具切换为合适的觉醒灵髓工具。<BR><BR>例如，一旦你试图用觉醒灵髓镐挖土，而物品栏里却有觉醒灵髓锹时，手持工具会马上自动替换成觉醒灵髓锹，以便让你更快速地挖下泥土。
+ttresearch.name.PROTOCLAY=原初黏土
+ttresearch.lore.PROTOCLAY=自造物中窃取而来
+ttresearch.page.PROTOCLAY.0=你厌倦了频繁切换工具的繁琐。<BR><BR>此混合物在与灵髓融合后，会在尝试用错误工具破坏方块时，将手持的觉醒灵髓工具自动切换为适配当前所指方块的觉醒灵髓工具。<BR><BR>例如，当物品栏中存有觉醒灵宝锹，而手持觉醒灵髓镐尝试破坏泥土时，二者将会互换，从而迅速清理该泥土方块。
 
 # -- CELESTIAL GATEWAY
-ttresearch.name.WARP_GATE=仙域之门
-ttresearch.lore.WARP_GATE=电波变换
-ttresearch.page.WARP_GATE.0=你设计出一种能够让你传送到其他位置的复杂装置。将仙域珍珠（参见下页）放入这台设备中，它将允许玩家传送到世界上的许多其他位置。<BR><BR>一共可以设置10个位置。在设备的图形界面（右击开启）中你可以禁止其他仙域之门与之相连。<BR><BR>要查看能够前去的可能位置列表，在设备上方潜行即可。
-ttresearch.page.WARP_GATE.1=为方便仙域之门定位，需要用仙域珍珠进行标记。手持它们按住shift右击仙域之门即可标记其位置（注意，对着空气按住shift右击会清楚地珍珠所保持之坐标）。<BR><BR>将仙域珍珠嵌入开启的仙域之门，即可传送到它标记的那扇仙域之门。传送是单向的，双向传送需要两颗珍珠。<BR><BR>为方便区分珍珠在仙域之门界面列表重点名字，可以利用铁砧为它们重命名。
+ttresearch.name.WARP_GATE=天域之门
+ttresearch.lore.WARP_GATE=诸多目的地的枢纽
+ttresearch.page.WARP_GATE.0=你设计了一套复杂的机构，用以在世界之中变更自身位置。放入天域珍珠（见下页）后，该方块便可实现向世界各处的传送。<BR><BR>最多可设定10个地点。右击打开方块的界面后，可切换选项以阻止其他天域之门与此门相连。<BR><BR>在方块上方潜行，即可调出可选的目的地列表。
+ttresearch.page.WARP_GATE.1=要在天域之门中设定位置，必须先用天域珍珠进行标记。手持珍珠潜行右键点击一座天域之门，即可记录其坐标（注：对空气潜行右击可清除已记录的位置）。<BR><BR>将珍珠放入天域之门后，即可传送至其绑定的那一座门。这种传送是单向的，若需双向通行，需要使用两颗珍珠。<BR><BR>通过铁砧为珍珠命名后，该名称将显示在天域之门的界面中，便于标识与区分。
 
 # -- WAND FOCUS: RECALL
-ttresearch.name.FOCUS_RECALL=法杖核心：仙域召唤
-ttresearch.lore.FOCUS_RECALL=炉石居处即家园
-ttresearch.page.FOCUS_RECALL.0=使用仙域之门传送固然很好，但你决心更进一步，制作一种用于传送的核心，让你无论身处何地都能进行传送。<BR><BR>如事先将绑定好后的仙域珍珠放入施法者的快捷栏内，经过短暂的吟唱后，就能够将施法者传送到绑定位置，犹如踏入仙域之门一般。当然，传送是以消耗Vis为代价的。
+ttresearch.name.FOCUS_RECALL=法杖核心：天域召回
+ttresearch.lore.FOCUS_RECALL=炉石所在便是家
+ttresearch.page.FOCUS_RECALL.0=用天域之门进行传送固然不错，但你决定更进一步，制作出一枚能让你在任何地方都能传送的核心。<BR><BR>只要施法者快捷栏中携带着一枚已正确绑定的天域珍珠，经过短暂施法后，这枚核心便会在将施法者传送至该位置，效果就如同使用了天域之门一样。当然，这需要消耗Vis。
 
 # -- FIRE
-ttresearch.name.FIRE_IGNIS=元素之焰：离火
-ttresearch.lore.FIRE_IGNIS=往火里注入……更多的火！
-ttresearch.page.FIRE_IGNIS.0=你想方设法增强超能闪耀之光的破坏力。当你在地上点燃这种火，它就会将所烧的方块转变为在下界等价的形式。
+ttresearch.name.FIRE_IGNIS=元素之焰：Ignis
+ttresearch.lore.FIRE_IGNIS=被注入了……更多火的火！
+ttresearch.page.FIRE_IGNIS.0=你成功强化了超能闪耀之光的破坏力。让这团火在主世界肆意蔓延，便能将方块转化为它们在下界中的对应形态。
 
-ttresearch.name.FIRE_AQUA=元素之焰：坎水
-ttresearch.lore.FIRE_AQUA=火上浇水，该熄了吧
-ttresearch.page.FIRE_AQUA.0=你已能完全逆转火焰的破坏力。这种火，若在下界燃烧，会将那里变为你的私家冬季乐园。
+ttresearch.name.FIRE_AQUA=元素之焰：Aqua
+ttresearch.lore.FIRE_AQUA=水加火。这下肯定不会出事。
+ttresearch.page.FIRE_AQUA.0=你成功逆转了火焰的破坏力。把这团火释放在下界时，它会把那里变成属于你的私人冬日乐园。
 
-ttresearch.name.FIRE_AER=元素之焰：巽风
-ttresearch.lore.FIRE_AER=姑妄信之也是蛮有用的技能
-ttresearch.page.FIRE_AER.0=不是说所有的人都喜欢甜点(desserts)么？那么这种火焰，在燃烧时会将一切变为沙漠(desert)。听起来就像是甜点。不是很棒么？
+ttresearch.name.FIRE_AER=元素之焰：Aer
+ttresearch.lore.FIRE_AER=悬置怀疑是一项实用的技能
+ttresearch.page.FIRE_AER.0=人人都爱吃甜点，对吧？嗯，这团火释放在世界上时，会把一切变成沙漠。这跟豆沙也差不离嘛，凑合算过关？
 
-ttresearch.name.FIRE_TERRA=元素之焰：坤地
-ttresearch.lore.FIRE_TERRA=做天底下用泥土能做的玩意儿该都够用了
-ttresearch.page.FIRE_TERRA.0=这种火焰能够将大范围内的方块化为泥土-这种有史以来最没用的玩意儿。是的，我是认真的，就是这种有史以来最没用的玩意儿。
+ttresearch.name.FIRE_TERRA=元素之焰：Terra
+ttresearch.lore.FIRE_TERRA=多到用不完的泥土，拿去……随便折腾吧
+ttresearch.page.FIRE_TERRA.0=这团火会把种类繁多的方块变成泥土。这大概是有史以来最没用的东西了。说真的，这简直就是有史以来最没用的玩意。
 
-ttresearch.name.FIRE_ORDO=元素之焰：秩序
+ttresearch.name.FIRE_ORDO=元素之焰：Ordo
 ttresearch.lore.FIRE_ORDO=秩序之焰
-ttresearch.page.FIRE_ORDO.0=秩序之焰已被重做，目前无效果。
+ttresearch.page.FIRE_ORDO.0=这团秩序之焰目前正在重制，暂时没有任何效果。
 
-ttresearch.name.FIRE_PERDITIO=元素火焰：混沌
-ttresearch.lore.FIRE_PERDITIO=大扫荡时间到
-ttresearch.page.FIRE_PERDITIO.0=某种宛如解药的火焰。你可以释放这个特别设计的火焰对付失控的元素火焰。它能够祛除元素火焰中的魔力将它们转变为普通火焰。
+ttresearch.name.FIRE_PERDITIO=元素火焰：Perditio
+ttresearch.lore.FIRE_PERDITIO=清理时间
+ttresearch.page.FIRE_PERDITIO.0=这团火更像是某种解毒剂。如果你的元素之焰已经失控，就可以释放这团专门设计的火焰。它会剥离元素之焰中的魔法，使其回归平凡形态。
 
 ttresearch.name.INFUSED_POTIONS=蕴魔作物
-ttresearch.lore.INFUSED_POTIONS=谁提起的蜜蜂？没人说过蜜蜂。
-ttresearch.page.INFUSED_POTIONS.0=将魔力碎片注入平凡的作物你便能够创造出全新形式的作物。这些种子生长出的作物能够收获许多种类的物品。每种要素都对应诸多不同类型的物品。
-ttresearch.page.INFUSED_POTIONS.1=你只能直接做出元始要素种子，但其他类型的种子可以通过培育得到。当收获成熟作物时，作物含有的魔法物质会残存于土壤中。在残存大量魔法物质的土壤中种植作物，残存要素与新种植作物所含要素会融合，因而生成新类型的蕴魔种子。
-ttresearch.page.INFUSED_POTIONS.2=培育作物因不同的要素倾向将会受特定效果影响。Terra要素可以增加土壤中魔法物质的残留量。Ignis要素有助于融合要素的形成。Ordo要素增加产量。Perditio要素增加种子掉落量。Aer要素使得作物受其他要素的影响效果更显著。同一株作物受要素影响所产生的倾向不超过50点。
-ttresearch.page.INFUSED_POTIONS.3=有两种方法能够赋予作物元始要素倾向。首先，作物会偶然地受相邻特定要素作物的影响而产生倾向，然而以这种方式同一株植物最多只能增加同种要素倾向5点。
-ttresearch.page.INFUSED_POTIONS.4=另外，作物还会直接抽走临近作物的要素倾向，被抽走要素倾向的作物必须拥有相等或更多的要素倾向点。
-ttresearch.page.INFUSED_POTIONS.5=有些作物会产出特殊的谷物，可用于酿造药水。<BR>地元药水会在攻击你的怪物与你之间召唤出障碍物。<BR>火元药水会让你的敌人陷入灼烧火球的包围。<BR>风元药水会让你的敌人一冲飞天。<BR>水元药水则会凝固邻近的熔岩。
+ttresearch.lore.INFUSED_POTIONS=谁说要养蜂了？没人说过要养蜂。
+ttresearch.page.INFUSED_POTIONS.0=你可以通过用魔法碎片注魔凡俗种子来创造一种全新的植物。这些种子能产出各种各样的物品。每种要素都会生成不同类型的物品。
+ttresearch.page.INFUSED_POTIONS.1=你只能合成元始要素种子，其余种子都必须通过培育获得。当成熟作物被收获时，会在土壤中留下魔法残留。如果作物种植在含有高浓度对应要素魔法残留的土壤中，两种要素便会结合，形成另一种要素的种子。
+ttresearch.page.INFUSED_POTIONS.2=也可以将要素倾向培育进作物中，以提升某些特性。Terra会增加留在土壤中的魔法残留。Ignis有助于生成新要素。Ordo会提高植物的产出。Perditio会增加种子掉落量。Aer会让植物更容易获得其他类型的倾向。单株植物最多只能拥有50点要素倾向。
+ttresearch.page.INFUSED_POTIONS.3=有两种方法让作物获得元始要素倾向。如果种植在具有对应要素的植物旁边，作物偶尔会吸收元始要素倾向。不过，以这种方式获得的单一要素倾向不会超过5点。
+ttresearch.page.INFUSED_POTIONS.4=作物也会从附近的作物中汲取倾向。作物会从相邻，且点数相等或更高的作物中汲取点数。
+ttresearch.page.INFUSED_POTIONS.5=某些植物会结出特殊谷物，可用来制作药水。<BR>Terra药水会在攻击你的生物之间召唤屏障。<BR>Ignis药水会将敌人困在火球之中。<BR>Aer药水会将敌人吹上天空。<BR>Aqua药水会冷却周围的熔岩。
 
 # -- WAILA
 ttwaila.nothing=空无一物
-ttwaila.currentTool=当前工具: %s
-ttwaila.leftClick=左击
-ttwaila.rightClick=右击
+ttwaila.currentTool=当前工具：%s
+ttwaila.leftClick=左键点击
+ttwaila.rightClick=右键点击
 ttwaila.redstone=红石激活
-ttwaila.autonomous=自发
-ttwaila.connected=链接到:%s
-ttwaila.repairing=修复中:%s
-ttwaila.finishedRepairing=已修复:%s
-ttwaila.allowIncoming=允许传入
-ttwaila.disallowIncoming=禁止传入
-ttwaila.pushingMode=模式:推开
-ttwaila.pullingMode=模式:牵引
-ttwaila.pushing=推开中
-ttwaila.pulling=牵引中
-ttwaila.pullingAdult=牵引:成熟体
-ttwaila.pullingChild=牵引:幼体
-ttwaila.pushingAdult=推开:成熟体
-ttwaila.pushingChild=推开:幼体
-ttwaila.pullingAdultType=牵引:成熟体%s
-ttwaila.pullingChildType=牵引:幼体%s
-ttwaila.pushingAdultType=推开:成熟体%s
-ttwaila.pushingChildType=推开:幼体%s
+ttwaila.autonomous=自主运行
+ttwaila.connected=已连接至：%s
+ttwaila.repairing=正在修复：%s
+ttwaila.finishedRepairing=修复完成：%s
+ttwaila.allowIncoming=允许传入传送
+ttwaila.disallowIncoming=不允许传入传送
+ttwaila.pushingMode=模式：推开
+ttwaila.pullingMode=模式：牵引
+ttwaila.pushing=正在推开
+ttwaila.pulling=正在牵引
+ttwaila.pullingAdult=正在牵引：成年
+ttwaila.pullingChild=正在牵引：幼体
+ttwaila.pushingAdult=正在推开:成熟体
+ttwaila.pushingChild=正在推开：幼体
+ttwaila.pullingAdultType=正在牵引：成年%s
+ttwaila.pullingChildType=正在牵引：幼体%s
+ttwaila.pushingAdultType=正在推开：成年%s
+ttwaila.pushingChildType=正在推开：幼体%s
 
 # -- NEI
-tt.nei.category.infusedseeds=蕴魔种子掉落
+tt.nei.category.infusedseeds=蕴魔种子掉落物
 tt.nei.chance=掉落概率

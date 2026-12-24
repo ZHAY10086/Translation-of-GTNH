@@ -26,7 +26,7 @@ bindings:
 
 * AE2原版提供了一种无线连接网络的方式————量子环，每对可以无线传递最多32个频道，<Color id="GREEN">可以跨维度连接</Color>，具体用法参考[量子环](./quantum_bridge.md)页面。
 
-* <ItemLink id="RIO:tile.remote_interface" showIcon="Left"/>是RemoteIO模组中的方块。远程接口类似矢量变幻接口/幻灵接口，可以远程代理一个方块，代理时其拥有目标方块的所有功能，<Color id="GREEN">可以跨维度连接</Color>，其造价在跨空间组网方案中科技要求最高，要求能够制作<ItemLink id="dreamcraft:CircuitIV" showIcon="Left"/>与<ItemLink id="gregtech:gt.metaitem.01:32654" showIcon="Left"/>。
+* <ItemLink id="RIO:tile.remote_interface" showIcon="Left"/>是RemoteIO模组中的方块。远程接口类似跨载/幻灵接口，可以远程代理一个方块，代理时其拥有目标方块的所有功能，<Color id="GREEN">可以跨维度连接</Color>，其造价在跨空间组网方案中科技要求最高，要求能够制作<ItemLink id="dreamcraft:CircuitIV" showIcon="Left"/>与<ItemLink id="gregtech:gt.metaitem.01:32654" showIcon="Left"/>。
   * 手持<ItemLink id="RIO:item.chip.location" showIcon="Left"/>（合成时电路板需冲压为任意电路板）,Shift+右键点击ME控制器。
   * 在目的地放置远程接口，手持定位芯片，右键点击接口方块，载入目标。
   * 手持<ItemLink id="RIO:item.chip.transfer:20" showIcon="Left"/>右键远程接口。操作完后远程接口即可传输频道 

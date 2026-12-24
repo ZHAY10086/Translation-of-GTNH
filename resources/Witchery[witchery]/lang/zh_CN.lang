@@ -882,7 +882,7 @@ witchery:potion.hellishaura=炼狱光环
 witchery:potion.brewingexpertise=酿造专业化
 witchery:potion.unknown=<未知>
 witchery:potion.doublejump=青蛙跳
-witchery:potion.featherfall=落雪
+witchery:potion.featherfall=缓降
 witchery:potion.reincarnate=转生
 witchery:potion.insanity=疯癫
 witchery:potion.insanity.0=奶酪味！
@@ -985,7 +985,7 @@ witchery:brew.wasting=浪费
 witchery:brew.insanity=疯癫
 witchery:brew.airhike=登天
 witchery:brew.reincarnate=转生
-witchery:brew.featherfall=落雪
+witchery:brew.featherfall=缓降
 witchery:brew.jump=跳跃
 witchery:brew.potionmaster=药水掌控
 witchery:brew.moveslow=减速
@@ -1235,7 +1235,7 @@ witchery:cauldronbook.level1_4=[h1 药效：等级1][stack=witchery:ingredient|1
 witchery:cauldronbook.level2=[next=level2_2][h1 药效：等级2][stack=cobblestone][url=partlava|middle 熔岩退散][br][stack=witchery:bramble][url=repel|middle 反弹！][br][stack=gravel][url=brewgasimmunity|middle 毒气免疫][br][stack=spider_eye][url=poison|middle 中毒][br][stack=ghast_tear][url=regeneration|middle 生命恢复][br][stack=fermented_spider_eye][stack=ghast_tear][url=poison|middle 中毒]
 witchery:cauldronbook.level2_2=[next=level2_3][h1 药效：等级2][stack=sugar][url=fastmove|middle 高速移动][br][stack=fermented_spider_eye][stack=sugar][url=slowmove|middle 缓慢[br][stack=fish|3][url=waterbreathing|middle 水下呼吸][br][stack=magma_cream][url=resistfire|middle 火抗][br][stack=golden_carrot][url=nightvision|middle 夜视][br][stack=fermented_spider_eye][stack=golden_carrot][url=invisible|middle 隐形]
 witchery:cauldronbook.level2_3=[next=level2_4][h1 药效：等级2][stack=blaze_powder][url=damageboost|middle 力量][br][stack=fermented_spider_eye][stack=blaze_powder][url=weakness|middle 虚弱][br][stack=speckled_melon][url=heal|middle 治疗][br][stack=fermented_spider_eye][stack=speckled_melon][url=harm|middle 伤害][br][stack=reeds][url=floating|middle 悬浮]
-witchery:cauldronbook.level2_4=[next=level2_5][h1 药效：等级2][stack=leather][url=jump|middle 跳跃][br][stack=feather][url=slowfall|middle 落雪][br][stack=web][url=reflectarrows 弹射物反弹][br][stack=fermented_spider_eye][stack=web][url=attractarrows|middle 弹射物吸引][br][stack=red_mushroom][url=poisonweapon|middle 附毒武器]
+witchery:cauldronbook.level2_4=[next=level2_5][h1 药效：等级2][stack=leather][url=jump|middle 跳跃][br][stack=feather][url=slowfall|middle 缓降][br][stack=web][url=reflectarrows 弹射物反弹][br][stack=fermented_spider_eye][stack=web][url=attractarrows|middle 弹射物吸引][br][stack=red_mushroom][url=poisonweapon|middle 附毒武器]
 witchery:cauldronbook.level2_5=[next=level2_6][h1 药效：等级2][stack=witchery:ingredient|108][url=batburst|middle 爆炸蝙蝠][br][stack=witchery:ingredient|32][url=airhike|middle 登天][br][stack=slime_ball][url=pull|middle 牵引][br][stack=witchery:ingredient|30][url=erosion|middle 腐蚀][br][stack=netherrack][url=levelland|middle 平地][br][stack=witchery:ingredient|56][url=webs|middle 密网]
 witchery:cauldronbook.level2_6=[next=level2_7][h1 药效：等级2][stack=vine][url=vines|middle 荆棘&易燃][br][stack=cactus][url=thorns|middle 仙人掌&荆棘][br][stack=witchery:ingredient|82][url=sprouting|middle 萌芽][br][stack=witchery:ingredient|78][url=freeze|middle 急冻][br][stack=stick][url=knockback|middle 击退][br][stack=pumpkin][url=undeadbane|middle 不死之祸]
 witchery:cauldronbook.level2_7=[next=level2_8][h1 药效：等级2][stack=red_flower|1][url=insectbane|middle 节肢之祸][br][stack=witchery:witchsapling|0][url=growtree|middle 种植山梨树][br][stack=witchery:witchsapling|1][url=growtree|middle 种植赤杨树][br][stack=witchery:witchsapling|2][url=growtree|middle 种植山楂树][br][stack=sapling|5][url=growtree|middle 种植深色橡树]
@@ -1277,7 +1277,7 @@ witchery:cauldronbook.batburst=[h1 药效：爆炸蝙蝠]制造一个蝙蝠炸�
 witchery:cauldronbook.poisonweapon=[h1 药效：附毒武器]带有此buff的生物攻击会 对目标生物施加中毒。
 witchery:cauldronbook.attractarrows=[h1 药效：弹射物吸引]周围的弹射物会自动追踪 目标生物，根据强度决定 范围。
 witchery:cauldronbook.reflectarrows=[h1 药效：弹射物反弹]瞄准有该buff的生物的弹 射物会反弹回发射者。
-witchery:cauldronbook.slowfall=[h1 药效：落雪]带有此buff的生物会缓慢 下落，不受掉落伤害。
+witchery:cauldronbook.slowfall=[h1 药效：缓降]带有此buff的生物会缓慢 下落，不受掉落伤害。
 witchery:cauldronbook.jump=[h1 药效：跳跃]根据强度，带有此buff的 生物的跳跃高度会被提升。
 witchery:cauldronbook.floating=[h1 药效：悬浮]带有此buff的生物会保持 悬空。强度影响高度。
 witchery:cauldronbook.damageboost=[h1 药效：力量]增加攻击伤害。
