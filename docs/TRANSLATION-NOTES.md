@@ -3,11 +3,11 @@
 本文件汇总 `Personal-Customization` 分支上人工完成的译名修改，便于回溯、复查与后续统一。
 
 - 仓库：`Translation-of-GTNH`，分支 `Personal-Customization`
-- 统计截至：2026-12-22，HEAD `7892cc7d`（工作区干净）
+- 统计截至：2026-12-23，HEAD `882ae89a`（工作区干净）
 - 不含：夜间自动同步提交（`[自动化] ...`）、CI / 脚本 / 文档搬运类提交
 - 统计口径：按提交累计（同一词条多轮修订会重复计数）；`.lang` 按「文件 + 键」去重，指南 `.md` 按改动行统计
 - 原文对照：`docs/reference/paratranz-source/`（从 ParaTranz 拉取的英文原文）
-- 当前译名对照：`docs/TERMINOLOGY.md`（按主题列出「初始译名 → 当前最终译名」的全部人工更改，不含提交过程）
+- 当前译名对照：`docs/TERMINOLOGY.md`（按「原文 / 旧译文 / 新译文 / 简要说明」列出全部人工更改，不含提交过程）
 
 ## 总览
 
@@ -19,7 +19,9 @@
 | 四、键名 / 冲突 / 杂项（早期） | 4 | 945 | 14 行 | 其中 669 条为键名/键结构改动，276 条为译名修改 |
 | 五、奇术术语体系重构（2026-12-18 ~ 12-20） | 12 | 1049 | 262 行 | Aspect / Vis / Essentia 统一，补齐附属模组、任务书与指南 |
 | 六、术语与文案统一（2026-12-21） | 2 | 683 | 79 行 | 电动高炉、猩红教团、罐中系列、揭示护目镜、铲 → 锹 等 |
-| **合计** | **62** | **4847** | **832 行** | 译名修改约 4178 条（已扣除键名/键结构改动） |
+| 七、颜色 / AE2 / 奇术文本重译（2026-12-22） | 1 | 879 | 58 行 | 定质石英、流变、粉红色、游灵、奇术疆界、位面之门 等 |
+| 八、格式修补与文本精修（2026-12-23） | 3 | 566 | 10 行 | 气血 → 鲜血、錾制 → 雕纹、`-ME` 修补、结界 / 次元洞 等 |
+| **合计** | **66** | **6292** | **900 行** | 译名修改约 5623 条（已扣除键名/键结构改动） |
 
 ---
 
@@ -94,17 +96,17 @@
 
 ### 5.1 核心术语对照
 
-| 概念 | 英文 | 旧译（混用） | 现译 | 备注 |
-| --- | --- | --- | --- | --- |
-| 魔法能量 | Vis | 魔力、魔导力、灵气（部分）、`vis` / `v` | **Vis** | 统一保留英文并大写；`vis` → `Vis`，单字母 `v` → `V` |
-| 百分之一 Vis | Centi-Vis | 厘魔、Centivis、Centiv | **Centi-Vis** | 含 `Centi-V` / `Centivis` / `厘魔` 等写法 |
-| 要素 | Aspect | 源质（与 Essentia 混用） | **要素** | 与 Essentia（源质）明确区分 |
-| 元始要素 | Primal Aspect | 基础要素、4 种基本源质、基础 | **元始要素** | `tc.aspect.primal` 等 |
-| 源质 | Essentia | 源质（个别误作「要素」） | **源质** | 保持；`INFUSION.1` 等误用处已改回 |
-| 灵气 / 节点 | Aura / Aura Node | 魔灵、气场 | **灵气 / 灵气节点** | Gadomancy 等附属模组 |
-| 咒波 / 咒波流感 | Flux / Flux Flu | 咒流、咒波污染、污染 | **咒波 / 波流感** | 含「咒波吞喰」等效果名 |
-| 腐化 | Taint | 陈年污点、污染 | **腐化 / 结痂腐化** | 主文件方块与提示 |
-| Mana | Mana | 魔力 | **Mana**（部分语境） | 活木 / 梦之木等 Botania 语境保留 Mana |
+| 原文 | 旧译文 | 新译文 | 简要说明 |
+| --- | --- | --- | --- |
+| Vis / `vis` / `v` | 魔力、魔导力、灵气（部分）、`vis` / `v` | **Vis**（单字母 **V**） | 魔法能量语境统一保留英文并大写 |
+| Centi-vis | 厘魔、Centivis、Centiv | **Centi-Vis** | 含 `Centi-V` / `Centivis` / `厘魔` 等写法 |
+| Aspect | 源质（与 Essentia 混用） | **要素** | 与 Essentia（源质）明确区分 |
+| Primal Aspect | 基础要素、4 种基本源质、基础 | **元始要素** | `tc.aspect.primal` 等；任务标题 `火/地/混沌 → Ignis/Terra/Perditio` |
+| Essentia | 源质（个别误作「要素」） | **源质** | 保持；`INFUSION.1` 等误用处已改回 |
+| Aura / Aura Node | 魔灵、气场 | **灵气 / 灵气节点** | Gadomancy 等附属模组；另「灵气塔」 |
+| Flux / Flux Flu | 咒流、咒波污染、污染 | **咒波 / 咒波流感** | 含「咒波吞喰」「腐化侵蚀 / 腐化之毒」等效果名 |
+| Crusted Taint / Tainted Crust | 陈年污点 / 结痂腐化、腐化泥土 | **结壳腐化 / 腐化结壳** | 中间态「结痂腐化」，最终「结壳腐化」 |
+| Mana | 魔力 | **Mana**（部分语境） | 活木 / 梦之木等 Botania 语境保留 Mana |
 
 ### 5.2 分提交说明
 
@@ -205,36 +207,38 @@
 
 ### 6.1 核心术语对照
 
-| 原译（混用） | 现译 | 英文 | 范围 / 说明 |
+> 「旧译文 / 新译文」为本阶段前后对照；跨阶段最终定名见 `docs/TERMINOLOGY.md`。
+
+| 原文 | 旧译文 | 新译文 | 简要说明 |
 | --- | --- | --- | --- |
-| 工业高炉 | **电动高炉** | Electric Blast Furnace（EBF） | 全仓约 210 处：GT 语言文件、任务书、指南、NEI 图、提示、沉思 |
-| 血腥邪徒 / 血腥教徒 / 血腥主教 | **猩红教团 / 猩红教徒·教士 / 猩红禁卫** | Crimson Cult / Cultist / Praetor | 实体、装备、任务书、指南 |
-| 血腥仪式 / 血腥之刃 / 血腥浸染布匹 / 血腥工艺 | **猩红仪典 / 猩红之刃 / 猩红浸染布匹 / 猩红裁缝术** | Crimson Rites / Blade / Cloth / Robes | |
-| 血腥骑士套装 / 血腥主教套装 | **猩红仿制 / 高级猩红仿制** | Crimson Knight / Praetor armor | |
-| 血腥奇金块 / 血腥虚空块 / 血腥灵宝块 | **浸血…**（dreamcraft）/ **染血…**（血魔法说明） | Bloody Thaumium / Void / Ichorium | 两个来源用词不同，暂未统一 |
-| 缸中之脑 / 缸中节点 | **罐中之脑 / 罐中节点** | Brain in a Jar / Node in a Jar | 含「高级罐中节点」 |
-| 揭示之护目镜 / 揭示之盔 | **揭示护目镜 / 揭示头盔** | Goggles of Revealing / Revealing Helm | 含扭曲、虚空金属、暗影等变体 |
-| 荒古炼金炉 | **高级炼金炉** | Advanced Alchemy Furnace | 荒古石头、荒古锁具等另见下 |
-| 陈年石头 | **结壳石头** | Crusty Stone | 发光荒古石头 → 发光结壳石头 |
-| 荒古楼梯 / 荒古台阶 / 荒古锁孔 | **荒古石楼梯 / 荒古石台阶 / 结壳开口** | Eldritch Stairs / Slab / Lock | |
-| 结痂腐化 / 腐化泥土 | **结壳腐化 / 腐化结壳** | Crust Taint / Falling Taint | |
-| 净化之水 | **净化流体** | Purifying Fluid | |
-| 魔像脚镣 / 魔像运转核心 | **魔像束缚器 / 魔像活化核心** | Golem Fetter / Golem Core | 少数模组文案仍残留「运转核心」 |
-| 邪术揭谛 / 邪术启示录 / 开眼仪式 | **邪术顿悟 / 邪术启示 / 洞开之眼** | Eldritch Epiphany / Revelation / Opening the Eye | |
-| 神智检测仪（研究名） | **神智检定** | Sanity Check | 物品名仍为「神智检测仪」 |
-| 源质结晶器（研究名） | **源质结晶** | Essentia Crystallizer | |
-| 五阶升级 | **5级升级** | | |
-| 能珠 / 邪术球 / 邪术爪牙 / 行尸走肉 | **能量法球 / 邪术法球 / 邪术寄蟹 / 蹒跚空壳** | Golem Orb / Eldritch Orb / Eldritch Crab / Inhabited Zombie | |
-| 岩精强盗 / 魔像垂钓浮子 | **岩精采集者 / 魔像钓鱼浮标** | Pech / Golem Bobber | |
-| 腐化触手怪、腐化触手 / 腐化孢子巢穴、腐化孢子群 | **腐化触手、腐化卷须 / 腐化孢子集群、腐化集群** | Taintacle / Taintacle Tiny / Taint Swarmer / Swarm | |
-| 小精灵（奇术语境） | **精灵** | Wisp | Botania 的 Pixie 仍作「小精灵」 |
-| 奇术探险 | **奇术探索** | Thaumic Exploration | 模组成就页签与研究分类 |
-| 法杖核心：更替 | **法杖核心：等价交换** | Focus: Trade | 含 Extra Cells「等价交换模式」 |
-| 红眼僵尸 / 红眼僵尸巨人 | **愤怒僵尸 / 狂怒僵尸** | Brainy Zombie / Giant Brainy Zombie | |
-| 摔落保护 | **摔落缓冲** | Feather Falling | 新增覆写文件 `____gtnhoverridenames_zhcn/lang/zh_CN.lang` |
-| 附魔（WAWLA 描述等） | **魔咒** | Enchantment | 奇术附魔描述同步改写 |
-| 铲 | **锹** | Shovel | 全仓约 124 行：后土锹、奇金锹、虚空锹、秘晶锹、灵宝锹、觉醒灵宝锹、净化之锹、避役锹、魔钢锹、源质钢锹、青铜锹等 |
-| 奇金锭（材料表述） | **奇金** | Thaumium | 物品名「奇金锭」保留；研究、任务书与指南正文改称「奇金」 |
+| Electric Blast Furnace (EBF) | 工业高炉 | **电动高炉** | 全仓约 210 处：GT 语言文件、任务书、指南、NEI 图、提示、沉思 |
+| The Crimson Cult / Crimson Cleric / Praetor | 血腥邪徒 / 血腥教徒 / 血腥主教 | **猩红教团 / 猩红教徒·教士 / 猩红禁卫** | 实体、装备、任务书、指南 |
+| Crimson Rites / Blade / Cloth / Seamstry | 血腥仪式 / 血腥之刃 / 血腥浸染布匹 / 血腥工艺 | **猩红仪典 / 猩红之刃 / 猩红浸染布匹 / 猩红裁缝术** | |
+| Crimson Forgery / Advanced Crimson Forgery | 血腥骑士套装 / 血腥主教套装 | **猩红仿制 / 高级猩红仿制** | 研究条目名 |
+| Blood-Soaked Thaumium / Void / Ichorium Block | 血腥奇金块 / 血腥虚空块 / 血腥灵髓块 | **浸血…**（dreamcraft）/ **染血…**（血魔法说明） | 两个来源用词不同，暂未统一 |
+| Brain in a Jar / Node in a Jar | 缸中之脑 / 缸中节点 | **罐中之脑 / 罐中节点** | 含「高级罐中节点」 |
+| Goggles / Helmet of Revealing | 揭示之护目镜 / 揭示之盔 | **揭示护目镜 / 揭示头盔** | 含扭曲、虚空金属、暗影等变体 |
+| Advanced Alchemical Furnace | 荒古炼金炉 | **高级炼金炉** | 荒古石头、荒古锁具等另见下 |
+| Crusted Stone | 陈年石头 | **结壳石头** | 发光荒古石头 → 发光结壳石头 |
+| Ancient Stone Stairs / Slab / Crusted Opening | 荒古楼梯 / 荒古台阶 / 荒古锁孔 | **荒古石楼梯 / 荒古石台阶 / 结壳开口** | |
+| Crusted Taint / Tainted Crust | 结痂腐化 / 腐化泥土 | **结壳腐化 / 腐化结壳** | |
+| Purifying Fluid | 净化之水 | **净化流体** | |
+| Golem Fetter / Golem Animation Core | 魔像脚镣 / 魔像运转核心 | **魔像束缚器 / 魔像活化核心** | 少数模组文案当时仍残留「运转核心」（12-23 已清零） |
+| Eldritch Epiphany / Revelation / Opening the Eye | 邪术揭谛 / 邪术启示录 / 开眼仪式 | **邪术顿悟 / 邪术启示 / 洞开之眼** | |
+| Sanity Check | 神智检测仪（研究名） | **神智检定** | 物品名后于 12-23 改为「神智检定仪」 |
+| Essentia Crystallization | 源质结晶器（研究名） | **源质结晶** | |
+| — | 五阶升级 | **5级升级** | |
+| Energy Orb / Eldritch Orb / Eldritch Crab / Shambling Husk | 能珠 / 邪术球 / 邪术爪牙 / 行尸走肉 | **能量法球 / 邪术法球 / 邪术寄蟹 / 蹒跚空壳** | |
+| Pech Forager / Golem Fishing Bobber | 岩精强盗 / 魔像垂钓浮子 | **岩精采集者 / 魔像钓鱼浮标** | |
+| Taintacle / Taint Tendril / Taint Spore Swarmer / Taint Swarm | 腐化触手怪、腐化触手 / 腐化孢子巢穴、腐化孢子群 | **腐化触手、腐化卷须 / 腐化孢子集群、腐化集群** | |
+| Wisp | 小精灵（奇术语境） | **精灵** | 后于 12-22 改为「游灵」；Botania 的 Pixie 仍作「小精灵」 |
+| Thaumic Exploration | 奇术探险 | **奇术探索** | 模组成就页签与研究分类 |
+| Wand Focus: Equal Trade | 法杖核心：更替 | **法杖核心：等价交换** | 含 Extra Cells「等价交换模式」 |
+| Angry Zombie / Furious Zombie | 红眼僵尸 / 红眼僵尸巨人 | **愤怒僵尸 / 狂怒僵尸** | |
+| Feather Falling | 摔落保护 | **摔落缓冲** | 新增覆写文件 `____gtnhoverridenames_zhcn/lang/zh_CN.lang` |
+| Enchantment | 附魔（WAWLA 描述等） | **魔咒** | 奇术附魔描述同步改写 |
+| Shovel | 铲 | **锹** | 全仓约 124 行：后土锹、奇金锹、虚空锹、秘晶锹、灵髓锹、觉醒灵髓锹、净化之锹、避役锹、魔钢锹、源质钢锹、青铜锹等 |
+| Thaumium | 奇金锭（材料表述） | **奇金** | 物品名「奇金锭」保留；研究、任务书与指南正文改称「奇金」 |
 
 ### 6.2 分提交说明
 
@@ -268,7 +272,7 @@
 
 ### 6.4 备注
 
-- 12-22 仅有夜间自动同步（`ebfb973d`、`cebe3c80` 与合并提交 `7892cc7d`，改动 `GregTech[gregtech]/lang/zh_CN.lang` 1 处），按口径不计入统计；人工译名提交仍截至 `c1cf12ee`。
+- 12-22 另有夜间自动同步（`ebfb973d`、`cebe3c80` 与合并提交 `7892cc7d`，改动 `GregTech[gregtech]/lang/zh_CN.lang` 1 处），按口径不计入统计；本章人工译名提交截至 `c1cf12ee`。
 - `c1cf12ee` 的「血腥 → 浸血/染血」仅针对血魔法方块（`Bloody Thaumium/Void/Ichorium`）：dreamcraft 用「浸血」，Blood Magic 说明用「染血」，尚未完全统一。
 - 残留旧译：`血腥` 26 处（多为血魔法 / Fether 的普通形容词，如血腥叶、血腥抄写工具）；`缸中` 18 处（ThaumicHorizons 的缸中灵魂、治愈之缸等「缸/槽」语境，非罐中之脑/节点）；`运转核心` 5 处（个别附属模组文案）；`小精灵` 6 处（Botania 的 Pixie）。
 - 物品「神智检测仪」`item.ItemSanityChecker` 仍保留原名，仅研究名改为「神智检定」。
@@ -276,7 +280,124 @@
 
 ---
 
-## 附录 A：后续提交索引（2026-12-18 ~ 12-21）
+## 七、颜色 / AE2 / 奇术文本重译（2026-12-22）
+
+此前 stash 中保存的一批人工改动，于 12-22 23:52 以 `016d230b` 提交：86 个文件、879 处词条改动、58 行指南 Markdown；另改 `GTNH介绍.txt` 1 行与 `config/InGameInfoXML/InGameInfo_zh_CN.xml` 3 行。以颜色名规范、AE2 材料重译、奇术 / 附属模组重译与研究文本按英文重写为主。
+
+### 7.1 核心术语对照
+
+> 「旧译文 / 新译文」为本阶段前后对照；跨阶段最终定名见 `docs/TERMINOLOGY.md`。
+
+| 原文 | 旧译文 | 新译文 | 简要说明 |
+| --- | --- | --- | --- |
+| Pink / Magenta / Light Blue / Lime / Light Gray | 粉色 / 品红 / 淡蓝 / 黄绿 / 淡灰 | **粉红色 / 品红色 / 淡蓝色 / 黄绿色 / 淡灰色** | 颜色名统一；仅「粉色 → 粉红色」约 140 处，含染料、玻璃、羊毛、蜂、灯具、箱子 / 罐子封蜡等 |
+| Certus Quartz / Certus | 赛特斯石英 / 赛特斯 | **定质石英 / 定质** | 约 66 处，含矿石、水晶、粉、工具、种子、蜂、蜂窝、水槽等 |
+| Fluix | 福鲁伊克斯 / Fluix | **流变** | 约 23 处，含水晶、块、粉、珍珠、种子、台阶、蜂、线缆默认色等 |
+| `XK-ME…` / `ME-IO Port` | `XK-ME…` / `ME-IO端口` | **`XK ME…` / `ME IO端口`** | AE2 存储元件 / 组件 / 流体与气体存储单元等连字符规范，约 79 处 |
+| Wisp | 精灵（Thaumcraft） | **游灵** | 约 27 处：狱火游灵、游灵烟草（堆）、符文黑曜石（游灵）、游灵繁殖、杀戮时刻（游灵）等；Botania `Pixie` 仍作「小精灵」 |
+| Thaumic Horizons | 奇术视觉 / 奇术视界 | **奇术疆界** | 模组名、物品组、研究分类、`GTNH介绍.txt`、InGameInfoXML 与指南 |
+| Planar Gateway / Pocket Plane / Dimensional Lure | 异界 / 口袋异次元 | **位面 / 口袋位面** | 位面之门、位面钥石、位面漩涡、位面边境、位面理论、位面云、异界之饵 → 维度诱饵 等 |
+| Planar Keystone / Keystone | 要石 | **钥石** | 位面钥石、空白位面钥石、要石容器 → 钥石容器 |
+| Ethereal / Euclidaisy | 天域 / 仙域 | **空灵** | 空灵花、空灵碎片、空灵使魔、空灵牛、空灵平台、天域之华 → 空灵精粹；天域菊 → 欧氏菊 |
+| Everfull Urn / Everburn Urn | 无尽之壶 / 炼狱之壶 | **无尽之瓮 / 永燃之瓮** | Thaumic Exploration、dreamcraft、任务书 |
+| Aura Pylon / Capstone | 魔灵法柱 / 魔灵法柱拱顶石 | **灵气塔 / 灵气塔尖顶** | Gadomancy，约 6 处 |
+| Golemancy / Golemancy evolved | 魔像术 / 魔像术之进化 | **魔像学 / 魔像学进化** | 含 `傀儡学 → 魔像学` |
+| Shovel of the Earthmover / Pickaxe of the Core / Axe of the Stream / Hoe of Growth / Sword of the Zephyr | 后土锹 / 炽心镐 / 奔流斧 / 句芒锄 / 风雷剑 | **撼地之锹 / 熔核之镐 / 奔流之斧 / 丰饶之锄 / 西风之剑** | 工具与武器按英文重译；含电子句芒锄 → 电子丰饶之锄 |
+| Crossing the Streams | 交汇光束 | **交汇流光** | |
+| Sanity Checker | 神智检测仪 | **神智检定仪** | 物品名一并更改（此前仅研究名改为「神智检定」） |
+| Chest / Jar Binding Seal | 罐子封蜡 / 箱子封蜡 | **罐子绑定封蜡 / 箱子绑定封蜡** | 约 39 处，含 16 种颜色变体 |
+| Jar of Essentia / Void Jar / Thaumium Reinforced Jar / Ichor Jar | 源质罐子 / 源质虚空罐子 / 奇金源质罐子 / 灵液源质罐子 | **罐装源质 / 虚空罐装源质 / 奇金强化罐子 / 灵液罐子** | 按英文原文区分容器与内容物；另「高级罐中节点 → 高级罐中装罐」 |
+| Jar（缸中灵魂 / 缸中经验 / 缸中 %CRITTER） | 缸中灵魂 / 缸中经验 / 缸中 %CRITTER | **罐中灵魂 / 罐中经验 / 罐中%CRITTER** | `Jar` 容器统一「罐」 |
+| Phial of Enchanter's Concentrate | 玻璃安瓿（附魔精华液）/ 罐装附魔精华液 | **安瓿（附魔师浓缩液）/ 罐装附魔师浓缩液** | |
+| Liquid Death / Aqueous Admixture | 死亡之水 / 水之印泥 | **液态死亡 / 水相混合剂** | 含「桶装死亡之水 → 桶装液态死亡」 |
+| Arcane Key | 钥匙 / 铁钥匙 / 金钥匙 | **奥术钥匙 / 铁奥术钥匙 / 金奥术钥匙** | 覆写文件与任务书 |
+| Echo / Kirlian / Evanescent / Scholar's / Illumine Lens | 透镜之匣 / 水之共鸣之镜 / 气之魂灵之镜 / 地之遗忘之镜 / 阴阳学究之镜 / 火之辉光之镜 | **透镜盒 / 回声透镜 / 基尔里安透镜 / 倏逝透镜 / 学者透镜 / 明光透镜** | ThaumicHorizons 镜片系列 |
+| Soul Sieve / Inspiratron / Teleological Recombinator / Instilled Loyalty / Runic Hide / Portability | 灵魂滤网 / 摄魂之脑 / 因果重组器 / 蛊惑人心 / 符文皮毛 / 便携虚空 | **灵魂筛 / 灵思仪 / 目的论重组器 / 忠诚钢印 / 符文之皮 / 虚空携行** | ThaumicHorizons 等按英文重译 |
+| Golem Core: Bodyguard / Vortex Attenuator / Eldritch Labyrinth / End Of Time | 魔像核心：护法 / 漩涡弱化 / 诡异迷宫 / 深渊世界 | **魔像核心：保镖 / 漩涡衰减 / 邪术迷宫 / 终末千年** | 含「传送门：深渊世界 → 传送门：终末千年」 |
+| Carminite Builder / Ghastguard / Golem / Boar | 高塔建设者 / 高塔幽灵 / 迷你幽灵 / 高塔铁傀儡 / 寄生虫 | **砷铅铁建造器 / 砷铅铁恶魂守卫 / 砷铅铁恶灵 / 砷铅铁傀儡 / 砷铅铁雏虫** | ThaumicHorizons 高塔系列按英文重译 |
+| Infusion（自我注魔系列） | 水银之肢 / 变形之指 / 苏醒之血 / 金刚之躯 / 两栖水肺 / 飞檐走壁 | **水银肢体 / 变形手指 / 觉醒之血 / 钻石之躯 / 两栖呼吸 / 蜘蛛攀附** | 含「动力之拳 → 动能之拳」「扭曲毒瘤 → 扭曲肿瘤」 |
+
+### 7.2 分提交说明
+
+#### `016d230b` update（12-22 23:52，86 文件 / 879 词条 / 58 行指南）
+
+- 颜色名补全「色」字：约 140 处 `粉色 → 粉红色`，以及品红 / 淡蓝 / 黄绿 / 淡灰等，覆盖原版染色方块、Botania、Forestry、Thaumcraft、 dye / 封蜡 / 蜂等。
+- AE2 命名：`赛特斯石英 → 定质石英`（约 66 处）、`福鲁伊克斯 / Fluix → 流变`（约 23 处）、`XK-ME… → XK ME…`（约 79 处），同步 `Applied Energistics 2` 语言文件与 `GregTech.lang`。
+- Thaumcraft 与附属模组：`Wisp → 游灵`、`ThaumicHorizons → 奇术疆界`、`异界 → 位面`、`要石 → 钥石`、`天域 → 空灵`、`壶 → 瓮`、`魔灵法柱 → 灵气塔`、`魔像术 → 魔像学`、工具与镜片系列、罐装与封蜡系列按英文原文重译。
+- 研究页、任务书与成就文案大面积按英文重写：Thaumcraft 主文件、Automagy、Gadomancy、Thaumic Bases、ThaumicHorizons、Thaumic Exploration、dreamcraft、Forbidden Magic、Electro-Magic Tools、betterquesting 等；`InGameInfoXML` 与 `GTNH介绍.txt` 同步。
+
+### 7.3 指南 Markdown 改动（58 行）
+
+| 范围 | 文件 | 主要改动 |
+| --- | --- | --- |
+| AE2 指南（44 行） | `appliedenergistics2/guidenh/_zh_cn/items_blocks/*.md`、`ae2_mechanics/channels.md`、`tricks_example/*.md` | 定质石英、流变、粉红色、ME IO端口 |
+| 奇术指南（11 行） | `thaumcraft/guidenh/_zh_cn/wands_vis_nodes.md`（6 行）、`warp_eldritch.md`（4 行）、`thaumcraft_basics.md`（1 行） | 空灵碎片、空灵精粹、奇术疆界、神智检定仪、撼地之锹、熔核之镐、粉红色、奇术视界 |
+| 更新日志（3 行） | `changelog/guidenh/_zh_cn/magic/electric_hoe_infused_seeds.md`、`magic/magic_nei/ethereal_familiar.md`、`misc/color_system.md` | 电子丰饶之锄、空灵使魔、亮粉红色 |
+
+### 7.4 备注
+
+- `016d230b` 是 12-22 凌晨自动同步之后落盘的 stashed 人工改动；`ebfb973d`、`cebe3c80`、`7892cc7d` 仍按口径排除。
+- 按「文件 + 键」去重并合并多轮修订后，截至本章共 63 次人工提交、3819 处键的最终值相对初始发生变化（累计统计见文首）；完整「原文 / 旧译文 / 新译文 / 简要说明」对照见 `docs/TERMINOLOGY.md`。
+
+---
+
+## 八、格式修补与文本精修（2026-12-23）
+
+3 次提交（`980ca64c`、`964f3baf`、`882ae89a`）、566 处词条改动、10 行指南 Markdown。以 AE2 `-ME` 连字符修补、Blood Magic「气血 → 鲜血」、Chisel「錾制 → 雕纹」及法杖核心 / 研究文本精修为主。
+
+### 8.1 核心术语对照
+
+| 原文 | 旧译文 | 新译文 | 简要说明 |
+| --- | --- | --- | --- |
+| `XK-ME…` | `XK-ME…`（AE2 存储元件 / 组件 / 单元） | **`XK ME…`** | `980ca64c` 修补 3 文件 71 处剩余连字符，含物品、流体、源质与气体存储 |
+| Blood Orb / Blood Rune / Blood Shard | 气血宝珠 / 气血符文 / 气血碎片 | **鲜血宝珠 / 鲜血符文 / 鲜血碎片** | `964f3baf` 全系列（学徒 / 法师 / 导师 / 贤者 / 卓越 / 恶魔 / 透明 / 邪术 / 阿蒙克等），含符文石、砖块与任务 / 奖杯 |
+| Ethereal Glass | 天域玻璃 | **缥缈玻璃** | 含深色、反向等变体 |
+| Canister of Liquid Nitrogen / Argon | 灌装液态氮 / 灌装液态氩 | **罐装液态氮 / 罐装液态氩** | 覆写文件与任务书，「灌装 → 罐装」 |
+| Injector / Warded Syringe | 针筒发射器 / 奥术针筒 | **注射弩 / 结界注射器** | 含「含血奥术针筒 → 血液注射器」 |
+| Jar of Essentia / Advanced Node Jarring | 源质罐子 / 高级罐中装罐 | **结界罐子 / 高级装罐** | ThaumicHorizons 语境；「你需要一个空源质罐子… → 空结界罐子…」 |
+| Ore Vein / Raw Ore Cluster | 原矿簇（铁 / 铜 / 锡 / 银 / 铅 / 金 / 朱砂等） | **原生矿簇** | 约 20 处，GT 与任务书 |
+| Planar Portal / Vortex Attenuator / Seroconverter / Planar Conduit | 位面之门 / 漩涡衰减设备 / 血液转化器 / 异界传导物质 | **位面传送门 / 漩涡衰减器 / 血清转化器 / 位面介质** | `964f3baf` 研究文本按英文重译；另「眼簇 → 眼球簇」「肉疙瘩 → 血肉团」「炼金栽培 → 炼金水培」 |
+| Enchantment: Capitalist / Fiery Core | 魔咒：剥削 / 魔咒：炽心 | **魔咒：资本家 / 魔咒：炽核** | 另「核心之避役 → 熔核避役」 |
+| Guardian Panther / Golden Chicken / Ore Boar / Taintfeeder / Medslime | 守卫者美洲豹 / 黄金鸡 / 冶金猪 / 腐化吞噬之猪 / 梅德史莱姆 | **护卫美洲豹 / 金鸡 / 矿豚 / 噬腐豚 / 疗愈史莱姆** | 任务书成就名按英文重译 |
+| Chiseled / Carved / Ornate（Chisel） | 錾制 / 精雕柱顶石 / 放射状雕刻 | **雕纹 / 刻纹 / 纹饰 / 华丽 / 径向刻纹** | `882ae89a` 约 120 处：錾制定质石英块 → 雕纹定质石英块、錾制闪长岩 → 华丽闪长岩、`Chiseled Triple Blocka` → 雕纹三色方块 |
+| Wand Focus: Warding / Portable Hole | 法杖核心：守护 / 便携式洞穴 | **法杖核心：结界 / 次元洞** | 含「守护方块 → 结界方块」「结界张开 → S.H.I.E.L.D.」「便携式洞穴？… → 次元洞？…」 |
+| Aer / Terra / Ignis / Aqua Crystal Cluster | 风 / 地 / 火 / 水之魔晶 | **Aer / Terra / Ignis / Aqua** | 元素魔晶簇直接保留拉丁名 |
+| Oblivion Jar / Dimensional Singularity / Arcane Door / Rapier of the Strix | 泯灭之罐 / 奇异维度 / 奥能之扉 / 血鸮西洋剑 | **湮没罐子 / 维度奇点 / 奥术门 / 夜鸮刺剑** | 另「苔死岩砖 → 覆苔死岩砖」「裂死岩砖 → 裂纹死岩砖」「妖魔之叉 → 恶魔学者之叉」 |
+
+### 8.2 分提交说明
+
+#### `980ca64c` -ME 修补（12-23，3 文件 / 71 词条 / 0 行指南）
+
+- 补齐 `016d230b` 之后仍残留的 `XK-ME… → XK ME…`，覆盖 item / fluid / essence / gas 存储元件与组件、单元及任务描述。
+
+#### `964f3baf` 修复格式错误（12-23，26 文件 / 254 词条 / 4 行指南）
+
+- Blood Magic 与 Blood Arsenal：`气血 → 鲜血` 全系列（宝珠、符文、碎片、符文石、砖块、奖杯与任务书）。
+- ThaumicHorizons / 覆写：`天域玻璃 → 缥缈玻璃`、`灌装 → 罐装`、`针筒发射器 → 注射弩`、`奥术针筒 → 结界注射器`、`源质罐子 → 结界罐子`、`高级罐中装罐 → 高级装罐`、`位面之门 → 位面传送门`、`漩涡衰减设备 → 漩涡衰减器` 等。
+- GT / 任务书：`原矿簇 → 原生矿簇`；成就与魔咒文本按英文重译（如「魔咒：剥削 → 魔咒：资本家」「守卫者美洲豹 → 护卫美洲豹」）。
+
+#### `882ae89a` work（12-23，28 文件 / 241 词条 / 6 行指南）
+
+- Chisel 方块 `錾制 → 雕纹 / 刻纹 / 纹饰 / 华丽`，另「放射状刻纹 / 雕刻 → 径向刻纹」「雕纹柱顶石 → 刻纹柱顶石」「框边活石砖 → 雕纹活石砖」。
+- 法杖核心与护盾：`守护 → 结界`（法杖核心：结界、结界方块、S.H.I.E.L.D.）、`便携式洞穴 → 次元洞`、元素魔晶簇保留拉丁名。
+- 大量研究页与成就文案按英文原文重写（如「TC熔岩晶体，守卫者玻璃…… → 匠魂的熔岩晶体，结界玻璃……」「这是外号，不是替身 → 要配音，不要字幕」）。
+
+### 8.3 指南 Markdown 改动（10 行）
+
+| 范围 | 文件 | 主要改动 |
+| --- | --- | --- |
+| 更新日志（4 行） | `changelog/guidenh/_zh_cn/magic/alchemic_calcinator.md`（2 行）、`magic/electric_hoe_infused_seeds.md`（2 行） | 结界罐子、电子丰饶之锄 |
+| 奇术指南（6 行） | `thaumcraft/guidenh/_zh_cn/alchemy_essentia.md`、`warp_eldritch.md`、`thaumic_tinkerer.md`（4 行） | 结界罐子、鲜血宝珠、撼地之锹、熔核之镐、錾制相关表述 |
+
+### 8.4 备注
+
+- `964f3baf` 标题为「修复格式错误」，实际包含 Blood Magic 与 Chisel 等大批译名重译，均按人工译名修改计入统计。
+- 12-23 的夜间自动同步（`c6c202d1`、`67e37bc1` 与合并提交 `e6adb686`）按口径排除。
+- 按「文件 + 键」去重并合并多轮修订后，66 次人工提交共 4275 处键的最终值相对初始发生变化，另有 445 处键被删除、13 处改回原值；完整对照见 `docs/TERMINOLOGY.md`。
+
+---
+
+## 附录 A：后续提交索引（2026-12-18 ~ 12-23）
 
 | 提交 | 日期 | 标题 | 变更词条 | 文件 | 摘要 |
 | --- | --- | --- | ---: | ---: | --- |
@@ -294,6 +415,10 @@
 | `11b1b989` | 12-20 | work | 165 | 16 | 魔晶簇、Vis菇、蕴魔尘、邪术杀手，Thaumic Bases / Automagy 研究文本重写，指南回退为法杖 |
 | `dba309f2` | 12-21 | update | 270 | 48 | 铲 → 锹、奇金锭 → 奇金、等价交换、活化核心、精灵、摔落缓冲、附魔 → 魔咒 |
 | `c1cf12ee` | 12-21 | update | 413 | 48 | 电动高炉、猩红教团、罐中系列、揭示护目镜、高级炼金炉、结壳系列、邪术顿悟 / 洞开之眼 |
+| `016d230b` | 12-22 | update | 879 | 86 | 定质石英、流变、粉红色、游灵、奇术疆界、位面之门、灵气塔、撼地之锹 |
+| `980ca64c` | 12-23 | -ME 修补 | 71 | 3 | AE2 存储元件 / 组件剩余 `XK-ME… → XK ME…` |
+| `964f3baf` | 12-23 | 修复格式错误 | 254 | 26 | 气血 → 鲜血、錾制未动，天域玻璃 → 缥缈玻璃、灌装 → 罐装、原矿簇 → 原生矿簇 |
+| `882ae89a` | 12-23 | work | 241 | 28 | 錾制 → 雕纹 / 刻纹 / 纹饰、守护 → 结界、便携式洞穴 → 次元洞、大批研究文本重译 |
 
 > 同一提交中的 `.lang` 与指南 `.md` 改动合并计入；变更词条按「文件 + 键」去重。
 
@@ -369,5 +494,5 @@
 
 ## 维护说明
 
-- 新增人工译名提交后，可用 `git log --oneline f2b5291c..HEAD` 与 `git show --stat <sha>` 复核并补充本文件；同时把新的「初始译名 → 当前最终译名」对照补入 `docs/TERMINOLOGY.md`。
+- 新增人工译名提交后，可用 `git log --oneline f2b5291c..HEAD` 与 `git show --stat <sha>` 复核并补充本文件；同时按「原文 / 旧译文 / 新译文 / 简要说明」格式把新的对照补入 `docs/TERMINOLOGY.md`。
 - 术语对照可配合 `docs/reference/paratranz-source/` 中的英文原文与本地 CAT（`gtnh-local-cat` 仓库的术语表 `glossary.json`）交叉检查。
