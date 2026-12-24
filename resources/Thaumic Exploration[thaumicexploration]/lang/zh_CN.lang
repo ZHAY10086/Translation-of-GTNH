@@ -36,12 +36,12 @@ thaumicexploration.bread3=你好，先生
 thaumicexploration.bread4=请吃了我(French)
 
 item.thaumicexploration:discountRing.name=戒指
-item.thaumicexploration:discountRing:0.name=风之指环
-item.thaumicexploration:discountRing:1.name=地之指环
-item.thaumicexploration:discountRing:2.name=火之指环
-item.thaumicexploration:discountRing:3.name=水之指环
-item.thaumicexploration:discountRing:4.name=秩序指环
-item.thaumicexploration:discountRing:5.name=混沌指环
+item.thaumicexploration:discountRing:0.name=Aer指环
+item.thaumicexploration:discountRing:1.name=Terra指环
+item.thaumicexploration:discountRing:2.name=Ignis指环
+item.thaumicexploration:discountRing:3.name=Aqua指环
+item.thaumicexploration:discountRing:4.name=Ordo指环
+item.thaumicexploration:discountRing:5.name=Perditio指环
 
 tc.aspect.Necromantic Energy=亡灵的力量
 
