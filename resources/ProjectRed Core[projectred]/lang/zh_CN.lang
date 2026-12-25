@@ -1,4 +1,4 @@
-itemGroup.core=红石计划:核心
+itemGroup.core=红石计划丨核心
 
 item.projectred.core.part.name=资源
 item.projectred.core.part.plate.name=电路板
@@ -75,7 +75,7 @@ item.projectred.core.datacard.name=数据卡
 
 
 
-itemGroup.expansion=红石计划:扩展
+itemGroup.expansion=红石计划丨扩展
 
 item.projectred.expansion.emptybattery.name=空电池
 item.projectred.expansion.battery.name=电池
@@ -113,7 +113,7 @@ gui.projectred.expansion.machine2|11.title=自动工作台
 
 
 
-itemGroup.transport=红石计划:运输
+itemGroup.transport=红石计划丨运输
 
 item.projectred.transportation.routingchip.name=芯片
 item.projectred.transportation.routingchip|0.name=物品响应芯片
@@ -141,7 +141,7 @@ item.projectred.transportation.pipe|10.name=网络优先级降低管道
 
 
 
-itemGroup.exploration=红石计划:勘矿
+itemGroup.exploration=红石计划丨勘矿
 
 tile.projectred.exploration.ore.name=矿石
 tile.projectred.exploration.ore|0.name=红宝石矿石
@@ -265,7 +265,7 @@ item.projectred.exploration.lilyseed|15.name=黑百合花种子
 
 
 
-itemGroup.ill=红石计划:照明
+itemGroup.ill=红石计划丨照明
 
 item.projectred.illumination.lantern.name=灯笼
 item.projectred.illumination.lantern|0.name=白色灯笼
@@ -476,7 +476,7 @@ tile.projectred.illumination.airousLight|0.name=含金灯
 
 
 
-itemGroup.int=红石计划:逻辑
+itemGroup.int=红石计划丨逻辑
 
 item.projectred.integration.gate.name=门
 item.projectred.integration.gate|0.name=或门
@@ -528,7 +528,7 @@ gui.projectred.integration.increment=增加：%s
 gui.projectred.integration.decrement=减少：%s
 gui.projectred.integration.state=状态：%s
 
-itemGroup.trans=红石计划:线缆
+itemGroup.trans=红石计划丨线缆
 
 item.projectred.transmission.wire.name=线缆
 item.projectred.transmission.wire|0.name=红色合金丝
@@ -590,7 +590,7 @@ item.projectred.transmission.framewire|34.name=框架低负载功率线缆
 
 
 
-itemGroup.compat=红石计划:兼容
+itemGroup.compat=红石计划丨兼容
 
 tile.projectred.compatibility.liqredstone.name=熔融红石
 tile.projectred.compatibility.liqcondredmetal.name=熔融红石合金
@@ -600,7 +600,7 @@ fluid.redmetal.molten=熔融红石合金
 
 
 
-itemGroup.fab=红石计划:制造
+itemGroup.fab=红石计划丨制造
 
 item.projectred.fabrication.icblueprint.name=IC蓝图
 item.projectred.fabrication.icchip.name=IC芯片

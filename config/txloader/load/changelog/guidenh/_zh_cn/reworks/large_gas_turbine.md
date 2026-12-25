@@ -16,7 +16,7 @@ date: 2026-05-27
 <GameScene wrap="square" align="right">
   <ImportStructureLib controller="gregtech:gt.blockmachines:15527"/>
 </GameScene>
-<Color id="GREEN">大型燃气涡轮（LGT）</Color> 是一台 EV 级多方块，用于把气体燃料转化为电力。<Color id="GREEN">大型燃气涡轮</Color> 是单方块 <Color id="GREEN">燃气涡轮</Color> 的直接升级版，因为它能以高得多的效率输出最高 4A 电流。不过，机器必须先在控制器内部装入一枚涡轮转子才能运行，燃料输入速率也需要精确控制，而且至少要连续运转 50 秒才能完全热机。涡轮共有 4 种尺寸、许多不同材料，每种都会决定各自的效率加成与最佳流量（L/t）。机器会在结构背面的 4A 动力仓输出电力，同时把气体转化为污染。若在机器运行时拆掉动力仓，整台机器会直接爆炸。为了节约燃料，强烈建议把 <Color id="GREEN">LGT</Color> 接到一个与 <Color id="GREEN">兰波顿超级电容库</Color> <ItemImage id="gregtech:gt.blockmachines:13106"/> 相连的 RS 锁存器上，实现自动启停。
+<Color id="GREEN">大型燃气涡轮（LGT）</Color> 是一台 EV 级多方块，用于把气体燃料转化为电力。<Color id="GREEN">大型燃气涡轮</Color> 是单方块 <Color id="GREEN">燃气涡轮</Color> 的直接升级版，因为它能以高得多的效率输出最高 4A 电流。不过，机器必须先在控制器内部装入一枚涡轮转子才能运行，燃料输入速率也需要精确控制，而且至少要连续运转 50 秒才能完全热机。涡轮共有 4 种尺寸、许多不同材料，每种都会决定各自的效率加成与最佳流量（L/t）。机器会在结构背面的 4A 动力仓输出电力，同时把气体转化为污染。若在机器运行时拆掉动力仓，整台机器会直接爆炸。为了节约燃料，强烈建议把 <Color id="GREEN">LGT</Color> 接到一个与 <Color id="GREEN">青金元超级电容库</Color> <ItemImage id="gregtech:gt.blockmachines:13106"/> 相连的 RS 锁存器上，实现自动启停。
 
 <Color id="GREEN">LGT</Color> 后续会被 <Color id="GREEN">特大燃气涡轮</Color> 取代。后者只需 12 枚涡轮，就能吃下 16 台 <Color id="GREEN">LGT</Color> 的燃料并输出相同规模的电力，而且还支持多安动力仓和激光源仓，适合更激进的发电方案。除此之外，还有 <Color id="GREEN">固体氧化物燃料电池</Color> 这一路线，它可以不依赖涡轮、也不产生污染地把气体氧化发电；但其运行时需要 100 L/s 氧气，通常只能锁在 100% 效率，不支持溢流，也没有 XL 变体。
 
@@ -75,7 +75,7 @@ date: 2026-05-27
 ## 功率与溢流
 <Color id="GREEN">LGT</Color> 的发电量取决于当前流量（$$\dot{m}$$）、最佳流量（$$\dot{m}^*$$）和涡轮效率（$$\eta$$）。当流量超过最佳值后，虽然还能继续提高发电量，但收益会依据涡轮的溢流等级（$$T$$）快速递减。总共只有 3 种溢流等级，并且完全由涡轮材料决定。更高的溢流等级也会提高最大允许流量（$$\dot{m}_{max}$$）。你可以通过 NEI 查看某枚涡轮的溢流等级，也可以通过 WAILA 提示直接查看机器当前发电量。
 
-机器会从结构背面的 4A 动力仓输出电力。若在运行时拆掉动力仓，<Color id="GREEN">LGT</Color> 会直接爆炸。但无论是超过动力仓单次 EU/t 上限，还是塞爆其内部缓存，都是 <u>__安全__</u> 的；如果外接的电池缓存或 <Color id="GREEN">兰波顿超级电容库</Color>（LSC）已经满了，没有地方再接收电力，多出来的 EU 只会被直接吞掉，不会导致机器爆炸。为了避免白烧燃料，强烈建议用红石 RS 锁存器自动启停 <Color id="GREEN">LGT</Color>。
+机器会从结构背面的 4A 动力仓输出电力。若在运行时拆掉动力仓，<Color id="GREEN">LGT</Color> 会直接爆炸。但无论是超过动力仓单次 EU/t 上限，还是塞爆其内部缓存，都是 <u>__安全__</u> 的；如果外接的电池缓存或 <Color id="GREEN">青金元超级电容库</Color>（LSC）已经满了，没有地方再接收电力，多出来的 EU 只会被直接吞掉，不会导致机器爆炸。为了避免白烧燃料，强烈建议用红石 RS 锁存器自动启停 <Color id="GREEN">LGT</Color>。
 
 <Latex formula="\text{EU/t} (\leq \dot{m}^*) = \dot{m} \times \Biggl( 1 - \frac{|\dot{m} - \dot{m}^*|}{\dot{m}^*} \Biggr) \times EU/L \times \eta">
   - $$\dot{m}$$: 当前流量

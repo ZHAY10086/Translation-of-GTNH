@@ -152,11 +152,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALDw.desc=本任务涵盖了所有的覆�
 
 # Quest: Lootbag Uptiering
 betterquesting.quest.ZM4oSqeWQRW1Y-zoE01ivg.name=战利品袋升级
-betterquesting.quest.ZM4oSqeWQRW1Y-zoE01ivg.desc=在GTNH中，战利品袋（lootbag）是非常实用的资源加速工具。它们有许多不同的类型，并且这些类型都拥有升级路径，可以获得更好的资源。%n%n当你想要升级战利品袋时，有两条路径可选：附魔时运，或者升级战利品袋本身。给战利品袋附魔时运可以提升开启时获得稀有掉落的几率，而升级战利品袋本身则会将掉落池切换为更高级战利品袋的掉落池。值得注意的是，如果你选择提升战利品袋等级，需要消耗3个前一级的战利品袋，所以在升级前要确认是否值得这样做。%n%n§2如果你想要最大化收益，推荐同时提升战利品袋等级并附加时运附魔。%n§r%n[note]请务必使用NEI查看所有相关信息。对战利品袋按下U，你就能看到潜在掉落物，不同时运等级对应的掉落几率，以及提升袋子等级所需的合成配方。[/note]%n
+betterquesting.quest.ZM4oSqeWQRW1Y-zoE01ivg.desc=在GTNH中，战利品袋（lootbag）是非常实用的资源加速工具。它们有许多不同的类型，并且这些类型都拥有升级路径，可以获得更好的资源。%n%n当你想要升级战利品袋时，有两条路径可选：时运魔咒，或者升级战利品袋本身。给战利品袋附魔时运可以提升开启时获得稀有掉落的几率，而升级战利品袋本身则会将掉落池切换为更高级战利品袋的掉落池。值得注意的是，如果你选择提升战利品袋等级，需要消耗3个前一级的战利品袋，所以在升级前要确认是否值得这样做。%n%n§2如果你想要最大化收益，推荐同时提升战利品袋等级并附加时运魔咒。%n§r%n[note]请务必使用NEI查看所有相关信息。对战利品袋按下U，你就能看到潜在掉落物，不同时运等级对应的掉落几率，以及提升袋子等级所需的合成配方。[/note]%n
 
 # Quest: Build Your Own Keep Inventory
 betterquesting.quest.ezKBb_2UTLWr71XJ03B7wQ.name=§5§l手搓死亡不掉落
-betterquesting.quest.ezKBb_2UTLWr71XJ03B7wQ.desc=Ender IO 模组加入了游戏中最实用的附魔之一：灵魂绑定。附有此魔咒的物品在死亡时会保留在你的物品栏中，而其他物品则会进入你的坟墓。%n%n最棒的是：它几乎适用于所有物品，甚至包括通常排斥附魔的物品：%n%n背包（普通背包和冒险背包）——包括其中的所有物品%n渡鸦斗篷和天空之杖%n甚至匠魂工具——它们通常完全无视原版附魔%n%n如何获取：%n%nEnder IO 的附魔制造机可以使用书与笔和末影水晶合成灵魂绑定附魔书。参见 [questlink]AAAAAAAAAAAAAAAAAAAAqg==[/questlink] 任务。%n%n战利品袋有时能够开出附魔书，其中包含灵魂绑定——更高阶的袋子提供更好的几率。参见“你是否感到不幸？”任务。%n%n找到了已经带有灵魂绑定的物品？可以使用龙之研究的祛魔台将其剥离以获得附魔书。参见 [questlink]AAAAAAAAAAAAAAAAAAAIFA==[/questlink] 任务——在祛魔台周围放置书架会减少其造成的损害。%n%n使用这个附魔则很简单：使用原版铁砧，就像其他任何附魔一样。%n%n[note]附注：将灵魂绑定附魔在背包本身上——背包及其内部所有物品在死亡时都会伴随你。[/note]
+betterquesting.quest.ezKBb_2UTLWr71XJ03B7wQ.desc=Ender IO 模组加入了游戏中最实用的魔咒之一：灵魂绑定。附有此魔咒的物品在死亡时会保留在你的物品栏中，而其他物品则会进入你的坟墓。%n%n最棒的是：它几乎适用于所有物品，甚至包括通常排斥附魔的物品：%n%n背包（普通背包和冒险背包）——包括其中的所有物品%n渡鸦斗篷和天空之杖%n甚至匠魂工具——它们通常完全无视原版魔咒%n%n如何获取：%n%nEnder IO 的附魔器可以使用书与笔和末影晶体合成灵魂绑定附魔书。参见 [questlink]AAAAAAAAAAAAAAAAAAAAqg==[/questlink] 任务。%n%n战利品袋有时能够开出附魔书，其中包含灵魂绑定——更高阶的袋子提供更好的几率。参见“你是否感到不幸？”任务。%n%n找到了已经带有灵魂绑定的物品？可以使用龙之进化的祛魔台将其剥离以获得附魔书。参见 [questlink]AAAAAAAAAAAAAAAAAAAIFA==[/questlink] 任务——在祛魔台周围放置书架会减少其造成的损害。%n%n使用这个魔咒则很简单：使用原版铁砧，就像其他任何魔咒一样。%n%n[note]附注：将灵魂绑定魔咒在背包本身上——背包及其内部所有物品在死亡时都会伴随你。[/note]
 
 
 ## Quest Line: Tier 0 - Stone Age
@@ -357,7 +357,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADsQ.desc=用木浆和水造纸，又繁�
 
 # Quest: Punji Sticks
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADsw.name=§a§l尖竹钉
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADsw.desc=在游戏早期你可以使用尖竹钉造一条防御壕沟。它对所有生物和玩家都能造成伤害，还会附加缓慢II的效果。在你的基地周围挖一圈壕沟，把尖竹钉放进去。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADsw.desc=在游戏早期你可以使用尖竹钉造一条防御壕沟。它对所有生物和玩家都能造成伤害，还会附加缓慢 II的效果。在你的基地周围挖一圈壕沟，把尖竹钉放进去。
 
 # Quest: Redstone? Haste!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEaQ.name=§a§l红石？急速！
@@ -594,7 +594,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAB8A.desc=现在制造橡胶变得更复�
 
 # Quest: Lit Way to Get Charred
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAB8Q.name=§c§l点燃制炭之路
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAB8Q.desc=“木炭堆点火器”是一种批量生产木炭的另一种选择。该设备不消耗电力或蒸汽，但会产生大量污染。操作步骤如下：%n%n1. 用砖块铺设最大不超过11×11格的地板；%n2. 在砖地板上堆放1-5层高的原木（不能留有空隙）；%n3. 将木炭堆点火器置于顶层原木中心格的正上方；%n4. 用泥土或草方块覆盖原木堆其余暴露面；%n5. 木炭堆点火器将立即开始工作；%n6. 经过一段时间，原木将转化为易碎的木炭块；%n7. 使用斧头破坏这些方块以获取木炭（时运附魔不会影响掉落率）。%n%n如果这是你第一次搭建多方块结构，请打开背包界面并将鼠标悬停在物品上方，然后按住Shift键以查看扩展tooltip了解建造要求，或访问[url]https://wiki.gtnewhorizons.com/wiki/Charcoal_Pile_Igniter[/url]获取带步骤图解的详细说明。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAB8Q.desc=“木炭堆点火器”是一种批量生产木炭的另一种选择。该设备不消耗电力或蒸汽，但会产生大量污染。操作步骤如下：%n%n1. 用砖块铺设最大不超过11×11格的地板；%n2. 在砖地板上堆放1-5层高的原木（不能留有空隙）；%n3. 将木炭堆点火器置于顶层原木中心格的正上方；%n4. 用泥土或草方块覆盖原木堆其余暴露面；%n5. 木炭堆点火器将立即开始工作；%n6. 经过一段时间，原木将转化为易碎的木炭块；%n7. 使用斧头破坏这些方块以获取木炭（时运魔咒不会影响掉落率）。%n%n如果这是你第一次搭建多方块结构，请打开背包界面并将鼠标悬停在物品上方，然后按住Shift键以查看扩展tooltip了解建造要求，或访问[url]https://wiki.gtnewhorizons.com/wiki/Charcoal_Pile_Igniter[/url]获取带步骤图解的详细说明。
 
 # Quest: Tool Forge
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC5Q.name=§c§l工具装配台
@@ -709,8 +709,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAEZg.name=§c§l锌曜钢
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEZg.desc=又到了升级的时候。你可以在冶炼炉中熔合钢、锌和黑曜石得到锌曜钢。锌曜钢制作的镐可以在下界开采阿迪特矿石。%n%n剩下来的锌曜钢，就以熔融状态继续留在冶炼炉中，你还需要用它来制作工具装配台。冶炼炉中需要有16个锭，才能制造2块大板。%n%n[note]稍后，在LV阶段，你可以用搅拌机获得更高的产率。[/note]
 
 # Quest: Reinforced X? Unbreakable
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEZw.name=§c§l耐久X？不毁！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEZw.desc=拿着你的钢工具，现在可以去可以采集黑曜石了。你可以制作加固板，它可以强化你的匠魂工具，提高它们的耐久度。当强化等级达到耐久X时，工具会得到“不毁”特性。%n%n§3PS：许多情况下，强化耐久其实并不划算，因为工具的耐久掉得并没有那么快，修理的成本也不高。而且随着科技发展，你很快就能获得耐久更高的新材料，制作新工具。另外，等你终于强化到不毁的时候，多半早就能用自动采矿机替代手动挖矿了。有这强化槽，不如打点红石强化速度，或者上点时运/精准采集。不过，某些情况下，不毁还是能派上用场的，比如伐木斧，或者用于自动化装置的工具。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEZw.name=§c§l耐久 X？不毁！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEZw.desc=拿着你的钢工具，现在可以去可以采集黑曜石了。你可以制作加固板，它可以强化你的匠魂工具，提高它们的耐久度。当强化等级达到耐久 X时，工具会得到“不毁”特性。%n%n§3PS：许多情况下，强化耐久其实并不划算，因为工具的耐久掉得并没有那么快，修理的成本也不高。而且随着科技发展，你很快就能获得耐久更高的新材料，制作新工具。另外，等你终于强化到不毁的时候，多半早就能用自动采矿机替代手动挖矿了。有这强化槽，不如打点红石强化速度，或者上点时运/精准采集。不过，某些情况下，不毁还是能派上用场的，比如伐木斧，或者用于自动化装置的工具。
 
 # Quest: Lapis? Lucky!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEaA.name=§c§l青金石？幸运！
@@ -742,7 +742,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAF4w.desc=随着基地不断扩张，你�
 
 # Quest: I Ain't Afraid of no Ghost!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGAA.name=§c§l我才不怕鬼呢！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAGAA.desc=我发现从死者灵魂中收集到的灵质有一种用途。它能制成一种非常实用的玻璃，玩家可以在上面行走，但怪物不行。然而，怪物却会误以为自己可以！%n%n因此，你可以用它围绕基地建造一条壕沟，让怪物以各种方式摔死，或者只是把它们转移至别处。想要把幼崽和母兽分开？用在刷怪塔里？捕获从下界传送门走进主世界的猪人？玩法简直无穷无尽！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAGAA.desc=我发现从死者灵魂中收集到的灵气有一种用途。它能制成一种非常实用的玻璃，玩家可以在上面行走，但怪物不行。然而，怪物却会误以为自己可以！%n%n因此，你可以用它围绕基地建造一条壕沟，让怪物以各种方式摔死，或者只是把它们转移至别处。想要把幼崽和母兽分开？用在刷怪塔里？捕获从下界传送门走进主世界的猪人？玩法简直无穷无尽！
 
 # Quest: Factory Iron Door
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG_Q.name=§c§l工厂的铁门
@@ -1159,7 +1159,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADGw.desc=高级电路板（HV）需要�
 
 # Quest: Gallium Arsenide Crystal
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADRA.name=§2§l砷化镓晶体
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADRA.desc=二极管需要砷化镓，你可能会好奇在游戏早期如何获得镓或砷。%n%n在当前阶段，闪锌和锌是镓的主要来源。%n%n你可以在Y轴 5-20 的硫矿脉中找到闪锌矿石。也可以在主世界或者下界Y轴 80-210 内找到贫瘠的锌矿石，从而得到粉碎的锌矿石。出于显而易见的原因，你在主世界很难找到太多。想要获得更多粉碎的锌矿石掉落，可以使用打上时运附魔的匠魂工具，这大概是你在寻找方解石时挖到的那些青金石的最佳用途。或者你可以使用采矿机，如果不介意它有多慢的话。%n%n- 电解闪锌矿有小概率产出镓粉。最好一次放很多，否则运气不好就一无所获了。%n- 粉碎的锌矿石可以洗矿后再热力离心，或者用锻造锤处理后再离心。但贫瘠矿不会总是掉落粉碎矿，含杂矿粉是出不了镓的。%n%n你可以在下界Y轴 15-85 内找到贫瘠的雄黄矿石。离心雄黄粉可获得砷。%n%n砷的其他来源包括下界的匠魂钴矿，以及暮色森林中的辉钴矿，你可以用电动高炉来处理它们。你还需要把镐的采掘等级至少升级到阿迪特，要么制作一把铁木镐，或一台LV采矿机，才能开采钴矿石。%n%n如果你真的走投无路，也可以用经验桶合成镓和砷。%n%n将这两种粉在电动高炉中煅烧结合，即可制得砷化镓晶体。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADRA.desc=二极管需要砷化镓，你可能会好奇在游戏早期如何获得镓或砷。%n%n在当前阶段，闪锌和锌是镓的主要来源。%n%n你可以在Y轴 5-20 的硫矿脉中找到闪锌矿石。也可以在主世界或者下界Y轴 80-210 内找到贫瘠的锌矿石，从而得到粉碎的锌矿石。出于显而易见的原因，你在主世界很难找到太多。想要获得更多粉碎的锌矿石掉落，可以使用打上时运魔咒的匠魂工具，这大概是你在寻找方解石时挖到的那些青金石的最佳用途。或者你可以使用采矿机，如果不介意它有多慢的话。%n%n- 电解闪锌矿有小概率产出镓粉。最好一次放很多，否则运气不好就一无所获了。%n- 粉碎的锌矿石可以洗矿后再热力离心，或者用锻造锤处理后再离心。但贫瘠矿不会总是掉落粉碎矿，含杂矿粉是出不了镓的。%n%n你可以在下界Y轴 15-85 内找到贫瘠的雄黄矿石。离心雄黄粉可获得砷。%n%n砷的其他来源包括下界的匠魂钴矿，以及暮色森林中的辉钴矿，你可以用电动高炉来处理它们。你还需要把镐的采掘等级至少升级到阿迪特，要么制作一把铁木镐，或一台LV采矿机，才能开采钴矿石。%n%n如果你真的走投无路，也可以用经验桶合成镓和砷。%n%n将这两种粉在电动高炉中煅烧结合，即可制得砷化镓晶体。
 
 # Quest: Handle Tiny Piles Like a K1ng
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADRw.name=§2§l王牌小堆粉末处理法
@@ -1187,7 +1187,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADgg.desc=懒得做洗矿机，又受够�
 
 # Quest: Auto Mining
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADog.name=§2§l自动采矿
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADog.desc=LV阶段的自动采矿？哇！这台精妙的机器可以帮你收集矿石。这在下界尤其有用，因为它不会激怒猪人。%n%n在机器GUI的左侧可放置至多两组采矿管道。每根管道可以使采矿机挖深一格。如果采矿机放在了Y轴64以上，就可能需要更多管道。%n%n这台机器只需要8 EU/t就能工作，所以要是你不想再造台发电机的话，用LV电池箱供电就足够了。%n%n它会搜索以自己为中心17x17格范围内的矿石（可用螺丝刀调节），并且自带时运I效果！对贫瘠矿尤其好用！%n%n别忘了遮雨！这些矿机和发电机都是GT机器，所以你应该保证它们各个面都不会接触到雨水。你可以在旅行地图上标记好路径点，以免忘记自己把矿机放哪了！要是你想让它在你离开的时间里持续工作，还需要加载所在的区块。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADog.desc=LV阶段的自动采矿？哇！这台精妙的机器可以帮你收集矿石。这在下界尤其有用，因为它不会激怒猪人。%n%n在机器GUI的左侧可放置至多两组采矿管道。每根管道可以使采矿机挖深一格。如果采矿机放在了Y轴64以上，就可能需要更多管道。%n%n这台机器只需要8 EU/t就能工作，所以要是你不想再造台发电机的话，用LV电池箱供电就足够了。%n%n它会搜索以自己为中心17x17格范围内的矿石（可用螺丝刀调节），并且自带时运 I效果！对贫瘠矿尤其好用！%n%n别忘了遮雨！这些矿机和发电机都是GT机器，所以你应该保证它们各个面都不会接触到雨水。你可以在旅行地图上标记好路径点，以免忘记自己把矿机放哪了！要是你想让它在你离开的时间里持续工作，还需要加载所在的区块。
 
 # Quest: Automated Sticky Resin Farmer
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADqg.name=§2§l全自动黏性树脂收集者
@@ -1904,11 +1904,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHdg.desc=现在你有了一台MV压模�
 
 # Quest: Gut-Enough For You? Bet You Thought Newspapers Were Dead!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHeQ.name=§6§l你受够了？我打赌你觉得报纸早就死了！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHeQ.desc=你可以使用排版台和拓印机复制附魔书。这需要大量的经验，所以是时候造个刷怪塔或者种点地了。举个例子，将时运III附魔书制作成附魔片需要40级经验。%n%n要使用§l排版台§r，你需要在顶部槽位放入拓印槽（译者注：排版台和拓印机没有GUI，手持物品对准槽位右键即可放入），左下槽位放入附魔书。经验充足时，Shift右击附魔书即可消耗相应等级的经验将其转化为附魔片。%n%n要使用§l拓印机§r，你需要将附魔片放入中央，将墨囊放入顶部的金属板，再将书放在下侧桌板的左手边。放置完毕后，机器会立刻开始运行，无需输入能量或红石信号。%n%n佩戴老花镜、太阳镜或单片眼镜看向这些方块时会显示更多信息。%n%n每个附魔片可制作三本附魔书，次数消耗完后就会消失。但是你可以每次只做两本附魔书，然后使用奇术修复台来修复它，这样就可以一直使用它了。%n%n[note]你需要用到一些奇金锭。你可以开始推进奇术工艺，也可以在奖励箱中碰碰运气，或是尝试培育奇金矿梅这种杂交作物。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHeQ.desc=你可以使用排版台和拓印机复制附魔书。这需要大量的经验，所以是时候造个刷怪塔或者种点地了。举个例子，将时运 III附魔书制作成附魔片需要40级经验。%n%n要使用§l排版台§r，你需要在顶部槽位放入拓印槽（译者注：排版台和拓印机没有GUI，手持物品对准槽位右键即可放入），左下槽位放入附魔书。经验充足时，Shift右击附魔书即可消耗相应等级的经验将其转化为附魔片。%n%n要使用§l拓印机§r，你需要将附魔片放入中央，将墨囊放入顶部的金属板，再将书放在下侧桌板的左手边。放置完毕后，机器会立刻开始运行，无需输入能量或红石信号。%n%n佩戴老花镜、太阳镜或单片眼镜看向这些方块时会显示更多信息。%n%n每个附魔片可制作三本附魔书，次数消耗完后就会消失。但是你可以每次只做两本附魔书，然后使用奇术修复台来修复它，这样就可以一直使用它了。%n%n[note]你需要用到一些奇金锭。你可以开始推进奇术工艺，也可以在奖励箱中碰碰运气，或是尝试培育奇金矿梅这种杂交作物。[/note]
 
 # Quest: Do You Feel Unlucky?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHeg.name=§6§l你觉得你是非酋？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHeg.desc=好吧，再也不会了！给我一些绿宝石和一本空白的书，我会给你一本能用来拓印的时运I附魔书。复制几次后，你可以在铁砧中将几本时运I结合起来变成时运II。然后再复制，最后你就能获得时运III的附魔书了！%n%n有了时运III，再加上各种特定物品你就可以将自己的战利品袋升级为时运III的战利品袋，这将会移除垃圾奖励，带来更多的好东西！%n%n灵魂绑定是另一个有用的附魔，在你死亡时，它会使拥有该附魔的物品留在你的身上。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHeg.desc=不过现在可不一样了！给我一些绿宝石和一本空白的书，我就给你一本时运 I附魔书，你可以在拓印机里使用它。复制之后，把两本时运 I附魔书放进砧里合成，就能得到时运 II。如此反复，最后就能得到时运 III附魔书了！%n%n有了时运 III，再加上各阶段的特定物品，你就能从战利品袋中移除那些垃圾物品奖励。更多好东西！%n%n灵魂绑定也是个不错的魔咒，它能让拥有该魔咒的物品在你死亡后仍留在物品栏里。
 
 # Quest: Where's That Handyman When You Need Him?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHfA.name=§6§l当你需要时，那个勤杂工在哪？
@@ -2061,7 +2061,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAqQ.desc=通过消耗大量的能量，�
 
 # Quest: Specific Enchantments
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAqg.name=§5§l指定魔咒
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAqg.desc=附魔书就像附魔物品一样是随机的，如果你想在你的工具或护甲上附上特定的魔咒是一件很困难的事。 现在有了一种可以指定附魔的方法。当然了，这并不便宜（译者注：其实也不贵XD）。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAqg.desc=附魔书就像附魔物品一样是随机的，如果你想在你的工具或护甲上附上特定的魔咒是一件很困难的事。 现在有了一种可以指定魔咒的方法。当然了，这并不便宜（译者注：其实也不贵XD）。
 
 # Quest: NITRO! (Cetane-Boosted Diesel)
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACLQ.name=§5§l硝基！（高十六烷值柴油）
@@ -2505,8 +2505,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAD7Q.name=§8§l铟
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAD7Q.desc=在EV阶段你需要铟来制作HV级别的太阳能板。但是铟无法通过矿石获得[note]（除了在罗斯上有极小储量）[/note]。%n%n你还可以通过EV级的化学反应釜制备铟。 首先你需要将洗干净的方铅矿和闪锌矿在化学反应釜中和硫酸进行反应得到铟富集溶液，然后在铟富集溶液中加入铝粉再次进行反应后才能得到一点点铟粉。 后面铟的用量会很大，所以请尽快完成铟的自动化生产。%n%n剩下的铅锌溶液还能分离回收铅、锌、银、硫和水。 所以其实也不能说矿石中绝对不能获得铟，只是经过的步骤多了点，产量少了点而已。%n%n[note]中文wiki 铟产线：  §1§n[url]https://gtnh.huijiwiki.com/p/1146[/url]§r[/note]
 
 # Quest: Lapotron Dust
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADJQ.name=§8§l兰波顿粉
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADJQ.desc=为制作兰波顿水晶，你需要搅拌能量水晶粉及青金石粉。请查看"EU的存储与变压"任务栏中关于兰波顿水晶与兰波顿超级电容库的细节。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADJQ.name=§8§l青金元粉
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADJQ.desc=为制作青金元水晶，你需要搅拌能量水晶粉及青金石粉。请查看"EU的存储与变压"任务栏中关于青金元水晶与青金元超级电容库的细节。
 
 # Quest: Hypochlorous Acid
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADWw.name=§8§l次氯酸
@@ -2602,7 +2602,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAF0w.desc=在制造了IV组装机后，�
 
 # Quest: EV Assembler
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFfg.name=§8§lEV组装机
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFfg.desc=EV组装机是制作兰波顿水晶、线圈和一些其他东西的必需品。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFfg.desc=EV组装机是制作青金元水晶、线圈和一些其他东西的必需品。
 
 # Quest: EV Laser Engraver
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFfw.name=§8§lEV精密激光蚀刻机
@@ -2638,7 +2638,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAGeA.desc=弄到一些诱变剂之后，�
 
 # Quest: Ender Egg
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGeQ.name=§8§l末影蛋
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAGeQ.desc=下一步，我们得给它注入末地之源。先加入终末锭粉和熔融末影珍珠，以获得一个末影蛋。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAGeQ.desc=下一步，我们得给它注入末地的精华。先加入末地金属粉和熔融末影珍珠，以获得一个末影蛋。
 
 # Quest: Draconium Egg
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGeg.name=§8§l富集龙蛋
@@ -2658,7 +2658,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAGjA.desc=更先进的电路板需要纤�
 
 # Quest: Empty Fiber Reinforced Glass Board
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGjQ.name=§8§l纤维强化电路基板
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAGjQ.desc=将纤维强化的环氧树脂片、铝箔和硫酸进行反应，可以获得纤维强化电路基板。再添加充能金属箔和三氯化铁/过硫酸钠，就可以制造出精制电路基板。%n%n[note]有了这些新基板，你就可以制造兰波顿能量球了。可以用它们升级你的兰波顿超级电容库。这种基板也在IV阶段被用于搭建下一级电路板产线。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAGjQ.desc=将纤维强化的环氧树脂片、铝箔和硫酸进行反应，可以获得纤维强化电路基板。再添加充能金属箔和三氯化铁/过硫酸钠，就可以制造出精制电路基板。%n%n[note]有了这些新基板，你就可以制造青金元能量球了。可以用它们升级你的青金元超级电容库。这种基板也在IV阶段被用于搭建下一级电路板产线。[/note]
 
 # Quest: Cutting Up Stuff at EV
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAH4g.name=§8§lEV切割机
@@ -3781,7 +3781,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKew.desc=许多TecTech的多方块机器
 
 # Quest: Lasers Solve Everything
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKqg.name=§b§l激光解决一切
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKqg.desc=激光仓是发送大电流能量的高端方式，高端到它最低都能发出256A。然后是1024A，4096A，16384A+等电流数，依此类推。激光仓实在是太强大，导致除了§o黑科技§rTecTech以外，只有少量多方块机器支持它们：兰波顿超级电容库、放热壁炉、吸热冰箱，以及能源站。请记住，激光真空管、激光源仓和激光靶仓都需要涂色才能正常使用。另外，激光源仓=输出，激光靶仓=输入。激光真空管不能分流或转向，要使激光转向，请使用[note]有源变压器[/note]。到后面你可以用激光真空反射镜来转向激光真空管，但不能用它分流激光。%n%n[note]激光仓可以在GUI中调整其工作电流数。[/note]%n%n[warn]请注意，用非常高电流的激光仓时要小心，因为每个激光仓的每A电流都会有1 EU/s的被动损耗。例如，一个256A的激光源仓和256A的激光靶仓无论正在传输多少电流，它们每秒都会固定消耗256 EU。[/warn]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKqg.desc=激光仓是发送大电流能量的高端方式，高端到它最低都能发出256A。然后是1024A，4096A，16384A+等电流数，依此类推。激光仓实在是太强大，导致除了§o黑科技§rTecTech以外，只有少量多方块机器支持它们：青金元超级电容库、放热壁炉、吸热冰箱，以及能源站。请记住，激光真空管、激光源仓和激光靶仓都需要涂色才能正常使用。另外，激光源仓=输出，激光靶仓=输入。激光真空管不能分流或转向，要使激光转向，请使用[note]有源变压器[/note]。到后面你可以用激光真空反射镜来转向激光真空管，但不能用它分流激光。%n%n[note]激光仓可以在GUI中调整其工作电流数。[/note]%n%n[warn]请注意，用非常高电流的激光仓时要小心，因为每个激光仓的每A电流都会有1 EU/s的被动损耗。例如，一个256A的激光源仓和256A的激光靶仓无论正在传输多少电流，它们每秒都会固定消耗256 EU。[/warn]
 
 # Quest: Enriched Naquadah Ingot
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALZw.name=§b§l富集硅岩锭
@@ -4308,7 +4308,7 @@ betterquesting.quest.H3Tvy4ZKSyiQGT16Og90bA.desc=UEV能源仓？好极了！是�
 
 # Quest: Assembling in Space
 betterquesting.quest.H_S9zi1_SUKG7JkEYgJIiA.name=§5§l§n在太空中组装
-betterquesting.quest.H_S9zi1_SUKG7JkEYgJIiA.desc=这个新的太空电梯模块可以用来更方便地制造兰波顿能量球，以及制造光学电路的原材料。
+betterquesting.quest.H_S9zi1_SUKG7JkEYgJIiA.desc=这个新的太空电梯模块可以用来更方便地制造青金元能量球，以及制造光学电路的原材料。
 
 # Quest: Haha, Spinny Ingot
 betterquesting.quest.Jk9jZtb6SXSLNX9SND_J0A.name=§5§l§n哈哈，超时空金属锭转转转
@@ -4678,7 +4678,7 @@ betterquesting.quest.MiGXZ65sRwiAdpsCrVB0Eg.desc=这个坏小子可以同时支�
 
 # Quest: Stars, So Many Stars
 betterquesting.quest.QO1gudFvTtKgWe9942dW3Q.name=§c§l§n星星，好多星星
-betterquesting.quest.QO1gudFvTtKgWe9942dW3Q.desc=永恒线圈？是时候去获取第三个星门奖杯了。%n你知道的，你提供两个星门的材料，就能得到你的奖杯。就是这么简单。%n%n[note]我们的穿越时间之旅继续向前，进入UMV，也称为超维度等离子锻炉时代。%n%n令人惊讶的是，现在仍然是2022年，但自我们上一站到达UEV时代以来，已经发生了巨大的变化。超维度等离子锻炉已经实装，包括海珀珍和永恒线圈，UMV的机器零件因此也可以制作了。无线能源现在也存在了，包括兰波顿那种和常规仓室那种，AE2FC也加入了整合包，允许直接使用流体合成（意味着不再需要容量瓶搬运）。%n发电的情况自UEV时代以来没有太大变化，除了戴森云更加bug了，可以提供免费的无限电力（滥用这点会被贴上滥用bug的标签）。%n其他一些新的有用的东西是巨型合金冶炼炉、集成矿石处理厂、太空电梯、UIV和UMV小机器、极限工业温室、工业屠宰场、工业蜂箱和巨蜂箱、YOT储罐、存储输入总线、数据库链和龙研聚合装置。%n星门的成本现在已经飙升得比以往任何时候都高，标志着GT:NH终极目标的新阶段，扩张的阶段。%n%n这次领先的§aGDCloud§r团队被§aNeo Caelestia§r团队挑战，他们以惊人的速度进步，越来越接近成为第一个到达星门的人，但最终还是没能完全赶上，因此§aGDCloud§r团队再次在§a2022年11月19日§r第一个征服了挑战。%n%nP.S. 你知道该怎么做，对吧？这是清单：%n-PCB工厂、部件装配线、进阶装配线、超维度等离子搅拌机、鸿蒙之眼、量子操纵者%n-多安无线仓%n-低于1t的超频、批处理、多方块机器内置的溢出保护%n-ME请求器、存储输入仓、样板输入总线%n%nP.P.S. 混沌电容库？那是什么？[/note]
+betterquesting.quest.QO1gudFvTtKgWe9942dW3Q.desc=永恒线圈？是时候去获取第三个星门奖杯了。%n你知道的，你提供两个星门的材料，就能得到你的奖杯。就是这么简单。%n%n[note]我们的穿越时间之旅继续向前，进入UMV，也称为超维度等离子锻炉时代。%n%n令人惊讶的是，现在仍然是2022年，但自我们上一站到达UEV时代以来，已经发生了巨大的变化。超维度等离子锻炉已经实装，包括海珀珍和永恒线圈，UMV的机器零件因此也可以制作了。无线能源现在也存在了，包括青金元那种和常规仓室那种，AE2FC也加入了整合包，允许直接使用流体合成（意味着不再需要容量瓶搬运）。%n发电的情况自UEV时代以来没有太大变化，除了戴森云更加bug了，可以提供免费的无限电力（滥用这点会被贴上滥用bug的标签）。%n其他一些新的有用的东西是巨型合金冶炼炉、集成矿石处理厂、太空电梯、UIV和UMV小机器、极限工业温室、工业屠宰场、工业蜂箱和巨蜂箱、YOT储罐、存储输入总线、数据库链和龙研聚合装置。%n星门的成本现在已经飙升得比以往任何时候都高，标志着GT:NH终极目标的新阶段，扩张的阶段。%n%n这次领先的§aGDCloud§r团队被§aNeo Caelestia§r团队挑战，他们以惊人的速度进步，越来越接近成为第一个到达星门的人，但最终还是没能完全赶上，因此§aGDCloud§r团队再次在§a2022年11月19日§r第一个征服了挑战。%n%nP.S. 你知道该怎么做，对吧？这是清单：%n-PCB工厂、部件装配线、进阶装配线、超维度等离子搅拌机、鸿蒙之眼、量子操纵者%n-多安无线仓%n-低于1t的超频、批处理、多方块机器内置的溢出保护%n-ME请求器、存储输入仓、样板输入总线%n%nP.P.S. 混沌电容库？那是什么？[/note]
 
 # Quest: A Second Ring has Hit the Godforge
 betterquesting.quest.Qjg1J4kuS-6937dCEUqHUw.name=§c§l§n神锻已达第二环
@@ -5048,19 +5048,19 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFBA.desc=在下界可以找到巨型黄�
 
 # Quest: Really OP Food
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFyw.name=真正op的食物
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFyw.desc=你听说Dezil的棉花糖是非常OP的食物，偶尔能在宝箱中找到。让我来告诉你如何制作它怎么样？%n%n在梦之世界制作出水心之酿后，将一点面粉、糖、世界盐和龙尘放入你的IV搅拌机。%n放入水心之酿后，此配方会开始合成，最后生成难看的糖浆————一种恶臭的、令人厌恶的……玩意。%n%n当心，手持这玩意时，会获得失明II效果。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFyw.desc=你听说Dezil的棉花糖是非常OP的食物，偶尔能在宝箱中找到。让我来告诉你如何制作它怎么样？%n%n在梦之世界制作出水心之酿后，将一点面粉、糖、世界盐和龙尘放入你的IV搅拌机。%n放入水心之酿后，此配方会开始合成，最后生成难看的糖浆————一种恶臭的、令人厌恶的……玩意。%n%n当心，手持这玩意时，会获得失明 II效果。
 
 # Quest: Uncooked Slush
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFzA.name=难看的糖浆
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFzA.desc=下一步是把这个难看的糖浆弄得像点样子。使用棉花糖模具，在IV冲压机床中给难看的糖浆塑形，得到生糖浆。记得用完后消毒。%n%n当心，手持生糖浆时，会获得失明II和饥饿II效果。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFzA.desc=下一步是把这个难看的糖浆弄得像点样子。使用棉花糖模具，在IV冲压机床中给难看的糖浆塑形，得到生糖浆。记得用完后消毒。%n%n当心，手持生糖浆时，会获得失明 II和饥饿 II效果。
 
 # Quest: Glowing Marshmallow
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFzg.name=热棉花糖
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFzg.desc=下一步是在电动高炉内通入稀有气体，并以4500K的炉温加热生糖浆，使其闪闪发光。%n%n现在，你又获得了麻痹II效果。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFzg.desc=下一步是在电动高炉内通入稀有气体，并以4500K的炉温加热生糖浆，使其闪闪发光。%n%n现在，你又获得了麻痹 II效果。
 
 # Quest: Cooling Your Marshmallow
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFzw.name=冷却你的棉花糖
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFzw.desc=下一步就是冷却热棉花糖，使用EV的真空冷冻机让它冷静一下。%n%n你会获得虚弱II和反胃II效果。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFzw.desc=下一步就是冷却热棉花糖，使用EV的真空冷冻机让它冷静一下。%n%n你会获得虚弱 II和反胃 II效果。
 
 # Quest: Kitchenware 2.0
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHLA.name=厨具2.0
@@ -5404,8 +5404,8 @@ betterquesting.quest.Ik4r-iNLSEK_uq5FXqspQA.name=杂交综论
 betterquesting.quest.Ik4r-iNLSEK_uq5FXqspQA.desc=进行任何作物育种时，你都必须牢记以下两点：%n%n- [note]亲本的成熟度必须至少达到80%%§r[/note]才能参与杂交，无论其是否还能继续生长。%n- [note]只有满足子代的生长条件，它才会生成。[/note]%n%n育种时，子代的属性值以§o实际参与育种的§r亲本属性值的平均值（向下取整）为基础，再加上一个可正可负的随机修正值。%n%n这一随机修正值的取值范围取决于两个因素：参与育种的亲本数量，以及所有参与育种的亲本中储存的最低肥料量。%n%n- 在游戏前期，使用多个亲本育种是尝试提升作物属性的唯一途径，但效率很低。%n- 施肥可以扩大多亲本育种时的属性变化范围，并使单亲本繁殖时的属性更加稳定。%n- 使用作物管理器施肥，可以快速提升作物的属性。%n%n多亲本育种：%n- 肥料量为0～49：-1 ～ +1（-1和+1出现的概率较高）%n- 肥料量为50～100：-2 ～ +2%n- 肥料量为101及以上：0 ～ +4（每项属性有约43%%的概率为0）%n%n单亲本繁殖：%n- 肥料量为0～49：-1 ～ 0（0出现的概率较高）%n- 肥料量为50～100：属性不发生随机变化%n- 肥料量为101及以上：0 ～ +4（每项属性有约43%%的概率为0）%n%n育种时，子代有50%%的概率与其中一个亲本属于同一物种。此时，仅使用与子代物种相同的所有亲本计算属性平均值，并向下取整。%n%n获得新物种有两种方式：随机突变和确定性突变。%n%n大多数作物都拥有一个或多个突变池。突变池可以理解为与各作物相关联的一组标签。育种时，如果部分亲本共享一个或多个突变池，就有可能发生随机突变。由此产生的子代必定属于这些共享突变池中的某个物种。%n%n[note]一旦你获得了第一颗31/31/31的种子，就可以利用这些随机突变来收集各种不同的作物。[/note]%n%n确定性育种与蜜蜂杂交类似，需要将特定的物种组合在一起。某些情况下需要两个以上的亲本，且所有亲本都必须与杂交架相邻。在游戏前期，你通常可以通过调整杂交架所在位置的土壤、底土和环境条件，控制随机突变的结果，从而实现类似确定性育种的效果。即便你能将突变池范围缩小到只剩你想要的作物，这种方法通常也比确定性育种慢得多，而且还可能需要频繁照看。%n%n[note]确定性突变的优先级始终高于随机突变。§r[/note]%n%n[note]高级作物（§5MV§r及以上材料）需要使用育种机。[/note]%n%n
 
 # Quest: Thauminite Berries
-betterquesting.quest.J04fEo0DTReAF9BJlQZ9RA.name=秘晶浆果
-betterquesting.quest.J04fEo0DTReAF9BJlQZ9RA.desc=没那么蓝的蓝莓。秘晶矿莓！
+betterquesting.quest.J04fEo0DTReAF9BJlQZ9RA.name=奇晶浆果
+betterquesting.quest.J04fEo0DTReAF9BJlQZ9RA.desc=没那么蓝的蓝莓。奇晶矿莓！
 
 # Quest: Ardite Berries
 betterquesting.quest.JTmxoCTLTG2QXt6LoJhsBA.name=阿迪特浆果
@@ -5581,7 +5581,7 @@ betterquesting.quest.csLVpyIuRPGMCnsllcwyJQ.desc=轻松获取史莱姆块，凝�
 
 # Quest: Cindering Pearls
 betterquesting.quest.d5i0cS7PSyeM5iWzktBlTw.name=火焰之草
-betterquesting.quest.d5i0cS7PSyeM5iWzktBlTw.desc=火焰草是烈焰粉的优秀来源。
+betterquesting.quest.d5i0cS7PSyeM5iWzktBlTw.desc=烬珠草是烈焰粉的优秀来源。
 
 # Quest: Plant Based Meats
 betterquesting.quest.dy3RvEtwSHKwc3yIQQWn2g.name=植物肉
@@ -5810,7 +5810,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACjA.desc=这个喷气背包使用IC2的�
 
 # Quest: Advanced Electric Jetpack
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACjQ.name=进阶电力喷气背包
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACjQ.desc=进阶电力喷气背包是电力喷气背包的升级版。%n装备为胸甲并且充有EU时，它可让飞行。进阶电力喷气背包不提供护甲，但其内部储存的3M EU可以为你的工具充电，类似于进阶兰波顿电池背包。%n%n进阶喷气背包的最大飞行高度是256层。%n%n[note]开启喷气背包的按键是GraviSuite一栏下的Gravi Fly Key。空格键提升高度。按住空格时按下IC2的Mode Switch Key可以激活悬停模式。进阶电力喷气背包也可以为工具充电。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACjQ.desc=进阶电力喷气背包是电力喷气背包的升级版。%n装备为胸甲并且充有EU时，它可让飞行。进阶电力喷气背包不提供护甲，但其内部储存的3M EU可以为你的工具充电，类似于进阶青金元电池背包。%n%n进阶喷气背包的最大飞行高度是256层。%n%n[note]开启喷气背包的按键是GraviSuite一栏下的Gravi Fly Key。空格键提升高度。按住空格时按下IC2的Mode Switch Key可以激活悬停模式。进阶电力喷气背包也可以为工具充电。[/note]
 
 # Quest: Row, Row, Row Your Boat
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACmg.name=让我们荡起双桨
@@ -6323,7 +6323,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAICQ.desc=钢叶装甲是暮色森林装�
 
 # Quest: "Oh, Magic" Armor III
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAICg.name=“噢，魔法”装甲III
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAICg.desc=骑士金属是暮色森林装甲的顶级金属。它没有自带附魔，但具有高耐久和高护甲值。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAICg.desc=骑士金属是暮色森林装甲的顶级金属。它没有自带魔咒，但具有高耐久和高护甲值。
 
 # Quest: Sometimes Life is Scary and Dark - Bring a Backpack
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIQA.name=有时生活是可怕而黑暗的-带上一个背包
@@ -7258,23 +7258,23 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJXQ.desc=该设施将为你处理稍后�
 
 # Quest: Better Glass Upgrade, EV Glass
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_A.name=§8§l更好的玻璃，升级：EV玻璃
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_A.desc=下一阶硼玻璃需要钛。更高阶的玻璃可以让细菌培养缸支持更高阶的配方，让放热壁炉支持高阶能源仓，也能使兰波顿超级电容库支持更高阶的电容。或仅用于制造机器。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_A.desc=下一阶硼玻璃需要钛。更高阶的玻璃可以让细菌培养缸支持更高阶的配方，让放热壁炉支持高阶能源仓，也能使青金元超级电容库支持更高阶的电容。或仅用于制造机器。
 
 # Quest: IV Glass
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_Q.name=§9§lIV玻璃
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_Q.desc=下一阶硼玻璃需要钨钢。更高阶的玻璃可以让细菌培养缸支持更高阶的配方，让放热壁炉支持高阶能源仓，也能使兰波顿超级电容库支持更高阶的电容。或仅用于制造机器。%n%n[note]PS：如果你只需要用它制造机器的话，可以看看钍钇玻璃方块。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_Q.desc=下一阶硼玻璃需要钨钢。更高阶的玻璃可以让细菌培养缸支持更高阶的配方，让放热壁炉支持高阶能源仓，也能使青金元超级电容库支持更高阶的电容。或仅用于制造机器。%n%n[note]PS：如果你只需要用它制造机器的话，可以看看钍钇玻璃方块。[/note]
 
 # Quest: LuV Glass
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_g.name=§d§lLuV玻璃
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_g.desc=下一阶硼玻璃需要镀铑钯。更高阶的玻璃可以让细菌培养缸支持更高阶的配方，让放热壁炉支持高阶能源仓，也能使兰波顿超级电容库支持更高阶的电容。或仅用于制造机器。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_g.desc=下一阶硼玻璃需要镀铑钯。更高阶的玻璃可以让细菌培养缸支持更高阶的配方，让放热壁炉支持高阶能源仓，也能使青金元超级电容库支持更高阶的电容。或仅用于制造机器。
 
 # Quest: ZPM Glass
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_w.name=§b§lZPM玻璃
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_w.desc=下一阶硼玻璃需要铱。 更高阶的玻璃可以让细菌培养缸支持更高阶的配方，让放热壁炉支持高阶能源仓，也能使兰波顿超级电容库支持更高阶的电容。或仅用于制造机器。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_w.desc=下一阶硼玻璃需要铱。 更高阶的玻璃可以让细菌培养缸支持更高阶的配方，让放热壁炉支持高阶能源仓，也能使青金元超级电容库支持更高阶的电容。或仅用于制造机器。
 
 # Quest: UV Glass
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKAA.name=§2§l§nUV玻璃
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKAA.desc=下一阶硼玻璃需要锇。更高阶的玻璃可以让细菌培养缸支持更高阶的配方，让放热壁炉支持高阶能源仓，也能使兰波顿超级电容库支持更高阶的电容。或仅用于制造机器。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKAA.desc=下一阶硼玻璃需要锇。更高阶的玻璃可以让细菌培养缸支持更高阶的配方，让放热壁炉支持高阶能源仓，也能使青金元超级电容库支持更高阶的电容。或仅用于制造机器。
 
 # Quest: Bacterial Vat
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKAQ.name=§6§l细菌培养缸
@@ -8333,7 +8333,7 @@ betterquesting.quest.13PWs3MhTUOgkIQq8EKhaQ.desc=同时更高的EU传输速率�
 
 # Quest: Energized Wireless Dynamo Hatch
 betterquesting.quest.49YfyyG5R8KKRRUKePOqfQ.name=充能无线动力仓
-betterquesting.quest.49YfyyG5R8KKRRUKePOqfQ.desc=§5§l充能无线动力仓§r的工作方式并不令人意外。它能把EU从生产能量的多方块机器直接注入到你的无线EU网络。无需使用麻烦的激光真空管和兰波顿超级电容库作为中介了！%n%n[warn]它的传输速率与用于制作它的激光源仓相同：§l65kA UMV§r。同时，它也拥有很大的内部容量，并每100秒向无限能量网络上传一次。[/warn]%n%n[note]很适于§l戴森云§r与§l大型硅岩反应堆§r。[/note]
+betterquesting.quest.49YfyyG5R8KKRRUKePOqfQ.desc=§5§l充能无线动力仓§r的工作方式并不令人意外。它能把EU从生产能量的多方块机器直接注入到你的无线EU网络。无需使用麻烦的激光真空管和青金元超级电容库作为中介了！%n%n[warn]它的传输速率与用于制作它的激光源仓相同：§l65kA UMV§r。同时，它也拥有很大的内部容量，并每100秒向无限能量网络上传一次。[/warn]%n%n[note]很适于§l戴森云§r与§l大型硅岩反应堆§r。[/note]
 
 # Quest: MV Battery Hulls
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC9g.name=MV电池外壳
@@ -8372,8 +8372,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADFQ.name=能量水晶
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADFQ.desc=在MV搅拌机中搅拌红宝石粉及红石粉，可以获得能量水晶粉。 然后再用高压釜处理制得能量水晶。 能量水晶可以储存1MEU，工作方式与HV电池一致。
 
 # Quest: Lapotron Crystal
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADJg.name=兰波顿水晶
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADJg.desc=使用你的新HV搅拌机，你可以制作兰波顿粉末。将之放入高压釜来制作未加工的兰波顿水晶。使用EV组装机及高级电路，你可以制作能储存1千万EU的兰波顿水晶。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADJg.name=青金元水晶
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADJg.desc=使用你的新HV搅拌机，你可以制作青金元粉末。将之放入高压釜来制作未加工的青金元水晶。使用EV组装机及高级电路，你可以制作能储存1千万EU的青金元水晶。
 
 # Quest: EV Battery Buffer
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAE7g.name=EV电池箱
@@ -8381,7 +8381,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAE7g.desc=它是EV的，行了不？%n%n[
 
 # Quest: EV Sunnarium Battery
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAE8A.name=EV阳光化合物电池
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAE8A.desc=小型阳光化合物电池是你的第一种EV电池。有些人认为它比兰波顿电池便宜，不过这取决于你的阳光化合物的产量，而且它的容量更小。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAE8A.desc=小型阳光化合物电池是你的第一种EV电池。有些人认为它比青金元电池便宜，不过这取决于你的阳光化合物的产量，而且它的容量更小。
 
 # Quest: EV GT++ Batteries
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAE8Q.name=EV GT++电池
@@ -8425,7 +8425,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAEeA.desc=更好的机器需要更好的�
 
 # Quest: EU packets flowing everywhere...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFig.name=电流得到处都是
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFig.desc=……在我的梦里。要是我们可以将所有发电机组集中在一个位置，而不是在每台发电机上连一堆电池，该多好啊！把它们放在基地里远离活动范围的部分？放在家外乡下的某处？让动物面对污染去吧。无论如何，来着手搭建能源站吧，它可以存储EU并供给我们的基地。%n%n[note]译者注：更推荐使用兰波顿超级电容库，详见“EU的存储与变压”任务栏的“开充!(Take charge!)”任务。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFig.desc=……在我的梦里。要是我们可以将所有发电机组集中在一个位置，而不是在每台发电机上连一堆电池，该多好啊！把它们放在基地里远离活动范围的部分？放在家外乡下的某处？让动物面对污染去吧。无论如何，来着手搭建能源站吧，它可以存储EU并供给我们的基地。%n%n[note]译者注：更推荐使用青金元超级电容库，详见“EU的存储与变压”任务栏的“开充!(Take charge!)”任务。[/note]
 
 # Quest: Who Cares About a Little Cancer...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFiw.name=谁在乎一点癌症……
@@ -8452,12 +8452,12 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIAQ.name=能量缓冲器
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIAQ.desc=你在能量方面的研究进展使你发明了能量缓冲器-一种简单的方块，可以存储巨量能量，而且可携带。比电池更好，这些设备可以设置输出1-16A，再加上高电流变压器，你就能把电压等级强行提高两级。  这个HV能量缓存器可以为HV机器供能几小时，或为EV机器供能将近一小时。非常适合远距离采矿作业。
 
 # Quest: Engraved Lapotrons
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIZA.name=蚀刻兰波顿
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIZA.desc=IV等级的电池需要大量的资源。  首先，你需要激光蚀刻8个兰波顿水晶。务必在超净间内完成这项工作。%n%n§4它们也用于一些先进的AE2芯片。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIZA.name=蚀刻青金元
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIZA.desc=IV等级的电池需要大量的资源。  首先，你需要激光蚀刻8个青金元水晶。务必在超净间内完成这项工作。%n%n§4它们也用于一些先进的AE2芯片。
 
 # Quest: Lapotronic Energy Orb
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIZQ.name=兰波顿能量球
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIZQ.desc=兰波顿能量球是IV等级的电池。它可以存储100M EU。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIZQ.name=青金元能量球
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIZQ.desc=青金元能量球是IV等级的电池。它可以存储100M EU。
 
 # Quest: One BILLION EU
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIZg.name=10亿EU
@@ -8469,27 +8469,27 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKGg.desc=有了这个容量超过600,000
 
 # Quest: LSC = MC^2
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKjA.name=LSC = MC^2
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKjA.desc=这是兰波顿超级电容库在储量上的最终升级。用终极电池或者真·终极电池合成的成本都一样，请随意。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKjA.desc=这是青金元超级电容库在储量上的最终升级。用终极电池或者真·终极电池合成的成本都一样，请随意。
 
 # Quest: Take charge!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKrA.name=开充！（Take charge!）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKrA.desc=兰波顿超级电容库是大规模储电的最佳选择。%n%n它可能会出现故障，每个维护问题将增加20%%能量损失，所以尽量不要忽视问题。不过就算这样，它的最高能量损失也就2.2%%。%n%n最初也是最小的超级电容库需要任务里的这些舱室，再加上能源仓和动力仓。别忘了解包机可以将制成电容的兰波顿电池拆出来。终于有理由做一个了！%n%n你可以使用激光仓，这种仓室能输出相当高的电流。安装至少UV等级的玻璃才能解锁激光仓。%n%n只用EV电容的兰波顿超级电容库可以存储300M到25.38GEU。请记住，你需要保证超过一半的方块是非空电容，这样多方块结构才能正常工作。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKrA.desc=青金元超级电容库是大规模储电的最佳选择。%n%n它可能会出现故障，每个维护问题将增加20%%能量损失，所以尽量不要忽视问题。不过就算这样，它的最高能量损失也就2.2%%。%n%n最初也是最小的超级电容库需要任务里的这些舱室，再加上能源仓和动力仓。别忘了解包机可以将制成电容的青金元电池拆出来。终于有理由做一个了！%n%n你可以使用激光仓，这种仓室能输出相当高的电流。安装至少UV等级的玻璃才能解锁激光仓。%n%n只用EV电容的青金元超级电容库可以存储300M到25.38GEU。请记住，你需要保证超过一半的方块是非空电容，这样多方块结构才能正常工作。
 
 # Quest: Lapotronic Capacitor (LuV)
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKrQ.name=兰波顿电容（LuV）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKrQ.desc=相比前一级电容，除了能存储更多电能，其余没什么区别。现在，你的兰波顿超级电容库可以存储54B到810B EU。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKrQ.name=青金元电容（LuV）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKrQ.desc=相比前一级电容，除了能存储更多电能，其余没什么区别。现在，你的青金元超级电容库可以存储54B到810B EU。
 
 # Quest: Lapotronic Capacitor (ZPM)
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKrg.name=兰波顿电容（ZPM）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKrg.desc=相比前一级电容，除了能存储更多电能，其余没什么区别。现在，你的兰波顿超级电容库可以存储540B到8.1T EU。%n%n[note]要求EV等级的玻璃。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKrg.name=青金元电容（ZPM）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKrg.desc=相比前一级电容，除了能存储更多电能，其余没什么区别。现在，你的青金元超级电容库可以存储540B到8.1T EU。%n%n[note]要求EV等级的玻璃。[/note]
 
 # Quest: Lapotronic Capacitor (UV)
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKrw.name=兰波顿电容（UV）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKrw.desc=相比前一级电容，除了能存储更多电能，其余没什么区别。现在，你的兰波顿超级电容库可以存储5.4T到81T EU。%n%n[note]要求IV等级的玻璃。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKrw.name=青金元电容（UV）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKrw.desc=相比前一级电容，除了能存储更多电能，其余没什么区别。现在，你的青金元超级电容库可以存储5.4T到81T EU。%n%n[note]要求IV等级的玻璃。[/note]
 
 # Quest: Lapotronic Capacitor (IV)
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALTg.name=兰波顿电容（IV）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALTg.desc=相比前一级电容，除了能存储更多电能，其余没什么区别。使用这种电容，你的兰波顿超级电容库可以容纳5.4B到81B EU。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALTg.name=青金元电容（IV）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALTg.desc=相比前一级电容，除了能存储更多电能，其余没什么区别。使用这种电容，你的青金元超级电容库可以容纳5.4B到81B EU。
 
 # Quest: Infinite Energy Storage
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALmw.name=无限储能
@@ -8513,11 +8513,11 @@ betterquesting.quest.Dif-0NSERYGdGP7j8xAzPQ.desc=被基地里面密密麻麻的�
 
 # Quest: EV 4A Hatches
 betterquesting.quest.EOlpI83vT36jaFwDH7pS7w.name=4安EV仓
-betterquesting.quest.EOlpI83vT36jaFwDH7pS7w.desc=要为你的兰波顿超级电容库实现多A输入输出，请制作这些专用仓室。%n%n所有接受普通动力仓的多方块结构也接受4A动力仓。%n%n一些多方块结构（如兰波顿超级电容库）支持4A以上的多A仓和激光仓。
+betterquesting.quest.EOlpI83vT36jaFwDH7pS7w.desc=要为你的青金元超级电容库实现多A输入输出，请制作这些专用仓室。%n%n所有接受普通动力仓的多方块结构也接受4A动力仓。%n%n一些多方块结构（如青金元超级电容库）支持4A以上的多A仓和激光仓。
 
 # Quest: Power Goggles
 betterquesting.quest.GvlZG9IESmW2qsEMw-hkIw.name=能源护目镜
-betterquesting.quest.GvlZG9IESmW2qsEMw-hkIw.desc=是否想实时监控兰波顿超级电容库状态，而不是每次跑到机器或者工业信息屏旁边查看？即刻装备§6§o能源护目镜§r，在HUD中直接读取能源储量！%n%n§a默认§r模式下护目镜是§c未绑定§r状态，并会自动监测无线EU网络的电量%n%n手持护目镜§c右键单击§r兰波顿超级电容库的控制器即可绑定两者。对着空气§cShift+右键单击§r即可解除绑定。%n%n可通过能源护目镜的配置菜单自由调整显示位置与样式！%n%n[warn]记得检查你的键位绑定！开关护目镜也有一个可绑定键位！%n%n如果你不想处理键位问题，也可以使用/powergoggles指令。[/warn]
+betterquesting.quest.GvlZG9IESmW2qsEMw-hkIw.desc=是否想实时监控青金元超级电容库状态，而不是每次跑到机器或者工业信息屏旁边查看？即刻装备§6§o能源护目镜§r，在HUD中直接读取能源储量！%n%n§a默认§r模式下护目镜是§c未绑定§r状态，并会自动监测无线EU网络的电量%n%n手持护目镜§c右键单击§r青金元超级电容库的控制器即可绑定两者。对着空气§cShift+右键单击§r即可解除绑定。%n%n可通过能源护目镜的配置菜单自由调整显示位置与样式！%n%n[warn]记得检查你的键位绑定！开关护目镜也有一个可绑定键位！%n%n如果你不想处理键位问题，也可以使用/powergoggles指令。[/warn]
 
 # Quest: EV 64A Hatches
 betterquesting.quest.M_HRDMb8Q2GnvpgfgsRnRw.name=64安EV仓
@@ -8533,7 +8533,7 @@ betterquesting.quest.WepJu665QSeCXHhtAKl1wQ.desc=这个方块接收最高64A并�
 
 # Quest: IV 4A Hatches
 betterquesting.quest.crSDPHDOT1m9OXmI4mUFbQ.name=4安IV仓
-betterquesting.quest.crSDPHDOT1m9OXmI4mUFbQ.desc=和EV等级的一样，用于为您的兰波顿超级电容库实现多安输入输出。
+betterquesting.quest.crSDPHDOT1m9OXmI4mUFbQ.desc=和EV等级的一样，用于为您的青金元超级电容库实现多安输入输出。
 
 # Quest: EV 16A Hatches
 betterquesting.quest.iR0UzvKrRJmM8oY2SNCZjA.name=16安EV仓
@@ -9461,7 +9461,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFvQ.desc=菌泥是一种在火星上自�
 
 # Quest: Cavernous Vine
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFvg.name=岩穴藤蔓
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFvg.desc=岩穴藤蔓是一种有毒植物，在火星地下自然生长。 它在巨大的洞穴中从天花板一直长到地板上，布满菌泥，还可发光，可以捕捉到它里面的怪物。%n%n任何接触这种植物的怪物都会中毒，被困住并失去生命值至1生命值（半心）。 像僵尸和骷髅一样对中毒免疫的怪物不会失去生命值。%n%n它们从固体方块的底部向下生长，直到距离地面1个方块。%n%n可以用手破坏经过的岩穴藤蔓，但你会受到伤害或中毒而它们没有掉落物，即使使用精准采集附魔也不会获得任何东西。 用剪刀可以获取其物品形式。%n%n获得之后，你就可以将它们种在其他地方，它们就可以重新生长，就像仙人掌一样。%n%n[note]这意味着……它们仍然毫无用处.[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFvg.desc=岩穴藤蔓是一种有毒植物，在火星地下自然生长。 它在巨大的洞穴中从天花板一直长到地板上，布满菌泥，还可发光，可以捕捉到它里面的怪物。%n%n任何接触这种植物的怪物都会中毒，被困住并失去生命值至1生命值（半心）。 像僵尸和骷髅一样对中毒免疫的怪物不会失去生命值。%n%n它们从固体方块的底部向下生长，直到距离地面1个方块。%n%n可以用手破坏经过的岩穴藤蔓，但你会受到伤害或中毒而它们没有掉落物，即使使用精准采集魔咒也不会获得任何东西。 用剪刀可以获取其物品形式。%n%n获得之后，你就可以将它们种在其他地方，它们就可以重新生长，就像仙人掌一样。%n%n[note]这意味着……它们仍然毫无用处.[/note]
 
 # Quest: Slimeling
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFvw.name=黏滑怪
@@ -10451,7 +10451,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIWQ.desc=ME网络的核心。直接向�
 
 # Quest: Diffusion and Coalescence
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ0A.name=扩散与聚集
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ0A.desc=扩散核心和聚集核心是奇术能源（Thaumic-Energistics）设备的基础组件。 它们是由破坏核心和成型核心制成的。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ0A.desc=扩散核心和聚集核心是奇术能源学（Thaumic-Energistics）设备的基础组件。 它们是由破坏核心和成型核心制成的。
 
 # Quest: Exporting Essentia From the Network
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ0Q.name=从网络中导出源质
@@ -10543,11 +10543,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ8Q.desc=源质供应器和注魔供应�
 
 # Quest: Ordering Essentia
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ8g.name=自动蒸馏源质
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ8g.desc=蒸馏编码台类似于源质版的样板编码台，用它编写出的样板使你能够自动将相应物品投入炼金炉并获得所需的源质。%n首先，将扫描过的物品放入编码台，同时放入空白样板。 如果物品包含不止一种源质，你可以通过点击源质将其置顶，再点击右侧按钮即可编码样板，编写出物品->源质的样板。 将此样板插入炼金炉边的ME接口，你就能自动合成这种源质了，与普通的物品合成类似的方式。%n%n[warn]不过目前还没有自动合成在奥术合成过程中所需源质的方法。[/warn]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ8g.desc=蒸馏样板编码台类似于源质版的样板编码台，用它编写出的样板使你能够自动将相应物品投入炼金炉并获得所需的源质。%n首先，将扫描过的物品放入编码台，同时放入空白样板。 如果物品包含不止一种源质，你可以通过点击源质将其置顶，再点击右侧按钮即可编码样板，编写出物品->源质的样板。 将此样板插入炼金炉边的ME接口，你就能自动合成这种源质了，与普通的物品合成类似的方式。%n%n[warn]不过目前还没有自动合成在奥术合成过程中所需源质的方法。[/warn]
 
 # Quest: Autocrafting Magic Stuff
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ8w.name=自动奥术合成
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ8w.desc=奥术装配室类似于分子装配室与奥术工作台的结合，让你能够自动合成一切奥术工作台上可用的合成。 你需要将其与Vis中继接口链接，为其供应vis，还需要提供编写了此合成的知识核心，才能让奥术装配室正常工作。 另外，你还可以将魔力减免的装备放入GUI中以获得减免效果。 基础减免为20%%。 每插入一张加速卡，合成时间缩短20%%，耗能提高50%%。 魔力减免装备的每一点扭曲会使耗能提高15%%。%n%n知识核心最多可以存储21个样板，如果你想要自动合成更多物品，你需要准备其他的奥术装配室。%n%n你需要知识记录仪才能编写知识核心内的样板。 知识记录仪与样板终端的工作方式基本一致，不过它无需连入网络，也不占用频道。 如果你想要擦除样板，只需选中此样板，这时保存按钮会变为擦除按钮。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ8w.desc=奥术装配室类似于分子装配室与奥术工作台的结合，让你能够自动合成一切奥术工作台上可用的合成。 你需要将其与Vis中继接口链接，为其供应vis，还需要提供编写了此合成的知识核心，才能让奥术装配室正常工作。 另外，你还可以将魔力减免的装备放入GUI中以获得减免效果。 基础减免为20%%。 每插入一张加速卡，合成时间缩短20%%，耗能提高50%%。 魔力减免装备的每一点扭曲会使耗能提高15%%。%n%n知识核心最多可以存储21个样板，如果你想要自动合成更多物品，你需要准备其他的奥术装配室。%n%n你需要知识铭刻台才能编写知识核心内的样板。 知识铭刻台与样板终端的工作方式基本一致，不过它无需连入网络，也不占用频道。 如果你想要擦除样板，只需选中此样板，这时保存按钮会变为擦除按钮。
 
 # Quest: Miscellaneous AE Items
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ9A.name=AE杂项
@@ -11352,8 +11352,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABcw.name=不锈钢蜂
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABcw.desc=说实话，不是很强。
 
 # Quest: End Dust
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABdA.name=末影粉末蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABdA.desc=这只蜜蜂的名字有些不准确，实际上它产出的是末影黏浆和末影粉末。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABdA.name=末地粉蜂
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABdA.desc=这只蜜蜂的名字有些不准确，实际上它产出的是末影黏浆和末地粉。
 
 # Quest: Indium
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABhg.name=铟蜂
@@ -11429,7 +11429,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAI4Q.desc=蓝色蜂是蓝色染料的方�
 
 # Quest: Batty
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI4g.name=火蝠蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI4g.desc=火蝠蜂会生成九狱焱蝠，所以准备战斗吧。它们的特产是火药，由诡隐蜂和疾风蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI4g.desc=火蝠蜂会生成火蝠，所以准备战斗吧。它们的特产是火药，由诡隐蜂和疾风蜂杂交培育而来。
 
 # Quest: Ghastly
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI4w.name=幽魂蜂
@@ -11988,8 +11988,8 @@ betterquesting.quest.oofRxeE1QBSGyew83metLg.name=火星
 betterquesting.quest.oofRxeE1QBSGyew83metLg.desc=获得了这蜜蜂，马斯克都得嫉妒你。
 
 # Quest: Lapotron
-betterquesting.quest.rKrpOyRHRvSF7TeFSskG_A.name=兰波顿蜂
-betterquesting.quest.rKrpOyRHRvSF7TeFSskG_A.desc=这种华丽的蜜蜂品种能够生产出丰富多样的有用资源，包括大量的青金石，能量水晶和兰波顿粉。然而，在杂交方面，它们显得有些挑剔——你需要以能量蜂和青金石蜂作为前提，并且这一过程必须在月球上，且处于寒冷的温度下进行。
+betterquesting.quest.rKrpOyRHRvSF7TeFSskG_A.name=青金元蜂
+betterquesting.quest.rKrpOyRHRvSF7TeFSskG_A.desc=这种华丽的蜜蜂品种能够生产出丰富多样的有用资源，包括大量的青金石，能量水晶和青金元粉。然而，在杂交方面，它们显得有些挑剔——你需要以能量蜂和青金石蜂作为前提，并且这一过程必须在月球上，且处于寒冷的温度下进行。
 
 # Quest: Jupiter
 betterquesting.quest.riyWivmcQDypqdGXh3ZRbQ.name=木星
@@ -11997,7 +11997,7 @@ betterquesting.quest.riyWivmcQDypqdGXh3ZRbQ.desc=木星蜂可以让你获取木�
 
 # Quest: Furious
 betterquesting.quest.v-1MbhJWRuiGFBX8KEvsUg.name=愤怒蜂
-betterquesting.quest.v-1MbhJWRuiGFBX8KEvsUg.desc=如果你希望在繁殖路径上迈向兰波顿蜂和烈焰之炽焱蜂，首先需要繁殖一些愤怒蜂。愤怒蜂可以在下界通过使用残忍蜂和激怒蜂进行繁殖，其中残忍蜂可在下界的野外找到。%n%n请注意：愤怒蜂会生成向下方释放的火焰弹，因此请确保你的繁殖区域具备防火功能！
+betterquesting.quest.v-1MbhJWRuiGFBX8KEvsUg.desc=如果你希望在繁殖路径上迈向青金元蜂和烈焰之炽焱蜂，首先需要繁殖一些愤怒蜂。愤怒蜂可以在下界通过使用残忍蜂和激怒蜂进行繁殖，其中残忍蜂可在下界的野外找到。%n%n请注意：愤怒蜂会生成向下方释放的火焰弹，因此请确保你的繁殖区域具备防火功能！
 
 # Quest: Volcanic
 betterquesting.quest.ysj8avl1SESH2ibGOS3qjQ.name=火山蜂
@@ -12013,7 +12013,7 @@ betterquesting.quest.zpsHTWA-SfKTyAeJNUMZZA.desc=无尽催化剂蜜蜂，满足�
 
 
 ## Quest Line: Hardcore End(er) Expansion
-betterquesting.questline.AAAAAAAAAAAAAAAAAAAAKw.name=极限末地生存
+betterquesting.questline.AAAAAAAAAAAAAAAAAAAAKw.name=硬核末地拓展
 betterquesting.questline.AAAAAAAAAAAAAAAAAAAAKw.desc=虚空之海深处的宝藏之地！还有愤怒的符文蜘蛛在迎接你呢！
 
 # Quest: Spatial Distortions
@@ -12034,7 +12034,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJLQ.desc=随着你在末地探索的旅�
 
 # Quest: Welcome to the End!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJLg.name=欢迎来到末地！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJLg.desc=欢迎来到末地！更重要的是：极限末地生存（HEE）。%n%n如果你已经与末影龙打过一架了，你就会知道这种战斗非常具有挑战性，远超原版末影龙。即便大部分主岛被摧毁了，不用担心，还有许多末地小岛等待你的探索，可从中获取矿石或末地石。%n%n首先，你需要收集一些末影粉末-极限末地生存的关键催化剂。  强烈建议你使用任何方式飞行。%n%n提示：按下默认快捷键P（要是你改过的话就自己查查吧）以获取HEE相关信息列表。大致看了之后，你意识到自己需要知识点才能解锁更多页面。查看方块或物品或特定的东西都可以为你提供知识点。消耗知识笔记也可以提供知识点。这里给你一些帮你入门。祝你好运！%n%n你也可以寻找冒险家日记，从中一样可以获取知识。%n%n[note]PS：按住Shift，手持原版剑左键龙蛋，可使其掉落。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJLg.desc=欢迎来到末地！更重要的是：硬核末地拓展（HEE）。%n%n如果你已经与末影龙打过一架了，你就会知道这种战斗非常具有挑战性，远超原版末影龙。即便大部分主岛被摧毁了，不用担心，还有许多末地小岛等待你的探索，可从中获取矿石或末地石。%n%n首先，你需要收集一些末地粉-硬核末地拓展的关键催化剂。  强烈建议你使用任何方式飞行。%n%n提示：按下默认快捷键P（要是你改过的话就自己查查吧）以获取HEE相关信息列表。大致看了之后，你意识到自己需要知识点才能解锁更多页面。查看方块或物品或特定的东西都可以为你提供知识点。消耗知识笔记也可以提供知识点。这里给你一些帮你入门。祝你好运！%n%n你也可以寻找冒险家日记，从中一样可以获取知识。%n%n[note]PS：按住Shift，手持原版剑左键龙蛋，可使其掉落。[/note]
 
 # Quest: Dragon Essence Altar
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJLw.name=龙之精华祭坛
@@ -12046,11 +12046,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJMA.desc=这种看起来像附魔台的�
 
 # Quest: Find all the Ores in the End
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJMQ.name=找到末地中的所有矿石
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJMQ.desc=末影粉末矿石：%n生成于末地任意高度的末地石中。使用任意镐开采此矿石时，会掉落1-2个末影粉末。%n%n终末矿石：%n一种稀有矿石，会在地牢高塔附近开始出现，并且你探索得越远，它就越常见。%n%n火成岩矿石：%n生成于末地的燃烧之山中，有时也会生成在末地小岛上。该方块会散发熔岩粒子效果，但不会对玩家造成伤害。使用铁以上的镐开采该矿石时，会掉落一个火成岩。%n%n[note]注意：时运附魔不会影响火成岩矿石。不过，精准采集附魔对该方块有效。你可以使用机器粉碎该方块获得更多产出。[/note]%n%n震荡球矿石：%n生成于末地的生态岛屿中，在烈焰矿井中出现率更高。使用高级镐开采该矿石时，有40%%的几率掉落一个震荡球，另外60%%几率不掉落任何物品。%n%n[note]注意：每级时运附魔可提升4%%震荡球掉落几率，也可用精准采集附魔。使用锻造锤的效率更高[/note]%n%n星尘矿石：%n生成于末地的生态岛屿中。使用高级镐开采时，有几率掉落0-4个星尘。尽管这种矿石会成簇生成，同一矿簇中的两个矿石方块也可能彼此相距较远，因此星尘矿石是一种稀有资源，需要彻底地勘探开采。%n%n[note]注意：星尘矿石方块各侧面纹理不同。[/note]%n%n闪锌：通常能在空中的末地石球中发现，粉碎即可获得普通的粉碎闪锌矿矿石。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJMQ.desc=末地粉矿石：%n生成于末地任意高度的末地石中。使用任意镐开采此矿石时，会掉落1-2个末地粉。%n%n末地金属矿石：%n一种稀有矿石，会在地牢高塔附近开始出现，并且你探索得越远，它就越常见。%n%n火成岩矿石：%n生成于末地的燃烧之山中，有时也会生成在末地小岛上。该方块会散发熔岩粒子效果，但不会对玩家造成伤害。使用铁以上的镐开采该矿石时，会掉落一个火成岩。%n%n[note]注意：时运魔咒不会影响火成岩矿石。不过，精准采集魔咒对该方块有效。你可以使用机器粉碎该方块获得更多产出。[/note]%n%n震荡球矿石：%n生成于末地的生态岛屿中，在烈焰矿井中出现率更高。使用高级镐开采该矿石时，有40%%的几率掉落一个震荡球，另外60%%几率不掉落任何物品。%n%n[note]注意：每级时运魔咒可提升4%%震荡球掉落几率，也可用精准采集魔咒。使用锻造锤的效率更高[/note]%n%n星尘矿石：%n生成于末地的生态岛屿中。使用高级镐开采时，有几率掉落0-4个星尘。尽管这种矿石会成簇生成，同一矿簇中的两个矿石方块也可能彼此相距较远，因此星尘矿石是一种稀有资源，需要彻底地勘探开采。%n%n[note]注意：星尘矿石方块各侧面纹理不同。[/note]%n%n闪锌：通常能在空中的末地石球中发现，粉碎即可获得普通的粉碎闪锌矿矿石。
 
 # Quest: Enhanced Brewing Stand
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJMg.name=强化酿造台
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJMg.desc=祭坛成功升级后，玩家必须在祭坛附近放置8个（任何种类的）固体方块。这些方块上方需要有1格空气方块，并且没有其他固体方块与其相连（侧面或对角线）。这些方块是基座。龙之精华祭坛与成功联系起来的基座之间会有紫色粒子效果。%n%n将物品丢弃到基座上即可放置。成功放置后，祭坛将使用存储在自己内部的龙之精华开始“注入”物品。右键单击即可为祭坛添加更多龙之精华。%n%n注入可以修复物品（不包括用电的物品），提升现有的附魔等级（每个物品最多4个附魔），甚至还能获得新的附魔。%n%n这个mod有两种物品只能通过龙之精华注入获得：%n%n强化酿造台-注入原版酿造台，需要20龙之精华。%n%n神庙召唤物-注入原版末影之眼，需要50龙之精华。[warn]不过这玩意禁用了，所以别管它。[/warn]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJMg.desc=祭坛成功升级后，玩家必须在祭坛附近放置8个（任何种类的）固体方块。这些方块上方需要有1格空气方块，并且没有其他固体方块与其相连（侧面或对角线）。这些方块是基座。龙之精华祭坛与成功联系起来的基座之间会有紫色粒子效果。%n%n将物品丢弃到基座上即可放置。成功放置后，祭坛将使用存储在自己内部的龙之精华开始“注入”物品。右键单击即可为祭坛添加更多龙之精华。%n%n注入可以修复物品（不包括用电的物品），提升现有的魔咒等级（每个物品最多4个魔咒），甚至还能获得新的魔咒。%n%n这个mod有两种物品只能通过龙之精华注入获得：%n%n强化酿造台-注入原版酿造台，需要20龙之精华。%n%n神殿召唤器-注入原版末影之眼，需要50龙之精华。[warn]不过这玩意禁用了，所以别管它。[/warn]
 
 # Quest: HEE Biome Compass
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJMw.name=HEE群系指南针
@@ -12061,48 +12061,48 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJNA.name=探索（附魔）实验室岛
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJNA.desc=实验室是坐落于附魔岛屿供末影法师使用的大型建筑，用于试验末地中的魔法物品。你可以用HEE群系指南针找到实验室。%n%n实验室内通常还有一些宝箱。里面有黑曜石碎片和金币，还有一些其他物品。
 
 # Quest: Energy Clusters and the Energy Wand
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJNQ.name=能量星团和能量法杖
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJNQ.desc=能量星团，一些漂浮在半空中的发光小球体，它们具有不同的健康水平，这影响星团的恢复（或泄漏）速度。%n%n使用能量法杖可以移动星团。移动距离太远或跨维度移动可能会对星团的健康产生负面影响。%n%n使用能量的方块将从16格方块之内的星团中获取能量，而在末地中，耗能方块可直接从环境中获取能量。%n%n使用能量的物品在末地会自动充能，也可以对星团使用以开始或停止抽取能量。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJNQ.name=能量簇和能量法杖
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJNQ.desc=能量簇，一些漂浮在半空中的发光小球体，它们具有不同的健康水平，这影响星团的恢复（或泄漏）速度。%n%n使用能量法杖可以移动星团。移动距离太远或跨维度移动可能会对星团的健康产生负面影响。%n%n使用能量的方块将从16格方块之内的星团中获取能量，而在末地中，耗能方块可直接从环境中获取能量。%n%n使用能量的物品在末地会自动充能，也可以对星团使用以开始或停止抽取能量。
 
 # Quest: Visit the (Enchanted) Homeland Island
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJNg.name=探索（附魔）故土岛屿
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJNg.desc=这是一种非常平坦的生物群系，有少量的洞穴。%n%n故土上有末影黏浆湖，成堆的重力黑曜石和奇怪的黑曜石道路。%n%n你经常会看到故土隐藏砖，一种可破坏的漂浮透明方块，可以掉落不少好东西，诸如奥术碎片。末影人、小末影人和末影守卫会从其中生成。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJNg.desc=这是一种非常平坦的生物群系，有少量的洞穴。%n%n故土上有末影黏浆湖，成堆的重力黑曜石和奇怪的黑曜石道路。%n%n你经常会看到故土隐藏砖，一种可破坏的漂浮透明方块，可以掉落不少好东西，诸如奥术碎片。末影人、幼年末影人和末影守卫会从其中生成。
 
 # Quest: Visit the Infested Island
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJNw.name=探索腐化岛屿
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJNw.desc=这个被腐化的岛屿大部分是平坦的生物群系，偶有山丘、长洞穴和适量的矿石。此生物群系有两种变体-深林和毁灭。  这两种变体内都有蠹虫，腐化蝙蝠出没，偶尔还有末影人。%n%n深林变体到处都是幽灵树，树上有鬼脸，是外质的来源。地面上有各种类型的腐化植物，包括蕨的灌木。%n%n毁灭变体中更多的是腐化植物，偶尔才有幽灵树，但最重要的特征是毁灭地牢，这是开启护符的大门。%n%n腐化相关：%n只要站在此地形的腐化末地石上，腐化水平就会上升。 离开该区域几分钟后，如果腐化水平比较低，那么它会直接重置，也不会对玩家产生任何影响。%n%n但是，如果腐化水平较高，就会触发一个或更多负面效果，包括虚弱、缓慢和挖掘疲劳；如果玩家的腐化水平非常高的话，触发的负面效果还有失明、混乱和/或中毒。 这些效果无法通过喝牛奶治愈，不过你可以用祛腐药缩短其持续时间。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJNw.name=探索感染岛屿
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJNw.desc=这个被感染的岛屿大部分是平坦的生物群系，偶有山丘、长洞穴和适量的矿石。此生物群系有两种变体-深林和破败。  这两种变体内都有蠹虫，感染蝙蝠出没，偶尔还有末影人。%n%n深林变体到处都是幽灵树，树上有鬼脸，是灵质的来源。地面上有各种类型的感染植物，包括蕨的灌木。%n%n破败变体中更多的是感染植物，偶尔才有幽灵树，但最重要的特征是破败地牢，这是开启护符的大门。%n%n感染相关：%n只要站在此地形的感染末地石上，感染水平就会上升。 离开该区域几分钟后，如果感染水平比较低，那么它会直接重置，也不会对玩家产生任何影响。%n%n但是，如果感染水平较高，就会触发一个或更多负面效果，包括虚弱、缓慢和挖掘疲劳；如果玩家的感染水平非常高的话，触发的负面效果还有失明、混乱和/或中毒。 这些效果无法通过喝牛奶治愈，不过你可以用感染解药缩短其持续时间。
 
 # Quest: Visit the Fiery Island
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJOA.name=探索燃烧岛屿
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJOA.desc=一个以火为主题的生物群系，有巨大的山脉、大量的洞穴和矿石。除了默认矿石外，该生物群系还拥有常见的火成岩矿石。%n%n此生物群系有2种变体——灼烧和矿山。%n%n灼烧变体有大片的炉渣、到处流淌的熔岩还有火莲。这里是火傀儡和灼热之眼的唯一生成地。每座岛屿都可能包含一个地牢谜题。%n%n矿山变体会生成幽魂矿工，它们守护着资源坑（带有末地和熔岩矿石的洞窟）以及大片的主世界矿石。%n%n单座岛屿上不会生成所有主世界矿石，通常会随机缺少一两种矿石。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJOA.desc=一个以火为主题的生物群系，有巨大的山脉、大量的洞穴和矿石。除了默认矿石外，该生物群系还拥有常见的火成岩矿石。%n%n此生物群系有2种变体——灼烧和矿山。%n%n灼烧变体有大片的烬渣、到处流淌的熔岩还有炽焰百合。这里是火焰魔像和灼热之眼的唯一生成地。每座岛屿都可能包含一个地牢谜题。%n%n矿山变体会生成幽魂矿工，它们守护着资源坑（带有末地和熔岩矿石的洞窟）以及大片的主世界矿石。%n%n单座岛屿上不会生成所有主世界矿石，通常会随机缺少一两种矿石。
 
 # Quest: Ghost Amulet
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJOQ.name=幽魂护符
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJOQ.desc=幽魂护符（不纯）这种物品的唯一获取方式就是将一个绿宝石，一根线和一个末影粉末丢进末影黏浆中。%n%n拥有不纯的幽魂护符后，你还需要进行奇术注魔，可能比较贵。或者将其制成真正的幽魂护符（或许末地概要中记载着更传统的注魔方式）。%n%n只要将它放在背包里，它就可以保护玩家免受森林幽灵的伤害，从而提供一种获取外质的方法。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJOQ.desc=幽魂护符（未纯化）这种物品的唯一获取方式就是将一个绿宝石，一根线和一个末地粉丢进末影黏浆中。%n%n拥有不纯的幽魂护符后，你还需要进行奇术注魔，可能比较贵。或者将其制成真正的幽魂护符（或许末影全书中记载着更传统的注魔方式）。%n%n只要将它放在背包里，它就可以保护玩家免受森林幽灵的伤害，从而提供一种获取灵质的方法。
 
 # Quest: Blank Gem
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJOg.name=空白宝石
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJOg.desc=空白宝石本身无任何用途，仅用于制作高级宝石。
 
 # Quest: Spatial Dash Gem
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJOw.name=空间碰撞宝石
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJOw.desc=空间碰撞宝石可用于进行类似末影珍珠的传送。%n%n空间碰撞宝石需使用能量，可在释能台进行充能。手持宝石右键，将会向玩家瞄准的位置发射紫色粒子束。当粒子束碰到方块时，玩家将被传送到该方块上。水平的最大传送距离为75格。与末影珍珠不同，传送不会伤害玩家。%n%n即使粒子束碰到的是方块的侧面或底部，空间碰撞宝石还是会尝试将玩家传送到方块的顶部。%n%n空间碰撞宝石可将玩家传送穿过连续7个固体方块，这使宝石传送成为通过洞穴壁或天花板的好方法。如果墙厚超过7格，宝石就会尝试在墙内找到2格空气方块。如果找不到这样的空气方块，玩家将被传送到墙里导致窒息。%n%n[note]杀死末影之眼小boss时也可能会掉落空间碰撞宝石。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJOw.name=空间冲刺宝石
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJOw.desc=空间冲刺宝石可用于进行类似末影珍珠的传送。%n%n空间冲刺宝石需使用能量，可在释能台进行充能。手持宝石右键，将会向玩家瞄准的位置发射紫色粒子束。当粒子束碰到方块时，玩家将被传送到该方块上。水平的最大传送距离为75格。与末影珍珠不同，传送不会伤害玩家。%n%n即使粒子束碰到的是方块的侧面或底部，空间冲刺宝石还是会尝试将玩家传送到方块的顶部。%n%n空间冲刺宝石可将玩家传送穿过连续7个固体方块，这使宝石传送成为通过洞穴壁或天花板的好方法。如果墙厚超过7格，宝石就会尝试在墙内找到2格空气方块。如果找不到这样的空气方块，玩家将被传送到墙里导致窒息。%n%n[note]杀死末影之眼小boss时也可能会掉落空间冲刺宝石。[/note]
 
 # Quest: Transference Gem
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJPA.name=传送宝石
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJPA.desc=传送宝石可用于将玩家传送到已标记的位置。%n%n传送宝石需使用能量，可在释能台进行充能。手持宝石Shift右键方块，将会把该方块链接到此宝石。%n如其tooltip所示，宝石本身的状态将切换为“已链接”。%n链接后，玩家可以消耗宝石中存储的一些能量，手持传送宝石右键，即可传送至链接的方块。%n%n按下F3+H可启用物品的详细tooltip，可显示链接位置的确切坐标和维度。%n%n当传送宝石内的能量低于44%%时，负面影响将会出现：%n%n偏移-玩家将被传送到随机位置而不是链接的方块。%n各种负面药水效果-能量越低，效果持续时间越长：%n%n缓慢-II%n反胃-I%n虚弱-II%n饥饿-I%n末影人-生成愤怒的末影人并攻击玩家。%n物品掉落-玩家物品栏中的随机物品会掉落。%n风暴-会造成2-3分钟的雷雨。这是最罕见的效果。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJPA.name=转移宝石
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJPA.desc=转移宝石可用于将玩家传送到已标记的位置。%n%n转移宝石需使用能量，可在释能台进行充能。手持宝石Shift右键方块，将会把该方块链接到此宝石。%n如其tooltip所示，宝石本身的状态将切换为“已链接”。%n链接后，玩家可以消耗宝石中存储的一些能量，手持转移宝石右键，即可传送至链接的方块。%n%n按下F3+H可启用物品的详细tooltip，可显示链接位置的确切坐标和维度。%n%n当转移宝石内的能量低于44%%时，负面影响将会出现：%n%n偏移-玩家将被传送到随机位置而不是链接的方块。%n各种负面药水效果-能量越低，效果持续时间越长：%n%n缓慢-II%n反胃-I%n虚弱-II%n饥饿-I%n末影人-生成愤怒末影人并攻击玩家。%n物品掉落-玩家物品栏中的随机物品会掉落。%n风暴-会造成2-3分钟的雷雨。这是最罕见的效果。
 
 # Quest: Gem Enchantment
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJPQ.name=宝石强化
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJPQ.desc=空间碰撞宝石和传送宝石可用类似的方式强化-使用末影粉末和强化物品。%n%n右键末影粉末选择一种强化，填充4个末影粉末和4个震荡球可添加瞬间传送效果；4个青金石可使传送范围更大；4个终末锭可提升宝石的容量。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJPQ.desc=空间冲刺宝石和转移宝石可用类似的方式强化-使用末地粉和强化物品。%n%n右键末地粉选择一种强化，填充4个末地粉和4个震荡球可添加瞬间传送效果；4个青金石可使传送范围更大；4个末地金属锭可提升宝石的容量。
 
 # Quest: Advanced Gem Enchantment
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJPg.name=高级宝石强化
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJPg.desc=传送宝石和空间碰撞宝石可用类似的方式强化-使用末影粉末和强化物品。%n%n右键末影粉末选择一种强化，填充4个末影粉末和4个外质可传送怪物；4个皮革可传送整队玩家；4个末影锭可提升宝石的容量。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJPg.desc=转移宝石和空间冲刺宝石可用类似的方式强化-使用末地粉和强化物品。%n%n右键末地粉选择一种强化，填充4个末地粉和4个灵质可传送怪物；4个皮革可传送整队玩家；4个末影锭可提升宝石的容量。
 
 # Quest: Runes
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJPw.name=符文
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJPw.desc=在感染岛屿的残破地牢中，共发现6种符文类型。%n%n力量%n活力%n魔法%n防御%n敏捷%n虚空%n%n虚空符文比其他类型更为罕见。%n%n符文用于制作护符，需在护符袋中进行合成。%n%n基础符文可提升属性，例如力量、速度或生命值。虚空符文（灰色）则赋予虱虫特殊且极度危险的能力之一。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJPw.desc=在感染岛屿的破败地牢中，共发现6种符文类型。%n%n力量%n活力%n魔法%n防御%n敏捷%n虚空%n%n虚空符文比其他类型更为罕见。%n%n符文用于制作护符，需在护符袋中进行合成。%n%n基础符文可提升属性，例如力量、速度或生命值。虚空符文（灰色）则赋予虱子特殊且极度危险的能力之一。
 
 # Quest: Charms
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJQA.name=护符
@@ -12110,63 +12110,63 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJQA.desc=护符可增强玩家，在护�
 
 # Quest: Hot Puzzle
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJQQ.name=燃烧谜题
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJQQ.desc=一些岛屿内部会有地牢谜题，通常在地表附近，并有一个通往它的小洞穴。地牢由特殊的方块组成，玩家可通过投掷火成岩来与之互动，这会导致连锁反应，点亮的方块将熄灭，熄灭的方块将点亮，墙壁会将反应传递到相邻的方块。%n%n当所有方块都被点亮后，下方会生成一个烈焰魔。它将找办法来到地表，在这个过程中地牢会被破坏。%n%n[warn]杀了他……嗯，可别用火杀！[/warn]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJQQ.desc=一些岛屿内部会有地牢谜题，通常在地表附近，并有一个通往它的小洞穴。地牢由特殊的方块组成，玩家可通过投掷火成岩来与之互动，这会导致连锁反应，点亮的方块将熄灭，熄灭的方块将点亮，墙壁会将反应传递到相邻的方块。%n%n当所有方块都被点亮后，下方会生成一个烈焰魔煞。它将找办法来到地表，在这个过程中地牢会被破坏。%n%n[warn]杀了他……嗯，可别用火杀！[/warn]
 
 # Quest: Scorching Pickaxe
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJQg.name=灼热之镐
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJQg.desc=灼热之镐是一种特殊的镐，它会熔炼方块并向自带时运效果。%n%n它仅适用于可熔炼的方块和矿石。方块熔炼成物品会受到时运的影响，例如铁矿石和仙人掌。%n%n能有效熔炼的方块开采速度也更快。%n%nGT矿石不受影响。在暮色森林中的矿洞中有原版矿石。%n%n[note]所以实际上它没啥用……[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJQg.name=灼热镐
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJQg.desc=灼热镐是一种特殊的镐，它会熔炼方块并向自带时运效果。%n%n它仅适用于可熔炼的方块和矿石。方块熔炼成物品会受到时运的影响，例如铁矿石和仙人掌。%n%n能有效熔炼的方块开采速度也更快。%n%nGT矿石不受影响。在暮色森林中的矿洞中有原版矿石。%n%n[note]所以实际上它没啥用……[/note]
 
 # Quest: Death Flowers
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJQw.name=死亡之花
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJQw.desc=这种名为死亡之花的紫色的花生长在末地小岛的最高处。可以种植在末地石、泥土、草方块上。也可以种植在花盆中。%n%n在末地外，即使在花盆中，花也会慢慢腐烂。%n%n经过一段时间的枯萎，它开始偶尔吸引愤怒的末影人。%n%n当花完全枯萎后，它会变黑并对周围释放出凋亡效果，但同时会生成能量星团。%n%n使用末影粉末可以部分治愈枯萎。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJQw.desc=这种名为死亡之花的紫色的花生长在末地小岛的最高处。可以种植在末地石、泥土、草方块上。也可以种植在花盆中。%n%n在末地外，即使在花盆中，花也会慢慢腐烂。%n%n经过一段时间的枯萎，它开始偶尔吸引愤怒末影人。%n%n当花完全枯萎后，它会变黑并对周围释放出凋亡效果，但同时会生成能量簇。%n%n使用末地粉可以部分治愈枯萎。
 
 # Quest: Living Matter
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJRA.name=活跃物质
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJRA.desc=活跃物质是一种用来制造诅咒的微生物聚合体。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJRA.name=活性物质
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJRA.desc=活性物质是一种用来制造诅咒的微生物聚合体。
 
 # Quest: Silverfish Blood
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJRQ.name=蠹虫之血
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJRQ.desc=在腐化岛屿和地牢内有成群的蠹虫，蠹虫之血的掉落概率是有1/56。金剑可将此几率提升为1/14。%n%n这种稀有的材料可用于酿造祛腐药水，也可以被拿去制成一些诅咒。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJRQ.desc=在腐化岛屿和地牢内有成群的蠹虫，蠹虫之血的掉落概率是有1/56。金剑可将此几率提升为1/14。%n%n这种稀有的材料可用于酿造感染解药，也可以被拿去制成一些诅咒。
 
 # Quest: Infestation Remedy
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJRg.name=祛腐药水
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJRg.desc=祛腐药水是可饮用（或投掷）的物品，用于缩短腐化的时间。%n%n获取：%n祛腐药水需用蠹虫之血和粗制药水在强化酿造台中酿造而成。%n%n用途：%n饮用后，此药水会将每种腐化效果缩短150至180秒。%n%n你还可以使用火药和额外3个末影粉末将其制成喷溅型药水。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJRg.name=感染解药
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJRg.desc=感染解药是可饮用（或投掷）的物品，用于缩短腐化的时间。%n%n获取：%n感染解药需用蠹虫之血和粗制药水在强化酿造台中酿造而成。%n%n用途：%n饮用后，此药水会将每种腐化效果缩短150至180秒。%n%n你还可以使用火药和额外3个末地粉将其制成喷溅型药水。
 
 # Quest: Potion of Instability
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJRw.name=不稳定药水
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJRw.desc=不稳定药水是一种特殊的药水，可用震荡球和粗制药水在强化酿造台中酿造而成。酿造过程中需要在强化酿造台的特定槽位中放入末影粉末。%n%n用途：%n与其他任何药水一样，不稳定药水可饮用（如果是喷溅药水，也可以投掷）。与普通药水不同，该药水会为受影响的每名玩家随机施加一个随机等级、随机持续时间的药水效果。它还可能施加原版药无法获得的效果，例如跳跃提升或饥饿。%n%n杂项：%n物品的tooltip是???，而不是药水效果和持续时间。%n%n你还可以使用火药和额外3个末影粉末将其制成喷溅型药水。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJRw.desc=不稳定药水是一种特殊的药水，可用震荡球和粗制药水在强化酿造台中酿造而成。酿造过程中需要在强化酿造台的特定槽位中放入末地粉。%n%n用途：%n与其他任何药水一样，不稳定药水可饮用（如果是喷溅药水，也可以投掷）。与普通药水不同，该药水会为受影响的每名玩家随机施加一个随机等级、随机持续时间的药水效果。它还可能施加原版药无法获得的效果，例如跳跃提升或饥饿。%n%n杂项：%n物品的tooltip是???，而不是药水效果和持续时间。%n%n你还可以使用火药和额外3个末地粉将其制成喷溅型药水。
 
 # Quest: Curses
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJSA.name=诅咒
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJSA.desc=诅咒是一种神奇的粉末，它自身会附着在一块区域的方块、怪物或玩家上，使用活跃物质、末影粉末和特定成分合成。%n%n可以将其放置在方块或实体上，也可以将其掷出。如果将它扔进一群实体中，它将有几率同时击中更多实体。%n%n诅咒终将消失，但是可以通过使用星尘和奥术碎片制作它们来使其永固。%n%n永恒诅咒将永久停留在方块或怪物上，同时对玩家而言，其持续时间比正常诅咒更长。%n%n放置在方块上的诅咒仅对施放它的玩家可见，并在短时间内对受它影响的玩家可见。%n%n距离诅咒足够近也可以看见它，但这需要非常小心。%n%n使用净化药水可以消除诅咒。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJSA.desc=诅咒是一种神奇的粉末，它自身会附着在一块区域的方块、怪物或玩家上，使用活性物质、末地粉和特定成分合成。%n%n可以将其放置在方块或实体上，也可以将其掷出。如果将它扔进一群实体中，它将有几率同时击中更多实体。%n%n诅咒终将消失，但是可以通过使用星尘和奥术碎片制作它们来使其永固。%n%n永恒诅咒将永久停留在方块或怪物上，同时对玩家而言，其持续时间比正常诅咒更长。%n%n放置在方块上的诅咒仅对施放它的玩家可见，并在短时间内对受它影响的玩家可见。%n%n距离诅咒足够近也可以看见它，但这需要非常小心。%n%n使用净化药水可以消除诅咒。
 
 # Quest: Potion of Purity
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJSQ.name=净化药水
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJSQ.desc=净化药水是一种可以饮用或投掷的药水，它可以消除诅咒。%n%n获取：%n净化药水需用外质和粗制药水在强化酿造台中酿造而成。%n%n你还可以使用火药和额外3个末影粉末将其制成喷溅型药水。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJSQ.desc=净化药水是一种可以饮用或投掷的药水，它可以消除诅咒。%n%n获取：%n净化药水需用灵质和粗制药水在强化酿造台中酿造而成。%n%n你还可以使用火药和额外3个末地粉将其制成喷溅型药水。
 
 # Quest: Curse Amulet
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJSg.name=诅咒护符
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJSg.desc=诅咒护符可揭示附近所有放置在方块上的诅咒，手持时还可以更快地耗尽诅咒。%n%n它是通过将末影粉末、金锭、外质和线丢进末影黏浆中制成的。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJSg.desc=诅咒护符可揭示附近所有放置在方块上的诅咒，手持时还可以更快地耗尽诅咒。%n%n它是通过将末地粉、金锭、灵质和线丢进末影黏浆中制成的。
 
 # Quest: Infused Brewing Stand
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJSw.name=强化强化酿造台
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJSw.desc=具有一种或多种特殊效果（强化）的酿造台。%n%n可以使用末影粉末升级你的强化酿造台，就像升级其他HEE物品一样。%n%n你可以随时往（强化）酿造台中添加任意数量的特殊效果。%n%n强化：%n等级（外质）%n你的药水可以比原版药水具有更高的等级和更长的持续时间。（等级IV最长持续12分钟）%n%n速度（火成岩）%n提高酿造速度。%n%n消耗（绿宝石）%n减少在一个酿造周期中消耗的末影粉末。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJSw.desc=具有一种或多种特殊效果（强化）的酿造台。%n%n可以使用末地粉升级你的强化酿造台，就像升级其他HEE物品一样。%n%n你可以随时往（强化）酿造台中添加任意数量的特殊效果。%n%n强化：%n等级（灵质）%n你的药水可以比原版药水具有更高的等级和更长的持续时间。（等级IV最长持续12分钟）%n%n速度（火成岩）%n提高酿造速度。%n%n消耗（绿宝石）%n减少在一个酿造周期中消耗的末地粉。
 
 # Quest: TNT Enchantments
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJTA.name=强化TNT
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJTA.desc=强化TNT是原版TNT的特殊版本，具有一个或多个特殊效果（强化）。%n%n想要强化你的TNT，手持末影粉末右键它。这种强化效果的重要特征是可堆叠，这意味着你可以根据需要继续向一个TNT添加尽可能多的强化效果。%n%n强化：%n不破坏方块（羽毛）%nTNT爆炸时不破坏方块。%n%n无实体伤害（黏液球）%nTNT爆炸时无实体伤害。%n%n额外伤害（火药）%nTNT爆炸时造成额外伤害。%n%n陷阱（红石）%n当敌对的怪物碰到或踩到TNT方块时，TNT爆炸。%n%n不被阻挡（末影珍珠）%nTNT可以穿过固体方块并在几秒钟后爆炸。%n%n火焰（火成岩）%nTNT爆炸会引发大火。%n%n无延时（红石火把）%nTNT立即爆炸。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJTA.desc=强化TNT是原版TNT的特殊版本，具有一个或多个特殊效果（强化）。%n%n想要强化你的TNT，手持末地粉右键它。这种强化效果的重要特征是可堆叠，这意味着你可以根据需要继续向一个TNT添加尽可能多的强化效果。%n%n强化：%n不破坏方块（羽毛）%nTNT爆炸时不破坏方块。%n%n无实体伤害（黏液球）%nTNT爆炸时无实体伤害。%n%n额外伤害（火药）%nTNT爆炸时造成额外伤害。%n%n陷阱（红石）%n当敌对的怪物碰到或踩到TNT方块时，TNT爆炸。%n%n不被阻挡（末影珍珠）%nTNT可以穿过固体方块并在几秒钟后爆炸。%n%n火焰（火成岩）%nTNT爆炸会引发大火。%n%n无延时（红石火把）%nTNT立即爆炸。
 
 # Quest: Enderpearl Enchantments
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJTQ.name=强化末影珍珠
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJTQ.desc=强化末影珍珠是原版末影珍珠的特殊版本，具有一个或多个特殊效果（强化）。%n%n想要强化你的末影珍珠，手持末影粉末shift右键，再将珍珠放入。这种强化效果的重要特征是可堆叠，这意味着你可以根据需要继续向一个珍珠添加尽可能多的强化效果。%n%n这些效果在投掷珍珠进行传送时非常有用。%n%n自然生成：%n在地牢高塔的宝箱中可能会发现随机效果的末影珍珠。%n%n强化：%n无掉落伤害（羊毛）%n珍珠落地时，玩家不会受到任何掉落伤害。%n%n失重（羽毛）%n珍珠不会遵循重力定律，因此可以将其垂直向上抛掷。飞行10秒后，珍珠会自动销毁，而不会传送或造成任何掉落伤害。%n%n射程增加（线）%n与失重不同，珍珠会因重力而掉落，但掉落速度会慢25%%。如果珍珠同时有“失重”效果，它将覆盖此效果。%n%n倍速（金粒）%n使珍珠的速度提高2倍，但不会改变飞行轨迹。在一些糟糕环境下急需逃生时，这一点会很有用（掉在熔岩中，周围有一堆怪……）。结合骑乘效果，可能会发现服务器上的轻微卡顿。%n%n爆炸（火药）%n着陆后，珍珠将以2.7为半径爆炸（TNT的半径为4）。只要投掷者离着陆点足够远，就不会受到此伤害。%n%n冰冻（雪球）%n珍珠将使着陆点周围5格内的怪物或玩家冻结至少4秒。就像爆炸效果一样，这不会影响投掷者，除非他们将珍珠扔到附近，或有骑乘效果。这种效果还伴随着冰裂声和雪粒子效果。%n%n骑乘（拴绳）%n投掷者将会“骑着”珍珠抵达目的地。在骑行过程中，如果抛出另一颗具有此效果的珍珠，则前一颗珍珠会自动销毁并造成掉落伤害（除非有“无掉落伤害”效果）。%n%n杂项：%n已强化的末影珍珠仍可用于制作末影之眼；在物品栏中可看到附魔物品特有的光效。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJTQ.desc=强化末影珍珠是原版末影珍珠的特殊版本，具有一个或多个特殊效果（强化）。%n%n想要强化你的末影珍珠，手持末地粉Shift右键，再将珍珠放入。这种强化效果的重要特征是可堆叠，这意味着你可以根据需要继续向一个珍珠添加尽可能多的强化效果。%n%n这些效果在投掷珍珠进行传送时非常有用。%n%n自然生成：%n在地牢高塔的宝箱中可能会发现随机效果的末影珍珠。%n%n强化：%n无掉落伤害（羊毛）%n珍珠落地时，玩家不会受到任何掉落伤害。%n%n失重（羽毛）%n珍珠不会遵循重力定律，因此可以将其垂直向上抛掷。飞行10秒后，珍珠会自动销毁，而不会传送或造成任何掉落伤害。%n%n射程增加（线）%n与失重不同，珍珠会因重力而掉落，但掉落速度会慢25%%。如果珍珠同时有“失重”效果，它将覆盖此效果。%n%n倍速（金粒）%n使珍珠的速度提高2倍，但不会改变飞行轨迹。在一些糟糕环境下急需逃生时，这一点会很有用（掉在熔岩中，周围有一堆怪……）。结合骑乘效果，可能会发现服务器上的轻微卡顿。%n%n爆炸（火药）%n着陆后，珍珠将以2.7为半径爆炸（TNT的半径为4）。只要投掷者离着陆点足够远，就不会受到此伤害。%n%n冰冻（雪球）%n珍珠将使着陆点周围5格内的怪物或玩家冻结至少4秒。就像爆炸效果一样，这不会影响投掷者，除非他们将珍珠扔到附近，或有骑乘效果。这种效果还伴随着冰裂声和雪粒子效果。%n%n骑乘（拴绳）%n投掷者将会“骑着”珍珠抵达目的地。在骑行过程中，如果抛出另一颗具有此效果的珍珠，则前一颗珍珠会自动销毁并造成掉落伤害（除非有“无掉落伤害”效果）。%n%n杂项：%n已强化的末影珍珠仍可用于制作末影之眼；在物品栏中可看到附魔物品特有的光效。
 
 # Quest: Infused Altar
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJTg.name=强化祭坛
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJTg.desc=将祭坛升级后的强化祭坛具有一个或多个特殊效果（强化）。%n%n想要强化你的祭坛，手持末影粉末右键它，然后再在GUI里面添加末影粉末和强化材料。这种强化效果的重要特征是可堆叠，这意味着你可以根据需要继续向一个祭坛添加尽可能多的强化效果。%n%n强化：%n范围（青金石块）%n增加祭坛可以注入物品的范围。%n%n速度（红石块）%n加快祭坛的运行速度。%n%n效率（绿宝石块）%n降低祭坛运行使用的龙之精华。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJTg.desc=将祭坛升级后的强化祭坛具有一个或多个特殊效果（强化）。%n%n想要强化你的祭坛，手持末地粉右键它，然后再在GUI里面添加末地粉和强化材料。这种强化效果的重要特征是可堆叠，这意味着你可以根据需要继续向一个祭坛添加尽可能多的强化效果。%n%n强化：%n范围（青金石块）%n增加祭坛可以注入物品的范围。%n%n速度（红石块）%n加快祭坛的运行速度。%n%n效率（绿宝石块）%n降低祭坛运行使用的龙之精华。
 
 # Quest: Curse Master
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJTw.name=诅咒大师
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJTw.desc=传送诅咒%n随机传送实体。%n%n混乱诅咒%n使怪物混乱。苦力怕会立即自爆，怪物也会自相残杀。%n%n平静诅咒%n怪物不会攻击你。对BOSS无效。%n%n缓慢诅咒%n使怪物减速。%n%n虚弱诅咒%n使怪物攻击更弱。%n%n失明诅咒%n使怪物失明。%n%n死亡诅咒%n对怪物施加1.5魔法伤害，造成其流血。%n%n衰变诅咒%n物品和护甲会随着时间的流逝而损坏。%n%n血族诅咒%n怪物对阳光更敏感，受到更多伤害。%n%n反伤诅咒%n反弹怪物的攻击。%n%n湮灭诅咒%n物品将从你的物品栏中掉出，掉出的物品可能会被摧毁。  
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJTw.desc=传送诅咒%n随机传送实体。%n%n混乱诅咒%n使怪物混乱。苦力怕会立即自爆，怪物也会自相残杀。%n%n平静诅咒%n怪物不会攻击你。对BOSS无效。%n%n缓慢诅咒%n使怪物减速。%n%n虚弱诅咒%n使怪物攻击更弱。%n%n失明诅咒%n使怪物失明。%n%n死亡诅咒%n对怪物施加1.5魔法伤害，造成其流血。%n%n衰败诅咒%n物品和护甲会随着时间的流逝而损坏。%n%n血族诅咒%n怪物对阳光更敏感，受到更多伤害。%n%n反噬诅咒%n反弹怪物的攻击。%n%n遗失诅咒%n物品将从你的物品栏中掉出，掉出的物品可能会被摧毁。  
 
 # Quest: Charm Master
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJUA.name=护符大师
@@ -12279,7 +12279,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9A.desc=给我6个火之魔晶，我就
 
 # Quest: The Choice...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9Q.name=选择……
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9Q.desc=到目前为止，你应该已经收集了一些（或者很多）灵气节点的位置并从中获得Vis。但是你也可能注意到了，某些特定要素可能很短缺。比如说Ordo或者Ignis。不过有一个好消息，给我一些魔晶簇，我将给你一些我的老节点。虽然都是苍白节点，但是他们仍然能帮助你摆脱困境。但是在选择前请三思，你只能选择一个！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9Q.desc=到目前为止，你应该已经收集了一些（或者很多）灵气节点的位置并从中获得Vis。但是你也可能注意到了，某些特定要素可能很短缺。比如说Ordo或者Ignis。不过有一个好消息，给我一些魔晶簇，我将给你一些我的老节点。虽然都是微明节点，但是他们仍然能帮助你摆脱困境。但是在选择前请三思，你只能选择一个！
 
 # Quest: The Choice: Terra
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9g.name=选择：Terra
@@ -12327,7 +12327,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABIg.desc=是时候弄一套像样一点�
 
 # Quest: A New Way to "Farm" Resources
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABLg.name=一种新的“种植”资源的办法
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABLg.desc=普通植物大多用于制作食物，而这些神奇的植物（感谢奇术基础学）会为你带来一些很棒的资源！%n%n具体来说，你可以种植红石瓜（红石）、金属草（铁）、炼金草（金）、青金草（青金石）。%n%n此外，还有传说中的“彩虹仙人掌”，这将帮助那些喜欢用各种颜色建造的人们……
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABLg.desc=普通植物大多用于制作食物，而这些神奇的植物（感谢奇术基础学）会为你带来一些很棒的资源！%n%n具体来说，你可以种植红石瓜（红石）、金属麦（铁）、贪金草（金）、青金草（青金石）。%n%n此外，还有传说中的“彩虹仙人掌”，这将帮助那些喜欢用各种颜色建造的人们……
 
 # Quest: Lead, Galena, Silver and Cryolite
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACYg.name=铅、方铅、银和冰晶石
@@ -12363,7 +12363,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAESA.desc=需要笔和纸才可以解锁�
 
 # Quest: Enchanting Table 1.0
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAETA.name=附魔台1.0
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAETA.desc=在你制造成功可以存储50点VIS的法杖之后，就可以用它来制作附魔台了。合成表可以在奇术秘典的“GTNH”章节中找到。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAETA.desc=最后，有了这根储存了50点Vis的新法杖，你就能制作自己的附魔台了。配方可以在奇术秘典的GTNH标签页中找到。
 
 # Quest: Division Sigil
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAETQ.name=分割徽章（激活）
@@ -12411,7 +12411,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFtQ.desc=不想再猜测什么物品含�
 
 # Quest: Warp Warnings
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG8g.name=扭曲警报
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG8g.desc=奇术工艺的设备与工具可以带来强大的力量。但力量是需要付出代价的……这种代价表现为扭曲：一种对角色思想与灵魂的侵蚀，逐渐对他们造成更多可怕的影响。%n%n虽然扭曲的效果小则烦人，大则致命，但积累足够多的扭曲也可以让你获得更大的力量……代价就是越发疯狂，也越发吸引黑暗力量。至少，在别人看来是疯狂……但是，当你头脑中的声音赐予你有用的知识时，这真的算是疯狂吗？奇术扭曲学（Warp Theory）添加了一系列扭曲效果。要万分当心，因为你肯定不想在你的基地里生成一只凋灵。%n%n[note]如果你还处于奇术工艺旅程的早期，无需被扭曲吓跑。只有在你进行了大量研究之后，才会遇到危险的扭曲效果。如果你仍想规避所有风险，请务必避免研究那些标记为“§5禁忌知识§r”的内容。[/note]%n%n扭曲效果与扭曲值相关。%n%n5扭曲：讯息%n10扭曲：假爆炸%n15扭曲：硬币、南瓜%n20扭曲：下蛋、生成幻影%n25扭曲：假苦力怕、假雨%n30扭曲：假GT音效、生成蝙蝠%n35扭曲：流血、假末影人%n40扭曲：生成友善苦力怕%n45扭曲：跳跃提升、反胃%n50扭曲：失眠、Vis流失、怪异噪声%n55扭曲：雷雨%n60扭曲：生成九狱焱蝠%n65扭曲：失明、中毒%n70扭曲：牲畜之雨%n75扭曲：生成分身%n80扭曲：生成末影人、凋零效果%n85扭曲：怪风%n90扭曲：末影珍珠%n95扭曲：烈焰人火球%n100扭曲：奥术石蕊试纸、垃圾、深渊的呼唤%n110扭曲：黑曜石%n120扭曲：闪电%n125扭曲：物品栏换位%n130扭曲：随机传送%n140扭曲：加速%n150扭曲：假凋灵、物品栏打乱%n160扭曲：倒计时爆炸%n170扭曲：蘑菇%n175扭曲：下雪%n180扭曲：装备腐蚀%n190扭曲：生机勃勃%n200扭曲：生成凋灵
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAG8g.desc=奇术工艺的设备与工具可以带来强大的力量。但力量是需要付出代价的……这种代价表现为扭曲：一种对角色思想与灵魂的侵蚀，逐渐对他们造成更多可怕的影响。%n%n虽然扭曲的效果小则烦人，大则致命，但积累足够多的扭曲也可以让你获得更大的力量……代价就是越发疯狂，也越发吸引黑暗力量。至少，在别人看来是疯狂……但是，当你头脑中的声音赐予你有用的知识时，这真的算是疯狂吗？扭曲理论（Warp Theory）添加了一系列扭曲效果。要万分当心，因为你肯定不想在你的基地里生成一只凋灵。%n%n[note]如果你还处于奇术工艺旅程的早期，无需被扭曲吓跑。只有在你进行了大量研究之后，才会遇到危险的扭曲效果。如果你仍想规避所有风险，请务必避免研究那些标记为“§5禁忌知识§r”的内容。[/note]%n%n扭曲效果与扭曲值相关。%n%n5扭曲：讯息%n10扭曲：假爆炸%n15扭曲：硬币、南瓜%n20扭曲：下蛋、生成幻影%n25扭曲：假苦力怕、假雨%n30扭曲：假GT音效、生成蝙蝠%n35扭曲：流血、假末影人%n40扭曲：生成友善苦力怕%n45扭曲：跳跃提升、反胃%n50扭曲：失眠、Vis流失、怪异噪声%n55扭曲：雷雨%n60扭曲：生成火蝠%n65扭曲：失明、中毒%n70扭曲：牲畜之雨%n75扭曲：生成分身%n80扭曲：生成末影人、凋零效果%n85扭曲：怪风%n90扭曲：末影珍珠%n95扭曲：烈焰人火球%n100扭曲：奥术石蕊试纸、垃圾、深渊的呼唤%n110扭曲：黑曜石%n120扭曲：闪电%n125扭曲：物品栏换位%n130扭曲：随机传送%n140扭曲：加速%n150扭曲：假凋灵、物品栏打乱%n160扭曲：倒计时爆炸%n170扭曲：蘑菇%n175扭曲：下雪%n180扭曲：装备腐蚀%n190扭曲：生机勃勃%n200扭曲：生成凋灵
 
 # Quest: The Night's Not Dark Anymore
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGHQ.name=夜晚不再漆黑
@@ -12490,8 +12490,8 @@ betterquesting.quest.BiGj2-sBQ62nf0YtAKpGMw.name=生长的灵气
 betterquesting.quest.BiGj2-sBQ62nf0YtAKpGMw.desc=灵气可能是一种可能很难获得的源质。可能你已经从空灵精粹中得到了一些，空灵精粹是下界中少见的飞行球体（译注：奇术工艺的精灵）所掉落的，或者是破坏灵气节点。这显然不是一个好的获取方式。%n%n当满月出现在头顶时，灵气花会张开花瓣，大概是为了吸收月华。对你的意义是，它们偶尔会脱落花瓣，这些花瓣可以从地上收集起来作为优秀的灵气源质来源。%n%n你应该保证灵气花附近地面没有其他花草，便于你稍后收集灵气花花瓣。灵气花本身只需要种在草方块上，而不是耕地方块上，所以附近也不需要有水源。%n%n[note]盖亚疣也是一个可再生的灵气源质来源。它在绿色革命任务选项卡中有一个任务。[/note]
 
 # Quest: Thauminite Helmet
-betterquesting.quest.CAqER5QVQg2Hq9lLZ9zDzg.name=秘晶头盔
-betterquesting.quest.CAqER5QVQg2Hq9lLZ9zDzg.desc=如果你想提升你的奇金到秘晶，你可以做这个非常时髦的头盔！装备时还提供5%%的Vis减免。%n%n也许这种新材料对法杖也有效果？
+betterquesting.quest.CAqER5QVQg2Hq9lLZ9zDzg.name=奇晶头盔
+betterquesting.quest.CAqER5QVQg2Hq9lLZ9zDzg.desc=如果你将奇金升级为奇晶，就能制作这顶非常时髦的头盔！装备时还提供十分实用的5%% Vis减免。%n%n也许这种新材料对法杖也有用？
 
 # Quest: The Burden of Knowledge
 betterquesting.quest.EL2z-VAzS9eVmQFpNnwimg.name=知识之重负
@@ -12507,7 +12507,7 @@ betterquesting.quest.JyVKlIbSSiaXjYfQ2FFLhQ.desc=现在你已经能够以源质�
 
 # Quest: Growing Glowstone the Magical Way
 betterquesting.quest.LUwrS4RnQGilkbdPQ_DrBg.name=用魔法的方式种植荧石
-betterquesting.quest.LUwrS4RnQGilkbdPQ_DrBg.desc=有许多作物都能为你提供荧石粉，但是其中最好的可能是荧光花。这种神奇的作物一旦成熟便可以直接收获两个荧石粉。
+betterquesting.quest.LUwrS4RnQGilkbdPQ_DrBg.desc=有许多作物都能为你提供荧石粉，但是其中最好的可能是荧粉花。这种神奇的作物一旦成熟便可以直接收获两个荧石粉。
 
 # Quest: Timewood Tree
 betterquesting.quest.LjblTeS1RdGLz6IeIq5oWw.name=时光树
@@ -12519,7 +12519,7 @@ betterquesting.quest.NO4JlNzcR_-1gaQi-kb3JA.desc=暗影金属是游戏初期极�
 
 # Quest: Scanning Made Easy
 betterquesting.quest.PKOdH3D6SsG3LQN6-pFF_A.name=轻松扫描
-betterquesting.quest.PKOdH3D6SsG3LQN6-pFF_A.desc=我们懂的：奇术工艺的前期体验需要一大堆研究，你也不想把你的一千件物品都扔到地上去扫描来获取研究点。所以我们加入了两个实用的生活质量改善功能，让这项繁琐的工作变得非常快速且简单。%n%n1. 你实际上不必把物品扔到地上，而是可以直接从物品栏扫描！只需把奇术测量仪悬停在你想扫描的物品上，短时间后它就会被扫描。%n%n2. 你可能已经装满了几十个大箱子的垃圾，而你不想逐个扫描它们，所以我们添加了第二个功能：扫描整个箱子！只需在用奇术测量仪框定箱子时按住shift右键，它就能扫描箱子里的*所有*物品。不过在这之前，你得先在奇术秘典中学习一些关于解构的知识。%n%n[note]要解锁该研究，进入你的奇术秘典，打开“基本信息”（第一个标签栏）并完成下述研究路径：研究 -> 研究专长 -> 解构工作台 -> 容器扫描[/note]
+betterquesting.quest.PKOdH3D6SsG3LQN6-pFF_A.desc=我们懂的：奇术工艺的前期体验需要一大堆研究，你也不想把你的一千件物品都扔到地上去扫描来获取研究点。所以我们加入了两个实用的生活质量改善功能，让这项繁琐的工作变得非常快速且简单。%n%n1. 你实际上不必把物品扔到地上，而是可以直接从物品栏扫描！只需把奇术测量仪悬停在你想扫描的物品上，短时间后它就会被扫描。%n%n2. 你可能已经装满了几十个大箱子的垃圾，而你不想逐个扫描它们，所以我们添加了第二个功能：扫描整个箱子！只需在用奇术测量仪框定箱子时按住shift右键，它就能扫描箱子里的*所有*物品。不过在这之前，你得先在奇术秘典中学习一些关于解构的知识。%n%n[note]要解锁该研究，进入你的奇术秘典，打开“基本信息”（第一个标签栏）并完成下述研究路径：研究 -> 研究专长 -> 解构台 -> 容器扫描[/note]
 
 # Quest: More Health
 betterquesting.quest.TjJv9pSOSaW1kwzoTZ9qRw.name=更多生命值
@@ -12531,7 +12531,7 @@ betterquesting.quest.TvVeFhtYQCSmlekVCdADaQ.desc=在你的旅途中，你听说�
 
 # Quest: Need More Sugar?
 betterquesting.quest.UAWjHTM_SAW95_Cji-9PiA.name=需要更多糖？
-betterquesting.quest.UAWjHTM_SAW95_Cji-9PiA.desc=随着你使用治愈草，你可能也想扩大你的糖产能。%n%n芦苇是直接种植在草方块上而不是耕地上的，并且他会自己蔓延繁殖。一旦它完全成熟，你可以同时收获糖和甘蔗。
+betterquesting.quest.UAWjHTM_SAW95_Cji-9PiA.desc=随着你使用野蔷薇，你可能也想扩大你的糖产能。%n%n芦苇是直接种植在草方块上而不是耕地上的，并且他会自己蔓延繁殖。一旦它完全成熟，你可以同时收获糖和甘蔗。
 
 # Quest: Thaumic Dendrology
 betterquesting.quest.VJvOr8S8R3SMamYdt0yyFw.name=奇术树木学
@@ -12567,7 +12567,7 @@ betterquesting.quest.fmeCtrL-SNGqaLb208VSiQ.desc=红石粉是一种奇妙的物�
 
 # Quest: Alleviating Warp
 betterquesting.quest.gVqhKJAoTfudKA5xUWMzMg.name=缓解扭曲
-betterquesting.quest.gVqhKJAoTfudKA5xUWMzMg.desc=当你中毒或被虚弱时，一些牛奶就能解决问题。那么有没有类似于牛奶的东西，可以用来对抗扭曲效果呢？%n%n治愈草给出了答案。这种需要良好光照才能生长的两格高的植物，收获时会产生治愈花种子囊。这些种子囊可以与糖和合适的容器在奥术工作台中合成为玫瑰果浆。%n%n玫瑰果浆最多可以堆叠16个，使用方式与牛奶相同，能够去除一些（但不是全部）扭曲效果，以及咒波流感和咒波吞喰。%n%n这种植物有一个奇怪的生命周期，种荚最初会以黄色小点的形式出现，随着成熟变成粉红色，然后§o消失§r，最后再完全成熟。不过，只要有效，他就能用。
+betterquesting.quest.gVqhKJAoTfudKA5xUWMzMg.desc=当你中毒或被虚弱时，一些牛奶就能解决问题。那么有没有类似于牛奶的东西，可以用来对抗扭曲效果呢？%n%n野蔷薇给出了答案。这种需要良好光照才能生长的两格高的植物，收获时会产生野蔷薇种子囊。这些种子囊可以与糖和合适的容器在奥术工作台中合成为玫瑰果糖浆。%n%n玫瑰果糖浆最多可以堆叠16个，使用方式与牛奶相同，能够去除一些（但不是全部）扭曲效果，以及咒波流感和咒波吞喰。%n%n这种植物有一个奇怪的生命周期，种荚最初会以黄色小点的形式出现，随着成熟变成粉红色，然后§o消失§r，最后再完全成熟。不过，只要有效，他就能用。
 
 # Quest: Counting Items
 betterquesting.quest.jvbdUzcgTfGX820wUPhxCQ.name=物品计数
@@ -12676,7 +12676,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABHw.desc=在一个方块内存储256点�
 
 # Quest: Let's Try This
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABIA.name=让我们试试这个
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABIA.desc=凡人。哼！ 他们对真正的力量能了解多少？ 那个声音告诉我，如果我想继续前进我需要关注异域（Alienis）和黑暗（Tenebrae）。 那么食物怎么样？ （详细信息参考奇术秘典奇术：扭曲学）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABIA.desc=凡人。哼！ 他们对真正的力量能了解多少？ 那个声音告诉我，如果我想继续前进我需要关注异域（Alienis）和黑暗（Tenebrae）。 那么食物怎么样？ （详细信息参考奇术秘典奇术：扭曲理论）
 
 # Quest: Little Helpers
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABIw.name=小帮手
@@ -12724,15 +12724,15 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABLQ.desc=请注意！这些火焰都是�
 
 # Quest: Pushing the Limits
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABLw.name=挑战极限
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABLw.desc=普通魔咒是有上限的，比如时运最高只能到III级。借助魔法，你应当能够突破这一限制，哪怕只是一点点；从而最终打造出时运IV级的附魔。不过这也会带来相应的限制，具体细节请查阅奇术秘典奇术：基础学章节。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABLw.desc=普通魔咒是有上限的，比如时运最高只能到III级。借助魔法，你应当能够突破这一限制，哪怕只是一点点；从而最终打造出时运 IV级的魔咒。不过这也会带来相应的限制，具体细节请查阅奇术秘典奇术：基础学章节。
 
 # Quest: Enchanting Like a Pro
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABMA.name=附魔专家
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABMA.desc=终极附魔设备--你可以使用渗透附魔台来选择你想要的魔咒。 这个附魔台以Vis为动力，可以创造出你能想象到的最强大的附魔组合。
 
 # Quest: Crying Obsidian...
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABMQ.name=尖叫黑曜石
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABMQ.desc=这个神奇的石头在你死后会找到你的灵魂，有些时候这很方便。把两个尖叫黑曜石垂直放置在一起，触摸它后你就可以把你的出生点设置到这个位置，而不需要一张床了。你可以想象一下如何使用它。（奇术秘典：奇术基础中的研究内容）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABMQ.name=泪蚀黑曜石
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABMQ.desc=这个神奇的石头在你死后会找到你的灵魂，有些时候这很方便。把两个泪蚀黑曜石垂直放置在一起，触摸它后你就可以把你的出生点设置到这个位置，而不需要一张床了。你可以想象一下如何使用它。（奇术秘典：奇术基础中的研究内容）
 
 # Quest: Purge Your Warp
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADQQ.name=清除你的扭曲
@@ -12760,7 +12760,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAESg.desc=在奥术浴场洗澡能够自�
 
 # Quest: Temp Warp Remover Soap
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAESw.name=洗澡的时候打肥皂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAESw.desc=这种肥皂很特别。它会祛除临时扭曲，还有小概率祛除一些一般扭曲。先洗个澡可以提高祛除一般扭曲的几率。%n%n之后你可以升级这种肥皂，使其能够祛除永久扭曲。%n%n[note]提示：你需要用凿子处理一下油脂块才能让合成表生效。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAESw.desc=这种肥皂很特别。它会祛除临时扭曲，还有小概率祛除一些一般扭曲。先洗个澡可以提高祛除一般扭曲的几率。%n%n之后你可以升级这种肥皂，使其能够祛除永久扭曲。%n%n[note]提示：你需要用凿子处理一下油脂方块才能让合成表生效。[/note]
 
 # Quest: Beacon
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAETg.name=信标
@@ -12824,11 +12824,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAI3A.desc=行李箱总比笨重老旧的�
 
 # Quest: Healing Your Nodes
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIEA.name=治疗你的节点
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIEA.desc=许多野生节点都有损伤，同时打碎罐中节点也可能会造成损伤。节点操纵仪可以帮助你将节点恢复到最大强度，并提升它们的再充能速度。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIEA.desc=许多野生节点都有损伤，同时打碎罐中节点也可能会造成损伤。节点调制台可以帮助你将节点恢复到最大强度，并提升它们的再充能速度。
 
 # Quest: Disenchanted 
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIFA.name=祛魔 
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIFA.desc=如果你发现一个物品或一本书有一个不错的魔咒-但同时还有一堆垃圾附魔。使用祛魔台，你可以将这些魔咒一个一个分离出来，封印到书中。将其用书架环绕起来，以减少对物品的损坏。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIFA.desc=如果你发现一个物品或一本书有一个不错的魔咒-但同时还有一堆垃圾魔咒。使用祛魔台，你可以将这些魔咒一个一个分离出来，封印到书中。将其用书架环绕起来，以减少对物品的损坏。
 
 # Quest: Fool's Gold
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJaw.name=唾手可得的财富？
@@ -12840,7 +12840,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJbA.desc=是了！ 就是它！ 眼睛�
 
 # Quest: Purge...Some of Your Warp?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAK1Q.name=清除……你的部分扭曲？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAK1Q.desc=这种制作起来很麻烦，且只在你拥有50+扭曲时才生效的玩意，不过要是你为箱子里到处乱动的物品而大感头痛的话，它还是有点用的。请查看奇术秘典中“奇术扭曲学”章节，其中详细介绍了它及相关物品。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAK1Q.desc=这种制作起来很麻烦，且只在你拥有50+扭曲时才生效的玩意，不过要是你为箱子里到处乱动的物品而大感头痛的话，它还是有点用的。请查看奇术秘典中“扭曲理论”章节，其中详细介绍了它及相关物品。
 
 # Quest: Essentia Transmission
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALJw.name=输送源质
@@ -13054,7 +13054,7 @@ betterquesting.questline.AAAAAAAAAAAAAAAAAAAAGQ.desc=你知道哪个法杖核心
 
 # Quest: An Appropriate Weapon
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABIQ.name=合适的武器
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABIQ.desc=法杖核心：九狱是一件真正配得上你技艺的武器。它可以向敌人发射下界生物！%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级提高造成的伤害%n§5爆炎魔蝠§r（3级）：召唤的蝙蝠命中时必定爆炸%n§5恶魔之蝠§r（3级）：召唤的蝙蝠体型更大、伤害更高、存在时间更长%n§5嗜血魔蝠§r（5级）：召唤的蝙蝠造成伤害时会治疗自身和施法者
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABIQ.desc=法杖核心：九狱是一件真正配得上你技艺的武器。它可以向敌人发射下界生物！%n%n[note]该核心可以在核心调制台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级提高造成的伤害%n§5蝙蝠炸弹§r（3级）：召唤的蝙蝠命中时必定爆炸%n§5恶魔蝙蝠§r（3级）：召唤的蝙蝠体型更大、伤害更高、存在时间更长%n§5吸血蝙蝠§r（5级）：召唤的蝙蝠造成伤害时会治疗自身和施法者
 
 # Quest: Dropped in Asgard, Fallen to Earth
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFQg.name=掉出神界，坠入人间
@@ -13086,7 +13086,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFTg.desc=该设备允许你使用EU为�
 
 # Quest: Press and Hold the B Button to Block!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFTw.name=按住B键以阻止！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFTw.desc=法杖核心：护盾会在你的周围产生一个可以抵挡任何伤害并且移除药水效果的护盾。如果你正在和一个对你来说太强大的敌人进行战斗，那就偷偷溜走！%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFTw.desc=法杖核心：护盾会在你的周围产生一个可以抵挡任何伤害并且移除药水效果的护盾。如果你正在和一个对你来说太强大的敌人进行战斗，那就偷偷溜走！%n%n[note]该核心可以在核心调制台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗
 
 # Quest: Reactor Shielding 2.0
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFUA.name=反应堆屏障 2.0
@@ -13098,115 +13098,115 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFUQ.desc=你找到了一个黄色的发�
 
 # Quest: I Don't Want to Set the World on Fire
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXA.name=I Don't Want to Set the World on Fire
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXA.desc=法杖核心：火焰是一个基础的法杖核心，它将能够发出短程锥形火焰并点燃怪物。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级提高造成的伤害%n§5炼金之焰§r（偶数等级）：延长目标燃烧时间并点燃接触方块%n§5火球§r（3级）：发射可爆炸的大型火球，若与§5炼金之焰§r相结合将点燃地面%n§5火柱§r（3级）：将锥形火焰凝聚为伤害更高、射程更远的射线%n%n译者注：任务标题“I Don't Want To Set The World On Fire”是游戏《辐射3》的主题曲，中文翻译为“我不想给这个世界纵火”
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXA.desc=法杖核心：火焰是一个基础的法杖核心，它将能够发出短程锥形火焰并点燃怪物。%n%n[note]该核心可以在核心调制台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级提高造成的伤害%n§5炼金之焰§r（偶数等级）：延长目标燃烧时间并点燃接触方块%n§5火球§r（3级）：发射可爆炸的大型火球，若与§5炼金之焰§r相结合将点燃地面%n§5火焰射线§r（3级）：将锥形火焰凝聚为伤害更高、射程更远的射线%n%n译者注：任务标题“I Don't Want To Set The World On Fire”是游戏《辐射3》的主题曲，中文翻译为“我不想给这个世界纵火”
 
 # Quest: Diggy Diggy Hole
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXQ.name=挖呀挖呀挖
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXQ.desc=法杖核心：采掘可以发出一束绿光，从远处开采任何硬度的方块（除了像基岩等不可破坏方块）。%n%n这个核心亦是操作奥术钻探机的必备工具。强烈建议为奥术钻探机中的法杖核心附加§5增广§r升级（每级增加1格作用范围）。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级提升挖掘速度%n§5瑰宝§r：效果等同原版时运附魔%n§5增广§r（偶数等级）：每级额外挖掘相邻1格方块%n§5勘探§r（3级）：矿石可能掉落奇术工艺原生矿簇（对GT矿石不适用）%n§5丝绸之触§r（5级）效果等同原版精准采集附魔
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXQ.desc=法杖核心：采掘可以发出一束绿光，从远处开采任何硬度的方块（除了像基岩等不可破坏方块）。%n%n这个核心亦是操作奥术钻探机的必备工具。强烈建议为奥术钻探机中的法杖核心附加§5增广§r升级（每级增加1格作用范围）。%n%n[note]该核心可以在核心调制台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级提升挖掘速度%n§5瑰宝§r：效果等同原版时运魔咒%n§5增广§r（偶数等级）：每级额外挖掘相邻1格方块%n§5探矿§r（3级）：矿石可能掉落奇术工艺原生矿簇（对GT矿石不适用）%n§5丝绸之触§r（5级）效果等同原版精准采集魔咒
 
 # Quest: Bzzap!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXg.name=霹雳嗡！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXg.desc=法杖核心：震击将发射一道闪电。它会向瞄准点最近的生物／玩家小幅追踪，其速度甚至足以在末影人传送前命中目标！%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级提高造成的伤害%n§5连锁闪电§r（3级）：闪电箭将跃迁至两个邻近目标，专治精神扭曲产生的蝙蝠群！%n§5电波震荡§r（3级）：改为发射可使地面带电的闪电球%n§5增广§r（需要§5连锁闪电§r）：每级增加两个额外跃迁目标，让蝙蝠知道谁才是老大！%n%n译者注：任务标题原文“Bzzap！”应当neta自超级马里奥中的蜜蜂怪物Bzzap!
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXg.desc=法杖核心：震击将发射一道闪电。它会向瞄准点最近的生物／玩家小幅追踪，其速度甚至足以在末影人传送前命中目标！%n%n[note]该核心可以在核心调制台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级提高造成的伤害%n§5连锁闪电§r（3级）：闪电箭将跃迁至两个邻近目标，专治精神扭曲产生的蝙蝠群！%n§5电波震荡§r（3级）：改为发射可使地面带电的闪电球%n§5增广§r（需要§5连锁闪电§r）：每级增加两个额外跃迁目标，让蝙蝠知道谁才是老大！%n%n译者注：任务标题原文“Bzzap！”应当neta自超级马里奥中的蜜蜂怪物Bzzap!
 
 # Quest: Trade Offer
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXw.name=来点公平交换？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXw.desc=法杖核心：等价交换能够将世界中的方块与玩家物品栏中的方块进行替换。按住Shift右键点击方块，可使核心与该方块共鸣共鸣后，左键点击单个方块会将其替换为替代方块。右键点击则会将一片连续的5x5x5区域内、至少有一面接触空气的同类方块全部替换。该效果可以穿过薄墙或进入洞穴，因此请务必小心。它非常适合用来升级电动高炉线圈，或替换黑曜石等难以破坏的方块！但它无法用于破坏或放置箱子等方块实体。%n%n[note]这个核心可以在核心镶饰台进行以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5增广§r：每升一级，各个方向的最大范围扩展1格%n§5瑰宝§r（3 级）：效果等同于原版时运%n§5建筑师§r（3 级）：允许使用“法杖杂项切换”按键绑定调整核心的工作范围。潜行时“法杖杂项切换”按键可以让你选择沿某个坐标轴调整范围。此升级还会将作用区域变为一个平面，因此请务必在进行该升级之前测试此升级%n§5丝绸之触§r（5 级）：效果等同于原版精准采集
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXw.desc=法杖核心：等价交换能够将世界中的方块与玩家物品栏中的方块进行替换。按住Shift右键点击方块，可使核心与该方块共鸣共鸣后，左键点击单个方块会将其替换为替代方块。右键点击则会将一片连续的5x5x5区域内、至少有一面接触空气的同类方块全部替换。该效果可以穿过薄墙或进入洞穴，因此请务必小心。它非常适合用来升级电动高炉线圈，或替换黑曜石等难以破坏的方块！但它无法用于破坏或放置箱子等方块实体。%n%n[note]这个核心可以在核心调制台进行以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5增广§r：每升一级，各个方向的最大范围扩展1格%n§5瑰宝§r（3 级）：效果等同于原版时运%n§5建筑师§r（3 级）：允许使用“法杖杂项切换”按键绑定调整核心的工作范围。潜行时“法杖杂项切换”按键可以让你选择沿某个坐标轴调整范围。此升级还会将作用区域变为一个平面，因此请务必在进行该升级之前测试此升级%n§5丝绸之触§r（5 级）：效果等同于原版精准采集
 
 # Quest: Snowball Fight!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYA.name=打雪仗！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYA.desc=法杖核心：寒霜，将发射一枚可弹射方块与生物的冰球。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级提高造成的伤害%n§5炼金之霜§r（奇数等级）：使目标获得缓慢效果，等级越高效果越强%n§5溅射§r（3级）：改为发射碰撞即碎的冰锥群，无视伤害免疫计时，可多重命中同一目标。§5效能§r转为增加冰锥数量而非提升伤害%n§5冰岩§r（3级）：改为发射体积更大、弹跳更强、杀伤更高的冰岩
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYA.desc=法杖核心：寒霜，将发射一枚可弹射方块与生物的冰球。%n%n[note]该核心可以在核心调制台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级提高造成的伤害%n§5炼金之霜§r（奇数等级）：使目标获得缓慢效果，等级越高效果越强%n§5散射§r（3级）：改为发射碰撞即碎的冰锥群，无视伤害免疫计时，可多重命中同一目标。§5效能§r转为增加冰锥数量而非提升伤害%n§5寒冰巨石§r（3级）：改为发射体积更大、弹跳更强、杀伤更高的寒冰巨石
 
 # Quest: Magical Base Defense
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYQ.name=用魔法保护你的基地
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYQ.desc=法杖核心：结界，可以用来创造“结界方块”。使用一根法杖或权杖右击需要保护的方块，就可以施加保护。这会使方块无法被其他玩家破坏或对其做出更不恰当的行为，直到通过用法杖再次右击它来解除保护。如果你试图对着玻璃使用结界核心，它会破坏玻璃。另有一种被称结界者玻璃的方块，请查找“结界奥术”研究。你也无法对实体方块（如GT机器）使用结界核心。请注意，只有对方块进行保护的玩家才能将其保护状态取消。%n%n在手持装有该核心的法杖时，自己保护过的方块会出现一个边框，在其他时候，结界方块与原方块的显示效果无异。结界方块是[note]完全坚不可摧[/note]的，当所有者或其他玩家试图打破它时，会产生类似于符文阻挡的粒子效果。此外，结界方块将失去其自身的特性，例如：受保护的重力方块（沙子和沙砾等）将不再掉落，受保护的草方块上将不再长草，在受保护的浮冰上行走将不会打滑等。结界方块不会受到红石和活塞等外部影响。 破坏结界方块的唯一方法是通过所有者使用手中的法杖右键单击其本身。%n%n[note]特别注意：受保护的方块会发光。大量受保护的方块会造成不小的卡顿。[/note]%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5建筑师§r（2级）：允许使用“法杖杂项切换”按键绑定调整核心的工作范围。潜行时“法杖杂项切换”按键可以让你选择沿某个坐标轴调整范围。基础最大范围为7x7x7%n§5增广§r（需要§5匠心§r升级）§r：每级将匠心升级各方向的最大范围扩展一个方块。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYQ.desc=法杖核心：结界，可以用来创造“结界方块”。使用一根法杖或权杖右击需要保护的方块，就可以施加保护。这会使方块无法被其他玩家破坏或对其做出更不恰当的行为，直到通过用法杖再次右击它来解除保护。如果你试图对着玻璃使用结界核心，它会破坏玻璃。另有一种被称结界玻璃的方块，请查找“结界奥术”研究。你也无法对实体方块（如GT机器）使用结界核心。请注意，只有对方块进行保护的玩家才能将其保护状态取消。%n%n在手持装有该核心的法杖时，自己保护过的方块会出现一个边框，在其他时候，结界方块与原方块的显示效果无异。结界方块是[note]完全坚不可摧[/note]的，当所有者或其他玩家试图打破它时，会产生类似于符文阻挡的粒子效果。此外，结界方块将失去其自身的特性，例如：受保护的重力方块（沙子和沙砾等）将不再掉落，受保护的草方块上将不再长草，在受保护的浮冰上行走将不会打滑等。结界方块不会受到红石和活塞等外部影响。 破坏结界方块的唯一方法是通过所有者使用手中的法杖右键单击其本身。%n%n[note]特别注意：受保护的方块会发光。大量受保护的方块会造成不小的卡顿。[/note]%n%n[note]该核心可以在核心调制台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5建筑师§r（2级）：允许使用“法杖杂项切换”按键绑定调整核心的工作范围。潜行时“法杖杂项切换”按键可以让你选择沿某个坐标轴调整范围。基础最大范围为7x7x7%n§5增广§r（需要§5建筑师§r升级）§r：每级将建筑师升级各方向的最大范围扩展一个方块。
 
 # Quest: Keep it Away from Bags of Holding
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYg.name=远离次元袋
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYg.desc=法杖核心：次元洞，会以目标方块为中心生成一个临时的3x3x32空洞。无法穿过特定方块，比如基岩或者被法杖核心：结界所保护的方块。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5增广§r：每级将通道延长8个方块%n§5固本§r：每级将通道持续时间延长3秒%n%n译者注：次元袋（Bag of Holding）出自游戏《龙与地下城》，在其设定中，如果将另一个异次元空间物品（如另一个次元袋或类似物品）放入其中，会导致两个物品同时被摧毁，并打开一个通往星界位面的门。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYg.desc=法杖核心：次元洞，会以目标方块为中心生成一个临时的3x3x32空洞。无法穿过特定方块，比如基岩或者被法杖核心：结界所保护的方块。%n%n[note]该核心可以在核心调制台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5增广§r：每级将通道延长8个方块%n§5延长§r：每级将通道持续时间延长3秒%n%n译者注：次元袋（Bag of Holding）出自游戏《龙与地下城》，在其设定中，如果将另一个异次元空间物品（如另一个次元袋或类似物品）放入其中，会导致两个物品同时被摧毁，并打开一个通往星界位面的门。
 
 # Quest: Plague Inc.
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFZA.name=瘟疫公司
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFZA.desc=法杖核心：岩精之诅咒是一种罕见的法杖核心，不能由玩家制作。它只能从岩精获得——无论是通过交易，还是通过击杀掉落装有它的法杖。岩精十分稀有，并且它的掉落概率非常小，因此推荐通过交易获得。[warn]如果你攻击岩精，岩精会使用这个核心反击你！[/warn]%n%n核心沿着一条明亮的蓝绿色轨迹射出一小团能量。这种投掷物受到重力的影响，所以射击需要“弧形”才能击中远处的目标。当这团能量击中怪物时，它会造成一颗心的伤害，并随机对目标造成以下几种效果之一：中毒，虚弱或缓慢。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：提高造成的伤害与负面效果等级。2级效能带来的虚弱 III可能对血魔法有些帮助……%n§5固本§r（偶数级）：延长负面效果的持续时间%n§5夜影§r（5级）：一次附加全部3种负面效果
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFZA.desc=法杖核心：岩精诅咒是一种罕见的法杖核心，不能由玩家制作。它只能从岩精获得——无论是通过交易，还是通过击杀掉落装有它的法杖。岩精十分稀有，并且它的掉落概率非常小，因此推荐通过交易获得。[warn]如果你攻击岩精，岩精会使用这个核心反击你！[/warn]%n%n核心沿着一条明亮的蓝绿色轨迹射出一小团能量。这种投掷物受到重力的影响，所以射击需要“弧形”才能击中远处的目标。当这团能量击中怪物时，它会造成一颗心的伤害，并随机对目标造成以下几种效果之一：中毒，虚弱或缓慢。%n%n[note]该核心可以在核心调制台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：提高造成的伤害与负面效果等级。2级效能带来的虚弱 III可能对血魔法有些帮助……%n§5延长§r（偶数级）：延长负面效果的持续时间%n§5颠茄§r（5级）：一次附加全部3种负面效果
 
 # Quest: It's Mesmerizing...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFZQ.name=多么摄人心魄……
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFZQ.desc=法杖核心：元始，右键可以发射一个带着元始能量的球体。这个球体在受到撞击时爆炸。并且有小概率造成其他效果，比如，它在着陆时可能会生成腐化，如果它破坏了它撞击到的方块，会有极小的概率生成一个灵气节点。[note]也许研究一下这个核心和它发射的能量球可以加深你对魔力的理解。[/note]%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5追踪§r（3级）：能量球会追踪最近的生物，但是会丢失一些特殊效果，比如生成腐化和节点
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFZQ.desc=法杖核心：元始，右键可以发射一个带着元始能量的球体。这个球体在受到撞击时爆炸。并且有小概率造成其他效果，比如，它在着陆时可能会生成腐化，如果它破坏了它撞击到的方块，会有极小的概率生成一个灵气节点。[note]也许研究一下这个核心和它发射的能量球可以加深你对魔力的理解。[/note]%n%n[note]该核心可以在核心调制台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5追踪§r（3级）：能量球会追踪最近的生物，但是会丢失一些特殊效果，比如生成腐化和节点
 
 # Quest: Pocket Furnace
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFaA.name=口袋熔炉
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFaA.desc=法杖核心：伊芙利特之辉可发射类似法杖核心：采掘的光束，其可以像熔炉那样熔炼目标方块%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFaA.desc=法杖核心：伊芙利特之辉可发射类似法杖核心：采掘的光束，其可以像熔炉那样熔炼目标方块%n%n[note]该核心可以在核心调制台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗
 
 # Quest: Pocket Dolly
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFaQ.name=便携滑轨
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFaQ.desc=法杖核心：转移可以拾取和放置任何方块，甚至是方块实体和通常无法移动的东西，比如刷怪笼，已种植的作物等等。%n%n[warn]请谨慎使用，不要移动你无法移动的东西，比如门扉组件或者某些多方块结构部件，除非你非常喜欢游戏崩溃摧毁你的存档。换言之，如果你是单人游玩并且有存档备份，那就悉听尊便，只要你知道其中的风险。[/warn]%n%n它消耗：%n5单位秩序+5单位混沌+1单位地之Vis采集任何固体方块。%n25单位秩序+25单位混沌+5单位地之要素Vis可以采集任何实体方块（例如箱子）。%n100单位秩序+100单位混沌+20单位地之要素Vis采集刷怪笼。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFaQ.desc=法杖核心：转移可以拾取和放置任何方块，甚至是方块实体和通常无法移动的东西，比如刷怪笼，已种植的作物等等。%n%n[warn]请谨慎使用，不要移动你无法移动的东西，比如门扉组件或者某些多方块结构部件，除非你非常喜欢游戏崩溃摧毁你的存档。换言之，如果你是单人游玩并且有存档备份，那就悉听尊便，只要你知道其中的风险。[/warn]%n%n它消耗：%n5单位秩序+5单位混沌+1单位地之Vis采集任何固体方块。%n25单位秩序+25单位混沌+5单位地之要素Vis可以采集任何实体方块（例如箱子）。%n100单位秩序+100单位混沌+20单位地之要素Vis采集刷怪笼。%n%n[note]该核心可以在核心调制台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗
 
 # Quest: Medic!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFag.name=医疗兵！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFag.desc=法杖核心：愈合是一个法杖核心，通过消耗Vis慢慢修补施法者的伤口。核心每次可以治疗半心（1点生命值），它对于血液兵工厂（Blood Arsenal）来说是一个非常有用的工具。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级提升半心的治疗量
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFag.desc=法杖核心：愈合是一个法杖核心，通过消耗Vis慢慢修补施法者的伤口。核心每次可以治疗半心（1点生命值），它对于血液兵工厂（Blood Arsenal）来说是一个非常有用的工具。%n%n[note]该核心可以在核心调制台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级提升半心的治疗量
 
 # Quest: Fly High!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFaw.name=Fly High!
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFaw.desc=法杖核心：升腾可将施法者疾速推进，长距滑翔起跳或翻越高障的绝佳助力！仅在施法瞬间重置摔落伤害，请小心使用！%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n%n任务标题“Fly High!！”是是电视动画《排球少年！！》第二季的第二首片头曲，中文翻译为“向高处飞吧！！”
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFaw.desc=法杖核心：升腾可将施法者疾速推进，长距滑翔起跳或翻越高障的绝佳助力！仅在施法瞬间重置摔落伤害，请小心使用！%n%n[note]该核心可以在核心调制台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n%n任务标题“Fly High!！”是是电视动画《排球少年！！》第二季的第二首片头曲，中文翻译为“向高处飞吧！！”
 
 # Quest: Projectile Protection V
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFbA.name=弹射物保护 V
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFbA.desc=持续按住右键使用法杖核心：偏转时可以保护施法者免受那些“普通”弹射物，比如箭矢、雪球以及药水。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5增广§r（奇数等级）：每级使弹射物偏转范围各方向扩展１格
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFbA.desc=持续按住右键使用法杖核心：偏转时可以保护施法者免受那些“普通”弹射物，比如箭矢、雪球以及药水。%n%n[note]该核心可以在核心调制台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5增广§r（奇数等级）：每级使弹射物偏转范围各方向扩展１格
 
 # Quest: Ender Backpack
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFbQ.name=末影背包
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFbQ.desc=法杖核心：末影裂隙在右键使用时可以打开原版末影箱子。Shift右击末影箱子将核心设定为它的颜色，或shift右击黑曜石块设定为原版的末影箱。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFbQ.desc=法杖核心：末影裂隙在右键使用时可以打开原版末影箱子。Shift右击末影箱子将核心设定为它的颜色，或shift右击黑曜石块设定为原版的末影箱。%n%n[note]该核心可以在核心调制台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗
 
 # Quest: It Can't Bend Spoons
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFbg.name=这并不能弯曲勺子
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFbg.desc=法杖核心：念力可操控周围掉落物，常规模式牵引至准心位置，潜行时吸附至施法者。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFbg.desc=法杖核心：念力可操控周围掉落物，常规模式牵引至准心位置，潜行时吸附至施法者。%n%n[note]该核心可以在核心调制台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗
 
 # Quest: Knowledge is Power
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFbw.name=知识就是力量
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFbw.desc=法杖核心：经验抽取可以以15XP每tick的速度吸取玩家的经验，并以可观的速率回复Vis。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低1点每tick经验消耗 %n§5效能§r：每级产生多20%%的vis
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFbw.desc=法杖核心：经验抽取可以以15XP每tick的速度吸取玩家的经验，并以可观的速率回复Vis。%n%n[note]该核心可以在核心调制台中接受以下升级：[/note]%n§5节俭§r：每级降低1点每tick经验消耗 %n§5效能§r：每级产生多20%%的vis
 
 # Quest: Wand Focus Shadow Beam
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcA.name=法杖核心：暗影射线
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcA.desc=法杖核心：暗影射线会射出一束暗影能量束，会被任意方块反射，并对穿过的一切目标造成伤害。射线大约可行进40格，造成约100点伤害。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级提高造成的伤害
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcA.desc=法杖核心：暗影射线会射出一束暗影能量束，会被任意方块反射，并对穿过的一切目标造成伤害。射线大约可行进40格，造成约100点伤害。%n%n[note]该核心可以在核心调制台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级提高造成的伤害
 
 # Quest: Weaponized Blight
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcQ.name=腐化武器
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcQ.desc=法杖核心：腐化风暴可以发出一股腐化气泡，对短距离内的任何目标造成伤害，并施加5秒的中毒效果。该核心还可能使施法者获得50秒的咒波流感 III减益。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级提高造成的伤害与气泡的数量%n§5腐化技艺§r（3级）：施法者不再获得咒波流感 III效果。施法消耗增加0.6 Ordo%n§5增广§r（4级）：腐化气泡会扩散到更广的区域。施法消耗增加0.6 Aer和Aqua%n§5腐蚀§r（5级）：腐化气泡造成凋零效果，而不是中毒效果。施法消耗增加0.6 Perditio和Ignis
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcQ.desc=法杖核心：腐化风暴可以发出一股腐化气泡，对短距离内的任何目标造成伤害，并施加5秒的中毒效果。该核心还可能使施法者获得50秒的咒波流感 III减益。%n%n[note]该核心可以在核心调制台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级提高造成的伤害与气泡的数量%n§5腐化技艺§r（3级）：施法者不再获得咒波流感 III效果。施法消耗增加0.6 Ordo%n§5增广§r（4级）：腐化气泡会扩散到更广的区域。施法消耗增加0.6 Aer和Aqua%n§5腐蚀§r（5级）：腐化气泡造成凋零效果，而不是中毒效果。施法消耗增加0.6 Perditio和Ignis
 
 # Quest: Tainted Nuclear Detonation
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcg.name=腐化核爆
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcg.desc=法杖核心：腐化激波将在施法者周围释放出一股强大的冲击波，可传出10个方块并伤害半径内的所有怪物，并将怪物击飞至空中。使用此核心后，施法者在6s内无法使用法杖核心。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级提高造成的伤害%n§5增广§r每级增加2格冲击波半径，这个升级每级会增加2.5Vis每次的混沌、地和水的额外消耗
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcg.desc=法杖核心：腐化激波将在施法者周围释放出一股强大的冲击波，可传出10个方块并伤害半径内的所有怪物，并将怪物击飞至空中。使用此核心后，施法者在6s内无法使用法杖核心。%n%n[note]该核心可以在核心调制台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级提高造成的伤害%n§5增广§r每级增加2格冲击波半径，这个升级每级会增加2.5Vis每次的混沌、地和水的额外消耗
 
 # Quest: Heat-Seeking Vis-sile
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcw.name=热追踪魔弹
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcw.desc=法杖核心：魔力碎片可以发射一个具有自动追踪功能的魔力碎片，在命中时造成35点伤害。这种投掷物可以在固体方块上反弹。如果10s内没有击中目标，该碎片将会消失。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级提高造成的伤害%n§5持续§r（5级）：当目标死亡或者超出范围后，碎片将会自动寻找另一个目标%n%n译者注：任务名原文为“Heat-Seeking Vis-sile”，与热追踪导弹“heat-seeking missile”谐音
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcw.desc=法杖核心：魔力碎片可以发射一个具有自动追踪功能的魔力碎片，在命中时造成35点伤害。这种投掷物可以在固体方块上反弹。如果10s内没有击中目标，该碎片将会消失。%n%n[note]该核心可以在核心调制台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级提高造成的伤害%n§5持续§r（5级）：当目标死亡或者超出范围后，碎片将会自动寻找另一个目标%n%n译者注：任务名原文为“Heat-Seeking Vis-sile”，与热追踪导弹“heat-seeking missile”谐音
 
 # Quest: A Taste of Their Own Medicine
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdA.name=以彼之道还施彼身
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdA.desc=法杖核心：邪术允许使用者发射与邪术守卫相同的邪术球。每次发射都有概率让施术者获得一般扭曲。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级提高造成的伤害%n§5腐蚀§r（3级）：邪术球会给目标造成凋零效果%n§5明晰§r（5级）：施术者使用该核心时不再获得扭曲值
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdA.desc=法杖核心：邪术允许使用者发射与邪术守卫相同的邪术球。每次发射都有概率让施术者获得一般扭曲。%n%n[note]该核心可以在核心调制台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级提高造成的伤害%n§5腐蚀§r（3级）：邪术球会给目标造成凋零效果%n§5明晰§r（5级）：施术者使用该核心时不再获得扭曲值
 
 # Quest: So Take Me Back in Time...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdQ.name=So Take Me Back in Time...
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdQ.desc=法杖核心：时间会将时间调整至12小时之后。在正午使用时，会将时间调整至半夜。在傍晚使用时会将时间调整至黎明。该法杖施术后会让玩家在30秒内无法使用任何核心。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n%n译者注：任务标题“So Take Me Back in Time..。”出自游戏《索尼克R》，中文翻译为“带我回到从前”
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdQ.desc=法杖核心：时间会将时间调整至12小时之后。在正午使用时，会将时间调整至半夜。在傍晚使用时会将时间调整至黎明。该法杖施术后会让玩家在30秒内无法使用任何核心。%n%n[note]该核心可以在核心调制台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n%n译者注：任务标题“So Take Me Back in Time..。”出自游戏《索尼克R》，中文翻译为“带我回到从前”
 
 # Quest: Can You Feel the Sunshine?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdg.name=Can You Feel the Sunshine?
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdg.desc=法杖核心：天气可以随心控制停雨降雨。是注魔太阳能发电机（水）的最好伙伴！%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n%n译者注：任务标题“Can You Feel the Sunshine？”是游戏《索尼克R》中的一首曲子，中文翻译为“你能感受到阳光吗？”
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdg.desc=法杖核心：天气可以随心控制停雨降雨。是注魔太阳能发电机（水）的最好伙伴！%n%n[note]该核心可以在核心调制台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n%n译者注：任务标题“Can You Feel the Sunshine？”是游戏《索尼克R》中的一首曲子，中文翻译为“你能感受到阳光吗？”
 
 # Quest: A Battlemage's Best Friend
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdw.name=战斗法师的最佳伴侣
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdw.desc=法杖核心：法师之锤可以被任何法杖装备，并且可以增加最多15颗心的攻击伤害。将其装备在手杖上会造成双倍的伤害。%n%n[note]该核心可以在核心镶饰台上进行以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级提高造成的伤害%n§5嗜血§r（等级5）：击杀生物时可能如水晶匕首般掉落结晶血液
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdw.desc=法杖核心：法师之锤可以被任何法杖装备，并且可以增加最多15颗心的攻击伤害。将其装备在手杖上会造成双倍的伤害。%n%n[note]该核心可以在核心调制台上进行以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级提高造成的伤害%n§5嗜血§r（等级5）：击杀生物时可能如水晶匕首般掉落结晶血液
 
 # Quest: Walking is Too Hard...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFeA.name=行路难……
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFeA.desc=法杖核心：闪烁是一个非常强大的核心，它允许使用者传送到视野50以内的任何方块处。该核心没有传送冷却时间，因此在环境允许时，你可以非常快速地旅行。%n%n[note]该核心可以在核心镶饰台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFeA.desc=法杖核心：闪烁是一个非常强大的核心，它允许使用者传送到视野50以内的任何方块处。该核心没有传送冷却时间，因此在环境允许时，你可以非常快速地旅行。%n%n[note]该核心可以在核心调制台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗
 
 # Quest: Scrub, Scrub, Scrub...
 betterquesting.quest.bGdFghCeQfuBhAeMWxJJ8A.name=洗刷刷洗刷刷
-betterquesting.quest.bGdFghCeQfuBhAeMWxJJ8A.desc=法杖核心：咒波净化是那些粗心大意和疯狂的奇术使们的趁手法杖核心。它能产生一道光束，清除咒波黏浆和咒波瓦斯。%n%n[note]该核心可以在核心镶饰台上进行以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：加速咒波净化%n§5结晶§r：1级时清除咒波时掉落结晶Potentia源质，2级时掉落随机要素的结晶源质。与§5扭曲§r和§5平静§r冲突%n§5扭曲§r：清除咒波时给予使用者临时扭曲。与§5结晶§r冲突%n§5平静§r（等级5，需要§5扭曲§r）：取消§5扭曲§r的效果。清除咒波时移除少量临时或黏性扭曲。与§5结晶§r冲突
+betterquesting.quest.bGdFghCeQfuBhAeMWxJJ8A.desc=法杖核心：咒波净化是那些粗心大意和疯狂的奇术使们的趁手法杖核心。它能产生一道光束，清除咒波黏浆和咒波瓦斯。%n%n[note]该核心可以在核心调制台上进行以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：加速咒波净化%n§5结晶§r：1级时清除咒波时掉落结晶Potentia源质，2级时掉落随机要素的结晶源质。与§5扭曲§r和§5平静§r冲突%n§5扭曲§r：清除咒波时给予使用者临时扭曲。与§5结晶§r冲突%n§5平静§r（等级5，需要§5扭曲§r）：取消§5扭曲§r的效果。清除咒波时移除少量临时或黏性扭曲。与§5结晶§r冲突
 
 # Quest: But Duct Tape Already is Magical!
 betterquesting.quest.l4q7oG79RfCZjnE_Ys57DA.name=胶带本身就已经够魔法了！
-betterquesting.quest.l4q7oG79RfCZjnE_Ys57DA.desc=法杖核心：维护可以在维护仓上使用，并修复多方块机器的所有维护问题。它并不会避免后续的维护问题，但它显然完爆你需要N次充电的电烙铁。%n%n[note]该核心可以在核心镶饰台上进行以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗
+betterquesting.quest.l4q7oG79RfCZjnE_Ys57DA.desc=法杖核心：维护可以在维护仓上使用，并修复多方块机器的所有维护问题。它并不会避免后续的维护问题，但它显然完爆你需要N次充电的电烙铁。%n%n[note]该核心可以在核心调制台上进行以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗
 
 
 ## Quest Line: Flower Power
@@ -13688,7 +13688,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJJA.desc=圣餐杯可升级祭坛，提�
 
 # Quest: Arthana
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJJQ.name=仪祭匕首
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJJQ.desc=仪祭匕首是巫师使用的一种礼仪用刀，既可以收集特殊的食材，也可以进行一些仪式。它的一般属性与金剑一致（伤害，附魔等），但它同时具备铁剑的耐久。可用金锭修复。%n%n仪祭匕首的主要用途是收集巫术中使用的特殊原料（它将显著提高怪物掉落此类原料的几率）（例如蝙蝠之毛，狗之舌等）。使用它击杀亡灵生物还有小几率掉落幽灵粉末。%n%n当仅有原版Minecraft和巫术mod（且不使用其他模组）时，使用仪祭匕首杀死骷髅是获取骷髅头颅的唯一方式，掉落几率约为5%%（头颅是祭坛的重要升级）。使用仪祭匕首还有较小几率获得其他头颅（从怪物或玩家身上）。抢夺魔咒可增加所有掉落几率。%n%n仪祭匕首无法提高凋灵骷髅头颅的掉落几率，只能通过抢夺魔咒这种常规方式提高。%n%n某些圆环仪式需要用到仪祭匕首，不过在仪式过程中不会消耗它。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJJQ.desc=仪祭匕首是巫师使用的一种礼仪用刀，既可以收集特殊的食材，也可以进行一些仪式。它的一般属性与金剑一致（伤害，附魔能力等），但它同时具备铁剑的耐久。可用金锭修复。%n%n仪祭匕首的主要用途是收集巫术中使用的特殊原料（它将显著提高怪物掉落此类原料的几率）（例如蝙蝠之毛，狗之舌等）。使用它击杀亡灵生物还有小几率掉落幽灵粉末。%n%n当仅有原版Minecraft和巫术mod（且不使用其他模组）时，使用仪祭匕首杀死骷髅是获取骷髅头颅的唯一方式，掉落几率约为5%%（头颅是祭坛的重要升级）。使用仪祭匕首还有较小几率获得其他头颅（从怪物或玩家身上）。抢夺魔咒可增加所有掉落几率。%n%n仪祭匕首无法提高凋灵骷髅头颅的掉落几率，只能通过抢夺魔咒这种常规方式提高。%n%n某些圆环仪式需要用到仪祭匕首，不过在仪式过程中不会消耗它。
 
 # Quest: Happenstance Oil
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJJg.name=巧合油
@@ -13724,7 +13724,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJcg.desc=你想试试较简单的方法�
 
 # Quest: The Hard Way to Change Biomes
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJcw.name=改变生物群系的困难方法
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJcw.desc=好吧，想要一个范围超过0的仪式，你需要获得聚会女巫的承认并请她们帮助你。 而为了能获得与她们谈话的机会，你需要自我注魔或者绑定爱宠。 在此任务线中，我们介绍的是绑定爱宠这条路，至于想要自我注魔的人，可以选择以下物品： 光之幽灵、世界之魄、他处之灵、炼狱敌意，然后进行相应的注魔仪式。 确保你拥有死亡守护娃娃，因为自我注魔仪式会杀死你。 在极限模式下，记得先在另一个世界试验一下。%n%n想要绑定爱宠，首先需要召唤一只恶魔然后把它的心挖出来。 我是认真的。 使用抢夺III的仪祭匕首，这样爆率最高。 如果你不知道如何召唤，查看巫术：圆环法阵的49/50页找到正确的召唤仪式。%n%n下一步需要用到变异枝条。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJcw.desc=好吧，想要一个范围超过0的仪式，你需要获得聚会女巫的承认并请她们帮助你。 而为了能获得与她们谈话的机会，你需要自我注魔或者绑定爱宠。 在此任务线中，我们介绍的是绑定爱宠这条路，至于想要自我注魔的人，可以选择以下物品： 光之幽灵、世界之魄、他处之灵、炼狱敌意，然后进行相应的注魔仪式。 确保你拥有死亡守护娃娃，因为自我注魔仪式会杀死你。 在极限模式下，记得先在另一个世界试验一下。%n%n想要绑定爱宠，首先需要召唤一只恶魔然后把它的心挖出来。 我是认真的。 使用抢夺 III的仪祭匕首，这样爆率最高。 如果你不知道如何召唤，查看巫术：圆环法阵的49/50页找到正确的召唤仪式。%n%n下一步需要用到变异枝条。
 
 # Quest: More Hearts for Valentines
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJdA.name=情人节时多用心
@@ -14178,7 +14178,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADkg.desc=没人知道他们是谁，或�
 
 # Quest: Time to Kill (Enderman)
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADkw.name=杀戮时刻（末影人）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADkw.desc=呃，花俏的传送珍珠。你需要它们。全部！现在！%n%n[note]PS：顶部的是普通末影人，底部的是特殊怪物mod版本。都怪mod特殊怪物（Special-Mobs），造就了许许多多稀奇古怪的末影人。 HEE（极限末地生存）的末影人（比如愤怒的末影人）不计算在内。 [/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADkw.desc=呃，花俏的传送珍珠。你需要它们。全部！现在！%n%n[note]PS：顶部的是普通末影人，底部的是特殊怪物mod版本。都怪mod特殊怪物（Special-Mobs），造就了许许多多稀奇古怪的末影人。 HEE（硬核末地拓展）的末影人（比如愤怒末影人）不计算在内。 [/note]
 
 # Quest: Time to Kill (Wither)
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADlA.name=杀戮时刻（凋灵）
@@ -14253,7 +14253,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIPw.name=向王欢呼
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIPw.desc=如果你是欧皇，能在旅途中遇到史莱姆王，那么将其杀死后，我会给你其中一件工具换上非常棒的部件（头）。
 
 # Quest: Time to Kill (Fire Golem)
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ-A.name=杀戮时刻（火傀儡）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ-A.name=杀戮时刻（火焰魔像）
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ-A.desc=哦，你掉出了这个世界，抱歉。 再试一次。
 
 # Quest: Time to kill (Haunted Miners)
@@ -14261,7 +14261,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ-Q.name=杀戮时刻（幽魂矿工）
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ-Q.desc=幽魂矿工是飞舞的魔鬼。 他们用大火箭将你射入深渊。
 
 # Quest: Time to Kill (Louse)
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ-g.name=杀戮时刻（虱）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ-g.name=杀戮时刻（虱子）
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ-g.desc=到处都是虫子（bug）！ 这些该死的混蛋。 最好快逃。
 
 # Quest: Time to Kill (Scorching Lens)
@@ -14453,7 +14453,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAdw.desc=如果你碰巧收集了像剑�
 
 # Quest: Dark Steel Tools
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAjA.name=§6§l玄钢工具
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAjA.desc=还有玄钢制成的工具。它们都可以接受升级。按住shift以获得tooltip，它会解释你需要用什么材料来给工具升级。%n%n这些工具还可以像原版工具一样获得附魔。%n%n终结之剑可以提升凋灵骷髅头与末影珍珠的掉落几率。它还可以升级，能够传送玩家。%n%n玄钢剪可以被注能，可以一次剪下5x5x3的范围（包括树叶）。用它来清理巨大的红木吧！可能你还能找到它别的用途。%n%n玄钢斧，一旦被注能，放入种植站的玄钢斧可以被无线充能。%n%n玄钢镐？好吧，它能开采钴，要是你还没有别的能开采钴的镐子的话。要是你的日常开采镐比这个好的话，玄钢镐还可以用来作为装饰物……
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAjA.desc=还有玄钢制成的工具。它们都可以接受升级。按住shift以获得tooltip，它会解释你需要用什么材料来给工具升级。%n%n这些工具还可以像原版工具一样获得魔咒。%n%n终结之剑可以提升凋灵骷髅头与末影珍珠的掉落几率。它还可以升级，能够传送玩家。%n%n玄钢剪刀可以被注能，可以一次剪下5x5x3的范围（包括树叶）。用它来清理巨大的红木吧！可能你还能找到它别的用途。%n%n玄钢斧，一旦被注能，放入种植站的玄钢斧可以被无线充能。%n%n玄钢镐？好吧，它能开采钴，要是你还没有别的能开采钴的镐子的话。要是你的日常开采镐比这个好的话，玄钢镐还可以用来作为装饰物……
 
 # Quest: And It Will Never Break
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAmA.name=§5§l它永远不会损坏
@@ -14569,7 +14569,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADFg.desc=纳米水晶被用于制作纳�
 
 # Quest: Quantum Crystal
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADJw.name=量子水晶
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADJw.desc=你需要一些量子水晶才能制造量子护甲。为了获得量子水晶，你需要在你的精密激光蚀刻机放入兰波顿水晶。不过你需要到达 IV 阶段才能制作它们。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADJw.desc=你需要一些量子水晶才能制造量子护甲。为了获得量子水晶，你需要在你的精密激光蚀刻机放入青金元水晶。不过你需要到达 IV 阶段才能制作它们。
 
 # Quest: Your First Bow
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADXg.name=§a§l你的第一把弓
@@ -14649,7 +14649,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAEfg.desc=是时候用镁铝合金制作�
 
 # Quest: Wooden Crossbow
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEfw.name=§c§l木弩
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEfw.desc=现在你可以制作更好的远程武器了。使用木制的弩身和弩臂，并使用黑曜石（耐久III）制作坚韧绑定结。弩弦用普通的线制作就可以。%n%n在你的工具装配台上将这些部件组装起来。%n%n[warn]可用升级项：[/warn]%n[note]红石 - 拉弓速度%n青金石 - 抢夺%n苔藓球 - 自我修复[/note]%n%n§6注意：某些怪物需要使用特定工具才能产生伤害。如果你的弩箭没造成伤害，赶紧跑！！然后找出哪种武器最适合杀死它。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEfw.desc=现在你可以制作更好的远程武器了。使用木制的弩身和弩臂，并使用黑曜石（耐久 III）制作坚韧绑定结。弩弦用普通的线制作就可以。%n%n在你的工具装配台上将这些部件组装起来。%n%n[warn]可用升级项：[/warn]%n[note]红石 - 拉弓速度%n青金石 - 抢夺%n苔藓球 - 自我修复[/note]%n%n§6注意：某些怪物需要使用特定工具才能产生伤害。如果你的弩箭没造成伤害，赶紧跑！！然后找出哪种武器最适合杀死它。
 
 # Quest: Fiery Bowstring
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEgA.name=§2§l火焰弓弦
@@ -14721,7 +14721,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFWg.desc=奥术灯创造了额外的光�
 
 # Quest: Pimp Your Wand Focus
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFZg.name=升级你的法杖核心
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFZg.desc=核心镶饰台需要经验等级和Centi-Vis才能升级核心。每个核心总共可以升级五次，每次升级的经验消耗等级增加8，Vis消耗翻倍。%n%n大部分核心均可在任意等级附加“节俭”升级（每级降低10%%Vis消耗）或者“效能”升级（增加造成的伤害；如果核心不造成伤害，则以其他方式强化核心）。拥有范围效果的核心（比如法杖核心：等价交换）可附加“增广”升级，通常使其作用范围在各个方向都扩大一格。某些升级只能在某些等级应用（通常是3或5级），也有一些升级有前置需求。有关核心升级及其效果的更多信息，请参阅“来关注法杖核心&电力魔法工具吧！”章节中的核心条目。%n%n如果你后悔过去的决定，在解锁了“核心祛魔”研究后，你可以在核心镶饰台中移除升级。它甚至还会返还部分经验！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFZg.desc=核心调制台需要经验等级和Centi-Vis才能升级核心。每个核心总共可以升级五次，每次升级的经验消耗等级增加8，Vis消耗翻倍。%n%n大部分核心均可在任意等级附加“节俭”升级（每级降低10%%Vis消耗）或者“效能”升级（增加造成的伤害；如果核心不造成伤害，则以其他方式强化核心）。拥有范围效果的核心（比如法杖核心：等价交换）可附加“增广”升级，通常使其作用范围在各个方向都扩大一格。某些升级只能在某些等级应用（通常是3或5级），也有一些升级有前置需求。有关核心升级及其效果的更多信息，请参阅“来关注法杖核心&电力魔法工具吧！”章节中的核心条目。%n%n如果你后悔过去的决定，在解锁了“核心祛魔”研究后，你可以在核心调制台中移除升级。它甚至还会返还部分经验！
 
 # Quest: Mallard Rust Smelly
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFiA.name=§9§l炖屎炉
@@ -14937,7 +14937,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMkg.desc=由永生之龙的血液铸造�
 
 # Quest: Power in the Ether
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMow.name=§9§l§n以太之力
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMow.desc=这些全新的仓室让你能从任何维度的任何位置无线地接收、存储能量。它们可以放置在任何现有的多方块结构中，与正常的能源仓效果相同。%n%n相应地，无线覆盖板可以供各种单方块机器（如世界加速器、生物实验室等）使用。%n%n无线网络可以存储2^(2^31) EU，远超最高等级的兰波顿超级电容库。%n%n你可以用§5/gt global_energy_join §3玩家1§r §2玩家2§r命令将你的无线网络分享给其他玩家。上述命令会使§3玩家1§r在与全局网络交互时使用§2玩家2§r的能量。你可以用§5/gt global_energy_join§r §4你的玩家名 你的玩家名§r随时退出网络。%n%n你不能将导线/线缆接到无线能源仓/动力仓上。它们是为了尽量降低游戏延迟而设计的，这意味着为了防止不必要的计算发生，EU交互的时间间隔较大。通过取代庞大的导线网络，它们可以进一步拯救一些TPS。%n%n[note]如果你的计算器爆了的话，2^(2^31)是一个有646,456,994位的数字。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMow.desc=这些全新的仓室让你能从任何维度的任何位置无线地接收、存储能量。它们可以放置在任何现有的多方块结构中，与正常的能源仓效果相同。%n%n相应地，无线覆盖板可以供各种单方块机器（如世界加速器、生物实验室等）使用。%n%n无线网络可以存储2^(2^31) EU，远超最高等级的青金元超级电容库。%n%n你可以用§5/gt global_energy_join §3玩家1§r §2玩家2§r命令将你的无线网络分享给其他玩家。上述命令会使§3玩家1§r在与全局网络交互时使用§2玩家2§r的能量。你可以用§5/gt global_energy_join§r §4你的玩家名 你的玩家名§r随时退出网络。%n%n你不能将导线/线缆接到无线能源仓/动力仓上。它们是为了尽量降低游戏延迟而设计的，这意味着为了防止不必要的计算发生，EU交互的时间间隔较大。通过取代庞大的导线网络，它们可以进一步拯救一些TPS。%n%n[note]如果你的计算器爆了的话，2^(2^31)是一个有646,456,994位的数字。[/note]
 
 # Quest: PCB Factory
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMyQ.name=§2§l§nPCB工厂

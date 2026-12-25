@@ -130,7 +130,7 @@ tm.research.page.WAND_AUGMENTATION_TAINT_CAPPING.3=将这个强化应用到法�
 tm.research.name.WAND_AUGMENTATION_CONTACT_DISCHARGE=法杖强化：接触放能
 tm.research.desc.WAND_AUGMENTATION_CONTACT_DISCHARGE=Vis武器化
 tm.research.page.WAND_AUGMENTATION_CONTACT_DISCHARGE.1=你对猩红教团研究成果的钻研带来了一项发现。当一股Vis穿过物体的原子晶格时，Vis会在晶格中诱发电荷。这对你来说并不新鲜，但接下来的内容才是关键。如果这股Vis速度足够高，且足够致密，就可能使Vis变异为热动能，从而剧烈振动晶格。在生物体内，这会造成一定疼痛。
-tm.research.page.WAND_AUGMENTATION_CONTACT_DISCHARGE.3=将这个强化应用到法杖中将使其在击中实体时造成2心伤害，同时消耗法杖中所有种类Vis0.15点。此伤害可以穿过通常护甲，但某些奇术类保护和附魔可能可以抵消此伤害。
+tm.research.page.WAND_AUGMENTATION_CONTACT_DISCHARGE.3=将这个强化应用到法杖中将使其在击中实体时造成2心伤害，同时消耗法杖中所有种类Vis0.15点。此伤害可以穿过通常护甲，但某些奇术类保护和魔咒可能可以抵消此伤害。
 
 # Life and Living
 tm.research.name.LIFE=生命与生物

@@ -3,14 +3,14 @@ key.cat.tcnodetracker=奇术工艺节点追踪器
 key.aspectMenu=节点列表
 # Thaumcraft Aspect Types
 nodetype.NORMAL.name=标准
-nodetype.UNSTABLE.name=震荡
+nodetype.UNSTABLE.name=不稳定
 nodetype.DARK.name=凶险
 nodetype.PURE.name=纯净
-nodetype.TAINTED.name=附魔：腐化
+nodetype.TAINTED.name=腐化
 nodetype.HUNGRY.name=饕餮
 nodemod.BRIGHT.name=明亮
-nodemod.PALE.name=苍白
-nodemod.FADING.name=凋零
+nodemod.PALE.name=微明
+nodemod.FADING.name=黯淡
 # Buttons
 btn.mark.name=标记
 btn.delete.name=删除

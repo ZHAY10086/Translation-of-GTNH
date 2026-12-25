@@ -489,7 +489,7 @@ ttresearch.page.ICHORIUM.0=对灵液的进一步研究表明，它能与大多�
 # -- ICHORCLOTH STRAPPED SILVERWOOD WAND CORE
 ttresearch.name.ROD_ICHORCLOTH=灵液编织银树杖柄
 ttresearch.lore.ROD_ICHORCLOTH=名字可真够长的
-ttresearch.page.ROD_ICHORCLOTH.0=你做到了。通过将灵布注魔到银木杖柄中，你成功创造出了一根终极杖柄。<BR><BR>这根杖柄对每种Vis的容量都高达1000点。这肯定能让合成昂贵部件时轻松不少。不过现在问题来了：你要去哪儿弄到这么多Vis呢？
+ttresearch.page.ROD_ICHORCLOTH.0=你做到了。通过将灵布注魔到银树杖柄中，你成功创造出了一根终极杖柄。<BR><BR>这根杖柄对每种Vis的容量都高达1000点。这肯定能让合成昂贵部件时轻松不少。不过现在问题来了：你要去哪儿弄到这么多Vis呢？
 
 # -- ICHORIUM WAND CAPS
 ttresearch.name.CAP_ICHOR=灵髓杖端

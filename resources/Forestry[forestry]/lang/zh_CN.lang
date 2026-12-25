@@ -838,10 +838,10 @@ item.for.waxCast.name=打蜡工具
 item.for.woodPulp.name=木浆
 item.for.wrench.name=扳手
 
-itemGroup.apiculture=林业|养蜂
-itemGroup.arboriculture=林业|植树
+itemGroup.apiculture=林业丨养蜂
+itemGroup.arboriculture=林业丨植树
 itemGroup.forestry=林业
-itemGroup.lepidopterology=林业|蝴蝶
+itemGroup.lepidopterology=林业丨蝴蝶
 
 tile.for.core.name=分析器/写字台
 tile.for.core.0.name=分析仪

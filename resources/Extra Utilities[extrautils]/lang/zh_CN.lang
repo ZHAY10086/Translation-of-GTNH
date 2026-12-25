@@ -103,7 +103,7 @@ attribute.name.extrautils.freezeProtection=冰冻保护
 
 
 itemGroup.extraUtil=更多实用设备
-itemGroup.extraUtil_FMP=更多实用设备|小方块
+itemGroup.extraUtil_FMP=更多实用设备丨小方块
 
 material.extrautils.bedrockium=基岩
 material.extrautils.bedrockium.ability=沉重
@@ -193,12 +193,12 @@ tile.extrautils:enderQuarry.name=末影采石场
 tile.extrautils:enderQuarryUpgrade.0.name=末影采石场升级基座
 tile.extrautils:enderQuarryUpgrade.1.name=末影采石场世界坑升级
 tile.extrautils:enderQuarryUpgrade.2.name=末影采石场精准升级
-tile.extrautils:enderQuarryUpgrade.3.name=末影采石场时运I升级
-tile.extrautils:enderQuarryUpgrade.4.name=末影采石场时运II升级
-tile.extrautils:enderQuarryUpgrade.5.name=末影采石场时运III升级
-tile.extrautils:enderQuarryUpgrade.6.name=末影采石场效率I升级
-tile.extrautils:enderQuarryUpgrade.7.name=末影采石场效率II升级
-tile.extrautils:enderQuarryUpgrade.8.name=末影采石场效率III升级
+tile.extrautils:enderQuarryUpgrade.3.name=末影采石场时运 I升级
+tile.extrautils:enderQuarryUpgrade.4.name=末影采石场时运 II升级
+tile.extrautils:enderQuarryUpgrade.5.name=末影采石场时运 III升级
+tile.extrautils:enderQuarryUpgrade.6.name=末影采石场效率 I升级
+tile.extrautils:enderQuarryUpgrade.7.name=末影采石场效率 II升级
+tile.extrautils:enderQuarryUpgrade.8.name=末影采石场效率 III升级
 tile.extrautils:enderQuarryUpgrade.9.name=末影采石场泵升级
 tile.extrautils:enderThermicPump.name=末影熔岩泵
 tile.extrautils:endMarker.name=末影路标

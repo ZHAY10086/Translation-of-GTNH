@@ -16,7 +16,7 @@ date: 2026-05-27
 <GameScene wrap="square" align="right">
   <ImportStructureLib controller="gregtech:gt.blockmachines:15534"/>
 </GameScene>
-<Color id="GREEN">极限内燃引擎（ECE）</Color> 是一台 IV 级多方块，用于把可燃液体燃料转化为电力。<Color id="GREEN">ECE</Color> 是 <Color id="GREEN">大型内燃引擎</Color> 的直接升级版，因为它的输出功率超过前者的 5 倍。不过，<Color id="GREEN">ECE</Color> 运行时必须持续供应每小时 8,000L 润滑油，还可以额外供应 40L/s 液氧来进入增压模式。强烈建议使用增压，因为它会把最大输出功率提高到 3 倍，并把燃料效率从 100% 提高到 150%。电力从机器背面的 4A 动力仓输出。机器运行时不要拆掉动力仓，否则会直接爆炸。若想节省燃料，可以用 RS 锁存器配合兰波顿超级电容 <ItemImage id="gregtech:gt.blockmachines:13106"/> 自动启停 <Color id="GREEN">ECE</Color>。这台机器之后会被 <Color id="GREEN">通用化学燃料引擎</Color> <ItemImage id="gregtech:gt.blockmachines:15535"/> 取代，因为后者没有输出功率上限。
+<Color id="GREEN">极限内燃引擎（ECE）</Color> 是一台 IV 级多方块，用于把可燃液体燃料转化为电力。<Color id="GREEN">ECE</Color> 是 <Color id="GREEN">大型内燃引擎</Color> 的直接升级版，因为它的输出功率超过前者的 5 倍。不过，<Color id="GREEN">ECE</Color> 运行时必须持续供应每小时 8,000L 润滑油，还可以额外供应 40L/s 液氧来进入增压模式。强烈建议使用增压，因为它会把最大输出功率提高到 3 倍，并把燃料效率从 100% 提高到 150%。电力从机器背面的 4A 动力仓输出。机器运行时不要拆掉动力仓，否则会直接爆炸。若想节省燃料，可以用 RS 锁存器配合青金元超级电容 <ItemImage id="gregtech:gt.blockmachines:13106"/> 自动启停 <Color id="GREEN">ECE</Color>。这台机器之后会被 <Color id="GREEN">通用化学燃料引擎</Color> <ItemImage id="gregtech:gt.blockmachines:15535"/> 取代，因为后者没有输出功率上限。
 
 [GTNH Power Planner](https://docs.google.com/spreadsheets/d/1KDitUw4xMIhlRBaEzPe62n_0hlhH37H9E1voBPCXKN4/edit?gid=589078529#gid=589078529)
 <br clear="all"/>
@@ -66,4 +66,4 @@ _增压模式_
 
 <Color id="GREEN">ECE</Color> 还有一个独立的效率值，它与机器的输出功率成正比。机器运行时，这个效率会线性上升；而一旦空转，几乎会立刻掉回 0%。达到最大效率需要 25 秒（默认模式）或 75 秒（增压模式）。可以用便携式扫描仪 <ItemImage id="gregtech:gt.metaitem.01:32762"/> 查看控制器，或者直接在 WAILA 提示中读取当前效率值。
 
-<Color id="GREEN">ECE</Color> 最好尽量长时间运行，但也不能一直不停，因为动力仓一旦充满，后续产生的 EU 就会被直接清空。解决办法是用 RS 锁存器配合兰波顿超级电容或电池缓存自动启停。
+<Color id="GREEN">ECE</Color> 最好尽量长时间运行，但也不能一直不停，因为动力仓一旦充满，后续产生的 EU 就会被直接清空。解决办法是用 RS 锁存器配合青金元超级电容或电池缓存自动启停。

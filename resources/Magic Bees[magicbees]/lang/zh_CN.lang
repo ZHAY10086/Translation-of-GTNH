@@ -666,7 +666,7 @@ tc.research_page.MB_FrameMagic.1=这魔法框架是你平时所使用的普通�
 
 tc.research_name.MB_Scoop=奇金捕虫网
 tc.research_text.MB_Scoop=[MB] 轻拿轻放。
-tc.research_page.MB_Scoop.1=普通的捕虫网很不耐用，而且易碎。作为奇术养蜂学的权威，你完全可以做得更好。以奇金打造手柄，再以一定量秩序源质织网，你的新捕虫网从此拥有了三倍耐久！<BR> 另外，这个设备中的奇金成分使它可以接受修复附魔。
+tc.research_page.MB_Scoop.1=普通的捕虫网很不耐用，而且易碎。作为奇术养蜂学的权威，你完全可以做得更好。以奇金打造手柄，再以一定量秩序源质织网，你的新捕虫网从此拥有了三倍耐久！<BR> 另外，这个设备中的奇金成分使它可以接受修复魔咒。
 
 tc.research_name.MB_Grafter=奇金剪枝器
 tc.research_text.MB_Grafter=[MB] 每次都会有树苗哦。

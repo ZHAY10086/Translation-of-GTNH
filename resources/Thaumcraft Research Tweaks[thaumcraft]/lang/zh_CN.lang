@@ -1,20 +1,20 @@
 # Patch to explain how to batch craft
-tc.research_page.RESEARCHER1.1=你越发擅长于研究。<BR>当你移除放入六边形的要素，会有25%的概率取回研究点。<BR>另外，当鼠标悬停在上方时，你还能看到该要素所需的合成要素。<BR>最后，你在合成要素方面的技巧已经足够熟练，按住Ctrl合成，即可一次最多合成10点要素。
-tc.research_page.RESEARCHER2.1=你越发精通于研究。<BR>当你移除放入六边形的要素，会有50%的概率取回研究点。<BR>此外放置要素时也有10%的几率不消耗研究点。<BR>最后，在研究台界面中，你还能够通过按住Shfit点击你想要制造出的要素，以融合要素得到它。如果你有足够用以融合的要素，它们会自动融合成你要制造的复合要素。在这一操作时按住Ctrl即可批量合成。
-tc.research_page.RESEARCHDUPE.1=你已发现拷贝完整研究笔记的方法。<BR>当完成研究或将研究笔记放入研究台时，并且携有笔墨及纸张，还拥有足够多的可用要素时，你会看到一个可用的复制按钮，点击它就能制成一份研究拷贝。<BR>为某项研究制备越多的拷贝，之后制作拷贝的成本就会越昂贵。
+tc.research_page.RESEARCHER1.1=你越发擅长于研究。<BR>每当你移除自己放入六边形中的要素时，有25%的概率返还该研究点。<BR>此外，鼠标悬停在要素上时，你还能看到合成该要素所需的要素组合。<BR>最后，你已经足够熟练，可以在合成时按住Ctrl进行批量要素合成。用这种方式一次最多可合成10点要素。
+tc.research_page.RESEARCHER2.1=你越发精通于研究。<BR>每当你移除自己放入六边形中的要素时，有50%的概率返还该研究点。<BR>此外，每当你放入一个要素时，有10%的概率不消耗任何研究点。<BR>最后，你可以在研究台上通过Shift+左键点击想要创造的要素来推导要素。如果你拥有足够的组成要素，它们会自动合成。若要批处理，请按住Ctrl。
+tc.research_page.RESEARCHDUPE.1=你发现了复制已完成研究笔记的方法。<BR>你可以在研究台中看到一个复制按钮。当你完成研究，或将一份已完成的研究笔记放入研究台时，只要携带纸和墨水，且有足够的可用要素，该按钮就会启用。<BR>该研究被复制的次数越多，复制成本就越高。
 
 # Patch to show new UI, explain about combining and researching using aspect drag & drop or right click while dragging
-tc.research_page.RESEARCH.6=<IMG>thaumcraft:textures/research/table/research-table-tutorial-schematic.png:0:0:256:227:.45</IMG>§l3§r 号区域会列出全部的元始要素以及可能出现的一些复合要素，且下标会注明数量。当你首次进入世界时，会获得少量元始要素作为起步资源。
-tc.research_page.RESEARCH.7=若你之前通过奇术测量仪做过一些探索研究，则会列出相关的元始源质以及复合源质。<BR>现在你可以开始融合更加复杂的要素了，仅需要拖动1号要素至2号要素上方再松开左键放下即可完成融合，或是按住左键拖动1号要素到2号要素上方右键放下但保持1号要素仍然处于拖动状态，再到3号要素上方继续此操作。如若融合成功，你应该能在右下方看到得到了什么，它会出现在§l3§r号区域中。<BR>即使没有实际获得复合要素，参与融合的要素也会被消耗掉。
-tc.research_page.RESEARCH.8=§l   §n(3)基础研究§r<IMG>thaumcraft:textures/research/table/research-table-tutorial-filled.png:0:0:256:200:.50</IMG>完成此步骤时你需要随身带着一套抄写工具以及纸张。<BR>翻开奇术秘典，你能够查阅自己已掌握的所有知识，以及目前可以着手研究哪些知识。
-tc.research_page.RESEARCH.9=闪烁的方形或圆形图标代表基础研究。如果你能读出它们的标题（而不是看到奇怪的符文），就说明你可以直接点击它们。纸和墨水会从你的物品栏中消耗，从而获得一份研究笔记。然后，你就可以将这份研究笔记放入研究台的§l2§r号槽位来开始研究。<BR>§l4§r号区域现在会显示一张布满六边形格子的纸，外缘环绕着要素图标。如果看到了问号图标，说明你尚未掌握该要素，需要先学习它。
-tc.research_page.RESEARCH.10=要完成你的研究，只需连接并激活所有要素。具体做法是：将一个要素写入与目标要素相邻的六边形格子中；这个要素要么由目标要素构成，要么能与另一个要素组合成目标要素。要写入一个要素，操作很简单：直接把它拖放到目标六边形格子上；或者，在拖动它的过程中，当光标经过六边形格子时点击鼠标右键。<IMG>thaumcraft:textures/misc/research3.png:0:0:150:80:.65</IMG>放置要素会消耗一个研究点。如果放错了，你可以点击该要素将其移除，但不会返还研究点。
+tc.research_page.RESEARCH.6=<IMG>thaumcraft:textures/research/table/research-table-tutorial-schematic.png:0:0:256:227:.45</IMG>你应该能在标有§l3§r的区域中看到列出的所有元始要素（可能还有一些复合要素），并附有各自不同的数量。首次进入世界时，每名玩家都会被分配少量元始要素作为起步。
+tc.research_page.RESEARCH.7=若你此前已经用奇术测量仪做过一些探索，那么这里可能会列出相当数量的元始要素和复合要素。<BR>现在你可以开始将要素组合成更复杂的复合要素，只需拖放，或按住一个要素拖到另一个要素上右键点击即可。如果成功，你应该能在右下角看到获得的成果，它也会出现在§l3§r号区域中。<BR>即使组合未能得到有效的复合要素，组成要素也会被消耗。
+tc.research_page.RESEARCH.8=§l   §n(3)主要研究§r<IMG>thaumcraft:textures/research/table/research-table-tutorial-filled.png:0:0:256:200:.50</IMG>进行这一步时，你需要随身携带一套抄写工具和纸。<BR>打开奇术秘典后，你会看到自己已掌握的全部知识，以及现在可以进一步研究的全部知识。
+tc.research_page.RESEARCH.9=闪烁的方形或圆形图标代表主要研究。如果你能读出它们的标题（而不是看到奇怪的符文），就直接点击即可。这会从你的物品栏消耗纸和墨水，并给予你一张研究笔记。现在可以把这张研究笔记带到研究台，将其放入§l2§r号槽位开始研究。<BR>§l4§r号区域此时会显示一张铺满六边形格子的纸，外缘环绕着要素图标。如果看到问号图标，表示你尚不了解该要素，需要先学会它。<LINE> 
+tc.research_page.RESEARCH.10=要完成研究，只需连接并激活所有要素。方法是将一个要素写入与之相邻的六边形格中，相邻格要么由目标要素构成，要么能与另一个要素组合成目标要素。要写入一个要素，操作很简单：直接把它拖放到目标六边形格子上；或者，在拖动它的过程中，当光标经过六边形格子时点击鼠标右键。<IMG>thaumcraft:textures/misc/research3.png:0:0:150:95:.75</IMG>放置一个要素会消耗1点研究点。如果放错了，可以点击该要素将其移除，但不会返还研究点数。
 
 # Hint button on the table
 researchtable.usagehint.header=使用指南
-researchtable.usagehint.description=拖动要素并松开鼠标，或拖动要素并右键点击格子以绘制和连接要素
-researchtable.usagehint.research_expertise=在融合要素时按住Ctrl以一次合成10点要素。需要研究精通。
+researchtable.usagehint.description=拖拽并放置，或拖拽并右键要素以绘制并组合
+researchtable.usagehint.research_expertise=组合时按住Ctrl最多可一次合成10点要素。与研究精通协同生效。
 
 # In case notes get corrupted
-tc.research.notes.corrupted.line.1=笔记损坏了!
+tc.research.notes.corrupted.line.1=笔记已损坏！
 tc.research.notes.corrupted.line.2=试着从头开始吧.

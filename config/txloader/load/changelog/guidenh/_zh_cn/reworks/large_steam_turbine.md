@@ -16,7 +16,7 @@ date: 2026-05-27
 <GameScene wrap="square" align="right">
   <ImportStructureLib controller="gregtech:gt.blockmachines:15524"/>
 </GameScene>
-<Color id="GREEN">大型蒸汽涡轮（LST）</Color> 是一台 HV 级多方块，用于把蒸汽转化为电力。<Color id="GREEN">LST</Color> 是单方块蒸汽涡轮的直接升级版，因为它最多可输出 4A 电流，且效率高得多。不过，机器必须先在控制器内部装入一枚涡轮转子才能运行，蒸汽输入速率也需要精确控制，而且至少要连续运转 50 秒才能完全热机。涡轮共有 4 种尺寸、许多不同材料，每种都会决定各自的效率加成与最佳流量（L/t）。机器会从结构背面的 4A 动力仓输出电力，同时在输出仓中把蒸汽冷凝成蒸馏水。若在机器运行时拆掉动力仓，整台机器会直接爆炸。为了节约燃料，强烈建议把 <Color id="GREEN">LST</Color> 接到一个与 <Color id="GREEN">兰波顿超级电容库</Color> <ItemImage id="gregtech:gt.blockmachines:13106"/> 相连的 RS 锁存器上，实现自动启停。
+<Color id="GREEN">大型蒸汽涡轮（LST）</Color> 是一台 HV 级多方块，用于把蒸汽转化为电力。<Color id="GREEN">LST</Color> 是单方块蒸汽涡轮的直接升级版，因为它最多可输出 4A 电流，且效率高得多。不过，机器必须先在控制器内部装入一枚涡轮转子才能运行，蒸汽输入速率也需要精确控制，而且至少要连续运转 50 秒才能完全热机。涡轮共有 4 种尺寸、许多不同材料，每种都会决定各自的效率加成与最佳流量（L/t）。机器会从结构背面的 4A 动力仓输出电力，同时在输出仓中把蒸汽冷凝成蒸馏水。若在机器运行时拆掉动力仓，整台机器会直接爆炸。为了节约燃料，强烈建议把 <Color id="GREEN">LST</Color> 接到一个与 <Color id="GREEN">青金元超级电容库</Color> <ItemImage id="gregtech:gt.blockmachines:13106"/> 相连的 RS 锁存器上，实现自动启停。
 
 <Color id="RED">大型高压蒸汽涡轮（LST-HP）</Color> <ItemImage id="gregtech:gt.blockmachines:15525"/> 与 <Color id="BLUE">大型超临界蒸汽涡轮（LST-SC）</Color> <ItemImage id="gregtech:gt.blockmachines:15526"/> 与普通 <Color id="GREEN">LST</Color> 基本相同，只是它们分别只能处理 <Color id="RED">过热蒸汽</Color> 与 <Color id="BLUE">超临界蒸汽</Color>。在相同最佳流量下，超临界蒸汽的发电量是普通蒸汽的 2 倍，且会转化为过热蒸汽；过热蒸汽的发电量同样是普通蒸汽的 2 倍，且会转化为普通蒸汽。
 
@@ -78,7 +78,7 @@ date: 2026-05-27
 ## 功率与溢流
 <Color id="GREEN">LST</Color> 的发电量取决于当前流量（$$\dot{m}$$）、最佳流量（$$\dot{m}^*$$）和涡轮效率（$$\eta$$）。当流量超过最佳值后，虽然还能继续提高发电量，但收益会依据涡轮的溢流等级（$$T$$）递减。总共只有 3 种溢流等级，并且完全由涡轮材料决定。更高的溢流等级也会提高最大允许流量（$$\dot{m}_{max}$$）。你可以通过 NEI 查看某枚涡轮的溢流等级，也可以通过 WAILA 提示直接查看机器当前发电量。
 
-机器会从结构背面的 4A 动力仓输出电力。若在运行时拆掉动力仓，<Color id="GREEN">LST</Color> 会直接爆炸。但无论是超过动力仓单次 EU/t 上限，还是塞爆其内部缓存，都是 <u>__安全__</u> 的；如果外接的电池缓存或 <Color id="GREEN">兰波顿超级电容库</Color>（LSC）已经满了，没有地方再接收电力，多出来的 EU 只会被直接吞掉，不会导致机器爆炸。为了避免白烧燃料，强烈建议用红石 RS 锁存器自动启停 <Color id="GREEN">LST</Color>。
+机器会从结构背面的 4A 动力仓输出电力。若在运行时拆掉动力仓，<Color id="GREEN">LST</Color> 会直接爆炸。但无论是超过动力仓单次 EU/t 上限，还是塞爆其内部缓存，都是 <u>__安全__</u> 的；如果外接的电池缓存或 <Color id="GREEN">青金元超级电容库</Color>（LSC）已经满了，没有地方再接收电力，多出来的 EU 只会被直接吞掉，不会导致机器爆炸。为了避免白烧燃料，强烈建议用红石 RS 锁存器自动启停 <Color id="GREEN">LST</Color>。
 
 ### 大型蒸汽涡轮：
 <Latex formula="\text{EU/t} (\leq \dot{m}^*) = \dot{m} \times \Biggl( 1 - \frac{|\dot{m} - \dot{m}^*|}{\dot{m}^*} \Biggr) \times 0.5 \times \eta">

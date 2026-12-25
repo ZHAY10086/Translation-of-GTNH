@@ -6,23 +6,23 @@ item.thaumicexploration:transmutationCore.name=转化杖柄
 item.thaumicexploration:transmutationStaffCore.name=转化杖芯
 item.thaumicexploration:amberCore.name=琥珀杖柄
 item.thaumicexploration:amberStaffCore.name=琥珀杖芯
-item.thaumicexploration:breadCore.name=面包杖柄
-item.thaumicexploration:necroStaffCore.name=亡灵杖芯
-item.thaumicexploration:capSojourner.name=寄生杖端
-item.thaumicexploration:capSojournerInert.name=惰性寄生杖端
-item.thaumicexploration:capMechanist.name=机械杖端
-item.thaumicexploration:capMechanistInert.name=惰性机械杖端
+item.thaumicexploration:breadCore.name=法棍杖柄
+item.thaumicexploration:necroStaffCore.name=亡灵法师杖芯
+item.thaumicexploration:capSojourner.name=旅者杖端
+item.thaumicexploration:capSojournerInert.name=惰性旅者杖端
+item.thaumicexploration:capMechanist.name=机械师杖端
+item.thaumicexploration:capMechanistInert.name=惰性机械师杖端
 item.thaumicexploration:maskEvil.name=残暴面具
 item.thaumicexploration:bootsMeteor.name=流星之靴
 item.thaumicexploration:bootsComet.name=彗星之靴
-item.thaumicexploration:runicBootsMeteor.name=符文流星之靴
-item.thaumicexploration:runicBootsComet.name=符文彗星之靴
+item.thaumicexploration:runicBootsMeteor.name=「符文」流星之靴
+item.thaumicexploration:runicBootsComet.name=「符文」彗星之靴
 item.thaumicexploration:theCandle.name=蜡烛
 
-item.thaumicexploration:enhancedHelmetRunic.name=增强符文头巾
-item.thaumicexploration:enhancedChestplateRunic.name=增强符文胸甲
-item.thaumicexploration:enhancedLeggingsRunic.name=增强符文腿甲
-item.thaumicexploration:enhancedBootsRunic.name=增强符文之靴
+item.thaumicexploration:enhancedHelmetRunic.name=强化符文头巾
+item.thaumicexploration:enhancedChestplateRunic.name=强化符文胸甲
+item.thaumicexploration:enhancedLeggingsRunic.name=强化符文腿甲
+item.thaumicexploration:enhancedBootsRunic.name=强化符文之靴
 
 item.thaumicexploration:dreamcatcher.name=辟邪符
 item.thaumicexploration:ringTaint.name=腐化之环
@@ -43,7 +43,7 @@ item.thaumicexploration:discountRing:3.name=Aqua指环
 item.thaumicexploration:discountRing:4.name=Ordo指环
 item.thaumicexploration:discountRing:5.name=Perditio指环
 
-tc.aspect.Necromantic Energy=亡灵的力量
+tc.aspect.Necromantic Energy=亡灵能量
 
 ----Creative Tab----
 itemGroup.thaumicExploration=奇术探索
@@ -174,7 +174,7 @@ tile.thaumicexploration:autoSorter.name=自动分拣器
 ----Thaumonomicon Entries----
 te.researchPrefix=[TX]
 tc.research_category.TAINT=腐化技艺
-tc.research_category.NECROMANCY=死灵学
+tc.research_category.NECROMANCY=死灵术
 tc.research_category.TX=奇术探索
 
 --Oblivion Jar
@@ -215,9 +215,9 @@ te.tag.FLESHCURE=变废为宝
 te.text.FLESHCURE.1=给腐肉注入特定的要素，你发现这能使你移除腐肉中几乎所有的腐烂和毒害作用，使它变得更有用。<BR><BR>尽管这不是十分实用的，你相信它也能做出些绝妙的东西。
 
 --Brain Curing
-te.name.BRAINCURE=僵脑净化
+te.name.BRAINCURE=大脑净化
 te.tag.BRAINCURE=洗脑
-te.text.BRAINCURE.1=你意识到通过类似净化僵尸村民的过程，你可以将大脑僵尸化的过程逆转。这些净化的大脑有着高于僵尸之脑的智慧，所以你希望它们能在以后的创造中大显身手。<BR><BR>注意任何种类和时长的虚弱药水都可用。
+te.text.BRAINCURE.1=你发现，通过一种类似净化僵尸村民的过程，可以逆转僵尸化对大脑造成的影响。这些被治愈的大脑比病变的大脑表现出更高的智力水平，因此你希望它们能在未来的造物中派上用场。<BR><BR>注意，任何类型、任何时长的虚弱药水都有效。
 TO BE IMPLEMENTED: The brains also serve as a bait for zombified creatures, when dropped or placed on an arcane pedestal.
 
 --Think Tank
@@ -299,8 +299,8 @@ te.text.CAP_MECHANIST.1=广泛研究了节点，你意识到你已经到了除�
 
 --Wispy Dreamcatcher
 te.name.DREAMCATCHER=纤细的捕梦网
-te.tag.DREAMCATCHER=被过滤的想法
-te.text.DREAMCATCHER.1=他们说捕梦网（Asabikeshiinh，又称梦罟，源自北美印第安苏族的护身符，印第安小孩做恶梦时，父母会在床头挂上捕梦网）是为了驱走梦魇，不让他们到梦里。尽管腐化咒波污染并不是你精神上的构成，你认为或许可以用改造的捕梦网来应付这些咒波对肉体的不良影响。<BR><BR>当你把这个捕梦网放在工具栏时，有很大的几率会避免来自咒波或是腐化生物的伤害。尽管它并不能消除所有的伤害，它一定能让你在腐化之地的时候更安全些。
+te.tag.DREAMCATCHER=过滤思绪
+te.text.DREAMCATCHER.1=据说捕梦网能阻止噩梦侵入心智。虽然腐化或许并非源自你的精神，但你认为，或许可以用改良过的捕梦网来抵御腐化对身体造成的不良影响。<BR><BR>将这只捕梦网放在快捷栏中时，它有很大概率抵消来自腐化或腐化生物的伤害。尽管它无法抵消所有伤害，但无疑会让深入腐化之地的探险安全得多。
 
 --Talisman of Nourishment
 te.name.TALISMANFOOD=补给之符
@@ -310,17 +310,17 @@ te.text.TALISMANFOOD.1=在马拉松式的研究过程中，你常常需要停下
 --Disarming Enchantment
 te.name.ENCHDISARM=魔咒： 缴械
 te.tag.ENCHDISARM=卑劣手段
-te.text.ENCHDISARM.1=你做出了一个有小几率从生物手中打落武器的附魔。<BR><BR>该附魔能用于剑。附魔后，击打生物时有几率掉落它们所持的武器。这个附魔对其他玩家无效。附魔等级越高武器掉落几率越大。
+te.text.ENCHDISARM.1=你做出了一个有小几率从生物手中打落武器的魔咒。<BR><BR>该魔咒能用于剑。附魔后，击打生物时有几率掉落它们所持的武器。这个魔咒对其他玩家无效。魔咒等级越高武器掉落几率越大。
 
 --Binding Enchantment
 te.name.ENCHBINDING=魔咒： 束缚
 te.tag.ENCHBINDING=还想跑？
-te.text.ENCHBINDING.1=你做出了一个能封锁生物行动的附魔。<BR><BR>该附魔能用于剑。附魔1级的剑击打生物会暂时减缓它们的行动。用附魔2级的剑攻击末影人将会阻止它们的瞬间移动。击打苦力怕则会暂时使它们无法爆炸。
+te.text.ENCHBINDING.1=你做出了一个能封锁生物行动的魔咒。<BR><BR>该魔咒能用于剑。附魔1级的剑击打生物会暂时减缓它们的行动。用附魔2级的剑攻击末影人将会阻止它们的瞬间移动。击打苦力怕则会暂时使它们无法爆炸。
 
 --Night Vision Enchantment
 te.name.ENCHNIGHTVISION=魔咒： 夜视
 te.tag.ENCHNIGHTVISION=微光视力
-te.text.ENCHNIGHTVISION.1=你做出了一个能让你在黑暗中看见的附魔。<BR><BR>该附魔能用于头部装备。附魔后，穿戴者将能在微光条件下保有视力，就像使用了夜视药水一样。<BR><BR>§o 如果安装了§lEnderIO§r§o模组，就可以使用 “玄钢护甲夜视 ”热键来切换此功能。
+te.text.ENCHNIGHTVISION.1=你做出了一个能让你在黑暗中看见的魔咒。<BR><BR>该魔咒能用于头部装备。附魔后，穿戴者将能在微光条件下保有视力，就像使用了夜视药水一样。<BR><BR>§o 如果安装了§lEnderIO§r§o模组，就可以使用 “玄钢护甲夜视 ”热键来切换此功能。
 
 --Boots of the Meteor
 te.name.METEORBOOTS=流星之靴
@@ -349,7 +349,7 @@ te.tag.ROD_TRANSMUTATION=一个变为另一个
 te.text.ROD_TRANSMUTATION.1=研究元始符咒的性质时，你发现你能偶发地将一种Vis转化为另一种。你觉得这个性质用在大多数地方不太可靠，但如果给元始符咒注入某种材料，它就能作为一个有着独特属性的杖柄而使用。<BR><BR>当法杖中某种要素的Vis超过90%容量，它就会转化为其他形式的Vis，尽管比率低一些。<BR><BR>它还有比普通宏伟杖高的Vis储存容量，每种Vis75点。
 
 --Necro Wand
-te.name.ROD_NECROMANCER=亡灵杖柄
+te.name.ROD_NECROMANCER=亡灵法师杖柄
 te.tag.ROD_NECROMANCER=邪恶的Vis储存
 te.text.ROD_NECROMANCER.1=对你而言到处找节点补充法杖Vis是个麻烦事。为了解决这一问题，你制作了这一有效利用死亡能量的杖柄。<BR><BR>从死亡怪物残骸中收集的Vis宝珠能提供双倍的Vis，快速为法杖充能。不幸的是，用于注入的黑暗能量与其他形式的Vis相容性不佳。从节点或其他来源获取Vis时约有四分之一会损失。又因为该杖柄有相当于银树杖的储存容量，使得二选一成为了艰难的选项。
 

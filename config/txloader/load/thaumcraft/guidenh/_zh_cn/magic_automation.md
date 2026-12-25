@@ -164,7 +164,7 @@ NH 中每头牛的汲奶冷却为 2000 游戏刻,按正常速度约为 100 秒.�
 
 <ItemLink id="Thaumcraft:blockWoodenDevice:5" showIcon="left" />安装在<ItemLink id="Thaumcraft:blockWoodenDevice:4" showIcon="left" />的上方或下方,装入<ItemLink id="Thaumcraft:FocusExcavation" showIcon="left" />与镐后,可以由红石控制沿指定方向挖掘.
 
-采掘核心与镐的附魔会影响工作表现,镐的耐久则关系到能够持续工作的时间.产物从基座的输出口排出,也可以进入对应位置的容器；改变方向后,需要重新检查挖掘路线与输出位置.
+采掘核心与镐的魔咒会影响工作表现,镐的耐久则关系到能够持续工作的时间.产物从基座的输出口排出,也可以进入对应位置的容器；改变方向后,需要重新检查挖掘路线与输出位置.
 
 混沌(Perditio)源质或相应 Centi-Vis 可以提高钻探速度.使用时可以围绕需要开采的区域安排方向、工具和回收设施,Centi-Vis 供给则接入已有节点网络.
 

@@ -12,7 +12,7 @@ tb.rec.enchantments.vaporising=附魔了蒸发的武器杀死生物时，有几�
 #blocks
 tile.quicksilverBlock.name=水银块
 tile.quicksilverBrick.name=水银砖块
-tile.crystalBlock.name=水晶块
+tile.crystalBlock.name=魔晶块
 tile.crystalBlockfire.name=火之魔晶块
 tile.crystalBlockwater.name=水之魔晶块
 tile.crystalBlockearth.name=地之魔晶块
@@ -22,15 +22,15 @@ tile.crystalBlockentropy.name=混沌魔晶块
 tile.crystalBlockmixed.name=复相魔晶块
 tile.crystalBlocktainted.name=腐化魔晶块
 tile.salisMundusBlock.name=世界盐块
-tile.pyrofluid.name=魔力熔岩
-tile.thauminiteBlock.name=秘晶块
+tile.pyrofluid.name=炽焰流体
+tile.thauminiteBlock.name=奇晶块
 tile.eldritchArk.name=镶金黑曜石
-tile.ironGreatwood.name=复合框架宏伟之木
+tile.ironGreatwood.name=铁框架宏伟之木
 tile.plax.name=纤化麦作物
 tile.aurelia.name=灵气花
-tile.aureliaPetal.name=灵气花瓣
-tile.metalleat.name=金属草作物
-tile.lucrite.name=炼金草作物
+tile.aureliaPetal.name=灵气花花瓣
+tile.metalleat.name=金属麦作物
+tile.lucrite.name=贪金草作物
 tile.knose.name=神秘玫瑰
 tile.sweed.name=芦苇作物
 tile.lazullia.name=青金草作物
@@ -38,17 +38,17 @@ tile.rainbowCactus.name=彩虹仙人掌
 tile.redlonStem.name=红石瓜
 tile.ashroom.name=元始蘑菇
 tile.flaxium.name=咒波花
-tile.glieonia.name=荧光花作物
-tile.briar.name=治愈草
+tile.glieonia.name=荧粉花作物
+tile.briar.name=野蔷薇
 tile.tobacco.name=烟草作物
 tile.voidPlant.name=虚空植物作物
-tile.spike.name=钉
-tile.spikeiron.name=铁钉
-tile.spikethaumic.name=奇术钉
-tile.spikevoid.name=虚空钉
+tile.spike.name=尖刺
+tile.spikeiron.name=铁尖刺
+tile.spikethaumic.name=奇术尖刺
+tile.spikevoid.name=虚空尖刺
 tile.goldenOakSapling.name=黄金橡树树苗
 tile.goldenOakLeaves.name=黄金橡树树叶
-tile.cryingObsidian.name=尖叫黑曜石
+tile.cryingObsidian.name=泪蚀黑曜石
 tile.overchanter.name=超吟附魔台
 tile.TBoldCobblestone.name=远古圆石
 tile.TBoldGravel.name=远古沙砾
@@ -60,7 +60,7 @@ tile.TBoldDiamond.name=远古钻石块
 tile.TBoldGold.name=远古金块
 tile.TBoldLapis.name=远古青金石块
 tile.TBoldBricks.name=远古砖块
-tile.nodeManipulator.name=节点调节器
+tile.nodeManipulator.name=节点调制台
 
 tile.tb.slab..name=台阶
 tile.tb.slab.tile.TBoldLapis.name=远古青金石台阶
@@ -84,10 +84,10 @@ tile.tb.crystalslab.tainted.name=腐化魔晶台阶
 
 tile.thaumicRelocator.name=奇术移位器
 tile.tb.voidblock.name=虚空金属块
-tile.thaumicAnvil.name=奇金铁砧
-tile.thaumicAnvil.intact.name=奇金铁砧
-tile.thaumicAnvil.slightlyDamaged.name=轻微损坏的奇金铁砧
-tile.thaumicAnvil.veryDamaged.name=严重损坏的奇金铁砧
+tile.thaumicAnvil.name=奇金砧
+tile.thaumicAnvil.intact.name=奇金砧
+tile.thaumicAnvil.slightlyDamaged.name=轻微损坏的奇金砧
+tile.thaumicAnvil.veryDamaged.name=严重损坏的奇金砧
 tile.voidAnvil.name=虚空金属砧
 tile.voidAnvil.intact.name=虚空金属砧
 tile.voidAnvil.slightlyDamaged.name=轻微损坏的虚空金属砧
@@ -106,34 +106,34 @@ tile.enderPlanks.name=末影树木板
 
 #items
 item.resource.name=资源
-item.resourcenuggetthauminite.name=秘晶粒
-item.resourcethauminite.thauminite_ingot.name=秘晶锭
+item.resourcenuggetthauminite.name=奇晶粒
+item.resourcethauminite.thauminite_ingot.name=奇晶锭
 item.resourcethaumium_wand_core.name=奇金杖柄
 item.resourcevoid_wand_core.name=虚空杖柄
-item.resourceaurelia_petal.name=灵气花瓣
+item.resourceaurelia_petal.name=灵气花花瓣
 
-item.thauminiteAxe.name=秘晶斧
-item.thauminiteHoe.name=秘晶锄
-item.thauminiteShovel.name=秘晶锹
-item.thauminiteSword.name=秘晶剑
-item.thauminiteShears.name=秘晶剪刀
-item.thauminitePickaxe.name=秘晶镐
-item.thauminiteHelmet.name=秘晶头盔
-item.thauminiteChest.name=秘晶胸甲
-item.thauminiteLegs.name=秘晶护腿
-item.thauminiteBoots.name=秘晶靴
+item.thauminiteAxe.name=奇晶斧
+item.thauminiteHoe.name=奇晶锄
+item.thauminiteShovel.name=奇晶锹
+item.thauminiteSword.name=奇晶剑
+item.thauminiteShears.name=奇晶剪刀
+item.thauminitePickaxe.name=奇晶镐
+item.thauminiteHelmet.name=奇晶头盔
+item.thauminiteChest.name=奇晶胸甲
+item.thauminiteLegs.name=奇晶护腿
+item.thauminiteBoots.name=奇晶靴子
 
-item.resourcethauminite.wand_cap_thauminite.name=秘晶杖端
-item.resourcebriar_seedbag.name=治愈花种子囊
+item.resourcethauminite.wand_cap_thauminite.name=奇晶杖端
+item.resourcebriar_seedbag.name=野蔷薇种子囊
 item.resourcetobacco_leaves.name=烟草叶堆
-item.pyrofluidBucket.name=桶装魔力熔岩
-item.Wand.thauminite.cap=秘晶凸饰的
+item.pyrofluidBucket.name=桶装炽焰流体
+item.Wand.thauminite.cap=奇晶凸饰的
 item.Wand.tbthaumium.rod=奇术
 item.Wand.tbvoid.rod=虚空
 
-item.plaxSeeds.name=纤化种子
+item.plaxSeeds.name=纤化麦种子
 item.metalleatSeeds.name=金属种子
-item.lucriteSeeds.name=炼金种子
+item.lucriteSeeds.name=贪金草种子
 item.knoseSeed.name=神秘玫瑰芽
 item.knoseFragment..name=知识
 item.knoseFragment.fire.name=火之知识
@@ -147,8 +147,8 @@ item.knoseFragment.tainted.name=腐化知识
 item.sweedSeeds.name=芦苇种子
 item.lazulliaSeeds.name=青金种子
 item.redlonSeeds.name=红石瓜种子
-item.glieoniaSeed.name=荧光种子
-item.rosehipSyrup.name=玫瑰果浆
+item.glieoniaSeed.name=荧粉花种子
+item.rosehipSyrup.name=玫瑰果糖浆
 
 item.greatwoodPipe.name=宏伟之木烟斗
 item.silverwoodPipe.name=银树烟斗
@@ -156,10 +156,10 @@ item.tobacco.name=烟草堆
 item.tobacco.tobacco_pile.name=烟草堆
 item.tobacco.tobacco_eldritch.name=邪术烟草堆
 item.tobacco.tobacco_fighting.name=愤怒烟草堆
-item.tobacco.tobacco_hunger.name=饱和烟草堆
+item.tobacco.tobacco_hunger.name=饱腹烟草堆
 item.tobacco.tobacco_knowledge.name=睿智烟草堆
 item.tobacco.tobacco_mining.name=矿工烟草堆
-item.tobacco.tobacco_sanity.name=心净烟草堆
+item.tobacco.tobacco_sanity.name=舒缓烟草堆
 item.tobacco.tobacco_tainted.name=腐化烟草堆
 item.tobacco.tobacco_wispy.name=游灵烟草堆
 item.tobaccoSeeds.name=烟草种子
@@ -173,21 +173,21 @@ item.bloodyBoots.name=染血奇术使之靴
 
 item.concentratedTaint.name=浓缩腐化瓶
 item.activationFoci.name=法杖核心：激活
-item.fluxFoci.name=法杖核心：咒波净化
-item.drainFoci.name=法杖核心：蒸发
+item.fluxFoci.name=法杖核心：咒波洗涤器
+item.drainFoci.name=法杖核心：排液
 item.experienceFoci.name=法杖核心：经验
 
-item.nodeFoci..name=§e节点调节核心
-item.nodeFoci.speed.name=§e节点调节核心：速度
-item.nodeFoci.brightness.name=§e节点调节核心：明亮
-item.nodeFoci.destruction.name=§e节点调节核心：湮灭
-item.nodeFoci.efficiency.name=§e节点调节核心：效率
-item.nodeFoci.hunger.name=§e节点调节核心：饕餮
-item.nodeFoci.instability.name=§e节点调节核心：不稳定
-item.nodeFoci.purity.name=§e节点调节核心：纯净
-item.nodeFoci.sinister.name=§e节点调节核心：凶险
-item.nodeFoci.stability.name=§e节点调节核心：稳定
-item.nodeFoci.taint.name=§e节点调节核心：腐化
+item.nodeFoci..name=§e节点调制核心
+item.nodeFoci.speed.name=§e节点调制核心：速度
+item.nodeFoci.brightness.name=§e节点调制核心：明亮
+item.nodeFoci.destruction.name=§e节点调制核心：湮灭
+item.nodeFoci.efficiency.name=§e节点调制核心：效率
+item.nodeFoci.hunger.name=§e节点调制核心：饕餮
+item.nodeFoci.instability.name=§e节点调制核心：不稳定
+item.nodeFoci.purity.name=§e节点调制核心：纯净
+item.nodeFoci.sinister.name=§e节点调制核心：凶险
+item.nodeFoci.stability.name=§e节点调制核心：稳定
+item.nodeFoci.taint.name=§e节点调制核心：腐化
 
 item.tb.voidShears.name=虚空剪刀
 item.tb.voidFAS.name=虚空打火石
@@ -251,17 +251,17 @@ tc.research_name.TB.SMB=世界盐块
 tc.research_text.TB.SMB=让我们勇敢！
 tb.rec.smb.page.0=在学会如何复制世界盐之后，下一步就是如何把世界盐变成块。由于世界盐本身就是一堆粉末，因此把它做成块需要用额外的要素对其进行强化。你对这个方块除了强化注魔祭坛稳定性的用处之外的用处还不是很明了，但是你坚信你可以在今后的研究中有所发现。
 
-tc.research_name.TB.Thauminite=秘晶锭
+tc.research_name.TB.Thauminite=奇晶
 tc.research_text.TB.Thauminite=更好的冶金
 tb.rec.thauminite.page.0=奇术使总是在为他的材料寻找更好的替代品。你已经摆弄奇金有一阵子了……也许是时候更进一步了。也许是时候加以改进了。奇金可以通过加入更多的要素和一些Vitreus来进一步加工。然而，这种加工效率实在太低，还会造成一部分奇金损毁——而且你找不到解决这个问题的办法。这项工艺的结果是一种比奇金更好的新金属。它几乎和钻石一样坚硬，附魔能力也远比奇金好。它的魔法性也更强，可以用于一些奇金无法胜任的高级用途……
 
-tc.research_name.CAP_thauminite=秘晶杖端
-tc.research_text.CAP_thauminite=这里不需要注魔！
-tb.rec.capthauminite.page.0=奇术使总是在尽可能简单的方法内寻找最优解。你刚刚发现的秘晶金属功能性上与奇金类似，那么为什么不使用它制作一个法杖端呢？好吧，结果非常奇怪，这个杖端惰性太强而不能使用注魔的手段进行激活。然而，在制作杖端的时候加入额外的世界盐可以解决这一个问题。为此它需要更多的源质来合成。它们似乎比奇金杖端更为优秀，但你感觉它们的能力不仅仅如此……或许还有你未知的力量沉睡在其中？
+tc.research_name.CAP_thauminite=奇晶杖端
+tc.research_text.CAP_thauminite=这里可不用注魔！
+tb.rec.capthauminite.page.0=奇术使总是追求在不采取高阶手段的情况下得到尽可能好的结果。你刚解锁的那种金属——奇晶，作用与奇金相当，那为何不拿它来做杖端呢？然而结果颇为古怪：这些杖端太过惰性，无法被注魔唤醒。不过，在制作过程中加入更多世界盐似乎克服了这一问题。只是这样一来，制造杖端便需要更多源质。它们看起来比奇金杖端更好，但你总觉得其中似乎藏着些什么……也许它们还有更深的奥秘？
 
-tc.research_name.TB.Pyrofluid=魔力熔岩
-tc.research_text.TB.Pyrofluid=仅仅是一次快速的下界旅行
-tb.rec.pyrofluid.page.0=有时候奇术使仅仅想要一些下界的精华——烈焰粉。然而，下界十分炎热而且危险，因此许多奇术使不愿意进入下界。你发现了一种不进入下界而获得烈焰粉的方法——向一桶熔岩中注入Ignis源质与Praecantatio源质。这种注魔得到的魔法液体会失去它的流动能力并且会在世界中缓慢的结晶化。它完全结晶化之后，你可以收获一定随机数量的烈焰粉。值得注意的是，它仍和熔岩一样危险，你最好不要在其中游泳……
+tc.research_name.TB.Pyrofluid=烈火
+tc.research_text.TB.Pyrofluid=只是去下界走一趟
+tb.rec.pyrofluid.page.0=有时，奇术使只是想要一些下界精华——烈焰粉。然而下界炽热又危险，有些奇术使可能并不想去那里。你发现了一种无需冒险前往下界就能获得烈焰粉的方法：向一桶熔岩中注入一些Ignis与Praecantatio，便能制得一种失去蔓延能力的液体。它在世界中会缓慢晶化。完全晶化后，便可直接徒手采集，掉落数量随机的烈焰粉。注意，这种液体仍然和熔岩一样危险，可别在里面游泳……
 
 tc.research_name.ROD_tbthaumium=奇术杖柄
 tc.research_text.ROD_tbthaumium=当魔法遇到更多魔法！
@@ -273,7 +273,7 @@ tb.rec.voidRod.page.0=好吧，在你前往疯狂深渊的旅程之后，你发�
 
 tc.research_name.TB.Plax=纤化麦
 tc.research_text.TB.Plax=魔法丝线
-tb.rec.plax.page.0=有时一个奇术使仅仅是需要一些线来制作魔法蜡烛或者魔法衣物，如何使用这些线这并不重要。而且有时候奇术使仅仅是不愿意在无尽的夜晚与蜘蛛缠斗，或者不停的剪羊毛。应用你刚刚学会的植物和自然知识能够为你解决这个问题。最终你得到了一种奇怪的作物，名叫纤化麦，它有8个生长阶段，而且一旦成熟你就能获得3根线！它的特性与普通小麦相同，它也需要光，而且只能生长在耕地上。
+tb.rec.plax.page.0=有时，奇术使就是需要弄到一些线——用来做魔法蜡烛也好，魔法衣物也罢——用途其实没那么重要。而有时，奇术使只是不想为了线整夜整夜地和蜘蛛搏斗，也不想剪羊毛再拿去加工。你将刚学到的植物与自然知识加以运用，为自己解决了这个难题。结果便是一种奇特的作物，名为纤化麦；它会在耕地上经历8个生长阶段，完全成熟后可产出3根线！它的生长方式与普通小麦作物完全一样——同样需要光照，也只能种在耕地上。
 
 tc.research_name.TB.BasicPlants=奇术自然
 tc.research_text.TB.BasicPlants=当魔法遇到生命
@@ -294,132 +294,132 @@ tc.research_text.TB.RainbowCacti=抓住彩虹，品尝彩虹！
 tb.rec.rainCacti.page.0=魔法不总是严谨且符合逻辑的，毕竟它可是魔法。生命也是如此，它有许多形态：有时令人震惊，有时十分滑稽。好吧，你成功创造出一种植物，它几乎就是“滑稽”这个词的定义。这种植物就像普通仙人掌那样生长，必须种在沙子上，且能生长到三格高。然而，当被破坏时，只有当它是最后一个仙人掌时才会掉落自身，否则会掉落各种染料。然而，这些仙人掌无法生成特定种类的染料，比如骨粉和青金石。此外，相比其他染料，它更有可能掉落绿色染料。
 tb.rec.rainCacti.page.0.gt=魔法不总是严格而且富有逻辑性的，毕竟它是魔法。生命也遵循同样的法则——它也有很多种形态，有时候令人震惊，有时候十分滑稽。你创造出了一种植物，它几乎就是“滑稽”这个词的定义。它就像普通仙人掌那样生长，也就是必须种植在沙子上，它会生长到3格高。然而如果被破坏时，只有在它是最后一个仙人掌方块时才会掉落自身，否则会掉落各种染料。
 
-tc.research_name.TB.Metalleat=金属草
+tc.research_name.TB.Metalleat=金属麦
 tc.research_text.TB.Metalleat=铁有利于你的健康
 tb.rec.metalleat.page.0=有时候奇术使在处理矿石的时候需要Metallum源质，他会使用一个铁锭。有时候奇术使在制作物品的时候需要Metallum源质，他需要更多的铁锭。你终于找到了一个避免这个噩梦的方法。在坩埚中将一些Metallum源质，Victus源质注入小麦种子中，你终于创造出了一种新的植物。它会像普通小麦一样生长，但是在最后的阶段会变得粗糙和金属化。收获它们将会获得铁粒。然而，这个研究向你提出了更多的问题，你需要更加深入的研究……直到你意识到你不能用相同的方法获得奇金。
 
-tc.research_name.TB.Lucrite=炼金草
-tc.research_text.TB.Lucrite=贪婪是好事吗？
-tb.rec.lucrite.page.0=你进一步研究了金属草，然后用类似的方法给一个胡萝卜注入了Lucrum源质。结果你得到了一种非常奇怪的植物，它会像金属草那样生长，但是需要2倍的时间成熟。它也十分需要魔法的滋润，如果在泥土的下方没有足够的魔法能量，它将不会生长。世界盐块似乎刚刚适合这种状况。它接受骨粉的恩惠也十分挑剔，你需要使用7次骨粉才能让它从幼苗成熟。但是一旦它成熟你将会收获一些金粒。由于它仍然是一种胡萝卜，因此你也会在收获后得到一根。
+tc.research_name.TB.Lucrite=贪金草
+tc.research_text.TB.Lucrite=贪婪是好事？
+tb.rec.lucrite.page.0=你对金属麦进行了更深入的研究，发现可以通过给胡萝卜注魔Lucrum来培育出类似的作物。产物是一种非常奇怪的作物。它的运作方式与金属麦完全一样，但生长所需时间是其两倍。它也非常依赖魔法——如果下方土壤中没有足够强的魔法来源，它就会拒绝生长。那些世界盐方块似乎再合适不过了。它也能接受骨粉，但见效慢得多，需要7份骨粉才能催熟。不过，只要让它自然生长，它就会在枝上结出一些金粒。由于它本质上是胡萝卜，因此也可以从作物中收获一个胡萝卜。
 
 tc.research_name.TB.Aurelia=灵气花
 tc.research_text.TB.Aurelia=植物的长者
-tb.rec.aurelia.page.0=在所有的奇术研究中，一定有一种要素会让你因难以获得而恼怒不已，那就是Auram。在奇术物品的制作和使用中，它都是一种极其重要的要素，但为了获得Auram要素，奇术使往往需要破坏珍贵的灵气节点，或者冒险去下界猎杀游灵。然而你利用植物知识找到了一种无需做这些令人难过之事就能获得Auram要素的方法。
-tb.rec.aurelia.page.1=当这种植物沐浴在月光之下的时候，它会打开它的花瓣让月光进入，就像被月光所供养一样。然而由于世界中的空气，这样的事情仅仅会在满月发生。它会偶尔掉落它富含Auram源质的花瓣，让奇术使得以在它附近的地面上找到。但是，这种植物仅仅能用月光使之成长。
+tb.rec.aurelia.page.0=在你的奇术研究历程中，一直有一个要素格外难以获取——Auram。它在合成方面极具潜力，但想获得它，要么分解灵气节点，这并不妥当；要么深入下界猎杀游灵，这同样不算好办法。而你凭借植物学知识，找到了无需借助这些手段也能获取该要素的方法。
+tb.rec.aurelia.page.1=这种植物在月光下会展开花瓣，让月光洒入其中——它似乎以月光为食。不过，受这个世界空气的影响，只有在满月时才可能发生。它会不时脱落花瓣，可在花朵附近的地面上拾取。这些花瓣富含Auram源质。但只有当植物能够直接望见月亮时，才会从月光中汲取养分。
 
 tc.research_name.TB.Redlon=红石瓜
-tc.research_text.TB.Redlon=坚果中的魔法
-tb.rec.redlon.page.0=即便是奇术是魔法的艺术，而且与工业毫无关系，但是许多魔法设备却需要这种神奇的红色粉末来控制。实际上红石本身就已经充满魔力，更何况你想将它与一种植物融合在一起一样。然而，你还是让这种植物诞生了，它会像南瓜和西瓜一样但是会结出一个红石块。但是你懂得，它需要比南瓜和西瓜更长的多的时间结果。
+tc.research_text.TB.Redlon=浓缩魔法
+tb.rec.redlon.page.0=尽管奇术是一门魔法技艺，与工业毫无关联，但许多魔法装置其实都能由那种传说中的红色粉尘——红石来驱动或控制。说起来，红石本身似乎就相当蕴有魔法。那如果把它和植物结合起来呢？结果便是一种会像西瓜或南瓜一样，慢慢长出红石块的植物。不过，它所需的时间要比西瓜或南瓜长得多。
 
 tc.research_name.TB.Ashroom=元始蘑菇
-tc.research_text.TB.Ashroom=是喝醉了吗？
-tb.rec.ashroom.page.0=这些奇怪的蘑菇一直困扰着奇术使，它们到底是什么？它们为什么在魔法森林中有如此数量？他们到底有什么作用？你思考着，然后最终得到了答案。这些蘑菇似乎是一种巨大的要素储存库。谁对这些可怜的蘑菇做了这些事情仍然是一个迷，但是你成功的利用一个简单的坩埚魔法应用了它们的恢复能力。如果你种植了一棵新的元始蘑菇然后收获它们，它们将会把收集的要素球释放出来。
+tc.research_text.TB.Ashroom=它是不是已经有点上头了？
+tb.rec.ashroom.page.0=那些Vis菇已经困扰奇术使很久了。它们究竟是什么？为什么魔法森林里会有这么多？它们到底有什么用？你以为自己终于能回答这个问题了。看来这些Vis菇不过是个巨大的要素储存库……却没法把要素释放出来。究竟是谁对这些可怜的蘑菇下了手，仍不得而知，但你已通过一种非常简单的坩埚魔法恢复了它们的能力。只要让你的新元始蘑菇生长并收获，它们就会以元始要素球雨覆盖周围的一切！
 
 tc.research_name.TB.Flaxium=咒波花
-tc.research_text.TB.Flaxium=太多的污染！
-tb.rec.flaxium.page.0=这种植物十分有趣。你并没有创造出这种植物的想法，然而它已经出现在你的手里了。这种花会主动吸收周围空气中的咒波，一旦收集满咒波，它就会在它自身上方释放出一阵咒波瓦斯。你对于如何使用这种植物并没有很好的想法，但是它能吸收周围要素的能力看起来十分有趣，也许它能作为其他一些东西的基础？
+tc.research_text.TB.Flaxium=污染太多了！
+tb.rec.flaxium.page.0=这株植物看起来挺滑稽。你本来并没打算造出这种东西，但——算了，你已经站在这儿，手里还拿着它，现在再担心也未免太晚了。你创造出了一朵能主动吸收附近空气中咒波的花——然而咒波会立刻重新积聚起来——等它收集到足够的咒波后，就会以咒波瓦斯的形式从上方释放出去。你不确定这植物有什么用，但它从周围吸收要素的能力似乎很有意思，也许能作为某种更宏大造物的基础？……
 
-tc.research_name.TB.Glieonia=荧光花
-tc.research_text.TB.Glieonia=如何拼写这个名字？
-tb.rec.glieonia.page.0=奇术中最炫的是什么？飞行！好吧，那么第二炫呢？法杖核心？WOW，那么第三炫……挖掘核心？真的吗？我们在讨论闪耀之光好吗？！不论如何，闪耀之光是如此令人惊讶，它能放出闪耀的光芒，制作神奇的物品！但是，有一点……它需要荧石来制作……一个睿智的奇术使能够精妙的解决这个问题！你已经成功培育出一种植物，它在收获时会掉落2份荧石粉。有趣的是这种花并不发出任何光芒，即便是成长完全之后……为什么会这样？
+tc.research_name.TB.Glieonia=荧粉花
+tc.research_text.TB.Glieonia=这名字到底该怎么念啊
+tb.rec.glieonia.page.0=奇术里最棒的东西是什么？飞行！嗯，那第二棒的呢？结界核心？嗯，那第三棒的……采掘核心，真的假的？我们聊的是闪耀之光，好吗？真是的。总之，闪耀之光相当厉害——光芒耀眼，还会生成华丽的粒子，各种花哨效果一应俱全！不过嘛，有一点小麻烦：制作它需要荧石……聪明的奇术使当然能解决这个小小的不便！你已经成功培育出一种植物，等它完全成熟后会掉落2份荧石粉。有趣的是，这朵花即便完全长成，也完全不发出任何光亮……这会是为什么呢？
 
-tc.research_name.TB.Briar=治愈草
-tc.research_text.TB.Briar=一位自然的药剂师
-tb.rec.briar.page.0=植物因为它们的药用而广为人知。然而奇术使往往不是特别关心这个方面。但是你不同，你成功地将玫瑰灌木还原到它野生的状态，创造出了治愈草。治愈草是一种2格高的植物，而且生长十分迅速。一旦成熟，它的种子袋可以被收集为之后的应用打下基础。它可以和糖在奥术工作台总合成玫瑰果浆。它的作用类似于牛奶但是胜过牛奶。它可以堆叠到16个一组而且对奇术使的某些扭曲反应有效果。但是它对于某些纯粹的精神影响无能为力……
+tc.research_name.TB.Briar=野蔷薇
+tc.research_text.TB.Briar=天然药剂师
+tb.rec.briar.page.0=植物向来以药用价值著称。然而，奇术使往往对自然的这一面漠不关心。你却很在意。你成功将玫瑰丛还原为野生状态由此培育出了野蔷薇。野蔷薇是一种2格高的植物，生长得相当快。成熟后，可以采集其种子囊留待后用。在奥术工作台上将其与糖结合，可制成玫瑰果糖浆。该物品的效果类似更好的牛奶——最多可堆叠16个，且素以能帮助奇术使缓解部分扭曲效果而闻名。不过，它对某些纯粹的精神类效果不起作用……
 
-tc.research_name.TB.Tobacco=魔法雪茄
-tc.research_text.TB.Tobacco=100%生命安全！
-tb.rec.tobacco.page.0=有时候奇术使会想从魔法研究的精神污染中解放出来。他希望保持自己的神智清醒好让他能够专注于自己的工作。有一些奇术使选择去抽某种烟叶，但是这会损害奇术使的健康，甚至会切断他与魔法世界的链接。可是你不需要担心这些东西。你创造了一种拥有跟烟叶相同功能的植物。但是它是绝对对你无害！尽管你很确定你的植物是安全的，但是不幸的是除了你以外没有人能够复制它。
-tb.rec.tobacco.page.1=为了让奇术使好好休息你需要三种东西：一幢好的房子（你很确定你已经有了一个了），他的烟斗和一些烟草。为了制造一些烟草。奇术使需要碾碎一些植物的叶子——你应该需要一个研钵来完成这一步。你也会需要用上你的烟斗。但是你不想要那些简陋的烟斗对吧？你找到一个方法适当给宏伟之木木板注入魔力来制造一个完美的烟斗。由于烟斗有世界盐作为部件，这也会提升你的魔力亲和力。
-tb.rec.tobacco.page.2=在抽那些平常烟草的时候，奇术使不会有很大的收益。但是你的烟草就跟你的烟斗一样并不平凡。你在抽烟的时候有一定几率从临时扭曲中摆脱出来。你很确定你可以通过某种途径来让它更容易发生，但是你需要去寻找这个方法。但是在研究过程中你会消耗很多烟草。你抽烟的时候会默认使用你的第一个烟草袋，就跟射箭选择弓箭袋的时候一样。像你这样的奇术使肯定会抽出一些时间来抽烟的，生活不需要那么匆忙，不是么？
+tc.research_name.TB.Tobacco=魔法烟草
+tc.research_text.TB.Tobacco=100%健康无害！
+tb.rec.tobacco.page.0=有时，奇术使只是想从奇术带来的种种恐怖中歇一歇。他希望头脑清明，能专心处理手头的任务。据说有些奇术使会抽某种烟草，但那会严重损害奇术使的健康，甚至可能切断人类与魔法世界之间的联系。你不需要那种东西。你成功培育出了一种植物，用起来和烟草一样，却对你的健康完全无害！遗憾的是，你确信自己的这种植物是唯一安全的，除你之外没人能复刻它。算了，这样也好。
+tb.rec.tobacco.page.1=要好好休息，像你这样的奇术使需要三样东西：一栋舒适的房子——你应该已经有一栋了，自己的烟斗，以及一些烟草。要正确制作烟草，奇术使得把这种植物的叶子磨碎，这大概需要用到杵与臼。你还会需要自己的烟斗，但你肯定不想要那些凡俗的烟斗，对吧？你发现了一种给宏伟之木木板注入魔法的恰当方法，能做出一支完美的烟斗。由于成分之一是世界盐，它还有助于维持你的魔法联系。
+tb.rec.tobacco.page.2=抽那些凡俗烟草时，奇术使得不到多少好处。但是你的烟草就跟你的烟斗一样并不平凡。随意抽上几口时，你有一小概率摆脱一些临时扭曲。你确信自己还能用烟草做些文章，让它更有效，只是还没想明白到底该做什么。这个过程中烟草会被消耗掉。烟斗会选用奇术使口袋里的第一份烟草，就像弓会挑选要射出的箭一样。像你这样的奇术使抽烟也会花上一点时间——急什么呢？
 
 tc.research_name.TB.Tobacco.Eldritch=邪术烟草
-tc.research_text.TB.Tobacco.Eldritch=令人毛骨悚然的毒药
-tb.rec.etobacco.page.0=你找到一种方法来给普通的烟草粉末灌注邪术能量。你得到的烟草可能并不是无害的，但是，一个奇术使是不是应该来吸这种烟草来保持一段时间的残忍无情呢？在这种状态下的奇术使不应该盯着活物。尽管几率很低，但是你可能会吸引某些“怪异生物”的注意。值得注意的是，这种烟草可能引起精神问题！
+tc.research_text.TB.Tobacco.Eldritch=诡异的气体
+tb.rec.etobacco.page.0=你发现了一种向普通烟草粉末注入些许邪术能量的方法。不过，这东西抽起来未必安全：若奇术使吸食了这种烟草，他的视野会在一段时间内变得阴森可怖。产生这种视野的奇术使不应注视任何生物。这么做有可能引来“邪术”存在的注意，不过概率很低。这种烟草还可能引发理智问题！
 
 tc.research_name.TB.Tobacco.Wispy=游灵烟草
-tc.research_text.TB.Tobacco.Wispy=这是生命的火花！好吧，是烟雾……
-tb.rec.wtobacco.page.0=如果你往烟草中注入更多魔法会发生什么？这是个有趣的问题，但答案要迷人得多！你发现了一种正确地将一些魔法注入烟草的方法。结果看起来抽起来相当安全——它本身似乎并没有什么负面影响。然而，当你抽这种烟草时，一个微小的生命体会从你的烟斗里冒出来——游灵。它看起来还相当愤怒——你认为那是因为游灵不喜欢封闭空间。又或许是因为烟？
+tc.research_text.TB.Tobacco.Wispy=生命的火花……不过我猜更像是烟雾……
+tb.rec.wtobacco.page.0=如果往烟草里注入更多魔法，会发生什么呢？这倒是个有趣的问题，但答案要迷人得多！你已经找到了一种能把魔法妥善注入烟草的方法。产物看起来抽起来相当安全——本身似乎并不带有什么负面效果。然而，一旦你吸食这种烟草，一个微小的生命体就会从烟斗里蹦出来——一只游灵。它看上去还挺愤怒——你觉得这是因为游灵不喜欢封闭空间。又或许，是烟雾惹的祸？
 
 tc.research_name.TB.Tobacco.Angry=愤怒烟草
-tc.research_text.TB.Tobacco.Angry=它想要抵抗！
-tb.rec.atobacco.page.0=你很久以前就听说过某个狂怒的战士，他会在每个战役之前吸一口烟草。他是一个非常可怕的战士，他感受不到没有痛苦，用无尽的愤怒撕碎了他的敌人。然而他已经失踪很久了，但是谁又知道狂怒之中的秘密呢？你发现了一种方法将合适的魔法与烟草结合，得到了他狂怒的一丝。在战斗之前抽一口，你将会像他一样撕碎你的敌人！
+tc.research_text.TB.Tobacco.Angry=它想打上一架！
+tb.rec.atobacco.page.0=你早就听说过某种狂怒战士，他们会在每场战斗前抽烟。那是一群极其可怕的战士——无痛无觉、怒不可遏，把敌人撕成碎片。他们早已消逝，但他们战斗狂怒的秘密呢？你已找到了一种方法，能将所需的魔法注入烟草，从中获得他们的一丝狂怒。战斗前抽上这种烟草——你也会像那些战士一样，把敌人撕成碎片！
 
 tc.research_name.TB.Tobacco.Mining=矿工烟草
-tc.research_text.TB.Tobacco.Mining=不可思议的速度
-tb.rec.mtobacco.page.0=你听说过在东方的神话里，一有种植物能够让吸食者获得力量，甚至能够让他们能够在几秒内赤手空拳击碎一块石头。也许在几秒内赤手空拳击碎一块石头是不可能的，但是你创造出了一种烟草，能够帮助你挖掘。在你挖矿前抽一口这种烟草，你的挖矿速度会得到有效提高。需要注意的是这个效果会慢慢地消退。
+tc.research_text.TB.Tobacco.Mining=魔法般迅速
+tb.rec.mtobacco.page.0=你曾听闻某些传说中的草药，能让吸食者获得惊人的力量，甚至能赤手空拳在几秒内击碎石头！那是东方的古老传说。一瞬间挖碎石头或许不可能，但你成功研制出了一种烟草，至少能帮上日常采矿的忙。下矿前抽上一口，你开采石头和矿石的速度就会比平常快得多。当然，这效果过一阵子也会消退。
 
 tc.research_name.TB.Tobacco.Wisdom=睿智烟草
-tc.research_text.TB.Tobacco.Wisdom=智慧隐藏在灰烬之中
-tb.rec.witobacco.page.0=你已经超越了那些休闲性质的烟草了。给你的烟草注入一些知识肯定是个很好的主意！你创造出了一种烟草，它可以在你吸食的时候给你提供无比精明的头脑。尽管这个效果只会持续几秒钟，但是这已经足够让你有一两个惊人的发现了。但是你很害怕你也会看到一些不可名状的恐怖，甚至会腐蚀你的精神……不过，风险越大利益越大，不是么？
+tc.research_text.TB.Tobacco.Wisdom=藏于灰烬中的知识
+tb.rec.witobacco.page.0=你已经超越了烟草令人放松的特性。给烟草注入知识无疑是个绝妙的主意——你成功制出了一种烟草，吸下后便能让头脑变得异常清明。效果仅持续一瞬，但已足够让你做出一两项惊人的发现。不过，你也担心自己或许会在其中看见某些可怕的东西，进而腐蚀心智……嗯，风浪越大鱼越大，对吧？
 
 tc.research_name.TB.Tobacco.Tainted=腐化烟草
-tc.research_text.TB.Tobacco.Tainted=精神污染
-tb.rec.ttobacco.page.0=你甚至并不是十分确定为何你会发现它。但是。现在你可以给你的烟草注入腐化，永久改变它。这将导致每一个吸食它的人的精神都被腐化侵蚀，然后所有来自黑暗的恐惧会充斥他们的脑海。但是这又什么用呢？腐化的碎片也会在吸食者的烟斗上留下一个小小的印记。你对于腐化会如何影响其他事物，比如银树，很感兴趣……虽然你感觉到这不会有什么好事情发生。
+tc.research_text.TB.Tobacco.Tainted=扭曲心智
+tb.rec.ttobacco.page.0=你也不太确定自己为什么会发明这个。诚然，现在你可以把腐化注入烟草中，永久改变它，让任何吸食它的人心智都被腐化侵蚀，黑暗中的种种恐怖景象都会浮现在他脑海里——可这到底有什么用呢？腐化碎屑还会在吸食者的烟斗上留下细微痕迹。你很想知道这会对银树之类的东西产生怎样的影响……不过大概不会是什么好事。
 
-tc.research_name.TB.Tobacco.Saturating=饱食烟草
-tc.research_text.TB.Tobacco.Saturating=抽烟=吃饭
-tb.rec.stobacco.page.0=你找到了一个方法来让你不感觉饿了。吸食注入了一些种子和一些原始要素的烟草会让你的大脑认为你的身体已经吃饱了。你可能会觉得不吃食物是一件挺危险的事，但是在紧急关头它可能会帮助你撑得更久一些。但是这也会给你的身体带来负面影响，所以你也要小心地使用它。
+tc.research_name.TB.Tobacco.Saturating=饱腹烟草
+tc.research_text.TB.Tobacco.Saturating=烟雾 = 食物
+tb.rec.stobacco.page.0=你找到了一种抑制饥饿的方法。在烟草中加入种子和一些元始要素后吸食，能欺骗大脑，让它以为身体已经饱餐一顿。不难猜到，这相当危险，因为身体并没有获得食物；但若是处境太过艰难，这或许能帮你撑上一阵。不过，它也可能对身体造成一些负面影响，所以最好还是小心为上。
 
-tc.research_name.TB.Tobacco.Sanity=心净烟草
-tc.research_text.TB.Tobacco.Sanity=这就是医生想要的
-tb.rec.satobacco.page.0=尽管大部分奇术使都会用不同的烟草来“放松”，但是你并不需要那种放松。你觉得那些人都是二货，因为他们继续抽烟的话他们很快就会对魔法研究松懈下来。但是你的精神可能需要从扭曲中解放出来。虽然那些普通的烟草也能达到这个效果，但是你可以做得更好不是么？你创造了一种完美的烟草，它能够安抚你的神经并且移除临时扭曲。
+tc.research_name.TB.Tobacco.Sanity=舒缓烟草
+tc.research_text.TB.Tobacco.Sanity=正合医嘱
+tb.rec.satobacco.page.0=嗯，大多数奇术使都会用不同的熏草来“放松”。你不需要那种放松，不需要。他们都是蠢货，再这么下去很快就会失去自己的魔力！不过，你的心智或许确实需要从扭曲中缓一缓。当然，普通烟草也能起效，但你能做得更好，不是吗？……你研制出了一种完美的烟草，既能安定神经，又能清除临时扭曲。
 
 tc.research_name.TB.SilverwoodPipe=银树烟斗
-tc.research_text.TB.SilverwoodPipe=被净化了的烟
-tb.rec.silverPipe.page.0=你所创造的大部分烟草都是安全的，但不是所有烟草都是如此。你认为唯一的解决方法就是去弄一个更好的烟斗。银树是一个很完美的材料，尽管它并不像宏伟之木那样常见，过程也比奥术加工要复杂得多，但是这并不妨碍银树烟斗成为一个更好的选择。它能够抵消你的烟草的大部分负面效果，而那些没有负面效果的烟草则会获得额外的正面效果加强。
+tc.research_text.TB.SilverwoodPipe=净化烟雾
+tb.rec.silverPipe.page.0=你所创造的大多数烟草都是安全的，但并非全部如此。你认为，唯一的解决办法就是弄到一支更好的烟斗。银树或许正适合这个用途。不过，它可不像宏伟之木那样寻常，需要远比单纯奥术合成复杂得多的工序。银树烟斗是更好的烟斗——它能抵消烟草上的大多数负面效果；而一旦烟草不再带有负面效果，反而会获得额外的正面效果。
 
 tc.research_name.TB.VoidSeed=虚空植物种子
-tc.research_text.TB.VoidSeed=这次是来真的
-tb.rec.voidSeed.page.0=这些虚空植物种子是用正常的种子注入一些Alienis源质与Tenebrae源质得到的。然而，你注入了过多的魔力导致这些种子失去了生长点能力。但是你可以使用刚刚获得的植物知识使它们重现生机。给虚空植物种子注入一些植物生命，你成功地将这些种子的生长能力带回来了。 
+tc.research_text.TB.VoidSeed=这次是真的
+tb.rec.voidSeed.page.0=虚空种子是通过向普通种子注入大量Alienis和Tenebrae注魔制成的。然而，种子本身失去了生长能力——你注魔过头了。不过，利用你刚学到的植物知识，也许能让这颗种子重获生机！通过向虚空种子注入各种植物生命，你成功让这颗可怜的种子重新获得了生长能力。
 
-tc.research_name.TB.Spike.Iron=铁钉
+tc.research_name.TB.Spike.Iron=铁尖刺
 tc.research_text.TB.Spike.Iron=疼！
-tb.rec.spikeIron.page.0=大多数时候奇术使只是想安静地独自进行研究，然而僵尸们并不这么听话。当然，门有时候已经足够了，但是有些奇术使还想给它们一些教训。很遗憾奇术并没有提供一种被动的方法杀死敌人……然而你成功的创造出了一种方块，它能够伤害任何站在它上方的生物，但是它同样会撕碎生物的掉落物。也许以后会有解决这个问题的方法……奇术使会发现当钉子杀死生物之后，会被它们的血污所覆盖，要清除这些血污你需要使用附魔布匹来擦拭钉子。当然，附魔布匹会被血污弄脏，但是你可以把它放进坩埚进行清洁。
+tb.rec.spikeIron.page.0=有时候，奇术使只想安静地研究自己的课题。平和、独处，背后没有僵尸来打扰。当然，有时一扇门就足够了。但有时候，奇术使也想让那些蠢货吃点苦头。可惜奇术并没有提供被动击杀敌人的方法……真的没有吗？你成功创造了一种方块，任何踩上去的生物都会受到伤害。不过，它也会撕碎那些蠢货掉落的物品。或许有办法解决这个问题……奇术使还可能注意到，击杀生物后，尖刺上会沾满鲜血。要擦掉血迹，需要对尖刺使用附魔布匹。布匹会染上血，但可以在坩埚中洗净。
 
-tc.research_name.TB.Spike.Thaumic=奇术钉
-tc.research_text.TB.Spike.Thaumic=魔法分解
-tb.rec.spikeThaumic.page.0=你已经成功使用奇金这种奇术金属改进了你的钉子。这些新钉子更加锋利，会更快的杀死站在它上方的蠢蛋。它们摧毁敌人时也会更加小心，并不会摧毁敌人的掉落物。它们也会对红石信号产生反应，因此它们在有红石信号时并不会伤害任何人。
+tc.research_name.TB.Spike.Thaumic=奇术尖刺
+tc.research_text.TB.Spike.Thaumic=魔法毁灭
+tb.rec.spikeThaumic.page.0=你已成功用那种奇术金属——奇金改良了尖刺。这些新尖刺更加锋利，能比普通铁尖刺更快地刺死踩上去的蠢货。它们在伤害敌人时也更有分寸——不会损毁物品。此外，它们对红石信号很敏感，因此一旦被红石供能，就不会对任何人造成伤害。
 
-tc.research_name.TB.Spike.Void=虚空钉
-tc.research_text.TB.Spike.Void=它们冷酷而且残忍
-tb.rec.spikeVoid.page.0=你成功的将那从黑暗中制作出的奇怪金属应用到了你的钉子上。这些钉子变得极度危险，甚至可以瞬间杀死任何它们上方的生物。它们也像奇术钉一样不会摧毁掉落物，相同的红石信号敏感性。但是钉子会更加精准的摧毁它们的敌人，因此会像你亲手杀死它们一样掉落经验和要素球。由于钉子是由虚空金属制成，因此它们并不会伤害被虚空金属所保护的生物。
+tc.research_name.TB.Spike.Void=虚空尖刺
+tc.research_text.TB.Spike.Void=冰冷而血腥
+tb.rec.spikeVoid.page.0=你成功将那种由黑暗铸成的奇异金属的知识运用到了尖刺上。制成的尖刺极其危险——几乎能瞬间杀死踩上去的任何生物。和奇术尖刺一样，它们也不会销毁物品。它们对红石的反应也与奇术尖刺相同。不过，它们执行起职责来要精准得多，因此就像是被你亲手击杀一样，敌人会掉落经验和要素。然而，这些尖刺无法伤害虚空金属，因为它们正是由虚空金属制成的……
 
 tc.research_name.TB.BloodyRobes=血腥奇术使法袍
-tc.research_text.TB.BloodyRobes=血玫瑰正在绽放
-tb.rec.bloodyRobes.page.0=你不太确定这是个好主意，但你发现，染血附魔布匹并不会失去它的特性，因此可以用作护甲材料。奇怪的是，尽管布匹上只有极少量的血，长袍却闪耀着红光。也许其中涉及某种魔法？不管这个了。但不知为何，你感觉这件血腥法袍比奇术使的要稍微强大一些。其他奇术使一直在好奇这些闪亮的新长袍是用什么做的，但你成功守住了你的血腥秘密……
+tc.research_text.TB.BloodyRobes=红玫瑰绽放
+tb.rec.bloodyRobes.page.0=你不太确定这是个好主意，但你发现，染血并不会使附魔布匹失去它的特性，因此可以用作护甲材料。奇怪的是，尽管布匹只掺了极少量血液，制成的法袍却泛着鲜红的光泽。也许其中多少有些魔法的作用？不管这个了。总之，不知为何，穿上这身血色法袍时，你总觉得比穿着奇术使法袍更有力量一些。其他奇术使一直在琢磨这身亮眼的新长袍究竟是用什么做的，而你成功守住了自己血腥的秘密……
 
-tc.research_name.TB.Foci.Drain=法杖核心：蒸发
-tc.research_text.TB.Foci.Drain=把水蒸干！
-tb.rec.drainFoci.page.0=有时候奇术使想在海底的美丽的水晶宫§m的菠萝§r中生活。然而在水中建设是一个令人头疼的事……直到现在。这个法杖核心会很好的解决这个问题！它会摧毁奇术使看见的水方块并且可以阻止旁边水方块的流动！另一方面，它很适合在水中打隧道！然而，魔法只能在水中作用一段时间，水最终还是会回到正常的流动状态。它也可以让方块被放置在不流动的水的旁边。
-tb.rec.drainFoci.page.1=<LINE>§l          晶化升级 §r<LINE>在等级3时可以使用。这个升级可以使得蒸发核心可以在摧毁水方块时有40%的概率掉落水之晶化源质。这个源质有10%的概率因咒波（即魔法污染）而带有毒性，从而变成Venenum要素。
-tb.rec.drainFoci.page.2=<LINE>§l          下界升级 §r<LINE>在等级3时可以使用。这个升级可以使得核心可以像摧毁水方块一样摧毁熔岩。摧毁熔岩时可以让被摧毁熔岩方块周围的熔岩停止流动。和水一样，被停止的熔岩流动会在一段时间之后恢复。这时候核心仍然也可以摧毁水方块。摧毁熔岩方块会额外消耗3点§c§lIgnis§r§0源质。节俭升级也会影响Ignis的消耗。
+tc.research_name.TB.Foci.Drain=法杖核心：排液
+tc.research_text.TB.Foci.Drain=愿水退散，赐予你清净！
+tb.rec.drainFoci.page.0=有时，奇术使想住在海底，§m守着他的菠萝§r待在漂亮的水下穹顶里。然而，在水下建造简直痛苦不堪……直到现在。这枚法杖核心将解决这个问题！它能摧毁奇术使所注视的水方块，而不会让周围的水方块流动起来。换句话说，它非常适合用来在水中开凿隧道！不过，魔法只能束缚水流一段时间，水最终还是会恢复正常的流动状态。若在不流动的水方块旁放置方块，水也会立刻恢复流动。
+tb.rec.drainFoci.page.1=<LINE>§l          水相升级 §r<LINE>在等级3时可用。此升级会让被摧毁的水有40%的概率掉落晶化源质。另有10%的概率，源质会因魔法污染（也就是咒波）而受到污染，转化为Venenum要素。
+tb.rec.drainFoci.page.2=<LINE>§l          下界升级§r<LINE>在等级3时可用。此升级可让该核心不仅能摧毁水，也能摧毁熔岩。被摧毁的熔岩同样会使其附近所有熔岩停止流动。和水一样，熔岩过一段时间后也会重新流动。该核心仍可摧毁水。摧毁熔岩会额外消耗3点§c§lIgnis§r§0源质。节俭升级同样会影响Ignis的消耗。
 
 tc.research_name.TB.Foci.Experience=法杖核心：经验
-tc.research_text.TB.Foci.Experience=经验永远不够
-tb.rec.expFoci.page.0=平常的奇术使附魔的时候要么使用他自己的经验值进行掷骰子，要么使用注魔祭坛来控制这个过程。但是不论使用哪种方法，经验都是必需品。最高效的收集经验的方法是……杀掉怪物？挖矿？你认为奇术需要提供一些其他的东西，它更加“魔法”。那就是这个了！使用这个核心破坏方块时，这个方块会掉落平常2倍的经验！如果破坏平常并不掉落经验的方块时，这个核心会让它掉落基于瑰宝附魔等级的经验值。
-tb.rec.expFoci.page.1=<LINE>§l          分解升级 §r<LINE>在等级3和等级5时可用。这个升级可以让核心把活着的物体分解为经验，经验的多少取决于生物的生命值。要素的消耗同样也取决于生物的生命值。值得注意的是被分解的生物同样会有常规掉落。<BR>§l等级II§r分解生物的消耗减半。<BR>§l与 §6蒸发§0§l 升级不兼容。§r
-tb.rec.expFoci.page.2=<LINE>§l          蒸发升级 §r<LINE>在等级3和等级5时可用。这个升级可以使摧毁的方块也掉落一些晶化源质，晶化源质的类型取决于方块所蕴含的要素，掉落的概率为50%。然而在分解一些含有非常多源质的贵重方块时却不会掉落任何晶化源质。 <BR>§l等级II§r使得到晶化源质的概率提升到100%<BR>§l与 §6分解§0§l 升级不兼容。§r
+tc.research_text.TB.Foci.Experience=经验永远不嫌多
+tb.rec.expFoci.page.0=对寻常奇术使而言，附魔的方式不外乎两种：用自己的生命精华掷骰子，或借助注魔矩阵来掌控过程。无论哪种方式，都需要一些生命精华。收集它的最高效方式是……击杀生物？挖矿？你大概会觉得，奇术总该提供点更“魔法”的办法。那就是这个了。这枚核心会瞬间破坏所指向的方块，为奇术使提供该方块通常掉落经验的两倍！通常不提供经验的方块也会依据核心的效能等级掉落一些经验。
+tb.rec.expFoci.page.1=<LINE>§l          分解升级 §r<LINE>在等级3和等级5时可用。此升级可让奇术使依据生物当前的生命值，瞬间将任意活体分解为经验。源质消耗同样取决于该生物的生命值。注意，被分解的生物仍会照常掉落常规物品和经验。<BR>§l等级 II§r减半分解生物的源质消耗。<BR>§l与§6蒸发§0§l升级冲突！§r
+tb.rec.expFoci.page.2=<LINE>§l          蒸发升级 §r<LINE>在等级3和等级5时可用。此升级会让被摧毁的方块依据其要素额外掉落一些晶化源质。掉落概率为50%。某些源质极为丰富的方块不会掉落。<BR>§l等级 II§r将获得晶化源质的概率提升到100%<BR>§l与§6分解§0§l升级冲突！§r
 
-tc.research_name.TB.Foci.Flux=法杖核心：咒波净化
-tc.research_text.TB.Foci.Flux=一次魔法扫除
-tb.rec.fluxFoci.page.0=清除咒波是很好的，但是它们仍然需要加强控制。你考虑是不是能在你的法杖顶端粘上一个……好吧，这并不容易，但是这并不是不可能！这个核心会清除你所见到的咒波污染。对！就是这么简单！
-tb.rec.fluxFoci.page.1=<LINE>§l          扭曲升级 §r<LINE>在等级3时可用。这个升级会扭曲使用者的心灵，每次清除咒波方块时都会让使用者增加一些临时扭曲。<BR>§l与 §6结晶§0§l 升级不兼容。§r
-tb.rec.fluxFoci.page.2=<LINE>§l          平静升级 §r<LINE>§6扭曲§0升级存在时在等级5可用。这个升级可以清除§6扭曲§0升级的负面效果。它会让使用者的心灵平静。每次清除咒波方块时都可以清除一些临时扭曲，并且会偶尔清除一些常规扭曲。<BR>§l与 §6结晶§0§l 升级不兼容。§r
-tb.rec.fluxFoci.page.3=<LINE>§l          结晶升级 §r<LINE>在等级3和等级5时可用。这个升级会在清除咒波方块时会掉落一些Potentia晶化源质。<BR>§l等级II§r咒波方块会掉落随机种类的晶化源质而不是Potentia晶化源质。<BR>§l与 §6扭曲§0§l 和 §6平静§0§l 升级不兼容。§r
+tc.research_name.TB.Foci.Flux=法杖核心：咒波洗涤器
+tc.research_text.TB.Foci.Flux=一把魔法扫帚
+tb.rec.fluxFoci.page.0=咒波洗涤器固然好用，但还需要更……可控一些。你琢磨着能不能把它装到法杖顶上……嗯，事情没那么简单，但确实可行！这个核心会清除奇术使所注视的咒波方块。没错，就是这么简单。
+tb.rec.fluxFoci.page.1=<LINE>§l          扭曲升级 §r<LINE>在等级3时可用。此升级会扭曲核心使用者的心智，因此每清除一个咒波方块都会增加一些临时扭曲。<BR>§l与§6结晶§0§l升级冲突！§r
+tb.rec.fluxFoci.page.2=<LINE>§l          平静升级 §r<LINE>§6扭曲§0升级存在时，在等级5可用。此升级会抵消§6扭曲§0升级的效果。它会安抚核心使用者的心智，因此每清除一个咒波方块都会移除一些临时扭曲，偶尔还会移除一些常规扭曲。<BR>§l与§6结晶§0§l升级冲突！§r
+tb.rec.fluxFoci.page.3=<LINE>§l          结晶升级 §r<LINE>在等级3和等级5时可用。此升级会让被移除的咒波方块额外掉落一些Potentia晶化源质。<BR>§l等级 II§r使得咒波方块改为掉落一份随机晶化源质，而非Potentia晶化源质。<BR>§l与§6扭曲§0§l和§6平静§0§l升级冲突！§r
 
 tc.research_name.TB.Foci.Activation=法杖核心：激活
-tc.research_text.TB.Foci.Activation=远程连接
-tb.rec.actFoci.page.0=当你研究了镜子传送物品的能力之后，你通过逻辑向前推进——如果镜子能够传送简单的力量和图像呢？然而，这并不简单，因此你需要制作一个法杖核心来解决这个问题。这个法杖核心的工作原理十分简单——奇术使需要使用它潜行右击需要的方块位置，然后这个坐标会被记录在核心中。之后你只需要简单右击储存的坐标你就会回到那里了！然而这个距离限制在32以内。一些不寻常的物品也会因为太重而并不能产生互动，因此并不能让它们离开奇术使太远。
-tb.rec.actFoci.page.1=<LINE>§l           能效升级 §r<LINE>所有等级可用。这个升级会增加核心10距离的限制。但是并不会在未加载的区块中生效！
+tc.research_text.TB.Foci.Activation=远程访问
+tb.rec.actFoci.page.0=嗯，在你研究了镜子搬运物品的能力之后，顺理成章地继续深入也不奇怪——要是镜子也能传递简单的力与影像呢？可惜事情没那么简单，你不得不把自己卷进这堆乱七八糟的东西里，做出一枚法杖核心。这枚法杖核心用起来相当简单：装备到法杖上后，奇术使只需按住Shift右键点击目标方块位置，就会将其记录到法杖中。之后只需右键点击，便会对已记录的位置执行一次右键点击。不过，作用距离限制为32格。某些普通容器对于所传递的力而言也过于沉重，若离奇术使太远，也可能无法与其交互。
+tb.rec.actFoci.page.1=<LINE>§l           能效升级 §r<LINE>所有等级均可用。此升级会将交互距离增加10格。在未加载的区块中无效！
 
 tc.research_name.TB.AdvAlc=奇金炼金炉
-tc.research_text.TB.AdvAlc=让火焰更旺盛一些吧
-tb.rec.advAlc.page.0=你对炼金炉的速度已经忍无可忍了。你相信一定有一种方法可以让这该死的东西提高效率！当然，接上更多的风箱可能有帮助，但是那也只是杯水车薪。如果你能用风之魔力来操控炉火边的风箱会怎么样呢？结果炉子急剧升温，很快就熔成了一堆没用的破烂。但是你成功使用奇金提高了炉子的抗热性！结果你得到了一个功能和普通炼金炉一样的炉子，但它有2倍的速度！不过，加速仅在炉子使用源动之焰作为燃料时才能实现。它还可以接上风箱来进一步提升它的速度。
+tc.research_text.TB.AdvAlc=让火焰更旺一些吧
+tb.rec.advAlc.page.0=你对炼金炉的速度烦透了。总得有办法让这破玩意儿快一点吧！当然，接上更多风箱是有用……但也就快那么一丁点。不过，要是能用Aer直接在炉火旁驱动那些风箱呢？问题是，炉子烧得太旺，很快就会变成一堆没用的熔毁废料。好在，你已经设法用奇金让炉子更耐高温了！成果就是一台运作方式和普通炼金炉完全一样、但速度为2倍的炉子！不过，只有在炉子以源动之焰为燃料时才能实现。也可以接上风箱来进一步提升速度。
 
-tc.research_name.TB.CryingObs=尖叫黑曜石
+tc.research_name.TB.CryingObs=泪蚀黑曜石
 tc.research_text.TB.CryingObs=永远不会实现
-tb.rec.cryingObs.page.0=一个奇术使应该重生在他睡过的床边吗？床是不可信赖的——它们会着火，而且“你只能在晚上入睡”，“你现在不能睡觉，周围有怪物在游荡”，或者甚至“这个床已经被占用了”。是时候结束这种废话了！通过将床的特性注入黑曜石之中，你创造了一块尖叫黑曜石。将两块尖叫黑曜石叠在一起，它们会组成一个方尖碑，然后右击它。如果方尖碑没有被损坏，你会在最近右击的方尖碑附近重生。在床上睡觉时会将重生地点重置到床上。
+tb.rec.cryingObs.page.0=若奇术使死亡，他会在最后睡过的床旁重生。然而床并不可靠——它可能被炸毁，而且“你只能在晚上入睡”。还有，“你现在不能睡觉，周围有怪物在游荡”。甚至还会“这个床已经被占用了”。是时候终结这些荒唐事了！通过将床的特性注入黑曜石之中，你创造出了泪蚀黑曜石方块。将两块泪蚀黑曜石叠在一起，便会形成一座方尖碑，然后右键点击它。只要方尖碑是完整的，你就会始终在其附近重生。睡在床上会将重生点重置为床的位置。
 
 tc.research_name.TB.Overchanter=超吟附魔台
 tc.research_text.TB.Overchanter=突破极限
@@ -429,151 +429,151 @@ tb.rec.overchanter.page.2=超吟附魔过程随时都可以通过从附魔台中
 tb.rec.overchanter.page.3=你还可以使用红石、漏斗以及来自Automagy和EnderIO模组的经验容器来自动化超吟附魔台。向附魔台输入红石信号会开始附魔过程，玩家可以通过漏斗输入待超吟附魔的物品，并从中提取完成附魔的物品。超魔台只会输出已彻底完成超吟附魔的物品，因此无需锁定漏斗！经验可以在附魔台周围17x17x17立方体范围内，从Automagy的经验罐（第一优先级）或EnderIO的经验方尖碑（第二优先级）获取，并优先选择距离更近的来源。如果经验还是不够，它会从附近的玩家身上吸取剩余部分。
 
 tc.research_name.TB.EntityDec=实体解构器
-tc.research_text.TB.EntityDec=活生生的知识
-tb.rec.eDec.page.0=有时候奇术使会需要更多的知识来继续他的研究。当然，它可以探索这个世界或者使用解构工作台，但是还有其他方法吗？你已经成功创造了一个设备，它能够将生物分解为其组成要素，并把这些知识直接送入你的脑中。成为它的'拥有者'也十分简单，只需要将他放入世界中然后点击它。然而知识传输是有距离限制的，如果距离太远，这些传送功率过大的知识有可能会损害你的心理健康。
+tc.research_text.TB.EntityDec=鲜活的知识
+tb.rec.eDec.page.0=有时，奇术使需要更多知识来继续研究。诚然，他们可以探索世界，或使用解构台，但除此之外还有别的办法吗？借助你对混沌的知识，你成功制造出了一台能够将生物分解为组成要素，并把这些知识直接传入大脑的装置。要将装置与自己绑定，只需在它放置到世界中后简单点击一下即可。不过，知识会随距离消散，似乎只有在32格半径内才有效。
 
 tc.research_name.TB.GoldenOak=奇术树木学
-tc.research_text.TB.GoldenOak=啃食树皮的知识
-tb.rec.goldenOak.page.0=除了芦苇和花朵之外。还有许多植物也能被赋予魔力从而产生新的奇迹。树木蕴含着巨大的潜力，但其兼任的本质使他们对普通的魔力注入具有抗性。不过，注魔的力量足以突破这个限制！为了验证这个猜想，你创造了一颗黄金橡树，这种树能够像普通橡树一样生长，但若是结出苹果，但是这些苹果会金光闪闪！遗憾的是，附魔金苹果过于沉重，它的树枝承受不了。
-tb.rec.goldenOak.page.1=这棵树被贪婪源质所浸染，自私地紧抓着生命不放。它掉落的树苗比普通树木少，将阳光和水分都据为己有。由于魔法异常（注：这是GTNH独有的特性），它的树叶在被剪刀采集时不会正常掉落。使用带有精准采集附魔的工具可以正常收集树叶，但你会失去收获金苹果的机会。
+tc.research_text.TB.GoldenOak=啃噬知识之树皮
+tb.rec.goldenOak.page.0=杂草与花朵并非唯一能被注入魔法、诞生新奇事物的植物。树木蕴藏着巨大潜力，但坚韧的本质使它们难以被简单的坩埚处理。然而，注魔的力量足以做到这一点！为验证这一理论，你创造了一株黄金橡树树苗。它像普通橡树树苗一样生长，但若结出苹果，果实便会闪耀金光！可惜的是，附魔金苹果太重，树枝根本承受不住。
+tb.rec.goldenOak.page.1=这棵树注入了贪婪的源质，自私地紧抓着生命不放。它掉落的树苗比寻常更少，还会独自囤积阳光与水分。由于一处魔法异常（注：此为 GT:NH特有特性），用剪刀无法采集它的树叶。使用带有精准采集魔咒的工具可以正常收集树叶，但你将失去收获金苹果的机会。
 
-tc.research_name.TB.NodeMan=节点调节器
+tc.research_name.TB.NodeMan=节点操控
 tc.research_text.TB.NodeMan=完全掌控！
 tb.rec.nodeMan.page.0=你已发现利用稳定器维持节点的方法，也掌握了撕裂节点、开启通往未知之境的微小裂隙的手段。难道关于节点的研究就此止步了吗？这未免太不公允了——节点的形态如此繁多：腐化、纯净、饕餮，或明亮，或黯淡……然而所有奇术使都在此停下了脚步，再无寸进。你既能操控节点的织构使其稳定，亦能将其撕裂以供充能。为何不将这两种力量结合起来，去改写节点最细微的纤维呢？为何不对此展开研究？究竟是什么阻碍了众人踏上这条道路，还是说他们太过盲目，自以为已然主宰了奇术？
 tb.rec.nodeMan.page.1=嗯，到目前为止，什么也没发生。没有什么来阻止你，没有什么取走你的性命，也没有什么腐化你的心智——什么都没有！你实在无法理解其他人为何不愿涉足于此。你已经构想出一种装置，它将结合稳定器固定节点的能力，与换能器拨动、撕裂节点纤维的机制。当然，事情并非如此简单——你还需要持续地来回传输Vis，因此需要用到一些镜子；同时这一过程会产生极其危险的咒波，所以必须配备咒波洗涤器。此外，为了维持整个构造的稳定，还需要一些世界盐。就这样，能够直接操控节点本身的装置诞生了。
 tb.rec.nodeMan.page.2=实际上，事情远没有那么简单。你的装置只能作用于普通节点——充能节点太过狂暴，无法处理。由于Vis向下流动，该装置也只能从节点上方进行作业，因此无法与换能器同时安装。而且它用起来显得相当……平庸。它根本无法如你预想的那样直接干预节点。它确实具备这样的潜能，但节点的纤维并非如此轻易就能拨动的——你需要一枚核心，而你尚不知晓如何制作它。你曾尝试过普通的法杖核心，结果收效甚微，只招来了一群暴怒的游灵。不过，那种核心的原理必然与此相同：引导装置释放的原始力量去作用于节点。
 tb.rec.nodeMan.page.3=装置本身相当稳定，事实上，它根本不需要任何额外能源就能运转——考虑到它所拥有的力量，这多少有些滑稽。倘若你获得了一枚核心，只需将其置于装置底部，便可引导这股原始力量。手持核心点击装置即可装入；空手点击即可取出；手持另一枚核心点击则可直接替换——你甚至可以通过这种方式保留当前的作业进度。根据执行操作的不同，它所需的时间也会有所长短。
 
-tc.research_name.TB.NodeFoci.Speed=节点调节核心：速度
+tc.research_name.TB.NodeFoci.Speed=节点调制核心：速度
 tc.research_text.TB.NodeFoci.Speed=恢复是成功的关键
-tb.rec.foci.speed.page.0=速度调节核心会使节点恢复各要素的速度提升5倍。奇术使可能会很难直接看见效果，但是使用法杖或其他使用Vis的设备会让效果变得明显。
+tb.rec.foci.speed.page.0=速度核心可使节点恢复其要素的速度提升5倍。奇术使或许很难直接察觉这一过程，但一旦使用法杖或任何消耗Vis的装置，效果便会一目了然。
 
-tc.research_name.TB.NodeFoci.Sinister=节点调节核心：凶险
-tc.research_text.TB.NodeFoci.Sinister=一个微小的刷怪笼
-tb.rec.foci.sinister.page.0=凶险核心将会让节点调节器缓慢的将一个节点变为凶险节点。将纯净节点转换为普通节点需要花费30分钟，而将普通节点转换为凶险节点需要花费6分钟。
+tc.research_name.TB.NodeFoci.Sinister=节点调制核心：凶险
+tc.research_text.TB.NodeFoci.Sinister=一个微型刷怪笼
+tb.rec.foci.sinister.page.0=凶险核心会使节点调制台缓慢将节点转化为凶险节点。将纯净节点转换为普通节点需要花费30分钟，将普通节点转化为凶险节点需要6分钟。
 
-tc.research_name.TB.NodeFoci.Unstable=节点调节核心：不稳定
+tc.research_name.TB.NodeFoci.Unstable=节点调制核心：不稳定
 tc.research_text.TB.NodeFoci.Unstable=扰乱节点
-tb.rec.foci.unstable.page.0=不稳定核心将会让节点调节器缓慢的将一个节点变为不稳定节点。它只会对普通节点产生效果，而且这个过程会花费7分钟。
+tb.rec.foci.unstable.page.0=不稳定核心会使节点调制台缓慢将节点转化为不稳定节点。仅对普通节点有效。需要7分钟完成。
 
-tc.research_name.TB.NodeFoci.Efficiency=节点调节核心：效率
-tc.research_text.TB.NodeFoci.Efficiency=没有浪费
-tb.rec.foci.efficiency.page.0=效率核心会以一种令人惊异的方式影响节点。当从节点中抽取任何要素时，有50%的概率该要素会被使用但不从节点中抽走。它可以应用于许多结构，例如法杖充能基座等等……
+tc.research_name.TB.NodeFoci.Efficiency=节点调制核心：效率
+tc.research_text.TB.NodeFoci.Efficiency=毫不浪费
+tb.rec.foci.efficiency.page.0=效率核心会以非常惊人的方式影响节点。若从受此核心影响的节点中抽取任意要素，则该要素会有50%的概率不会被消耗。适用于一切——法杖、充能基座、各类造物……
 
-tc.research_name.TB.NodeFoci.Bright=节点调节核心：明亮
+tc.research_name.TB.NodeFoci.Bright=节点调制核心：明亮
 tc.research_text.TB.NodeFoci.Bright=让事物更加明亮
-tb.rec.foci.bright.page.0=明亮核心将会让节点调节器缓慢的将一个节点变为明亮节点。它只会对普通节点产生效果，而且这个过程会花费20分钟。
+tb.rec.foci.bright.page.0=明亮核心会让节点调制台极其缓慢地将节点转化为明亮节点。仅对普通节点有效。需要20分钟才能完成。
 
-tc.research_name.TB.NodeFoci.Destr=节点调节核心：湮灭
+tc.research_name.TB.NodeFoci.Destr=节点调制核心：湮灭
 tc.research_text.TB.NodeFoci.Destr=让节点脆弱
-tb.rec.foci.destr.page.0=湮灭核心会缓慢摧毁连接的节点。它会把明亮节点变成普通节点，把普通节点变为苍白节点，把苍白节点变为凋零节点，然后会彻底摧毁凋零节点。另一方面被摧毁的节点的Vis会从节点中溢出并且以要素球的方式掉落在周围。在湮灭核心作用下Vis会比平常逃逸的速度更加迅速。  
+tb.rec.foci.destr.page.0=毁灭核心会缓慢摧毁其所附着的节点。它会将明亮节点变为标准节点，标准节点变为微明节点，微明节点变为黯淡节点，并彻底摧毁黯淡节点。另一方面，被摧毁节点中的Vis会以要素球的形式逸散到周围，并可由任意法杖吸收。在湮灭核心作用下，Vis逸散的速度会远快于平常。
 
-tc.research_name.TB.NodeFoci.Hunger=节点调节核心：饕餮
-tc.research_text.TB.NodeFoci.Hunger=核心做了什么十分明显
-tb.rec.foci.hunger.page.0=饕餮核心将会让节点调节器缓慢的将一个节点变为饕餮节点。它只会对普通节点产生效果，而且这个过程会花费5分钟。需要注意的是，如果你决定这么做那么节点调节器会被饕餮节点吃掉。作者与译者不会对任何你的房屋，世界，其他世界，你的宠物，动物，怪物，节点和物品的伤害和损失负责。如果你要制作这个核心，你需要对你所做的和将会发生的一切负责。
+tc.research_name.TB.NodeFoci.Hunger=节点调制核心：饕餮
+tc.research_text.TB.NodeFoci.Hunger=这个核心的作用一目了然
+tb.rec.foci.hunger.page.0=饕餮核心会让节点调制台缓慢地将节点转化为饕餮节点。仅对普通节点有效。注意，如果饕餮节点愿意，节点调制台可能会被它直接吃掉。转化需要5分钟完成。作者对你、你的房屋、你的世界、其他世界、你的宠物、动物、怪物、节点和物品可能遭受的任何损害概不负责。制作该核心即表示你同意对核心、节点调制台、节点以及节点周围一切可能发生的事情承担全部责任。
 
-tc.research_name.TB.NodeFoci.Purity=节点调节核心：纯净
+tc.research_name.TB.NodeFoci.Purity=节点调制核心：纯净
 tc.research_text.TB.NodeFoci.Purity=节点净化
-tb.rec.foci.pure.page.0=纯净核心将会让节点调节器缓慢的将一个腐化节点变为普通节点然后进一步转化为纯净节点。它只会对普通或腐化节点产生效果，对普通节点，这个过程会花费3分钟;而对腐化节点，则需花费33分钟。需要注意的是，调制出的节点不一定会含有一般纯净节点的特有要素，但也会缓慢将周围的生物群系变为魔法森林。
+tb.rec.foci.pure.page.0=纯净核心会让节点调制台缓慢将腐化节点转化为普通节点，并将普通节点转化为纯净节点。仅对普通节点或腐化节点有效。普通节点需要3分钟完成，腐化节点需要33分钟。注意，转化后的节点不会获得纯净节点通常自带的要素，但仍会将周围群系转变为魔法森林。
 
-tc.research_name.TB.NodeFoci.Stability=节点调节核心：稳定
-tc.research_text.TB.NodeFoci.Stability=拯救濒临消失的节点
-tb.rec.foci.stability.page.0=稳定核心将会让节点调节器缓慢恢复一个节点。它会用不同的时间将节点还原为不同的类型。将凋零节点恢复为苍白节点需要5分钟时间。将苍白节点恢复为普通节点需要10分钟时间。让节点消除凶险特性需要2分钟时间。让节点消除不稳定特性需要7分钟时间。让节点消除饕餮特性只需要30秒，但是你需要注意节点调节器和你不要被饕餮节点吃掉。移除腐化特性则需要30分钟时间。
+tc.research_name.TB.NodeFoci.Stability=节点调制核心：稳定
+tc.research_text.TB.NodeFoci.Stability=拯救濒危的节点
+tb.rec.foci.stability.page.0=稳定核心将会让节点调制台缓慢恢复节点。它会随时间将节点转化为不同类型：将黯淡节点转化为微明节点需要5分钟；将微明节点转化为标准节点需要10分钟；让节点消除凶险特性需要2分钟；消除不稳定特性需要7分钟；移除饕餮特性要30秒；移除腐化特性需要30分钟。
 
-tc.research_name.TB.NodeFoci.Taint=节点调节核心：腐化
-tc.research_text.TB.NodeFoci.Taint=为什么让事情变得更糟了？
-tb.rec.foci.taint.page.0=腐化核心将会让节点调节器缓慢的将一个节点变为腐化节点。它只会对普通节点产生效果，而且这个过程会花费6分钟。需要注意的是，该节点不会获得腐化节点通常具有的要素，但仍会将周围的生物群系变为腐化之地。
+tc.research_name.TB.NodeFoci.Taint=节点调制核心：腐化
+tc.research_text.TB.NodeFoci.Taint=为什么不让一切变得更糟呢？
+tb.rec.foci.taint.page.0=腐化核心将会让缓慢地将节点转化为腐化节点。仅对普通节点有效。完成需要6分钟。注意，该节点不会获得腐化节点通常具有的要素，但仍会将周围群系转变为腐化之地。
 
-tc.research_name.TB.Enchantments=新的附魔！
+tc.research_name.TB.Enchantments=新的魔咒！
 tc.research_text.TB.Enchantments=魔法重生！
-tb.rec.enchantments.page.0=任何奇术使都已经成功将新的魔法力量应用到他们的工具上，然而这也需要他们自身的经验作为代价来注入。这些新的附魔会给奇术使带来他们渴望的东西。
-tb.rec.enchantments.ewisdom=附魔了睿智的武器杀死生物时，有几率为手持它的奇术使提供被击杀生物的知识要素。
-tb.rec.enchantments.ebane=附魔了邪术杀手的武器会对末影人和邪术生物造成更多伤害。
-tb.rec.enchantments.magictouch=附魔了魔法之触的武器杀死生物时会掉落更多的要素球。
-tb.rec.enchantments.vaporise=附魔了蒸发的武器杀死生物时，有几率掉落对应的晶化源质。
-tb.rec.enchantments.taint=注入了腐化的武器在命中时会造成额外的腐化伤害，同时还会对目标施加腐化之毒。该效果对腐化生物效果不佳。
+tb.rec.enchantments.page.0=任何奇术使若曾以自身生命能量为工具注入魔法，或许都已见过工具上浮现的全新魔法构造。这些新魔咒能为奇术使带来他们所渴望的助力。
+tb.rec.enchantments.ewisdom=附有睿智魔咒的武器，有概率让使用它的奇术使从被击杀的生物身上获得一些知识要素。
+tb.rec.enchantments.ebane=附有邪术杀手魔咒的武器，会对末影人和邪术生物造成更多伤害。
+tb.rec.enchantments.magictouch=附有魔法之触魔咒的武器，会让被击杀的生物掉落更多要素球。
+tb.rec.enchantments.vaporise=附有蒸发魔咒的武器，有概率掉落被其击杀生物对应的晶化源质。
+tb.rec.enchantments.taint=注入腐化的武器在命中时会造成额外的腐化伤害，并会使目标受到腐化之毒。对腐化生物效果较弱。
 
 #1.1 researches
-tc.research_name.TB.EntityDecAdv=实体解构器升级
-tc.research_text.TB.EntityDecAdv=更好地分解！
-tb.rec.eDeca.page.0=你成功改进了自己的实体解构器。你发现基础的实体解构器太不稳定而且充满混沌。它有时候甚至会把知识也分解了，并且会带来扭曲。你找到了一个方法来解决这个问题。似乎只需要将晶簇块插入设备框架中即可-提升其稳定性并加强魔法共振。所有元始要素的晶簇块都可以用来稳定它。
-tb.rec.eDeca.page.1=每一个晶簇块都会增加设备10格的知识传输距离。它们同时可以降低污染知识的概率，并且可以提升解构器的效率。如果所有种类的晶簇块都被安装上了，那么解构器会达到最佳的稳定状态，知识传输距离会变成无限并且将知识被污染的概率降低到0。同时解构器的工作速度会提升到难以置信的迅速，还能像分解物品那样分解生物。物品并不总是会产生知识，但是使用升级的实体解构器会有更高的概率得到它们。不过也只会得到元始要素。
+tc.research_name.TB.EntityDecAdv=实体解构器改进
+tc.research_text.TB.EntityDecAdv=分解效果更上一层楼！
+tb.rec.eDeca.page.0=你在实体解构研究中取得了进一步进展，并发现基础解构器的能力相当有限。看来你只需将魔晶块嵌入装置框架，就能提升其稳定性与魔法共鸣。所有元始要素魔晶块都可适用。
+tb.rec.eDeca.page.1=每块水晶都会使装置的知识传输最大范围增加8格，同时加快其运作速度。当六块元始魔晶块全部安装后，它将获得解构其上方物品的能力。物品并不总能产生知识，但概率高于解构台。不过，被解构的物品只会产出元始要素。
 
 
 
-tc.research_name.TB.Relocator=奇术移位器
-tc.research_text.TB.Relocator=向前和向后
-tb.rec.relocator.page.0=自从你发明了奥术悬浮台，你一直在思考，为什么不能把它放在墙里？然后你发现了一个稍稍改进奥术悬浮台的方法，因此现在你可以把它放在墙上或者天花板上了。而且，通过轻微改变配方，使用源动之炎代替闪耀之光，你得到了一个与之前功能相反的设备，它将会把所有东西拉向它而不是推开。这两个设备由于与奥术悬浮台使用相同的工作原理，因此它们也具有同样的特性，并且遵循同样的限制。
+tc.research_name.TB.Relocator=奇术移位
+tc.research_text.TB.Relocator=来来回回
+tb.rec.relocator.page.0=你此前发明的那些奥术悬浮台，一直让你疑惑：为什么不能把它们放在墙上？如今你找到了略微改进悬浮台结构的方法，使其可以放置在天花板和墙壁上。此外，通过稍作调整配方，并用源动之焰替代闪耀之光，你造出了一种相反的装置：它不会把东西推开，而是将一切拉向自身。这两种装置都保留了奥术悬浮台的全部功能与限制，因为它们的工作原理相同。
 
-tc.research_name.TB.ThaumicAnvil=奇金铁砧
-tc.research_text.TB.ThaumicAnvil=为什么他们从没想过？
-tb.rec.thaumicAnvil.page.0=你已经烦透了那些铁砧，它们仅仅在敲击几下之后就碎了并且像黑洞一样吸收你的经验！因此你使用了奇金的知识制作了一个更好的奇金铁砧，它的耐久性大大改善了并且能够保持完整的功能！<BR>奇金铁砧当然不是一个普通的铁砧，它能够比普通铁砧吸收更多的生命力量，能把铁砧能够进行加工的等级上限提升到60。你在它上面进行物品修复时，并不会受到消耗惩罚，每一次修复的消耗都像第一次修复那样！
+tc.research_name.TB.ThaumicAnvil=奇金砧
+tc.research_text.TB.ThaumicAnvil=他们怎么就没想到这个呢？
+tb.rec.thaumicAnvil.page.0=你早就受够了那些铁砧：敲不了几下就坏，还像经验黑洞一样不断吸走你的生命精华！于是你运用奇金的知识，打造出了一座更好的砧！奇金砧比普通铁砧耐用得多，同时保留全部功能！<BR>奇金也并非普通的铁——它一次能吸收更多生命精华，使砧可处理的最高等级提升至60级。在这里修复物品似乎也没有额外消耗惩罚——永远都像第一次修你的镐一样！
 
 tc.research_name.TB.VoidAnvil=虚空金属砧
-tc.research_text.TB.VoidAnvil=修复乘以修复
-tb.rec.voidAnvil.page.0=尽管奇金铁砧已经十分优秀了，但是它也会损坏。可能不会损坏的非常快，但是它终究还是会坏的。然而当你解锁了虚空金属之后得到了一个想法，为什么不用它们来制作一个铁砧呢？这个结果是……十分有趣的。<BR>首先，你所制作的这个铁砧保持了虚空金属的基本特性——自我修复，因此铁砧会自动的修复自己的损伤。但是虚空金属砧也具有不同的特性，不论你在它上面进行何种工作，不论是修复，改名或者使用附魔书，它都只吸取7级的经验。
-tb.rec.voidAnvil.page.1=虚空金属砧像奇金铁砧一样也不会有多次修复惩罚。<BR>当你修复你的工具时，你发现了一些虚空金属流入了你的工具裂缝之中，但是那并没有什么可担心的，不是吗？
+tc.research_text.TB.VoidAnvil=修复²
+tb.rec.voidAnvil.page.0=嗯，奇金砧固然不错，但它也会损坏。也许没坏得那么快，可终究还是会坏。不过，自从解锁了虚空金属，你就有了一个想法：要是用它来打造一张砧会怎样？结果嘛……挺有意思。<BR>首先，你新造的砧保留了虚空金属的主要特性——自我修复能力。只要它旁边发生方块更新，这张砧就会自动修复。不过这张砧的表现大不相同：在这里进行的任何操作，无论是给物品改名，还是合并效率极高的附魔书，都固定消耗7级经验。
+tb.rec.voidAnvil.page.1=和奇金砧一样，这张砧似乎也没有使用递增的消耗惩罚。<BR>修复时，你看见一些虚空金属流入了工具的裂缝里。肯定没什么好担心的，对吧？
 
 tc.research_name.TB.EnderSapling=末影树
 tc.research_text.TB.EnderSapling=末地的记忆
-tb.rec.enderTree.page.0=你成功的将末地的知识与奇术自然中的树知识结合在一起。这棵注入了末地能量的树会把它脚下的普通方块变为末地之物——末地石与黑曜石。末影人你会被吸引至其树冠下聚集，或许是把它当作逃离默地的理想通道了。其他末地生物也可能会出现，但不用担心——末影龙不会来的。用它的原木做的木板非常稳定，拥有极高的爆炸抗性。
+tb.rec.enderTree.page.0=你将那片名为末地的异界知识，与自己在奇术强化树木方面的专长融为一体。这棵注入末影之力的树会缓慢将其下方的普通方块转化为末地石和黑曜石。末影人会被吸引到它的树冠下聚集，或许将其视作逃离末地的理想通道。其他末地生物也可能出现，但不必担心——绝不会有末影龙从中现身。用它的木材制成的木板格外稳定，并拥有很高的爆炸抗性。
 
 tc.research_name.TB.NetherSapling=下界树
-tc.research_text.TB.NetherSapling=烈焰升起！
-tb.rec.netherTree.page.0=你成功的将地狱门的知识与奇术树结合在了一起。结果你得到了一种新的树木，它能在它脚下打开一个微小的地狱门——这些裂隙足以将周围的方块腐化为对应的下界变种。偶尔还会有些下届生物从这些隐蔽的传送门中溜出。该树木的原木和树叶具有下界岩特性：既不会被烧毁也不会引燃周围，且一旦被点燃，火焰将永不熄灭。
+tc.research_text.TB.NetherSapling=炽烈生长！
+tb.rec.netherTree.page.0=你将自己对炽热下界的认知，与奇术林木栽培的才能融为一体。成果便是一棵能在叶片下生成微小而不可见传送门的树——这些裂隙强大到足以将周围方块侵蚀为对应的下界方块。偶尔，下界生物也会穿过这些隐秘之门。这棵树的原木与树叶具有下界岩的特性：既不会燃尽，也不会蔓延火焰，一旦被点燃，火焰便永不熄灭。
 
 tc.research_name.TB.PeacefulSapling=和平树
 tc.research_text.TB.PeacefulSapling=更多生命
-tb.rec.peacefulTree.page.0=你发现所有的动物都会被光明所吸引，就像凭空变出来的一样。通过细致研究，你培育出一棵能为被动的生物在树叶下聚集创造了理想的条件的树。所吸引的动物种类将与当地的生物群落相匹配。请注意：若不控制数量，它们会源源不断地涌现！
+tb.rec.peacefulTree.page.0=你已观察到动物如何被温暖与光明吸引，仿佛凭空召唤而来。经过细致研究，你培育出了一棵能为被动生物创造理想聚集环境的树，它们会汇聚在它的树荫之下。吸引来的动物种类与所在群系相符。务必小心：若不加以控制数量，它们会源源不断地涌现！
 
 #Enchantment researches
-tc.research_name.TB.ElderKnowledge=附魔：睿智
+tc.research_name.TB.ElderKnowledge=睿智
 tc.research_text.TB.ElderKnowledge=长者的知识
-tc.research_name.TB.EldritchBane=附魔：邪术杀手
-tc.research_text.TB.EldritchBane=你会告诉他们
-tc.research_name.TB.MagicTouch=附魔：魔法之触
+tc.research_name.TB.EldritchBane=邪术杀手
+tc.research_text.TB.EldritchBane=你会让他们见识到全部厉害
+tc.research_name.TB.MagicTouch=魔法之触
 tc.research_text.TB.MagicTouch=用魔法触碰
-tc.research_name.TB.Vaporising=附魔：蒸发
+tc.research_name.TB.Vaporising=蒸发
 tc.research_text.TB.Vaporising=便携式晶化器
-tc.research_name.TB.Tainted=附魔：腐化
-tc.research_text.TB.Tainted=毁灭大地！
+tc.research_name.TB.Tainted=腐化
+tc.research_text.TB.Tainted=大地上的枯萎之灾！
 
 #Messages
-tb.txt.knoseFragment=右击以获得知识
-tb.txt.howlBelow=有什么东西在世界深处的咆哮……
-tb.txt.howlDeeper=你听见了基岩之下的咆哮，你想要更加深入……
-tb.txt.taintDevelop=那是什么？你想回忆起刚刚发生了什么！
+tb.txt.knoseFragment=右键点击获得知识
+tb.txt.howlBelow=世界深处传来某种嚎叫……
+tb.txt.howlDeeper=你听见基岩层之下传来一声嚎叫，或许该往更深处去看看……
+tb.txt.taintDevelop=刚才那是什么？你得记住刚刚发生的事！
 tb.txt.spawnSet=出生点已设置！
-tb.txt.linkEntDecon=设备连接已建立！
+tb.txt.linkEntDecon=设备链接已建立！
 
 #Foci enchantments
-tb.foci.aquatic.name=晶化
+tb.foci.aquatic.name=水相
 tb.foci.aquatic.desc=摧毁水方块时可能会将水结晶为源质
 
 tb.foci.netheric.name=下界
-tb.foci.netheric.desc=使蒸发核心可以作用于熔岩。
+tb.foci.netheric.desc=使排液核心可以作用于熔岩方块。
 
 tb.foci.decomposing.name=分解
 tb.foci.decomposing.desc=使得经验核心可以吸收生物来获得经验。
 
 tb.foci.vaporizing.name=蒸发
-tb.foci.vaporizing.desc=经验核心可以从吸收的方块获得晶化源质。
+tb.foci.vaporizing.desc=经验核心可以从吸收的方块生成晶化源质。
 
 tb.foci.warping.name=扭曲
-tb.foci.warping.desc=清除咒波时会造成扭曲
+tb.foci.warping.desc=移除咒波方块会使移除者受到扭曲
 
 tb.foci.crystalization.name=结晶
-tb.foci.crystalization.desc=咒波会掉落Potentia晶化源质。等级II时掉落随机种类的晶化源质
+tb.foci.crystalization.desc=咒波会掉落Potentia晶化源质。等级 II时掉落随机种类的晶化源质
 
 tb.foci.calming.name=平静
-tb.foci.calming.desc=抵消扭曲升级的效果。清除咒波时可以移除使用者的临时扭曲与常规扭曲
+tb.foci.calming.desc=抵消扭曲升级的效果。移除咒波方块可以清除移除者身上的临时扭曲与普通扭曲
 
 #1.2
 
 #Blocks
-tile.nodeLinker.name=节点链接器
+tile.nodeLinker.name=节点链接装置
 tile.tb.campfire.name=法师营火
-tile.tb.brazier.name=庇护火盆
+tile.tb.brazier.name=结界火盆
 
 #Items
 item.tb.revolver.name=奇术使左轮枪
@@ -620,7 +620,7 @@ tb.rec.revolver.page.2=左轮枪的威力也远超其外表——你确信，通
 tc.research_name.TB.NodeLinker=节点链接
 tc.research_text.TB.NodeLinker=从一个源头到另一个！
 tb.rec.nodeLink.page.0=节点。它们是连接你的世界与魔法世界的桥梁。在奇术中，节点的用途非常广泛——有些装置需要依靠节点才能运作，而你也需要借助节点为法杖充能。不过这里有个小问题：节点能储存的Vis总量是有限的，而且，比方说，如果某个节点里没有Terra，那它就是没有Terra，你也无法从该节点中获取这一要素。当然，我们有“节点欺凌”现象——节点会吞噬其他更小的节点。在发明了高级节点稳定器之后，我们就能着手处理这一现象，但这需要耗费极其漫长的时间，而且也并不稳定。
-tb.rec.nodeLink.page.1=你发现了一种或许能完成此事的装置。节点链接器会在两个节点之间建立一条神秘链接，并将要素从被链接的节点转移到链接节点上。你需要将两个该装置分别放置在节点上方。然后只需拿起你的法杖并右击接收端。之后再点击发送端——链接便会建立。链接会首先从发送节点中抽取其全部要素，然后再吸取该节点的容量，并据此提高接收节点的容量。最后，容量被抽干的节点将会消散。发送节点每减少一点容量，接收节点要素容量提升的概率约为70%。
+tb.rec.nodeLink.page.1=你发现了一种或许能完成此事的装置。节点链接装置会在两个节点之间建立一条神秘链接，并将要素从被链接的节点转移到链接节点上。你需要将两个该装置分别放置在节点上方。然后只需拿起你的法杖并右击接收端。之后再点击发送端——链接便会建立。链接会首先从发送节点中抽取其全部要素，然后再吸取该节点的容量，并据此提高接收节点的容量。最后，容量被抽干的节点将会消散。发送节点每减少一点容量，接收节点要素容量提升的概率约为70%。
 tb.rec.nodeLink.page.2=不过这种传输相当不稳定——两端的节点都会对链接产生反应，从而形成所谓的不稳定性。装置运行的时间越长，不稳定性就越高。根据不稳定程度的不同，可能发生各种情况——从两端节点中的要素以咒波的形式逸散到空气中，到发送节点因爆炸而彻底损毁。但接收节点绝不会受到任何伤害。要是你能有一种由下界与末地共同锻造出的魔法惰性金属，就能稳定这个链接。理论上，只要在这个装置上方放上一块这种超级金属块就足够了。
 
 tc.research_name.TB.Revolver.Accuracy=左轮枪升级：精准
@@ -687,7 +687,7 @@ tc.research_name.TB.Campfire=法师营火
 tc.research_text.TB.Campfire=林中安夜
 tb.rec.campfire.page.0=如果一个人在外面游荡，比如天黑时还在森林里，而且离家太远回不去床上，他多半就得困在黑暗里，周围全是怪物。你可是奇术使，当然能解决这个问题！你发现了制作营火的方法！要点燃它，首先需要用原木右击它——带有魔法力量的原木可能更持久。接着只要往里面放入任意燃料即可。你的营火被注入了魔法，附近的怪物会退避三舍，就像苦力怕避开猫一样。不过，饥饿有时会让怪物在一定程度上无视营火——这并不是绝对的庇护。
 
-tc.research_name.TB.Brazier=庇护火盆
+tc.research_name.TB.Brazier=结界火盆
 tc.research_text.TB.Brazier=不只是装饰品
 tb.rec.brazier.page.0=篝火固然不错，但有个问题——它要的手动操作太多了。你得往里扔原木，还得加燃料。也许奇术能帮你解决这个问题？当然可以！你改进了篝火的结构。火盆的效果与篝火完全相同，但无需手动添加燃料或原木——它会改为从附近的罐子和源质之镜中抽取Ignis源质。
 
@@ -750,6 +750,6 @@ tb.rec.bracelet.primal.page.0=利用对元始杖芯的研究，你打造了一�
 #Chat notifications
 tb.txt.linkStarted=连接开始
 tb.txt.linkEstablished=连接已建立
-tile.spikeiron_bloody.name=染血铁钉
-tile.spikethaumic_bloody.name=染血奇术钉
-tile.spikevoid_bloody.name=染血虚空钉
+tile.spikeiron_bloody.name=染血铁尖刺
+tile.spikethaumic_bloody.name=染血奇术尖刺
+tile.spikevoid_bloody.name=染血虚空尖刺

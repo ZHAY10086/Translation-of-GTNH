@@ -20,7 +20,7 @@ item_ids:
 
 破坏面板只能破坏满足一定条件的方块，例如不能破坏空气、液体、基岩、末地传送门、末地传送门框架和命令方块，并且方块硬度必须非负，同时还需要通过挖掘权限检查。
 
-<ItemLink id="appliedenergistics2:item.ItemMultiPart:240" />和带有此附魔的工具表现相同，但是能耗为破坏面板的16倍。
+<ItemLink id="appliedenergistics2:item.ItemMultiPart:240" />和带有此魔咒的工具表现相同，但是能耗为破坏面板的16倍。
 
 破坏面板是[线缆子部件](../ae2_mechanics/cables_subparts.md)。
 

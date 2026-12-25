@@ -40,6 +40,8 @@ tile.stoneSlab.sand.name=砂岩台阶
 
 enchantment.protect.fall=摔落缓冲
 
+tile.hayBlock.name=干草捆
+
 # 模组内容
 
 item.fieryIngot.name=炽热的钢锭

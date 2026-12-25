@@ -23,7 +23,7 @@ choice.shifttoggledents=潜行切换实体信息
 choice.showicon=显示/隐藏图标
 screen.button.configureaspect=自定义外观...
 
-enchant.title.name=附魔名称
+enchant.title.name=魔咒名称
 enchant.title.minlvl=最低等级
 enchant.title.maxlvl=最高等级
 enchant.title.weight=权重

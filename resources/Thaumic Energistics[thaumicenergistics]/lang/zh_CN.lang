@@ -1,5 +1,5 @@
 #Group names
-itemGroup.ThaumicEnergistics=奇术能源
+itemGroup.ThaumicEnergistics=奇术能源学
 thaumicenergistics.group.essentia.transport=ME源质输入/输出总线
 
 #Blocks
@@ -9,15 +9,15 @@ thaumicenergistics.block.advanced.infusion.provider.name=高级注魔供应器
 thaumicenergistics.block.gear.box.name=铁齿轮箱
 thaumicenergistics.block.golem.gear.box.name=奇金齿轮箱
 thaumicenergistics.block.arcane.assembler.name=奥术装配室
-thaumicenergistics.block.knowledge.inscriber.name=知识记录仪
+thaumicenergistics.block.knowledge.inscriber.name=知识铭刻台
 thaumicenergistics.block.essentia.vibration.chamber.name=源质谐振仓
-thaumicenergistics.block.distillation.encoder.name=蒸馏编码台
+thaumicenergistics.block.distillation.encoder.name=蒸馏样板编码台
 
 #Cable parts
 thaumicenergistics.item.aeparts.name=源质总线/终端/接口/监控器
-thaumicenergistics.aeparts.essentia.ImportBus.name=ME源质输入总线
-thaumicenergistics.aeparts.essentia.ExportBus.name=ME源质输出总线
-thaumicenergistics.aeparts.essentia.StorageBus.name=ME源质存储总线
+thaumicenergistics.aeparts.essentia.ImportBus.name=源质输入总线
+thaumicenergistics.aeparts.essentia.ExportBus.name=源质输出总线
+thaumicenergistics.aeparts.essentia.StorageBus.name=源质存储总线
 thaumicenergistics.aeparts.arcane.crafting.terminal.name=奥术合成终端
 thaumicenergistics.aeparts.vis.interface.name=Vis中继接口
 thaumicenergistics.aeparts.vis.interface_creative.name=创造模式Vis中继接口
@@ -57,25 +57,25 @@ thaumicenergistics.item.golem.wifi.backpack.name=无线魔像背包
 thaumicenergistics.item.cell.microscope.name=元件显微镜
 
 #Tooltips
-thaumicenergistics.tooltip.itemstack.details=按住§eCTRL§f查看详细信息.
+thaumicenergistics.tooltip.itemstack.details=按住§eCTRL§f查看详细信息。
 thaumicenergistics.tooltip.essentia.cell.contains=包含
-thaumicenergistics.tooltip.essentia.cell.creative=无限供应所有源质类型。
-thaumicenergistics.tooltip.essentia.cell.bytes=字节已使用.
-thaumicenergistics.tooltip.essentia.cell.types=源质类型储存.
-thaumicenergistics.tooltip.button.void=允许清空
-thaumicenergistics.tooltip.button.void.disabled=不清空源质
-thaumicenergistics.tooltip.button.void.allowed=罐子溢满时清空源质
-thaumicenergistics.tooltip.button.void.note=只供应给虚空罐子
-thaumicenergistics.tooltip.button.inscriber.invalid=无效配方
+thaumicenergistics.tooltip.essentia.cell.creative=无限供应所有类型的源质
+thaumicenergistics.tooltip.essentia.cell.bytes=字节已使用
+thaumicenergistics.tooltip.essentia.cell.types=类型
+thaumicenergistics.tooltip.button.void=允许销毁？
+thaumicenergistics.tooltip.button.void.disabled=不销毁源质
+thaumicenergistics.tooltip.button.void.allowed=罐子溢满时销毁源质
+thaumicenergistics.tooltip.button.void.note=仅适用于虚空罐子
+thaumicenergistics.tooltip.button.inscriber.invalid=无效的奥术配方
 thaumicenergistics.tooltip.button.inscriber.full=知识核心已满
-thaumicenergistics.tooltip.button.inscriber.delete=从核心中除去模板
-thaumicenergistics.tooltip.button.inscriber.save=向核心存入模板
+thaumicenergistics.tooltip.button.inscriber.delete=从知识核心中擦除样板
+thaumicenergistics.tooltip.button.inscriber.save=将样板保存至知识核心
 thaumicenergistics.tooltip.button.inscriber.missing=需要知识核心
-thaumicenergistics.tooltip.button.swap.armor=将你目前装备的护甲与终端中的护甲交换.
-thaumicenergistics.tooltip.button.swap.armor.title=交换护甲
+thaumicenergistics.tooltip.button.swap.armor=将你当前装备的盔甲与终端中存储的盔甲交换。
+thaumicenergistics.tooltip.button.swap.armor.title=交换盔甲
 thaumicenergistics.tooltip.arcane.assembler.hasVis=已存储Vis
 thaumicenergistics.tooltip.button.reset.aspect=重置要素
-thaumicenergistics.tooltip.button.reset.aspect.description=将左侧要素表重置为原始状态
+thaumicenergistics.tooltip.button.reset.aspect.description=将左侧要素表重置为初始状态
 thaumicenergistics.tooltip.advanced.infusion.provider.working.on=工作模式
 thaumicenergistics.tooltip.advanced.infusion.provider.normal=普通供应器
 thaumicenergistics.tooltip.advanced.infusion.provider.advanced=高级供应器
@@ -83,12 +83,12 @@ thaumicenergistics.tooltip.advanced.infusion.provider.totalbind=共绑定%d个�
 
 #GUI
 thaumicenergistics.gui.arcane.assembler.title=奥术装配室
-thaumicenergistics.gui.knowledge.inscriber.title=知识记录仪
-thaumicenergistics.gui.distillation.encoder.title=蒸馏编码台
+thaumicenergistics.gui.knowledge.inscriber.title=知识铭刻台
+thaumicenergistics.gui.distillation.encoder.title=蒸馏样板编码台
 
 thaumicenergistics.gui.selected.amount=数量
 thaumicenergistics.gui.selected.aspect=要素
-thaumicenergistics.gui.digivis.source.name=数位Vis源
+thaumicenergistics.gui.digivis.source.name=数字Vis源
 thaumicenergistics.gui.vibration.chamber.stored=存储：%d %s
 thaumicenergistics.gui.vibration.chamber.processing=正在处理：%s
 
@@ -99,122 +99,122 @@ thaumicenergistics.waila.vis.linked.devices=已连接设备：%d
 thaumicenergistics.waila.vis.source=Vis源：%d, %d, %d
 thaumicenergistics.waila.vis.source.dimension=Vis源：%d, %d, %d (%s）
 thaumicenergistics.waila.vis.source.none=Vis源：无
-thaumicenergistics.waila.vis.source.unreachable=Vis源：无法连接
+thaumicenergistics.waila.vis.source.unreachable=Vis源：无法访问
 
 #Research Tab
-tc.research_category.thaumicenergistics=奇术能源
+tc.research_category.thaumicenergistics=奇术能源学
 
 # Research basics
-tc.research_name.thaumicenergistics.TERESEARCH=奇术能源
-tc.research_text.thaumicenergistics.TERESEARCH=数字化时代也是可以用些魔法的
-thaumicenergistics.research_page.TERESEARCH.1=同时作为科学家和奥术学者，你设想有方法能将科技与魔法稳定有效地结合起来。<BR>你需要先细致研究物质与能量相互转换的法则。奇术中的要素似乎可以做到，科技中也有方法做到同样的事。<BR>这可能需要大量的研究，但你确信这样投入时间是值得的。
+tc.research_name.thaumicenergistics.TERESEARCH=奇术能源学
+tc.research_text.thaumicenergistics.TERESEARCH=奇术迈入数字时代
+thaumicenergistics.research_page.TERESEARCH.1=作为科学家与奥术学者，你推测必定能以稳定且高效的方式将科技与魔法结合起来。<BR>为此，你需要详细研究物质与能量转换的原理。奇术中很可能有能够达成这一点的要素，科技中也有具备同样能力的技术。<BR>这需要进行广泛的研究，但你确信，这会是值得投入时间的一项投资。
 
 # Research conversion cores
-tc.research_name.thaumicenergistics.TECORES=源质数位化
-tc.research_text.thaumicenergistics.TECORES=几位大小的源质液体
+tc.research_name.thaumicenergistics.TECORES=数字源质
+tc.research_text.thaumicenergistics.TECORES=源质的数字化形态
 thaumicenergistics.research_page.TECORES.1=完成源质蒸馏的研究后你突然想到可以数字化储存源质。<BR>测试了§l成型核心§r和§l破坏核心§r后你意识到仅需小改动就能做到在源质与数位格式之间转化。<BR>由于某些源质天生具有腐蚀性，就需要在电路表面覆上一层水银来预防侵蚀。
-thaumicenergistics.research_page.TECORES.2=§l扩散核心§r<BR>源质液体相对较高的波动性和所含的能量使得需先将其扩散稀释再数字化。这时候就需要某种缓冲器来容纳这些扩散的源质。<LINE>§l聚集核心§r<BR>压缩并将分散的源质重塑凝为原先的液态很可能也需要这样一个缓冲器。
+thaumicenergistics.research_page.TECORES.2=§l扩散核心§r<BR>蒸馏出的源质相对活跃且能量巨大，必须先将其扩散，再进行数字化。很可能需要某种缓冲腔来容纳扩散后的源质。<LINE>§l聚集核心§r<BR>将重新实体化的源质扩散压缩并结合回原始形态。同样很可能需要一个缓冲腔。
 
 # Research storage
-tc.research_name.thaumicenergistics.TESTORAGE=数位化源质存储
-tc.research_text.thaumicenergistics.TESTORAGE=这货真的能储存源质？
-thaumicenergistics.research_page.TESTORAGE.1=检查了现有的数字化存储媒介后你总结出确实可以储存这些数字化的源质。<BR>§l定质石英§r通过注入浓缩的物质，就会获得存储源质的能力，在数字化的格式下也是十分有效的。<BR>你总结了注入的物质越浓缩储存空间就越大的结论。但这不会大于石英本身所能承受的储存大小。
-thaumicenergistics.research_page.TESTORAGE.2=§l组件§r<BR>存储组件以数位格式存储源质。单独是无法操作的，它们需要元件外壳才能与数字网络进行交互。<LINE>§l元件外壳§r<BR>为存储组件提供了接口以及保护。
+tc.research_name.thaumicenergistics.TESTORAGE=数字源质存储
+tc.research_text.thaumicenergistics.TESTORAGE=这东西真能存储源质吗？
+thaumicenergistics.research_page.TESTORAGE.1=在检查了现有的数字存储介质后，你得出结论：自己确实能够存储数字化源质。<BR>通过向§l定质石英§r注入浓缩精粹，它将获得存储源质的能力，即便以数字形式存在，源质依然保持着惊人的活性。<BR>你推断精粹浓度越高，它所能存储的源质量就越多，不过石英本身能存储的上限仍是固有的。
+thaumicenergistics.research_page.TESTORAGE.2=§l组件§r<BR>以数字形式存储源质。除非配合元件外壳接入数字网络，否则无法工作。<BR>§l元件外壳§r<BR>提供接口并保护存储组件。
 
 # Research IO
-tc.research_name.thaumicenergistics.TEIO=数位化源质运输
-tc.research_text.thaumicenergistics.TEIO=即时运输源质。
-thaumicenergistics.research_page.TEIO.1=现在你已经知道了如何数字化源质，是时候投入实际使用了。<LINE>§l输入&输出§r<BR>通过组合恰当的核心，源质管道与结界罐子你就能输入或输出网络内的源质储存。使用源质过滤管道可以让你指定允许传输的要素。
-thaumicenergistics.research_page.TEIO.2=§l存储总线§r<BR>将输入和输出总线并入一个设备中，让你可以将外部的源质容器读取到网络中。<BR>除了存储之外，总线还可以使用虚空罐子或者物质聚合器来清除多余的源质。若使用虚空罐子，你需要在GUI中设定允许使用虚空罐子。在这里强烈建议为存储总线设定低优先级。
+tc.research_name.thaumicenergistics.TEIO=数字源质运输
+tc.research_text.thaumicenergistics.TEIO=以数字方式搬运源质！
+thaumicenergistics.research_page.TEIO.1=既然你已经知道如何将源质数字化，现在是时候把这份知识投入实践了。<LINE>§l输入&输出§r<BR>将对应的核心绑定到源质管道和源质容器上，就能把源质移入或移出存储网络。使用过滤管道可以指定允许传输哪些要素。
+thaumicenergistics.research_page.TEIO.2=§l存储总线§r<BR>将输入和输出总线合并为单一设备后，你就可以把外部源质容器用作网络存储。<BR>除了存储之外，该总线还可通过虚空罐子或物质聚合器从网络中移除多余的源质。如果使用虚空罐子，必须在GUI中勾选允许消耗按钮。此处建议为存储总线设置较低优先级。
 
 # Research Arcane crafting terminal
 tc.research_name.thaumicenergistics.TEARCANETERM=奥术合成终端
-tc.research_text.thaumicenergistics.TEARCANETERM=利用魔法§o与科技§r来合成
-thaumicenergistics.research_page.TEARCANETERM.1=你已发现使用元始要素将§l终端§r绑定到§l奥术工作台§r，就能赋予终端合成奥术物品的能力。<BR>终端仍保有其访问ME网络中物品的能力，保证了快速高效的合成，还提供了储存并交换护甲的能力，在你需要快速减免Vis消耗时你会用到的。
+tc.research_text.thaumicenergistics.TEARCANETERM=以魔法§o与科技§r进行合成
+thaumicenergistics.research_page.TEARCANETERM.1=你发现，利用元始要素将§l终端§r绑定到§l奥术工作台§r，可以让终端获得工作台合成奥术物品的能力。<BR>终端仍可访问ME网络中的物品，使合成更快、更充裕，还能存放并快速切换一套盔甲，以便在需要时获得Vis减免。
 
 # Research Essentia Provider
 tc.research_name.thaumicenergistics.TEESSPROV=源质供应器
-tc.research_text.thaumicenergistics.TEESSPROV=应汝所呼
-thaumicenergistics.research_page.TEESSPROV.1=尽管输入和输出总线适用于许多工作，它们还缺乏与复杂炼金设备相接的灵活性。为了突破这个限制你做出了一个使得这些设备能直接的从网络中获取源质的装置。<BR>使用§l源质供应器§r时就成了项轻松的工作。只要将它连接网络和设备，它就会完成剩下所有的事。<BR>和源质缓冲器相似，它也有少量吸力(8)。
+tc.research_text.thaumicenergistics.TEESSPROV=有求必应
+thaumicenergistics.research_page.TEESSPROV.1=虽然输入和输出总线能胜任许多工作，但它们在与复杂的炼金构造交互时缺乏灵活性。为克服这一限制，你发明了一种设备，可让这些构造直接向网络请求任意源质。<BR>使用§l源质供应器§r应当十分简单。只需将它同时连接到网络和构造，其余工作便会自动完成。<BR>与源质缓冲器一样，它具有少量吸取力（8）。
 
 # Research Infusion Provider
 tc.research_name.thaumicenergistics.TEINFPROV=注魔供应器
-tc.research_text.thaumicenergistics.TEINFPROV=注魔易矣
-thaumicenergistics.research_page.TEINFPROV.1=通过研究源质注魔过程，你发现了一种在数字源质与源质之间瞬时转换的方法。<BR>将§l注魔供应器§r放置在奇术设备附近后，该设备便能像从结界罐子中一样，直接从网络中抽取源质。如果供应器尝试抽取网络中不存在的要素，且有样板和合成CPU可用，它会尝试合成一批32个。<BR>这对注魔祭坛可能非常有用。
+tc.research_text.thaumicenergistics.TEINFPROV=让注魔更轻松
+thaumicenergistics.research_page.TEINFPROV.1=通过研究源质注魔过程，你发现了一种在数字源质与源质之间瞬时转换的方法。<BR>将§l注魔供应器§r放在奇术设备附近后，该设备就能像从结界罐子中一样，直接从网络抽取源质。如果供应器尝试抽取网络中不存在的要素，且有可用样板和合成CPU，它会尝试合成一批32个。<BR>这对注魔祭坛会非常有用。
 
 
 # Research Advanced Infusion Provider
 tc.research_name.thaumicenergistics.TEADVINFPROV=高级注魔供应器
 tc.research_text.thaumicenergistics.TEADVINFPROV=极简注魔
-thaumicenergistics.research_page.TEADVINFPROV.1=不断优化网络合成自动化时，注魔配方的缓慢速度肯定让你头疼了无数次。<BR>§l高级注魔供应器§r能瞬间将所有所需源质注入激活的注魔祭坛，<BR>并自动按精确数量下单任何缺失的源质。<BR>它可以绑定任意数量的注魔矩阵，水平最远12格，垂直最远5格。
+thaumicenergistics.research_page.TEADVINFPROV.1=随着你不断优化ME网络的自动合成，注魔配方缓慢的速度已无数次令你头疼。<BR>§l高级注魔供应器§r能瞬间将全部所需源质注入激活的注魔进程，并自动按精确数量下单任何缺失的源质。它可绑定任意数量的注魔矩阵，水平距离（两个坐标轴）不超过12格，垂直距离不超过5格。
 
 # Research Vis Interface
 tc.research_name.thaumicenergistics.TEVISINT=Vis中继接口
-tc.research_text.thaumicenergistics.TEVISINT=数字化使用Vis
-thaumicenergistics.research_page.TEVISINT.1=发现Vis能量网络之后，你开始研究将其与数字网络连接的方法。<BR>在细致观察Vis如何在§lVis中继器§r网络中流动后，你确信自己也能做出一个有着相似功能的数字化设备。利用数字网络的点对点能力，你就可以导入、传导Vis，并为数字设备所用，但要储存Vis你还需要进行更深入的研究。
-thaumicenergistics.research_page.TEVISINT.2=要使用§lVis中继接口§r，只需将其接入数字网络并在其上放置一个Vis中继器。中继器的底端必须附在接口上。<BR>若要将其他设备连接到接口则需§l内存卡§r。<BR>用内存卡shift右击接口，之后右击一个设备来建立连接。
-thaumicenergistics.research_page.TEVISINT.3=§l连接§r<LINE>§lVis中继接口§r。构建一个VisP2P通道。<BR>§l奥术合成终端§r。在A.C.T（奥术合成终端）中给法杖充能。<BR>§l奥术装配室§r。存储Vis，并用于合成。
+tc.research_text.thaumicenergistics.TEVISINT=数字化运用Vis
+thaumicenergistics.research_page.TEVISINT.1=在发现了Vis能量网络后，你开始追寻将数字系统接入该网络的方法。<BR>通过观察Vis如何流经§lVis中继器§r组成的网络，你相信自己能制造出一种数字设备来利用Vis。借助数字网络的点对点能力，Vis可以被输入、传导，并供你的数字设备使用。<BR>不过，要储存它还需要更多研究。
+thaumicenergistics.research_page.TEVISINT.2=要使用§lVis中继接口§r，需将其接入数字网络，并在其上放置一个Vis中继器。中继器的底座必须紧贴接口。<BR>设备若要接收Vis，必须与接口建立链接。将其他设备链接到接口需要使用§l内存卡§r。每台设备只能与一个接口链接。<BR>手持内存卡Shift右键点击接口，再右键点击一台设备即可建立链接。<BR>用空白内存卡右键点击另一台设备即可移除链接。
+thaumicenergistics.research_page.TEVISINT.3=§l链接§r<LINE>§lVis中继器接口§r：构建一条P2P Vis隧道。<BR>§l奥术合成终端§r：为A.C.T.（奥术合成终端）中的法杖充能。<BR>§l奥术装配室§r：填充Vis存储，用于合成。
 
 # Research Iron Gear Box
 tc.research_name.thaumicenergistics.TEIRONGEARBOX=铁齿轮箱
-tc.research_text.thaumicenergistics.TEIRONGEARBOX=只需转动那一个
-thaumicenergistics.research_page.TEIRONGEARBOX.1=使用过§l木质曲柄§r后你产生了些许疑问，它是否还能有所改进？<BR>你想方设法将一组齿轮装入盒子中，当其中一侧转动时便会驱动其他面的齿轮。为此你就需要比木材更加坚固的材料，最终你将铁固定在木齿轮上，做出了§l铁齿轮§r。<BR>§l铁齿轮箱§r让你能同时转动多个设备。你需要调整这些设备的朝向，让输入面朝着齿轮箱。
-thaumicenergistics.research_page.TEIRONGEARBOX.2=驱动多个设备时如两个研磨机和充能器时，动力将会被平均分配到所有可传递的方向上。<BR>它的另一个优势就在于能被多人同时使用。人数越多，输出的动力就越大。<BR>只要你能找到人能为你整天站在那里转这个……
+tc.research_text.thaumicenergistics.TEIRONGEARBOX=一次转一格
+thaumicenergistics.research_page.TEIRONGEARBOX.1=使用§l木质曲柄§r的经验让你不禁思考：这能否加以改进？<BR>你想出了一套在箱中布置一连串齿轮的办法，只要转动任意一面，其余所有面也会跟着转动。不过你需要比木头更坚固的材料，为此你将铁与木齿轮结合，制成了§l铁齿轮§r。<BR>§l铁齿轮箱§r能让你同时为多台设备摇动曲柄。你需要调整设备的朝向，让它们的输入面朝向齿轮箱。
+thaumicenergistics.research_page.TEIRONGEARBOX.2=同时为多台设备摇动曲柄时，例如两台磨具和一台充能器，曲柄动力会平均分配给所有当前可被摇动的设备。<BR>齿轮箱的另一个优点是可供多人同时使用。每多一个人摇动齿轮箱，都会增加曲柄动力输出。<BR>现在要是能有个愿意整天站在这儿替你摇曲柄的人就好了……
 
 # Research Thaumium Gear Box
 tc.research_name.thaumicenergistics.TETHAUMGBOX=奇金齿轮箱
-tc.research_text.thaumicenergistics.TETHAUMGBOX=蠢萌的免费劳力
-thaumicenergistics.research_page.TETHAUMGBOX.1=既然魔像能代替你右击操作，是时候把齿轮箱升级成适配它们的版本了。加入一点金属与魔法，你就成功地将§l铁齿轮箱§r改造成了§l奇金齿轮箱§r。<BR>重新设计的齿轮箱可以被任何拥有§l使用核心§r的魔像转动。
+tc.research_text.thaumicenergistics.TETHAUMGBOX=小小劳动力
+thaumicenergistics.research_page.TETHAUMGBOX.1=既然魔像已经能替你右键操作，是时候升级齿轮箱来适配它们了。加入一点金属与魔法，你成功了将§l铁齿轮箱§r改造成了§l奇金齿轮箱§r。<BR>重新设计的型号允许任何装有§l使用核心§r的魔像摇动齿轮箱。
 
 # Research Certus Quartz Duplication
-tc.research_name.thaumicenergistics.TECERTUSDUPE=定质石英复制
-tc.research_text.thaumicenergistics.TECERTUSDUPE=吃我炼金术
-thaumicenergistics.research_page.TECERTUSDUPE.1=你现在能用炼金术复制§l定质石英§r和§l下界石英§r了。
+tc.research_name.thaumicenergistics.TECERTUSDUPE=石英复制
+tc.research_text.thaumicenergistics.TECERTUSDUPE=杂质保留
+thaumicenergistics.research_page.TECERTUSDUPE.1=你现在可以通过炼金术复制§l定质石英水晶§r和§l下界石英§r了。
 
 # Research Knowledge Inscriber + Core
-tc.research_name.thaumicenergistics.TEKNOWLEDGEINSCRIBER=知识记录仪
-tc.research_text.thaumicenergistics.TEKNOWLEDGEINSCRIBER=魔力模板
-thaumicenergistics.research_page.TEKNOWLEDGEINSCRIBER.1=做出了§l奥术装配室§r，你需要告诉它该装配什么。你发明了一个可储存有限的奥术配方的装置。§l知识核心§r就可以储存这些配方的模板，将其放入装配室来协助它组装物品。<BR>为了将配方模板写入核心，你就需要用到§l知识记录仪§r。
-thaumicenergistics.research_page.TEKNOWLEDGEINSCRIBER.2=使用知识记录仪<BR>首先在右上角的槽放入一个§l知识核心§r。接下来，用合成栏来设置物品的合成配方。如果你有配方所需的知识（研究），就会显示出可合成的物品。再按下保存按钮就会将配方写入核心。制作的成品会显示在模板储存区。<BR>若要从核心移除一个配方，先在模板储存区选择一个模板。选择的配方模板就会显示在合成区。最后，点击删除按钮就会移除模板。
+tc.research_name.thaumicenergistics.TEKNOWLEDGEINSCRIBER=知识铭刻台
+tc.research_text.thaumicenergistics.TEKNOWLEDGEINSCRIBER=魔法样板
+thaumicenergistics.research_page.TEKNOWLEDGEINSCRIBER.1=建成§l奥术装配室§r后，你需要一种方法来教它该装配什么。<BR>你设计出了§l知识核心§r，这是一种能够存储奥术配方的设备。该核心用作样板存储，为装配室提供制作物品的指令。<BR>若要在核心上编码配方样板，你需要使用§l知识铭刻机§r。
+thaumicenergistics.research_page.TEKNOWLEDGEINSCRIBER.2=使用§l知识铭刻台§r<BR>首先将§l知识核心§r放入右上角槽位。接着，在合成方格中摆放目标物品的配方。如果你拥有该配方所需的知识（研究），成品便会显示出来。按下保存按钮即可将配方铭刻到核心上，随后成品会显示在已存储样板区域中。<BR>要从核心中移除已铭刻的配方，先从已存储样板区域选择一个样板。所选样板的配方会显示在工作台区域中。最后，点击删除按钮即可从核心中移除该样板。
 
 # Research Arcane Assembler
 tc.research_name.thaumicenergistics.TEARCANEASSEMBLER=奥术装配室
-tc.research_text.thaumicenergistics.TEARCANEASSEMBLER=装配魔力分子
-thaumicenergistics.research_page.TEARCANEASSEMBLER.1=调试§l分子装配室§r时你就想着能不能将它改装，使其能制造奥术物品。总结下来，给它嵌入相应的碎片就能让它将魔力注入物品中。它也需要中等储量的Vis，§l银树权杖§r似乎是最好的选择。<BR>注意： 需要一个完全充能的权杖，并且权杖最终不会返还。
-thaumicenergistics.research_page.TEARCANEASSEMBLER.2=§l模板存储§r<BR>装配室本身不会储存合成配方。或许你还要进一步研究才能做出储存模板的东西。<BR>§lVis补充§r<BR>补充装配室的Vis需要用到§lVis中继接口§r。<BR>§l加速卡§r<BR>每张都会减少20%的合成时间并增加50%的消耗。
-thaumicenergistics.research_page.TEARCANEASSEMBLER.3=§lVis减免§r<BR>装配室会根据工艺权杖获取一个基础的Vis减免。同时可以提供Vis减免的防具还能进一步提升减免的效果。每种要素的Vis减免可通过将鼠标悬停在GUI中的对应要素上查看。<BR>注意装配室对扭曲装备的效果不免疫。每点扭曲值都会抽取额外15%的能量来维持稳定，该效果只会在合成时生效。
+tc.research_text.thaumicenergistics.TEARCANEASSEMBLER=魔法分子装配
+thaumicenergistics.research_page.TEARCANEASSEMBLER.1=在检查§l分子装配室§r时，你想到或许可以改造这台装配室来制造奥术物品。你推断，向装配室注入合适的魔晶碎片后，它便能调控流入物品中的Vis。它还需要一定量的Vis储存，而§l银树权杖§r似乎是最佳选择。<BR>注：权杖会被注入装配室，且必须完全充能。
+thaumicenergistics.research_page.TEARCANEASSEMBLER.2=§l样板存储§r<BR>装配室本身不存储合成配方。可能需要进一步研究，以设计出某种样板存储介质。<BR>§lVis补充§r<BR>为装配室补充内部Vis储存需要借助§lVis中继接口§r。<BR>§l加速卡§r<BR>每张卡都会使合成时间减少20%，并使所需能量增加50%。
+thaumicenergistics.research_page.TEARCANEASSEMBLER.3=§lVis减免§r<BR>由于合成中使用了权杖，装配室拥有与权杖相同的基础Vis减免。为装配室提供Vis减免盔甲可进一步提升减免效果。将鼠标悬停在GUI中的要素上，即可查看该要素的减免值。<BR>装配室无法免疫扭曲装备的影响；每1点扭曲都会使装配室在合成时额外抽取15%的能量以维持稳定。
 
 # Research Wrench Focus
 tc.research_name.thaumicenergistics.TEFOCUSWRENCH=法杖核心： AE扳手
-tc.research_text.thaumicenergistics.TEFOCUSWRENCH=一些地方会用得上的
-thaumicenergistics.research_page.TEFOCUSWRENCH.1=这个法杖核心的作用类似于AE2的扳手。<BR>潜行+左键：转向。<BR>潜行+右键：拆除。
+tc.research_text.thaumicenergistics.TEFOCUSWRENCH=需要稍加组装
+thaumicenergistics.research_page.TEFOCUSWRENCH.1=此法杖核心可像AE2的扳手一样与方块和机械互动。<BR>潜行+左键点击：旋转。<BR>潜行+右键点击：拆卸。
 
 # Research Essentia Vibration Chamber
-tc.research_name.thaumicenergistics.TEESSVIBCMBR=源质谐振仓
+tc.research_name.thaumicenergistics.TEESSVIBCMBR=谐振仓
 tc.research_text.thaumicenergistics.TEESSVIBCMBR=源质驱动网络
-thaumicenergistics.research_page.TEESSVIBCMBR.1=直到现在你的网络所需的能量还是要依赖§l谐振仓§r燃烧物品。是时候改变这一切了！<BR>你造出了一台可以释放源质中的能量的设备，它可以为谐振仓提供能量。现在只需要蒸馏出§lIgnis§r或§lPotentia§r源质，你就可以仅靠烧物品来驱动你的网络了。<BR>不过要注意一点，它也有和普通谐振仓一样的限制：若网络中有足够能源，它就会降低输出以避免浪费，但只要还有源质它就会一直反应下去。
-thaumicenergistics.research_page.TEESSVIBCMBR.2=§l§n操作§r<BR>将诸如煤炭之类的物品分解，以得到Ignis或Potentia源质，这些源质可以为你带来更多的能量。你最初的估计是，将煤炭分解成源质再使用源质谐振仓供能，相比于直接烧煤，可以带来约350%的效率提升。Potentia源质似乎比Ignis源质更具有开发潜力。<BR>§l源质谐振仓§r在没有源质时，可根据实际情况智能调整对源质的需求，将需求量稳定在一个正常的水平上。当存有源质时，它只会请求更多其存有的源质。
-thaumicenergistics.research_page.TEESSVIBCMBR.3=打开GUI后，其GUI会显示当前存储的源质种类，源质数量，正在处理的源质，剩余时间以及当前产能等级。<LINE>§l§n备注§r<BR>§l源质谐振仓§r可置于§l源质终端§r中以快速填装源质。<BR>§l源质输出总线§r，§l源质存储总线§r和源质管道都可以为§l源质谐振仓§r源源不断提供源质。
+thaumicenergistics.research_page.TEESSVIBCMBR.1=在此之前，为网络供电一直依靠在§l谐振仓§r中焚烧物品。现在，情况即将改变！<BR>你制造了一个简单的装置，能够释放源质的能量来驱动谐振仓。使用蒸馏得到的§lIgnis或Potentia§r源质，可以比直接焚烧物品产生更多能量。<BR>请注意，它与原版谐振仓具有相同的调节机制：当网络能量已满时，它会放慢反应以减少能量浪费；但只要还有可用源质，它就会继续消耗。
+thaumicenergistics.research_page.TEESSVIBCMBR.2=§l§n运作方式§r<BR>将物品（例如煤）分解为Ignis或Potentia后，能从源质中获得远多于直接焚烧的能量。你早期的估算显示，处理煤源质相比直接烧煤，能量产出约提升350%。Potentia源质似乎比Ignis更强效。<BR>§l源质谐振仓§r为空时，会定期轮换所请求的源质类型。一旦储存了某种源质，它就只会继续请求更多同种源质。
+thaumicenergistics.research_page.TEESSVIBCMBR.3=打开GUI可查看已储存源质的数量与类型、当前正在处理的内容与剩余时间，以及当前的产能等级。<LINE>§l§n注意事项§r<BR>可使用§l源质谐振仓§r与§l源质终端§r的GUI交互，以快速填充或排空储存的源质。<BR>可使用§l源质输出总线§r、§l源质供应器§r和源质管道来保持§l源质谐振仓§r处于满源质状态。
 
 # Research Distillation Pattern Encoder
-tc.research_name.thaumicenergistics.TEDISTILLATIONPATTERNENCODER=蒸馏编码台
+tc.research_name.thaumicenergistics.TEDISTILLATIONPATTERNENCODER=蒸馏样板编码台
 tc.research_text.thaumicenergistics.TEDISTILLATIONPATTERNENCODER=买买买
-thaumicenergistics.research_page.TEDISTILLATIONPATTERNENCODER.1=将AE自动合成的原理进行推广后，你找到了将源质蒸馏过程写入§l编码样板§r的方法。<BR>将物品放入奇术测量仪的格子中后会揭示你所知的该物品要素组成。选择所需的要素后，便可将其编码到编码样板或可用的空白样板中。
+thaumicenergistics.research_page.TEDISTILLATIONPATTERNENCODER.1=在AE自动合成系统的原理基础上，你创造出了一种将源质蒸馏流程写入§l编码样板§r上的方法。<BR>将物品放入奇术测量仪槽位后，会显示你所掌握的物品要素构成。选择偏好的要素后，即可将其写入到编码样板或可用的空白样板中。
 
 # Research Golem Wifi Backpack
-tc.research_name.thaumicenergistics.TEGOLEMWIFIBACKPACK=无线魔像背包
+tc.research_name.thaumicenergistics.TEGOLEMWIFIBACKPACK=魔像Wi-Fi背包
 tc.research_text.thaumicenergistics.TEGOLEMWIFIBACKPACK=DigitalGolem423@ae2.net
-thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.1=你的魔像不断地奔波于各个箱子之间，帮你储存收集到的物品，以供不时之需。在看到这一切后，你开始思考一个问题：有没有可能把这个中间人裁掉？ 而当你想到你的ME网络可以做到无线访问后，你恍然大悟：你完全可以用一样的方法完成这个任务。<BR>在热火朝天地奋斗数小时后，你终于做出来了一个特制背包，魔像可以通过这个背包访问ME网络。然而这个背包也有一些局限。魔像必须处在§lAccess Point§r的范围内方可访问网络。天线上的流变珍珠可以告诉你魔像是否能访问ME网络。
-thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.2=有鉴于连接网络也需要耗能，你对充能器做了些修改，使得它可以从两个内嵌的闪耀之光中吸取能量。充能后，背包仅有一小段可与网络建立连接的时间。在这段宝贵的时间里魔像便可与网络进行无线交互。<BR>要将背包与你的网络连接，将其置于安全终端中即可。<LINE>随着你对魔像学研究的不断深入，请不要忘记继续浏览本页以查看新的用法。
-thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.3=§n迷彩§r<BR>各种迷彩可以为背包带来各种不同的风格。可用的伪装材质有：奇金块（默认），宏伟之木，砖，草垛，油脂块，腐肉块，石头，铁块，金块以及钻石块。<BR>手持目标方块右击背有背包的魔像以改变迷彩。
-thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.COREGATHER=§n聚集核心已解锁§r<IMG>thaumicenergistics:textures/gui/states.png:16:0:16:16:1.0</IMG>装备有§l聚集核心§r的魔像可将收集到的物品直接存入网络。单次存储物品之最大数取决于魔像管理每次充能的效率。
-thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.COREFILL=§n填充核心已解锁§r<IMG>thaumicenergistics:textures/gui/states.png:32:0:16:16:1.0</IMG>装备有§l填充核心§r的魔像可直接从网络中抽取物品。单次提取物品之最大数取决于魔像的GUI以及魔像管理每次充能的效率。
-thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.CORELIQUID=§n移液核心已解锁§r<IMG>thaumicenergistics:textures/gui/states.png:48:0:16:16:1.0</IMG>装备有§l移液核心§r的魔像可直接从网络中抽取液体。单次提取流体之最大数取决于魔像管理每次充能的效率。<LINE>特别提醒：在ME网络中存储流体的功能需要别的MOD支持，例如Extra Cells 2。
-thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.COREALCHEMY=§n炼金核心已解锁§r<IMG>thaumicenergistics:textures/gui/states.png:64:0:16:16:1.0</IMG>装备有§l炼金核心§r的魔像可自动从网络中自动存入或抽取源质。单次传输源质之最大数取决于魔像管理每次充能的效率。<BR>当魔像被放置于源质来源上时，例如放置于炼金熔炉上时，它会自动将源质存入网络。<BR>若是要求魔像填装源质容器，例如罐子，那么它会从网络中提取源质。
-thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.UPGRADEORDER=§n秩序升级已解锁§r<IMG>thaumcraft:textures/items/golem_upgrade_order.png:0:0:255:255:0.0625</IMG>装备有秩序升级的魔像会更高效地管理背包能量，这为其带来了单次充能后工作量的提升。
-thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.ADVANCEDGOLEM=§n高级魔像§r<IMG>thaumcraft:textures/items/brain.png:0:0:255:255:0.0625</IMG>高级魔像每次充能后的工作量是原来的两倍。
+thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.1=看着你的魔像四处奔波，把采集到的物品放进箱子里等你之后收取和存放，你开始琢磨能不能省去这个中间环节。当你意识到可以利用网络的无线能力来直接做到这一点时，灵感便出现了。<BR>经过数小时废寝忘食的工作，你制作出了一个能让魔像接入网络的背包。不过这个背包也有一些限制：魔像必须位于§l访问节点§r的范围内才能与网络通信。天线顶端的流变珍珠会指示魔像是否能够与网络通信。
+thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.2=由于与网络通信需要耗能，你加装了一个充能器，从两颗内嵌的闪耀之光中汲取能量。充满电后，背包只能传输很短一段时间，随后就会开始下一轮充能。在这段可用窗口内，魔像便能与网络交互。<BR>要将背包与你的网络关联，请把它放入安全终端。<LINE>随着你魔像学研究的推进，记得回来查看这个背包可能新增的用途。
+thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.3=§n伪装板§r<BR>伪装板可用于给背包应用多种外观：奇金块（默认）、宏伟之木原木、砖块、干草捆、油脂方块、腐肉块、石头、铁块、金块和钻石块。<BR>手持伪装板右键点击背着背包的魔像即可应用。
+thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.COREGATHER=§n收集核心已解锁§r<IMG>thaumicenergistics:textures/gui/states.png:16:0:16:16:1.0</IMG>装配§l收集核心§r的魔像可将收集到的物品直接存入网络。单次最多存入的物品数量取决于魔像对每次充能的利用效率。
+thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.COREFILL=§n填充核心已解锁§r<IMG>thaumicenergistics:textures/gui/states.png:32:0:16:16:1.0</IMG>装配§l填充核心§r的魔像可以从网络中取出物品。单次最多取出的物品数量取决于魔像的GUI设置，以及魔像对每次充能的利用效率。
+thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.CORELIQUID=§n倾注核心已解锁§r<IMG>thaumicenergistics:textures/gui/states.png:48:0:16:16:1.0</IMG>装配§l倾注核心§r的魔像可以从网络中取出流体。单次最多取出的流体量取决于魔像对每次充能的利用效率。<LINE>特别说明：在AE网络中存储流体需要借助其他模组的支持，例如 Extra Cells 2。
+thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.COREALCHEMY=§n炼金核心已解锁§r<IMG>thaumicenergistics:textures/gui/states.png:64:0:16:16:1.0</IMG>装配§l炼金核心§r的魔像可以向网络存入或从中取出源质。单次最多传输的源质量取决于魔像对每次充能的利用效率。<BR>当魔像被放置在源质来源旁时，例如炼金炉，它会将采集到的源质存入网络中。<BR>当魔像被指示填充源质容器时，例如罐子，它会从网络中取出源质。
+thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.UPGRADEORDER=§n秩序升级已解锁§r<IMG>thaumcraft:textures/items/golem_upgrade_order.png:0:0:255:255:0.0625</IMG>装配秩序升级的魔像能更好地管理背包的每次充能，提高每次充能可完成的工作量。
+thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.ADVANCEDGOLEM=§n高级魔像§r<IMG>thaumcraft:textures/items/brain.png:0:0:255:255:0.0625</IMG>高级魔像每次充能可完成的工作量是普通魔像的两倍。
 
 # Research Cell Microscope
-tc.research_name.thaumicenergistics.TECELLMICROSCOPE=元件显微学
-tc.research_text.thaumicenergistics.TECELLMICROSCOPE=风夸克与地夸克
-thaumicenergistics.research_page.TECELLMICROSCOPE.1=经过仔细的研究与实验，你发明了一种显微扫描设备，可以生成存储元件中所包含能量的详细图像。 这个过程十分复杂，在此过程中元件需要处于地面上。<LINE>元件中包含的所有物品都将被扫描，就像使用§l奇术测量仪§r扫描一样。
+tc.research_name.thaumicenergistics.TECELLMICROSCOPE=元件显微观测
+tc.research_text.thaumicenergistics.TECELLMICROSCOPE=Aer夸克与Terra夸克
+thaumicenergistics.research_page.TECELLMICROSCOPE.1=经过细致的研究与实验，你研制出了一种显微扫描装置，能够生成存储元件内部所含能量的详细图像。这是一项精密的工作，过程中需要把单元放在地面上。<BR>单元内的所有内容物都会被扫描，如同通过§l奇术测量仪§r扫描一般。

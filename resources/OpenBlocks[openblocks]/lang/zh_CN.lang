@@ -59,19 +59,19 @@ openblocks.gui.restore_inv.content=要恢复玩家的物品栏状态,你需要�
 openblocks.gui.bkey.title=臭名昭著的 'B' 键
 openblocks.gui.bkey.content=“B”键是一个特殊的快捷键。\n\n启用客户端和服务端配置文件中“tomfoolery”分类下的“weAreSeriousPeople”选项后，你会获得独有的消化系统。\n\n试着吃一些美味黏土，接着按“B”键消化！
 
-openblocks.gui.unstable.title=附魔: 震荡不定
+openblocks.gui.unstable.title=魔咒：震荡不定
 openblocks.gui.unstable.content=我们收到一份未经证实的报告，当越过某个方块或受到攻击时，你身上携带的火药将会变得极其不稳定。\n\n对此可能造成的任何损失我们恕不负责！
 
-openblocks.gui.flimflam.title=附魔: 尔虞我诈
-openblocks.gui.flimflam.content=科学家尚未研究出这个附魔的用途.
+openblocks.gui.flimflam.title=魔咒：尔虞我诈
+openblocks.gui.flimflam.content=科学家尚未研究出这个魔咒的用途.
 
-openblocks.gui.laststand.title=附魔: 屹立不倒
-openblocks.gui.laststand.content=当你面对死亡,屹立不倒附魔会消耗经验来做最后的挣扎.\n\n如果你的血量降到0.5颗心以下,你就会被夺去一些经验来保住自己的小命.此项附魔的等级越高失去的经验就越少.
+openblocks.gui.laststand.title=魔咒：屹立不倒
+openblocks.gui.laststand.content=当你面对死亡,屹立不倒魔咒会消耗经验来做最后的挣扎.\n\n如果你的血量降到0.5颗心以下,你就会被夺去一些经验来保住自己的小命.此项魔咒的等级越高失去的经验就越少.
 
 openblocks.changelog.title=开放式方块更新日志%s
-openblocks.misc.url=链接: %s
-openblocks.misc.type=类型: %s
-openblocks.misc.uses=剩余使用次数: %.2f
+openblocks.misc.url=链接：%s
+openblocks.misc.type=类型：%s
+openblocks.misc.uses=剩余使用次数：%.2f
 openblocks.misc.color=颜色：%06X
 openblocks.misc.mode=涂鸦类型：%s
 openblocks.misc.mode.block=方块

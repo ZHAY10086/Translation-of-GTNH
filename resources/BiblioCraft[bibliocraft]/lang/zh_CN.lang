@@ -4,7 +4,7 @@ language.code=zh_CN
 
 // Tab Names
 itemGroup.BiblioCraft=BiblioCraft
-itemGroup.BiblioCraftLights=BiblioCraft|灯具
+itemGroup.BiblioCraftLights=BiblioCraft丨灯具
 item.paneler.panels=板材:
 
 //BiblioCraft v1.11.2 additions
@@ -54,7 +54,7 @@ jds.tileentitytypemachine=排版台
 jds.tileentitytable=桌
 jds.tileentityswordpedestal=剑座
 jds.tileentityseat=椅子
-jds.tileentityprintpress=印刷机
+jds.tileentityprintpress=拓印机
 jds.tileentitypaintpress=压印机
 jds.tileentitypainting=画框
 

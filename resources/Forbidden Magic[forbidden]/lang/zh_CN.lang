@@ -41,9 +41,9 @@ item.FMResource.1.name=暗影墨水
 item.FMResource.2.name=魔力钢粒
 item.FMResource.3.name=腐化血碎片
 item.FMResource.4.name=源质钢粒
-item.MobCrystalEmpty.name=空白留影水晶
-item.MobCrystal.name=%s 留影水晶
-item.DiabolistFork.name=妖魔之叉
+item.MobCrystalEmpty.name=空白刻印水晶
+item.MobCrystal.name=%s 刻印水晶
+item.DiabolistFork.name=恶魔学者之叉
 item.DiabolistSpork.name=劫难叉勺
 item.GluttonyShard.name=饕餮碎片
 item.Bloodwell.name=血腥抄写工具
@@ -158,7 +158,7 @@ message.collar.youplacecollar=你向%s的脖子上戴上了项圈.
 #
 # Misc
 itemGroup.forbidden=禁忌魔法
-itemGroup.mobcrystal=留影水晶
+itemGroup.mobcrystal=刻印水晶
 tc.research_category.FORBIDDEN=伪经
 description.villager.profession.forbidden.heretic=异教徒
 death.attack.blooderp=%1$s的血流干了
@@ -171,7 +171,7 @@ forbidden.research_text.NETHERSHARDS=为了为所欲为。
 forbidden.research_page.NETHERSHARDS.1=诡异的能量流打着漩儿贯穿着下界。有时候，正如我们所知，当某些共鸣事件发生之际，这些能量流会凝结成一些水晶碎片。
 forbidden.research_page.NETHERSHARDS.2=这些水晶内充斥着世间诸罪，对那些更肆无忌惮的奇术使来说用途广泛。<BR>目前有7种记录在案的下界碎片，分别与不同的“死罪”相谐。<BR><BR><IMG>forbidden:textures/misc/research.png:0:0:111:16:1</IMG><BR>
 forbidden.research_page.NETHERSHARDS.2b=这些水晶内充斥着世间诸罪，对那些更加百无禁忌的奇术使来说用途广泛。<BR>目前有6种记录在案的下界碎片，分别与不同的“死罪”相谐。<BR><BR><IMG>forbidden:textures/misc/research.png:0:16:95:16:1</IMG><BR>
-forbidden.research_page.NETHERSHARDS.3=暴怒碎片凝结了各种暴力行径。逞凶滥武越肆无忌惮之地越可能出现暴怒碎片。<BR><BR>怠倦碎片会在人们妄想毫不付出，仅仅靠假手他人或投机倒把就能收集到资源的时候凝固成形。<BR><BR>妒忌碎片会被那些觊觎者从拥有它们的人手里夺走。<BR><BR>傲慢碎片会在那些真正强大的生物颜面扫地时具现。<BR><BR>贪婪碎片在利用附魔牟利时出现。<BR><BR>色欲碎片从动物群的繁衍中诞生。
+forbidden.research_page.NETHERSHARDS.3=暴怒碎片凝结了各种暴力行径。逞凶滥武越肆无忌惮之地越可能出现暴怒碎片。<BR><BR>怠倦碎片会在人们妄想毫不付出，仅仅靠假手他人或投机倒把就能收集到资源的时候凝固成形。<BR><BR>妒忌碎片会被那些觊觎者从拥有它们的人手里夺走。<BR><BR>傲慢碎片会在那些真正强大的生物颜面扫地时具现。<BR><BR>贪婪碎片在利用魔咒牟利时出现。<BR><BR>色欲碎片从动物群的繁衍中诞生。
 forbidden.research_page.NETHERSHARDS.3b=愤怒碎片会在暴力行为周围结晶。使用的物理力量越过度，愤怒碎片出现的可能性就越大。<BR><BR>懒惰碎片会在利用替身和意外事件不劳而获地收集资源时凝结。<BR><BR>嫉妒碎片会被觊觎者从拥有者身上夺取。<BR><BR>骄傲碎片会在真正强大的生物被削弱时具象化。<BR><BR>暴食碎片会在有人大快朵颐时结晶。<BR><BR>贪婪碎片会在利用附魔牟利时出现。
 #
 forbidden.research_name.SKULLAXE=啄颅斧
@@ -284,13 +284,13 @@ forbidden.research_page.BLACKFLOWER.1=没有比一个湿漉漉的奇术使还要
 forbidden.research_name.WRATHCAGE=暴怒之笼
 forbidden.research_text.WRATHCAGE=战无止境
 forbidden.research_page.WRATHCAGE.1=有时候，小打小杀就是不够。诚然，杀掉一只孤零零的怪物相当令人身通体便，但想象一下屠戮掉一大波可憎小蠢蛋的画面吧。<BR><BR>为了实现这一目标，你研究出一种方法，能够重新制造出古代废墟中的怪物。不像天然的刷怪笼，暴怒之笼由红石信号控制，因而无需感应是否有人类出现，而且这种笼子可以比刷怪笼这种古代设备运行得更快速。
-forbidden.research_page.WRATHCAGE.2=然而，你无法复制天然刷怪笼无限刷怪的特性。每诞下一只生物都会让暴怒笼子消耗一点点用管道导入其内的源质。依据对应生物的不同，暴怒之笼需要不同类型的源质。抑或你可以导入Ira源质来作为燃料。也可以使用Desidia来实现另外一些功能。<BR><BR>拿着妖魔之叉右键暴怒之笼，能够循环切换其使用的燃料类型，切换它抽取哪一种源质。
-forbidden.research_page.WRATHCAGE.3=要使暴怒之笼与某种指定生物绑定，可以使用留影水晶右击笼子。携带空白留影水晶用妖魔之叉杀死生物能够将生物的信息烙印到水晶之中。
+forbidden.research_page.WRATHCAGE.2=然而，你无法复制天然刷怪笼无限刷怪的特性。每诞下一只生物都会让暴怒笼子消耗一点点用管道导入其内的源质。依据对应生物的不同，暴怒之笼需要不同类型的源质。抑或你可以导入Ira源质来作为燃料。也可以使用Desidia来实现另外一些功能。<BR><BR>拿着恶魔学者之叉右键暴怒之笼，能够循环切换其使用的燃料类型，切换它抽取哪一种源质。
+forbidden.research_page.WRATHCAGE.3=要使暴怒之笼与某种指定生物绑定，可以使用刻印水晶右击笼子。携带空白刻印水晶用恶魔学者之叉杀死生物能够将生物的信息烙印到水晶之中。
 #
 forbidden.research_name.FORK=恶魔学者之叉
 forbidden.research_text.FORK=奥术调校工具
 forbidden.research_page.FORK.1=你制造了一件工具，可帮助你摆弄各种炼狱装置。恶魔学者之叉上的石英叉齿使其能够与奥术能量调谐。<BR><BR>除了用于调校设备外，这把叉子也可作为实用的武器。<BR><BR>随着你解锁更多研究，更多信息应会出现在后续页面中。
-forbidden.research_page.FORK.wc=如果恶魔学者之叉用于击杀兼容的生物，且你的物品栏中有空白印刻水晶，它便会将印记刻入水晶。随后可使用已印刻水晶将暴怒之笼调谐至该怪物。<BR><BR>这把叉子还可用于调整暴怒之笼使用哪种源质作为燃料。只需用恶魔学者之叉右击暴怒之笼，即可在三种不同燃料类型之间循环切换。
+forbidden.research_page.FORK.wc=如果恶魔学者之叉用于击杀兼容的生物，且你的物品栏中有空白刻印水晶，它便会将印记刻入水晶。随后可使用刻印水晶将暴怒之笼调谐至该怪物。<BR><BR>这把叉子还可用于调整暴怒之笼使用哪种源质作为燃料。只需用恶魔学者之叉右击暴怒之笼，即可在三种不同燃料类型之间循环切换。
 #
 forbidden.research_name.MORPHTOOLS=避役工具
 forbidden.research_text.MORPHTOOLS=对此有对应的魔咒……

@@ -399,11 +399,11 @@ item.debugger.name=调试器
 item.debugger.warning=仅用于测试!会导致泄密.
 item.package.name=包
 
-itemGroup.buildcraft.boards=建筑|机器人
+itemGroup.buildcraft.boards=建筑丨机器人
 itemGroup.buildcraft.main=建筑
-itemGroup.buildcraft.pipes=建筑|管道
-itemGroup.buildcraft.facades=建筑|伪装板
-itemGroup.buildcraft.gates=建筑|门
+itemGroup.buildcraft.pipes=建筑丨管道
+itemGroup.buildcraft.facades=建筑丨伪装板
+itemGroup.buildcraft.gates=建筑丨门
 
 tile.architectBlock.name=建筑工作台
 tile.laserTableBlock.name=台座

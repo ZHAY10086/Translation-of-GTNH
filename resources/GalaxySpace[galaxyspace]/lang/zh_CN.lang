@@ -557,9 +557,9 @@ gui.quantbow.desc2=火矢
 
 gs.success.name=当前Galaxy Space版本：
 
-itemGroup.AddonsBlocks=星空|方块
-itemGroup.AddonsItems=星空|物品
-itemGroup.AddonsArmor=星空|装备
+itemGroup.AddonsBlocks=星空丨方块
+itemGroup.AddonsItems=星空丨物品
+itemGroup.AddonsArmor=星空丨装备
 
 entity.GalacticraftCore.Crawler.name=飞鱼座爬行蛇
 entity.GalacticraftCore.EvolvedBlaze.name=进化烈焰人

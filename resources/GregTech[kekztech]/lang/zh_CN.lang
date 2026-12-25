@@ -51,19 +51,19 @@ tile.kekztech_tfftstoragefield_block.hint.3=提示方块[3]：EV+玻璃、TFFT�
 tile.kekztech_tfftstoragefield_block.hint.4=提示方块[4]：EV+玻璃
 
 # -------- Lapotronic Super Capacitor: Structure Blocks
-tile.kekztech_lapotronicenergyunit_block.name=兰波顿机械方块/电容
-tile.kekztech_lapotronicenergyunit_block.0.name=兰波顿超级电容机械方块
-tile.kekztech_lapotronicenergyunit_block.1.name=兰波顿电容（IV）
-tile.kekztech_lapotronicenergyunit_block.2.name=兰波顿电容（LuV）
-tile.kekztech_lapotronicenergyunit_block.3.name=兰波顿电容（ZPM）
-tile.kekztech_lapotronicenergyunit_block.4.name=兰波顿电容（UV）
+tile.kekztech_lapotronicenergyunit_block.name=青金元机械方块/电容
+tile.kekztech_lapotronicenergyunit_block.0.name=青金元超级电容机械方块
+tile.kekztech_lapotronicenergyunit_block.1.name=青金元电容（IV）
+tile.kekztech_lapotronicenergyunit_block.2.name=青金元电容（LuV）
+tile.kekztech_lapotronicenergyunit_block.3.name=青金元电容（ZPM）
+tile.kekztech_lapotronicenergyunit_block.4.name=青金元电容（UV）
 tile.kekztech_lapotronicenergyunit_block.5.name=终极电容（UHV）
 tile.kekztech_lapotronicenergyunit_block.6.name=空电容（-）
-tile.kekztech_lapotronicenergyunit_block.7.name=兰波顿电容（EV）
+tile.kekztech_lapotronicenergyunit_block.7.name=青金元电容（EV）
 tile.kekztech_lapotronicenergyunit_block.8.name=极·终极电容（UEV）
 tile.kekztech_lapotronicenergyunit_block.9.name=狂·终极电容（UIV）
 tile.kekztech_lapotronicenergyunit_block.10.name=太·终极电容（UMV）
-tile.kekztech_lapotronicenergyunit_block.desc=兰波顿超级电容库的组成部分
+tile.kekztech_lapotronicenergyunit_block.desc=青金元超级电容库的组成部分
 
 # -------- Thaumium Reinforced Jar: Block
 tile.kekztech_thaumiumreinforcedjar_block.name=奇金强化罐子
@@ -94,11 +94,11 @@ tile.kekztech_largehextile_block.name=大六角瓷砖
 
 # -------- Achievements
 achievement.tile.kekztech_lapotronicenergyunit_block.2.desc=捡起此物品以在NEI内解锁该合成表
-achievement.tile.kekztech_lapotronicenergyunit_block.2=兰波顿电容（LuV）
+achievement.tile.kekztech_lapotronicenergyunit_block.2=青金元电容（LuV）
 achievement.tile.kekztech_lapotronicenergyunit_block.3.desc=捡起此物品以在NEI内解锁该合成表
-achievement.tile.kekztech_lapotronicenergyunit_block.3=兰波顿电容（ZPM）
+achievement.tile.kekztech_lapotronicenergyunit_block.3=青金元电容（ZPM）
 achievement.tile.kekztech_lapotronicenergyunit_block.4.desc=捡起此物品以在NEI内解锁该合成表
-achievement.tile.kekztech_lapotronicenergyunit_block.4=兰波顿电容（UV）
+achievement.tile.kekztech_lapotronicenergyunit_block.4=青金元电容（UV）
 achievement.tile.kekztech_lapotronicenergyunit_block.5.desc=捡起此物品以在NEI内解锁该合成表
 achievement.tile.kekztech_lapotronicenergyunit_block.5=终极电容（UHV）
 achievement.tile.kekztech_lapotronicenergyunit_block.8.desc=超神！
@@ -172,8 +172,8 @@ kekztech.infodata.tank.tfft.auto_voiding=自动销毁：%b
 kekztech.structure.glass_incompatible=§c玻璃配置不兼容
 
 kekztech.multiblock.LapotronicSuperCapacitor.machine_type=能量缓存器，LSC
-kekztech.multiblock.LapotronicSuperCapacitor.casing=兰波顿超级电容库机械方块
-kekztech.multiblock.LapotronicSuperCapacitor.capacitor=兰波顿电容
+kekztech.multiblock.LapotronicSuperCapacitor.casing=青金元超级电容库机械方块
+kekztech.multiblock.LapotronicSuperCapacitor.capacitor=青金元电容
 kekztech.multiblock.LapotronicSuperCapacitor.structure_footer=至少50%电容需要为非空电容
 
 kekztech.multiblock.SOFuelCell.machine_type=燃气轮机，SOFC
@@ -190,5 +190,5 @@ kekztech.multiblock.TankTFFT.footer2=在多重输入/输出仓上放置流体存
 # Multiblocks
 gt.blockmachines.multimachine.fuelcellmk1.name=固体氧化物燃料电池 Mk-I
 gt.blockmachines.multimachine.fuelcellmk2.name=固体氧化物燃料电池 Mk-II
-gt.blockmachines.multimachine.supercapacitor.name=兰波顿超级电容库
+gt.blockmachines.multimachine.supercapacitor.name=青金元超级电容库
 gt.blockmachines.multimachine.tfft.name=TFFT

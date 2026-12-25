@@ -333,7 +333,7 @@ witchinggadgets_research_page.WGBAUBLES.3=§l狂战士护腕：§r<BR>这些覆�
 witchinggadgets_research_page.WGBAUBLES.4=§l迅捷护腕：§r<BR>这些护腕由矮人中的奇术使所设计，能赋予你快速挖掘的能力。它们的效果随工作环境而变化，提升水下，空中以及对坚硬材料的挖掘速度。<BR>它们也会提升爬梯子的速度，以便你能快速从地下脱离。
 witchinggadgets_research_page.WGBAUBLES.5=§l炽天使护符：§r<BR>飞行是许多人渴望拥有的能力，那是一种太过高级的魔法。不过你能在空中小跳一下。<BR>这个魔咒会召唤出一对强大的魔法翅膀，让你在空中进行第二次跳跃。
 witchinggadgets_research_page.WGBAUBLES.6=§l狙击指环：§r<BR>有些黑暗生物由于太过强大而最好不要和它们肉搏，因此和它们保持一定距离是一个明智的选择。使用狙击指环会使得这个任务更加容易。<BR>戴上这个指环的时候，你会提升拉开弓时候的移动速度。潜行时可以让你更容易瞄准一个目标。
-witchinggadgets_research_page.WGBAUBLES.7=§l贪婪指环：§r<BR>幸运万岁！但没人能一直保持好运气。你想出了一个办法来增加自己的运气，给戒指镶上一枚金币然后施以魔法。<BR>§o戴着这个指环时你的时运和抢夺等级就会提升2级。<BR>制作金币的附魔书所带的附魔种类不限。§r
+witchinggadgets_research_page.WGBAUBLES.7=§l贪婪指环：§r<BR>幸运万岁！但没人能一直保持好运气。你想出了一个办法来增加自己的运气，给戒指镶上一枚金币然后施以魔法。<BR>§o戴着这个指环时你的时运和抢夺等级就会提升2级。<BR>制作金币的附魔书所带的魔咒种类不限。§r
 witchinggadgets_research_page.WGBAUBLES.8=§l 幸运金币：§r<BR>一枚被施加了魔法的幸运金币，随时可以使用。§r
 
 #
@@ -360,7 +360,7 @@ witchinggadgets_research_page.CLOAK_WOLF.1=古老的传说讲述了那些狂战�
 #
 witchinggadgets_research_name.CLOAKKAMA=卡玛短袍
 witchinggadgets_research_text.CLOAKKAMA=[WG]这不是一个短裙！
-witchinggadgets_research_page.CLOAKKAMA.1=斗篷及其派生物都兼顾了外观与实用性，但未必太大而显得有点笨重了。将它们缩短然后连接到腰带上就有了卡玛短袍，一种半遮蔽式的护腿。它们的功能保持不变，只是穿着的位置发生了变化。<BR>§l§4警告： 由于未知的错误，shift点击取出工作台的合成物会丢失NBT数据。如果想要保留斗篷的附魔，染色及其内容物，请确保以正常的点击取出合成品。
+witchinggadgets_research_page.CLOAKKAMA.1=斗篷及其派生物都兼顾了外观与实用性，但未必太大而显得有点笨重了。将它们缩短然后连接到腰带上就有了卡玛短袍，一种半遮蔽式的护腿。它们的功能保持不变，只是穿着的位置发生了变化。<BR>§l§4警告： 由于未知的错误，shift点击取出工作台的合成物会丢失NBT数据。如果想要保留斗篷的魔咒，染色及其内容物，请确保以正常的点击取出合成品。
 #
 
 
@@ -372,37 +372,37 @@ witchinggadgets_research_name.ALCHEMICALTRANSMOGRIFY=炼金转变
 witchinggadgets_research_text.ALCHEMICALTRANSMOGRIFY=[WG]绿草生长，孢子纷飞
 witchinggadgets_research_page.ALCHEMICALTRANSMOGRIFY.1=扩展你的炼金学知识，让你能进一步活化泥土，粉碎圆石，或是纯化沙砾。
 #
-witchinggadgets_research_name.PURECINNABAR=晶簇化：朱砂
-witchinggadgets_research_text.PURECINNABAR=[WG]提纯朱砂成为矿簇
-witchinggadgets_research_page.PURECINNABAR.1=矿簇是稀有的纯金属凝聚物。现在你也能提纯并凝聚朱砂矿中的金属从而获取朱砂矿簇了。<BR>冶炼这些矿簇可获得双倍产量的水银。
+witchinggadgets_research_name.PURECINNABAR=朱砂纯化
+witchinggadgets_research_text.PURECINNABAR=[WG]将朱砂提纯为原生矿簇
+witchinggadgets_research_page.PURECINNABAR.1=原生矿簇是呈最纯净形态的金属稀有富集物。你发现了一种将普通朱砂矿石提纯并富集为原生朱砂矿簇的方法。<BR>熔炼这些矿簇时，产出的水银数量是平常的两倍。
 #
-witchinggadgets_research_name.METALLURGICPERFECTION_CLUSTERS=通用炼金：晶簇化
-witchinggadgets_research_text.METALLURGICPERFECTION_CLUSTERS=[WG]提纯大多数矿石成为矿簇
-witchinggadgets_research_page.METALLURGICPERFECTION_CLUSTERS.1=晶簇化的过程似乎对你至今发现的所有金属都适用。<BR>遵循这个逻辑，你创造了通用的提纯理论，让你能将大部分已知矿物中的金属凝聚，从而提纯为矿簇。
+witchinggadgets_research_name.METALLURGICPERFECTION_CLUSTERS=冶金精通：纯化
+witchinggadgets_research_text.METALLURGICPERFECTION_CLUSTERS=[WG]将大多数矿石提纯为原生矿簇
+witchinggadgets_research_page.METALLURGICPERFECTION_CLUSTERS.1=事实证明，到目前为止你所尝试过的所有金属，其纯化过程都非常相似。<BR>遵循这一逻辑，你建立了一套适用于该过程的通用理论，使你能够将遇到的大多数矿石转化为金属浓度更高的提纯矿簇。你的知识还进一步提高了这一流程的效率。
 #
-witchinggadgets_research_name.METALLURGICPERFECTION_TRANSMUTATION=通用炼金：嬗变
-witchinggadgets_research_text.METALLURGICPERFECTION_TRANSMUTATION=[WG]嬗变大多数金属
-witchinggadgets_research_page.METALLURGICPERFECTION_TRANSMUTATION.1=金属嬗变术似乎对你至今发现的所有金属都适用。<BR>遵循这个逻辑，你创造了通用的嬗变理论，让你能利用§5metallum§0源质以及对应要素合成额外的金属粒。
+witchinggadgets_research_name.METALLURGICPERFECTION_TRANSMUTATION=冶金精通：嬗变
+witchinggadgets_research_text.METALLURGICPERFECTION_TRANSMUTATION=[WG]将大多数金属转化为其他金属
+witchinggadgets_research_page.METALLURGICPERFECTION_TRANSMUTATION.1=事实证明，到目前为止你所尝试过的所有金属，其嬗变过程都非常相似。<BR>遵循这一逻辑，你建立了一套适用于该过程的通用理论，使你能够通过混合§5Metallum§0与金属对应的标识要素，合成额外的粒。
 #
-witchinggadgets_research_name.PUREALUMINUM=晶簇化：铝
-witchinggadgets_research_text.PUREALUMINUM=[WG]提纯铝成为矿簇
-witchinggadgets_research_page.PUREALUMINUM.1=矿簇是稀有的纯金属凝聚物。你已发现了从铝矿中提纯并凝出铝矿簇的方法。<BR>这些矿簇熔炼后会产出通常产量两倍的铝锭。
+witchinggadgets_research_name.PUREALUMINUM=铝纯化
+witchinggadgets_research_text.PUREALUMINUM=[WG]将铝提纯为原生矿簇
+witchinggadgets_research_page.PUREALUMINUM.1=原生矿簇是呈最纯净形态的金属稀有富集物。你发现了一种将普通铝矿石提纯并富集为原生铝矿簇的方法。<BR>熔炼这些矿簇时，产出的铝锭数量是平常的两倍。
 #
-witchinggadgets_research_name.PURECOBALT=晶簇化：钴
-witchinggadgets_research_text.PURECOBALT=[WG]提纯钴成为矿簇
-witchinggadgets_research_page.PURECOBALT.1=矿簇是稀有的纯金属凝聚物。你已发现了从钴矿中提纯并凝出钴矿簇的方法。<BR>这些矿簇熔炼后会产出通常产量两倍的钴锭。
+witchinggadgets_research_name.PURECOBALT=钴纯化
+witchinggadgets_research_text.PURECOBALT=[WG]将钴提纯为原生矿簇
+witchinggadgets_research_page.PURECOBALT.1=原生矿簇是呈最纯净形态的金属稀有富集物。你发现了一种将普通钴矿石提纯并富集为原生钴矿簇的方法。<BR>熔炼这些矿簇时，产出的钴锭数量是平常的两倍。
 #
-witchinggadgets_research_name.PUREARDITE=晶簇化：阿迪特
-witchinggadgets_research_text.PUREARDITE=[WG]提纯阿迪特成为矿簇
-witchinggadgets_research_page.PUREARDITE.1=矿簇是稀有的纯金属凝聚物。你已发现了从阿迪特矿中提纯并凝出阿迪特矿簇的方法。<BR>这些矿簇熔炼后会产出通常产量两倍的阿迪特锭。
+witchinggadgets_research_name.PUREARDITE=阿迪特纯化
+witchinggadgets_research_text.PUREARDITE=[WG]将阿迪特提纯为原生矿簇
+witchinggadgets_research_page.PUREARDITE.1=原生矿簇是呈最纯净形态的金属稀有富集物。你发现了一种将普通阿迪特矿石提纯并富集为原生阿迪特矿簇的方法。<BR>熔炼这些矿簇时，产出的阿迪特锭数量是平常的两倍。
 #
-witchinggadgets_research_name.PURENICKEL=晶簇化：镍
-witchinggadgets_research_text.PURENICKEL=[WG]提纯镍成为矿簇
-witchinggadgets_research_page.PURENICKEL.1=矿簇是稀有的纯金属凝聚物。你已发现了从镍矿中提纯并凝出镍矿簇的方法。<BR>这些矿簇熔炼后会产出通常产量两倍的镍锭。
+witchinggadgets_research_name.PURENICKEL=镍纯化
+witchinggadgets_research_text.PURENICKEL=[WG]将镍提纯为原生矿簇
+witchinggadgets_research_page.PURENICKEL.1=原生矿簇是呈最纯净形态的金属稀有富集物。你发现了一种将普通镍矿石提纯并富集为原生镍矿簇的方法。<BR>熔炼这些矿簇时，产出的镍锭数量是平常的两倍。
 #
-witchinggadgets_research_name.PUREFZDARKIRON=晶簇化：玄铁
-witchinggadgets_research_text.PUREFZDARKIRON=[WG]提纯玄铁成为矿簇
-witchinggadgets_research_page.PUREFZDARKIRON.1=矿簇是稀有的纯金属凝聚物。你已发现了从玄铁矿中提纯并凝出玄铁矿簇的方法。<BR>这些矿簇熔炼后会产出通常产量两倍的玄铁锭。
+witchinggadgets_research_name.PUREFZDARKIRON=玄铁纯化
+witchinggadgets_research_text.PUREFZDARKIRON=[WG]将玄铁提纯为原生矿簇
+witchinggadgets_research_page.PUREFZDARKIRON.1=原生矿簇是呈最纯净形态的金属稀有富集物。你发现了一种将普通玄铁矿石提纯并富集为原生玄铁矿簇的方法。<BR>熔炼这些矿簇时，产出的玄铁锭数量是平常的两倍。
 
 #
 witchinggadgets_research_name.TRANSALUMINUM=嬗变术：铝
@@ -467,7 +467,7 @@ witchinggadgets_research_page.ENCH_BACKSTAB.1=有了潜行的附魔后，你想�
 #
 witchinggadgets_research_name.ENCH_RIDEPROTECT=魔咒：解缚
 witchinggadgets_research_text.ENCH_RIDEPROTECT=[WG]下来，小子！
-witchinggadgets_research_page.ENCH_RIDEPROTECT.1=当有人骑在你头上时移动会很困难。给头盔加上这个附魔就能解决那个问题。每个试图跳到你头上的家伙都会被甩下来并受到伤害。
+witchinggadgets_research_page.ENCH_RIDEPROTECT.1=当有人骑在你头上时移动会很困难。给头盔加上这个魔咒就能解决那个问题。每个试图跳到你头上的家伙都会被甩下来并受到伤害。
 #
 witchinggadgets_research_name.ENCH_SOULBOUND=魔咒： 灵魂绑定
 witchinggadgets_research_text.ENCH_SOULBOUND=[WG]死亡只是另一个开始。

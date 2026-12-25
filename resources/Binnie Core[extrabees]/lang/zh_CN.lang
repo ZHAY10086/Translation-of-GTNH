@@ -171,7 +171,7 @@ extrabees.item.cyaniteDust=蓝晶砂
 extrabees.block.apiaristMachine.name=养蜂员机器方块
 extrabees.block.geneticMachine.name=基因机器方块
 extrabees.block.advGeneticMachine.name=高级基因机器方块
-extrabees.block.ectoplasm.name=胶质网
+extrabees.block.ectoplasm.name=灵质网
 
 tile.hive.name=蜂巢
 extrabees.block.hive.0=水生蜂巢

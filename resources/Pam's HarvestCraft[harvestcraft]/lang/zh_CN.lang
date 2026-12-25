@@ -1,6 +1,6 @@
-itemGroup.tabHarvestCraft=潘马斯农场|杂项
-itemGroup.tabHarvestCraft2=潘马斯农场|作物
-itemGroup.tabHarvestCraft3=潘马斯农场|食物
+itemGroup.tabHarvestCraft=潘马斯农场丨杂项
+itemGroup.tabHarvestCraft2=潘马斯农场丨作物
+itemGroup.tabHarvestCraft3=潘马斯农场丨食物
 
 # Tooltips
 tooltip.harvestcraft.item.queenbeeItem=在蜂箱中产出：蜂窝、蜂窝蜡、蜜蜂幼虫\n耐久为0时，在合成栏合成：蜂王浆

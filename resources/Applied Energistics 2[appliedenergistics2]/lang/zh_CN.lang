@@ -167,7 +167,7 @@ chat.appliedenergistics2.ControllerAnimation=控制器动画： %s
 
 # Creative Tabs
 itemGroup.appliedenergistics2=应用能源2
-itemGroup.appliedenergistics2.facades=应用能源2-伪装板
+itemGroup.appliedenergistics2.facades=应用能源2丨伪装板
 
 # GUI
 gui.appliedenergistics2.CraftingTerminal=合成终端

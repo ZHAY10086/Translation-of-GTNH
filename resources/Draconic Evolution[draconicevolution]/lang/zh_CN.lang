@@ -127,8 +127,8 @@ item.draconicevolution:magnet.draconic.name=觉醒物品错位器
 item.draconicevolution:adminSpawnEgg.name=刷怪蛋
 
 //Item Groups ----------------------------------------------------------------------------------------------------------------------------------------
-itemGroup.toolsAndWeapons=龙之研究工具和武器
-itemGroup.blocksAndItems=龙之研究方块和物品
+itemGroup.toolsAndWeapons=龙之研究丨工具和武器
+itemGroup.blocksAndItems=龙之研究丨方块和物品
 
 //Chat Messages ----------------------------------------------------------------------------------------------------------------------------------------
 msg.size0.txt=工具模式: 单个方块

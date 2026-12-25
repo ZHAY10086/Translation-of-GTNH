@@ -120,7 +120,7 @@ bogosort.sortrules.item.emc.description=按EMC值对物品进行排序
 bogosort.sortrules.item.color.description=按颜色色调值对物品进行排序
 
 bogosort.sortrules.nbt.potion.name=药水
-bogosort.sortrules.nbt.enchantment.name=附魔
+bogosort.sortrules.nbt.enchantment.name=魔咒
 bogosort.sortrules.nbt.enchantment_book.name=附魔书
 bogosort.sortrules.nbt.gt_circ_config.name=GT编程电路
 bogosort.sortrules.nbt.gt_item_damage.name=GT耐久消耗

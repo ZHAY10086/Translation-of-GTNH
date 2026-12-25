@@ -665,12 +665,12 @@ tile.botania:altar7.name=雪原花药台
 tile.botania:altar8.name=高原花药台
 tile.botania:livingrock0.name=活石
 tile.botania:livingrock1.name=活石砖
-tile.botania:livingrock2.name=苔活石砖
+tile.botania:livingrock2.name=覆苔活石砖
 tile.botania:livingrock3.name=裂活石砖
 tile.botania:livingrock4.name=雕纹活石砖
 tile.botania:livingwood0.name=活木
 tile.botania:livingwood1.name=活木板
-tile.botania:livingwood2.name=苔活木板
+tile.botania:livingwood2.name=覆苔活木板
 tile.botania:livingwood3.name=框边活木板
 tile.botania:livingwood4.name=框纹活木板
 tile.botania:livingwood5.name=微光活木
@@ -801,7 +801,7 @@ tile.botania:quartzSlabSunnyFull.name=金黄石英台阶
 tile.botania:quartzStairsSunny.name=金黄石英楼梯
 tile.botania:dreamwood0.name=梦之木
 tile.botania:dreamwood1.name=梦之木板
-tile.botania:dreamwood2.name=苔梦之木板
+tile.botania:dreamwood2.name=覆苔梦之木板
 tile.botania:dreamwood3.name=框边梦之木板
 tile.botania:dreamwood4.name=框纹梦之木板
 tile.botania:dreamwood5.name=微光梦之木
@@ -1525,7 +1525,7 @@ item.botania:elementiumPick.name=源质钢镐
 item.botania:elementiumShovel.name=源质钢锹
 item.botania:elementiumAxe.name=源质钢斧
 item.botania:elementiumSword.name=源质钢剑
-item.botania:elementiumShears.name=源质钢剪
+item.botania:elementiumShears.name=源质钢剪刀
 item.botania:openBucket.name=无底桶
 item.botania:spawnerMover.name=生命聚合器
 item.botania:pixieRing.name=精灵指环
@@ -2027,7 +2027,7 @@ item.elementiumHelm.name=源质钢头盔
 item.elementiumHelmReveal.name=源质钢揭示头盔
 item.elementiumLegs.name=源质钢护腿
 item.elementiumPick.name=源质钢镐
-item.elementiumShears.name=源质钢剪
+item.elementiumShears.name=源质钢剪刀
 item.elementiumShovel.name=源质钢锹
 item.elementiumSword.name=源质钢剑
 item.enderDagger.name=灵魂匕首
@@ -3117,7 +3117,7 @@ botania.page.manaEnchanting2=魔力附魔台。
 botania.page.manaEnchanting5=摆放完成后，用&1森林法杖&0右击青金石块附魔台就成型了。<br>使用附魔台时，需要将要附魔的物品放入附魔台（通过右击）并在黑曜石圈内扔下&1附魔&0&1书&0。
 botania.page.manaEnchanting6=已附魔的物品不能放入附魔台。<br>开始附魔时，用&1森林法杖&0右击附魔台。它会检测周围的书，一旦检测完毕，就会出现一个符文圈，说明这时可以捡起地上的书了。
 botania.page.manaEnchanting7=附魔开始后，附魔台就会需要&4魔力&0。<br>有两种来源，通过&4魔力脉冲&0或在附魔台上方放置&1火花&0，后者要快一些。
-botania.page.manaEnchanting8=当聚集了足够的&4魔力&0时，附魔过程就告终了，附魔将会赋予物品。<br>所需&4魔力&0的量取决于施加附魔的稀有度，等级，和附魔总数。<br>如果有的书有不止一种附魔，那么仅会附魔第一个。
+botania.page.manaEnchanting8=当收集到足够的&4魔力&0后，附魔流程便会完成，魔咒将被应用到物品上。<br>所需的&4魔力&0量取决于所应用魔咒的稀有度、等级以及魔咒总数。<br>如果某本书含有多个魔咒，则只计算第一个。
 botania.page.manaEnchanting9=附魔过程中物品不能取出，但可在完成后取出。<br>注意附魔台结构的任何一部分被移除或是破坏都会将它变为原来的&1青金石块&0。
 
 # -- SPREADER TURNTABLE
@@ -3164,21 +3164,21 @@ botania.page.brewery1=为了制作&4魔法药水&0，需要一个&1植物酿造�
 botania.page.brewery2=制作&1魔法药水&0
 botania.page.brewery3=合成&1玻璃小瓶&0
 botania.page.brewery4=操作&1植物酿造台&0其实相当简单。首先，若要添加物品，手持该物品然后右击酿造台，或者投掷之。<br>首先要添加的物品就是&1玻璃小瓶&0，它会被放置于酿造台的顶部。继续添加其它需要的材料。一旦使用这些材料的某种&4魔法药水&0在酿造台中可被制作，&4魔力&0就会开始流动，接着只需耐心等待即可。
-botania.page.brewery5a=一种简单的魔法药水，它效仿了&1迅捷药水&0，服用后，玩家会被给予与之相仿的效果，使玩家获得一个&4速度II&0的效果。
+botania.page.brewery5a=一种简单的魔法药水，它效仿了&1迅捷药水&0，服用后，玩家会被给予与之相仿的效果，使玩家获得一个&4速度 II&0的效果。
 botania.page.brewery5b=跑得飞起
-botania.page.brewery6a=一种简单的魔法药水，它效仿了&1力量药水&0，服用后，玩家会被给予与之相仿的效果，使玩家获得一个&4力量II&0的效果。
+botania.page.brewery6a=一种简单的魔法药水，它效仿了&1力量药水&0，服用后，玩家会被给予与之相仿的效果，使玩家获得一个&4力量 II&0的效果。
 botania.page.brewery6b=阿多
-botania.page.brewery7a=一种简单的魔法药水，它效仿了&1急迫药水&0，服用后，玩家会被给予与之相仿的效果，使玩家获得一个&4急迫II&0的效果。
+botania.page.brewery7a=一种简单的魔法药水，它效仿了&1急迫药水&0，服用后，玩家会被给予与之相仿的效果，使玩家获得一个&4急迫 II&0的效果。
 botania.page.brewery7b=充满了C9H13NO3（肾上腺素）
-botania.page.brewery8a=一种简单的魔法药水，它效仿了&1治疗药水&0，服用后，玩家会被给予与之相仿的效果，使玩家获得一个&4立即治愈&0的效果。
+botania.page.brewery8a=一种简单的魔法药水，它效仿了&1治疗药水&0，服用后，玩家会被给予与之相仿的效果，使玩家获得一个&4瞬间治疗&0的效果。
 botania.page.brewery8b=他拿到了真银，GG
-botania.page.brewery9a=一种简单的魔法药水，它效仿了&1跳跃药水&0，服用后，玩家会被给予与之相仿的效果，使玩家获得一个&4跳跃提升II&0的效果。
+botania.page.brewery9a=一种简单的魔法药水，它效仿了&1跳跃药水&0，服用后，玩家会被给予与之相仿的效果，使玩家获得一个&4跳跃提升 II&0的效果。
 botania.page.brewery9b=我要跳得更高，不正如孩子们所说的吗？？
-botania.page.brewery10a=一种简单的魔法药水，它效仿了&1再生药水&0，服用后，玩家会被给予与之相仿的效果，使玩家获得一个&4生命恢复II&0的效果。
+botania.page.brewery10a=一种简单的魔法药水，它效仿了&1再生药水&0，服用后，玩家会被给予与之相仿的效果，使玩家获得一个&4生命恢复 II&0的效果。
 botania.page.brewery10b=気持ちいい
 botania.page.brewery17a=一种简单的魔法药水，它效仿了&1再生药水&0，服用后，玩家会被给予与之相仿的效果，使玩家获得一个&4生命恢复&0的效果，但持续时间更长。
 botania.page.brewery17b=我猜她变得更有弹性了
-botania.page.brewery11a=一种简单的魔法药水，它效仿了&1抗性药水&0，服用后，玩家会被给予与之相仿的效果，使玩家获得一个&4抗性提升II&0的效果。
+botania.page.brewery11a=一种简单的魔法药水，它效仿了&1抗性药水&0，服用后，玩家会被给予与之相仿的效果，使玩家获得一个&4抗性提升 II&0的效果。
 botania.page.brewery11b=别碰它
 botania.page.brewery12a=一种简单的魔法药水，它效仿了&1抗火药水&0，服用后，玩家会被给予与之相仿的效果，使玩家获得一个&4抗火&0的效果。
 botania.page.brewery12b=他不是真正的龙，火焰绝不会杀死真正的龙
@@ -3188,7 +3188,7 @@ botania.page.brewery14a=一种简单的魔法药水，它效仿了&1隐身药水
 botania.page.brewery14b=假设你侵犯了我的领地
 botania.page.brewery15a=一种简单的魔法药水，它效仿了&1夜视药水&0，服用后，玩家会被给予与之相仿的效果，使玩家获得一个&4夜视&0的效果。
 botania.page.brewery15b=寂静是否随之而来？
-botania.page.brewery16a=botania。page。brewery13a=一种简单的魔法药水，它效仿了&1伤害吸收药水&0，服用后，玩家会被给予与之相仿的效果，使玩家获得一个&4伤害吸收IV&0的效果。
+botania.page.brewery16a=一种简单的魔法药水，它效仿了&1伤害吸收药水&0，服用后，玩家会被给予与之相仿的效果，使玩家获得一个&4伤害吸收 IV&0的效果。
 botania.page.brewery16b=你准会感冒
 
 # -- BREWING FLASKS
@@ -3449,7 +3449,7 @@ botania.page.elfGear4=&1源质钢锹&0，会让所挖的受重力影响的方块
 botania.page.elfGear5=把东西放在其他东西上
 botania.page.elfGear6=&1源质钢斧&0也能作为武器使用，如果用在最后一击攻击&4僵尸&0，&4骷髅射手&0，&4苦力怕&0甚至其他&4玩家&0，就有几率斩首，留下他们的头。
 botania.page.elfGear7=砍下他们的头
-botania.page.elfGear8=&1源质钢剪&0拥有的能力就是，像拿着弓一样拉伸时，会快速剪下持有者为中心大范围内所有羊的毛。
+botania.page.elfGear8=&1源质钢剪刀&0拥有的能力就是，像拿着弓一样拉伸时，会快速剪下持有者为中心大范围内所有羊的毛。
 botania.page.elfGear9=Nui？她是无害的
 botania.page.elfGear10=最后，&1源质钢剑&0会增加攻击时&4小精灵&0生成的机率（即使没有装备&1源质钢护甲&0也会生成）并增强生成的&4小精灵&0。
 botania.page.elfGear11=微微摇曳的光
@@ -3589,7 +3589,7 @@ botania.page.worldSeed1=心在何方
 # -- SPELLBINDING CLOTH
 botania.entry.spellCloth=封印之布
 botania.tagline.spellCloth=消去物品附魔之布
-botania.page.spellCloth0=将&1羊毛&0和一些&4魔力&0用&1魔力珍&0&1珠&0混合，可以创造一种吸收任何与之接触的&4附魔&0的布。<br>将&1封印之布&0和任何已附魔的物品在合成栏合成会消耗一些布的耐久并移除物品的全部附魔。
+botania.page.spellCloth0=将&1羊毛&0与&1魔力珍珠&0形态的些许&4魔力&0结合，即可制成一种能吸收所接触到的任何&4魔咒&0的布料。<br>在工作台中将&1封印之布&0与任意附魔物品合成，可移除该物品上的全部魔咒，但会消耗一定封印之布耐久度。
 botania.page.spellCloth1=书里的老东西
 
 # -- THORN CHAKRAM
@@ -3766,7 +3766,7 @@ botania.page.corporea8=制作&1主媒体火花&0
 # -- CORPOREA INDEX
 botania.entry.corporeaIndex=多媒体索引
 botania.tagline.corporeaIndex=说话请求网络物品
-botania.page.corporeaIndex0=&4多媒体网络&0的强大能力在于可以通过说出物品名发出请求。<br>&1多媒体索引&0是一个类似末影水晶的方块，可以与给定的上面放有&1多媒体火花&0的&4多媒体&0&4网络&0交流。<br>在世界里，靠近它就会激活并会显示保持激活的半径。
+botania.page.corporeaIndex0=&4多媒体网络&0的强大能力在于可以通过说出物品名发出请求。<br>&1多媒体索引&0是一个类似末地水晶的方块，可以与给定的上面放有&1多媒体火花&0的&4多媒体&0&4网络&0交流。<br>在世界里，靠近它就会激活并会显示保持激活的半径。
 botania.page.corporeaIndex1=当激活时，索引会拦截附近玩家发送的&4聊天信息&0，将其作为&4请求&0并防止其发送到聊天栏。然后，它会在网络内搜索匹配请求的物品。例如，输入"铁锭"就会在网络里搜索一个&1铁锭&0并把它传送过来，并在世界里物质化。
 botania.page.corporeaIndex2=输入“铁...”将搜索任何名称包 括"铁"的物品，例如&1铁锭&0，&1铁镐&0， 等等。输入“this”会搜索与玩家手中物品相同的物品。<br>请求可以不只是一个物品。例：如"10 苹果"作为请求，如上所述，即10个&1苹果&0。
 botania.page.corporeaIndex3=物品名称的复数形式只能在常规名词涉及到复数（以"-s"，"-es"或"-ies"为后缀）时使用，当前版本同样适用于多个物品请求，例如"10苹果"。<br>"10ofthis"搜索10个等同于玩家手持物品的物品。
@@ -3850,7 +3850,7 @@ botania.page.luminizerTransport6=相信它，立旗吧
 # -- STARCALLER
 botania.entry.starSword=召星者
 botania.tagline.starSword=一把召唤流星的剑
-botania.page.starSword0=&1召星者&0是一把有着召唤流星得剑，在挥动它的时候，剑有几率从填上上召唤一个流星落到持有者所看的位置，这颗流星会对所有接触到的实体造成伤害。制作这把剑可不是一个简单的任务，它需要&1瓶装末地空气&0以及一把&1泰拉之刃&0。注意：这么做会将泰拉之刃上的附魔消去。
+botania.page.starSword0=&1召星者&0是一柄能引动群星之怒的利刃，挥动时有一定概率召唤一颗落星，飞向使用者所注视的方向，并在撞击任意实体时造成伤害。打造此剑绝非易事，需要&1瓶装末地空气&0与&1泰拉之刃&0。请注意，该过程会清除所用剑上的魔咒。
 botania.page.starSword1=呼喊着，我的愤怒，无论如何...
 
 # -- THUNDERCALLER

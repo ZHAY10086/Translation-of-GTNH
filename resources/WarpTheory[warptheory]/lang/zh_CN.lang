@@ -1,6 +1,6 @@
 
 # << creative tab name >>
-itemGroup.warptheory.tab=奇术扭曲学
+itemGroup.warptheory.tab=扭曲理论
 
 # << chat item effects >>
 chat.warptheory.purgeminor=你感觉好些了
@@ -150,4 +150,4 @@ commands.warptheory.notfound=无法找到扭曲事件：%s
 commands.warptheory.triggered=已触发扭曲事件：%s
 
 # << Research stuff >>
-tc.research_category.WT_Category=奇术扭曲学
+tc.research_category.WT_Category=扭曲理论

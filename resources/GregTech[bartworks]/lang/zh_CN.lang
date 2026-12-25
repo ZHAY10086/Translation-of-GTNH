@@ -56,7 +56,7 @@ GT5U.gui.config.general.rossruinmetas.ev.cables=线缆
 GT5U.gui.config.general.rossruinmetas.ev.generators=发电机
 GT5U.gui.config.general.rossruinmetas.ev.machines=机器
 
-itemGroup.bartworks=BartWorks跨时代
+itemGroup.bartworks=BartWorks丨跨时代
 BW_Machinery_Casings.name=机械方块
 BW_Machinery_Casings.0.name=镍锌铁氧体块
 BW_Machinery_Casings.1.name=变压器绕组块
@@ -81,7 +81,7 @@ item.BWmotor.name=简易斯特林马达
 item.BWstove.name=简易熔炉
 gt.blockmachines.creativeScanner.desc.1=立刻结束扫描。无需能量。
 
-itemGroup.BioTab=BartWorks生物工程
+itemGroup.BioTab=BartWorks丨生物工程
 filled.item.petriDish.name=含有%s的培养皿
 filled.item.DNASampleFlask.name=DNA样品瓶（%s）
 filled.item.PlasmidCell.name=质粒样品瓶（%s）
@@ -261,14 +261,14 @@ item.CircuitParts.RawImprintBoard.name=压印基板原料
 item.CircuitParts.ImprintBoard.name=压印基板
 item.CircuitParts.Wrap.name=封装%s
 
-itemGroup.bartworksMetaMaterials=BartWorks超材料
+itemGroup.bartworksMetaMaterials=BartWorks丨超材料
 
 planet.Ross128b=罗斯128b
 moon.Ross128ba=罗斯128ba
 star.Ross128=罗斯128
 solarsystem.Ross128System=罗斯128星系
 
-itemGroup.bw.MetaItems.0=BartWorks电路板改革
+itemGroup.bw.MetaItems.0=BartWorks丨电路板改革
 
 # info data
 BW.infoData.BioVat.expectedProduction=预期产出
