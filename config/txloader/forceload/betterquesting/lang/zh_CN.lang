@@ -12046,7 +12046,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJMA.desc=这种看起来像附魔台的�
 
 # Quest: Find all the Ores in the End
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJMQ.name=找到末地中的所有矿石
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJMQ.desc=末地粉矿石：%n生成于末地任意高度的末地石中。使用任意镐开采此矿石时，会掉落1-2个末地粉。%n%n末地金属矿石：%n一种稀有矿石，会在地牢高塔附近开始出现，并且你探索得越远，它就越常见。%n%n火成岩矿石：%n生成于末地的燃烧之山中，有时也会生成在末地小岛上。该方块会散发熔岩粒子效果，但不会对玩家造成伤害。使用铁以上的镐开采该矿石时，会掉落一个火成岩。%n%n[note]注意：时运魔咒不会影响火成岩矿石。不过，精准采集魔咒对该方块有效。你可以使用机器粉碎该方块获得更多产出。[/note]%n%n震荡球矿石：%n生成于末地的生态岛屿中，在烈焰矿井中出现率更高。使用高级镐开采该矿石时，有40%%的几率掉落一个震荡球，另外60%%几率不掉落任何物品。%n%n[note]注意：每级时运魔咒可提升4%%震荡球掉落几率，也可用精准采集魔咒。使用锻造锤的效率更高[/note]%n%n星尘矿石：%n生成于末地的生态岛屿中。使用高级镐开采时，有几率掉落0-4个星尘。尽管这种矿石会成簇生成，同一矿簇中的两个矿石方块也可能彼此相距较远，因此星尘矿石是一种稀有资源，需要彻底地勘探开采。%n%n[note]注意：星尘矿石方块各侧面纹理不同。[/note]%n%n闪锌：通常能在空中的末地石球中发现，粉碎即可获得普通的粉碎闪锌矿矿石。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJMQ.desc=末地粉矿石：%n生成于末地任意高度的末地石中。使用任意镐开采此矿石时，会掉落1-2个末地粉。%n%n末地金属矿石：%n一种稀有矿石，会在地牢高塔附近开始出现，并且你探索得越远，它就越常见。%n%n火成岩矿石：%n生成于末地的燃烧之山中，有时也会生成在末地小岛上。该方块会散发熔岩粒子效果，但不会对玩家造成伤害。使用铁以上的镐开采该矿石时，会掉落一个火成岩。%n%n[note]注意：时运魔咒不会影响火成岩矿石。不过，精准采集魔咒对该方块有效。你可以使用机器粉碎该方块获得更多产出。[/note]%n%n失稳珠矿石：%n生成于末地的生态岛屿中，在烈焰矿井中出现率更高。使用高级镐开采该矿石时，有40%%的几率掉落一个失稳珠，另外60%%几率不掉落任何物品。%n%n[note]注意：每级时运魔咒可提升4%%失稳珠掉落几率，也可用精准采集魔咒。使用锻造锤的效率更高[/note]%n%n星尘矿石：%n生成于末地的生态岛屿中。使用高级镐开采时，有几率掉落0-4个星尘。尽管这种矿石会成簇生成，同一矿簇中的两个矿石方块也可能彼此相距较远，因此星尘矿石是一种稀有资源，需要彻底地勘探开采。%n%n[note]注意：星尘矿石方块各侧面纹理不同。[/note]%n%n闪锌：通常能在空中的末地石球中发现，粉碎即可获得普通的粉碎闪锌矿矿石。
 
 # Quest: Enhanced Brewing Stand
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJMg.name=强化酿造台
@@ -12062,7 +12062,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJNA.desc=实验室是坐落于附魔岛�
 
 # Quest: Energy Clusters and the Energy Wand
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJNQ.name=能量簇和能量法杖
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJNQ.desc=能量簇，一些漂浮在半空中的发光小球体，它们具有不同的健康水平，这影响星团的恢复（或泄漏）速度。%n%n使用能量法杖可以移动星团。移动距离太远或跨维度移动可能会对星团的健康产生负面影响。%n%n使用能量的方块将从16格方块之内的星团中获取能量，而在末地中，耗能方块可直接从环境中获取能量。%n%n使用能量的物品在末地会自动充能，也可以对星团使用以开始或停止抽取能量。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJNQ.desc=能量簇，一些漂浮在半空中的发光小球体，它们具有不同的健康水平，这影响能量簇的恢复（或泄漏）速度。%n%n使用能量法杖可以移动能量簇。移动距离太远或跨维度移动可能会对能量簇的健康产生负面影响。%n%n使用能量的方块将从16格方块之内的能量簇中获取能量，而在末地中，耗能方块可直接从环境中获取能量。%n%n使用能量的物品在末地会自动充能，也可以对能量簇使用以开始或停止抽取能量。
 
 # Quest: Visit the (Enchanted) Homeland Island
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJNg.name=探索（附魔）故土岛屿
@@ -12094,7 +12094,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJPA.desc=转移宝石可用于将玩家�
 
 # Quest: Gem Enchantment
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJPQ.name=宝石强化
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJPQ.desc=空间冲刺宝石和转移宝石可用类似的方式强化-使用末地粉和强化物品。%n%n右键末地粉选择一种强化，填充4个末地粉和4个震荡球可添加瞬间传送效果；4个青金石可使传送范围更大；4个末地金属锭可提升宝石的容量。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJPQ.desc=空间冲刺宝石和转移宝石可用类似的方式强化-使用末地粉和强化物品。%n%n右键末地粉选择一种强化，填充4个末地粉和4个失稳珠可添加瞬间传送效果；4个青金石可使传送范围更大；4个末地金属锭可提升宝石的容量。
 
 # Quest: Advanced Gem Enchantment
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJPg.name=高级宝石强化
@@ -12134,7 +12134,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJRg.desc=感染解药是可饮用（或�
 
 # Quest: Potion of Instability
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJRw.name=不稳定药水
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJRw.desc=不稳定药水是一种特殊的药水，可用震荡球和粗制药水在强化酿造台中酿造而成。酿造过程中需要在强化酿造台的特定槽位中放入末地粉。%n%n用途：%n与其他任何药水一样，不稳定药水可饮用（如果是喷溅药水，也可以投掷）。与普通药水不同，该药水会为受影响的每名玩家随机施加一个随机等级、随机持续时间的药水效果。它还可能施加原版药无法获得的效果，例如跳跃提升或饥饿。%n%n杂项：%n物品的tooltip是???，而不是药水效果和持续时间。%n%n你还可以使用火药和额外3个末地粉将其制成喷溅型药水。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJRw.desc=不稳定药水是一种特殊的药水，可用失稳珠和粗制药水在强化酿造台中酿造而成。酿造过程中需要在强化酿造台的特定槽位中放入末地粉。%n%n用途：%n与其他任何药水一样，不稳定药水可饮用（如果是喷溅药水，也可以投掷）。与普通药水不同，该药水会为受影响的每名玩家随机施加一个随机等级、随机持续时间的药水效果。它还可能施加原版药无法获得的效果，例如跳跃提升或饥饿。%n%n杂项：%n物品的tooltip是???，而不是药水效果和持续时间。%n%n你还可以使用火药和额外3个末地粉将其制成喷溅型药水。
 
 # Quest: Curses
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJSA.name=诅咒
