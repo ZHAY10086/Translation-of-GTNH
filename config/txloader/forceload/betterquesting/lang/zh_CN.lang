@@ -1988,7 +1988,7 @@ betterquesting.quest.dJfn1aekS9asG9ve6FJskQ.desc=我相信你现在已经发现�
 
 # Quest: Dislocator Inhibitor
 betterquesting.quest.epVKHW7jSUiiLW4BPCqv9g.name=§6§l错位宝石抑制器
-betterquesting.quest.epVKHW7jSUiiLW4BPCqv9g.desc=不想让你的磁铁把什么玩意都吸到身上了？你很走运，有了玄钢以后这个问题就会迎刃而解。%n%n%n错位宝石抑制器可以抑制龙之研究的传送符咒，还可以自定义到最大16格的范围。你可以让它完全停止自动拾取，或者自己配置一个拾取的白名单/黑名单。还有，你可以决定它是一直开启，还是只在有红石信号时才开启。%n
+betterquesting.quest.epVKHW7jSUiiLW4BPCqv9g.desc=不想让你的磁铁把什么玩意都吸到身上了？你很走运，有了玄钢以后这个问题就会迎刃而解。%n%n%n错位宝石抑制器可以抑制龙之进化的传送符咒，还可以自定义到最大16格的范围。你可以让它完全停止自动拾取，或者自己配置一个拾取的白名单/黑名单。还有，你可以决定它是一直开启，还是只在有红石信号时才开启。%n
 
 # Quest: String Theory?
 betterquesting.quest.kz0dyVKfTm6PuIWsz3CYvQ.name=§6§l“线”理论？
