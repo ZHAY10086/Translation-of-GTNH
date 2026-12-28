@@ -32,7 +32,7 @@ item.deshLeggings.name=戴斯护腿
 item.deshBoots.name=戴斯靴子
 
 # BLOCKS
-tile.mars.0.name=火星岩石/矿物
+tile.mars.0.name=火星岩石/矿石
 tile.mars.deshmars.name=戴斯矿石
 tile.mars.coppermars.name=铜矿石
 tile.mars.tinmars.name=锡矿石

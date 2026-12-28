@@ -64,7 +64,7 @@ item.itemQuantumCore.name=阳光化合物
 # Automagy
 item.avaricePearl.name=贪婪珍珠
 item.baubleEnderDisjunction.name=末影解离指环
-item.creativeTool.name=冥想之帽
+item.creativeTool.name=思考帽
 item.crystalBrain.name=水晶之脑
 item.edible.name=交易汞剂
 item.enchantedPaper.name=附魔纸
@@ -218,7 +218,7 @@ tile.flowers.name=花
 tile.flowers2.name=花
 tile.foliage.name=植被
 tile.fruitBop.name=果实
-tile.gemOre.name=矿物
+tile.gemOre.name=矿石
 tile.hive.name=蜂窝块
 tile.leaves1.name=树叶
 tile.leaves2.name=树叶
@@ -597,7 +597,7 @@ tc.research_name.CAP_void=虚空金属杖端
 item.itemAspect.name=要素
 
 # ThaumicMachina
-item.wandCore.name=杖芯
+item.wandCore.name=杖柄
 tile.metaphysicalBrick.name=形而上学砖块
 tile.metaphysicalRose.name=形而上学玫瑰
 

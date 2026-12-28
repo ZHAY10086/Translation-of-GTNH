@@ -4,13 +4,13 @@ itemGroup.TaintedMagic=腐化魔法
 
 #============MESSAGES & TEXT================
 
-text.1=§5你突然感觉大脑为之一清...
+text.1=§5你忽然感到头脑无比清醒……
 
 text.voidtouched=虚空之触
 
-text.attackdamageequipped=攻击伤害(装备时)
+text.attackdamageequipped=攻击伤害（装备时）
 text.attackdamage=攻击伤害
-text.radius=格半径
+text.radius=方块半径
 
 text.eldritchsapping=邪术削弱
 text.bloodlust=嗜血
@@ -19,26 +19,26 @@ text.bloodlust=嗜血
 focus.upgrade.staff_tooltip.tip=手杖给予 x%.1f 伤害
 
 focus.upgrade.tainturgy.name=腐化技艺
-focus.upgrade.tainturgy.text=这个升级会阻止气泡使你感染咒波流感。
+focus.upgrade.tainturgy.text=此升级将阻止气泡使你感染咒波流感。
 
 focus.upgrade.corrosive.name=腐蚀
-focus.upgrade.corrosive.text=这个升级能让接触者获得凋零效果.
+focus.upgrade.corrosive.text=此升级将使核心在接触时施加凋零效果。
 
-focus.upgrade.sanity.name=明晰
-focus.upgrade.sanity.text=这个升级能让你不再因邪术球而获得扭曲.
+focus.upgrade.sanity.name=理智
+focus.upgrade.sanity.text=此升级将阻止邪术球对你造成扭曲。
 
 focus.upgrade.bloodlust.name=嗜血
-focus.upgrade.bloodlust.text=这个升级能让法杖核心如水晶匕首般获得嗜血的能力.
+focus.upgrade.bloodlust.text=此升级可使法师之锤继承类似水晶匕首的嗜血能力。
 
 focus.upgrade.persistent.name=持久
-focus.upgrade.persistent.text=当此聚焦目标死亡,消失或移出射程时,导弹将自动搜寻附近同类型的其他目标.
+focus.upgrade.persistent.text=当此核心的目标死亡、消失或移出范围时，飞弹将搜寻附近另一个同类型的目标。
 
 #=========BLOCK NAMES==================
 
 tile.BlockShadowOre.name=暗影矿石
-tile.BlockWarpwoodLog.name=扭曲之木
-tile.BlockWarpwoodSapling.name=扭曲树苗
-tile.BlockWarpwoodLeaves.name=扭曲树叶
+tile.BlockWarpwoodLog.name=扭曲木
+tile.BlockWarpwoodSapling.name=扭曲木树苗
+tile.BlockWarpwoodLeaves.name=扭曲木树叶
 tile.BlockShadowmetal.name=暗影金属块
 tile.BlockWarpwoodPlanks.name=扭曲木板
 
@@ -52,22 +52,22 @@ item.ItemMaterial.3.name=扭曲碎片
 item.ItemMaterial.4.name=咒波碎片
 
 item.ItemMaterial.5.name=创世碎片
-text.shard=这种神奇魔法布匹能在你的意志下弯曲
+text.shard=魔法的本质亦将随你的意志而扭曲
 
 item.ItemMaterial.6.name=奇术合金
-item.ItemMaterial.7.name=瓶装结晶血液
-item.ItemMaterial.8.name=猩红装甲片
+item.ItemMaterial.7.name=瓶装水晶之血
+item.ItemMaterial.8.name=猩红装甲板
 
-item.ItemVoidsentBlood.name=瓶装虚空血液
+item.ItemVoidsentBlood.name=瓶装虚空之血
 
-item.ItemCrystalDagger.name=结晶匕首
+item.ItemCrystalDagger.name=水晶匕首
 
 item.ItemMagicFunguar.name=魔法魔菇
 
-item.ItemVoidwalkerSash.name=虚空行者符文腰带
-text.sash.on=启用
-text.sash.off=禁用
-text.sash.mode=速度提升:
+item.ItemVoidwalkerSash.name=虚空行者的符文护盾腰带
+text.sash.on=已启用
+text.sash.off=已禁用
+text.sash.mode=速度提升：
 
 item.ItemVoidwalkerBoots.name=虚空行者之靴
 
@@ -78,22 +78,22 @@ item.ItemKatana.name=要塞之刃
 item.ItemKatana.0.name=奇金要塞之刃
 item.ItemKatana.1.name=虚空金属要塞之刃
 item.ItemKatana.2.name=暗影金属要塞之刃
-text.katana.inscription.0=火焰铭刻
+text.katana.inscription.0=火山铭刻
 text.katana.inscription.1=腐化铭刻
-text.katana.inscription.2=凋零铭刻
+text.katana.inscription.2=亡灵铭刻
 
 item.ItemVoidFortressHelmet.name=虚空要塞兜鍪
 item.ItemVoidFortressChestplate.name=虚空要塞胸铠
 item.ItemVoidFortressLeggings.name=虚空要塞护胫
 
-item.ItemThaumicDisassembler.name=奥术分解杵
+item.ItemThaumicDisassembler.name=奇术分解器
 text.mode=模式
 text.efficiency=效率
-text.disassembler.normal=正常
+text.disassembler.normal=普通
 text.disassembler.fast=快速
 text.disassembler.slow=慢速
 text.disassembler.off=关闭
-text.modeToggle=模式切换为
+text.modeToggle=模式已切换至
 
 item.ItemShadowmetalPick.name=暗影金属镐
 item.ItemShadowmetalAxe.name=暗影金属手斧
@@ -112,14 +112,14 @@ item.ItemShadowFortressLeggings.name=暗影要塞护胫
 item.ItemFocusTaintedBlast.name=法杖核心：腐化激波
 item.ItemFocusMageMace.name=法杖核心：法师之锤
 item.ItemFocusTaint.name=法杖核心：腐化风暴
-item.ItemFocusEldritch.name=法杖核心：邪术
-item.ItemFocusMeteorology.name=法杖核心：天气
+item.ItemFocusEldritch.name=法杖核心：暗物质
+item.ItemFocusMeteorology.name=法杖核心：气象
 item.ItemFocusTime.name=法杖核心：时间
 item.ItemFocusVisShard.name=法杖核心：Vis碎片
 
-item.ItemWandRod.name=扭曲之木杖柄/杖芯
-item.ItemWandRod.0.name=扭曲之木杖柄
-item.ItemWandRod.1.name=扭曲之木杖芯
+item.ItemWandRod.name=扭曲木杖柄/杖芯
+item.ItemWandRod.0.name=扭曲木杖柄
+item.ItemWandRod.1.name=扭曲木杖芯
 
 item.ItemWandCap.name=杖端
 item.ItemWandCap.0.name=暗影金属杖端
@@ -127,7 +127,7 @@ item.ItemWandCap.1.name=附魔布匹杖端
 item.ItemWandCap.2.name=猩红浸染布匹杖端
 item.ItemWandCap.3.name=暗影灌注布匹杖端
 
-item.Wand.warpwood.rod=扭曲之木
+item.Wand.warpwood.rod=扭曲木
 
 item.Wand.shadowmetal.cap=暗影金属调谐的
 item.Wand.cloth.cap=锦缎缠绕的
@@ -144,150 +144,150 @@ tc.research_category.TM=污秽魔法
 
 #TAINTEDMAGIC
 
-tm.name.TAINTEDMAGIC=黑暗魔法
-tm.tag.TAINTEDMAGIC=我有点害怕……
-tm.text.TAINTEDMAGIC.1=在你的探索世界旅途中，你偶然发现了另一位奇术使的奇术秘典中一页被撕下，血迹斑斑的书页（详见右图）。<BR>从你解读的部分可以知道，这些笔记讲述了一种黑暗的魔法力量。<BR>这些点子激起了你的兴趣，即使它们看起来十分危险。但是你又有何损失呢？只有软弱无能之辈才会害怕探索未知的领域！<BR>或许现在这些笔记依旧潦草不清，但是终有一日，你会破解其中的奥秘并掌握这种黑暗魔法……终有一日！
-tm.text.TAINTEDMAGIC.2=<IMG>taintedmagic:textures/misc/PageTAINTEDMAGIC.png:0:255:255:255:.5</IMG><BR><BR>喂喂喂，谁写的这些狗带玩意？
+tm.name.TAINTEDMAGIC=令人不安的发现
+tm.tag.TAINTEDMAGIC=我好害怕
+tm.text.TAINTEDMAGIC.1=当你外出搜集魔法知识时，偶然发现了一件相当令人不安的东西——一页从另一位奇术使的奇术秘典上撕下、沾满血迹的书页。据你所知，它隐约指向了魔法更为阴暗的一面……<BR>这份黑暗令你着迷，尽管它注定会引向危险的道路。但你还有什么可失去的呢？踏向未知的冒险念头让你兴奋不已！<BR>这页内容依旧模糊难辨，你只能勉强认出零碎的片段……但总有一天，你会解读出这页文字，并掌握全新的力量……总有一天！
+tm.text.TAINTEDMAGIC.2=<IMG>taintedmagic:textures/misc/PageTAINTEDMAGIC.png:0:255:255:255:.5</IMG><BR><BR>这是谁写的？
 
 #SHADOWMETAL
 
 tm.name.SHADOWMETAL=暗影金属
-tm.tag.SHADOWMETAL=吾已窥见真相
-tm.text.SHADOWMETAL.1=曾几何时，你用坩埚进行你的工作。在将错误的源质搞得一团糟之后，你跑回家去找抹布来清理咒波黏浆。在你离开时，一块石头从你的口袋掉进了坩埚中那团糟糕物里……<BR>当你回到那里时你看见坩埚上漂浮着的一块闪耀着光辉的矿石——影子矿石。<BR>这种金属看起来将会十分有用的，虽然，它的冶炼过程十分繁琐……你确信暗影金属将会很有用……但是你觉得你需要先获得更多的扭曲，或许诡异的低语会给你许多信息……谁知道呢……
+tm.tag.SHADOWMETAL=我窥见了真相
+tm.text.SHADOWMETAL.1=从前，你正在坩埚里做些实验。你不小心把一块石头丢进了沸腾的混合物中，结果便得到了暗影金属矿石。<BR>这种金属看起来颇有前景，只需一台普通熔炉就能熔炼出暗影金属锭。它极其坚硬，耐久度也非常高。你觉得还得再研究一番才能加以利用，也许那些低语能给你更多线索……但谁知道呢。
 
 #CAP_shadowmetal
 
 tm.name.CAP_shadowmetal=暗影金属杖端
-tm.tag.CAP_shadowmetal=真没劲！
-tm.text.CAP_shadowmetal.1=随着虚空金属杖端上的发现，你想知道是否能进一步提升它们的性能。你尝试将一些暗影金属和一颗元始珍珠注入虚空金属杖端来验证这一猜想，结果证明非常成功。<BR>暗影金属杖端似乎在引导Vis方面极其高效，能够为所有基础要素提供30%的大幅减免。<BR>元始珍珠不会在合成中被消耗。
+tm.tag.CAP_shadowmetal=真麻烦
+tm.text.CAP_shadowmetal.1=在发现虚空金属杖端后，你开始琢磨能否进一步提升它们的性能。你用一些暗影金属，以及元始珍珠的本源要素对杖端进行注魔来验证这个想法。结果非常成功。<BR>暗影金属杖端在引导Vis时似乎极为高效，能够为所有元始要素提供30%的大幅减免。<BR>元始珍珠不会在合成中被消耗。
 
 #ROD_warpwood
 
-tm.name.ROD_warpwood=扭曲之木杖柄
+tm.name.ROD_warpwood=扭曲木杖柄
 tm.tag.ROD_warpwood=魔杖选择巫师……
-tm.text.ROD_warpwood.1=自从你发现了扭曲之木，你想知道是否能以之为材料创造一根法杖。原始明珠给了你这个问题的答案。<BR>由于木材是从扭曲之力中诞生的，你认为使用僵尸大脑存储那些令人疯狂的扭曲之物是唯一可行的方法。<BR>因为加入了元始珍珠的能量作为这根杖柄的核心，其能量巨大。<BR>这种木头十分致密，因而其能储存大量Vis——每种Vis250单位。<BR>（待续）
+tm.text.ROD_warpwood.1=自从发现扭曲木后，你一直想知道能否把它锻造成法杖。元始珍珠给了你答案。<BR>由于这种木材浸染了扭曲，你觉得用僵尸大脑来存放疯狂再合理不过。而借助元始珍珠的力量作为杖身核心，其威能极其强大。<BR>这种木材还极为致密，能够储存巨量Vis——每种250点。<BR>（待续）
 
-tm.text.ROD_warpwood.2=这种木头似乎还能让你自身的扭曲在杖柄中滋生出Vis，作为副产物快速为你的法杖充能。你积累的扭曲越多，反应就越强烈，法杖的充能速度也越快。由于这一过程由元始珍珠驱动，涌入的Vis足以令任何其他杖芯相形见绌。<BR>扭曲守护的buff似乎会完全抵消这种反应。<BR><BR>§o今天，我的法杖似乎开始对我窃窃私语。当我疯狂的头脑更加强大时，我的法杖似乎对我耳语更多。<BR><BR>§l邪术将至……
+tm.text.ROD_warpwood.2=杖身中储存的扭曲似乎还会以你自身的扭曲为养料滋长，并副产出Vis，迅速填满你的法杖。你积累的扭曲越多，反应就越剧烈，法杖自行充能也越快。由于这一过程由元始珍珠驱动，涌入的Vis足以令任何其他核心相形见绌。<BR>鉴于能抵御一切扭曲，扭曲守护增益似乎会完全抵消这一反应。<BR><BR>§o今天，我的法杖开始对我低声说些奇怪的话。随着我疯狂的心智愈发强大，法杖向我展露的秘密也越来越多……
 
 #ROD_warpwood_staff
 
-tm.name.ROD_warpwood_staff=扭曲之木杖芯
-tm.tag.ROD_warpwood_staff=难以名状……
-tm.text.ROD_warpwood_staff.1=在见识到了扭曲之木杖柄的神奇之处之后，你开始尝试用同种材料制做一根杖芯。<BR>与绝大多数杖芯不同，一个原始魔力并不足以制作这种杖芯，它需要的是元始珍珠。<BR>扭曲之木杖芯同样拥有自动恢复魔力的能力，并且在此基础上拥有着惊人的Vis储量——每种Vis500单位。<BR>元始珍珠不会在合成中被消耗。
+tm.name.ROD_warpwood_staff=扭曲木杖芯
+tm.tag.ROD_warpwood_staff=原因还不甚明了……
+tm.text.ROD_warpwood_staff.1=见识过扭曲木杖柄的力量后，你想知道如果把它制成手杖会发生什么。<BR>与大多数法杖不同，仅仅添加一枚元始符咒并不足以将它们绑定为杖芯，还需要使用元始珍珠。<BR>它似乎同样具备自动充能的能力，而且除此之外，这根杖芯还提供了巨大的储量——500点元始Vis。
 
 #EVILSHARDS
 
-tm.name.EVILSHARDS=恶之碎片
-tm.tag.EVILSHARDS=你能带来…… 平衡？
-tm.text.EVILSHARDS.1=将某些要素作用于平衡碎片后，产生了相当有趣的效果。其结果便是两种腐化碎片——扭曲碎片和咒波碎片。你确信你将能在很多时候用到它们。<LINE>将平衡碎片扔进蕴含特定要素的源质的坩埚即可制作这些碎片。<BR>将平衡碎片扔进拥有异域源质(alienis)的坩埚中可获得扭曲碎片。<BR>将平衡碎片扔进拥有腐化源质(vitium)的坩埚中可获得咒波碎片。
+tm.name.EVILSHARDS=失衡碎片
+tm.tag.EVILSHARDS=你能带来……平衡吗？
+tm.text.EVILSHARDS.1=将特定源质施加到平衡碎片上，产生的效果相当有趣。你决定把这一过程称为“失衡”。<BR>目前，你已经发现了咒波碎片与扭曲碎片。你确信它们都会在你的研究中大有用处。
 
 #CRIMSONROBES
 
 tm.name.CRIMSONROBES=猩红缝纫术
-tm.tag.CRIMSONROBES=永不褪色
-tm.text.CRIMSONROBES.1=在对结晶血液进行了很长一段时间的研究后，你意识到其与猩红教团长袍具有相似的特性。<BR>通过用结晶血液浸染附魔布匹，你成功复制出了猩红教团用来制作服饰的材料。<BR>使用猩红浸染布匹（见右图），你可以制作全套长袍，它们的配方记载在接下来的页面中。
+tm.tag.CRIMSONROBES=这可洗不掉
+tm.text.CRIMSONROBES.1=在对水晶之血进行了很长一段时间的研究后，你意识到其与猩红教团长袍具有相似的特性。<BR>通过用水晶之血浸染附魔布匹，你完美复刻出了猩红教团用来制作服饰的材料。<BR>使用猩红浸染布匹（见右侧），你制作出了全部法袍部件。其配方记载于接下来的几页。
 
 #VOIDFORTRESS
 
 tm.name.VOIDFORTRESS=虚空要塞套装
-tm.tag.VOIDFORTRESS=一切尽在掌控之中。
-tm.text.VOIDFORTRESS.1=以奇金要塞套装的发现作为基础，你对之做出了一点小小的改进。通过使用虚空而非奇金作为原材料，你不仅提升了装甲的防护能力，而且也增强了它的耐用性。<BR>当然，有的人认为将大量的虚空金属装备在身上或许会有什么不好的影响，但是世界上总有这种唧唧歪歪的阴谋主义者，无需在意。你发觉当你穿上这套衣服时，你全身都隐隐作痛，甚至深入骨髓。<BR>与奇金要塞套装相同，这种装甲也可以被各种手段增强。
+tm.tag.VOIDFORTRESS=什么都逃不出去
+tm.text.VOIDFORTRESS.1=这是对要塞盔甲理念的一次简单改进。用虚空金属替代奇金，不仅提升了盔甲的效果，也提高了它的耐久度。<BR>当然，有些人声称穿戴如此大量的虚空金属大概没什么好处，但质疑者向来无处不在，不必理会他们。穿上它时，那股渗入骨髓的隐隐作痛，反而让你觉得令人安心。<BR>和普通要塞盔甲一样，这套盔甲也可以通过各种不同的面甲和改装来进一步强化。
 
 #WARPEDGOGGLES
 
 tm.name.WARPEDGOGGLES=扭曲揭示护目镜
-tm.tag.WARPEDGOGGLES=泄密之心
+tm.tag.WARPEDGOGGLES=告密的心
 tm.text.WARPEDGOGGLES.1=将暗影金属注入揭示护目镜后，你终于解决了长久以来一直困扰你的问题……<BR>像你这样的奇术使，往往必须在功能与防护之间做出选择。通过用暗影金属强化你的护目镜，你获得了几点额外的护甲值——但代价不菲。<BR>其中一片镜片似乎扭曲所笼罩，导致你时不时产生奇怪的幻象。但没问题，情况本可能更糟，对吧？
 
 #TAINTFOCUS
 
 tm.name.TAINTFOCUS=法杖核心：腐化风暴
-tm.tag.TAINTFOCUS=警告：可能导致黏液残留！
-tm.text.TAINTFOCUS.1=在见识了咒波的破坏力之后，你认为制作一个能够驾驭这种力量的法杖核心会很有趣。于是便有了法杖核心：腐化风暴。<BR>该核心会朝10格内的区域释放腐化气泡进行范围攻击，接触时施加中毒效果，并造成相当可观的伤害。<BR>使用这个核心时要小心，因为使用时有几率感染咒波流感。不过，这也不过是操纵如此大量咒波的后果罢了。
+tm.tag.TAINTFOCUS=害人精必须被铲除！
+tm.text.TAINTFOCUS.1=在见识了咒波的破坏力之后，你认为制作一枚能够驾驭这种力量的法杖核心会很有意思。成果便是腐化风暴核心。<BR>这枚核心会在10格范围内释放范围攻击，喷出腐化气泡，接触时施加中毒效果，并造成相当可观的伤害。<BR>使用这枚核心时务必小心，因为使用过程中有几率感染咒波流感。不过，这也不过是摆弄如此大量咒波所要承担的后果罢了。
 
 #ELDRITCHFOCUS
 
-tm.name.ELDRITCHFOCUS=法杖核心：邪术
-tm.tag.ELDRITCHFOCUS=同归黑暗
-tm.text.ELDRITCHFOCUS.1=在拜访过位于虚空间隙的外域之后，你对这些以邪术为名的种族产生了兴趣。你对那里的邪术守卫非常感兴趣，特别是它们投向你的邪术球。<BR>在接触过这种邪术球之后，你认为获取这种投掷类的邪术魔法是很有必要的。<BR>通过使用创世之能，你已经可以成功的使用邪术球了。<BR>(Continued)
-tm.text.ELDRITCHFOCUS.2=因为使用了创世碎片，这些邪术球已被验证是强于邪术守卫投向你的那些的，能造成5颗心的伤害，并给予被攻击者虚弱buff。<BR>然而，这种核心也有一点小缺点。<BR>每次你使用这种法杖核心，你都有几率获得一点黏性扭曲……但是一点扭曲罢了，又能对谁造成伤害呢？ <BR>§o邪术充斥着外域，汝之道路渐渐明晰。终有一日，汝将以其法泯其形！
+tm.name.ELDRITCHFOCUS=法杖核心：暗物质
+tm.tag.ELDRITCHFOCUS=禁锢余众黑暗中
+tm.text.ELDRITCHFOCUS.1=在造访过名为外域的虚空之境后，名为邪术族裔的族群引起了你的兴趣。你对邪术守卫尤为好奇，特别是它们常向你投掷的暗物质法球。<BR>在接触过这种暗物质后，你觉得或许值得一试邪术族裔的魔法。<BR>借由创世之力，你成功制作出了一枚能按指令召唤这些暗物质法球的核心。<BR>（待续）
+tm.text.ELDRITCHFOCUS.2=由于这枚核心注入了已觉醒的创世碎片之力，这些法球远比守卫射出的更强。它们会造成5颗心的伤害，并在接触时施加虚弱药水效果。<BR>不过，使用这枚核心时必须小心。每次施放核心并召唤法球时，都有概率让你获得少量粘性扭曲……不过一点点扭曲伤不到任何人，对吧？
 
 #KNIGHTROBES
 
 tm.name.KNIGHTROBES=猩红仿制
-tm.tag.KNIGHTROBES=血誓骑士
-tm.text.KNIGHTROBES.1=有志者，事竟成……<BR>看来打造猩红骑士盔甲并不像制作法袍那么容易。不过，你已经找到了答案。<BR>猩红装甲片正是你所需要的材料。这种染血的坚固金属与猩红骑士盔甲的材质完全相同。<BR>装甲片和盔甲的配方已抄录在接下来的页面中。
+tm.tag.KNIGHTROBES=随鸣响钢铁的乐章起舞吧！
+tm.text.KNIGHTROBES.1=有志者，事竟成……<BR>看来打造猩红骑士盔甲并不像制作法袍那么容易。不过，你已经找到了答案。<BR>猩红装甲板正是你所需要的材料。这种染血的坚固金属与猩红骑士盔甲的材质完全相同。<BR>装甲板和盔甲的配方已抄录在接下来的页面中。
 
 #PRAETORARMOR
 
-tm.name.PRAETORARMOR=高级猩红仿制
-tm.tag.PRAETORARMOR=带我去见你的领袖！
-tm.text.PRAETORARMOR.1=奇怪的耳语比平时更频繁地与你交谈。它们谈到了猩红教团的领袖——而你希望成为击败他们的人。你一直看到幻象，你以为凭借发现的猩红浸染布匹和猩红装甲片，复制禁卫的盔甲不会太难。<BR>但你错了。你以为这很简单，但事实并非如此。你不得不用比预期更多的装甲片和布匹，但最终你还是成功打造出了这套盔甲。它们的配方写在接下来的几页上。
+tm.name.PRAETORARMOR=进阶猩红仿制
+tm.tag.PRAETORARMOR=而今，终幕将至！
+tm.text.PRAETORARMOR.1=奇怪的低语比往常更频繁地在你耳边响起。它们谈到了猩红教团的首领——而你希望成为击败对方的人。你一直产生幻象，本以为既然已经发现了染血猩红布料和猩红装甲板，复刻禁卫的盔甲应该并非难事。<BR>但你错了。你原以为这会相当容易，可事实显然并非如此。你不得不消耗远超预期的装甲板和布匹，但好在最终还是成功打造出了这套盔甲。它们的配方已记录在随后的书页中。
 
 #WARPTREE
 
-tm.name.WARPTREE=扭曲之木
+tm.name.WARPTREE=扭曲木
 tm.tag.WARPTREE=它会反击
-tm.text.WARPTREE.1=在研究腐化之地的奇特树木的时候，你已经意识到到它们是充满魔力的。虽然他们都太不稳定且混乱无比以至于对你而言毫无用处，但你觉得创造一颗注入了扭曲的树木将会非常有用。<BR>扭曲之木正是这样一棵树，它被注入了扭曲的基本要素。你不知道你能将它用在什么地方，但它或许有什么奇怪的用处。
+tm.text.WARPTREE.1=在研究腐化之地中的奇特树木时，你注意到它们蕴含着极其丰富的魔法。尽管它们对你而言太过不稳定且杂乱无章，但你认为，创造一种灌注了扭曲之力的树木或许值得一试。<BR>扭曲木正是如此，一棵浸染了扭曲本源要素的树木。你现在还不知道自己将来会用它来做什么，但也许有朝一日，它恰好能派上用场。
 
 #SHADOWCLOTH
 
 tm.name.SHADOWCLOTH=暗影灌注布匹
-tm.tag.SHADOWCLOTH=黑衣披身，忧郁缠心
-tm.text.SHADOWCLOTH.1=当发现暗影金属时，你用它进行了几次实验。暗影灌注布匹就是众多结果之一。<BR>暗影灌注布匹具有与附魔布匹相似的特性，尽管它的颜色相当深，并且具有一些有趣的魔法特性……它柔软、轻薄、轻盈，而且极其坚韧。你确信它会有很多用途。
+tm.tag.SHADOWCLOTH=穿黑色是因为我很emo
+tm.text.SHADOWCLOTH.1=当发现暗影金属后，你用它进行了几次实验。暗影灌注布匹就是众多成果之一。<BR>暗影灌注布匹具有与附魔布匹相似的特性，只是颜色相当深，还带有一些有趣的魔法特性……它柔软、轻薄、轻盈，却坚韧得惊人。你确信它会有很多用途。
 
 #VOIDWALKERBOOTS
 
 tm.name.VOIDWALKERBOOTS=虚空行者之靴
 tm.tag.VOIDWALKERBOOTS=异界之靴
-tm.text.VOIDWALKERBOOTS.1=你一直在艰难地寻找，寻找着能完善你的虚空奇术使套装的东西。经过漫长的研究，你终于找到了一双完美的靴子去完善你的套装。<BR>虚空行者之靴为你提供出色的防护，并极大的提升了你的步行和飞行速度。它还会在你行走时制造粒子效果，就像邪术守卫一样，并且它会完全减免掉落伤害。<BR>假如你想取消虚空行者之靴的粒子效果，请按 “切换护甲粒子效果” 键（默认键：P）。
+tm.text.VOIDWALKERBOOTS.1=你一直在寻找，苦苦寻找一双能凑齐虚空奇术使套装的靴子。经过一整夜的研究，你终于设计出了完美的靴子，令整套装备得以圆满。<BR>虚空行者之靴提供卓越的防护，并在行走或飞行时赋予巨大的速度加成。穿着这双靴子时，你还将免疫摔落伤害。
 
 #CREATIONSHARD
 
 tm.name.CREATIONSHARD=创世碎片
-tm.tag.CREATIONSHARD=力量使人堕落
-tm.text.CREATIONSHARD.1=你终于找到了它……挑战创世神迹的邪术产物。<BR>创世碎片，这种有着巨大能量的碎片将是你终极的魔力来源。创造与毁灭，一切都蕴含于其中。<BR>这碎片或许揭示了万物之始，那你一直在追求的终极答案。<BR>§o 这种碎片——当它躺在你的手上时，清晰之感首次充斥了你那一直扭曲着的心灵，你获得了一个启示，一切都通透明晰。力量……力量！
+tm.tag.CREATIONSHARD=我不是疯子
+tm.text.CREATIONSHARD.1=你终于找到了它……足以挑战邪术族裔之物。<BR>创世碎片，这枚凝缩力量的碎片，是你魔法所需的终极燃料。一块蕴藏着创造之力的碎屑。<BR>这枚碎片或许正是揭开一切起源的关键，也是你一直在追寻的东西。<BR>§o这枚碎片——注魔完成的瞬间，一种纯粹澄明之感涌入你扭曲的脑海，你顿悟了，如今一切都清晰无比。你不是疯子，你会让他们见识到。你会让他们所有人见识到！
 #CREATION
 
 tm.name.CREATION=创世
-tm.tag.CREATION=混沌生秩序
-tm.text.CREATION.1=在你碰触这个新碎片——一种由你所不了解的能量凝结之物——的瞬间，你感觉到了什么。你觉得好像整个宇宙已经被改变。<BR>你的身体变得僵硬，从你打开奇术秘典起，那声音第一次……停止了。<BR>透过那始终隐藏的声音，你看见了什么。你看见了谎言，透过精神失常，透过世界间的屏障。你看到……§5创世。§0<BR>亿万年前，你所熟悉的这个世界尚不存在，另一个宇宙开始形成。
+tm.tag.CREATION=秩序源于混沌
+tm.text.CREATION.1=当你触碰这块新碎片——一块由你几乎无法理解的力量锻造而成的物质时，你感到了某种异样。你仿佛觉得整个宇宙都发生了偏移。<BR>你的身体僵住了，自打开奇术秘典以来，那些声音第一次……停了下来。<BR>你看穿了声音一直隐藏的东西。你看穿了谎言。看穿了疯狂。看穿了世界之间的帷幕。你看见了……§5创世§0。<BR>无尽纪元之前，在你所熟知的世界尚不存在之时，另一个宇宙的成形便已开始。
 
-tm.text.CREATION.2=原始能量以Vis的形式流淌在现实之外，冲击，混合，并赋予其时间，开创了一方空间。<BR>一个空白的宇宙，从一无所有到大爆炸，开始存在。<BR>然而，这创世之能，却并未离去。它们存在，它们扭曲，并成为这个新世界一部分，就像你的世界中的水和空气一样。<BR>如果有足够的时间，任何宇宙都终将诞生生命，而这个宇宙也不例外。这个种族的存在之基，是扭曲的能量和扭曲的魔法。他们的名字，你曾经常提及……邪术使。
+tm.text.CREATION.2=元始能量以Vis的形式，自现实之外涌流而出，彼此碰撞、交融，并随着时间推移，创世由此而生。<BR>一个空白的宇宙，自虚无中爆发，化作现实。<BR>然而，创造这个世界的能量并未离去。它们停留下来，扭曲、异变，成了这片新天地的一部分，就像空气或水存在于你的世界中一样。<BR>只要给予足够的时间，任何宇宙最终都会孕育出生命，这个宇宙也不例外。一个被力量扭曲、被魔法异化的种族。你读过的所有关于他们的记载，称呼他们时总会用同一个名字……邪术族裔。
 
-tm.text.CREATION.3=时间飞逝，邪术使们开始学会使用魔法。祂们练习它，钻研它，它开始变得与你学习的魔法相当相似……除了一点以外。<BR>扭曲深藏于一言一行间。扭曲，咒波和腐化。他们的魔法必然对世界造成极大影响。<BR>于是，他们决定打破规则。他们决定创造一个新的宇宙。一个没有限制，没有扭曲的宇宙。<BR>他们开始操纵那原始能量，使其在相互冲击中开始创世纪。
+tm.text.CREATION.3=时光流逝，正如时光惯常所做的那样，邪术族裔发展出了魔法。他们修习它，精炼它，使它与你所用的奇术颇为相似——唯有一点不同。<BR>他们写下的每一个字里都蕴含着扭曲。扭曲、咒波、污染。他们的魔法若不引发远大于等同的反作用，便什么也做不到。<BR>于是，他们决定打破规则。他们决定创造一个新的宇宙。一个不受自身局限束缚、不经历其宇宙所承受之扭曲的宇宙。<BR>他们开始操控元始能量，使其相互碰撞，化作足以点燃并创造万物的形态。
 
-tm.text.CREATION.4=然而，在创造宇宙之前，他们将这能量一分为二。<BR>将所有的创世之能放进其中一半，剩余物质放进另一半。<BR>最终，他们获得了两个世界，一个是无边无际的虚空世界，另一个就是主世界。<BR>尽管如此，这两个世界之间的屏障太过脆弱，让毫无经验的人获得虚空世界内的能量更是极其危险。<BR>因此，邪术使们创造了陷阱。迷宫层层相套，每个围绕着一些创世之能……元始珍珠。
+tm.text.CREATION.4=然而，就在这个宇宙被创造出来之前，他们将力量一分为二。<BR>全部的创世之力被塞进一半，而被创造出的物质则归入另一半。<BR>最终，他们得到了两个世界……无尽的虚空之境，以及主世界。<BR>尽管如此，这两个世界之间的帷幕依旧薄弱，而虚空之境中蕴含的力量太过危险，绝不能让未经训练者掌握。<BR>于是，邪术族裔构筑了一个陷阱。他们布下一重又一重迷宫，每一重都围绕着一块创世之物……元始珍珠。
 
-tm.text.CREATION.5=为了保护珍珠，他们创造了守卫，这保证了弱者无法获得这种力量，因为如果一个傻瓜错误地使用它，其结果可能是灾难性的。<BR>亿万年后，你，一个已然不朽，凯旋而归之人站在这儿。<BR>你有着一些创世之能……元始珍珠。<BR>在这创世之能之后，你放下了最后一块拼图……创世碎片。<BR>你抛弃了你曾受到的限制，就如同邪术使们一样。有了它，即使是所谓的神，亦会远远避开你。
+tm.text.CREATION.5=为守护珍珠，他们创造了守卫，以确保弱者无法获得这份力量，因为若让愚者误用，后果将毁灭性的可怕。<BR>亿万年后，你站在这里；一个踏入永恒并凯旋而归之人。<BR>你手中握着一块曾用于创世的力量……珍珠。<BR>凭借这块创世之物，你锻成了拼图的最后一块——创世碎片。<BR>曾经束缚你的界限已被抛开，正如邪术族裔抛开了他们的界限。有了它，即便是诸神也会在你面前遁逃。
 
 
 #THAUMICDISASSEMBLER
 
 tm.name.THAUMICDISASSEMBLER=奇术分解器
-tm.tag.THAUMICDISASSEMBLER=稍等片刻……
+tm.tag.THAUMICDISASSEMBLER=等一下……
 tm.text.THAUMICDISASSEMBLER.1=据传，在现代科技的世界中，存在一种名为“原子分解机”的工具。<BR>据说这种工具完美无缺——你可以按自己想要的速度破坏任何方块。它所需的代价不过是一点点能量。<BR>听到这些技术进步，你心生嫉妒，老实说，你也想要这些科技工具。<BR>但是，你是一名奇术使。你绝不会涉足科技。你必须运用奇术的力量，创造出一件与原子分解机不相上下的工具。
 tm.text.THAUMICDISASSEMBLER.2=奇术分解器正是如此，你可以随时以任意速度破坏任何方块。只需按住Shift并右键点击即可改变速度。然而，当需要为这件工具寻找供能方式时，你曾困惑了相当长一段时间。由于基质中含有奇金，虚空金属的修复特性并未生效。<BR>最终，你恍然大悟。只需少量Perditio Vis即可让这件工具保持充能。<BR>你不需要科技，因为你是奇术使！
 
 #FOCUSTIME
 
 tm.name.FOCUSTIME=法杖核心：时间
-tm.tag.FOCUSTIME=白昼至，吾应行……
-tm.text.FOCUSTIME.1=利用创世的基本原理，你创造了一个可以对世界进行修正的法杖核心。<BR>时间的核心十分简单。创世碎片可以调动创世法则，你可以让世界因你而进行昼夜更替。<BR>这种核心使用了创世魔法，这意味着它有冷却时间——长达30秒。<BR>这种核心无法在核心调制台升级。
+tm.tag.FOCUSTIME=再来一次
+tm.text.FOCUSTIME.1=创世创造的基本原理，你制作出了能轻微改变世界的核心。<BR>时间核心很简单。借助创世碎片接入世界的创世公式，你便能将时间从夜晚切换至白昼，反之亦然。<BR>唯一的问题是长达30秒的冷却时间。<BR>该核心无法在核心调制台接受升级。
 
 #FOCUSWEATHER
 
-tm.name.FOCUSWEATHER=法杖核心：天气
-tm.tag.FOCUSWEATHER=晴日朗朗……
-tm.text.FOCUSWEATHER.1=利用创世之法的基本原理，制造掌控天气的核心并非难事。<BR>在暴雨中，它可以驱散乌云；在晴日里，它能招来风雷。这个核心将停止/开启雨水。<BR>这种核心使用了创世魔法，这意味着它有冷却时间——长达30秒。<BR>这种核心无法在核心调制台升级。
+tm.name.FOCUSWEATHER=法杖核心：气象
+tm.tag.FOCUSWEATHER=现在有30%的概率已经在下雨了。
+tm.text.FOCUSWEATHER.1=运用创世的基本原理，制作一个改变世界当前天气的核心并不困难。<BR>气象核心会在有暴风雨时使其停止，或在没有暴风雨时引发一场。<BR>唯一的问题是长达30秒的冷却时间。<BR>该核心无法在核心调制台接受升级。
 
 #VOIDSASH
 
-tm.name.VOIDSASH=虚空行者符文护盾腰带
+tm.name.VOIDSASH=虚空行者的符文护盾腰带
 
-tm.tag.VOIDSASH=跑得飞起
+tm.tag.VOIDSASH=Gotta Go Fast
 
-tm.text.VOIDSASH.1=通过对符文护盾的大量研究，你已经创造了虚空行者符文护盾腰带。<BR>将虚空金属、暗影金属、元始珍珠和些许暗影布匹与一些源质的混合物结合起来，你已经获得了一条拥有比你以往的想象更强大的符文护盾腰带。虚空行者符文护盾腰带提供了§6符文护盾+20§0并且可以装备在腰带的插槽里。<BR>如果你穿着虚空行者符文护盾腰带和虚空行者之靴，你的速度和跳跃高度将会大幅度提高。（拿着该物品潜行+单击可开启/禁用此速度提升）。
+tm.text.VOIDSASH.1=在对符文护盾进行了广泛研究后，你产生了一个离奇的想法。<BR>用虚空金属、暗影金属、元始珍珠、少量暗影布匹以及调配好的源质混合物，一条超越了你此前认知极限的符文护盾腰带诞生了。虚空行者的符文护盾腰带提供§6符文护盾 +20§0，可装备在腰带栏中。<BR>若同时穿着虚空行者之靴，你的移动速度与跳跃高度将大幅提升。手持腰带Shift+右键点击可开关此效果。
 
 #MAGICFUNGUAR
 
@@ -297,91 +297,91 @@ tm.text.MAGICFUNGUAR.1=Vis菇。每位奇术使的眼中钉。每当你穿过魔
 
 #CRYSTALDAGGER
 
-tm.name.CRYSTALDAGGER=结晶血液
-tm.tag.CRYSTALDAGGER=滴……滴……滴……
+tm.name.CRYSTALDAGGER=水晶之血
+tm.tag.CRYSTALDAGGER=滴答，滴答，滴落……
 tm.text.CRYSTALDAGGER.1=在发现源质结晶器之后，你成功打造出了一把能将敌人血液结晶化的匕首。<BR>每当有生物被这把刀刃杀死时，几滴血液就会被结晶化。似乎任何拥有相同嗜血效果的刀刃，也会在生物死亡时将其血液结晶化。<BR>确信这并不是普通的血液，它尤其有趣，因为猩红教团的服饰似乎具有类似的性质。
 
 #MACEFOCUS
 
 tm.name.MACEFOCUS=法杖核心：法师之锤
-tm.tag.MACEFOCUS=没错，用你的法杖锤他
-tm.text.MACEFOCUS.1=随着法杖核心被发现，你注意到大多数核心都是远程的。对你来说，有时这或许会是一个问题。<BR>通过将尖锐物品注入暗影金属块，你创造了一个能把法杖当锤子使的核心。<BR>装备这种法杖只会增加你所使用的法杖或权杖的攻击伤害；将其转变为一把完美的近战武器。然而，这是有代价的。每次使用这种核心攻击将会消耗Vis；如果没有所需Vis，攻击伤害将会变为0。每级效能升级都将会增加攻击伤害。
+tm.tag.MACEFOCUS=没错，直接用你的法杖敲他们就行
+tm.text.MACEFOCUS.1=在发现核心之后，你注意到大多数核心都是远程的。对你来说，这有时会造成麻烦。<BR>通过将一些尖锐物品注魔进暗影金属块，你创造出了一种如同钉锤般运作的核心。<BR>装备后，该核心会提升你所用法杖的攻击伤害，使其变成一件完美的近战武器。不过，这是有代价的：每次击中生物时，核心都会消耗Vis；如果你的法杖没有足够的Vis，就不会造成伤害。效能升级每级会额外增加1点伤害。
 
 #CRIMSONBLADE
 
 tm.name.CRIMSONBLADE=猩红之刃
-tm.tag.CRIMSONBLADE=杀戮即是仁慈
-tm.text.CRIMSONBLADE.1=看来你对猩红教团与结晶血液的研究终于告一段落，你成功了。你创造出了传说中的武器——猩红之刃，那是教团领袖所挥舞的剑刃。<BR>这把剑会使它击中的任何目标陷入虚弱，并且还拥有使血液结晶的能力——就像结晶匕首一样。
+tm.tag.CRIMSONBLADE=让我送你上路吧
+tm.text.CRIMSONBLADE.1=看来你对猩红教团与水晶之血的研究终于告一段落，你成功了。你创造出了传说中的武器——猩红之刃，那是教团领袖所挥舞的剑刃。<BR>这把剑会使它击中的任何目标陷入虚弱，并且还拥有使血液结晶的能力——就像水晶匕首一样。
 
 #SHADOWFORTRESSARMOR
 
 tm.name.SHADOWFORTRESSARMOR=暗影要塞套装
-tm.tag.SHADOWFORTRESSARMOR=着长袍者，弱
-tm.text.SHADOWFORTRESSARMOR.1=在发现了奇金要塞套装和虚空要塞套装之后，你自觉暗影金属是要塞套装的最好材料。<BR>它工作状态良好。通过更换暗影金属，你已经创造了一个非常强大的要塞套装，其将大大减少你所受到的伤害。并且，在夜间，装甲将被月亮充能，并变得更加强大，减少更多的伤害。<BR>这套装甲可以如同正常的要塞套装一般加入各种面具或者被修改。
+tm.tag.SHADOWFORTRESSARMOR=只有弱者才穿长袍
+tm.text.SHADOWFORTRESSARMOR.1=在发现奇金与虚空要塞盔甲后，你认为暗影金属会是打造要塞盔甲的绝佳材料。<BR>结果非常成功。这套盔甲虽未继承自动修复能力，但防护力远超虚空要塞盔甲。而且似乎穿戴多件该盔甲时，其防护效果会显著提升。<BR>与普通要塞盔甲一样，这套盔甲可通过各种不同的面甲和改装进行强化。
 
 #CAP_cloth
 
 tm.name.CAP_cloth=布匹杖端
-tm.tag.CAP_cloth=记得把它包起来
-tm.text.CAP_cloth.1=随着对法杖工艺的深入研究和附魔布匹的发现，你决定用附魔匹来制作一个杖端。<BR>你不确定为什么这会起作用，毕竟它只是布料，但它确实有效。使用几块布匹和少量Vis，你锻造出了一个相当有效且非常便宜的法杖杖端。<BR>这个杖端能提供5%的Vis减免……不过，你不太确定为什么。
+tm.tag.CAP_cloth=别忘了套上
+tm.text.CAP_cloth.1=随着对法杖工艺的深入研究，以及附魔布匹的发现，你决定用一些布匹来包裹法杖顶端。<BR>你不太确定它为什么会起作用，毕竟那只是布，但它确实成功了。用几块布匹和一点Vis，你锻造出了一个相当有效且非常便宜的杖端。<BR>这个杖端能提供5%的Vis减免……不过，你仍不太清楚原因。
 
 #CAP_crimsoncloth
 
 tm.name.CAP_crimsoncloth=猩红浸染布匹杖端
 tm.tag.CAP_crimsoncloth=我喜欢这红色
-tm.text.CAP_crimsoncloth.1=沿用布匹杖端的概念，你用猩红浸染布匹制作了一个相似的杖端。不过，你需要一些世界盐来将它们全部绑定在一起。<BR>看来，用于给布料染色的结晶血液，能帮助这些杖端以远高得多的效率引导Vis。猩红布匹杖端将给予15%的Vis减免。
+tm.text.CAP_crimsoncloth.1=沿用布匹杖端的基本思路，你用猩红浸染布匹做出了几乎一样的杖端。不过，你需要一些世界盐才能把它全部绑定在一起。<BR>用来给布料染色的水晶之血似乎能让杖端以高得多的效率引导Vis。猩红布匹杖端似乎可提供15%的Vis减免。
 
 #CAP_shadowcloth
 
 tm.name.CAP_shadowcloth=暗影灌注布匹杖端
-tm.tag.CAP_shadowcloth=星期三我们应该穿黑衣服
-tm.text.CAP_shadowcloth.1=你用布匹杖端完全相同的设计制造了一种新的法杖杖端。但是，你将材料换成了暗影灌注布匹。这看起来非常成功。唯一的缺陷是你不得不用一点世界盐去把布匹绑到一起……但是这没问题，对吧？<BR>暗影布匹杖端与布匹杖端完全相同，除了它拥有10%的Vis减免……
+tm.tag.CAP_shadowcloth=周三我们穿黑色
+tm.text.CAP_shadowcloth.1=你用与布匹杖端完全相同的样式制作了一种新的杖端，只是改用了暗影灌注布匹。这个点子无疑很成功，不过你需要撒一小撮世界盐才能把它们牢牢结合起来。<BR>暗影布匹杖端与布匹杖端完全相同，只是效率略高一些。它们会提供10%的Vis减免。
 
 #FOCUSTAINTEDBLAST
 
 tm.name.FOCUSTAINTEDBLAST=法杖核心：腐化激波
 tm.tag.FOCUSTAINTEDBLAST=神罗天征
-tm.text.FOCUSTAINTEDBLAST.1=凭借对高级核心和腐化的研究，你觉得你需要一个只防守不进攻的核心。<BR>这个法杖核心——腐化激波——将会在你的法杖顶端聚集大量高度浓缩的腐化能量，然后它将会向外爆炸，并将半径15格内的所有实体送出爆炸范围（半径可被增广升级增加）。<BR>你被50僵尸围攻？没问题！马上拿出你的法杖然后BOOM。<BR>然而，其会有一个较高的代价——魔力和冷却时间两方面。 
+tm.text.FOCUSTAINTEDBLAST.1=在研究了高级核心与腐化之后，你觉得有必要打造一枚攻守兼备的核心。<BR>法杖核心：腐化激波会在你的法杖尖端聚集极度浓缩的腐化能量，最终在15格半径内爆发。这股激波无疑会将周围的所有实体远远震飞。核心调制台中的增广升级似乎还会增加半径。<BR>被50只僵尸围攻？没问题！抽出法杖，就能把它们统统轰飞。
 
 #PRIMALBLADE
 
 tm.name.PRIMALBLADE=元始之刃
 tm.tag.PRIMALBLADE=神威
-tm.text.PRIMALBLADE.1=使用了许多危险的魔法之后，你创造出了元始工具集的另一半。<BR>腐蚀的元始之刃是一把危险锋利并充满了元始要素的剑。在格挡时，其将制造一个无形而致命的能量漩涡，半径15格内的所有生物将被拉向你，并受到伤害。这把剑还有着邪术削弱的效果——这将使其能对你的敌人造成强烈的虚弱和饥饿效果。<BR>小心这把剑……假如你使用过多可能产生幻觉……
+tm.text.PRIMALBLADE.1=你借助诸多危险魔法，打造出了元始工具组的另一半。<BR>元始之刃是一柄极其锋利、浸染了元始要素的利刃。格挡时，会生成一股强力的能量漩涡，将15格半径内的所有生物拉向你并造成伤害。该效果类似于饕餮节点。这柄剑还附有邪术削弱——会使敌人受到强烈的虚弱与饥饿效果。<BR>使用这把剑时务必小心……用得太多的话，你可能会开始产生幻觉……
 
 #BLOODLUSTUPGRADE
 
-tm.name.BLOODLUSTUPGRADE=五阶升级：嗜血
+tm.name.BLOODLUSTUPGRADE=5级升级：嗜血
 tm.tag.BLOODLUSTUPGRADE=我要血流成河
-tm.text.BLOODLUSTUPGRADE.1=这个升级仅适用于法杖核心：法师之锤，其能让法杖核心如水晶匕首般获得嗜血的能力。
+tm.text.BLOODLUSTUPGRADE.1=此升级只能应用于法师之锤核心，其继承类似水晶匕首的嗜血能力。
 
 #VOIDSENTBLOOD
 
-tm.name.VOIDSENTBLOOD=瓶装虚空血液
+tm.name.VOIDSENTBLOOD=虚空之血
 tm.tag.VOIDSENTBLOOD=阿芒迪娜女士的最爱
-tm.text.VOIDSENTBLOOD.1=虽然你喜欢猩红教团法袍，但它们还是不如由虚空金属制成的盔甲，因为它们无法自我修复。<BR>直到现在。<BR>虚空血液是一种简单的混合制剂，它只是注入了虚空要素的结晶血液。<BR>通过合成网格将这种灵药应用到猩红教团服饰上，会使盔甲开始自我修复。
+tm.text.VOIDSENTBLOOD.1=虽然你喜欢猩红教团法袍，但它们还是不如由虚空金属制成的盔甲，因为它们无法自我修复。<BR>直到现在。<BR>虚空之血是一种简单的混合制剂，它只是注入了虚空要素的水晶之血。<BR>在工作台中将这种灵药应用到猩红教团服饰上，即可让盔甲自我修复。
 
 #THAUMIUMKATANA
 
 tm.name.THAUMIUMKATANA=奇金要塞之刃
 tm.tag.THAUMIUMKATANA=挡者披靡
-tm.text.THAUMIUMKATANA.1=使用与奇金要塞盔甲相似的设计，你打造出了一把与该套装完美契合的剑刃。  <BR>通过改进奇金剑的制造工艺，你提升了它的伤害，且这把剑刃永远不会因使用而损耗。  <BR>此外，你可以通过长按右键为剑刃充能。释放时，将根据充能程度造成更高伤害的斩击。完全充能时，剑刃最多可造成其基础攻击伤害的两倍。闲置时，剑刃将收鞘于腰间。
+tm.text.THAUMIUMKATANA.1=参照奇金要塞盔甲的设计，你打造出了一柄与整套装备完美契合的刀刃。<BR>通过改进奇金剑的锻造工艺，你提升了它的伤害。这柄刀刃也永远不会因使用而受损。<BR>此外，按住右击可为刀刃充能。松开时会发动一次斩击，伤害会随充能程度提升。满充能时，刀刃最多可造成2倍攻击伤害。不用时，刀刃会收在腰间。
 
 #VOIDMETALKATANA
 
-tm.name.VOIDMETALKATANA=虚空要塞之刃
+tm.name.VOIDMETALKATANA=虚空金属要塞之刃
 tm.tag.VOIDMETALKATANA=虚空武士
-tm.text.VOIDMETALKATANA.1=在使用奇金要塞之刃的过程中，你试图将刀刃的材料换为虚空金属， 于是你做出来了这种更强大的刀刃。<BR>虚空要塞之刃不仅比原来的那破刀威力更大，而且能对你的敌人变得更虚弱。<BR>那些平凡的奇术使们说虚空金属不利于身心健康，但你对此表示毫不在意。<BR>像普通的要塞之刃一样，它们也能被铭刻。
+tm.text.VOIDMETALKATANA.1=沿用奇金要塞之刃的锻造工艺，只是将材料替换为虚空金属，你打造出了一柄更为强大的要塞之刃。<BR>虚空金属要塞之刃不仅比奇金版本更锋利、更坚固，还拥有更强的汲取效果，会削弱你击中的一切目标。<BR>确实有人说过，这么多虚空金属对身体无益，但你毫不在意。<BR>和奇金要塞之刃一样，这柄刀刃也可以通过各种铭刻强化。
 
 #SHADOWMETALKATANA
 
 tm.name.SHADOWMETALKATANA=暗影金属要塞之刃
-tm.tag.SHADOWMETALKATANA=轮回之刃
-tm.text.SHADOWMETALKATANA.1=在研究了暗影金属要塞护甲之后，你确信要塞之刃也能利用这项技术。<BR>结果令人惊叹。通过与奇金和虚空金属要塞之刃一样的制作过程，你创造了史上最强的，最锋利的要塞之刃。<BR>暗影金属要塞之刃不但会造成减速效果，还会模糊敌人的视野。<BR>与奇金要塞之刃一样，它也可以通过各种铭刻进行强化。
+tm.tag.SHADOWMETALKATANA=查克拉刀
+tm.text.SHADOWMETALKATANA.1=在发现暗影金属要塞盔甲后，你确信自己也能用暗影金属打造一柄要塞之刃。<BR>结果令人惊叹。沿用奇金要塞之刃与虚空金属要塞之刃的锻造工艺，你打造出了自己见过最强、最锋利的要塞之刃。<BR>这柄刀刃还会施加减速效果，同时令被击中的目标视野模糊。<BR>和奇金要塞之刃一样，这柄刀刃也可以通过各种铭刻强化。
 
 #INSCRIPTIONFIRE
 
-tm.name.INSCRIPTIONFIRE=火焰铭刻
+tm.name.INSCRIPTIONFIRE=火山铭刻
 tm.tag.INSCRIPTIONFIRE=奇金要塞之刃升级
 tm.text.INSCRIPTIONFIRE.1=你利用在要塞之刃上铭刻符文增强了它的能力。<BR>这个铭刻能对敌人造成大量的火焰伤害，一种无视护甲的伤害。任何被击中的目标都会被点燃。<BR>在蓄满力时，你的刀刃会发射一个火球。按住shift可以让它正常地攻击。
 
@@ -393,18 +393,18 @@ tm.text.INSCRIPTIONTAINT.1=你在要塞之刃上铭刻符文，完成了升级�
 
 #INSCRIPTIONUNDEAD
 
-tm.name.INSCRIPTIONUNDEAD=凋零铭刻
+tm.name.INSCRIPTIONUNDEAD=亡灵铭刻
 tm.tag.INSCRIPTIONUNDEAD=奇金要塞之刃升级
 tm.text.INSCRIPTIONUNDEAD.1=你利用在要塞之刃上铭刻符文增强了它的能力。<BR>这个铭刻能对敌人造成凋零伤害，可以穿透护甲。你的目标会受到短暂的凋零效果。<BR>此外，当你蓄满力攻击一个目标时，你会恢复你造成的伤害的25%的血量。
 
 #VOIDGOGGLES
 
 tm.name.VOIDGOGGLES=虚空金属揭示护目镜
-tm.tag.VOIDGOGGLES=谁还需要20/20的视觉？
-tm.text.VOIDGOGGLES.1=在你向扭曲揭示护目镜中注入了虚空金属后， 你创造了一副可以自我修复并具有很高的Vis减免的护目镜。<BR>不幸的是，它的防护能力只有暗影揭示护目镜的一半。<BR>戴着这个护目镜你的视觉会变得越来越扭曲， 但是那还好吧……扭曲是个好东西，对吧？
+tm.tag.VOIDGOGGLES=反正谁还需要20/20的视力呢？
+tm.text.VOIDGOGGLES.1=通过将虚空金属注魔到你的扭曲揭示护目镜中，你打造出了一副能够自我修复、且拥有极高Vis减免的护目镜。<BR>遗憾的是，它们的防护效果不如原本的扭曲揭示护目镜。<BR>戴上这副护目镜时，你的视野可能会变得扭曲变形，不过没关系……扭曲并不是坏事，对吧？
 
 #FOCUSSHARD
 tm.name.FOCUSSHARD=法杖核心：Vis碎片
-tm.tag.FOCUSSHARD=短暂的噪音
-tm.text.FOCUSSHARD.1=随着对各种碎片的研究，一个不可思议的想法出现在你的脑海中--如果能在战斗中用Vis产生一个用于攻击敌人的碎片会怎么样？<BR>当你看见一个敌人时你就可以用这个核心向敌人释放一个魔力碎片。这个碎片会浮在空中，接着去追逐你的目标。<BR>看起来这个碎片也能在方块上弹射。
+tm.tag.FOCUSSHARD=哔啵
+tm.text.FOCUSSHARD.1=在研究了不同类型的碎片后，你忽然冒出了一个惊人的想法：要是能让一块Vis碎片活起来，用于战斗会怎样？<BR>只有注视着敌人时才能施放此核心。碎片会浮空飞行，自动追踪目标，并在接触时爆裂。<BR>看来这块碎片还会从实心方块上弹开。
 text.rangeddamage=远程伤害

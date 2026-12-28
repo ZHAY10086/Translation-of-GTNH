@@ -227,7 +227,7 @@ genetics.gui.analyst.biology.plantTypes=植物类型
 genetics.gui.analyst.biology.averageLifespan=平均寿命
 genetics.gui.analyst.biology.pollination=授粉
 genetics.gui.analyst.biology.seedDispersal=种子传播
-genetics.gui.analyst.biology.perLifetime=%d／每个生命周期
+genetics.gui.analyst.biology.perLifetime=%d／生命周期
 genetics.gui.analyst.biology.mcDays=%s MC日
 
 genetics.gui.analyst.climate=气候

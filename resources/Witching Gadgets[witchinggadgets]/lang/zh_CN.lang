@@ -2,7 +2,7 @@
 tile.WG_WallMirror.name=墙上的魔镜
 tile.WG_VoidWalkway.name=虚空走道
 tile.WG_StoneDevice.name=石制设备
-tile.WG_StoneDevice.etherealWall.name=虚无砖块
+tile.WG_StoneDevice.etherealWall.name=空灵墙
 tile.WG_StoneDevice.magicTileLock.name=奇异之锁
 tile.WG_StoneDevice.obsidianPlate.name=黑曜石板
 tile.WG_StoneDevice.obsidianDecoration0.name=黑曜石符文
@@ -48,7 +48,7 @@ item.WG_Material.name=原料
 item.WG_Material.threadSimple.name=纱线
 item.WG_Material.threadGold.name=金丝线
 item.WG_Material.threadThaumium.name=奇金丝线
-item.WG_Material.clothSpace.name=宽纺布匹
+item.WG_Material.clothSpace.name=广纳空折布匹
 item.WG_Material.clothGolden.name=黄金布匹
 item.WG_Material.clothBewitched.name=秘法布匹
 item.WG_Material.wolfPelt.name=狼皮
@@ -65,12 +65,12 @@ item.WG_Material.guidingString.name=引路线卷
 item.WG_Material.powerlessPearl.name=黯影珍珠
 item.WG_Material.gemstoneDust.name=宝石粉
 
-item.WG_Cluster.name=%1$s矿簇
+item.WG_Cluster.name=原生%1$s矿簇
 
 item.WG_Bag.name=口袋
-item.WG_Bag.normal.name=奇术口袋
-item.WG_Bag.void.name=虚空口袋
-item.WG_Bag.ender.name=末影口袋
+item.WG_Bag.normal.name=魔术袋
+item.WG_Bag.void.name=虚空链接袋
+item.WG_Bag.ender.name=末影链接袋
 item.WG_Bag.hungry.name=饕餮口袋
 
 item.WG_ThaumiumShears.name=奇金剪刀
@@ -116,7 +116,7 @@ item.WG_InfusedGem.innert.name=惰性宝石
 item.WG_PrimordialGlove.name=元始手套
 item.WG_PrimordialHammer.name=元始战锤
 item.WG_PrimordialAxe.name=元始巨斧
-item.WG_PrimordialSword.name=元始巨剑
+item.WG_PrimordialSword.name=元始大剑
 
 item.WG_PrimordialHelm.name=元始头盔
 item.WG_PrimordialChest.name=元始胸甲
@@ -162,17 +162,17 @@ enchantment.wg.soultether=灵魂绑定
 # -- Random bits of text --
 wg.config.activateKey=用于激活某些穿戴物品的快捷键。
 
-wg.chat.notyourbag=§7这个口袋属于§r %1$s！ §7你不能打开它。§r
-wg.chat.bagunlocked=§7口袋已解锁，其他人可以打开。§r
-wg.chat.baglocked=§7口袋已锁定，除你以外没人能打开。§r
+wg.chat.notyourbag=§7这个袋子属于§r %1$s！ §7你无权打开它。§r
+wg.chat.bagunlocked=§7袋子已解锁，其他人现在可以打开它了。§r
+wg.chat.baglocked=§7袋子已上锁，除你之外无人能打开。§r
 
 wg.gui.textCurNest=当前巢穴：
 wg.gui.buttonSetNest=设置新巢穴
 wg.gui.buttonMigrate=回到巢穴
 wg.gui.noFeathersToMigrate=你没有回到巢穴需要的物品
 
-wg.desc.noGlide=滑翔禁用
-wg.desc.glide=滑翔启用
+wg.desc.noGlide=滑翔已禁用
+wg.desc.glide=滑翔已启用
 wg.desc.enableCloak=§7按下 §a%s1§7 来启用或禁用。
 wg.desc.cycleArmor=§7按住 §a%s1§7 然后按下 §a%s2§7 来循环此物品。
 
@@ -190,15 +190,15 @@ wg.desc.gemaffinity=自然亲和：
 wg.desc.gemaversion=自然疏离：
 
 wg.desc.ctrlForAspectList=§7按住§aCtrl§7查看要素列表§r
-wg.desc.scanCompleted=已扫描
+wg.desc.scanCompleted=扫描完成
 
-wg.desc.gearSlot.bauble.Cloak=可装备于§a斗篷§7格
-wg.desc.gearSlot.bauble.Charm=可装备于§a护符§7格
-wg.desc.gearSlot.bauble.Gloves=可装备于§a手套§7格
-wg.desc.gearSlot.bauble.Title=可装备于§a头衔§7格
+wg.desc.gearSlot.bauble.Cloak=可装备于§a斗篷§7栏
+wg.desc.gearSlot.bauble.Charm=可装备于§a护符§7栏
+wg.desc.gearSlot.bauble.Gloves=可装备于§a手套§7栏
+wg.desc.gearSlot.bauble.Title=可装备于§a头衔§7栏
 wg.desc.gearSlot.bauble.Ring=可装备于§a戒指§7栏
-wg.desc.gearSlot.bauble.Belt=可装备于§a腰带§7格
-wg.desc.gearSlot.bauble.Amulet=可装备于§a护身符§7格
+wg.desc.gearSlot.bauble.Belt=可装备于§a腰带§7栏
+wg.desc.gearSlot.bauble.Amulet=可装备于§a护身符§7栏
 
 wg.desc.filteredItems=接受物品：
 
@@ -208,7 +208,7 @@ wg.desc.primal=元始校准
 
 wg.desc.infusionStabilizer=可用作注魔祭坛的稳定物
 
-wg.gui.search=Search
+wg.gui.search=搜索
 wg.chat.nodeContents.primal=该节点所含的元始要素：§eAer: %1$s§f，§2Terra: %2$s§f，§cIgnis: %3$s§f，§3Aqua: %4$s§f，§7Ordo: %5$s§f，§8Perditio: %6$s
 wg.chat.infusionWarning.pedestalHeight=位于%1$s， %2$s， %3$s的注魔基座不能高于注魔祭坛
 wg.chat.infusionWarning.pedestalPos=位于%1$s， %2$s， %3$s的基座与矩阵的水平距离不能超过8格
@@ -223,7 +223,7 @@ wg.chat.infusionInfo.essentiaRunicMod=该增广符文护盾源质消耗的指数
 
 wg.potionKnockbackRes=击退抗性
 wg.potionDissolve=消融
-wg.potionCinderCoat=余烬外衣
+wg.potionCinderCoat=余烬涂层
 
 # -- Research --
 # Formatting:
@@ -246,31 +246,31 @@ tc.research_category.WITCHGADG=巫师宝具
 
 #WGPOTIONS
 witchinggadgets_research_name.WGPOTIONS=状态效果
-witchinggadgets_research_text.WGPOTIONS=[WG]牛奶并不总是可行的！
-witchinggadgets_research_page.WGPOTIONS.1=在钻研奥术时，你可能会遭遇某些折磨。以下是已知的效果列表：<BR><IMG>witchinggadgets:textures/gui/potioneffects.png:18:198:18:18:1</IMG>§n击退抗性：§r使受影响的实体有概率抵挡击退效果，每级抵挡概率增加33%。<IMG>witchinggadgets:textures/gui/potioneffects.png:36:198:18:18:1</IMG>§n消融：§r受影响的实体被一种类似“液态死亡”的流体覆盖，持续受到伤害。若其因此死亡，将掉落晶化要素。
-witchinggadgets_research_page.WGPOTIONS.2=<IMG>witchinggadgets:textures/gui/potioneffects.png:54:198:18:18:1</IMG>§n余烬外衣：§r受影响的生物被魔法余烬覆盖，从而增强所受火焰的威力。所有火焰伤害都会根据该效果的强度成倍增加。
+witchinggadgets_research_text.WGPOTIONS=[WG] 喝牛奶可不是万能的！
+witchinggadgets_research_page.WGPOTIONS.1=在钻研奥术的过程中，你可能会遭遇某些特殊的状态影响。以下是已知的效果列表：<BR><IMG>witchinggadgets:textures/gui/potioneffects.png:18:198:18:18:1</IMG>§n击退抗性：§r使受影响的实体有概率抵挡击退效果，每级提供33%的抵抗概率。<IMG>witchinggadgets:textures/gui/potioneffects.png:36:198:18:18:1</IMG>§n消融：§r受影响者全身会被一种类似“液态死亡”的流体覆盖，持续受到伤害。若因此死亡，将掉落晶化要素。
+witchinggadgets_research_page.WGPOTIONS.2=<IMG>witchinggadgets:textures/gui/potioneffects.png:54:198:18:18:1</IMG>§n余烬涂层：§r受影响者体表会附着一层魔法余烬，从而增强火焰的威力。所有火焰伤害都会根据该效果的强度成倍增加。
 #
-witchinggadgets_research_name.ETHEREALWALL=虚无砖块
-witchinggadgets_research_text.ETHEREALWALL=[WG]隐藏在视野中
-witchinggadgets_research_page.ETHEREALWALL.1=对奥术石头上的魔咒再稍加精炼，带来了一个有趣的发现。只需向这种新型石头输入红石信号，它就会§o非实体化§r，使你可以穿过它。<BR>这也会影响到与之相连的其他虚无砖块。
+witchinggadgets_research_name.ETHEREALWALL=空灵墙
+witchinggadgets_research_text.ETHEREALWALL=[WG] 明目张胆的隐匿
+witchinggadgets_research_page.ETHEREALWALL.1=对奥术石头上的魔咒再稍加精炼，带来了一个有趣的发现。只需向这种新型石头输入红石信号，它就会§o非实体化§r，使你可以穿过它。<BR>这也会影响到与之相连的其他空灵墙。
 witchinggadgets_research_page.ETHEREALWALL.2=此外，你可以将这种石头伪装成大多数常见方块的外观。只需手持某个方块右击它，它就会采用该方块的纹理。潜行并空手右击它即可移除伪装。（它只接受常规渲染方块的纹理。原版透明效果可用，但奇术工艺的琥珀不行，因为后者是彩色透明的；原木和石英柱这类具有方向性的纹理未得到完全支持）
 #
 witchinggadgets_research_name.STONEEXTRUDER=奇术造石机
-witchinggadgets_research_text.STONEEXTRUDER=[WG]圆石不嫌多
-witchinggadgets_research_page.STONEEXTRUDER.1=即便是奇术麻瓜也知道流动的熔岩被水冷却时会凝固成圆石。而精于魔法的家伙们可不想将时间浪费在挖石头上，因此他们想出了自动化的方法。<BR>这台机器会在内部生成圆石，破坏它并将其抛在一边或输入到相连的容器中。当容器已满或有红石信号时则会停止运行。你也可以用法杖来旋转它。
+witchinggadgets_research_text.STONEEXTRUDER=[WG] 圆石永远不嫌多
+witchinggadgets_research_page.STONEEXTRUDER.1=即便是不通奇术技艺的凡人，也知晓流动的熔岩遇水冷却后会凝固成圆石。而精通魔法技艺之人不愿将时间浪费在枯燥乏味的采掘上，于是便发明了一种自动化装置。<BR>这台机器能够生成圆石、将其开采，并丢到地面上（需在配置文件中开启）或输出至相连的容器中。当容器已满或接收到红石信号时，机器便会停止运作。你可以使用法杖来旋转它的朝向。<BR>
 #
-witchinggadgets_research_name.ICESOLIDIFIER=奇术造雪机
-witchinggadgets_research_text.ICESOLIDIFIER=[WG]雪永远不嫌多
-witchinggadgets_research_page.ICESOLIDIFIER.1=通过操纵和反转奇术造石机，你发现了奇术造雪机，它基本上是相同的装置，但它确实产生了雪而不是圆石。现在去建造一个冰屋吧！<BR>你还可以用略微不同的配方制作雪球。
+witchinggadgets_research_name.ICESOLIDIFIER=奇术制冰机
+witchinggadgets_research_text.ICESOLIDIFIER=[WG] 冰永远不嫌多
+witchinggadgets_research_page.ICESOLIDIFIER.1=过对奇术造石机进行改造与逆向运转，你研究出了奇术制冰机。它本质上与前者属于同一种装置，只不过产出的不再是圆石而是冰。现在就去造一座冰屋吧！<BR>你还可以用稍作调整的配方来制造雪球。
 #
 witchinggadgets_research_name.AGEINGSTONE=生长之石
-witchinggadgets_research_text.AGEINGSTONE=[WG]时光流逝
-witchinggadgets_research_page.AGEINGSTONE.1=每一个年轻的奇术使都想要快点长大！但那也会让你错失许多宝贵的经验和阅历。因此你将影响时间的魔法用在了另一种奥术石块上。<BR>生长之石会加速大部分常见生物的成长，让幼年阶段的羊，牛和猪在其魔法能量的影响下长得更快。<BR>加速生长效果的作用范围是它周边7x7x5的区域，石块越多效果也会越强。
+witchinggadgets_research_text.AGEINGSTONE=[WG] 快乐的时光总是过得飞快！
+witchinggadgets_research_page.AGEINGSTONE.1=每一位年少的奇术师都迫不及待地想要长大！但这会让你错过太多美好的经历。于是，你决定将所掌握的时间膨胀之术注入另一种形式的奥术石块之中。<BR>生长之石能够加速绝大多数常见生物的生长，让沐浴在其魔法能量中的羊羔、牛犊和猪仔更快成年。<BR>生长之石会对以自身为中心的7x7x5范围内的所有生物施加此效果，放置的方块越多，效果就越强。
 #
-witchinggadgets_research_name.SPINNINGWHEEL=纺织工艺
-witchinggadgets_research_text.SPINNINGWHEEL=[WG]别戳到自己
-witchinggadgets_research_page.SPINNINGWHEEL.1=有不少巫师会忽视纺织的重要性，但那也只是因为他们低估了它的实力。魔法制品中不乏纺织产物，比如每个奇术使的法袍。一些巫师将会证明在法袍上印刻符文与纺织有着极为相似之处，两者都需要谨慎对待所用的原料，无论是处于要素形态的原始魔法，还是纤细的丝线。
-witchinggadgets_research_page.SPINNINGWHEEL.2=对每个初入纺织的实践者而言，都要先做出自己的§l纺车§r。你可以用它来纺出各种纱线，普通的，精致的或是赋予魔法的。然后再将它们织成布匹，做成各种装备或魔法制品-
+witchinggadgets_research_name.SPINNINGWHEEL=纺纱
+witchinggadgets_research_text.SPINNINGWHEEL=[WG] 别扎到手
+witchinggadgets_research_page.SPINNINGWHEEL.1=尽管许多伟大巫师都忽视了纺纱与织布这门技艺，但他们往往是低估了其中蕴含的真正力量。诸多魔法造物都是织物工艺的结晶，每一位奇术使身上的法袍亦不例外。一些女巫还会证明，法术构筑本身就与编织有着诸多共通之处，无论是原始魔法中的要素，还是手中的丝线，都需要对各自的组分进行细致入微的梳理与把控。
+witchinggadgets_research_page.SPINNINGWHEEL.2=每一位踏入此道的修行者，都应从制作一架属于自己的§l纺车§r开始。无论是凡俗之物、珍稀材质，还是经过魔法强化的丝线，都需要借助它来纺制获取。这些纱线随后将被用于编织布匹，进而缝制成各式衣裳或魔法造物——
 witchinggadgets_research_page.SPINNINGWHEEL.r1=<IMG>witchinggadgets:textures/gui/research/spinningRecipes1.png:0:0:255:255:0.5</IMG>§l纱线§r
 witchinggadgets_research_page.SPINNINGWHEEL.r2=<IMG>witchinggadgets:textures/gui/research/spinningRecipes2.png:0:0:255:255:0.5</IMG>§l金丝线§r
 witchinggadgets_research_page.SPINNINGWHEEL.r3=<IMG>witchinggadgets:textures/gui/research/spinningRecipes3.png:0:0:255:255:0.5</IMG>§l奇金丝线§r
@@ -278,44 +278,44 @@ witchinggadgets_research_page.SPINNINGWHEEL.r3=<IMG>witchinggadgets:textures/gui
 
 witchinggadgets_research_name.CALCULATOR=奥术算盘
 witchinggadgets_research_text.CALCULATOR=[WG] 3-4 = 扭曲？
-witchinggadgets_research_page.CALCULATOR.1=作为一名杰出的奇术使，那些邪术知识可谓唾手可得，你也算是研究混沌的专家了……或许也是因为你缺乏数学方面的知识。但是既然有魔法能为你解决，又有谁会去自找麻烦地研究科学呢？<BR>奥术算盘能帮你解决诸多常见的计算问题。对一个含有复合要素的节点使用，它就会将其换算为元始要素值。用在注魔矩阵上则可以获取稳定性，稳定物位置，当前注魔风险以及源质额外消耗的相关信息……
-witchinggadgets_research_page.CALCULATOR.2=§o已知最高的注魔风险来自*咳*奇术工匠*咳*，不稳定性高达15。将你的祭坛稳定性控制在那之上将会显得毫无意义。
+witchinggadgets_research_page.CALCULATOR.1=身为一名技艺娴熟、即将触及邪术知识的奇术使，你堪称混沌领域的专家。……当然，这或许也源于你对数学一窍不通。不过，既然有魔法能代劳，又有谁会去自找麻烦、钻研凡人的科学呢？<BR>奥术算盘能替你分担这些繁琐的算术活。对含有复合要素的灵气节点使用，便能将其折算为元始要素的数值。对注魔矩阵使用，则可获取有关稳定性、稳定物摆放位置、当前注魔的不稳定性以及可能增加的源质消耗等信息。
+witchinggadgets_research_page.CALCULATOR.2=§m人类已知最高的注魔不稳定性来自*咳*奇术工匠*咳*，高达15。超出此数值后继续给祭坛堆砌稳定措施已毫无意义。§r§o最高的注魔不稳定性目前尚不明确，但大概在30左右。
 #
 witchinggadgets_research_name.LABYRINTHSTRING=引路线卷
-witchinggadgets_research_text.LABYRINTHSTRING=[WG]阿里阿德涅的骄傲（希腊神话中给爱人线团帮其走出迷宫）
-witchinggadgets_research_page.LABYRINTHSTRING.1=迷宫一直以来都被用于从入侵者的手中守护秘密。那其中真正的危险便是再也找不到回去的路。<BR>为了解决那个问题，你发明了引路线卷。当你在暗中摸索前行时，它会在你所经之处留下一道光径。右击就可以激活或者关闭。激活时它会记录你转过的每一个弯。只有手持线卷时才能看见光径，潜行时右击可以清除记录。
+witchinggadgets_research_text.LABYRINTHSTRING=[WG] 阿里阿德涅的骄傲
+witchinggadgets_research_page.LABYRINTHSTRING.1=迷宫与曲径曾是守护秘密、抵御闯入者的常用手段。当然，真正危险的不是找不到进去的路，而是找不到回来的路。<BR>为此，你设计出了引路线卷。当你在幽暗曲折之地前行时，它会留下一条光之轨迹。右键点击可启用或关闭。启用状态下，它会记住你每一次转弯。不过，只有手持它时才能看见这些光。潜行+右键点击可清除其记忆。
 #
 witchinggadgets_research_name.LABELLIB=要素标记库
-witchinggadgets_research_text.LABELLIB=[WG]目录创造的简单！
-witchinggadgets_research_page.LABELLIB.1=当你管理和归档各种源质时，你发现给它们贴标签相当繁琐。为了不再把源质装进安瓿再蹭到标签上来获得正确的颜色，你设计出了要素库。这个方块会记住你迄今发现的每一种要素，并将其应用到标签上。只需放入一个标签并选择一种要素，它就会相应地调谐标签。
+witchinggadgets_research_text.LABELLIB=[WG] 编目从未如此轻松！
+witchinggadgets_research_page.LABELLIB.1=在管理和归档你接触到的各类源质时，你发现给它们贴标签实在是个繁琐的活儿。为了不必再把源质装瓶、往标签上蹭来取得正确颜色，你设计出了要素标记库。它会记住你目前发现过的每一种要素，并将其应用到标签上。只需把标签放入其中并选择一个要素，它就会把标签调谐至对应颜色。
 
 
 
 witchinggadgets_research_page.ENCHFABRIC.r1=<IMG>witchinggadgets:textures/gui/research/weavingRecipes2.png:0:0:255:255:0.5</IMG>
 #
-witchinggadgets_research_name.BAGOFTRICKS=奇术口袋
-witchinggadgets_research_text.BAGOFTRICKS=[WG]我听见了回声？
-witchinggadgets_research_page.BAGOFTRICKS.1=魔法纺织的进一步发展让你发现了§l宽纺布匹§r。它所包含的空间似乎比外面看上去的还要大。用这种材料制成的口袋想必能提供不小的储存空间，同时也能保证它的便携性。<BR>这种布匹似乎对口袋里的内容物也有极强的保护倾向，它会伤害其所有者以外任何想要打开袋子的人。§o所有者在潜行时右击可以设定是否开启这种行为。§r
-witchinggadgets_research_page.BAGOFTRICKS.r1=<IMG>witchinggadgets:textures/gui/research/weavingRecipes1.png:0:0:255:255:0.5</IMG>§l宽纺布匹§r
-witchinggadgets_research_page.BAGOFTRICKS.2=这些口袋都是可以染色的，不加染料直接合成可以变回默认的颜色。
+witchinggadgets_research_name.BAGOFTRICKS=魔术袋
+witchinggadgets_research_text.BAGOFTRICKS=[WG] 我刚是不是听见里面有回声？
+witchinggadgets_research_page.BAGOFTRICKS.1=在魔法编织技艺上的进一步突破，使你研究出了§l广纳空折布匹§r。这是一种极为有趣的织物，其褶皱中似乎藏着比外观看起来更大的空间。用它缝制成袋，便能获得可随身携带的储存空间。<BR>这种布匹还能很好地保护袋中之物，除所有者外，任何试图打开袋子的人都会受到伤害。§o所有者可通过潜行+右键点击切换此行为。§r
+witchinggadgets_research_page.BAGOFTRICKS.r1=<IMG>witchinggadgets:textures/gui/research/weavingRecipes1.png:0:0:255:255:0.5</IMG>§l广纳空折布匹§r
+witchinggadgets_research_page.BAGOFTRICKS.2=用这种布匹制成的袋子都可以染色；不加任何染料合成即可将其恢复为默认颜色。
 #
-witchinggadgets_research_name.ENDERBAG=末影口袋
-witchinggadgets_research_text.ENDERBAG=[WG]无处不在！
-witchinggadgets_research_page.ENDERBAG.1=将奇术口袋与你末影箱子的频率相协调，就能随时随地存取末影箱子中的物品了。<BR>请不要将内部翻出来。
+witchinggadgets_research_name.ENDERBAG=末影链接袋
+witchinggadgets_research_text.ENDERBAG=[WG] 无处不在，又无处可寻！
+witchinggadgets_research_page.ENDERBAG.1=通过将魔术袋调谐至你个人末影箱子的末影频率，你现在可以在世界任意位置访问其中的物品。<BR>别试着把它翻过来。
 #
 witchinggadgets_research_name.HUNGERBAG=饕餮口袋
-witchinggadgets_research_text.HUNGERBAG=[WG]*咀嚼声*
-witchinggadgets_research_page.HUNGERBAG.1=将奇术口袋的便携性和饕餮箱子那不可遏制的食欲相结合，就有了这么一个能自动将拾取的物品存放起来的口袋。
+witchinggadgets_research_text.HUNGERBAG=[WG] 啊呜啊呜啊呜
+witchinggadgets_research_page.HUNGERBAG.1=将魔术袋的便携性与饕餮箱子永不餍足的胃口相结合，便得到了一个能在你拾取物品时自动将其收入其中的袋子。
 #
-witchinggadgets_research_name.VOIDBAG=虚空口袋
-witchinggadgets_research_text.VOIDBAG=[WG]超级黑洞
-witchinggadgets_research_page.VOIDBAG.1=你难道不讨厌那些没用的圆石么？如果它们直接消失该有多好？现在你有办法了！给一个魔法布匹所做的口袋注入虚空的能量后，它就能破坏进入其中的一切物品的物理形态然后释放出它们所含的魔法能量。<BR>使用方法：打开它然后设定你所想的物品。接着，当你捡起那种物品时（只对拾取有效，以其他方式进入物品栏的物品不受影响），它们就会被销毁，并将其中的随机一种元始要素以Vis的形式提供给你，为你的法杖充能。
+witchinggadgets_research_name.VOIDBAG=虚空链接袋
+witchinggadgets_research_text.VOIDBAG=[WG] 超大质量黑洞
+witchinggadgets_research_page.VOIDBAG.1=是不是很讨厌捡起那些没用的圆石？要是它们能直接消失，岂不是好多了？那么你的解决方案来了！这只由魔法布料制成的袋子灌注了虚空能量，会摧毁一切放入其中的实体物质，并释放该物品所蕴含的魔法能量。<BR>使用方法：打开袋子，放入你希望它自动吸收的物品样本。之后，当你拾取该物品时（仅对世界中的掉落物生效，不会处理通过其他方式加入物品栏的物品），它们会被摧毁，并随机将其中的一种原始要素以Vis的形式给予你，为你的法杖充能。
 #
 
 
 witchinggadgets_research_name.ADVANCEDROBES=秘法布匹
-witchinggadgets_research_text.ADVANCEDROBES=[WG]魔法的反面
-witchinggadgets_research_page.ADVANCEDROBES.1=奇术的黑暗面蕴含着巨大的力量。稍稍使用一点那种力量，你就能织出魔法力量更强的布匹。有了这些，你就能做出更富魔法潜能的装备了。
+witchinggadgets_research_text.ADVANCEDROBES=[WG] 魔法滋滋作响
+witchinggadgets_research_page.ADVANCEDROBES.1=奇术的阴暗面蕴藏着巨大的力量。只需稍稍借助这股力量，你便能织出魔法更加充沛的布匹。借此，你现在可以制作更富魔法潜能更强的衣物了。
 witchinggadgets_research_page.ADVANCEDROBES.r1=<IMG>witchinggadgets:textures/gui/research/weavingRecipes4.png:0:0:255:255:0.5</IMG>§l秘法布匹§r
 #
 
@@ -343,7 +343,7 @@ witchinggadgets_research_page.CLOAK.1=注意到附魔布匹“飕飕”的性质
 #
 witchinggadgets_research_name.CLOAK_STORAGE=奇术斗篷
 witchinggadgets_research_text.CLOAK_STORAGE=[WG]我丢了这里的钥匙……
-witchinggadgets_research_page.CLOAK_STORAGE.1=将奇术口袋和炫酷的斗篷相结合，你就有了更多的储存空间！斗篷也有了50%的额外容量。
+witchinggadgets_research_page.CLOAK_STORAGE.1=将魔术袋和炫酷的斗篷相结合，你就有了更多的储存空间！斗篷也有了50%的额外容量。
 #
 witchinggadgets_research_name.CLOAK_RAVEN=乌鸦斗篷
 witchinggadgets_research_text.CLOAK_RAVEN=[WG] CA-CAW!
@@ -405,9 +405,9 @@ witchinggadgets_research_text.PUREFZDARKIRON=[WG]将玄铁提纯为原生矿簇
 witchinggadgets_research_page.PUREFZDARKIRON.1=原生矿簇是呈最纯净形态的金属稀有富集物。你发现了一种将普通玄铁矿石提纯并富集为原生玄铁矿簇的方法。<BR>熔炼这些矿簇时，产出的玄铁锭数量是平常的两倍。
 
 #
-witchinggadgets_research_name.TRANSALUMINUM=嬗变术：铝
-witchinggadgets_research_text.TRANSALUMINUM=[WG]将别的金属嬗变成铝
-witchinggadgets_research_page.TRANSALUMINUM.1=你发现了一种增殖铝的方法：将铝粒浸没在从其他金属中提取的§5metallum§0源质中。
+witchinggadgets_research_name.TRANSALUMINUM=铝之嬗变
+witchinggadgets_research_text.TRANSALUMINUM=[WG]将金属转化为铝
+witchinggadgets_research_page.TRANSALUMINUM.1=你发现了一种增殖铝的方法：将铝粒浸没在从其他金属中提取的§5Metallum§0源质中。
 
 #INFERNALBLASTFURNACE
 witchinggadgets_research_name.INFERNALBLASTFURNACE=炼狱高炉
@@ -528,13 +528,13 @@ witchinggadgets_research_page.PRIMORDIALGEARSET.2=还没有结束！这些装备
 witchinggadgets_research_name.PRIMORDIALWEAPONRY=元始武器
 witchinggadgets_research_text.PRIMORDIALWEAPONRY=[WG]移动式始源能量发射平台
 witchinggadgets_research_page.PRIMORDIALWEAPONRY.1=元始武器是为了斩杀邪恶生物而设计的，它们超越了你先前制作的任何魔法武器。各自不仅拥有不同的能力，还能被赋予元始亲和力，进一步获取特殊效果。不要被它们巨大的外观所吓倒，持有者并不会感觉到其重量，而被攻击的目标就不一样了。
-witchinggadgets_research_page.PRIMORDIALWEAPONRY.2=元始巨剑似乎能助你攻击敌人的弱点。它的剑刃会攻击目标的颈部并将其斩首。<BR>元始战锤则会凭借自身巨大的重量将对手击垮。对史莱姆和蜘蛛的伤害加倍，其他的目标则有几率受到冲击。它也能破坏3x3区域的方块，潜行时无效。<BR>元始巨斧可以轻而易举地切除树叶，或是撕裂盔甲。敌人的护甲越高武器的伤害也就越高，护甲本身也会受到额外伤害的影响。
+witchinggadgets_research_page.PRIMORDIALWEAPONRY.2=元始大剑似乎能助你攻击敌人的弱点。它的剑刃会攻击目标的颈部并将其斩首。<BR>元始战锤则会凭借自身巨大的重量将对手击垮。对史莱姆和蜘蛛的伤害加倍，其他的目标则有几率受到冲击。它也能破坏3x3区域的方块，潜行时无效。<BR>元始巨斧可以轻而易举地切除树叶，或是撕裂盔甲。敌人的护甲越高武器的伤害也就越高，护甲本身也会受到额外伤害的影响。
 witchinggadgets_research_page.PRIMORDIALWEAPONRY.3=§l§n     元始亲和：     §r<BR>§nAer:§r武器会攻击多个目标。<BR>§nTerra:§r用武器格挡后会获得抗性，最多叠加3级。<BR>§nIgnis:§r引燃攻击目标，并提升其受到的所有火焰伤害。<BR>§nAqua:§r目标会被覆上消融之水，持续受到伤害。受该影响致死的目标会掉落晶化源质。<BR>§nOrdo:§r 极大提升击杀的经验值，目标会掉落更多经验球。<BR>§nPerditio:§r 攻击会使目标虚弱并陷入饥饿。
 
 #PRIMORDIALCLAYMORE
-witchinggadgets_research_name.PRIMORDIALCLAYMORE=元始巨剑
+witchinggadgets_research_name.PRIMORDIALCLAYMORE=元始大剑
 witchinggadgets_research_text.PRIMORDIALCLAYMORE=[WG]与头颅同在！
-witchinggadgets_research_page.PRIMORDIALCLAYMORE.1=元始巨剑只是为了战斗和铲除邪恶而生。它的重量极其惊人，但不知为何，使用者却感觉不到。而被它所砍中的敌人就不同了。它的剑刃似乎能助你瞄向敌人的颈部，因此斩首发生得相当频繁。
+witchinggadgets_research_page.PRIMORDIALCLAYMORE.1=元始大剑只是为了战斗和铲除邪恶而生。它的重量极其惊人，但不知为何，使用者却感觉不到。而被它所砍中的敌人就不同了。它的剑刃似乎能助你瞄向敌人的颈部，因此斩首发生得相当频繁。
 
 #PRIMORDIALHAMMER
 witchinggadgets_research_name.PRIMORDIALHAMMER=元始战锤
@@ -587,7 +587,7 @@ witchinggadgets_research_text.TERRAFORMFOCUS_JUNGLE=[WG]欢迎！
 witchinggadgets_research_page.TERRAFORMFOCUS_JUNGLE.1=这位热爱动物的奇术使竭尽全力让他的猫咪们开心。住在丛林中虽然极其容易出汗，但应该能让它们回想起自己曾是灌木丛中凶猛捕食者的过去……在它们变成挡箱子的烦人家伙之前。<BR>……<BR>为了让此核心生效，需要§6Arbor§0源质。
 witchinggadgets_research_name.TERRAFORMFOCUS_HELL=群系核心：地狱
 witchinggadgets_research_text.TERRAFORMFOCUS_HELL=[WG]钻穿下界
-witchinggadgets_research_page.TERRAFORMFOCUS_HELL.1=实话说，就算这些神智被扭曲的家伙们都不会想要住在熔岩和硫磺环绕的地方。<BR>……<BR>什么？！你想？！好吧，随你了。给这个核心供应Tenebrae源质，然后享受你的人间地狱吧。
+witchinggadgets_research_page.TERRAFORMFOCUS_HELL.1=实话说，就算这些神智被扭曲的家伙们都不会想要住在熔岩和硫磺环绕的地方。<BR>……<BR>什么？！你想？！好吧，随你了。给这个核心供应§cInfernus§0源质，然后享受你的人间地狱吧。
 witchinggadgets_research_name.TERRAFORMFOCUS_MUSHROOM=群系核心：蘑菇岛
 witchinggadgets_research_text.TERRAFORMFOCUS_MUSHROOM=[WG]哞~！
 witchinggadgets_research_page.TERRAFORMFOCUS_MUSHROOM.1=颜色可能令人不适，牛的样子也很滑稽，但凭借其保证无怪物的特性，蘑菇岛是理想的度假胜地。<BR>…… <BR>现在，你可以将这种感觉带到你家门口，只需为此核心提供§aLimus§0源质。
@@ -630,9 +630,9 @@ witchinggadgets_research_text.ARCANEAUTOCRAFTER=[WG]奥术自动合成！
 witchinggadgets_research_page.ARCANEAUTOCRAFTER.1=那些发现了永生秘密的法师拥有无尽的时间（你可以通过那些长长的白胡子认出他们）。但像你这样平凡的奇术使们又如何呢？为了尽可能的节省时间，为何不让其他人代替你进行枯燥无味的合成工作呢？当然，没人敢将法杖这样危险的东西交付给魔像，但这个有着半意识的木桌却可以胜任。
 witchinggadgets_research_page.ARCANEAUTOCRAFTER.2=只需要设定好想要的配方（普通配方或奥术合成），提供原料，必要的话还要一根充能的法杖，然后就可以让它为你工作了。要注意的是，合成的研究知识需求受限于放置方块的那个玩家。
 #
-witchinggadgets_research_name.VORPALBLADE=斩首刀
-witchinggadgets_research_text.VORPALBLADE=咔擦咔擦！
-witchinggadgets_research_page.VORPALBLADE.1=§o一下两下一刺又刺<BR>咔擦咔擦剑身颤抖！<BR>他屹立龙尸上手提其头<BR>他的归途上凯歌高奏。§r<LINE>传说中的剑。十分强大，可以干脆的切穿任何人类已知的材料，对大多数敌人可以造成致命伤害并砍下它们的头。
+witchinggadgets_research_name.VORPALBLADE=斩首之剑
+witchinggadgets_research_text.VORPALBLADE=咔吱咔嚓
+witchinggadgets_research_page.VORPALBLADE.1=§o砍剁突刺好个翻飞宝剑<BR>修辞利刃一如雷鸣闪电<BR>空洞巨龙终于身首异处<BR>年轻英雄这才挂剑凯旋§r<LINE>传说中的利剑。其锋锐足以干净利落地劈开世人所知的一切物质，更有极大概率对绝大多数敌人造成致命一击并将其斩首。
 #
 witchinggadgets_research_name.WALLMIRROR=墙上的魔镜
 witchinggadgets_research_text.WALLMIRROR=[WG]最魔的法！

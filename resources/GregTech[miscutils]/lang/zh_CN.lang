@@ -66,7 +66,7 @@ GTPP.core.GT_Tooltip_HazmatWarning=§6未装备防护服之前避免接触。
 # Thermal Foundation Stuff
 item.MiscUtils.bucket.bucketPyrotheum.name=烈焰之炽焱桶
 item.MiscUtils.bucket.bucketCryotheum.name=极寒之凛冰桶
-item.MiscUtils.bucket.bucketEnder.name=谐振熔融末影珍珠桶
+item.MiscUtils.bucket.bucketEnder.name=谐振末影桶
 item.MiscUtils.material.dustPyrotheum.name=炽焱之尘
 item.MiscUtils.material.dustCryotheum.name=凛冰之尘
 item.MiscUtils.material.rodBlizz.name=暴雪棒
@@ -75,7 +75,7 @@ item.MiscUtils.material.dustBlizz.name=暴雪粉
 # ------------- 'miscutils' is Case Sensitive Here, unsure why
 tile.miscutils.fluid.pyrotheum.name=烈焰之炽焱
 tile.miscutils.fluid.cryotheum.name=极寒之凛冰
-tile.miscutils.fluid.ender.name=谐振熔融末影珍珠
+tile.miscutils.fluid.ender.name=谐振末影
 # --------------
 
 # Forestry Stuff
@@ -3105,11 +3105,11 @@ item.crushedPurifiedRunite.name=洗净的虚恩矿石
 item.dustImpureRunite.name=含杂虚恩粉
 item.dustPureRunite.name=纯净虚恩粉
 
-tile.OreAncientGranite.name=古花岗岩矿
-item.crushedAncientGranite.name=粉碎的古花岗岩矿
-item.oreRawAncientGranite.name=粗古花岗岩矿
-item.crushedCentrifugedAncientGranite.name=离心的古花岗岩矿
-item.crushedPurifiedAncientGranite.name=洗净的古花岗岩矿
+tile.OreAncientGranite.name=古花岗岩矿石
+item.crushedAncientGranite.name=粉碎的古花岗岩矿石
+item.oreRawAncientGranite.name=粗古花岗岩矿石
+item.crushedCentrifugedAncientGranite.name=离心的古花岗岩矿石
+item.crushedPurifiedAncientGranite.name=洗净的古花岗岩矿石
 item.dustImpureAncientGranite.name=含杂古花岗岩粉
 item.dustPureAncientGranite.name=纯净古花岗岩粉
 

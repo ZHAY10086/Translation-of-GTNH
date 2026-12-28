@@ -195,7 +195,7 @@ item.railcraft.fluid.creosote.bottle.name=杂酚油瓶
 item.railcraft.fluid.creosote.bucket.name=杂酚油桶
 item.railcraft.fluid.creosote.can.name=杂酚油罐
 item.railcraft.fluid.creosote.cell.name=杂酚油单元
-item.railcraft.fluid.creosote.refactory.name=杂酚油耐火胶囊
+item.railcraft.fluid.creosote.refactory.name=杂酚油胶囊
 item.railcraft.fluid.creosote.wax.name=杂酚油蜡胶囊
 item.railcraft.fluid.steam.bottle.name=蒸汽瓶
 
@@ -924,8 +924,8 @@ tile.railcraft.ore.poor.gold.name=贫金矿石
 tile.railcraft.ore.poor.iron.name=贫铁矿石
 tile.railcraft.ore.poor.lead.name=贫铅矿石
 tile.railcraft.ore.poor.tin.name=贫锡矿石
-tile.railcraft.ore.saltpeter.name=硝石
-tile.railcraft.ore.sulfur.name=硫磺
+tile.railcraft.ore.saltpeter.name=硝石矿石
+tile.railcraft.ore.sulfur.name=硫磺矿石
 
 tile.railcraft.post.emblem.name=徽章桩
 tile.railcraft.post.metal.name=金属桩

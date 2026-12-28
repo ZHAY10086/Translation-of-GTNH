@@ -139,8 +139,8 @@ tile.blockCosmeticSolid.5.name=油脂方块
 tile.blockCosmeticSolid.6.name=奥术石块
 tile.blockCosmeticSolid.7.name=奥术石砖
 tile.blockCosmeticSolid.8.name=充能黑曜石图腾
-tile.blockCosmeticSolid.9.name=魔像束缚器
-tile.blockCosmeticSolid.10.name=激活的魔像束缚器
+tile.blockCosmeticSolid.9.name=魔像脚镣
+tile.blockCosmeticSolid.10.name=激活的魔像脚镣
 tile.blockCosmeticSolid.11.name=荒古石头
 tile.blockCosmeticSolid.12.name=荒古岩石
 tile.blockCosmeticSolid.13.name=荒古石头
@@ -244,13 +244,13 @@ tile.blockMirror.6.name=源质之镜
 tile.blockTaint.0.name=结壳腐化
 tile.blockTaint.1.name=腐化泥土
 tile.blockTaint.2.name=血肉方块
-tile.blockTaintFibres.0.name=腐化草丛
+tile.blockTaintFibres.0.name=纤维状腐化
 tile.blockTaintFibres.1.name=腐化草地
 tile.blockTaintFibres.2.name=腐化植物
 tile.blockTaintFibres.3.name=孢子梗
 tile.blockTaintFibres.4.name=成熟孢子梗
 tile.blockFluxGoo.name=咒波黏浆
-tile.blockFluxGas.name=咒波瓦斯
+tile.blockFluxGas.name=咒波气体
 tile.blockFluidPure.name=净化流体
 tile.blockFluidDeath.name=液态死亡
 tile.blockStoneDevice.0.name=炼金炉
@@ -375,7 +375,7 @@ item.ItemResource.1.name=闪耀之光
 item.ItemResource.2.name=奇金锭
 item.ItemResource.3.name=水银
 item.ItemResource.4.name=魔法油脂
-item.ItemResource.5.name=僵尸之脑（已弃用）
+item.ItemResource.5.name=僵尸大脑（已弃用）
 item.ItemResource.6.name=琥珀
 item.ItemResource.7.name=附魔布匹
 item.ItemResource.8.name=Vis滤管
@@ -389,7 +389,7 @@ item.ItemResource.15.name=元始符咒
 item.ItemResource.16.name=虚空金属锭
 item.ItemResource.17.name=虚空种子
 item.ItemResource.18.name=金币
-item.ItemZombieBrain.name=僵尸之脑
+item.ItemZombieBrain.name=僵尸大脑
 item.ItemShard.0.name=风之碎片
 item.ItemShard.1.name=火之碎片
 item.ItemShard.2.name=水之碎片
@@ -582,7 +582,7 @@ item.ItemPrimalCrusher.name=元始杵
 #
 # Fluids
 fluid.fluxGoo=咒波黏浆
-fluid.fluxGas=咒波瓦斯
+fluid.fluxGas=咒波气体
 fluid.fluidPure=净化流体
 fluid.fluidDeath=液态死亡
 #
@@ -865,7 +865,7 @@ tc.aspect.help.corpus=肉块
 tc.research_category.BASICS=基本信息
 tc.research_category.THAUMATURGY=奇术
 tc.research_category.ALCHEMY=炼金术
-tc.research_category.ARTIFICE=造物
+tc.research_category.ARTIFICE=造物学
 tc.research_category.GOLEMANCY=魔像学
 tc.research_category.ELDRITCH=邪术学
 #  
@@ -901,7 +901,7 @@ tc.research_page.RESEARCH.11=持续上述操作，直到形成一个连接所有
 tc.research_page.RESEARCH.12=§l    §n次要研究§r<BR>六边形图标表示次要研究。与主要研究相似，你只需点击它们即可。不过，你不会获得研究笔记，而是直接学会该研究。次要研究同样需要支付一定的要素代价，但不要求你携带抄写工具或纸。
 #
 tc.research_name.KNOWFRAG=知识碎片
-tc.research_text.KNOWFRAG=遗落的卷章碎片
+tc.research_text.KNOWFRAG=遗落秘闻的碎片
 tc.research_page.KNOWFRAG.1=旅途漫漫，你或许会遇到一些古老而失落的知识碎片。单凭一两枚碎片，在使用时只能为你提供些许研究点；但若能收集足够的数量，你便有机会解锁独特的研究项目。通常而言，它们所揭示的知识无法通过常规手段获取。<BR>这些知识碎片有时也会导出错误的理论，不过在尝试研究时你便会察觉这一点。若发生这种情况，绝大部分知识碎片都会退还给你，这通常意味着，你目前已经穷尽了所有探寻失落知识的途径。
 #
 tc.research_name.ASPECTS=魔法的要素
@@ -1057,27 +1057,27 @@ tc.research_page.ROD_silverwood_staff.1=由银木制作的杖芯，每种Vis最�
 #
 tc.research_name.ROD_obsidian_staff=黑曜石杖芯
 tc.research_text.ROD_obsidian_staff=地之Vis容器
-tc.research_page.ROD_obsidian_staff.1=由黑曜石雕凿而成的杖芯，可储存每种类型175点Vis。<BR>与杖柄类似，它也会缓慢补充自身的Vis储量。
+tc.research_page.ROD_obsidian_staff.1=由黑曜石雕凿而成的杖芯，可储存每种类型Vis各175点。<BR>与杖柄类似，它也会缓慢补充自身的Vis储量。
 #
 tc.research_name.ROD_bone_staff=白骨杖芯
 tc.research_text.ROD_bone_staff=混沌Vis容器
-tc.research_page.ROD_bone_staff.1=由白骨雕凿而成的杖芯，可储存每种类型175点Vis。<BR>与杖柄类似，它也会缓慢补充自身的Vis储量。
+tc.research_page.ROD_bone_staff.1=由白骨雕凿而成的杖芯，可储存每种类型Vis各175点。<BR>与杖柄类似，它也会缓慢补充自身的Vis储量。
 #
 tc.research_name.ROD_blaze_staff=烈焰杖芯
 tc.research_text.ROD_blaze_staff=火之Vis容器
-tc.research_page.ROD_blaze_staff.1=由烈焰棒制成的杖芯，可储存每种类型175点Vis。<BR>与杖柄类似，它也会缓慢补充自身的Vis储量。
+tc.research_page.ROD_blaze_staff.1=由烈焰棒制成的杖芯，可储存每种类型Vis各175点。<BR>与杖柄类似，它也会缓慢补充自身的Vis储量。
 #
 tc.research_name.ROD_ice_staff=冰霜杖芯
 tc.research_text.ROD_ice_staff=冰之Vis容器
-tc.research_page.ROD_ice_staff.1=由冰制制成的杖芯，可储存每种类型175点Vis。<BR>与杖柄类似，它也会缓慢补充自身的Vis储量。
+tc.research_page.ROD_ice_staff.1=由冰制制成的杖芯，可储存每种类型Vis各175点。<BR>与杖柄类似，它也会缓慢补充自身的Vis储量。
 #
 tc.research_name.ROD_quartz_staff=石英杖芯
 tc.research_text.ROD_quartz_staff=秩序Vis容器
-tc.research_page.ROD_quartz_staff.1=由石英雕凿而成的杖芯，可储存每种类型175点Vis。<BR>与杖柄类似，它也会缓慢补充自身的Vis储量。
+tc.research_page.ROD_quartz_staff.1=由石英雕凿而成的杖芯，可储存每种类型Vis各175点。<BR>与杖柄类似，它也会缓慢补充自身的Vis储量。
 #
 tc.research_name.ROD_reed_staff=甘蔗杖芯
 tc.research_text.ROD_reed_staff=风之Vis容器
-tc.research_page.ROD_reed_staff.1=由甘蔗制成的杖芯，可储存每种类型175点Vis。<BR>与杖柄类似，它也会缓慢补充自身的Vis储量。
+tc.research_page.ROD_reed_staff.1=由甘蔗制成的杖芯，可储存每种类型Vis各175点。<BR>与杖柄类似，它也会缓慢补充自身的Vis储量。
 #
 tc.research_name.ROD_primal_staff=元始杖芯
 tc.research_text.ROD_primal_staff=元素之力融为一体
@@ -1637,7 +1637,7 @@ tc.research_name.NODESTABILIZERADV=高级节点稳定器
 tc.research_text.NODESTABILIZERADV=选择性稳定
 tc.research_page.NODESTABILIZERADV.1=高级节点稳定器具备低阶版本的全部功能，但有几个重大区别。<BR>首先，它仍能防止较小节点的Vis被吸取，但允许被稳定的节点吸取较小节点的Vis。<BR>其次，它改善不稳定节点和黯淡节点的概率更高。<BR>遗憾的是，这会从被稳定的节点汲取多得多的能量——仍不足以抽干其Vis，但即便是最明亮的节点，其回复速度也几乎会被完全抵消。
 #
-tc.research_name.GOLEMFETTER=魔像束缚器
+tc.research_name.GOLEMFETTER=魔像脚镣
 tc.research_text.GOLEMFETTER=教它们守规矩
 tc.research_page.GOLEMFETTER.1=这台小设备能够帮助魔像使让他们的魔像暂时停止行动。<BR>若该方块被红石信号激活，任何经过其上方的魔像都会完全静止并中断当前任务。<BR>一旦该方块被停用，魔像就会重新继续它的工作。
 #

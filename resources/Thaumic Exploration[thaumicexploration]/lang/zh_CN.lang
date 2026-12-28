@@ -1,13 +1,13 @@
 ----Item Names----
 item.thaumicexploration:tentacleRing.name=腐化指环
 item.thaumicexploration:stabilizerBelt.name=奇术静力稳定腰带
-item.thaumicexploration:pureZombieBrain.name=净化僵尸之脑
-item.thaumicexploration:transmutationCore.name=转化杖柄
-item.thaumicexploration:transmutationStaffCore.name=转化杖芯
+item.thaumicexploration:pureZombieBrain.name=净化僵尸大脑
+item.thaumicexploration:transmutationCore.name=嬗变杖柄
+item.thaumicexploration:transmutationStaffCore.name=嬗变杖芯
 item.thaumicexploration:amberCore.name=琥珀杖柄
 item.thaumicexploration:amberStaffCore.name=琥珀杖芯
 item.thaumicexploration:breadCore.name=法棍杖柄
-item.thaumicexploration:necroStaffCore.name=亡灵法师杖芯
+item.thaumicexploration:necroStaffCore.name=死灵法师杖芯
 item.thaumicexploration:capSojourner.name=旅者杖端
 item.thaumicexploration:capSojournerInert.name=惰性旅者杖端
 item.thaumicexploration:capMechanist.name=机械师杖端
@@ -24,16 +24,16 @@ item.thaumicexploration:enhancedChestplateRunic.name=强化符文胸甲
 item.thaumicexploration:enhancedLeggingsRunic.name=强化符文腿甲
 item.thaumicexploration:enhancedBootsRunic.name=强化符文之靴
 
-item.thaumicexploration:dreamcatcher.name=辟邪符
-item.thaumicexploration:ringTaint.name=腐化之环
-item.thaumicexploration:talismanFood.name=补给之符
+item.thaumicexploration:dreamcatcher.name=缕丝捕梦网
+item.thaumicexploration:ringTaint.name=腐化之戒
+item.thaumicexploration:talismanFood.name=滋养护身符
 item.thaumicexploration:taintBerry.name=腐化浆果
-item.thaumicexploration:necroAltar.name=巫术基座
-thaumicexploration.bread0=你会和我做朋友么?
-thaumicexploration.bread1=请吃了我(English)
+item.thaumicexploration:necroAltar.name=死灵基座
+thaumicexploration.bread0=你愿意和我做朋友吗？
+thaumicexploration.bread1=请吃掉我吧。
 thaumicexploration.bread2=你饿了么?
-thaumicexploration.bread3=你好，先生
-thaumicexploration.bread4=请吃了我(French)
+thaumicexploration.bread3=你好，先生。
+thaumicexploration.bread4=（法语）请吃掉我吧。
 
 item.thaumicexploration:discountRing.name=戒指
 item.thaumicexploration:discountRing:0.name=Aer指环
@@ -49,30 +49,30 @@ tc.aspect.Necromantic Energy=亡灵能量
 itemGroup.thaumicExploration=奇术探索
 
 ----Death Messages----
-death.attack.witherMask=%1$s因%2$s枯萎了
-death.attack.noTaint=%1$s被腐化了
+death.attack.witherMask=%1$s因%2$s枯萎致死
+death.attack.noTaint=%1$s因腐化戒断而痛苦不堪
 potion.binding=束缚
-potion.taintWithdrawl=腐化
+potion.taintWithdrawl=腐化戒断
 
 ----Misc---
-soulbrazier.invalidplayer=火盆发出抱怨并吐出了它，因为火盆拒绝为未知灵魂工作。
-soulbrazier.nopower=火盆拒绝工作,因为它都快被烧干了.
-soulbrazier.noWarp=你没有需要摆脱的永久扭曲了.
-soulbrazier.norange=火盆离你太远了，无法与你的灵魂建立连接。
-soulbrazier.storeWarp=随着火盆接过永久扭曲的负担，你感到意识清明。
-soulbrazier.returnWarp=随着火盆中的永久扭曲回归，你感到头痛欲裂。
-txitems.boundJar.networkInfo=网络 ID: %s
-txitems.boundJar.noNetworkInfo=没有网络
+soulbrazier.invalidplayer=火盆咕哝着喷吐火星，拒绝为陌生的灵魂效力。
+soulbrazier.nopower=火盆噼啪作响，因为能量储备已经枯竭。
+soulbrazier.noWarp=你没有可消除的永久扭曲。
+soulbrazier.norange=火盆离得太远，无法与你的灵魂建立连接。
+soulbrazier.storeWarp=火盆替你承担了永久扭曲的重担，你的头脑随之清明起来。
+soulbrazier.returnWarp=火盆中的永久扭曲回到你身上，你感到一阵撕裂般的头痛。
+txitems.boundJar.networkInfo=网络ID：%s
+txitems.boundJar.noNetworkInfo=无网络
 
-txwaila.boundJar.network=网络: %s
-txwaila.boundJar.colour=颜色: %S
+txwaila.boundJar.network=网络：%s
+txwaila.boundJar.colour=颜色：%S
 
-ttwaila.soulBrazier.essentia=源质: %d
-ttwaila.soulBrazier.vis=Vis: %d
-ttwaila.soulBrazier.active=工作中
-ttwaila.soulBrazier.notActive=不工作
-ttwaila.soulBrazier.warp=扭曲: %d
-ttwaila.soulBrazier.owner=拥有者: %s
+ttwaila.soulBrazier.essentia=源质：%d
+ttwaila.soulBrazier.vis=Vis：%d
+ttwaila.soulBrazier.active=已激活
+ttwaila.soulBrazier.notActive=未激活
+ttwaila.soulBrazier.warp=扭曲：%d
+ttwaila.soulBrazier.owner=所有者：%s
 ----Enchantment Names----
 enchantment.binding=束缚
 enchantment.nightVision=夜视
@@ -81,8 +81,8 @@ enchantment.disarm=缴械
 ----Wand Names----
 item.Wand.AMBER.rod=琥珀
 item.Wand.BREAD.rod=法棍
-item.Wand.TRANSMUTATION.rod=转化
-item.Wand.NECROMANCER.rod=亡灵法师
+item.Wand.TRANSMUTATION.rod=嬗变
+item.Wand.NECROMANCER.rod=死灵法师
 item.Wand.SOJOURNER.cap=旅者的
 item.Wand.MECHANIST.cap=机械师的
 
@@ -143,7 +143,7 @@ item.thaumicexploration:jarSeal:Red.name=红色罐子绑定封蜡
 item.thaumicexploration:jarSeal:Dark.name=黑色罐子绑定封蜡
 
 ----Block Names----
-tile.thaumicexploration:thinkTankJar.name=冥想之缸
+tile.thaumicexploration:thinkTankJar.name=智囊罐
 tile.thaumicexploration:everfullUrn.name=无尽之瓮
 tile.thaumicexploration:everburnUrn.name=永燃之瓮
 tile.thaumicexploration:crucibleSouls.name=灵魂坩埚
@@ -152,23 +152,23 @@ tile.thaumicexploration:trashJar.name=湮没罐子
 tile.thaumicexploration:soulBrazier.name=灵魂火盆
 tile.boundJar.name=绑定罐子
 tile.boundChest.name=绑定箱子
-tile.thaumicexploration:floatCandle.name=浮烛
-tile.thaumicexploration:floatCandle.0.name=白色浮烛
-tile.thaumicexploration:floatCandle.1.name=橙色浮烛
-tile.thaumicexploration:floatCandle.2.name=品红色浮烛
-tile.thaumicexploration:floatCandle.3.name=淡蓝色浮烛
-tile.thaumicexploration:floatCandle.4.name=黄色浮烛
-tile.thaumicexploration:floatCandle.5.name=黄绿色浮烛
-tile.thaumicexploration:floatCandle.6.name=粉红色浮烛
-tile.thaumicexploration:floatCandle.7.name=灰色浮烛
-tile.thaumicexploration:floatCandle.8.name=淡灰色浮烛
-tile.thaumicexploration:floatCandle.9.name=青色浮烛
-tile.thaumicexploration:floatCandle.10.name=紫色浮烛
-tile.thaumicexploration:floatCandle.11.name=蓝色浮烛
-tile.thaumicexploration:floatCandle.12.name=棕色浮烛
-tile.thaumicexploration:floatCandle.13.name=绿色浮烛
-tile.thaumicexploration:floatCandle.14.name=红色浮烛
-tile.thaumicexploration:floatCandle.15.name=黑色浮烛
+tile.thaumicexploration:floatCandle.name=悬浮蜡烛
+tile.thaumicexploration:floatCandle.0.name=白色悬浮蜡烛
+tile.thaumicexploration:floatCandle.1.name=橙色悬浮蜡烛
+tile.thaumicexploration:floatCandle.2.name=品红色悬浮蜡烛
+tile.thaumicexploration:floatCandle.3.name=淡蓝色悬浮蜡烛
+tile.thaumicexploration:floatCandle.4.name=黄色悬浮蜡烛
+tile.thaumicexploration:floatCandle.5.name=黄绿色悬浮蜡烛
+tile.thaumicexploration:floatCandle.6.name=粉红色悬浮蜡烛
+tile.thaumicexploration:floatCandle.7.name=灰色悬浮蜡烛
+tile.thaumicexploration:floatCandle.8.name=淡灰色悬浮蜡烛
+tile.thaumicexploration:floatCandle.9.name=青色悬浮蜡烛
+tile.thaumicexploration:floatCandle.10.name=紫色悬浮蜡烛
+tile.thaumicexploration:floatCandle.11.name=蓝色悬浮蜡烛
+tile.thaumicexploration:floatCandle.12.name=棕色悬浮蜡烛
+tile.thaumicexploration:floatCandle.13.name=绿色悬浮蜡烛
+tile.thaumicexploration:floatCandle.14.name=红色悬浮蜡烛
+tile.thaumicexploration:floatCandle.15.name=黑色悬浮蜡烛
 tile.thaumicexploration:autoSorter.name=自动分拣器
 
 ----Thaumonomicon Entries----
@@ -180,39 +180,39 @@ tc.research_category.TX=奇术探索
 --Oblivion Jar
 te.name.TRASHJAR=湮没罐子
 te.tag.TRASHJAR=源质销毁
-te.text.TRASHJAR.1=尽管虚空罐子在大量消除某种源质时很有用，多数情况下你的注魔室总是溢满了多种源质。与其浪费时间给每种要素准备一个虚空罐子，你觉得还有更简单的解决方法。显然这个方法就是使用湮没罐子。<BR><BR>虽然比起作为原料的虚空罐子和结界玻璃要昂贵些，但一个管道系统中仅需一个湮没罐子就可以处理所有过剩的源质。它会像盛满的虚空罐子一样消除所有进入其中的源质。
-te.text.TRASHJAR.2=湮没罐子的吸力在所有罐子中是最弱的，这意味着它只会接受那些无处可去的源质。魔像也能与它交互，前提是他们找不到其它能放入他们所带源质的罐子。
+te.text.TRASHJAR.1=虽然虚空罐子在清除大量某一种源质时非常有用，但你常常会发现注魔室里堆满了好几种源质。与其浪费时间为每一种要素都制作一个虚空罐子，你决定肯定有更简便的办法。这个办法便是湮没罐子。<BR><BR>尽管湮没罐子比虚空罐子或结界罐子贵得多，但整个网络只需要一个湮没罐子，就能处理所有多余的源质。它会抹除所有进入罐子的源质，效果与已填满的虚空罐子十分相似。
+te.text.TRASHJAR.2=湮没罐子的吸力在所有罐子中是最弱的，这意味着它只会接收无处可去的源质。如果魔像找不到其他能处理其所携带源质的罐子，也会与这个罐子交互。
 
 --Soul Brazier
 te.name.SOULBRAZIER=灵魂火盆
-te.tag.SOULBRAZIER=扭曲可不是闹着玩的？
-te.text.SOULBRAZIER.1=扭曲是一个危险邪恶的力量。虽然保留在神智里它是糟糕的，但让其散发到世界里将会更加糟糕，这就是我们为什么要保持原有的扭曲。它需要节点提供Vis和死亡源质，但它可以保持玩家原有的扭曲，且不会对环境造成太大的伤害
+te.tag.SOULBRAZIER=扭曲很危险，懂了吗？
+te.text.SOULBRAZIER.1=扭曲是一种危险而恶意的力量。它待在头脑中时已经够糟了，一旦释放到世界里就更糟，因此我们造出了一种相对安全地容纳扭曲的方法。它既需要来自节点的Vis，也需要Mortus源质，但能够承载玩家身上的扭曲，而不至于对环境造成太大伤害
 
 
 --Taintacle Ring
 te.name.TENTACLERING=腐化指环
-te.tag.TENTACLERING=帮手
-te.text.TENTACLERING.1=你找到了一种方法利用从研究腐化之地所得的知识。你能召唤出小触手怪协助战斗，类似你旅途中所见的腐化触手怪。<BR><BR>在你的一个指环栏里装备上就能激活该效果。你在土地上受到伤害的时候，会长出一个小触手怪，攻击它附近的敌人。
+te.tag.TENTACLERING=旖术
+te.text.TENTACLERING.1=你找到了一种利用研究腐化之地所获知识的方法。你发现了一种召唤小型腐化触手协助战斗的方式，与旅途中所见的大型腐化触手类似。<BR><BR>将这枚指环佩戴在任意指环栏中即可激活此效果。每当你受到伤害且身处实体地面时，便会生出一根小型腐化触手，攻击附近的敌人。
 
 --Discount Rings
 te.name.DISCOUNTRINGS=碎片指环
-te.tag.DISCOUNTRINGS=Vis减免
-te.text.DISCOUNTRINGS.1=你找到了一种减少法杖施法所消耗Vis的方法。只需将你在地下找到的神秘碎片雕刻成指环的形状，再赋予它们一点魔法即可。<BR><BR>六种元始要素各对应一种指环。你同时最多可以佩戴两枚这样的指环。两枚同种要素指环的减免效果会叠加。
+te.tag.DISCOUNTRINGS=节省Vis
+te.text.DISCOUNTRINGS.1=你找到了一种减少法杖施法所消耗Vis的方法。只需将你在地下找到的神秘碎片雕成指环形状，再赋予它们一丝魔法即可。<BR><BR>六种元始要素各可制作一枚对应指环。你一次最多可佩戴两枚此类指环。两枚相同要素的指环的减免效果会叠加。
 
 --Thaumostatic Stabilizer
 te.name.STABILIZERBELT=奇术静力稳定腰带
-te.tag.STABILIZERBELT=击退无效
-te.text.STABILIZERBELT.1=利用类似奇术静力束具中发现的技术，你做出了一条能无视击退的特殊腰带。每当受伤害时，你将停在原地而不是被击退。这个装备不管是在战斗，夜间旅行还是穿戴束具飞行时都很实用。<BR><BR>每次受到伤害时，你不会被击飞，而是留在原地。你发现这个装置不仅对利用装具飞行极为有用，在夜间旅行时也同样实用。
+te.tag.STABILIZERBELT=抵消击退
+te.text.STABILIZERBELT.1=利用类似奇术静力束具中发现的技术，你做出了一条能无视击退的特殊腰带。<BR><BR>每次受到伤害时，你不会被击飞，而是留在原地。你发现这个装置不仅在使用束具飞行时极为有用，在夜间出行时也同样方便。
 
 --Floating Candles
-te.name.FLOATCANDLE=浮空蜡烛
+te.name.FLOATCANDLE=悬浮蜡烛
 te.tag.FLOATCANDLE=羽加迪姆 勒维奥萨
-te.text.FLOATCANDLE.1=你总觉得油脂蜡烛还缺点什么……<BR>利用在魔法学校所学，配合风之碎片，施上一点魔法，让它们看着更舒服些。<BR>浮空蜡烛能直接放置在半空中，无需支撑。这些蜡烛缓慢上下浮动，让空间变得更为奇术。<BR><BR>不幸的是，这些蜡烛对注魔似乎毫无作用。你确信在不远的将来可以解决这个问题。
+te.text.FLOATCANDLE.1=你总觉得油脂蜡烛还缺点什么……只需一点魔法和一枚Aer碎片，便足以让它们与任何一所正统魔法学校相得益彰。悬浮蜡烛无需依附任何表面，可直接放置在半空中。这些蜡烛会在空中悠然起伏，为房间增添一抹奇幻的魔法气息。<BR><BR>如同它们那些更为凡俗的同类一样，悬浮蜡烛同样可以用来稳定注魔仪式。
 
 --Flesh Curing
-te.name.FLESHCURE=腐肉炼制
+te.name.FLESHCURE=腐肉净化
 te.tag.FLESHCURE=变废为宝
-te.text.FLESHCURE.1=给腐肉注入特定的要素，你发现这能使你移除腐肉中几乎所有的腐烂和毒害作用，使它变得更有用。<BR><BR>尽管这不是十分实用的，你相信它也能做出些绝妙的东西。
+te.text.FLESHCURE.1=通过向腐肉注入特定要素，你发现几乎可以去除其中所有疾病与腐烂的痕迹，使其变得有用得多。<BR><BR>尽管这项发现或许并不特别实用，但你确信它会带来令人兴奋的成果。
 
 --Brain Curing
 te.name.BRAINCURE=大脑净化
@@ -221,143 +221,143 @@ te.text.BRAINCURE.1=你发现，通过一种类似净化僵尸村民的过程，
 TO BE IMPLEMENTED: The brains also serve as a bait for zombified creatures, when dropped or placed on an arcane pedestal.
 
 --Think Tank
-te.name.THINKTANK=冥想之缸
-te.tag.THINKTANK=书是人类进步的阶梯
-te.text.THINKTANK.1=自动化研究的探索最终结束了。你发现净化的僵尸之脑能提供极好的研究协助。把几个连同一些奇术设备放入罐子中提供充足的书就能产生一定量的知识碎片。这个系统并不完美，并且所提供的书也在过程中消耗掉了。
-te.text.THINKTANK.2=冥想之缸有着很特别的放置要求。要创建一个工作的冥想之缸，你必须将它放在书架上，以它为中心3x3x3范围内没有其它占位的东西除了书架。注意安装冥想之缸的时候不需要用到法杖。
+te.name.THINKTANK=智囊罐
+te.tag.THINKTANK=远自大山脉而来
+te.text.THINKTANK.1=你对研究自动化的追寻终于迎来了终点。你发现，净化后的僵尸大脑是完美的研究助手。将几个净化后的僵尸大脑连同一些奇术装置放入结界罐子，并为其提供充足的书籍，便能产出一定数量的知识碎片。这套系统并不完美，投入的书籍会在此过程中被销毁。
+te.text.THINKTANK.2=这个“智囊罐”对摆放位置有非常严格的要求。要搭建一个可正常运作的智囊罐，必须将其放在书架顶部，且以罐子为中心的3x3x3立方体空间内，除下方所放的书架外不得有任何其他方块。注意，搭建智囊罐时无需使用法杖。
 
 --Chest Sealing
 te.name.CHESTSEAL=箱子绑定封蜡
-te.tag.CHESTSEAL=神奇的容器连接
+te.tag.CHESTSEAL=魔法容器连接
 te.text.CHESTSEAL.1=将油脂制成的普通封蜡浸泡在混合源质中，你发现了一种绑定箱子的方法，使它们能够共享物品内容。这些封蜡可以染成各种颜色以便分类，而且可以创建无限数量的绑定箱子网络。<BR><BR>用箱子封蜡Shift+右键点击箱子，可以创建一个新网络。右键点击已绑定的箱子，会将封蜡链接到该网络。用已链接的封蜡Shift+右键点击未绑定的箱子，会将该箱子加入当前网络。注意，只有空箱子能够被绑定。
 
 --Jar Sealing
 te.name.JARSEAL=罐子绑定封蜡
 te.tag.JARSEAL=源质，无处不在的源质
-te.text.JARSEAL.1=通过调整浸泡封蜡所用要素的混合比例，以考虑源质的神秘特性，你发现自己能够绑定源质容器，尤其是结界罐子。与你之前的封蜡非常相似，罐子封蜡可以染色，并且可以创建无限数量的网络。<BR><BR>用罐子封蜡Shift+右键点击罐子，可以创建一个新网络。右键点击已绑定的罐子，会将封蜡链接到该网络。用已链接的封蜡Shift+右键点击未绑定的罐子，会将该罐子加入当前网络。注意，只有空罐子能够被绑定。你不能绑定虚空罐子或带有标签的罐子。<BR><BR>封蜡罐子的吸力高于未贴标签的罐子，但低于贴有标签的罐子。
+te.text.JARSEAL.1=通过调整浸泡封蜡所用要素的混合比例，以契合源质的神秘特性，你发现自己能够绑定源质容器，尤其是结界罐子。与你之前的封蜡非常相似，罐子封蜡可以染色，并且可以创建无限数量的网络。<BR><BR>用罐子封蜡Shift+右键点击罐子，可以创建一个新网络。右键点击已绑定的罐子，会将封蜡链接到该网络。用已链接的封蜡Shift+右键点击未绑定的罐子，会将该罐子加入当前网络。注意，只有空罐子能够被绑定。你不能绑定虚空罐子或带有标签的罐子。<BR><BR>封蜡罐子的吸力高于未贴标签的罐子，但低于贴有标签的罐子。
 
 --Everfull Urn
 te.name.URN=无尽之瓮
-te.tag.URN=似曾相识……
-te.text.URN.1=你在研究中读到了许多关于'无尽之瓮'的东西，一个由伟大的奇术使Azanor创作的奇术装置，作为一个无限水源而工作。你终于做出了一个能那样工作并有其他功能的装置。<BR><BR>你的无尽之瓮不仅可以装满无限桶水，它也能从顶部用管道导出水到外部容器。你的瓮也能主动填满附近的坩埚，给着火的玩家灭火。
-te.text.URN.1B=你在研究中读到了许多关于'无尽之瓮'的东西，一个由伟大的奇术使Azanor创作的奇术装置，作为一个无限水源而工作。你终于做出了一个能那样工作并有其他功能的装置。<BR><BR>你的无尽之瓮不仅可以装满无限桶水，它也能从顶部用管道导出水到外部容器。你的瓮也能主动填满附近的坩埚，给着火的玩家灭火。<BR><BR>若是你选择涉猎植物魔法的话，这个瓮也能主动填满附近的花药台。
+te.tag.URN=看着有些眼熟……
+te.text.URN.1=你在研究中读到过许多关于“无尽之瓮”的记载：那是伟大奇术使Azanor创造的一件神秘装置，能作为无穷无尽的水源。如今，你终于造出了一台能做到这些、甚至更多的装置。<BR><BR>你的无尽之瓮不仅能为无数个水桶供水，还能从顶部抽出，泵入外部储罐。它也能为附近任意炼金炉补水，并扑灭附近身上着火的玩家。
+te.text.URN.1B=你在研究中读到过许多关于“无尽之瓮”的记载：那是伟大奇术使Azanor创造的一件神秘装置，能作为无穷无尽的水源。如今，你终于造出了一台能做到这些、甚至更多的装置。<BR><BR>你的无尽之瓮不仅能为无数个水桶供水，还能从顶部抽出，泵入外部储罐。它也能为附近任意炼金炉补水，并扑灭附近身上着火的玩家。<BR><BR>如果你想涉猎花卉魔法，这只瓮还能为附近的花药台补满水。
 
 
 
 
 --Everburn Urn
 te.name.BURN=永燃之瓮
-te.tag.BURN=为什么我要用火做？？
-te.text.BURN.1=在研究无尽之瓮之后，你找到一种生成熔岩的方法。<BR><BR>你发现它和水有所不同，熔岩需要能源，所以你将其称之为炼狱之罐，它需要Centi-Vis驱动。你的永燃之瓮不仅能够用桶来装熔岩，它也能够从顶部输出到外部的储罐。
+te.tag.BURN=我为什么要用火来做它？？
+te.text.BURN.1=在对无尽之瓮进行更多研究后，你找到了用它生成熔岩的方法。<BR><BR>与水不同，你发现熔岩需要能量才能产出，因此你决定称之为永燃之瓮的装置需要Centi-Vis来驱动。你的无尽之瓮不仅能为桶提供熔岩，还能从顶部抽出，泵入外部储罐。
 
 --Crucible of Souls
 te.name.CRUCSOULS=灵魂坩埚
-te.tag.CRUCSOULS=注意：远离儿童。
-te.text.CRUCSOULS.1=你已发现了一种方法利用从未开发过的源质来源-活的生物。给炼金炉注入多种奇术药剂和精确数量的源质，就做出了一个灵魂坩埚，一个会搜寻附近的生物并缓慢抽取它们生命力的装置，最后一击时抽取出源质。这个过程的代价就是消除了生物正常的掉落物。产生的源质能用管道在除了顶部以外的面导出。
+te.tag.CRUCSOULS=注意：请置于儿童接触不到的地方。
+te.text.CRUCSOULS.1=你找到了从活物身上提取源质的方法，这可是个从未有人利用过的途径。向炼金炉注入各种神秘试剂与精确分量的源质，便可造出灵魂坩埚：它会搜寻最近的生物，缓慢抽取其生命力，并在最后一击时回收源质。代价是该生物原本会掉落的常规战利品会消失。随后可通过除顶面外任意一面的源质管道将这些源质导出。
 te.text.CRUCSOULS.2=灵魂坩埚十分不稳定，且有很大的概率将一些源质转为咒波或是分解为低级源质。你得在出现问题前做些处理咒波的准备。<BR><BR>你给它装上了基础的保护措施使得这个装置不会攻击人类，但请让你的宠物远离。魔法魔像也应不。
 
 --Replicator
 te.name.REPLICATOR=奇术复制器
 te.tag.REPLICATOR=等价交换
-te.text.REPLICATOR.1=你能用炼金炉把方块分解为源质，现在你找到了一种方法反其道而行。你做出了一个用源质就能复制简单建筑方块的装置。<BR><BR>手持方块右击奇术复制器，就能设定模板。再用法杖右击启动复制器。带上揭示护目镜就能看到复制器需要哪些源质，就像注魔那样由附近的罐子提供源质。
-te.text.REPLICATOR.2=这些源质就会将模板设定的方块塑造出来。再次启动复制前需要取下造出的方块。右击会取下复制器上的任何方块，再次右击将会重置模板。<BR><BR>这个过程也能自动进行，用红石信号开启复制和漏斗导出方块。
+te.text.REPLICATOR.1=你已经能用炼金炉将方块和物品分解为源质，如今终于找到了反向运作的方法。你造出了一台能利用源质复制简单建筑方块的装置。<BR><BR>手持方块右键点击奇术复制器即可设定模板；手持法杖右键点击则会启动复制过程。只需戴上揭示护目镜查看复制器，就能看到所需的源质，然后像进行注魔那样把对应源质放到附近的罐子里即可。
+te.text.REPLICATOR.2=随后，这些源质会凝聚成你设定为模板的方块。再次启动流程前，必须先移走这个方块。右键点击会清除复制器中的方块，再次右键点击则会重置模板。<BR><BR>这一过程也可以自动化：用红石信号启动复制，并用漏斗移走方块。
 
 --Amber Wand Core
 te.name.ROD_AMBER=琥珀杖柄
-te.tag.ROD_AMBER=再生的Vis储存
-te.text.ROD_AMBER.1=最终你发现了琥珀实用的一面，用在制作杖柄上。琥珀的Vis储存容量很少，尽管每种只能储存10单位，但它有其它的长处。<BR><BR>琥珀杖柄在空的时候似乎能储存闪现的Vis。通过这一点，你做出了一个可以在Vis未满时快速补充所有Vis的杖柄。尽管你做出的其它一些杖柄也有回复Vis的能力，琥珀杖柄以两倍速回复每种vis1点而不是单独限定某一种。
+te.tag.ROD_AMBER=可再生Vis储存
+te.text.ROD_AMBER.1=你终于为琥珀找到了一个实用用途——制成杖柄。琥珀作为Vis的导体并不出色，因此每种类型的Vis只能容纳10点，但它另有好处。<BR><BR>琥珀杖柄在空置时，似乎仍留存着一丝关于Vis的短暂记忆。利用这份记忆，你创造出了一种杖柄：当未达满容量时，它能以相当快的速度补充所有类型的Vis。虽然你制作过的许多其他杖柄也具备再生特性，但琥珀杖柄会以两倍速率恢复每种类型的Vis各1点，而非只恢复某一种特定类型。
 
 --Amber Staff Core
 te.name.ROD_AMBER_staff=琥珀杖芯
-te.tag.ROD_AMBER_staff=再生的Vis储存
-te.text.ROD_AMBER_staff.1=由琥珀制成的杖芯，可储存各种vis25点。<BR>同琥珀杖柄一样它也会缓慢恢复Vis储存。
+te.tag.ROD_AMBER_staff=可再生Vis储存
+te.text.ROD_AMBER_staff.1=由琥珀制成的杖芯，可储存每种类型Vis各25点。<BR>与杖柄类似，它也会缓慢补充自身的Vis储量。
 
 --Transmutation Staff Core
-te.name.ROD_TRANSMUTATION_staff=转化杖芯
-te.tag.ROD_TRANSMUTATION_staff=一个变为另一个
-te.text.ROD_TRANSMUTATION_staff.1=由元始符咒和各种碎片制成的杖芯，可储存每种Vis各175点。<BR>就像转化杖柄那样当某一要素的Vis超过容量90%时，会转化为其他形式的Vis。
+te.name.ROD_TRANSMUTATION_staff=嬗变杖芯
+te.tag.ROD_TRANSMUTATION_staff=化此为彼
+te.text.ROD_TRANSMUTATION_staff.1=由元始符咒与各种碎片合成的杖芯，每种Vis可储存175点。<BR>与杖柄一样，当某种Vis的容量超过90%时，它会转化Vis形态。
 
 --Necromancer's Staff Core
-te.name.ROD_NECROMANCER_staff=亡灵法师杖芯
+te.name.ROD_NECROMANCER_staff=死灵法师杖芯
 te.tag.ROD_NECROMANCER_staff=亡灵之力
-te.text.ROD_NECROMANCER_staff.1=通过向白骨杖芯注入亡灵的遗留之物你做出了一个骇人的杖芯。<BR><BR>这个杖芯对嗜血的奇术使来说是绝佳的选择。它拥有200点Vis的储存上限，并从击杀的怪物处获得4倍于通常的Vis。此外，这个杖芯是个近身战斗的能手。击打怪物会施加凋零的力量。不幸的是，这也带来了缺点。用于注入的黑魔法使它对其他途径的Vis接收能力更弱，只能有效接收普通法杖从节点或其他来源所获Vis的75%。
+te.text.ROD_NECROMANCER_staff.1=你以注魔的方式将亡灵残骸注入白骨杖芯，造出了一件令人毛骨悚然的工具。<BR><BR>这根杖芯是嗜血奇术使的完美选择。它拥有高达200 Vis的容量，并从击杀怪物时获得四倍于常规的Vis。此外，这根法杖更擅长近战：击中怪物后，会开始削弱其生命力。可惜的是，这并非没有代价。用于给法杖注魔的黑暗魔法使其较难接纳其他途径获得的Vis，从节点或其他来源获取时，实际只能有效获得普通法杖75%的Vis。
 
 --Bread Wand Core
 te.name.ROD_BREAD=法棍杖柄
 te.tag.ROD_BREAD=法式Vis储存
-te.text.ROD_BREAD.1=Bonjour（法语你好）！昨天，你给我买了太多的法式长棍。无法就这样放着这些面包浪费，所以你想方设法将面包做成了杖柄。Bon Appetit（法语祝好胃口）！
+te.text.ROD_BREAD.1=Bonjour! 昨天你多买了一根法棍。让这么漂亮的面包白白浪费实在可惜，于是你研究出了把这块面包当作杖柄的方法。Bon Appétit!
 
 --Sojourner's Wand Cap
 te.name.CAP_SOJOURNER=旅者杖端
 te.tag.CAP_SOJOURNER=觉识杖端
-te.text.CAP_SOJOURNER.1=即便有了法杖充能基座，充能仍然是个烦心事。需要经过安装充能基座和在附近放置节点的过程。你做出了个特别的杖端，被拿在手上时它会像法杖充能基座那样被动从周围的节点中抽取Vis。<BR><BR>这个杖端在传输Vis上能力介于金杖端和奇金杖端之间。
+te.text.CAP_SOJOURNER.1=即便有了法杖充能基座，给法杖补充能量依然是件麻烦事。你得先费工夫搭好基座，再在附近布置节点。而你研制出了一种特殊杖端，只要将法杖握在手中，它就能像法杖充能基座那样被动汲取附近的节点。<BR><BR>这种杖端引导Vis的效率高于金杖端，但低于奇金杖端。
 
 --Mechanist's Wand Cap
 te.name.CAP_MECHANIST=机械师杖端
 te.tag.CAP_MECHANIST=机械杖端
-te.text.CAP_MECHANIST.1=广泛研究了节点，你意识到你已经到了除改良法杖本身提升传输速度外别无他法的地步。做出了一个能比普通杖端更快从节点解构并吸收Vis的杖端，结合了机械与魔法。<BR><BR>这个杖端在传输Vis上能力介于金杖端和奇金杖端之间。
+te.text.CAP_MECHANIST.1=你已经对节点进行了广泛研究，并意识到若不改进法杖本身，就无法再提高节点的抽取速度。你制造出了一种机械杖端，结合机关装置与魔法，能够比平常更快地拆解并从节点中采集Vis。<BR><BR>这种杖端引导Vis的效率高于金杖端，但低于奇金杖端。
 
 --Wispy Dreamcatcher
-te.name.DREAMCATCHER=纤细的捕梦网
+te.name.DREAMCATCHER=缕丝捕梦网
 te.tag.DREAMCATCHER=过滤思绪
 te.text.DREAMCATCHER.1=据说捕梦网能阻止噩梦侵入心智。虽然腐化或许并非源自你的精神，但你认为，或许可以用改良过的捕梦网来抵御腐化对身体造成的不良影响。<BR><BR>将这只捕梦网放在快捷栏中时，它有很大概率抵消来自腐化或腐化生物的伤害。尽管它无法抵消所有伤害，但无疑会让深入腐化之地的探险安全得多。
 
 --Talisman of Nourishment
-te.name.TALISMANFOOD=补给之符
-te.tag.TALISMANFOOD=填饱肚子
-te.text.TALISMANFOOD.1=在马拉松式的研究过程中，你常常需要停下来吃东西来充饥。终于，你找到了一种可以摆脱食物需求的方法。<BR><BR>通过将饥饿之精华注入红宝石，你制作出了一个能够从快捷栏中的各种食物中汲取营养能量并储存在内部的物品。当饥饿值不足时，它会自动为你补充。<BR><BR>该装置只对普通食物有效，而那些会带来特殊效果的食物（如腐肉和金苹果）仍需正常食用。
+te.name.TALISMANFOOD=滋养护身符
+te.tag.TALISMANFOOD=永饱之腹
+te.text.TALISMANFOOD.1=在马拉松式的研究过程中，你常常需要停下来吃东西充饥。终于，你找到了一种可以摆脱食物需求的方法。<BR><BR>通过将饥饿之精华注入红宝石，你制作出了一件物品，它能从快捷栏中的各种食物中汲取营养能量并储存起来，并且在饥饿值耗尽时自动为你补充。<BR><BR>该装置只对普通食物有效，而像腐肉、金苹果这类带有特殊效果的食物，仍需正常食用。
 
 --Disarming Enchantment
 te.name.ENCHDISARM=魔咒： 缴械
-te.tag.ENCHDISARM=卑劣手段
-te.text.ENCHDISARM.1=你做出了一个有小几率从生物手中打落武器的魔咒。<BR><BR>该魔咒能用于剑。附魔后，击打生物时有几率掉落它们所持的武器。这个魔咒对其他玩家无效。魔咒等级越高武器掉落几率越大。
+te.tag.ENCHDISARM=不讲武德
+te.text.ENCHDISARM.1=你研制出了一种魔咒，有较小概率将生物手中的武器击落。<BR><BR>该魔咒可应用于剑。附魔后，被击中的生物有概率掉落其手持武器。该缴械效果对其他玩家无效。魔咒等级越高，触发成功率越高。
 
 --Binding Enchantment
 te.name.ENCHBINDING=魔咒： 束缚
-te.tag.ENCHBINDING=还想跑？
-te.text.ENCHBINDING.1=你做出了一个能封锁生物行动的魔咒。<BR><BR>该魔咒能用于剑。附魔1级的剑击打生物会暂时减缓它们的行动。用附魔2级的剑攻击末影人将会阻止它们的瞬间移动。击打苦力怕则会暂时使它们无法爆炸。
+te.tag.ENCHBINDING=去哪儿呢？
+te.text.ENCHBINDING.1=你研制出了一种能将受击生物束缚在特定位置的魔咒。<BR><BR>该魔咒可应用于剑。用附有束缚 I的剑击中生物，会使其暂时减速。用附有束缚 II的剑攻击末影人，可阻止其瞬移逃离。用附有束缚 II的剑击中苦力怕，会使其在短时间内将无法爆炸。
 
 --Night Vision Enchantment
 te.name.ENCHNIGHTVISION=魔咒： 夜视
-te.tag.ENCHNIGHTVISION=微光视力
-te.text.ENCHNIGHTVISION.1=你做出了一个能让你在黑暗中看见的魔咒。<BR><BR>该魔咒能用于头部装备。附魔后，穿戴者将能在微光条件下保有视力，就像使用了夜视药水一样。<BR><BR>§o 如果安装了§lEnderIO§r§o模组，就可以使用 “玄钢护甲夜视 ”热键来切换此功能。
+te.tag.ENCHNIGHTVISION=微光视野
+te.text.ENCHNIGHTVISION.1=你配制出了一种让你能在黑暗中视物的魔咒。<BR><BR>该魔咒可应用于头部装备。附魔后，穿戴者能够在弱光环境下看清周围，效果类似于使用夜视药水。<BR><BR>§o若安装了§lEnderIO§r§o模组，则可使用玄钢盔甲的夜视热键开关此能力。
 
 --Boots of the Meteor
 te.name.METEORBOOTS=流星之靴
-te.tag.METEORBOOTS=来吧，嗖~
-te.text.METEORBOOTS.1=你的旅行者之靴着实不错，但有时你渴望着更优越的机动性能。给它灌入火与能量的原力，你做出了一双有着无与伦比的机动力的靴子。<BR><BR>如果在蹲下时起跳，它会将以流星的力量将穿戴者朝着所视方向推进。而在半空中按下shift键则会将玩家以不可置信的速度推向地面，对着陆点附近的一切目标造成伤害。
+te.tag.METEORBOOTS=来吧，砸下去
+te.text.METEORBOOTS.1=你的旅行者之靴一直非常实用，但有时你仍渴望更高的机动性。通过向旅行者之靴注入Ignis与Potentia的原始力量，你打造出了一双机动性无可匹敌的靴子。<BR><BR>穿着者若在潜行时跳跃，这双靴子便会以流星之力将其朝视线方向推进。在空中按下潜行键，则会以惊人的速度将玩家射向地面，并对落点附近的任何目标造成伤害。
 
 --Boots of the Comet
 te.name.COMETBOOTS=彗星之靴
-te.tag.COMETBOOTS=冰冻吧！
-te.text.COMETBOOTS.1=旅行者之靴很快，不过你认为它还有提升的空间。给它注入水与寒冰的力量，你做出了一双有无比速度的靴子。<BR><BR>它让使用者以彗星般的速度奔跑，几秒内就能跑过大片土地。纵使有水也不能阻止你的前行。穿着彗星之靴时，水将在你的脚下暂时冻结为冰面。
+te.tag.COMETBOOTS=冰冰宝贝
+te.text.COMETBOOTS.1=旅行者之靴固然迅捷，但你觉得仍有改进余地。通过向旅行者之靴注入Aqua与Gelum进行注魔，你打造出了一双速度无与伦比的靴子。<BR><BR>穿上这双靴子，使用者能以彗星般的速度奔跑，片刻间便可跨越广袤大地。水也无法拖慢你的脚步。穿着彗星之靴时，脚下的水会短暂冻结。
 
 --Runic Boots
 te.name.RUNICBOOTS=符文元素之靴
-te.tag.RUNICBOOTS=保护和机动，一个都不能少
-te.text.RUNICBOOTS.1=想办法将旅行者之靴与符文护甲融合很简单，现在你准备在它的升级版上做些同样的事情。那就是终极版的靴子，提供了机动性与保护力的融合。<BR>只要将符文的魔力加上一点奇术的能量赋予流星之靴或者彗星之靴，你就做出了一个有着符文护甲强度和你所选靴子的机动性的升级版。
+te.tag.RUNICBOOTS=防护与机动兼备
+te.text.RUNICBOOTS.1=将旅行者之靴与符文盔甲结合的方法并不难找，而如今你也对它的升级版本如法炮制。你打造出了终极的靴子，将机动性与防护融为一体。<BR>只需借用少许神秘能量，将符文护符附着到流星或彗星之靴上，你便能造出一种全新的变体，兼具符文盔甲防护力，与所选靴子的机动性。
 
 --Enhanced Runic Armor
-te.name.ENHANCEDRUNICARMOR=增强符文护甲
-te.tag.ENHANCEDRUNICARMOR=如此……巨大的……力量！
-te.text.ENHANCEDRUNICARMOR.1=你对符文护甲升级的大量研究让你对只能有一个升级而失望。你也怀念奇术使法袍所有的Vis减免。你没有泄气，制作出了一个弥补了这些不足的增强符文护甲。<BR><BR>该护甲的每一部分都可以拥有两个而不是一个升级，为了提供更好的防护。像你的法袍那样这套护甲也有被动的Vis减免。只有一个问题-制作成本。
-te.text.ENHANCEDRUNICARMOR.2=注意增强符文护甲的制作会移除现有的升级。<BR><BR>如果你想要覆盖增强护甲的一个升级，你可以手持它右击交换升级的位置。排在前面的升级就是会被覆盖的那一个。<BR><BR>[Recipes pending……leave feedback]
+te.name.ENHANCEDRUNICARMOR=强化符文盔甲
+te.tag.ENHANCEDRUNICARMOR=如此……强大……的力量！
+te.text.ENHANCEDRUNICARMOR.1=你对增强符文护甲进行了大量研究，却失望地发现它只能容纳一个升级。你也很怀念穿着奇术使法袍时获得的Vis减免。你没有因此气馁，而是打造出了一套强化符文护甲，解决了这些不满。<BR><BR>这套盔甲的每个部件都不只能容纳一个升级，而是两个，从而提供更强的防护。它还能像法袍一样提供被动的Vis减免。不过只有一个代价——造价。
+te.text.ENHANCEDRUNICARMOR.2=请记住，初次制作强化盔甲会清除已有的升级。<BR><BR>如果你想覆盖强化盔甲上已安装的升级，可以手持它右键点击来交换升级的位置。排在前面的升级就是将被覆盖的那个。<BR><BR>[配方待定……欢迎反馈]
 
 --Transmutative Wand Core
-te.name.ROD_TRANSMUTATION=转化杖柄
-te.tag.ROD_TRANSMUTATION=一个变为另一个
-te.text.ROD_TRANSMUTATION.1=研究元始符咒的性质时，你发现你能偶发地将一种Vis转化为另一种。你觉得这个性质用在大多数地方不太可靠，但如果给元始符咒注入某种材料，它就能作为一个有着独特属性的杖柄而使用。<BR><BR>当法杖中某种要素的Vis超过90%容量，它就会转化为其他形式的Vis，尽管比率低一些。<BR><BR>它还有比普通宏伟杖高的Vis储存容量，每种Vis75点。
+te.name.ROD_TRANSMUTATION=嬗变杖柄
+te.tag.ROD_TRANSMUTATION=化此为彼
+te.text.ROD_TRANSMUTATION.1=在研究元始符咒的性质时，你发现可以偶尔将一种形式的Vis转化为另一种。你发现这种性质太不稳定，难以用于大多数用途，但如果向符咒注入特定材料，它就能作为具有独特属性的杖柄使用。<BR><BR>当法杖中某种要素的Vis超过90%容量时，这些Vis会被转化为其他形式的Vis，不过转化率较低。<BR><BR>这根法杖的Vis容量也高于普通橡木法杖，每种类型最多可容纳75点Vis。
 
 --Necro Wand
-te.name.ROD_NECROMANCER=亡灵法师杖柄
-te.tag.ROD_NECROMANCER=邪恶的Vis储存
-te.text.ROD_NECROMANCER.1=对你而言到处找节点补充法杖Vis是个麻烦事。为了解决这一问题，你制作了这一有效利用死亡能量的杖柄。<BR><BR>从死亡怪物残骸中收集的Vis宝珠能提供双倍的Vis，快速为法杖充能。不幸的是，用于注入的黑暗能量与其他形式的Vis相容性不佳。从节点或其他来源获取Vis时约有四分之一会损失。又因为该杖柄有相当于银树杖的储存容量，使得二选一成为了艰难的选项。
+te.name.ROD_NECROMANCER=死灵法师杖柄
+te.tag.ROD_NECROMANCER=邪恶Vis储存
+te.text.ROD_NECROMANCER.1=你一直觉得为耗尽的法杖寻找节点充能是件麻烦事。为解决这一问题，你研发出了一种能更高效利用死亡能量的杖柄。<BR><BR>从死亡怪物残骸中收集的Vis球可提供双倍的Vis，让法杖迅速充能。遗憾的是，用于灌注这根法杖的黑暗能量对其他形式的Vis并不太相容。从节点汲取能量或通过其他方式获得Vis时，大约会损失四分之一。该杖柄的储存量可与银树相媲美，因此在挑选杖柄时无疑是一个强力的选择。
 
 --Taint Basics
 te.name.TAINTBASICS=腐化
-te.tag.TAINTBASICS=邪恶的魔法
-te.text.TAINTBASICS.1=有时候，奇术会变得糟糕可怖。奇迹变成了扭曲的灾难以及大片丑陋的景观。腐化的大地是被魔法设备排出的扭曲魔力咒波污染了的地方。当地的花花草草会发生扭曲的变异，动物也会从普通的野兽转变成敌对的怪物。腐化极端严重的腐化区域还会感染那些践踏它脉动的须根的家伙。
-te.text.TAINTBASICS.2=腐化之地能在自然界发现，但也会因糊涂的奇术使放着咒波污染淤塞太久而生成。可以通过紫色的纤维和亮紫色的茎辨别。放着不管的话，腐化之地就会一点点向外扩张卷须污染越来越多的周边地区。泥土变为黏稠，泥泞的腐化土壤同时树木和其它自然材料被纤维缓慢覆盖，变为随时可能瓦解或溶解为黏浆的不完全的硬壳包裹物。
+te.tag.TAINTBASICS=邪恶魔法
+te.text.TAINTBASICS.1=有时，奇术会彻底失控。奇迹沦为扭曲的灾祸，连地貌本身也畸变为骇人的形态。腐化之地，即遭受魔法运作所排出的病态废料——咒波——浸染的区域。当地的动植物会发生扭曲与异变，化作对常规生命抱有敌意的形态；就连腐化之地的土壤本身，也会感染任何踏足其搏动纤维的生灵。
+te.text.TAINTBASICS.2=腐化之地既可能自然生成于世界中，也可能在粗心的奇术使任由咒波黏浆淤积过久时形成。它们标志性的紫色纤维与亮紫色茎秆很容易辨认。若放任不管，腐化之地会逐渐向外伸展触须，侵染越来越多周边土地。泥土会变成黏稠软烂的腐化土壤，树木与其他天然材料则会被纤维缓缓覆盖，转化为结构脆弱的外壳，随时可能坍塌或融化成咒波黏浆。
 
 # NEI
 te.nei.replicator=奇术复制

@@ -113,9 +113,9 @@ GTNH 的igi提供了直接查看扭曲的方法,当然你也可以用以下方�
 
 肥皂需要持续使用到动作结束.批量处理粘性扭曲时,在净化流体中使用更节省材料.
 
-**奇术革命的肥皂**
+**奇术逆乱的肥皂**
 
-奇术革命(Thaumic Insurgence)提供了进一步的净化手段：
+奇术逆乱(Thaumic Insurgence)提供了进一步的净化手段：
 
 - <ItemLink id="thaumicinsurgence:item.ItemSanitySoapAlpha" showIcon="left" />(祛邪肥皂 α)：同样清除临时扭曲并有概率减少 1 点粘性扭曲,基础成功率提高到 50%；配合扭曲守护与净化流体可达到 100%.
 

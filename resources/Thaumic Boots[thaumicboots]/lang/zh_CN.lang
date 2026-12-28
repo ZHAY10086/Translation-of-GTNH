@@ -4,7 +4,7 @@ language.code=zh_CN
 
 # Miscellaneous strings
 # -- Updater strings. Please try to keep these to one line if possible.
-thaumicinsurgence.versioning.newVersion=奇术革命有新版本可用：%s
+thaumicinsurgence.versioning.newVersion=奇术逆乱有新版本可用：%s
 thaumicinsurgence.versioning.critical=魔法蜜蜂有重要更新可用：%s - 请更新！
 thaumicinsurgence.versioning.clickDownload=点击打开下载页面。悬停查看更新信息。
 thaumicinsurgence.config.category.general=常规
@@ -13,7 +13,7 @@ thaumicinsurgence.config.category.debug=调试
 thaumicinsurgence.config.category.debug.tooltip=用于启用调试和/或资讯消息的选项
 thaumicinsurgence.config.category.modules=模块
 thaumicinsurgence.config.category.modules.tooltip=启用或禁用模组联动的选项
-tc.research_category.THAUMICINSURGENCE=奇术革命
+tc.research_category.THAUMICINSURGENCE=奇术逆乱
 
 
 item.ItemPactRing.name=誓约指环

@@ -29,21 +29,21 @@ item.baubleEnderDisjunction.0.name=末影解离指环
 item.baubleEnderDisjunction.1.name=次等末影解离指环
 item.netherHeart.name=灰烬之心
 item.autoHandMirror.name=饕餮手镜
-item.creativeTool.0.name=冥想之帽
+item.creativeTool.0.name=思考帽
 item.focusCrafting.name=法杖核心：合成
 item.tallyLens.0.name=计数盒透镜：透明
 item.tallyLens.1.name=计数盒透镜：零散
 item.tallyLens.2.name=计数盒透镜：产物
 item.glyph.0.name=水相混合剂
 item.glyph.1.name=符石：虚空
-item.glyph.2.name=符石：泯灭
+item.glyph.2.name=符石：吞噬
 item.glyph.3.name=符石：虹吸
 item.glyph.4.name=符石：嫉妒
 item.glyph.5.name=符石：节制
-item.glyph.6.name=符石：贮存
+item.glyph.6.name=符石：留存
 item.glyph.7.name=符石：狂饮
 item.glyph.8.name=符石：库容
-item.glyph.9.name=符石：汲奶
+item.glyph.9.name=符石：奶牛
 item.golemWorkbenchUpgrade.0.name=工作台升级：风
 item.golemWorkbenchUpgrade.1.name=工作台升级：火
 item.golemWorkbenchUpgrade.2.name=工作台升级：水
@@ -56,47 +56,47 @@ item.bucketMushroom.name=桶装蘑菇汤
 item.bucketVishroom.name=桶装Vis菇汤
 
 # Blocks
-tile.blockTorchInversion.name=红石转换火把
-tile.blockTorchInversion_off.name=红石转换火把
+tile.blockTorchInversion.name=红石反相火把
+tile.blockTorchInversion_off.name=红石反相火把
 tile.blockRedcrystal.name=红晶
 tile.blockRedcrystalAmp.name=增幅红晶
-tile.blockRedcrystalDim.name=弱化红晶
-tile.blockRedcrystalDense.name=钝化红晶
+tile.blockRedcrystalDim.name=暗淡红晶
+tile.blockRedcrystalDense.name=致密红晶
 tile.blockRedcrystalRes.name=共鸣红晶
-tile.blockRedcrystalMerc.name=镜像红晶
+tile.blockRedcrystalMerc.name=汞灵红晶
 tile.blockRemoteComparator.name=远程比较器
 tile.blockVisReader.name=Vis读取器
 tile.blockHourglass.name=沙漏
 tile.blockHourglassMagic.name=魔法沙漏
 tile.blockGreedyChest.name=贪婪箱子
-tile.blockEagerChest.name=易物箱子
-tile.blockTenaciousChest.name=吝物箱子
+tile.blockEagerChest.name=殷切箱子
+tile.blockTenaciousChest.name=固执箱子
 tile.blockHungryMaw.name=饕餮之洞
-tile.blockFinicalMaw.name=深究之洞
-tile.blockPhenomenon.name=奇迹
+tile.blockFinicalMaw.name=挑剔之洞
+tile.blockPhenomenon.name=奇象
 tile.blockTally.name=计数盒
 tile.blockTallyLensWorld.name=计数盒（透镜：零散）
 tile.blockTallyLensDrops.name=计数盒（透镜：产物）
 tile.blockGolemInhibitor.name=魔像抑制器
-tile.blockEntitySignal.name=生物感应器
+tile.blockEntitySignal.name=实体印记
 tile.blockThaumostaticSpire.name=奇术静力尖塔
 tile.blockThaumostaticPylon.0.name=奇术静力柱
 tile.blockThaumostaticPylon.1.name=奇术静力控制器
 tile.blockEssentiaLocus.name=源质聚核
 tile.blockEssentiaLocusAggregator.name=源质聚合器
-tile.blockInventarium.name=库存核心
-tile.blockUnseenScribe.name=容器记录桌
-tile.blockScribePointer.name=记录之眼
+tile.blockInventarium.name=万象库藏核心
+tile.blockUnseenScribe.name=无形抄写员
+tile.blockScribePointer.name=抄写员之眼
 tile.blockBookshelfEnchanted.0.name=附魔书架
 tile.blockBookshelfEnchanted.1.name=蕴魔书架
 # tile.blockBookshelfEnchanted.1.name=Mnemonic Bookshelf
 # tile.blockBookshelfEnchanted.2.name=Extradimensional Bookshelf
-tile.blockGolemTaskmaster.name=魔像指示器
-tile.blockReqTome.name=申请台
+tile.blockGolemTaskmaster.name=魔像督工台
+tile.blockReqTome.name=征用魔典
 tile.blockGolemWorkbench.name=魔像工作台
 tile.blockThirstyTank.name=渴饮储罐
-tile.blockCreativeJar.3.name=无尽之罐
-tile.blockNethermind.name=下界之核
+tile.blockCreativeJar.3.name=无尽罐子
+tile.blockNethermind.name=下界灵核
 tile.blockRunedObsidian.name=符文黑曜石
 tile.blockNetherRune.0.name=符文黑曜石（岩石）
 tile.blockNetherRune.1.name=符文黑曜石（炽海）
@@ -147,8 +147,8 @@ fluid.fluidMushroom=蘑菇汤
 fluid.fluidVishroom=Vis菇汤
 
 # Entities
-entity.Automagy.XPOrbSuppressed.name=遗忘的经验
-entity.Automagy.EntityItemDelayedFall.name=悬浮物品
+entity.Automagy.XPOrbSuppressed.name=遗忘经验球
+entity.Automagy.EntityItemDelayedFall.name=滞空物品
 entity.Automagy.WispNether.name=狱火游灵
 
 # Research
@@ -156,103 +156,103 @@ tc.research_category.AUTOMAGY=自动化魔法
 
 Automagy.research_name.SLIVERS=魔法裂片
 Automagy.research_text.SLIVERS=碎片的碎片
-Automagy.research_page.SLIVERS.1=你发现了一种，可以将各种魔力碎片碎成更小部分的方法。当使用整个碎片（如果可以称其为完整的话）对于手头的任务来说是不必要的，甚至是浪费的时候，这就很有用了。<BR>不幸的是，将它们重组为碎片实为难事。因此制造一个碎片会比粉碎它消耗更多的Vis。
+Automagy.research_page.SLIVERS.1=你已开发出一种工艺，能将各种元始魔法的碎片进一步分解成更小的裂片。当一整块碎片（如果碎片也能称得上“完整”的话）对手头的任务也显得多余甚至浪费时，裂片便能派上用场了。<BR>可惜的是，把这些裂片再拼回去可没那么容易。合成一块碎片所需的Vis远多于分解它。
 
 Automagy.research_name.SLIVERS_TRAVEL=旅行裂片
-Automagy.research_text.SLIVERS_TRAVEL=行以致远
-Automagy.research_page.SLIVERS_TRAVEL.1=魔法裂片可用于代替碎片合成旅行铺路石。
+Automagy.research_text.SLIVERS_TRAVEL=当走得足够远
+Automagy.research_page.SLIVERS_TRAVEL.1=魔法裂片可用于旅行铺路石的替代配方。
 
 Automagy.research_name.SLIVERS_WARDING=结界裂片
-Automagy.research_text.SLIVERS_WARDING=区域守护
-Automagy.research_page.SLIVERS_WARDING.1=魔法裂片可用于代替碎片合成结界铺路石。
+Automagy.research_text.SLIVERS_WARDING=封锁一处
+Automagy.research_page.SLIVERS_WARDING.1=魔法裂片可用于结界铺路石的替代配方。
 
 
-Automagy.research_name.REDSTONETHEORY=红石学
-Automagy.research_text.REDSTONETHEORY=魔法还是科技？
-Automagy.research_page.REDSTONETHEORY.1=红石拥有许多不寻常的特性。它传输信号和构建电路的能力让人们认为它是某种平凡的科技。实际上，红石的力量正是各种科技所依赖的基础。然而，精通奥术魔法的人深知它的特性对各种魔法来说都是极其重要的，活塞可能就是个最知名的例子。<BR>因为这些原因，红石常被看做为魔法与科技之间的天然桥梁。它确实是，但奇术使们知道远不止这些：从最基础的层面来讲，红石完全不能算作平凡的材料。
-Automagy.research_page.REDSTONETHEORY.2=即使其作为复杂电路或是机器设备的一部分而运作时，进一步的研究说明它的特性更接近于魔法。<BR>你打算充分利用这种奇妙的物质。至此，你设计了些助你在日常中更好地运用“红石逻辑”的简单设备。<BR>你确定进一步的研究能产生更大的发现。实际上，这或许是完整的新奇术学科的基础，它能让奇术使们实现更智能的自动化。你觉得应该称它为§5自动化魔法§r。
-Automagy.research_page.REDSTONETHEORY.3=§l  §n红石转换火把§r<BR>红石火把对红石信号的转化能力很有用，但你发现它会在两态之间转变。即便最弱的信号输入了火把附着的方块也会使其熄灭，并且当其亮着时总会发出满强度的红石信号。但若你想要的是真正意义上的转化信号又怎么样？不仅仅是15转为0，也包括10转为5，3转为12，以此类推？<BR>你利用基础的奇术原理做出了个更加有序的，不仅仅是15和0强度之间变换的红石火把。
-Automagy.research_page.REDSTONETHEORY.4=§l         §n沙漏§r<BR>红石沙漏是个简单实用的装置，让你能调节红石信号传递的时间。<BR>当其被激活时（通过右击或者红石信号），沙漏就会颠倒使得沙子漏下。当其完全漏完时就会输出一个红石脉冲。如果红石比较器的后侧贴着沙漏，它就会在沙子下落时输出一个强度持续增大的信号。<BR>沙漏从左右两侧输出信号。其他面接收信号。<BR>用法杖或木棍右击沙漏即可调节时长。
-Automagy.research_page.REDSTONETHEORY.5=尽管计时十分精确但只能以5秒为增量调节，最高不能超过60秒，但你知道这个设备将成为更好发明的基石。
+Automagy.research_name.REDSTONETHEORY=红石理论
+Automagy.research_text.REDSTONETHEORY=魔法，还是科技？
+Automagy.research_page.REDSTONETHEORY.1=红石拥有许多不同寻常的特性。它能传递信号并构成“电路”，这让许多人相信它是一种凡俗的科技。的确，红石粉是各类科技赖以存在的基础。然而，精通奥术的人知道，红石独特的性质对各种魔法都极为宝贵，药水或许是最广为人知的例子。<BR>正因如此，红石常被视为魔法与科技之间天然的桥梁。事实也确实如此，但奇术使知道它远不止于此：在最基本的层面上，红石根本不是凡俗材料。
+Automagy.research_page.REDSTONETHEORY.2=即便它作为精密电路或机械装置的一部分运作，只要更仔细地观察，就会发现它的行为只能被描述为魔法。<BR>你打算充分利用这种奇妙的物质。为此，你设计了一些简单的装置，帮助你把“红石逻辑”更好地融入日常奇术之中。<BR>你确信进一步的研究会带来更宏大、更多样的发明。事实上，这甚至可能成为奇术一个全新分支的基础，专注于让奇术使更智能地自动化执行任务。你想把它叫作§5自动化魔法§0。
+Automagy.research_page.REDSTONETHEORY.3=§l  §n红石反相火把§r<BR>红石火把反转红石信号的能力非常有用，但你难免会注意到，它只能以二元方式反转。哪怕最微弱的信号到达火把所附着的方块，也会让它熄灭；而它点亮时，强度总是满格。可如果你想要真正被反转的信号呢？不只是从15变0，而是从10变5、从3变12，诸如此类？<BR>运用基础炼金术原理，你造出了一支更有序、不再非全即无的红石火把。
+Automagy.research_page.REDSTONETHEORY.4=§l         §n沙漏§r<BR>红石沙漏是一种简单泛用的装置，可让你调节红石信号传输的时机。<BR>被激活时（通过右键点击或红石信号），沙漏会翻转，沙子开始下落。待沙子落定后，会发出一个红石脉冲。如果红石比较器的后端紧邻沙漏，它会输出一个随沙子下落而增强的信号。<BR>沙漏会向左右两侧输出，并可从其他任意侧面接收激活信号。<BR>用法杖或木棍右键点击沙漏，可调整计时器的时长。
+Automagy.research_page.REDSTONETHEORY.5=这个计时器相当精确，但遗憾的是只能以五秒为增量调节，最大为60秒；不过你知道，这件装置只是你用来打造更好事物的基础。
 
 Automagy.research_name.MAGICHOURGLASS=魔法沙漏
-Automagy.research_text.MAGICHOURGLASS=用魔法来计时
-Automagy.research_page.MAGICHOURGLASS.1=你所设计的沙漏在信号延时和红石脉冲的产生上来说很实用，但它还缺些什么比如重复工作的能力。并且有时候你需要它在被激活时从零开始计时，但对普通沙漏而言这显然是不可能的，因为它们会用一端的沙子继续计时。<BR>为了弥补这些缺陷，你用魔法赋予了沙漏反复倒置和将沙子瞬间移回上端（重新计时）的能力。如果你有意，它亦可将沙子移至底端，提前结束计时而不从沙漏输出信号
-Automagy.research_page.MAGICHOURGLASS.2=（亦会根据设置停止循环）。<BR>此外，还有多种不同的信号模式。§l脉冲§r模式是标准的。§l持续§r模式意味着在沙子下落时沙漏会一直输出信号。§l交替模式§r与其类似但只会在50%的情况下输出信号。§l反脉冲§r模式类似于持续模式，不过在沙漏倒置的时候会有短暂的间隔不输出信号（如果设置了循环的话）。§l禁用§r意味着不会输出任何信号。<BR>沙漏收到信号的反应（除了左右面以外的任意一侧）也能改变。默认情况下，沙漏每次收到信号时都会颠倒。
-Automagy.research_page.MAGICHOURGLASS.3=另外的选项就是让它仅在有信号或无信号时运行。它也能设置为完全无视红石信号。<BR>最后，相比之前，现在你可以每次调节5单位的时间并且它的最长计时也比红石沙漏要长。你需要用法杖来这么做（右击）;因为这可不是插根棍子就能调整的机械装置。
+Automagy.research_text.MAGICHOURGLASS=神秘计时
+Automagy.research_page.MAGICHOURGLASS.1=你设计的沙漏可用于延迟信号和产生红石脉冲，但在某些方面仍有不足。比如重复运行。此外，有时你希望沙漏每次被激活时都从零开始计时，即便沙子已经在下落；但用普通沙子无法做到这一点，它只能从停下的位置继续流下。<BR>为弥补这些缺陷，你为一只沙漏附了魔，使其能够反复自动翻转，并能瞬间将沙子移到顶部（重新开始计时）。若你愿意，也可以改为将沙子移到底部，提前结束计时，而不从
+Automagy.research_page.MAGICHOURGLASS.2=沙漏发出信号（若设为重复，还会停止循环）。<BR>此外，还有数种不同的信号模式。§l脉冲§r模式与标准模式相同。§l持续§r模式表示沙子下落期间会一直发送信号。§l交替§r模式与之相同，但仅在一半时间内发送信号。§l反相脉冲§r模式与持续模式类似，只是当玻璃自动翻转时有一小段时间不发送信号（若设为重复）。§l禁用§r表示完全不发送信号。<BR>沙漏对接收到信号的反应（除左右两侧外的任意一侧）也可以更改。默认情况下，沙漏每次收到新信号时都会翻转。
+Automagy.research_page.MAGICHOURGLASS.3=另一种选择是仅在接收到信号时运行，或仅在未接收到信号时运行。也可以完全忽略红石信号。<BR>最后，你能比以前更精细地调节计时器，其最大长度也远超红石沙漏。不过，你需要使用法杖来操作（右键点击）；这可不是随便拿根棍子往孔里捅一捅、转一转就能调的机械装置。
 
 Automagy.research_name.REDCRYSTAL=红晶
-Automagy.research_text.REDCRYSTAL=这就是魔法。
-Automagy.research_page.REDCRYSTAL.1=你发现某些材料一旦通过特殊方法结晶化就能变得更易于用魔法控制。新的晶体结构会重组其构造，而在某些情况下，可将信号印于其上。<BR>这是你在研究红石粉时的发现。最终你得到了红石水晶-或者称为§l红晶§r-在调整选择方向时更简单。它能放在方块的任何一面。用你的法杖右击红晶的某个方向就能增加或移除与邻近方向的连接。
-Automagy.research_page.REDCRYSTAL.2=除了将信号传递给相邻红晶方块之外，它也会将信号传递给转角处没有直接接触的红晶，前提是它们都附着在同一方块上并且相邻区域没有阻隔。<IMG>automagy:textures/gui/redcrystal-corner.png:0:0:255:208:.5</IMG>
+Automagy.research_text.REDCRYSTAL=绝对是魔法。
+Automagy.research_page.REDCRYSTAL.1=你发现某些材料一旦以特定方式结晶，就会更容易受到魔法操控。这些新的晶体结构可以被重新排列，在某些情况下，甚至能向其中刻入指令。<BR>这一发现来自你对红石粉的实验。由此得到的红石晶体——或者说§l红晶§r——更容易朝指定方向定向。它可以放置在方块的任意一面。用法杖右键点击一段红晶，即可添加或移除它与相邻红晶之间的连接。
+Automagy.research_page.REDCRYSTAL.2=除了将信号传递给相邻方块中的其他红晶外，当两簇红晶并未直接接触，但都附着在同一个方块上，且相邻区域存在空余空间时，它也能让信号绕过转角继续传递。<IMG>automagy:textures/gui/redcrystal-corner.png:0:0:255:208:.5</IMG>
 
 Automagy.research_name.REDCRYSTAL_AMP=增幅红晶
 Automagy.research_text.REDCRYSTAL_AMP=保持强度
-Automagy.research_page.REDCRYSTAL_AMP.1=当这种红晶接收到红石信号时，它会向特定方向输出一个满强度的信号。如果用于传输信号的是其他红晶，那么它的有效强度就会在衰减为强度14之前许多格保持为强度15，之后就会像普通红石信号一样每格衰减强度1。<BR>弱化红晶则是个例外，它会将信号强度立刻减至14甚至更低。<BR>增幅红晶只会接收从输出方向的反侧来的信号。
+Automagy.research_page.REDCRYSTAL_AMP.1=当这种红晶接收到红石信号时，会向指定方向输出满强度信号。若使用其他红晶继续传递信号，则其有效强度会在衰减至14之前多维持许多格；此后便会像普通红石信号一样每格降低1点。<BR>暗淡红晶是此规则的例外，它会立即将信号强度降至14或更低。<BR>增幅红晶只会从与输出方向相反的一侧接收信号。
 
-Automagy.research_name.REDCRYSTAL_DIM=弱化红晶
+Automagy.research_name.REDCRYSTAL_DIM=暗淡红晶
 Automagy.research_text.REDCRYSTAL_DIM=少即是多
-Automagy.research_page.REDCRYSTAL_DIM.1=这类红晶让你能限制其输出信号的强度。在设备对不同信号强度反应不同时很实用。它仍能输出比上限低些强度的信号，所以你可能需要配合其他的东西来使用，比如增幅红晶或是红石火把。<BR>用你的法杖右击弱化红晶的中心就能改变它的上限了。
+Automagy.research_page.REDCRYSTAL_DIM.1=这种红晶变体可将它发出的信号强度限制在指定上限。当设备会对特定信号强度作出不同反应时，这一点很有用。它仍可输出低于上限的强度，因此在某些情况下，你可能希望将它与其他东西搭配使用，例如增幅红晶或红石火把。<BR>要更改其上限，用法杖右键点击暗淡红晶的中心。
 
-Automagy.research_name.REDCRYSTAL_DENSE=钝化红晶
-Automagy.research_text.REDCRYSTAL_DENSE=歼灭弱者
-Automagy.research_page.REDCRYSTAL_DENSE.1=钝化红晶的特殊构造使得弱些的红石信号无法穿透它继续传递。幸运的是，它的构造是魔法的并能按照你的意愿调整。实际上，钝化红晶总会输出一个小于等于你设定强度的信号，若输入信号小于你的设定强度则不会输出信号。<BR>要改变所需的最小强度，只需用法杖右击钝化红晶的中心。
+Automagy.research_name.REDCRYSTAL_DENSE=致密红晶
+Automagy.research_text.REDCRYSTAL_DENSE=淘汰弱者
+Automagy.research_page.REDCRYSTAL_DENSE.1=致密红晶的结构使较弱的红石信号无法穿透它，从而阻止信号继续传递。幸运的是，它的结构带有魔法，可以随你的意愿改变。实际上，致密红晶始终会输出强度不低于你指定值的信号，或者完全不输出信号。<BR>若要更改其最低要求强度，用法杖右键点击致密红晶的中心。
 
 Automagy.research_name.REDCRYSTAL_RES=共鸣红晶
 Automagy.research_text.REDCRYSTAL_RES=无需连接
-Automagy.research_page.REDCRYSTAL_RES.1=在你制作各种红晶的初始阶段，你试验了各种元始要素。Aer要素显露出了独特而有趣的振荡能量，但因其强度太弱不能投入实际运用。进一步研究后，你现在能将那种能量聚集在特定方向上，使其能被远距离接收。<BR>共鸣红晶通过空气和类似的物体来直线传输红石信号，直到其被另一个共鸣红晶接收到。因此两个红晶必须面对面放置(若一个附着在方块底部，
-Automagy.research_page.REDCRYSTAL_RES.2=另一个就必须附着在方块顶端并且位于其下方)。<BR>信号最多可以跨越15格传输。强度在这过程中没有衰减，就好像两个水晶相邻放置的一样。
+Automagy.research_page.REDCRYSTAL_RES.1=当你最初培育出几种红晶时，曾用每一种元始要素做过实验。轮到Aer时，所得晶体及其独特的振动能量颇有意思，但能量太弱，无法投入实际应用。不过，经过进一步研究，你如今已掌握将这股能量定向聚焦的方法，使其能在一定距离外被接收。<BR>共鸣红晶会沿直线穿过空气和方块传递红石信号，直到被另一块共鸣红晶接收。两块晶体必须彼此正对（因此若一块附着在方块底部，
+Automagy.research_page.REDCRYSTAL_RES.2=另一块就必须位于其下方并附着在方块顶面）。<BR>该信号最远可传递15格，强度会保持不变，就像两块晶体紧挨着一样。
 
-Automagy.research_name.REDCRYSTAL_MIRRORBOUND=镜像红晶
-Automagy.research_text.REDCRYSTAL_MIRRORBOUND=奇术使的发信器
-Automagy.research_page.REDCRYSTAL_MIRRORBOUND.1=现在你终于能踏足通过魔镜发现的奇妙领域，创造远距离传输的网络，你需要能有效控制那些特性各异的元素。为何要将资源浪费在制造和用镜子传送物品上，明知这会堆满箱子和减缓传输速度？<BR>通过改进共鸣红晶，使其振动接近于世界间那虚空的飘忽不定的状态，你就做出了镜像红晶。它能通过绑定邻近的镜子向镜子另一侧的镜像红晶传输红石信号。
-Automagy.research_page.REDCRYSTAL_MIRRORBOUND.2=为了输送或接收信号，它必须连接到一个镜子。手持它右击镜子即可。之后将它放在距离镜子8格以内的一处。当然，你也需要在另一边将另一个红晶绑定到对应的镜子。
-Automagy.research_page.REDCRYSTAL_MIRRORBOUND.MIRRORESSENTIA=§l      §n源质魔镜§r<BR>除了标准的魔镜以外，镜像红晶也能连接到一面源质魔镜。当普通魔镜在使用时这应该算是更好的选择了。
+Automagy.research_name.REDCRYSTAL_MIRRORBOUND=汞灵红晶
+Automagy.research_text.REDCRYSTAL_MIRRORBOUND=奇术使的日光反射报信机
+Automagy.research_page.REDCRYSTAL_MIRRORBOUND.1=如今你已经能够借助魔镜连通那个奇异领域，构筑起横跨千里的生产与运输网络；但你仍需要一种手段，来巧妙地调控这些彼此割裂的节点。若只是把物品源源不断地送过镜面，任其在已满的箱子旁堆积腐烂，岂不是白白糟蹋资源？<BR>通过调整共鸣水晶，使其适应世界之间虚空那那看似无常的震荡，便能得到汞灵红晶；它可以将信号发送至附近的一面已链接的魔镜，再由另一端的另一枚汞灵红晶接收。
+Automagy.research_page.REDCRYSTAL_MIRRORBOUND.2=若要发送或接收信号，该设备必须与一面魔镜链接。手持它右键点击魔镜即可完成链接。随后必须将其放置在该位置八格范围内。当然，你还需要在另一端对应的魔镜上链接另一枚红晶。
+Automagy.research_page.REDCRYSTAL_MIRRORBOUND.MIRRORESSENTIA=§l      §n源质之镜§r<BR>除了标准的魔镜以外，汞灵红晶也能与源质之镜连接。除非你本来就打算使用普通魔镜，否则这或许是更为高效的选择。
 
 Automagy.research_name.GREEDYCHEST=贪婪箱子
-Automagy.research_text.GREEDYCHEST=贪婪就是正义
-Automagy.research_page.GREEDYCHEST.1=有时你疑惑饕餮箱子是否和真正的暴食相关，或者你能否将其变为一种简单稳定的自动功能。你所知的仅仅是它在吞食物品时发出的声音……<BR>尽管你难以发觉自己对这些东西的认知能力，但你的研究显示你或许还能给类似的物体注入其他的“需求”。这是从基础的饕餮迈向原始的贪婪的一小步，要将其运用起来还需要其他一些特殊部件的发明。
-Automagy.research_page.GREEDYCHEST.2=贪婪箱子会窃取邻近容器内的物品。比如放入邻近容器中50%的物品都会被放入它的内部。如果你用法杖右击，则可以改变这个行为让其每次取的数量更多或更少，维持固定存量，或只取走超出给定数量的物品。你也可以选择抽取物品的来源方向。<BR>他不能从其下方的漏斗中抽取物品，也不能从另一个在它这里抽取物品的贪婪箱子窃取物品。<BR>你正在研究如何让箱子只抽取特定的物品（某种过滤机制）但
-Automagy.research_page.GREEDYCHEST.3=这应该是个好的开始。<BR>同时，对于这个§l珍珠§r的其他发现也很有趣。普通的末影珍珠会将你传送到它落下的位置，但这一个则会作用于其附近的物品。或许你应该带着它到处转转。§o你可能会学习到些什么。§r
-Automagy.research_page.GREEDYCHEST.ENCHANTEDPAPER=§l      §n附魔纸§r<BR>利用符文白名单和黑名单，你就能改变箱子抽取物品的种类和具体抽取数量，让你设置它应该抓取的物品。
+Automagy.research_text.GREEDYCHEST=贪婪是好事
+Automagy.research_page.GREEDYCHEST.1=你有时曾疑惑，饕餮箱子的本性是否真与真正的暴食有关，又或者你只是把一个简单、几乎无法移动的自动装置拟人化了。它吞下东西时发出的声音，总有些特别……<BR>你一直没能从它身上检测出任何认知能力，你的研究却依旧指明了为这类物品赋予其他“欲求”的方法。从基本的饥饿跨到原始的贪婪只是一小步，不过要将其驯化为对你有用的东西，还需要发明一些特殊部件。
+Automagy.research_page.GREEDYCHEST.2=贪婪箱子会在物品被放入相邻容器时将其偷走。实际上，只要物品放得下，放入邻近容器中的东西有50%会转而进入贪婪箱子。若你用§l法杖§r右键点击它，就能改变这一行为，让它拿得更多或更少、尝试维持一定库存，或只拿取超过指定数量的物品。你还可以选择它会从哪些邻近容器偷取。<BR>它不会从下方的漏斗中拿取，也无法从另一个被设定为从它所在位置拿取物品的贪婪箱子那里偷取。<BR>你正在研究让箱子只觊觎特定物品的方法（某种过滤机制），
+Automagy.research_page.GREEDYCHEST.3=这应该会是个不错的开端。<BR>与此同时，你发现的这颗§l珍珠§r的其他性质似乎也很有意思。普通的末影珍珠被投掷时会将你传送，但这颗却更感应附近的物品。或许该把它拿出去试试手。§o说不定你还能学到些什么。§r
+Automagy.research_page.GREEDYCHEST.ENCHANTEDPAPER=§l      §n附魔纸§r<BR>借助符文白名单与黑名单，你可以改变箱子所觊觎的物品及其程度，从而控制它会抓取哪些物品。
 
 Automagy.research_name.ENCHANTEDPAPER=附魔纸
 Automagy.research_text.ENCHANTEDPAPER=律法条文
-Automagy.research_page.ENCHANTEDPAPER.1=有时，书面说明根本无法承载你所期望的分量……尤其是当你期望的是魔法力量的分量时。<BR>将Vis注入到普通纸张中，并镶嵌一层柔韧的黄金符文，你便能制作出附魔纸，用来帮助将自己的意志施加于造物之上。<BR>附魔纸的常见用途是制作白名单和黑名单，用来规定贪婪箱子等奇术装置能“看到”什么。
-Automagy.research_page.ENCHANTEDPAPER.2=在保留名单上已写好的筛选选项情况下，你可以将白名单变为黑名单，反之亦然。<BR>只需将两杖名单放在奥术工作台上，就能将筛选选项从一个名单复制到另一个名单（两种类型均可）。第一个名单的内容会被复制到第二个（当然这个过程不会消耗第一张名单）。
-Automagy.research_page.ENCHANTEDPAPER.3=§l        §n附魔§r<BR>附魔纸也能装订成书。用它们制成的书架，在提升附魔台方面，效果是标准书架的四倍，因此只需四个（而不用15个）书架，附魔台就能提供30级的附魔。
+Automagy.research_page.ENCHANTEDPAPER.1=有些时候，单靠纸面上的指令实在难以承载你所期望的分量……尤其是当你所期望的正是魔法之力的分量时。<BR>通过向普通纸张注入Vis，并镶嵌上柔韧的金色符文嵌丝，你如今已能制造出附魔纸，借此将你的意志强加于你的造物之上。<BR>附魔纸的一项常见用途，便是制作白名单与黑名单，用以规定诸如贪婪箱子这类奇术装置能够“看见”哪些物品。
+Automagy.research_page.ENCHANTEDPAPER.2=你可以将一份白名单转换为黑名单（反之亦然），同时完整保留你先前已在名单上写好的过滤选项。此外，只需将两份名单（无论何种类型）一同摆在奥术工作台上，便能将其中一份的过滤选项复制到另一份上——第一份的内容会被复制至第二份之中（当然，第一份在此过程中并不会被消耗）。
+Automagy.research_page.ENCHANTEDPAPER.3=§l        §n附魔§r<BR>附魔纸也能装订成册。用它们制成的书架，在提升附魔台方面，效果是标准书架的四倍，因此只需四个（而不用15个）书架，附魔台就能提供30级的附魔。
 
 Automagy.research_name.THIRSTYTANK=渴饮储罐
-Automagy.research_text.THIRSTYTANK=无法抑制的冲动
-Automagy.research_page.THIRSTYTANK.1=在原有的基础上稍加改动，驱使着饕餮箱子的饥饿之魔力也能让一个特制的储罐“吸取”与其接触的液体。<BR>只有能被桶装起的液体才能被吞入，但即便是流动的液体也能让它有所反应。储罐能吸收从目标方块到本体之间相连的同种液体。这样一来，不需要移动储罐就能吸收完一个小池塘。<BR>液体也能通过一般的方法来输入或输出储罐，
-Automagy.research_page.THIRSTYTANK.2=比如用桶或特定的魔像。<BR>如果紧邻水源方块放置，它能无限地从中吸水。
+Automagy.research_text.THIRSTYTANK=永难止渴
+Automagy.research_page.THIRSTYTANK.1=只需稍加改造，驱动饕餮箱子的那股魔法饥饿感便会化作一种干渴的欲望，驱使一个特制的储罐去“畅饮”任何接触到它的液体。<BR>只有能够用铁桶盛起的流体方块才会被它吞入，但即便是流动的液体也能触发这一反应。只要从储罐到目标流体之间存在一条同种液体相连的不断链条，储罐便能隔着一定距离将世界中的流体吸纳过来。如此一来，无需移动储罐就能抽干整片小型水池。<BR>你也可以用常规方式向储罐中输入或输出液体，
+Automagy.research_page.THIRSTYTANK.2=例如使用铁桶或特定的魔像。<BR>若将其紧挨着水源方块放置，储罐便能从中源源不断地汲取水。当储罐内盛有水时，你还可以直接用它来灌满或倒空玻璃瓶。不过，你最好还是给它搭个顶棚遮一遮雨。
 
 Automagy.research_name.THIRSTYTANK_GLYPH=渴饮符石
 Automagy.research_text.THIRSTYTANK_GLYPH=水之印记
-Automagy.research_page.THIRSTYTANK_GLYPH.1=渴饮储罐能做的事可不仅仅是收集并储存几桶的流体。为了挖掘它的潜力，你开发了一系列符石和注入水之魔力的颜料。当这种“水相混合剂”被塑造为正确的形状时就会产生特殊的效果，它能被印在石板上，然后装在渴饮储罐的一侧。<BR>一个渴饮储罐最多能拥有六个符石，每个面一个。面的选择很重要，因为某些符石的效果是指向性的。
-Automagy.research_page.THIRSTYTANK_GLYPH.2=若要移除一个符石，只需在潜行时用法杖右击安装的那一侧。<BR>目前能制作的符石及其效果如下：<BR>§l虚空：§r 储罐会吸收远多于容量的流体。超出的部分将会被销毁。<BR>§l泯灭：§r 储罐将会逐渐消耗（销毁）它所储存的一切流体。增加数量可以提升消耗速度。<BR>§l虹吸：§r 流体将会从储罐中沿着符石的朝向输入另一个容器。<BR>§l嫉妒：§r 储罐将会从指定方向的容器抽取流体
-Automagy.research_page.THIRSTYTANK_GLYPH.3=，每次抽取一桶的量。<BR>§l节制：§r 储罐仅在受到红石信号时才会将流体吸入其中。<BR>§l贮存：§r 储罐会避免自身流体被抽光。你可以用它来确保储罐总是存有定量的流体。<BR>§l狂饮：§r 储罐吸取流体的速度加快。该种符石越多速度越快。<BR>§l库容：§r 每个符石会使储罐的流体容量提升16桶。
+Automagy.research_page.THIRSTYTANK_GLYPH.1=渴饮储罐在液体处理上的潜能远不止于收集和储存几桶流体。为了彻底释放它的潜力，你构思出了一套符石体系，并调配出与之配套的蕴水墨囊。当这种“水相混合剂”与具备相应特性的物品一同塑造成特定形状时，便能通过魔法拓印在石板上，化作一枚可贴附于渴饮储罐侧面的便携符石。<BR>每个渴饮储罐最多可镶嵌六枚符石，六个面各一枚。在某些情况下，选择贴附在哪一面至关重要，因为特定符石的效果会朝向该面的方向生效。
+Automagy.research_page.THIRSTYTANK_GLYPH.2=若要取下符石，只需手持法杖潜行右键点击其贴附的那一面即可。你目前已设计出的符石及其效果如下：<BR>§l虚空：§r储罐将能接收超出其容量上限的液体，多出的部分会被直接销毁。<BR>§l吞噬：§r随着时间推移，储罐会消化（销毁）其中储存的任何液体。镶嵌多枚此类符石可加快吞噬速度。<BR>§l虹吸：§r储罐内的液体会被抽取并排入指定方向的另一个容器中。<BR>§l嫉妒：§r储罐会从指定方向的容器中抽取液体，每次一桶的量。
+Automagy.research_page.THIRSTYTANK_GLYPH.3=§l节制：§r除非接收到红石信号，否则储罐不会主动吸取液体。<BR>§l留存：§r储罐会阻止自身被彻底排空。你可以利用这一特性，确保某个储罐永远只盛装特定种类的流体。<BR>§l狂饮：§r储罐吸取液体的速度加快，镶嵌多枚可进一步提升吸取速率。<BR>§l库容：§r每镶嵌一枚此类符石，储罐的容量上限便增加16桶。
 
-Automagy.research_name.THIRSTYTANK_GLYPH_BOVINE=符石：汲奶
+Automagy.research_name.THIRSTYTANK_GLYPH_BOVINE=符石：奶牛
 Automagy.research_text.THIRSTYTANK_GLYPH_BOVINE=这里可没有公牛
-Automagy.research_page.THIRSTYTANK_GLYPH_BOVINE.1=对于生物检测方面的进步让你创造出了一种新符石：汲奶符石。装有该符石的渴饮储罐不会吸取附近流动的液体。而会沿着符石朝向的那一面搜寻可以取奶的奶牛。<BR>尽管搜寻奶牛的速度可以通过§l狂饮符石§r来提升，真正的限制因素在于：不能在短时间内从同一头牛那儿取奶。
+Automagy.research_page.THIRSTYTANK_GLYPH_BOVINE.1=你在生物探测魔法上的突破，催生出了一种全新的符石类型：奶牛符石。镶嵌了此符石的渴饮储罐将不再饮用附近流动的液体，转而朝着符石所朝向的方向搜寻可以挤奶的牛。<BR>虽然镶嵌§l狂饮符石§r可以加快储罐搜寻待挤奶牛只的速度，但真正的限制因素在于：一旦某头牛被挤过奶，渴饮储罐在一段时间内便无法再次对它挤奶。
 # No, seriously. There are no bulls. What's up with that?
 
-Automagy.research_name.AVARICIOUS=贪婪之物
-Automagy.research_text.AVARICIOUS=为了乐趣和利益
-Automagy.research_page.AVARICIOUS.1=在对贪婪珍珠进行实验后，你得出了两个重要的观察结果。首先，这颗珍珠具有一种不可思议的能力，能够将附近的物品吸引向自身以及投掷它的人（或机器）。其次，当在未经正确校准的奇术装置范围之外使用时，它会变得不稳定。它移动的物品越多，就越可能伤害到它的使用者或者碎裂。<BR>经过一些研究，你发现了一种强化珍珠的方法。另一方面，你知道即便是这些碎片也有使用的潜力，所以你想出了种更有效获取它们的方法。
-Automagy.research_page.AVARICIOUS.2=贪婪珍珠碎片一个有趣的性质就是当你带着它时，末影人似乎更易出现在你的附近。或许它们是在潜意识里被碎片散发到空中的末影魔力所吸引了。
-Automagy.research_page.AVARICIOUS.3=§l       §n守财奴珍珠§r<BR>守财奴珍珠在拾取散落的物品上比贪婪珍珠更胜一筹。它不仅不会因使用次数“过多”而碎裂或伤害使用者，而且能使物品像飞向你一样移动。<BR>需要注意的是它有几点缺点。首先，每次投掷最多只能移动10组物品，但考虑到能省下末影珍珠和其他珍贵材料，这一限制完全值得。<BR>其次，手动使用时珍珠会消耗少量§8Ordo§0 Vis。你需要携带能提供它的东西——不过你反正一直带着法杖，对吧？
+Automagy.research_name.AVARICIOUS=结构化的贪婪
+Automagy.research_text.AVARICIOUS=为了乐趣与利润
+Automagy.research_page.AVARICIOUS.1=在对贪婪珍珠进行实验后，你得出了两个重要结论。其一，这颗珍珠有一种诡异的能力，能将附近的物品吸向自身，以及投掷它的人（或机器）。其二，当被用于校准不当的奇术装置之外时，它会变得不稳定。移动的物品越多、物品种类越杂，它就越可能伤害使用者或碎裂。<BR>经过一番研究，你找到了强化这颗珍珠的方法。另一方面，你也知道即便这些碎片也自有用途，于是设计出一种更高效的获取方式。
+Automagy.research_page.AVARICIOUS.2=贪婪珍珠碎片有一个有趣特性：当你随身带着它时，末影人似乎会稍微更常见一些。或许它们是被如今暴露在空气中的残留末地魔法下意识地吸引到了附近。
+Automagy.research_page.AVARICIOUS.3=§l       §n守财奴珍珠§r<BR>守财奴珍珠在拾取散落的物品上比贪婪珍珠更胜一筹。它不仅不会因为拾取“太多”而碎裂或造成伤害，还会在飞行途中把物品带到你身边。<BR>不过有几点缺点需要注意。首先是每次投掷最多只能移动十组物品，但这项限制相比节省末影珍珠和其他珍贵材料而言，完全值得。<BR>其次，手动投掷时，这颗珍珠会消耗少量§8Ordo§0 Vis。你需要携带能供应它的东西——不过你不是一直都带着法杖吗，对吧？
 
-Automagy.research_name.EAGERCHEST=易物箱子
-Automagy.research_text.EAGERCHEST=一个急着被装满的箱子
-Automagy.research_page.EAGERCHEST.1=你成功在贪婪箱子上做了些改进，将其作用对象转为开箱子的人而不是邻近的容器。通过缓和所使用的珍珠，易物箱子被注入了对“交易”而不是窃取的渴望。它是如此的迫不及待以至于一被打开就会试着交易物品。<BR>不过你事先准备了一些漏洞，让你能在§l潜行§r时直接查看箱内的物品而不是交易。另外，箱子不会与它无法识别的人交易，默认为放置者，
-Automagy.research_page.EAGERCHEST.2=但其他人也能用法杖来将自己添加进识别对象。<BR>法杖也可以用于设置箱子所要交易的物品。默认情况下，它会取走一切它觉得有价值的东西而给你它觉得无价值的那些-事实上，装上了符文白名单和黑名单也是如此的，不同之处就在于这些名单改变了它的评估。
+Automagy.research_name.EAGERCHEST=殷切箱子
+Automagy.research_text.EAGERCHEST=不等装满就迫不及待的箱子
+Automagy.research_page.EAGERCHEST.1=你成功制作出了贪婪箱子的一种变体，它将注意力放在打开它的人身上，而非周围的邻居。通过调质制造时所用的珍珠，殷切箱子被赋予了“交易”而非偷窃的欲望。它对此依然相当不耐烦，因此一被打开就会立刻尝试给予和拿取物品。<BR>你特意在它的感知上留了些漏洞，让你在只想查看内部而不触发交易时可以§l潜行§r靠近它。此外，箱子不会与它不认识的人交易，起初除了放置它的人之外，所有人都算不认识，
+Automagy.research_page.EAGERCHEST.2=但其他人可以用法杖向它自我介绍。<BR>要告诉箱子什么才算合适的交易，同样需要法杖。默认情况下，它仍会漏出几分贪婪：拿走它感知到有价值的任何东西，只给出自己不看重的东西——不过说实话，即便装上了符文白名单或黑名单，它的运作方式本质上也是如此。区别只在于这些清单会扭曲它的估值。<LINE>另外，你怀疑自己调制的这种混合物会受到岩精的高度重视。
 
-Automagy.research_name.TENACIOUSCHEST=吝物箱子
-Automagy.research_text.TENACIOUSCHEST=一个不会放开物品的箱子
-Automagy.research_page.TENACIOUSCHEST.1=你已经掌握了如何给箱子注入贪婪的念头，在此之上制作一个新的箱子就显得轻而易举了。<BR>吝物箱子会评估其中物品的价值，阻止它们被取出。你仍然可以直接打开并随意的取出物品，但魔像，漏斗以及其他大部分自动化的方法都无法取出§l最后一叠§r的指定物品。<BR>箱子会试着从每种物品中分离出一个。或许它觉得这样才能保有这些物品，
-Automagy.research_page.TENACIOUSCHEST.2=但这种行为的真正目的却是：让自动化在保留余量的前提下尽可能地存取其中的物品。
+Automagy.research_name.TENACIOUSCHEST=固执箱子
+Automagy.research_text.TENACIOUSCHEST=不肯放手的箱子
+Automagy.research_page.TENACIOUSCHEST.1=既然你已经掌握了赋予箱子贪婪的念头，制造一个简单的新变种便轻而易举。<BR>固执箱子会珍视其中的物品，正如你所能想象的那样，任何箱子或许都会如此，但这个箱子能够阻止物品被彻底取走。你依然可以伸手进去取出任意想要的东西，但魔像、漏斗以及大多数其他自动化手段都无法移走§l最后一组§r任意物品。<BR>箱子会尝试将每种物品各分出一个，单独堆成一组。它或许觉得这样能更好地守住它们，但这一行为的真正目的，
+Automagy.research_page.TENACIOUSCHEST.2=是让自动化设备尽可能多地取用物品，同时仍为每种物品留下一件。
 
 Automagy.research_name.ENDERDISJUNCTION=末影解离
 Automagy.research_text.ENDERDISJUNCTION=分体！
@@ -260,23 +260,23 @@ Automagy.research_page.ENDERDISJUNCTION.1=你对于贪婪珍珠和末影人恐�
 Automagy.research_page.ENDERDISJUNCTION.RUNICAUGMENTATION=§l      §n符文护盾§r<BR>你对于§l符文护盾升级§r的研究应当也适用于这枚指环，只要你愿意承受注魔过程的代价，它就能为你提供护盾。
 
 Automagy.research_name.NITORLIGHT=闪耀琥珀方块
-Automagy.research_text.NITORLIGHT=包装着的闪耀之光
-Automagy.research_page.NITORLIGHT.1=用琥珀包裹住闪耀之光就能当作简单的光源了。
+Automagy.research_text.NITORLIGHT=封装闪耀之光
+Automagy.research_page.NITORLIGHT.1=将闪耀之光封入琥珀即可得到一种简易光源。
 
 Automagy.research_name.REMOTECOMPARATOR=远程比较器
-Automagy.research_text.REMOTECOMPARATOR=嘿，我在看着箱子呢
-Automagy.research_page.REMOTECOMPARATOR.1=信号能反映出箱子内物品的多少然而红石比较器的放置经常会妨碍到其他事情。考虑到这个，你发明了远程比较器。它以一个容器的储存状态为基础输出信号，就像红石比较器那样，但它不一定要贴着容器放置。它也能作用于一些普通比较器无法检测的容器，包括许多奇术相关的。<BR>当然，还有必要需要告诉它应检测哪一个设备。幸运的是，你发现的晶体魔法能起到帮助。
-Automagy.research_page.REMOTECOMPARATOR.2=§l      §n水晶之眼§r<BR>一个水晶之眼能用于让特定的奇术设备监测其他坐标的对象。用眼睛右击需要监测的方块就能指定位置。之后，只需将设定好的眼睛放入设备提供的槽中即可。<BR>在指定坐标系中监测设备的距离有一个限制。该限制默认是20格但部分设备可能还有其他要求。
+Automagy.research_text.REMOTECOMPARATOR=随时留意状况
+Automagy.research_page.REMOTECOMPARATOR.1=能够反映箱子装满程度的信号很有用，但红石比较器常常碍事。有鉴于此，你发明了远程比较器。它能像红石比较器一样，根据方块的物品栏（或其他状态）输出信号，却不必紧挨着该方块。它甚至能处理一些普通比较器无法运作的容器和物品持有者，其中许多都与奇术相关。<BR>当然，还需要用某种别的方式告诉设备该观察哪里。幸运的是，你发现的水晶技术正好能帮上忙。
+Automagy.research_page.REMOTECOMPARATOR.2=§l      §n水晶之眼§r<BR>水晶之眼可用于让某些奇术设备观察其他位置。手持水晶之眼右键点击目标方块，即可将其调谐至该特定位置。随后，只需把调谐好的水晶之眼放入设备提供的槽位即可。<BR>设备与指定坐标之间的距离存在限制。该限制通常为20格，但某些设备也可能有其他要求。
 
 Automagy.research_name.VISREADER=Vis读取器
-Automagy.research_text.VISREADER=看着坩埚？我有特别的技巧……
-Automagy.research_page.VISREADER.1=测量容器内的空区是个简单活儿，但涉及到Vis的种类和数量就是另一回事了。如何解决？就需要Vis读取器了。<BR>从结界罐子到坩埚再到灵气节点，它会根据测定对象的Vis组成来输出红石信号。它甚至能读取法杖的Vis，前提是法杖放在了合适的设备上。<BR>它有两种工作方式。最简单的就是直接放在要读取的对象的下方。另一种就是将一个远程比较器放在读取器上方，再将它的水晶之眼连接到目标位置。
-Automagy.research_page.VISREADER.2=比较器就会终止其原本的功能，成为向读取器传递Vis信息的媒介。<BR>用你的法杖右击Vis读取器就能打开设置界面。<BR>§l§n设置§r<BR>Vis读取器输出的信号强度由它的设置和检测的要素决定。信号强度的标准类似比较器的容器检测：容器已满时强度15，空时强度0，其余的在之间变化。你可以放入§l罐子标签§r来过滤要素类型。<BR>§l反转模式：§r 空时输出满强度信号
-Automagy.research_page.VISREADER.3=而满时不输出信号，其余的状态则与默认的相反。<BR>§l总计模式：§r 所有要素的计数总量与容量相比。<BR>§l任意（高）模式：§r 计数量最大的要素量与容量相比。若是§l节点§r，详见下一页。<BR>§l任意（低）模式：§r 计数量最小的要素量与容量相比。若是§l节点§r，详见下一页。<BR>§l容量：§r 计为满信号强度的那个值。如果设为§l自动§r，Vis读取器就会根据所检测的对象自动
-Automagy.research_page.VISREADER.4=判断容量（若可行的话）。<BR>§l要素计数模式：§r该模式与其他模式不同。它不检测目标的Vis有多“满”，而是根据存在的要素种类数量（即使其值为零）输出信号。除非处于反转模式，否则可输出大于15的信号强度，但读取此类信号需要红石水晶。容量设置与罐子标签在此模式下会被忽略。
-Automagy.research_page.VISREADER.5=§l           §n节点§r<BR>当读取的目标是节点、容量设为§l自动§r并选择了某种§l任意§r模式时，容量将取单个特定要素的检测最大值，而不是所有要素的最大值之和。用于对比的特定要素是相对于自身容量最满或最空的那一种，而不是当前含量最高或最低的那一种。<BR>（因此如果模式为§l任意（高）§r，某种要素占50%（10点Vis中的5点），就会优先于占25%（40点Vis中的10点）的要素，即使后者含有更多Vis。）
-Automagy.research_page.VISREADER.INFUSION=§l          §n注魔§r<BR>你发现Vis读取器不仅能测量对象中要素的存量，还能在某个设备运行时算出其缺乏的要素量。至少，这个应该能用在注魔祭坛中。<BR>它可以根据注魔是否进行以及进行的状态来输出红石信号。
-Automagy.research_page.VISREADER.ESSENTIALOCUS=§l       §n源质聚核§r<BR>有了源质聚核的帮助，Vis读取器就能对许多罐子的源质总量立刻做出反应。也可以将Vis读取器放在结构中的水下或使用远程比较器连接到聚核方块本身来检测。<BR>Vis读取器对聚合的检测类似于灵气节点。它根据当前含有该要素或标记为该要素的罐子容量，计算该要素的最大值。
+Automagy.research_text.VISREADER=被盯着看的坩埚永远不会沸腾
+Automagy.research_page.VISREADER.1=测量容器中的空余空间是一回事，但测定Vis的种类与数量则是另一回事。这个故事的主角是谁？那便是Vis读取器。<BR>Vis读取器会根据目标物中的Vis内容输出红石信号，目标可以是结界罐子、坩埚，乃至灵气节点本身。若将法杖置于合适的装置上，它甚至能读取法杖中的Vis。<BR>它有两种工作方式。最简单的方法是直接将Vis读取器放在待读取物体下方。另一种方法是在读取器上方放置远程比较器，并将其水晶之眼连接到
+Automagy.research_page.VISREADER.2=目标位置。比较器将停止其常规功能，转而把Vis信息中继给读取器进行处理。<BR>用你的法杖右键点击Vis读取器即可进行配置。<BR>§l§n配置§r<BR>Vis读取器输出的信号强度会随配置及检测到的要素而变化。信号强度通常遵循与检查容器物品的比较器类似的原理：容器满时为15，空时为0，其余情况介于两者之间。你可以在内部放入§l罐子标签§r来按要素类型过滤。<BR>§l反向模式：§r空时输出满强度信号，
+Automagy.research_page.VISREADER.3=满时无信号，其余状态相应调整。<BR>§l总量模式：§r将所有要素的数量合计后与容量进行比较。<BR>§l任一模式（高）：§r取任意单一要素中的最高数量作为与容量比较的数值。（详情参阅§l节点§r一节。）<BR>§l任一模式（低）：§r与任一（高）模式相同，但取任意单一要素中的最低数量。（也请参阅§l节点§r一节。）<BR>§l容量：§r在信号强度计算中被视为“满”的数值。若设为§l自动§r，
+Automagy.research_page.VISREADER.4=Vis读取器将根据所读取的对象自动确定容量（如果可行）。<BR>§l要素计数模式：§r此模式与其他模式不同。它不检测目标中Vis的“满”程度，而是根据存在的要素种类数量输出信号（包括数值为零的要素）。除非处于反向模式，否则可输出大于15的强度，但需要红晶才能读取这样的信号。容量设置与罐子标签将被忽略。
+Automagy.research_page.VISREADER.5=§l           §n节点§r<BR>当读取对象为节点、容量设为§l自动§r，且选择了某种§l任一§r模式时，容量将是检测到的某一特定要素的最大值，而非所有要素最大值之和。用于比较的特定要素，是相对于自身容量填充比例最高或最低的那个，而非当前单纯数量最高或最低的要素。<BR>（因此，若模式为§l任一（高）§r，那么填充50%、10点Vis中有5点的要素，会优先于填充25%、40点Vis中有10点的要素，尽管后者拥有更多Vis。）
+Automagy.research_page.VISREADER.INFUSION=§l          §n注魔§r<BR>你已发现，Vis读取器不仅能测量物体中要素的存在，还能在某些设备试图执行任务时评估要素的缺失情况。至少，注魔祭坛的矩阵似乎就是如此。<BR>若你希望根据注魔是否正在进行以及进展如何来发送红石信号，这会很有用。
+Automagy.research_page.VISREADER.ESSENTIALOCUS=§l       §n源质聚核§r<BR>借助源质聚核，Vis读取器可同时响应多个罐子中源质的总量。既可将读取器放在该结构的水下，也可使用远程比较器，将其水晶之眼调谐至源质聚核方块本身。<BR>Vis读取器对待源质聚核的方式与对待灵气节点类似。它会根据当前含有该要素或被标记为对应要素的罐子容量，计算某类源质的最大值。
 
 Automagy.research_name.TALLYBLOCK=计数盒
 Automagy.research_text.TALLYBLOCK=关键就在于数字
@@ -289,201 +289,201 @@ Automagy.research_page.TALLYBLOCK_LENS.1=将透镜安装到计数盒上，会改
 
 Automagy.research_name.HUNGRYMAW=饕餮之口
 Automagy.research_text.HUNGRYMAW=有口无胃
-Automagy.research_page.HUNGRYMAW.1=你已总结出一套流程，可提取饕餮箱子的贪婪驱动力，并将其束缚到可放置于其他容器上的次元洞中。任何接触或足够靠近饕餮之口的物品，都会被放入与该口所附着方块面相关联的容器中。<BR>开始时，必须在饕餮箱子上方放置一个黑曜石。最多可在箱子旁边再放置三个黑曜石方块（但在其下方放置没有收益）。最后，使用装备了次元洞核心的法杖右键点击箱子上方的方块。
-Automagy.research_page.HUNGRYMAW.2=每使用一块黑曜石都会生成一个饕餮之口。箱子与黑曜石会被消耗；幸运的是，法杖与核心不会。
+Automagy.research_page.HUNGRYMAW.1=你总结出了一套流程，能提取饕餮箱子的贪婪驱动力，并将其束缚到可放置于其他容器上的次元洞中。任何触碰或足够接近饕餮之口的物品，都会被放入与该口所附着方块面相关联的容器中。<BR>首先，必须在饕餮箱子上方放置一个黑曜石方块。最多可在箱子旁边再放置三个黑曜石方块（但放在其下方没有任何收益）。最后，使用装有次元洞核心的法杖右键点击箱子上方的方块。
+Automagy.research_page.HUNGRYMAW.2=每使用一个黑曜石方块，就会生成一个饕餮之口。箱子和黑曜石会被消耗；幸运的是，法杖和核心不会。
 
-Automagy.research_name.FINICALMAW=深究之口
-Automagy.research_text.FINICALMAW=更挑剔的味蕾
-Automagy.research_page.FINICALMAW.1=通过在饕餮之口的基础上做些改进，你现在可以抑制它对特定物品的“食欲”。手持法杖，符文白名单或黑名单右击深究之口，然后根据你的需要放入白名单或黑名单。
+Automagy.research_name.FINICALMAW=挑剔之口
+Automagy.research_text.FINICALMAW=更为挑剔的口味
+Automagy.research_page.FINICALMAW.1=只需对饕餮之口稍作调整，你现在就能让它对特定物品收敛胃口。手持法杖、符文白名单或黑名单，右键点击你新制作出的挑剔之口，然后放入你选择的白名单或黑名单即可。
 
 Automagy.research_name.AUTOHANDMIRROR=饕餮手镜
-Automagy.research_text.AUTOHANDMIRROR=圆石饕客
-Automagy.research_page.AUTOHANDMIRROR.1=通过将深究之口与魔法手镜相结合，你创造出了一个能自动将你拾取的物品传入魔镜网络的工具。<BR>手持镜子右击就能将物品手动放入其中，或者装入符文名单来配置自动的行为。手镜最多可以装入两张名单。<BR>只有被名单指定的物品才能自动传输（即便黑名单也是如此）。黑名单需要指定数量。这种情况下，手镜会保留背包中指定量的物品
-Automagy.research_page.AUTOHANDMIRROR.2=（超出的部分则会取走）。<BR>饕餮手镜应与一面魔镜相连，就像普通魔法手镜所做的那样。一旦连接完成，符文名单就不能放入了。
+Automagy.research_text.AUTOHANDMIRROR=圆石吞噬者
+Automagy.research_page.AUTOHANDMIRROR.1=将挑剔之口与你的魔法手镜结合后，你便得到了一件工具：当你拾取物品时，它会自动通过魔镜网络转移物品。<BR>手持镜子右键点击，可手动将物品送入其中，或放入符文白名单/黑名单来控制其自动行为。镜子一次可容纳两张名单。<BR>只有名单中指定的物品才会被自动取走，黑名单也不例外。黑名单必须指定数量才会生效；这样你就能让镜子在背包中为某种物品保留一定数量
+Automagy.research_page.AUTOHANDMIRROR.2=（超过该数量的物品都会被带走）。<BR>饕餮手镜的链接方式与普通的魔法镜相同，需要链接到一面魔镜。完成链接后，才能放入符文名单。
 
 Automagy.research_name.CRYSTALBRAIN=水晶之脑
-Automagy.research_text.CRYSTALBRAIN=智慧的结晶
-Automagy.research_page.CRYSTALBRAIN.1=晶体魔法在红石和蜘蛛眼的运用大获成功，你决定挑战个难点的：大脑。你发现这种复杂而脆弱的晶体构造需要魔法加固才能稳定下来。元始源质的效果似乎不错，根据所用的要素共能做出六种不同的水晶之脑。<BR>对于这些记忆储存体，你的脑海中已经浮现出了诸多潜在的应用。但具体仍需深入的研究。
+Automagy.research_text.CRYSTALBRAIN=结晶化的智能
+Automagy.research_page.CRYSTALBRAIN.1=在借助红石与蜘蛛眼不断打磨水晶技术后，你决定挑战一个更难的对象：大脑。你发现，如此复杂而精细的晶体结构需要额外的魔法加固，才能在结晶过程中存续。元始源质似乎能很好地胜任这项工作，依据所选要素的不同，最终会得到六种不同类型的水晶之脑。<BR>你已为这些承载记忆与逻辑的构造体设想了许多潜在用途，但要厘清细节，或许还需§o对每一种类型进行进一步检视§r。
 #Automagy.research_page.CRYSTALBRAIN.WIP=§o[WIP]§r Other types of crystalline brain exist but you've decided against creating any until they're actually useful. (Don't waste resources trying, either. It won't work.)
 
-Automagy.research_name.OVERSEER=奥术观察者
-Automagy.research_text.OVERSEER=窥探的眼睛
+Automagy.research_name.OVERSEER=奥术监督者
+Automagy.research_text.OVERSEER=窥探之眼
 
-Automagy.research_name.CONGREGATRIX=聚集器
-Automagy.research_text.CONGREGATRIX=把它们放在一起
+Automagy.research_name.CONGREGATRIX=聚合仪
+Automagy.research_text.CONGREGATRIX=尽数汇聚
 
 Automagy.research_name.GOLEMINHIBITOR=魔像抑制器
-Automagy.research_text.GOLEMINHIBITOR=再走一步我就要开枪了
-Automagy.research_page.GOLEMINHIBITOR.1=魔像抑制器能将魔像束缚器产生的作用升级。它的作用可不止是让魔像在某个方块上停下脚步，而是让范围内的魔像全部停止。<BR>抑制器必须放在魔像束缚器的上方。它只在脚镣被激活时生效。下方可以继续添加脚镣。连接的激活脚镣越多（最多为4个），作用范围就越大。
-Automagy.research_page.GOLEMINHIBITOR.GOLEMLINKER=§l          §n连接§r<BR>若有魔像连接到了该设备，它就会免疫魔像抑制器的效果，而能像正常的那样继续活动。<BR>你也可以让连接的魔像变为唯一的作用目标。<BR>用法杖右击抑制器就能切换它的模式。
+Automagy.research_text.GOLEMINHIBITOR=让它们寸步难行
+Automagy.research_page.GOLEMINHIBITOR.1=魔像抑制器将魔像脚镣提供的控制提升到了新的层次。它不会只让单个方块上的魔像停下，而是能让一片区域内的所有魔像全部停住。<BR>抑制器必须放置在魔像脚镣上方。只有当脚镣激活时，它才会生效。其下还可以继续串联更多脚镣。串联在一起的有效脚镣越多（最多四个），影响半径就越大。
+Automagy.research_page.GOLEMINHIBITOR.GOLEMLINKER=§l          §n连接§r<BR>若有魔像连接到此装置，它们将免疫魔像抑制效果，从而照常行动。<BR>或者，也可让已连接的魔像成为该效果的唯一目标。<BR>手持法杖右键点击抑制器，即可在这些模式之间切换。
 
 Automagy.research_name.GOLEMLINKER=魔像链接铃铛
 Automagy.research_text.GOLEMLINKER=束以缚
-Automagy.research_page.GOLEMLINKER.1=为了最大化利用魔像抑制器这样的奇术设备，你必须将魔像连接到它们。手持绑定铃铛右击设备，就可以开始连接了。用绑定铃铛再次右击一个魔像就能将它绑定到设备上。<BR>当然，也有一些限制。尽管与设备的连接在任何距离都能保持，最大的生效范围还是有限的。其次，每个魔像只能连接到一个设备。最后，一个设备最多连接6个魔像。(当数量超出这个值时可能会发生意想不到的情况，
-Automagy.research_page.GOLEMLINKER.2=比如部分魔像会像是没有被连接一样活动。)<BR>如果你想切断一个设备所有的连接，只需在潜行时用铃铛右击（按住Shift）。<BR>潜行时右击一个方块即可移除铃铛已绑定的设备信息。<BR>§o已更新目前所有支持魔像连接的设备的研究笔记。§r
+Automagy.research_page.GOLEMLINKER.1=若要充分利用诸如魔像抑制器之类的奇术装置，你必须将魔像链接到它们上。手持链接铃铛右键点击此类装置，铃铛便会调谐完毕，可用于建立链接。用已调谐的铃铛右键点击魔像，它就会与该装置绑定。<BR>当然，限制依然存在。链接本身可在任意距离下维持，但奇术装置产生的效果仍可能有最大作用范围。其次，一个魔像只能链接到单个装置。最后，一个装置无法稳定链接超过六个魔像。（当范围内超过此数量时，可能会出现意外行为，
+Automagy.research_page.GOLEMLINKER.2=例如部分魔像表现得仿佛未被链接。）<BR>若想切断某个装置的所有链接，只需潜行（按住Shift）时用铃铛右键点击该装置即可。<BR>潜行并右键点击任意方块，可移除铃铛的调谐状态。<BR>§o你已发现的所有支持魔像链接的装置的研究笔记均已更新。§r
 
-Automagy.research_name.ENTITYSIGNAL=生物感应器
-Automagy.research_text.ENTITYSIGNAL=一只羊，两只羊，三只羊。
-Automagy.research_page.ENTITYSIGNAL.1=如果能数清楚一片区域内的生物和实体数想必会很有用，用§2Terra§0源质强化过的水晶之脑便能做到这一点-它兼有对生命§r魔力与建筑方块物质的亲和力-使它更能胜任这一工作。<BR>当它所能感应范围内存在指定实体时，它就能输出红石信号。数量越多，信号越强（最强为15）。你也可以将它设定为只计算成年动物，或幼年动物。<BR>设备所检验的区域由周围的方块所决定。如果一侧有空气或草，
-Automagy.research_page.ENTITYSIGNAL.2=那么该方向的检测范围就会增大一些。而如果所有的方向都是开阔的，设备就会处在检测区域的中心。如果仅有顶，北，东是开阔的，设备就会处在检测区域底部的西南角上。（默认的区域大小是11x11x11的范围。）<LINE>§l        §n灵魂之眼§r<BR>你想要指定实体的种类，便利用现有的水晶之眼做了些改进，使其能记忆一种生物，它的灵魂，或是形态特征。手持它右击生物就能记忆，之后将灵魂之眼放入设备即可。
-Automagy.research_page.ENTITYSIGNAL.3=<BR>它也能做成用于观察人类（玩家）的眼睛，无论是指定的个人或是任意的人都可以。记忆的方法和前面所讲的相同。如果要记忆自身，手持它按住shift右键几秒钟即可。
+Automagy.research_name.ENTITYSIGNAL=实体印记
+Automagy.research_text.ENTITYSIGNAL=数羊
+Automagy.research_page.ENTITYSIGNAL.1=统计一片区域内生物及其他实体的办法能派上不少用场，而用§2Terra§0强化过的水晶之脑——它既亲近§4生命§r魔法，又与有形之物的构成紧密相连——正是担此重任的绝佳候选。<BR>当探测范围内出现指定类型的实体时，该装置会发出红石信号（既可直接输出，也可由比较器读取）。实体越多，信号越强。（若要获得超过15的信号强度，需要红晶。）<BR>适用时，你还可以将计数限制为仅统计成年动物，或仅统计幼年动物。
+Automagy.research_page.ENTITYSIGNAL.2=该装置探测的区域由其周围的方块决定。在某个面放置方块会限制该方向的探测，但增强相反方向的探测。在相对的两个面（例如北和南）放置方块会同时阻止这两个方向的探测。不过，玻璃以及水这类可替换方块会被忽略，仍可沿这些方向进行扫描。<BR>例如，若所有面都敞开，则该装置位于探测区域的中心。若仅顶面、北面和东面敞开，则该装置位于探测区域的底-南-西角。（这两个例子中，区域均为11x11x11方块，这是可能达到的最大尺寸。）
+Automagy.research_page.ENTITYSIGNAL.3=§l        §n灵魂之眼§r<BR>为了能够指定实体类型，你改造了一枚水晶之眼，使其可以印刻生物、灵体或构装体的特征性状。只需手持这枚眼睛右键点击对应实体，再将调谐好的水晶之眼放入装置即可。<BR>这枚眼睛也可用于监视人类（玩家），既可以是某个特定个体，也可以是所有人类。将其调谐到另一个人的方式同上。若要让水晶之眼聚焦于你自己，手持它时按住Shift并右键点击几秒即可。
 # I see you!
 
 Automagy.research_name.THAUMOSTATICREFUELER=奇术静力尖塔
 Automagy.research_text.THAUMOSTATICREFUELER=空中加油
-Automagy.research_page.THAUMOSTATICREFUELER.1=作为一名在各地间忙于飞行的奇术使，漫长的路途也需要给奇术静力束具提供充足的补给，这太麻烦了。现在，你有了更好的方法。<BR>通过结合你在奇术静力领域与产能节点的知识，你可以将其运用到通过隔空传输Potentia源质上。在源质源头与目标对象之间建立并维持连接会让你疲惫不堪，但注入了风源质的水晶之脑更能胜任这项工作。<BR>用其搭建的§l奇术静力尖塔§r在建造时也需要满足一些条件才能生效。
-Automagy.research_page.THAUMOSTATICREFUELER.2=<BR>首先需要制作2个§l奇术静力柱§r方块和1个§l奇术静力控制器§r。还需要1个雕纹石英块和1个奇金块。<BR>然后，各个部件必须正确放置。雕纹石英块在底部，奇金块在顶部，能量柱和控制器在两者之间随意顺序摆放（无间隔）。奇金块上方必须有空间使其能直视天空。所有的部分都摆放完毕后，用你的法杖右击控制器。
-Automagy.research_page.THAUMOSTATICREFUELER.3=尖塔可以作用在很大一片区域内。只要尖塔有足够的源质并且有§6Aer§0 Vis的驱动，范围内任何装备着且装有罐子的奇术静力束具都会有稳定供应的Potentia源质。用源质管道连接到§l控制器§r来提供Potentia源质。<LINE>有效范围可通过向控制器稳定供应Aer源质来扩大。补充Potentia源质的速率则可以通过给其输入Volatus源质来提升。结构中的添加奇术静力柱可以同时增大范围与速率。（最多6个柱子，多余的不会有增益效果。）
-Automagy.research_page.THAUMOSTATICREFUELER.4=<BR>用法杖右击控制器的一侧即可改变该侧可接收的源质类型。
+Automagy.research_page.THAUMOSTATICREFUELER.1=作为一名四处奔波、忙碌不停的奇术使，为奇术静力束具补充燃料所需的冗长流程实在令人头疼。如今，你找到了更好的办法。<BR>通过结合奇术静力场与充能节点的知识，你可以利用这个场在空气中传输Potentia。在Potentia源与目标之间建立并维持连接十分耗费心神，但经Aer强化的水晶之脑正适合胜任这项工作。<BR>为此所需的§l奇术静力尖塔§r在建造与维持运作时
+Automagy.research_page.THAUMOSTATICREFUELER.2=都有若干必须满足的条件。<BR>第一步是制作两个§l奇术静力柱§r方块和一个§l奇术静力控制器§r。还需要一个雕纹石英块和一个奇金块。<BR>接下来，必须将这些部件放置在合适的位置。雕纹石英块置于最底部，奇金块置于最顶部，柱子与控制器以任意顺序放在两者之间（不得留有空隙）。奇金块上方必须有空余空间，并且能无遮挡地直视开阔天空。一切就位后，用你的法杖右键点击控制器。
+Automagy.research_page.THAUMOSTATICREFUELER.3=尖塔可覆盖广阔的水平区域，且没有垂直高度限制。只要尖塔仍有Potentia可供输出，并且由中续器提供的§6Aer§0 Vis驱动，该区域内任何装备着带有结界罐子的奇术静力束具都会获得稳定的Potentia供应。使用源质管将§l控制器§r连接到Potentia源。<LINE>持续向控制器输送Aer源质可扩大覆盖区域。通过管道输入Volatus可提高向区域内束具分配Potentia的速率。在结构中放置更多柱子方块可同时增强这两项效果。（在结构的第六根柱子之后
+Automagy.research_page.THAUMOSTATICREFUELER.4=不再获得额外收益。）<BR>用你的法杖右键点击控制器的某一面，可更改该面接受的源质类型。
 
 
 Automagy.research_name.ESSENTIALOCUS=源质聚核
-Automagy.research_text.ESSENTIALOCUS=潮起潮落
-Automagy.research_page.ESSENTIALOCUS.1=你计划着制作一个统一检测源质制造与分配的系统。而它的核心-或者叫神经中枢-就是源质聚核。<BR>这个系统有很大的潜力但它的起点却比较简单。聚核会检测结界罐子的内容物然后根据综合情况转化为红石信号。尽管如此，作为Vis读取器来使用的话它可以方便地反映出所有罐子的源质总量，而不是单个。<BR>首先需要制作出聚核的关键组件，它需要放置在水之魔晶簇的上方，而水之魔晶簇要放在一个青金石块的上方。
-Automagy.research_page.ESSENTIALOCUS.2=青金石块周围要有水环绕着，水池则要用银树木板圈起。<BR>源质聚核必须最后放置。<BR>建成聚核后，用水晶之眼来指定结界罐子。一个水晶之眼可以指向多个罐子：任何与初始位置相邻的以及用类似方式相连接的罐子均会被检测。用设定好的眼睛右击聚核来使用。空手右击则会移除已有的水晶之眼。<BR>通常来说，最多可以检测12个罐子，使用一个水晶之眼。
-Automagy.research_page.ESSENTIALOCUS.3=在多方块结构里，若银树木板上放置了水之魔晶簇则会增加上限。每个增加8个罐子以及1个水晶之眼的上限。每个魔晶簇也会增加一组罐子离聚核最远的有效距离。<BR>注意尽管Vis读取器不能直接放置在源质聚核方块的下方，放置在多方块结构中的水方块的下方也是有效的，你也可以使用远程比较器来读取源质信息。
-Automagy.research_page.ESSENTIALOCUS.ESSENTIARESERVOIR=§l     §n源质库§r<BR>你发现源质聚核能像对罐子那样获取一个源质库的总量。甚至不需多加校正。你觉得这一天一定会来的。有志者事竟成！
+Automagy.research_text.ESSENTIALOCUS=掌控源质之潮
+Automagy.research_page.ESSENTIALOCUS.1=你计划打造一套系统，用以统一调度并引导你全部领地内的源质生产与分配。它的核心——或者更确切地说，它的神经中枢——便是源质聚核。<BR>这套系统的潜力巨大，但起步看起来或许还相当朴素。源质聚核只会检查结界罐子中的内容，并汇总报告总量。尽管如此，这已经非常方便了，因为Vis读取器可以依据你所有罐子的源质总量作出响应，而不只是读取某一个罐子。<BR>制作好源质聚核的关键部件后，必须将它放置在水之魔晶簇上方，而魔晶簇下方则是
+Automagy.research_page.ESSENTIALOCUS.2=一块青金石块。青金石块应当被水环绕，水的四周则须用银树木板围住。<BR>源质聚核方块必须最后放置。<BR>聚核建成后，用水晶之眼指定结界罐子。一枚水晶之眼可以指向多个罐子：与首个指定位置相邻的罐子，以及所有以同样方式连通的罐子都会被纳入统计。手持已调谐的水晶之眼右键点击聚核即可启用。空手右键点击可移除一枚水晶之眼。<BR>通常情况下，最多可检查十二个罐子，且只能使用一枚水晶之眼。
+Automagy.research_page.ESSENTIALOCUS.3=放置在与该结构银树木板相邻的魔晶簇后，每个魔晶簇可额外增加八个罐子和一枚水晶之眼。此外还会增加一组罐子与聚核之间的最大距离。<BR>注意，虽然Vis读取器不能直接放在源质聚核方块正下方，但放在该结构任意水源方块下方都能正常工作，还可以使用远程比较器增设更多读取器。
+Automagy.research_page.ESSENTIALOCUS.ESSENTIARESERVOIR=§l     §n源质库§r<BR>你发现源质聚核能够从源质库获取源质总量，方式与从结界罐子获取如出一辙。甚至都不需要额外校准。你早就料到会有这一天了。你的天才果然永无止境！
 
 Automagy.research_name.ESSENTIALOCUSAGGREGATOR=源质聚合器
-Automagy.research_text.ESSENTIALOCUSAGGREGATOR=配送的流水线
-Automagy.research_page.ESSENTIALOCUSAGGREGATOR.1=完成了源质聚核后，你开始将目光转向一排排的罐子，是时候让你的源质储存库变为分配中心了。<BR>下方装有源质聚合器的聚核会成为邻近§l源质魔镜§r的源质供应端（当然也包括其他设备如符文祭坛）。聚核抽取的源质来自它所监管的有效容器（如结界罐子）。<BR>这样一来你就能在一个地方统计源质，安置魔镜，以及进行注魔。
-Automagy.research_page.ESSENTIALOCUSAGGREGATOR.2=你相信未来还能用它做到更多。
+Automagy.research_text.ESSENTIALOCUSAGGREGATOR=简化分配流程
+Automagy.research_page.ESSENTIALOCUSAGGREGATOR.1=在建成源质聚核并将其指向你庞大的罐子收藏后，就该把这套集中式源质计数系统改造成分配枢纽了。<BR>在源质聚核正下方放置源质聚合器后，它便会成为附近所有§a源质之镜§r（以及某些其他设备，包括符文矩阵）的源质来源。从聚核抽取的源质会来自受其监控的有效容器（例如结界罐子）。<BR>这样一来，你就有了一个集中清点源质、放置镜子，以及
+Automagy.research_page.ESSENTIALOCUSAGGREGATOR.2=进行注魔仪式的枢纽，不过你相信未来还能用源质聚核做到更多。
 # Special delivery
 
-Automagy.research_name.INVENTARIUM=库存管理
-Automagy.research_text.INVENTARIUM=为了这些储藏物
-Automagy.research_page.INVENTARIUM.1=东西越多，就越难清点。当你要找的物品可能存放在好几个不同的箱子里，或者更糟，同种物品还分散在多个箱子中时，计数盒也会捉襟见肘。你需要的是一个集中式的存储追踪系统。Inventarium正是应此需求而诞生的。<BR>为了建成这个结构，库存核心必须放在秩序魔晶簇的上方，而该魔晶簇又必须位于琥珀方块或琥珀砖块的上方。此外，还需要按下几页所示的方式摆放书架。<BR>核心必须最后放置。
-Automagy.research_page.INVENTARIUM.2=Inventarium本身并不存放任何物品，但可以关联许多容器，并显示其中的内容。§l计数盒§r若指向库存核心（通过远程比较器间接指向），或直接指向本图中的八个书架中的任意一个，就会根据所有已关联容器内容的总量输出红石信号。<LINE>要将你的容器绑定到Inventarium，你至少需要一个§l容器记录桌§r。这种附魔装置会记录其周围特定对象的内容，并将这些信息传递给Inventarium本体。它只会检查单一类型的容器。
-Automagy.research_page.INVENTARIUM.3=在装置后方找到的第一个容器将决定此类型。要纳入的容器必须位于以记录桌为中心的7x7x7的区域内。<BR>要使其运行，记录桌必须与Inventarium建立链接，并通过（Vis中继器）持续供给§8Ordo§0 Vis。<BR>右键点击记录桌可查看其已记录的物品，或这系统中的§l全部§r物品。<LINE>每个库存核心允许的记录桌最大数量初始为一。在以核心为中心的7x7x7区域内，每放置一个秩序魔晶簇，该上限就会增加1。每个魔晶簇还会增加<BR>
-Automagy.research_page.INVENTARIUM.4=记录桌距离核心最远的有效距离。<BR>区域内每个书架可为Inventarium可覆盖的物品栏最大容量增加81个槽位。（相当于每个书架3个标准箱子。）这包括图中所示的8个书架，以及核心3格范围内的任何其他书架。容器不会被部分检测：如果其槽位数超过可用槽位数，记录桌不会转送其任何内容。（若容器因该原因被排除，记录桌上方会出现黑色粒子。）<BR>要将记录桌与库存核心连接，只需用法杖右击记录桌。
-Automagy.research_page.INVENTARIUM.5=核心必须位于10格范围内（每个秩序魔晶簇可额外放宽8格）。<BR>如果记录桌处于多个核心的范围内，它通常会与最近的核心建立连接。若要将其连接到另一个核心，应先用你的法杖右键点击该核心，将其标记为首选。<BR>用法杖右键点击核心时，还会显示Inventarium当前已用与最大槽位数，以及记录桌数量。
+Automagy.research_name.INVENTARIUM=万象库藏
+Automagy.research_text.INVENTARIUM=为了宝库
+Automagy.research_page.INVENTARIUM.1=你拥有的东西越多，清点起来就越是棘手。当你要找的物品可能藏在好几个不同的箱子里，甚至更糟——数量分散在多个箱子中时，计数盒便显得捉襟见肘了。你真正需要的，是一套集中式的仓储追踪系统。“万象库藏”便由此应运而生。<BR>要使其正常运作，万象库藏核心必须放置在秩序魔晶簇上方，而该魔晶簇下方则需垫有一块琥珀方块或琥珀砖块。此外，还需按照后续几页所示的布局摆放书架。<BR>核心必须最后放置。
+Automagy.research_page.INVENTARIUM.2=万象库藏本身并不储存任何物品，但可以将众多容器与之关联，并统一展示其中的内容。若将§l计数盒§r指向万象库藏核心（通过远程比较器间接读取），或直接指向图示八个书架中的任意一个，它便会根据所有关联容器的物品总和输出红石信号。<LINE>要将你的容器接入万象库藏，你至少需要部署一名§l无形抄写员§r。这件附魔装置会记录周围特定容器的库存内容，并将这些信息传回万象库藏。它只会检索单一类型的容器。
+Automagy.research_page.INVENTARIUM.3=装置背后探测到的第一个容器将决定它所检索的容器类型。需要纳入统计的容器必须位于以抄写员为中心、7x7x7的范围之内。<BR>要让无形抄写员运转起来，必须将其绑定至附近的万象库藏，并通过Vis中继器为其提供稳定的§8Ordo§0 Vis。<BR>右键点击抄写员可查看它所记录的物品，或浏览系统中的§l全部§r物品。每个万象库藏核心默认仅允许连接一名无形抄写员。在以核心为中心的7x7x7范围内每放置一个秩序魔晶簇，此上限便增加一名；同时，每个魔晶簇还会提升
+Automagy.research_page.INVENTARIUM.4=抄写员与核心之间允许的最大连接距离。<BR>该区域内的每个书架都能为万象库藏的最大覆盖槽位提供81格容量（相当于每个书架对应3个标准箱子），这既包括结构图中的8个书架，也包括核心周围3格内的其他任何书架。容器不会被部分录入：若某个容器的总槽位超出了系统的剩余可用槽位，抄写员便不会传输该容器内的任何内容。（若有容器因此被排除在外，抄写员上方将会冒出黑色粒子。）<BR>要将无形抄写员绑定至万象库藏核心，只需手持法杖右击抄写员即可。
+Automagy.research_page.INVENTARIUM.5=该核心必须位于10格范围之内（每多一个秩序魔晶簇，允许的距离便额外增加8格）。<BR>若抄写员同时处于多个核心的覆盖范围内，它通常会默认绑定至最近的一个。若想将其连接至另一个核心，你应先手持法杖右击该目标核心，将其标记为首选核心。<BR>此外，手持法杖右击核心还可以查看万象库藏当前已用及最大的槽位格数与抄写员数量。
 
-Automagy.research_name.INVENTARIUM_EXTRA=密集管理
-Automagy.research_text.INVENTARIUM_EXTRA=不够，还不够
-Automagy.research_page.INVENTARIUM_EXTRA.1=将库存核心周围的普通书架替换成另外几种，就可以提升它所能读取的格数（远多于81格）。<BR>每个§l附魔书架§r（由附魔纸制成）可提供216格（相当于8个箱子的容量）。<BR>每个§l蕴魔书架§r则可以提供486格（相当于18个箱子）。和附魔书架类似，它也能用于提升附魔台的附魔等级。它的附魔加成相当于原版书架的8倍。
+Automagy.research_name.INVENTARIUM_EXTRA=浓缩档案
+Automagy.research_text.INVENTARIUM_EXTRA=永远不嫌多
+Automagy.research_page.INVENTARIUM_EXTRA.1=若将万象库藏核心周围的标准书架替换为某些特定替代品，系统能够读取的最大格数上限便可突破常规的81格限制。<BR>每个§l附魔书架§r（由附魔纸制成）可提供216格容量（相当于8个箱子的容量）。<BR>每个§l蕴魔书架§r则可以提供486格容量（相当于18个箱子的容量）。与附魔书架一样，它也可用于强化附魔台，在这方面的效用足足是标准书架的八倍。
 
-Automagy.research_name.INVENTARIUM_POINTER=记录之眼
-Automagy.research_text.INVENTARIUM_POINTER=另一种观点
-Automagy.research_page.INVENTARIUM_POINTER.1=记录桌的限制就在于它只能检测一种类型的容器，且容器必须被放置在其后。记录之眼就摆脱了这个约束。<BR>它使用§l水晶之眼§r指向邻近的容器来设置类型。一次最多能使用5个眼睛。<BR>使用方法很简单，将它放在记录桌的上方再用准备好的水晶之眼右击即可。空手右击则可取下上一次装入的水晶之眼。
-Automagy.research_page.INVENTARIUM_POINTER.2=用你准备好的水晶之眼右击它。空手右击可以移除最后插入的水晶之眼。
+Automagy.research_name.INVENTARIUM_POINTER=抄写员之眼
+Automagy.research_text.INVENTARIUM_POINTER=另一种视角
+Automagy.research_page.INVENTARIUM_POINTER.1=无形抄写员的一大局限在于，它只能检索单一类型的容器，且其中至少有一个必须放置在它后方的某处。另一大局限则是它所能检索的区域范围大小。抄写员之眼有助于克服这两项限制。<BR>该眼利用指向周围容器的§l水晶之眼§r来设定抄写员所检索的容器类型。指向抄写员自身的水晶之眼则会使检索范围向四周各扩展一格。它每次最多可装载五枚水晶之眼。<BR>使用时，只需将抄写员之眼放在无形抄写员上方，然后
+Automagy.research_page.INVENTARIUM_POINTER.2=手持你准备好的水晶之眼右键点击它即可。空手右键点击则可取下最后放入的那枚水晶之眼。
 
-Automagy.research_name.INVENTARIUM_DELIVERY=供与求
-Automagy.research_text.INVENTARIUM_DELIVERY=特种配送
-Automagy.research_page.INVENTARIUM_DELIVERY.1=为了有效管理你的储存，你需要的不仅仅是一个列表，而是一种方法来取出你所储存的东西。除了魔像还有什么更好的方法呢？<BR>为了让你的配送系统如预期那样运行你还需要一些东西。首先你得有一个有效的库存系统（包括至少一个读取了容器的记录桌），一个能与储存容器交互的魔像，一个合适的卸货点以便魔像放下取出的物品，提供订单的途径以及让订单转为魔像理解范畴的方式。为了实现后两个，你发明了一些新的设备。
-Automagy.research_page.INVENTARIUM_DELIVERY.2=可以使用多个卸货点，每个对应一个或多个§l填充§r核心的魔像，卸货点就是魔像的绑定点。卸货点可以选在任何一处，但如果是一个容器的话，它§l必须能快速排空§r物品否则就可能造成堵塞。综合考虑来说，物品格栅配合魔镜要优于一个箱子 - 或许也会有人选择将物品直接送往提交订单的地方。<BR>每个被记录桌读取的容器都应该有至少一个填充魔像连接（通过魔像使铃铛），这些魔像也不能连接到其他容器不然就有可能发生预料之外的情况。最好将容器内的物品整理以便在指定物品类型的情况下快速配送少走弯路。
-Automagy.research_page.INVENTARIUM_DELIVERY.3=<BR>接下来，在附近放置一个§l魔像指示器§r然后将填充魔像连接到它，使用§l魔像连接铃铛§r即可。每个魔像指示器最多能处理6个魔像。这些魔像必须绑定到同一个卸货点，指示器只能控制休息点（当它们未搬运物品时所在的地点）距离5格以内的魔像。<BR>就和记录桌一样，指示器必须连接到库存核心（用法杖右击）并且距离可以通过核心附近的秩序魔晶簇来提升。允许的指示器数量取决于安装的
-Automagy.research_page.INVENTARIUM_DELIVERY.4=§l记忆方块§r数，因此你需要安装至少1个。<BR>要让记忆方块安装成功，它必须放置在核心下方2格起7x2x7的范围内，并且必须紧邻琥珀方块或琥珀砖块（比如核心下方的那个）。用法杖右击核心就会显示当前使用的以及最大的记忆槽数量。<LINE>
-Automagy.research_page.INVENTARIUM_DELIVERY.5=最后所需的就是§l申请台§r了。和记录桌一样，它会显示整个储存系统的内容物。这也就是你提交订单的地方。<BR>左击列表中的物品来增加征订的数量，右击减少。按住shift来移动整组，或ctrl来一次性移动10单位物品。使用左侧的一栏或按住alt/option来请求多于储存量的数目。<BR>申请台的需求类似于
-Automagy.research_page.INVENTARIUM_DELIVERY.6=魔像指示器：一个专用的记忆方块，连接至核心，并且可以通过秩序魔晶簇提升连接距离。此外，它还需要供应§8Ordo§0 Vis（通过Vis中继器）。<BR>将一个§l计数盒§r指向申请台就会使盒子根据当前征求的物品输出红石信号。<BR>最后提醒：魔像并不能完美地适应订单的变动，因此如果你在魔像已经取多了的情况下减少征求量，它们只会将多出的扔在地上。最好再想办法将这些物品放回原位。
-Automagy.research_page.INVENTARIUM_DELIVERY.MIRRORINPUT=§l       §n聚合魔镜§r<BR>通过GUI中的“魔镜”按钮与水晶之眼，聚合魔镜可以取代标准魔镜用于物品输入。
+Automagy.research_name.INVENTARIUM_DELIVERY=供需调配
+Automagy.research_text.INVENTARIUM_DELIVERY=专程递送
+Automagy.research_page.INVENTARIUM_DELIVERY.1=若要妥善整合你的仓储，你不仅需要一份清单，更需要一种取回藏品的手段。还有什么比魔像更适合完成此事的呢？<BR>要让你的配送系统按预期运转，需要配备数个组件。最起码，你需要一座正常运作的万象库藏（包含至少一名正在读取容器的无形抄写员）、一具能够接触到你仓储容器的魔像、一处供魔像存放取回物品的合适卸货点、一种下达订单的方式，以及一种将这些订单转化为魔像指令的手段。为了满足最后这两项需求，你发明了几种全新的装置。
+Automagy.research_page.INVENTARIUM_DELIVERY.2=你可以设置多个卸货点，每个卸货点都需配有一具或多具装配了§l填充§r核心、且将该处设为锚点的魔像。卸货点可以是任何能让魔像放置物品的位置，但若它是一个容器，则§l必须能被迅速清空§r，否则配送效率便会受阻。不妨考虑让魔像将物品投入一面魔镜（而非箱子）中，再将这面镜子绑定至另一面镜子，从而直接把物品送到你下达订单时所站立的位置。<BR>每一个由抄写员读取的容器，都应当（用魔像使铃铛）绑定至少一具此类填充魔像，且绝不能让这些魔像去其他容器里拿取物品，否则可能会引发意料之外的结果。将容器归类整理，使同一种物品
+Automagy.research_page.INVENTARIUM_DELIVERY.3=尽可能集中存放在少数几个容器内，可以减少魔像往返的次数，从而加快大宗订单的配送速度。接下来，在附近放置一个§l魔像督工台§r，并使用§l魔像链接铃铛§r将填充魔像绑定至该装置。单个督工台最多可指挥六具魔像。这些魔像不必绑定到同一个卸货点，但它们的待命位置（不搬运物品时的站立点）必须位于指示器五格范围之内，方能受其调度。与无形抄写员一样，每个督工台都必须绑定至万象库藏核心（手持法杖右键点击），而核心附近的秩序魔晶簇同样能增加这一允许连接的最大距离。
+Automagy.research_page.INVENTARIUM_DELIVERY.4=每个督工台都必须安装一个§l记忆方块§r，因此——鉴于每个督工台同样需要一块（见下一页）——你至少需要准备两块。<BR>若要使记忆方块生效，必须将其放置在核心下方两格处起始的7x2x7区域内，且必须紧挨着琥珀方块或琥珀砖块（例如直接垫在核心正下方的那一块）。手持法杖右键点击核心即可查看当前已用及最大的记忆槽位数量。<LINE>
+Automagy.research_page.INVENTARIUM_DELIVERY.5=这幅拼图的最后一块便是§l征用魔典§r。与无形抄写员类似，它会展示你整个仓储系统的全部库存，你便是在这里下达提取订单的。<BR>左键点击列表中的物品可增加订购数量，右键点击则可减少。按住Shift可按组增减，按住Ctrl则每次增减10个。利用左侧的槽位或按住Alt/Option键，还可以请求超出当前实际库存的数量。<BR>通过GUI中的“魔镜”按钮以及一枚指向附近魔镜的水晶之眼，这本魔典也能化作一处方便的物品存入点。魔典的运作条件与
+Automagy.research_page.INVENTARIUM_DELIVERY.6=督工台相仿：需要一个专属的记忆方块、与核心建立绑定，以及依靠秩序魔晶簇来扩展连接距离。此外，魔典还需要（通过Vis中继器）持续供应§8Ordo§0 Vis。<BR>将一个§l计数盒§r指向征用魔典，便会使该计数盒根据当前正在请求的物品输出相应的红石信号。<BR>最后一点提示：魔像并不太擅长应对临时变更的订单，因此如果你在它们已经拿取了过多物品后才下调请求数量，它们便会直接把多余的物品扔在地上。最好在附近布置些能把这类掉落物重新收回容器的装置。
+Automagy.research_page.INVENTARIUM_DELIVERY.MIRRORINPUT=§l       §n聚合魔镜§r<BR>通过GUI中的“魔镜”按钮与一枚水晶之眼，你可以使用聚合魔镜代替标准的魔镜进行物品输入。
 
-Automagy.research_name.NETHERMIND=下界之核
-Automagy.research_text.NETHERMIND=始于灰烬
-Automagy.research_page.NETHERMIND.1=在近期的实验中，你发现火源质强化的水晶之脑似乎会持续吸取能量（并且快速烧蚀自身）。这股能量让你追溯到了下界。如果你能找到什么与下界之火密切联系又能与它共存的东西，或许就能做出一个“下界之核”，利用源质来构建熔岩和下界方块。<BR>§l灰烬之心§r或许能胜任。进一步的研究显示，它与烈焰人这类地狱怪物甚至与它们的生成有着联系。
-Automagy.research_page.NETHERMIND.2=<BR>显然你需要用某种方法来驱动并控制下界之核。最终你做出了§l符文黑曜石§r。除了用于包围下界之核，这些符文还要按照指定的方式搭建好（见下一页）。<BR>不同的符文有不同的功能。图中所示的任意基础符文都可以被特殊符文所替换。某种符文数量越多，其效果就越强。如果只是用基础的符文，该设备的运行将会十分缓慢，并且只会生成下界岩和零星的熔岩。
-Automagy.research_page.NETHERMIND.3=当符文全都安装完毕后，用你的法杖轻触下界之核就能启动它了。你也能再次右击来关闭它，但每次启动都会消耗法杖中的Vis。<BR>运行时，下界之核必须由中继器供应§cIgnis§0 Vis。它也需要附近有结界罐子以抽取源质。所需的源质类型及数量取决于工作中的符文。基础的符文只会消耗Ignis和Terra。<BR>生成的下界方块会出现在结构下方两格9x9x9的区域内。
-Automagy.research_page.NETHERMIND.4=§l    §n符文黑曜石（岩石）§r<BR>使用该符文来增加下界岩生成的概率。如果指定方块类的符文至少安装了4个，那么就只会生成指定的方块。使用的符文越多，方块生成的概率就越大。（因此某种类型如果使用了4个，那么生成概率就是100%%。）<BR>使用它的另一个好处在于生成下界岩消耗的源质会比基础符文更少。（放置额外的岩石符文不会进一步减少消耗。）<BR>每次生成消耗：%s。
-Automagy.research_page.NETHERMIND.5=§l    §n符文黑曜石（炽海）§r<BR>使用该符文增加熔岩生成的几率。至少安装4个就可以保证只会生成熔岩。<BR>每次生成消耗： %s。
+Automagy.research_name.NETHERMIND=下界灵核
+Automagy.research_text.NETHERMIND=灰烬中唤出的造物
+Automagy.research_page.NETHERMIND.1=经过更深入的探究，你发现以Ignis强化的水晶之脑似乎会不断将能量吸入自身（又以同样快的速度将其耗尽）。顺着这股能量的源头追查，线索直指下界。若能找到某种与这颗大脑相容、且与下界之火紧密相连的东西，你便能造出一个“下界灵核”，从源质中唤出更为实在的物质，凭空生成岩浆与下界方块。<BR>一枚§l余烬之心§r，再配上几种精选试剂，应当就能奏效。你的研究表明，它们与被称为烈焰人的地狱生物在某种程度上有所关联，甚至可能与它们
+Automagy.research_page.NETHERMIND.2=在下界中的生成方式有关。<BR>当然，还需要某种方式来为下界灵核供能并加以控制。为此，你创造了§l符文黑曜石§r。除了用来包裹下界灵核本体之外，这些符文还必须按图示方式环绕其布置（见下一页）。<BR>不同用途对应不同的符文。图中所示的任何基础符文黑曜石方块，都可替换为更专用的符文。某一类符文数量越多，该类符文的影响就越强（存在上限）。若只使用基础符文，装置运转会相当缓慢，且只会生成下界岩，偶尔生成一小片熔岩。
+Automagy.research_page.NETHERMIND.3=符文布置完成后，用法杖点击下界灵核方块。你可以再次点击来关闭装置，但每次启动都会从你的法杖中消耗Vis。<BR>要运作，下界灵核必须由中继器提供的§cIgnis§0 Vis供能。它附近还需要结界罐子，以便从中抽取源质。所需源质的种类与数量由生效的符文决定。基础符文黑曜石只需要Ignis与Terra。<BR>由下界物质唤出的方块会出现在装置下方两格处的一个9x9x9区域内。
+Automagy.research_page.NETHERMIND.4=§l    §n符文黑曜石（岩石）§r<BR>使用此符文可提高生成下界岩的概率。若至少布置了四个此类指定方块符文，则只会生成它们指定的方块。与某一方块关联的符文越多，生成该方块的可能性就越高。（因此若使用四个同类型符文，概率为100%%。）<BR>使用此符文的另一优点是，用它生成下界岩比用基础符文消耗更少的源质。（额外放置岩石符文不会进一步降低成本。）<BR>每次唤出消耗：%s。
+Automagy.research_page.NETHERMIND.5=§l    §n符文黑曜石（海洋）§r<BR>使用此符文可提高生成熔岩的概率。与其他指定方块符文一样，至少布置四个时，将只会生成指定的方块。<BR>每次唤出消耗：%s。
 
 Automagy.research_name.NETHERRUNE_CRYSTAL=符文黑曜石：晶体
-Automagy.research_text.NETHERRUNE_CRYSTAL=石英地狱
-Automagy.research_page.NETHERRUNE_CRYSTAL.1=在下界之核构造中放入这种符文，就能生成下界石英。至少安装4个即可保证只生成石英。<BR>每次生成消耗： %s。
+Automagy.research_text.NETHERRUNE_CRYSTAL=地狱石英
+Automagy.research_page.NETHERRUNE_CRYSTAL.1=将此符文放入下界灵核结构中，即可生成下界石英。与其他指定方块的符文一样，至少放置四个时，将只会生成指定的方块。<BR>每次召唤消耗：%s。
 
 Automagy.research_name.NETHERRUNE_LIGHT=符文黑曜石：光明
-Automagy.research_text.NETHERRUNE_LIGHT=黑暗中的光明
-Automagy.research_page.NETHERRUNE_LIGHT.1=在下界之核构造中放入这种符文，就能生成荧石。至少安装4个即可保证只生成荧石。<BR>每次生成消耗： %s。
+Automagy.research_text.NETHERRUNE_LIGHT=黑暗之中诞生的光明
+Automagy.research_page.NETHERRUNE_LIGHT.1=将此符文放置于下界灵核结构中，即可生成荧石。与其他指定方块的符文一样，至少放置四个时，将只会生成指定的方块。<BR>每次召唤消耗：%s。
 
 Automagy.research_name.NETHERRUNE_SOUL=符文黑曜石：灵魂
-Automagy.research_text.NETHERRUNE_SOUL=哀嚎遍野
-Automagy.research_page.NETHERRUNE_SOUL.1=在下界之核构造中放入这种符文，就能生成灵魂沙。至少安装4个即可保证只生成灵魂沙。<BR>每次生成消耗： %s。
+Automagy.research_text.NETHERRUNE_SOUL=哀嚎是正常的
+Automagy.research_page.NETHERRUNE_SOUL.1=将此符文放入下界灵核结构中即可生成灵魂沙。与其他指定方块的符文一样，至少放置四个时，只会生成指定的方块。<BR>每次召唤消耗：%s。
 
 Automagy.research_name.NETHERRUNE_CELERITY=符文黑曜石：迅捷
-Automagy.research_text.NETHERRUNE_CELERITY=煽动火势
-Automagy.research_page.NETHERRUNE_CELERITY.1=如果你用迅捷符文替换了一些基础符文黑曜石，生成方块所需的时间就会减少。12个符文时速度封顶<BR>此外，每4个迅捷符文也会减少抽取源质的时间，进一步加快这个过程。
-Automagy.research_page.NETHERRUNE_CELERITY.DIMENSIONLURE=§l      §n维度诱饵§r<BR>这些符文会像加速方块那样加快生物生成的速度。然而每个迅捷符文都会让这个过程更加不稳定。
+Automagy.research_text.NETHERRUNE_CELERITY=煽风点火
+Automagy.research_page.NETHERRUNE_CELERITY.1=若将下界灵核结构中的部分基础符文黑曜石替换为迅捷符文，召唤方块所需的时间便会缩短。十二枚符文时效果达到上限。<BR>此外，结构中的前四枚迅捷符文还会各自缩短下界灵核消耗源质的时间，进一步加快整个过程。
+Automagy.research_page.NETHERRUNE_CELERITY.DIMENSIONLURE=§l      §n维度诱饵§r<BR>这些符文会加快生物与方块的召唤速度。然而，每使用一枚迅捷符文都会让过程变得更加不稳定。
 
 Automagy.research_name.GOLEMWORKBENCH=魔像工作台
-Automagy.research_text.GOLEMWORKBENCH=需要装配么？
-Automagy.research_page.GOLEMWORKBENCH.1=魔像工作台让你能摆出合成配方，加上一些魔法的协助，即便是魔像也能照着合成。<BR>对你蠢萌的魔像来说还有许多配方太过复杂。除非合成是2x2的或者所有的原料都是一样的，不然你就需要§l高级魔像§r了。<BR>首先在9个格子中设定好合成配方，底部的格子中提供所需的材料。然后对着工作台放置一个装有§l空置§r魔像活化核心的魔像，命令魔像从中容器取出合成产物（右击魔像设置）。用魔像使铃铛告诉魔像应在何处放置新的物品。
-Automagy.research_page.GOLEMWORKBENCH.2=<BR>注意在这里只有原版工作台可合成的才有效。你的魔像无法掌握驾驭Vis所需的奇术基础。但你觉得这样也足够了。<BR>若要让魔像专心工作提升效率，你可以在附近放置一个装有§8Fabrico§0源质的罐子。这将会起到很大帮助，尤其是魔像在很长时间内持续合成物品，它们可能会有些'瞌睡'的情况下。真够懒的。
-Automagy.research_page.GOLEMWORKBENCH.UPGRADEORDER=     §n秩序升级已解锁§r<IMG>thaumcraft:textures/items/golem_upgrade_order.png:0:0:255:255:0.0625</IMG>当合成中产生了残留物品并且无法当做合成原料（比如合成蛋糕中的空桶），通常物品就会被合成魔像扔到一边。如果魔像安装了这项升级，它就会将残留的物品放入工作台（如果空间允许的话）
-Automagy.research_page.GOLEMWORKBENCH.UPGRADEENTROPY=    §n混沌升级已解锁§r<IMG>thaumcraft:textures/items/golem_upgrade_entropy.png:0:0:255:255:0.0625</IMG>如果相连的魔像安装了混沌升级，那就意味着它会忽略物品的损伤，NBT数据以及检测矿物辞典来判断它所合成的东西。（这取决于魔像是否能移动物品。）<BR>只会影响到合成产物，而不会影响到合成使用的原料。或许进一步的研究能解决这个问题。
-Automagy.research_page.GOLEMWORKBENCH.ADVANCEDGOLEM=§l      §n高级魔像§r<BR>如你所愿，高级魔像能进行更复杂的合成。它们能使用3x3的配方以及不止一种原料。
-Automagy.research_page.GOLEMWORKBENCH.GOLEMFETTER=§l        §n魔像镣铐§r<BR>如果魔像镣铐直接放在工作台下面，那么，当它被激活时，魔像将不会在工作台上合成任何物品。它们不一定完全停止（只要它们别自己踩上去），但是，这意味着它们可以继续从工作台中清空指定物品。<BR>当管理多个魔像或魔像拒绝始终站在一个位置时，这可能是有用的。
+Automagy.research_text.GOLEMWORKBENCH=需要自行组装？
+Automagy.research_page.GOLEMWORKBENCH.1=魔像工作台能让你在充足的魔法辅助下摆出合成模板与制作指令，即便是一具魔像也能按部就班地遵照执行。<BR>话虽如此，对于普通魔像而言，许多配方依旧过于复杂，因此配方必须能放进2x2的方格内，或者所有合成材料均须相同。（或许更高级的魔像便不会受此限制了。）<BR>使用前九个槽位指定好配方后，在底部的槽位中放入所需的原材料。接着，放置一具装有§l空置§r魔像活化核心的魔像，并使其附着在工作台上，同时设定该魔像仅拿取你想要它合成的物品。使用
+Automagy.research_page.GOLEMWORKBENCH.2=魔像使铃铛指示魔像将新制成的物品送往何处。<BR>请注意，此处仅支持能在标准工作台上完成的配方。你的魔像无法领会驾驭Vis所需的奇术原理——某种直觉告诉你，这或许反倒是件好事。<BR>为了让魔像专注干活并保持最高效率，可在附近摆放一罐§8Fabrico§0源质。此项并非强制要求，但当合成作业相当频繁时尤为实用，因为长时间连续合成会让你的魔像变得有些“倦怠”——这群偷懒的家伙。<BR><BR>当你解锁更多魔像升级后，此处可能会出现额外的书页。
+Automagy.research_page.GOLEMWORKBENCH.UPGRADEORDER=     §n秩序升级已解锁§r<IMG>thaumcraft:textures/items/golem_upgrade_order.png:0:0:255:255:0.0625</IMG>当合成过程中产生既非目标产物、亦非合成材料的副产物时（例如制作蛋糕后留下的空桶），负责合成的魔像通常会直接将它们抛向空中。若为魔像装配了此升级，在空间允许的情况下，它便会将这些副产物放回工作台内。
+Automagy.research_page.GOLEMWORKBENCH.UPGRADEENTROPY=    §n混沌升级已解锁§r<IMG>thaumcraft:textures/items/golem_upgrade_entropy.png:0:0:255:255:0.0625</IMG>若附着的魔像安装了混沌升级，那么（在经过相应设定后）它在判断应当尝试合成何种物品时，便可以忽略物品的损伤值、NBT数据，或检索矿物辞典。（这取决于你是否允许该魔像搬运对应物品。）此效果仅作用于合成产物，不会影响魔像对合成材料的判定。或许在这方面进行更多研究能有所突破。
+Automagy.research_page.GOLEMWORKBENCH.ADVANCEDGOLEM=§l      §n高级魔像§r<BR>一如你所期望的那样，高级魔像能够遵循更为复杂的配方。即便涉及多种不同类型的材料，也能充分利用完整的3x3合成方格。
+Automagy.research_page.GOLEMWORKBENCH.GOLEMFETTER=§l        §n魔像镣铐§r<BR>若在工作台正下方放置一台魔像脚镣，当其处于激活状态时，魔像便不会在工作台上进行任何合成。不过，这并不一定会让它们完全停摆（前提是它们自身没有从脚镣上方经过），这意味着它们依然可以继续从工作台中取出指定的物品。<BR>在同时管理多具魔像，或者某具魔像总是拒绝老老实实待在原地时，这一特性会相当实用。
 
 Automagy.research_name.GOLEMWORKBENCH_UPGRADE=工作台升级
-Automagy.research_text.GOLEMWORKBENCH_UPGRADE=顶级的魔像合成
-Automagy.research_page.GOLEMWORKBENCH_UPGRADE.1=在魔像升级的基础上，你开发出了一系列新的升级，用于增强魔像工作台的和合成性能。<BR>一次最多能安装4个升级，每个侧面一个。同种类型升级的效果可以叠加（除了混沌）。<BR>潜行时用法杖右击装有升级的那一侧即可移除升级。<BR>§l风：§r 魔像能将它的速度优势用于合成。魔像速度越快，合成的也就越快。但使用该升级的魔像更易疲倦，
-Automagy.research_page.GOLEMWORKBENCH_UPGRADE.2=这也就意味着需要更多的§8Fabrico§0源质来让其全速工作。<BR>§l火：§r 魔像能多记忆一个配方。相应的，工作台内可用的格子也会多出一套。每个工作台最多只能安装§l两个§r该种升级。<BR>§l地：§r 魔像能将它的力量优势用于合成。魔像越强壮合成就越快。尽管加速效果稍弱于风的升级，但魔像的耐力也会提升，不那么容易疲倦了。
-Automagy.research_page.GOLEMWORKBENCH_UPGRADE.3=§l混沌：§r 合成配方不再作为精准匹配而是以形状来确定。底部第一个槽里的物品如果在配方中，都会被当做一个占位符。魔像会检查工作台含有的其他物品，以此来判断用其他物品之一来替换占位符是否能制作出所需的产物。<BR>举例来说，在合成栏的一格中放入木棍，另一格放入羊毛，然后在下方最左边的槽中放入木棍，这样就能让魔像合成所有颜色的羊毛了（前提是提供所需的染料）。<BR>这般模糊的逻辑也伴随着代价，使用该种升级的魔像会更容易疲劳。
+Automagy.research_text.GOLEMWORKBENCH_UPGRADE=顶级的魔像工艺
+Automagy.research_page.GOLEMWORKBENCH_UPGRADE.1=你在魔像升级的原理基础上更进一步，创造出了一种可直接安装于魔像工作台上的全新升级，用以强化任何附着其上的魔像的合成能力。<BR>每座工作台同时最多可安装四个升级，东南西北四个基本方位各一个。同类型的多个升级效果可以叠加（混沌升级除外）。<BR>若要拆下升级，手持法杖潜行右键点击其安装的那一面即可。<BR>§l风：§r魔像可将自身的速度属性运用到合成过程中。魔像速度越快，合成速度便越快。然而，使用此升级的魔像
+Automagy.research_page.GOLEMWORKBENCH_UPGRADE.2=比平时更容易陷入倦怠，这意味着需要消耗更多的§8Fabrico§0源质才能让它们保持全速运转。<BR>§l火：§r魔像能够额外记住一套配方，工作台内也会随之解锁另一组供你使用的槽位。单个工作台最多仅可安装§l两个§r此类升级。<BR>§l地：§r魔像可将自身的力量属性运用到合成过程中。力量越强的魔像合成速度越快。虽然其潜在的速度加成不如风升级那般显著，但受其加成的魔像不仅不会更容易倦怠，反而拥有更持久的耐力。
+Automagy.research_page.GOLEMWORKBENCH_UPGRADE.3=§l混沌：§r配方将被视为形状模板，而非精确匹配。每当配方中出现底部首个槽位所放置的物品时，该物品都会被视作一个占位符。魔像会逐一排查工作台内包含的其他所有物品，判断将其中某件物品替换到占位符上是否能合出你指定它制作的产物。<BR>例如，在配方的某一格放入木棍、另一格放入羊毛，并将木棍放在最左侧的容器槽位中，只要提供所需的染料，只凭一具魔像就能合成出所有颜色的羊毛。然而，模糊逻辑也是有代价的。使用此升级的魔像会极易陷入倦怠。
 
 Automagy.research_name.AMNESIASTONE=遗忘之石
-Automagy.research_text.AMNESIASTONE=忘却吧！
-Automagy.research_page.AMNESIASTONE.1=对于抑制魔像思考的研究让你对使用混沌水晶之脑有了新的想法：抽取记忆-经验，直接说就是从人的脑中抽取。与§l罐中之脑§r配合使用或许会很有用。<BR>一旦接触到这种石头，经验点就会被快速抽出。右击一次抽取1级。潜行时点击则是抽取5级。若站在石头上那么所有等级的经验都会被快速抽光。<BR>这个石头对罐中之脑也会起到特殊效果。如果它的上面放了罐中之脑，那么空手shift右击罐中之脑就会
-Automagy.research_page.AMNESIASTONE.2=让它一次性释放出所有储存的经验。<BR>如果用比较器读取石头，则会根据上方罐中之脑的经验储量输出相应强度的红石信号。<BR>扔在石头上面的附魔之瓶也会被抽取经验。经验量在瓶子产生量的平均值之上。让你能最大化获取经验。
+Automagy.research_text.AMNESIASTONE=忘掉这茬吧！
+Automagy.research_page.AMNESIASTONE.1=你在抑制魔像心智方面的研究，为你指引了灌注混沌要素的水晶之脑的另一项妙用：将记忆——或者我们不妨称之为经验——从人类脑海中驱逐出去。若与附近的§l罐中之脑§r配合使用，这一特性将大有裨益。<BR>接触这块石头会迅速吸走经验值。右键点击一次可吸取一级经验，潜行右键点击则可吸取五级；直接站在石头上方则会飞速抽干你的全部经验等级。<BR>这块石头对罐中之脑同样有着实用的效果：若在石头上方放置一个罐中之脑，空手潜行右击该罐子，便会使
+Automagy.research_page.AMNESIASTONE.2=其中储存的所有经验一次性全部释放出来。<BR>如果在遗忘之石旁放置比较器进行读取，它会随着上方罐中之脑内经验的不断蓄满而输出逐渐增强的红石信号。<BR>投掷在石头上方的附魔之瓶同样会被吸干经验，且从中汲取到的经验量高于直接砸碎瓶子的平均值，使其成为最大化经验收益的绝佳途径。<BR>或许还有其他物品也能通过这种方式被抽干经验。
 
 Automagy.research_name.MOBLURE=塞壬之饵
-Automagy.research_text.MOBLURE=热切的渴求
-Automagy.research_page.MOBLURE.1=在研究下界之核所用的符文时，火注魔水晶之脑的另一项能力初露头角。当它的能量潜入周围生物的精神中时，就会灌输一种强烈的情绪。<BR>在此之上你做出了一个能吸引周围生物的设备。所灌输的情绪让这些生物忽视周围的环境，即便途中会从高处落下也要向它靠近。<BR>尽管制作时使用了符文黑曜石，但产物却截然不同。不能用于下界之核的构建。
-Automagy.research_page.MOBLURE.2=事实上就其自身而言，用已知的黑曜石还不能达到你想要的效果。幸运的是，古人们留下了一些可用的工艺品。<BR>要让它生效，你需要将石头作为一根竖直§l黑曜石图腾§r柱（最少使用2块图腾）的一部分来放置。这样一来水平方向范围内的敏感生物就会被其所吸引，竖直的范围由柱子的高度决定。（最大为向上或向下4格）。<BR>水平的范围可以扩大，如果附近有罐装§4Fames§0的话。<BR>用你的§l法杖§r轻击来激活它。
-Automagy.research_page.MOBLURE.3=<BR>不同的生物对塞壬的呼唤反应也不同。大部分会盲目的走向它。其他的如末影人则会陷入混乱，甚至在快要摔落的时候试着逃离，但这也是短暂的。事实上，受其影响的§l末影人§r会§l瞬移得更近§r而不是更远。<BR>部分生物对它完全免疫，包括你的魔像，一些强大的生物，以及头脑简单的史莱姆。<BR>如果一个生物所在的区域内有多个塞壬之饵，它就会转向最强的那一个。图腾柱越高，塞壬之饵就越强。
-Automagy.research_page.MOBLURE.4=将强度使用得巧妙的话，也能让生物按你所想的路线被吸引而来。<BR>塞壬之饵不会永久的吸引生物的注意力。如果一段时间内它无法接近石头，那么效果就会消失，再次吸引该生物就又要消耗一些时间了。最后，忙于战斗的生物能摆脱它的蛊惑。
+Automagy.research_text.MOBLURE=炽热渴望
+Automagy.research_page.MOBLURE.1=在研究配合下界灵核使用的符文时，灌注火要素的水晶之脑的另一项特性也随之浮出水面。当它的能量投射向周围生物的心智时，便能向其灌输某种强烈的情绪。<BR>凭借这一发现，你造出了一种能将附近生物吸引过来的装置。它所灌注的敬畏与狂热会蒙蔽这些生物的感官，令它们对周遭的一切视而不见，即便前方是万丈深渊也照样义无反顾。<BR>尽管制作过程用到了符文黑曜石，但成品在性质上却截然不同，
+Automagy.research_page.MOBLURE.2=无法作为下界灵核结构的一部分使用。事实上，单靠你迄今为止处理过的任何黑曜石，都远远达不到此处所需的水准。所幸，先古之民在世间留下了他们的一些手艺。<BR>要使该装置运转，必须将诱饵作为垂直排列的§l黑曜石图腾§r柱（至少两格高）的一部分进行放置。它能影响相当广阔的水平区域内的易感生物，但垂直生效范围仅与整座图腾柱的高度一致（上下最多各延伸 4 格）。<BR>若在附近摆放一罐§4Fames§0源质，水平覆盖范围还能大幅扩大。用§l法杖§r轻击诱饵即可
+Automagy.research_page.MOBLURE.3=开启或关闭它。<BR>不同生物对塞壬呼唤的反应各不相同。许多生物会只是盲目地朝它走去；而另一些生物（例如末影人）则显得有些困惑，甚至在靠近悬崖边缘时试图挣扎逃离，但这种挣扎转瞬即逝。事实上，受其蛊惑的§l末影人§r会发现自己非但没有逃远，反而§l瞬移得更近了§r。<BR>少数生物对此完全免疫，包括你的魔像、某些强大的存在，以及头脑简单的史莱姆。<BR>若某只生物同时处于多个诱饵的范围内，诱惑力最强的那个便会成为它的
+Automagy.research_page.MOBLURE.4=首要目标。图腾柱越高，诱惑力就越强。巧妙搭配不同强度的诱饵，便能引导生物沿着复杂曲折的路径行进。<BR>诱饵并不会无限期地牵制住生物的注意力。如果某只生物在一段时间内始终无法靠近诱饵，魅惑效果便可能消退，且需要间隔一段时间才能再次对该个体生效（不过它仍可能被范围内的其他诱饵吸引）。最后，正处于战斗状态的生物往往能够挣脱这股呼唤。
 
 Automagy.research_name.DIMENSIONLURE=维度诱饵
-Automagy.research_text.DIMENSIONLURE=来自远方的呼唤
-Automagy.research_page.DIMENSIONLURE.1=下界之核与塞壬之饵的共性是你发现两者可以共同运行。经过对塞壬之饵和下界反应堆结构的调整，你就能让其生成生物而不是方块。<BR>The §l维度诱饵§r会探入下界那些无人所知的角落寻找目标，开启跨越空间的裂痕并吸引那里的生物们。为了实现这个过程，下界之核与维度诱饵都需要消耗相当量的源质。下界之核所需的§cIgnis§0 Centi-Vis也会增加。<BR>需求的源质类型取决于目标生物，
-Automagy.research_page.DIMENSIONLURE.2=倘若不指定目标，就只会随机吸引生物而来。（简单来说就是所用的诱饵必须为生物量身定做）<BR>生物类型通过在下界之核结构中放入基础符文黑曜石以及对应生物的特殊符文黑曜石来确定。可使用多种类型的生物指定符文，但需要§l至少四个§r该种类型的符文。你不能将生物指定符文与方块指定符文装在同一个结构内。<BR>维度诱饵方块必须放在下界之核下方6~8格，中间不能有固体方块阻隔。周围还需要放置一圈基础的符文黑曜石，
-Automagy.research_page.DIMENSIONLURE.3=如前一页所示的那样。生成的生物会出项在该平台与下界之核的结构之间。<BR>搭建完毕后，先用法杖右击饵石，之后再右击下界之核就会开始吸引生物出现。<LINE>不幸的是，该过程不是那么稳定。有几率产生各种负面效果，甚至会影响到召唤的生物。为了解决这个问题，你可以在圆的四个角上放置§l黑曜石图腾§r柱。柱子越高，越稳定。
-Automagy.research_page.DIMENSIONLURE.4=（每个柱子做多四格高。）为了起到最好的效果，四根柱子要高度相同。<BR>在柱顶或下界之核结构的四臂下方放上§l闪耀之光§r也能提升稳定性。<IMG>automagy:textures/gui/dimensional-lure.png:0:0:255:235:.5</IMG>
-Automagy.research_page.DIMENSIONLURE.5=§l   §n符文黑曜石（烈焰人）§r<BR>既然灰烬之心已经注入了下界之核，那么或许最容易吸引的就是烈焰人了。事实上，有时候也会§o制造§r出额外的烈焰人(无消耗那种情况下也会有些不稳定。<BR>下界之核与维度诱饵都会消耗源质，具体信息如下。<BR>§l下界之核§r - 每次生成消耗： %s。<BR>§l维度诱饵§r - 每%s次生成消耗： %s。<BR>§l不稳定性§r： §9微量§0。
-Automagy.research_page.DIMENSIONLURE.6=<LINE>你确信自己还能做出其他一些符文黑曜石来吸引下界的各种生物。这只需要一点点的研究即可。<BR>用你的奇术测量仪扫描目标生物，然后在战斗中将其击败。你应该就会知道你所要了解的。<LINE>
+Automagy.research_text.DIMENSIONLURE=来自彼端的呼唤
+Automagy.research_page.DIMENSIONLURE.1=下界灵核与塞壬之饵之间的共通特性让你产生了一个设想：两者或许能够协同运作。只需对诱饵略作改造，并对下界灵核的结构稍加调整，你便应当能具现出活物而非方块。<BR>§l维度诱饵§r会探查下界的未知角落以搜寻目标，开启微小的裂隙并将生物引诱过来。要实现这一过程，下界灵核与诱饵双方都必须消耗相当可观的源质，下界灵核对§cIgnis§0 Centi-Vis的需求量也会随之上升。<BR>所需源质的种类取决于
+Automagy.research_page.DIMENSIONLURE.2=锁定的目标生物，且必须明确指定特定生物，而不能只是随机盲目地向外拉扯。（毕竟，诱饵必须投其所好、因物制宜。）<BR>目标生物的种类取决于你将下界灵核结构中的基础符文黑曜石替换成了哪种对应的专精符文。结构中可以混用多种生物指定符文，但总计§l至少需要四块§r（任意类型均可）。你不能在同一结构中混用生物指定符文与方块指定符文。<BR>维度诱饵方块必须放置在下界灵核正下方6至10格之间，且两者之间不能有任何固体方块阻挡。诱饵周围还必须
+Automagy.research_page.DIMENSIONLURE.3=按照前一页的图示围上一圈基础符文黑曜石。具现出的生物将会出现在这座平台与上方结构之间的空域内。<BR>结构搭建妥当后，先用法杖轻击维度诱饵将其激活，再轻击下界灵核方块，即可开始引诱生物。<LINE>遗憾的是，这一过程并非绝对稳定。在召唤出生物的同时（甚至取而代之），有几率触发各种负面反噬效果。为了抑制这种不稳定性，可以在圆环四周的四个角落竖起§l黑曜石图腾§r柱。图腾柱越高，提供的稳定性就
+Automagy.research_page.DIMENSIONLURE.4=越强（每根图腾柱最多叠放四块图腾方块）。为达到最佳稳定效果，需让四根图腾柱保持相同高度。<BR>在图腾柱顶端放置§l闪耀之光§r，或在下界灵核结构四条臂膀的任意下方放置闪耀之光，同样能够提升稳定性。<IMG>automagy:textures/gui/dimensional-lure.png:0:0:255:235:.5</IMG>
+Automagy.research_page.DIMENSIONLURE.5=§l   §n符文黑曜石（烈焰人）§r<BR>由于下界灵核中灌注了一枚余烬之心，烈焰人或许是最容易引诱的目标。事实上，有时甚至会无端§o凭空造出§r一只额外的烈焰人（且不消耗任何额外资源），不过一旦发生这种情况，不稳定性便会急剧飙升。<BR>下界灵核与维度诱饵均会消耗源质，具体消耗如下所示。<BR>§l下界灵核§r - 每次具现消耗：%s。<BR>§l诱饵§r - 每 %s 次具现消耗：%s。<BR>§l不稳定性§r：§9轻微§0。
+Automagy.research_page.DIMENSIONLURE.6=<LINE>你确信自己还能为下界的许多其他生物研发出对应的符文黑曜石变体，这只需要一点点实地考察即可。用你随身携带的奇术测量仪扫描目标生物，随后在战斗中将其击败——只要这世上真有门道可循，这番功夫便定能为你揭示所需的奥秘。<LINE>
 
 Automagy.research_name.NETHERRUNE_ZOMBIE=符文黑曜石：僵尸
-Automagy.research_text.NETHERRUNE_ZOMBIE=我喜欢金子！
-Automagy.research_page.NETHERRUNE_ZOMBIE.1=僵尸猪人不愧为一群头脑简单的生物。从裂痕中吸引他们只需要一些闪光的东西和多汁的大脑……<BR>不过你要小心：尽管它们十分愚钝，但也可能会发现自己被愚弄了然后变得非常，非常生气。<BR>§l下界之核§r - 每次生成消耗： %s。<BR>§l维度诱饵§r - 每%s次生成消耗： %s。<BR>§l不稳定性§r： §9微量§0。
+Automagy.research_text.NETHERRUNE_ZOMBIE=哇哦，亮闪闪的！
+Automagy.research_page.NETHERRUNE_ZOMBIE.1=僵尸猪人是一群相当迟钝的家伙。想把它们引诱穿过裂隙，只需许以亮闪闪的玩意儿和鲜嫩多汁的脑子便足够了。<BR>不过可要小心：尽管它们头脑简单，但偶尔还是会有那么一两只反应过来自己受了骗，继而变得暴跳如雷。<BR>§l下界灵核§r - 每次具现消耗：%s。<BR>§l诱饵§r - 每 %s 次具现消耗：%s。<BR>§l不稳定性§r：§9轻微§0。
 
 Automagy.research_name.NETHERRUNE_GHAST=符文黑曜石：恶魂
-Automagy.research_text.NETHERRUNE_GHAST=将他们从痛苦中解放
-Automagy.research_page.NETHERRUNE_GHAST.1=谈到恶魂就不得不想到两个问题： 首先，它们很冷淡，难以被吸引。其次让它们通过的裂痕必须很大才行。所需的源质类型截然不同，召唤的过程也不会像平常那样稳定。<BR>此外，还是由于它们的体型，整个结构的构造也有特别的需求。下界之核与维度诱饵之间的距离必须至少8格（而不是平常的6格）。
-Automagy.research_page.NETHERRUNE_GHAST.2=§l下界之核§r - 每次生成消耗： %s。<BR>§l维度诱饵§r - 每%s次生成消耗： %s。<BR>§l不稳定性§r： §5高§0。
+Automagy.research_text.NETHERRUNE_GHAST=助它们早日解脱
+Automagy.research_page.NETHERRUNE_GHAST.1=要对付恶魂有两大难题：其一，它们对世事漠不关心，很难将其引诱穿过裂隙；其二，供它们通过的裂隙必须足够庞大。归根结底，这意味着所用的源质必须相当专精，且整个过程的稳定性远低于寻常水平。<BR>此外，同样出于它们庞大的体型，维度诱饵的结构也有特别的需求：下界灵核与诱饵之间的距离必须至少为八格（而非通常的六格）。
+Automagy.research_page.NETHERRUNE_GHAST.2=§l下界灵核§r - 每次具现消耗：%s。<BR>§l诱饵§r - 每 %s 次具现消耗：%s。<BR>§l不稳定性§r：§5高§0。
 
 Automagy.research_name.NETHERRUNE_SKELETON=符文黑曜石：骷髅
 Automagy.research_text.NETHERRUNE_SKELETON=血与骨。除去血。
-Automagy.research_page.NETHERRUNE_SKELETON.1=凋灵骷髅常见于下界那奇术的堡垒之中，因此要掌握这个符文不仅需要找到骷髅还需要找到它们的堡垒。<BR>不幸的是，这些骷髅和堡垒直接的联系也会产生一些干扰，使得召唤更加不稳定。<BR>§l下界之核§r - 每次生成消耗： %s。<BR>§l维度诱饵§r - 每%s次生成消耗： %s。<BR>§l不稳定性§r： §5适量§0。
+Automagy.research_page.NETHERRUNE_SKELETON.1=由于凋灵骷髅主要出没于下界那神秘的要塞之中，因此将这枚符文的感应目标同时锁定在骷髅本身及其要塞上，似乎是最佳之选。<BR>遗憾的是，这些骷髅与下界要塞之间的紧密联系也会引发些许干扰，从而降低了整个过程的稳定性。<BR>§l下界灵核§r - 每次具现消耗：%s。<BR>§l诱饵§r - 每 %s 次具现消耗：%s。<BR>§l不稳定性§r：§5中度§0。
 
 Automagy.research_name.NETHERRUNE_SLIME=符文黑曜石：史莱姆
-Automagy.research_text.NETHERRUNE_SLIME=就像一个凝胶块但是带有酸性，还有一些火的特性。
-Automagy.research_page.NETHERRUNE_SLIME.1=能吸引岩浆怪的东西除了食物就是它们的同类了。<BR>§l下界之核§r - 每次生成消耗： %s。<BR>§l维度诱饵§r - 每%s次生成消耗： %s。<BR>§l不稳定性§r： §9微量§0。
+Automagy.research_text.NETHERRUNE_SLIME=好似凝胶方块，只是酸性弱些，火气旺些
+Automagy.research_page.NETHERRUNE_SLIME.1=唯一能吸引岩浆怪的东西，似乎就只有食物以及它们的同类了。<BR>§l下界灵核§r - 每次具现消耗：%s。<BR>§l诱饵§r - 每 %s 次具现消耗：%s。<BR>§l不稳定性§r：§9轻微§0。
 
 Automagy.research_name.NETHERRUNE_BAT=符文黑曜石：蝙蝠
-Automagy.research_text.NETHERRUNE_BAT=爆炸即艺术
-Automagy.research_page.NETHERRUNE_BAT.1=炎蝠那自我毁灭的天性使得它十分容易被吸引。只需要提供一个类似人类的目标即可。<BR>§l下界之核§r - 每次生成消耗： %s。<BR>§l维度诱饵§r - 每%s次生成消耗： %s。<BR>§l不稳定性§r： §9微量§0。
+Automagy.research_text.NETHERRUNE_BAT=脾气火爆
+Automagy.research_page.NETHERRUNE_BAT.1=火蝠那种极具攻击性的自杀式本性让它们极易上钩。只需在它们面前摆出一个看似人类目标的诱饵即可。<BR>§l下界灵核§r - 每次具现消耗：%s。<BR>§l诱饵§r - 每 %s 次具现消耗：%s。<BR>§l不稳定性§r：§9轻微§0。
 
 Automagy.research_name.NETHERRUNE_WISP=符文黑曜石：游灵
-Automagy.research_text.NETHERRUNE_WISP=火之化身
-Automagy.research_page.NETHERRUNE_WISP.1=尽管你已在下界发现了多种游灵，但其中大多数都无法撑过次元诱饵制造的裂隙之旅。它们的魔法能量会以某种方式相互作用，导致双方直接消散。不过，你发现了一种常见游灵的近亲，它已更具地狱般的特质。<BR>凭借你的装置与其故乡领域的联系，再加上这些狱火游灵比同类更坚韧，你应该能够召唤它们——但你需要非常稳定的装置配置才能高效地做到这一点。
-Automagy.research_page.NETHERRUNE_WISP.2=§l下界之核§r - 每次生成消耗： %s。<BR>§l维度诱饵§r - 每%s次生成消耗： %s。<BR>§l不稳定性§r： §4危险§0。
+Automagy.research_text.NETHERRUNE_WISP=烈火化身
+Automagy.research_page.NETHERRUNE_WISP.1=尽管你在下界见过形形色色的游灵，但它们中的绝大多数都无法在穿过维度诱饵开启的裂隙时存活下来。它们体内的魔法能量会以某种方式与裂隙产生排斥，导致两者双双消散。不过，你发现了一种普通游灵的近亲，它们染上了更为浓烈的地狱气息。<BR>凭借你的装置与它们故土界域的深厚渊源，再加上这些狱火游灵比它们的远亲更为坚韧，你应当能够将它们具现出来。但你必须搭建一座极为稳固的仪式结构，方能高效运作。
+Automagy.research_page.NETHERRUNE_WISP.2=§l下界灵核§r - 每次具现消耗：%s。<BR>§l诱饵§r - 每 %s 次具现消耗：%s。<BR>§l不稳定性§r：§4危险§0。
 
 Automagy.research_name.FOCUSCRAFTING=法杖核心：合成
-Automagy.research_text.FOCUSCRAFTING=把它们放到一起
-Automagy.research_page.FOCUSCRAFTING.1=不管你离家多远，合成的需求总是没完没了。油的合成还需要你到处都带着工作台，现在你找到了更简便的解决方法。<BR>这个法杖核心能用于制造奥术工作台所能合成的一切物品（不管是普通合成还是奥术合成）。安装核心的法杖将会提供合成所需的Vis。<BR>你只要装好核心再用法杖右击即可开始合成。如果装着核心的法杖在工具栏里，你也可以按'%s'键来打开合成。
-Automagy.research_page.FOCUSCRAFTING.2=当你打开合成栏的时候会消耗少量Vis，每次合成奥术物品的时候也会消耗一些。（普通合成的物品不需要额外的Vis。）
-Automagy.research_page.FOCUSCRAFTING.STAFF=§l        §n魔杖§r<BR>尽管这个核心也能装在魔力手杖上面，但这类工具显然不适合奥术合成的精密工作。但它仍能进行普通的合成。
+Automagy.research_text.FOCUSCRAFTING=随手拼装
+Automagy.research_page.FOCUSCRAFTING.1=无论你离家多远，合成的需求似乎永无止境。尽管有些人可能会选择走到哪儿都背着一张工作台，但你找到了一种更为优雅的解决方案。<BR>这枚法杖核心可以用来制作任何你能在奥术工作台上组装的物品（包括常规物品与魔法物品）。法杖将会提供配方所需的Vis。<BR>要开始合成，只需装备该核心并手持法杖右键点击即可。或者，当安装了此核心的法杖位于你的快捷栏中时，直接按下“%s”键也能打开合成。
+Automagy.research_page.FOCUSCRAFTING.2=每次打开合成方格以及合成奥术物品时，都会消耗少量Vis。（常规物品则无需消耗额外的Vis。）
+Automagy.research_page.FOCUSCRAFTING.STAFF=§l        §n魔法手杖§r<BR>虽然这枚核心可以装在魔法手杖上，但这种法具依然不适合进行制作奇术物品所需的精细作业。不过，它在拼装其他常规物品时仍能派上用场。
 
-Automagy.research_name.FOCUSCRAFTING_UPGRADE=核心升级
-Automagy.research_text.FOCUSCRAFTING_UPGRADE=如此方便
-Automagy.research_page.FOCUSCRAFTING_UPGRADE.1=有了核心调制台，现在你能拓展合成核心的能力了。<BR>§l无偿：§r 这项升级使得核心的基本运行不消耗Vis。（打开合成栏以及合成物品时都不会消耗额外的魔力。）<BR>§l储存：§r 在使用这种升级的核心合成之后，合成栏内留下的任何物品都会被储存在与核心相连的异次元中。<BR>§l置换：§r 有此项升级的核心在使用者需要时会自动装上法杖。无论核心是在背包还是手袋中都可以生效。
-Automagy.research_page.FOCUSCRAFTING_UPGRADE.2=（只要按下核心所对应的键位就可以自动安装。）
+Automagy.research_name.FOCUSCRAFTING_UPGRADE=合成核心升级
+Automagy.research_text.FOCUSCRAFTING_UPGRADE=真是方便
+Automagy.research_page.FOCUSCRAFTING_UPGRADE.1=借助你新掌握的核心调制台，你可以大幅提升合成核心的实用性。<BR>§l无偿：§r此升级使核心的基础操作不再消耗Vis（打开合成方格完全免费，且合成物品时仅需支付配方原本的Vis消耗）。<BR>§l储存：§r使用附带此升级的核心完成合成后，留在合成方格中的任何物品都会被储存在与该核心相连的异次元空间内。<BR>§l置换：§r附带此升级的核心在受到持有者呼唤时，会立刻自动安装到法杖上。该核心可以从
+Automagy.research_page.FOCUSCRAFTING_UPGRADE.2=物品栏中的任何位置，或是随身携带、佩戴的核心手袋中被召唤出来。（呼唤方式与使用该核心开始合成的快捷键相同。）
 
-Automagy.research_name.VISHROOMSOUP=Vis菇汤
-Automagy.research_text.VISHROOMSOUP=我要疯了
-Automagy.research_page.VISHROOMSOUP.1=Vis菇真是种奇怪的小东西。它们生于魔法所滋养的土地，你觉得将其用在奇术方面能大有作为，但它的寄生性却阻碍了你的研究。仅仅是碰到就要恶心好一阵子。如果食用的话- 好吧，应该没人会蠢到那么做的吧。<BR>不过你还是作死尝试了一下。<BR>§lVis菇汤§r，就如你给它起的名字，难以将其作为食物来对待，但它除了会产生诸多副作用，也能让你觉得神志清晰。但你还不是太确定，不管怎样你认为这次实验有所收获了。
-Automagy.research_page.VISHROOMSOUP.2=品尝了成功的喜悦后，你决心继续研究其他物体与你的创造物接触会发生的反应。看来先前所加的蘑菇只是为了让你忍受这种混合物。通过将Vis菇汤装入更大的容器中（比如§l渴饮储罐§r），然后就可以用桶取出“汤”以备他用。<BR>关于这种流体的许多特性尚未知晓，但你注意到了浓缩的这部分（流体源方块）会生成菌丝并在你浸入其中时极大地增强你所听见的私语。
-Automagy.research_page.VISHROOMSOUP.3=<BR>没错。浸泡在汤里。喝着有毒的汤，吃着僵尸之脑。不管看起来多么古怪，但是效果奇特！让他们笑去，你知道你才是会笑到最后的那一个。
+Automagy.research_name.VISHROOMSOUP=Vis菇奇谭
+Automagy.research_text.VISHROOMSOUP=这简直让我发疯
+Automagy.research_page.VISHROOMSOUP.1=Vis菇是种古怪的小东西。鉴于它们生长在魔法四溢的环境中，你原以为它们在奇术领域定有许多妙用，可它们那寄生的本性似乎成了阻碍。光是靠近一株Vis菇就足以让你染上恶疾，至于吃下一株——嗯，这听起来简直愚蠢透顶。<BR>可你还是吃了。<BR>正如你所命名的那样，§lVis菇汤§r作为食物实在令人作呕，但尽管它副作用重重，你却觉得它帮你敞开了心智。具体是以何种方式敞开的，你并不完全确定，但你确信自己的实验正在结出硕果。
+Automagy.research_page.VISHROOMSOUP.2=尝到了甜头之后，你决定看看当其他事物接触到你的造物时会产生什么效果。事实证明，你最初仅仅为了让自己能咽下这玩意儿而掺入的其他蘑菇，竟是整道配方的关键所在，它们维持着这份混合物的稳定（至少是相对稳定）。将Vis菇汤倒入大型容器中（例如§l渴饮储罐§r）静置片刻后，你便能舀出一桶用途远不止于食用的“浓汤”。<BR>这种液体的许多特性目前尚不明确，但初步观察表明，高浓度的液体（流体源方块）会催生菌类，并在你浸泡其中时大幅增强你从
+Automagy.research_page.VISHROOMSOUP.3=彼端接收到的低语。没错，就是浸泡。泡在汤里。一边泡着，一边干着吞食剧毒炖汤、啃食僵尸大脑之类的勾当。嘿，管它怪不怪癖呢，管用就行！随那些旁人去嘲笑吧，你心里清楚，笑到最后的必定是你。
 
 Automagy.research_name.ALCHEMYBOILER=炼金锅炉
-Automagy.research_text.ALCHEMYBOILER=冒泡……
-Automagy.research_page.ALCHEMYBOILER.1=在源质蒸馏方面的成功让你决心进一步拓展分解物质的方式。§l炼金锅炉§r的工作原理和炼金炉类似，但它所分解不是物品而是流体。<BR>使用桶或自动化设施（比如魔像）来输入或抽取流体。<BR>加速炼金炉工作的方法也能用于炼金锅炉（如风箱）。<BR>注意锅炉被破坏时其中的流体也会损失。
+Automagy.research_text.ALCHEMYBOILER=沸腾上涌
+Automagy.research_page.ALCHEMYBOILER.1=你在源质蒸馏上已经取得了如此多的成功，于是决定进一步拓展分解物质的方法。§l炼金锅炉§r的工作方式与炼金炉大致相同，只不过处理的是液体而非物品。<BR>可用桶添加（或移除）液体，也可通过自动化手段（例如某些魔像）进行。<BR>能加快炼金炉运行的那些东西同样有助于锅炉运作（例如源动之焰）。<BR>注意，破坏锅炉会销毁其中储存的所有液体。
 
 Automagy.research_name.ENCHANT_FISHING=钓鱼魔咒
 Automagy.research_text.ENCHANT_FISHING=充满了鱼腥味
@@ -501,8 +501,8 @@ Automagy.research_page.XPSTONE.2=遗忘之石便会开始反向工作，从灵�
 Automagy.research_page.XPSTONE.3=方便的容器中。如果将一个空的、未标记的§l结界罐子§r放在石头下方（一两格之内——再往下流体就会失去效能），“附魔师浓缩液”就会滴入其中。随后这个罐子可以安全地转移到别处，或用§l安瓿§r盛取以供饮用。<BR>但请注意，除非有固体方块阻挡，否则即使没有罐子接取，液体也会缓慢从灵魂之石中滴落。不用说，这相当浪费。<BR>注意，正下方放置的物品格栅在打开时会让浓缩液通过。它或活塞（举个例子）之类的装置可以帮助控制附魔师浓缩液何时从石头中落下。
 Automagy.research_page.XPSTONE.4=可以用比较器查看灵魂之石的填充程度。读取与灵魂之石相连的遗忘之石时，比较器会评估整个结构的容量，而不仅仅是罐中之脑的容量。（如果你只想读取罐中之脑的容量，可以将比较器直接指向它。）<BR>§l玻璃瓶§r也可以从罐子中装取液体，但它们无法保持液体的稳定性和密度，这意味着它们不仅容量少得多，在饮用时也不安全。此外，安瓿可以用来给罐子补充液体，但玻璃瓶不行，因为液体已经不再完全相同。
 
-Automagy.research_name.ADVNODEJAR=高级装罐
-Automagy.research_text.ADVNODEJAR=仔细想想，两者貌似越来越违和
+Automagy.research_name.ADVNODEJAR=高级节点装罐
+Automagy.research_text.ADVNODEJAR=既折腾又稳妥
 Automagy.research_page.ADVNODEJAR.1=你终于找到了一种在不损伤节点的情况下将其装罐的方法。利用你在结界魔法上的突破，你可以构建出极其稳定的罐体结构，使该过程产生的正常压力降至最低，从而确保节点在整个过程中毫发无损。<BR>像往常一样在节点周围搭建结构，但将普通玻璃替换为结界玻璃，将木台阶替换为银树原木。接着，使用§l结界核心§r来§l保护原木§r。<BR>最后，用未装备核心的法杖（或类似工具）右键点击其中一根被保护的原木。
 Automagy.research_page.ADVNODEJAR.2=如果你拥有足够的Vis，节点将立即被装罐，安然无恙。
 
@@ -513,77 +513,77 @@ Automagy.research_page.MIRRORINPUT.2=且目标镜子也已正确与另一面镜�
 Automagy.research_page.MIRRORINPUT.3=拦截流光在虚空中可能走过的任何混乱路径。<BR>汇流圆盘初始的制作成本相当高，但只要有了一个，再制作后续圆盘就相对容易了。因此，建议始终留一个在手里备用。
 
 Automagy.research_name.MIRRORMULTIDEST=分发魔镜
-Automagy.research_text.MIRRORMULTIDEST=定向投递
-Automagy.research_page.MIRRORMULTIDEST.1=到目前为止，将多个申请台与单个库存连接起来的效用有限。所申请的物品与任何特定的申请台无关，更不用说专门用于配送给它们了。现在你已经找到了一种方法来利用魔镜之间的跨维细流，是时候改变了。<BR>如果你的配送魔像被设置为在连接的§l分发魔镜§r（直接或间接）中丢下物品，并且此魔镜与魔像指示器连接到相同的库存核心，那么魔镜可以将物品传送至靠近申请台的另一魔镜。<BR>用你的法杖右击以连接分发魔镜与库存核心。
-Automagy.research_page.MIRRORMULTIDEST.2=在库存核心附近放置秩序魔晶簇可以拓展最大有效范围。每个分发魔镜必须安装§l记忆方块§r。（查阅“供与求”以了解如何做到这一点。）<BR>魔镜连接后，你必须使用申请台GUI中的 “魔镜” 按钮以指定每个申请台的目标魔镜。标准魔镜或聚合魔镜都可以作为申请台的输出位置。<BR>请注意，发送到分发魔镜并且未指定目的地的物品将被分发魔镜拒绝并吐出，所以请确保所有的申请台都有指定的输出魔镜。(你可能还需要一个故障保护装置来
-Automagy.research_page.MIRRORMULTIDEST.3=拾取掉落物品并将它们带到默认目的地或将它们丢弃。)
+Automagy.research_text.MIRRORMULTIDEST=精准直达
+Automagy.research_page.MIRRORMULTIDEST.1=在此之前，将多本征用魔典连接到同一座万象库藏的实用性十分有限。所请求的物品并不会与任何特定的魔典建立关联，更谈不上指定专程送往哪一本了。不过，既然你已经找到了利用魔镜跨维度传输流的方法，这一切即将彻底改变。<BR>如果你的配送魔像被设定为将物品（直接或间接地）投递至一面§l分发魔镜§r中，且该魔镜与它们的魔像督工台绑定在同一个万象库藏核心上，那么这面镜子便能将物品直接传送至发起请求的征用魔典附近的那面魔镜里。要将分发魔镜绑定至万象库藏核心，只需手持法杖右键点击该魔镜即可。
+Automagy.research_page.MIRRORMULTIDEST.2=分发魔镜与核心之间允许的最大连接距离，同样会随着核心附近秩序魔晶簇的数量而增加。每面分发魔镜都必须配备一个§l记忆方块§r。（具体安装方式请参阅“供需调配”条目。）<BR>魔镜绑定完成后，你还必须通过征用魔典界面中的“魔镜”按钮，为每本魔典指定各自的目标接收魔镜。标准的魔镜或聚合魔镜均可用作魔典的输出接收点。<BR>请注意，任何被送入分发魔镜、却未标记明确去向的物品，都会被分发魔镜拒收并吐出，因此务必确保所有征用魔典都已设好输出魔镜。（你或许还想布置一道保险措施，用来
+Automagy.research_page.MIRRORMULTIDEST.3=捡起这些散落的物品，并将它们送往默认目的地或重新收纳回库。）
 
 # Chat messages
 Automagy.chat.newVersionAvailable=自动化魔法v%s现已发布。（当前使用的是v%s。）
-Automagy.chat.newVersionLink=["点此 [",{"text":"link","color":"green","hoverEvent":{"action":"show_text","value":{"text":"Click to go to Automagy's webpage","color":"green"}},"clickEvent":{"action":"open_url","value":"http://everburningtorch.com/minecraft/automagy/"}},"] 查看详情和下载."]
-Automagy.chat.redcrystalDim.setCap=红石信号强度上限设为 %s.
-Automagy.chat.redcrystalDense.setMin=最小红石信号强度设为 %s.
-Automagy.chat.remoteComparator.itemUnlinked=在放置前你必须先将物品连接至某处.
-Automagy.chat.hourglass.setTimer=沙漏定时设为 %s 秒.
-Automagy.chat.triggerAvariciousResearch=贪婪珍珠粉碎的同时,你的灵感一闪而过!
-Automagy.chat.golemInhibitor.omitMatch=抑制器现在起忽略连接的魔像.
-Automagy.chat.golemInhibitor.exclusiveMatch=抑制器现在起只会作用于连接的魔像.
-Automagy.chat.essentiaLocus.itemUnlinked=在放置前你必须将物品连接至 %s 格内的某处.
-Automagy.chat.essentiaLocus.itemLinkedSelf=你无法将聚核连至其本身.
-Automagy.chat.unseenScribe.outOfRange=连接失败.有效范围内无库存核心.
-Automagy.chat.unseenScribe.noConnectionsLeft=连接失败.全部连接占用中.
-Automagy.chat.unseenScribe.alreadyLinked=容器记录桌已连接至库存核心(%s,%s,%s)
-Automagy.chat.thaumostaticSpire.setSuction=该侧设为输入%s源质.
-Automagy.chat.nethermind.yTooLow=下界之核不能在这么低的高度被激活.
-Automagy.chat.nethermind.invalidMix=下界之核启动失败.你不能将方块指定符文与生物指定符文混合使用.
-Automagy.chat.nethermind.missingLure=下界之核启动失败.生物指定符文需要一个激活的维度诱饵.
-Automagy.chat.nethermind.missingLureExtraDistance=由于所选符文,下界之核与维度诱饵的距离需要增大.
-Automagy.chat.nethermind.needMoreMobRunes=下界之核启动失败.生物指定符文需要使用至少4个.
-Automagy.chat.inventarium.statusSlots=库存容量: %s/%s.
-Automagy.chat.inventarium.statusScribes= 记录桌: %s/%s.
-Automagy.chat.inventarium.statusNodes= 记录桌: %s/%s.记忆方块: %s/%s.
-Automagy.chat.inventarium.chunkUnloaded=连接的库存核心不可用.(区块未加载.)
-Automagy.chat.golemTaskmaster.alreadyLinked=魔像指示器已连接至库存核心(%s,%s,%s)
-Automagy.chat.golemTaskmaster.noConnectionsLeft=连接失败.所有连接都在使用中.
-Automagy.chat.golemTaskmaster.outOfRange=连接失败.范围内没有库存核心.
-Automagy.chat.reqTome.noConnectionsLeft=连接失败.所有连接都在使用中.
-Automagy.chat.reqTome.outOfRange=连接失败.范围内没有库存核心
-Automagy.chat.reqTome.alreadyLinked=申请台已连接至库存核心(%s,%s,%s)
-Automagy.chat.scribePointer.itemLinkedSelf=你不能将纪录之眼连接到它自身.
-Automagy.chat.scribePointer.itemUnlinked=在安装它之前你必须将其连接到%s格以内的某一位置.
-Automagy.chat.mirrorMultiDest.alreadyLinked=这已经被连接过了.(%s,%s,%s)
-Automagy.chat.mirrorMultiDest.noConnectionsLeft=连接失败.所有连接都在使用中.
-Automagy.chat.mirrorMultiDest.outOfRange=连接失败.范围内没有库存核心.
+Automagy.chat.newVersionLink=["点击",{"text":"[此链接]","color":"aqua","hoverEvent":{"action":"show_text","value":{"text":"点击前往自动化魔法的页面","color":"aqua"}},"clickEvent":{"action":"open_url","value":"http://everburningtorch.com/minecraft/automagy/"}},"以获取更多信息和下载。"]
+Automagy.chat.redcrystalDim.setCap=红石信号强度上限已设为%s。
+Automagy.chat.redcrystalDense.setMin=红石信号强度下限已设为%s。
+Automagy.chat.remoteComparator.itemUnlinked=你必须先将该物品链接到一个位置，才能把它放在这里。
+Automagy.chat.hourglass.setTimer=沙漏计时器已设为%s秒。
+Automagy.chat.triggerAvariciousResearch=贪婪珍珠碎裂之际，你忽然灵光一闪！
+Automagy.chat.golemInhibitor.omitMatch=抑制器现在将忽略已链接的魔像。
+Automagy.chat.golemInhibitor.exclusiveMatch=抑制器现在将仅作用于已链接的魔像。
+Automagy.chat.essentiaLocus.itemUnlinked=在将此物品放置于此处之前，必须先将它链接到%s格内的某个位置。
+Automagy.chat.essentiaLocus.itemLinkedSelf=你不能将聚核指向它自身。
+Automagy.chat.unseenScribe.outOfRange=链接失败。范围内没有万象库藏核心。
+Automagy.chat.unseenScribe.noConnectionsLeft=链接失败。所有连接均已被占用。
+Automagy.chat.unseenScribe.alreadyLinked=该目标已存在链接。(%s, %s, %s)
+Automagy.chat.thaumostaticSpire.setSuction=将此面设为输入%s。
+Automagy.chat.nethermind.yTooLow=下界灵核无法在如此靠近世界底部的位置激活。
+Automagy.chat.nethermind.invalidMix=下界灵核激活失败：不能混用指定方块符文与指定生物符文。
+Automagy.chat.nethermind.missingLure=下界灵核激活失败：使用指定生物符文需要配备一个激活状态的维度诱饵。
+Automagy.chat.nethermind.missingLureExtraDistance=所选的符文要求下界灵核与维度诱饵之间保持更大的间距。
+Automagy.chat.nethermind.needMoreMobRunes=下界灵核激活失败：一旦使用指定生物符文，至少需要放置四块此类符文。
+Automagy.chat.inventarium.statusSlots=万象库藏槽位：%s/%s。
+Automagy.chat.inventarium.statusScribes=抄写员：%s/%s。
+Automagy.chat.inventarium.statusNodes=抄写员：%s/%s。记忆方块：%s/%s。
+Automagy.chat.inventarium.chunkUnloaded=已链接的万象库藏核心不可用。（区块未加载。）
+Automagy.chat.golemTaskmaster.alreadyLinked=该目标已存在链接。(%s, %s, %s)
+Automagy.chat.golemTaskmaster.noConnectionsLeft=链接失败。所有连接均已被占用。
+Automagy.chat.golemTaskmaster.outOfRange=链接失败。范围内没有万象库藏核心。
+Automagy.chat.reqTome.noConnectionsLeft=链接失败。所有连接均已被占用。
+Automagy.chat.reqTome.outOfRange=链接失败。范围内没有万象库藏核心。
+Automagy.chat.reqTome.alreadyLinked=该目标已存在链接。(%s, %s, %s)
+Automagy.chat.scribePointer.itemLinkedSelf=你不能将抄写员之眼指向它自身。
+Automagy.chat.scribePointer.itemUnlinked=在将此物品放置于此处之前，必须先将它链接到%s格内的某个位置。
+Automagy.chat.mirrorMultiDest.alreadyLinked=该目标已存在链接。(%s, %s, %s)
+Automagy.chat.mirrorMultiDest.noConnectionsLeft=链接失败。所有连接均已被占用。
+Automagy.chat.mirrorMultiDest.outOfRange=链接失败。范围内没有万象库藏核心。
 
 # Tooltips
-Automagy.tip.crystalEye.link=目标在 %s,%s,%s 位于 %s
-Automagy.tip.crystalEye.linkDistance=(与你距离 %s)
-Automagy.tip.crystalEntityEye.link=目标为 %s
-Automagy.tip.crystalEntityEye.linkPlayer=目标为 §3人类§7("%s")
-Automagy.tip.crystalEntityEye.desc=实体传感器(眼)
-Automagy.tip.blockEntitySignal.desc=实体传感器(信号)
-Automagy.tip.redcrystalMerc.link=连接至 %s,%s,%s 位于 %s
-Automagy.tip.golemLinker.linkToBlock=连接至 %s
-Automagy.tip.foodstuff.0=这不像是个明智的选择.
+Automagy.tip.crystalEye.link=正在注视%s,%s,%s，位于%s
+Automagy.tip.crystalEye.linkDistance=（距离你%s）
+Automagy.tip.crystalEntityEye.link=正在搜寻%s
+Automagy.tip.crystalEntityEye.linkPlayer=正在搜寻§3人类§7（“%s”）
+Automagy.tip.crystalEntityEye.desc=实体传感器（眼）
+Automagy.tip.blockEntitySignal.desc=实体传感器（信号）
+Automagy.tip.redcrystalMerc.link=已链接至%s,%s,%s，位于%s
+Automagy.tip.golemLinker.linkToBlock=正在连接至%s
+Automagy.tip.foodstuff.0=这似乎并非明智之举。
 Automagy.tip.tankFluidData=%s / %s mB %s
 Automagy.tip.creativeModeOnly=仅限创造模式
-Automagy.tip.creativeTool.0=用法:与魔像合成
+Automagy.tip.creativeTool.0=用法：与魔像合成
 Automagy.tip.enderDisjunction=使附近的末影人发生分体撕裂
-Automagy.tip.focusCrafting.stored1=(装有1组物品)
-Automagy.tip.focusCrafting.stored=(装有%s组物品)
-Automagy.tip.golemWorkbenchUpgrade.0=魔像速度提升合成速度
-Automagy.tip.golemWorkbenchUpgrade.1=额外合成配方
-Automagy.tip.golemWorkbenchUpgrade.3=魔像力量提升合成速度
-Automagy.tip.golemWorkbenchUpgrade.5=通用合成配方
-Automagy.tip.jarXP=%s 级(%s xp)
-Automagy.tip.phialXP=启蒙运动
+Automagy.tip.focusCrafting.stored1=（内含1组物品）
+Automagy.tip.focusCrafting.stored=（内含%s组物品）
+Automagy.tip.golemWorkbenchUpgrade.0=速度强化合成
+Automagy.tip.golemWorkbenchUpgrade.1=额外配方槽位
+Automagy.tip.golemWorkbenchUpgrade.3=力量强化合成
+Automagy.tip.golemWorkbenchUpgrade.5=多用途模糊配方
+Automagy.tip.jarXP=%s级（%s经验）
+Automagy.tip.phialXP=一口启迪琼浆
 
 # GUI
 Automagy.gui.visReader.mode.col=模式
-Automagy.gui.visReader.mode.0=禁用
-Automagy.gui.visReader.mode.1=总计
-Automagy.gui.visReader.mode.2=任意(高)
-Automagy.gui.visReader.mode.3=任意(低)
+Automagy.gui.visReader.mode.0=已禁用
+Automagy.gui.visReader.mode.1=总量
+Automagy.gui.visReader.mode.2=任一（高）
+Automagy.gui.visReader.mode.3=任一（低）
 Automagy.gui.visReader.mode.4=要素计数
 Automagy.gui.visReader.capacity.col=容量
 Automagy.gui.visReader.capacity.auto=自动
@@ -593,98 +593,98 @@ Automagy.gui.visReader.dir.N=北
 Automagy.gui.visReader.dir.E=东
 Automagy.gui.visReader.dir.S=南
 Automagy.gui.visReader.dir.W=西
-Automagy.gui.visReader.dir.D=底
+Automagy.gui.visReader.dir.D=下
 Automagy.gui.visReader.invert=反转
 
-Automagy.gui.hourglassMagic.repeat=循环?
-Automagy.gui.hourglassMagic.signal.name=红石信号:
+Automagy.gui.hourglassMagic.repeat=重复/循环？
+Automagy.gui.hourglassMagic.signal.name=输出信号：
 Automagy.gui.hourglassMagic.signal.0=禁用
 Automagy.gui.hourglassMagic.signal.1=脉冲
 Automagy.gui.hourglassMagic.signal.2=交替
 Automagy.gui.hourglassMagic.signal.3=持续
-Automagy.gui.hourglassMagic.signal.4=反脉冲
-Automagy.gui.hourglassMagic.sandFlip.name=重置时:
+Automagy.gui.hourglassMagic.signal.4=反相脉冲
+Automagy.gui.hourglassMagic.sandFlip.name=重新激活时：
 Automagy.gui.hourglassMagic.sandFlip.0=标准
-Automagy.gui.hourglassMagic.sandFlip.1=沙子移至顶端
-Automagy.gui.hourglassMagic.sandFlip.2=沙子移至底部
-Automagy.gui.hourglassMagic.timer.name=计时:
+Automagy.gui.hourglassMagic.sandFlip.1=将沙移至顶部
+Automagy.gui.hourglassMagic.sandFlip.2=将沙移至底部
+Automagy.gui.hourglassMagic.timer.name=计时器：
 Automagy.gui.hourglassMagic.timer.secondsOne=1秒
 Automagy.gui.hourglassMagic.timer.seconds=%s秒
 Automagy.gui.hourglassMagic.timer.minutes=%s分
 Automagy.gui.hourglassMagic.timer.minutesAndSeconds=%s分%s秒
 Automagy.gui.hourglassMagic.timer.sec=秒
 Automagy.gui.hourglassMagic.timer.min=分
-Automagy.gui.hourglassMagic.timer.tooltip=左击增加.\n右击减少.\n按住Shift时每次增减10.
-Automagy.gui.hourglassMagic.signalReact.name=收到信号时:
+Automagy.gui.hourglassMagic.timer.tooltip=左键点击增加。\n右键点击减少。\n按住Shift每次增减10。
+Automagy.gui.hourglassMagic.signalReact.name=接收信号时：
 Automagy.gui.hourglassMagic.signalReact.0=忽略
 Automagy.gui.hourglassMagic.signalReact.1=翻转沙漏
-Automagy.gui.hourglassMagic.signalReact.2=不计时
-Automagy.gui.hourglassMagic.signalReact.3=才计时
+Automagy.gui.hourglassMagic.signalReact.2=暂停计时
+Automagy.gui.hourglassMagic.signalReact.3=需信号维持计时
 
-Automagy.gui.greedyChest.mode.name=抽取模式:
-Automagy.gui.greedyChest.mode.0=等分新增物
+Automagy.gui.greedyChest.mode.name=窃取模式：
+Automagy.gui.greedyChest.mode.0=均分新增物品
 Automagy.gui.greedyChest.mode.1=维持百分比
-Automagy.gui.greedyChest.mode.2=每种保留
-Automagy.gui.greedyChest.mode.3=每种抽取
-Automagy.gui.greedyChest.dir.name=抽取方向:
+Automagy.gui.greedyChest.mode.2=拿取超出部分
+Automagy.gui.greedyChest.mode.3=维持库存量
+Automagy.gui.greedyChest.dir.name=取物方向：
 Automagy.gui.greedyChest.dir.N=北
 Automagy.gui.greedyChest.dir.E=东
 Automagy.gui.greedyChest.dir.S=南
 Automagy.gui.greedyChest.dir.W=西
-Automagy.gui.greedyChest.dir.D=底
-Automagy.gui.greedyChest.dir.U=顶
+Automagy.gui.greedyChest.dir.D=下
+Automagy.gui.greedyChest.dir.U=上
 Automagy.gui.greedyChest.quantityResult.open=指定数量
-Automagy.gui.greedyChest.quantityResult.override=超出数量
-Automagy.gui.greedyChest.quantityResult.limit=限制存量
-Automagy.gui.greedyChest.quantityResult.leave=将被留下
+Automagy.gui.greedyChest.quantityResult.override=覆盖上方设定值
+Automagy.gui.greedyChest.quantityResult.limit=将限制库存上限
+Automagy.gui.greedyChest.quantityResult.leave=将会被留存下来
 
 Automagy.gui.filter.ignoreQuantity=忽略数量
-Automagy.gui.filter.ignoreMetadata=忽略损伤值
+Automagy.gui.filter.ignoreMetadata=忽略元数据
 Automagy.gui.filter.ignoreNBT=忽略NBT
-Automagy.gui.filter.byName=包含:
-Automagy.gui.filter.textFilterTooltip=用于过滤左侧设置的物品\n你可通过物品名筛选.使用\n星标(*)来在指定位置过滤\n字符.(确保使用*作为开头\n和结束字符除非你只想匹配\n以该文本开头或结尾的名字.)
+Automagy.gui.filter.byName=按名称：
+Automagy.gui.filter.textFilterTooltip=除了通过左侧放置的物品进行过滤\n外，你还可以直接按物品名称进行\n筛选。使用星号（*）可在指定位置\n通配任意字符。（除非你只想匹配以\n该文本开头或结尾的名称，否则请\n务必在首尾两端都加上 * 号。）
 
-Automagy.gui.eagerChest.give=给
-Automagy.gui.eagerChest.take=取
-Automagy.gui.eagerChest.trade=打开时与我交换
-Automagy.gui.eagerChest.quantityResult.giveWhitelist.1=填充访问者背包至
+Automagy.gui.eagerChest.give=交付
+Automagy.gui.eagerChest.take=索取
+Automagy.gui.eagerChest.trade=打开时与我交易
+Automagy.gui.eagerChest.quantityResult.giveWhitelist.1=将访客物品栏补充至
 Automagy.gui.eagerChest.quantityResult.giveWhitelist.2=指定数量
-Automagy.gui.eagerChest.quantityResult.giveBlacklist.1=保留数量
-Automagy.gui.eagerChest.quantityResult.giveBlacklist.2=在箱内
-Automagy.gui.eagerChest.quantityResult.takeWhitelist.1=填充箱子至
+Automagy.gui.eagerChest.quantityResult.giveBlacklist.1=将指定数量留存在
+Automagy.gui.eagerChest.quantityResult.giveBlacklist.2=箱子内部
+Automagy.gui.eagerChest.quantityResult.takeWhitelist.1=将箱子补充至
 Automagy.gui.eagerChest.quantityResult.takeWhitelist.2=指定数量
-Automagy.gui.eagerChest.quantityResult.takeBlacklist.1=保留数量
-Automagy.gui.eagerChest.quantityResult.takeBlacklist.2=来自访问者
+Automagy.gui.eagerChest.quantityResult.takeBlacklist.1=将指定数量留给
+Automagy.gui.eagerChest.quantityResult.takeBlacklist.2=访客本人
 
 Automagy.gui.finicalMaw.quantityResult.open=指定数量
-Automagy.gui.finicalMaw.quantityResult.limit=限制存量
-Automagy.gui.finicalMaw.quantityResult.leave=将被留下
+Automagy.gui.finicalMaw.quantityResult.limit=将限制库存上限
+Automagy.gui.finicalMaw.quantityResult.leave=将会被留存下来
 
 Automagy.gui.entitySignal.includeAdults=包括成年生物
 Automagy.gui.entitySignal.includeChildren=包括幼年生物
-Automagy.gui.entitySignal.players=人类(玩家)
-Automagy.gui.entitySignal.specificPlayer.1=指定玩家名为
-Automagy.gui.entitySignal.specificPlayer.2="%s"
+Automagy.gui.entitySignal.players=人类（玩家）
+Automagy.gui.entitySignal.specificPlayer.1=仅限以下名称的玩家
+Automagy.gui.entitySignal.specificPlayer.2=“%s”
 
 Automagy.gui.tallyBlock.allowPartialMatch=部分匹配
-Automagy.gui.tallyBlock.desc.white=输出红石信号如果目标
-Automagy.gui.tallyBlock.desc.black=输出红石信号除非目标
-Automagy.gui.tallyBlock.desc.all=包含所有指定物品.
-Automagy.gui.tallyBlock.desc.any=包含任意指定物品.
-Automagy.gui.tallyBlock.quantityResult.white=必须匹配或超过指定数量才可计数.
-Automagy.gui.tallyBlock.quantityResult.black=低于指定数量时才可物品计数.
+Automagy.gui.tallyBlock.desc.white=若目标满足以下条件则输出红石信号：
+Automagy.gui.tallyBlock.desc.black=除非目标满足以下条件，否则输出红石信号：
+Automagy.gui.tallyBlock.desc.all=包含全部指定物品。
+Automagy.gui.tallyBlock.desc.any=包含任意指定物品。
+Automagy.gui.tallyBlock.quantityResult.white=物品数量必须等于或超过指定数目。
+Automagy.gui.tallyBlock.quantityResult.black=允许物品数量低于指定数目。
 
 Automagy.gui.autoHandMirror.whitelist.1=要传输的物品
-Automagy.gui.autoHandMirror.whitelist.2=(忽略数量)
-Automagy.gui.autoHandMirror.blacklist.1=传输超出指定
+Automagy.gui.autoHandMirror.whitelist.2=（忽略数量）
+Automagy.gui.autoHandMirror.blacklist.1=传输超过指定
 Automagy.gui.autoHandMirror.blacklist.2=数量的物品
 
-Automagy.gui.scribe.search=搜索...
+Automagy.gui.scribe.search=搜索……
 Automagy.gui.scribe.itemsLocal=本地
-Automagy.gui.scribe.itemsSystem=库存
-Automagy.gui.scribe.sortCount=物品数
+Automagy.gui.scribe.itemsSystem=万象库藏
+Automagy.gui.scribe.sortCount=物品数量
 Automagy.gui.scribe.sortName=名称
-Automagy.gui.scribe.deliver=待定申请
+Automagy.gui.scribe.deliver=待处理请求
 Automagy.gui.scribe.mirrors=魔镜
 
 Automagy.gui.scribeMirror.input=输入
@@ -695,38 +695,38 @@ Automagy.gui.scribeMirror.noMirror=未找到魔镜
 Automagy.gui.scribeMirror.unlinked=未连接魔镜
 
 Automagy.gui.focusCrafting.visLow=Vis不足
-Automagy.gui.focusCrafting.staff.1=手杖：只能合成
-Automagy.gui.focusCrafting.staff.2=普通物品
+Automagy.gui.focusCrafting.staff.1=手杖：仅限
+Automagy.gui.focusCrafting.staff.2=常规合成
 
 Automagy.gui.boiler.liquidQty=%s mB
-Automagy.gui.boiler.cannotProcess=该种流体无法\n被分解为源质
+Automagy.gui.boiler.cannotProcess=该种液体无法\n被分解为源质
 
 # Focus upgrades
 Automagy.focus.upgrade.gratis.name=无偿
-Automagy.focus.upgrade.gratis.text=该升级使核心的基础操作不消耗Vis.(打开合成栏以及合成物品都不会消耗额外的Vis.)
+Automagy.focus.upgrade.gratis.text=此升级使核心的基础操作不再消耗Vis（打开合成方格完全免费，且合成物品时仅需支付配方原本的Vis消耗）。
 Automagy.focus.upgrade.storage.name=储存
-Automagy.focus.upgrade.storage.text=使用该升级的核心合成后,留在合成栏内的一切物品都会被储存在与核心相连的异次元之中.
+Automagy.focus.upgrade.storage.text=使用附带此升级的核心完成合成后，留在合成方格中的任何物品都会被储存在与该核心相连的异次元空间内。
 Automagy.focus.upgrade.transposing.name=置换
-Automagy.focus.upgrade.transposing.text=有此项升级的核心在使用者需要时会自动装上法杖.无论核心是在背包还是手袋中都可以生效.(只要按下核心所对应的键位就可以自动安装.)
+Automagy.focus.upgrade.transposing.text=附带此升级的核心在受到持有者呼唤时，会立刻自动安装到法杖上。该核心可以从物品栏中的任何位置，或是随身携带、佩戴的核心手袋中被召唤出来。（呼唤方式与使用该核心开始合成的快捷键相同。）
 
 # Key bindings
 Automagy.key.focusCrafting=法杖核心：合成
 
 # Miscellaneous
 itemGroup.Automagy=自动化魔法
-wailaTip.redcrystalPower=能量：%s
-wailaTip.redcrystalPowerWithAmp=能量：%s(+%s)
-wailaTip.redcrystalPowerWithCap=能量：%s/%s
-wailaTip.redcrystalPowerMin=[最小 %s]
+wailaTip.redcrystalPower=信号强度：%s
+wailaTip.redcrystalPowerWithAmp=信号强度：%s (+%s)
+wailaTip.redcrystalPowerWithCap=信号强度：%s/%s
+wailaTip.redcrystalPowerMin=[最低 %s]
 wailaTip.hourglassTimerSec=计时：%s秒
 wailaTip.hourglassTimerSecOne=计时：1秒
 wailaTip.hourglassTimerMinSec=计时：%s分%s秒
-wailaTip.hourglassTimerCountdown=         %s:%s 剩余
-wailaTip.golemInhibitorMatchOmit=模式：忽略连接魔像
-wailaTip.golemInhibitorMatchExclusive=模式：仅连接魔像
-wailaTip.golem.linkedBlock=连接至%s于%s
-wailaTip.golem.taskFetch=读取请求的物品中
+wailaTip.hourglassTimerCountdown=         剩余%s:%s
+wailaTip.golemInhibitorMatchOmit=模式：忽略已链接的魔像
+wailaTip.golemInhibitorMatchExclusive=模式：仅已链接的魔像
+wailaTip.golem.linkedBlock=已链接至%s，位于%s
+wailaTip.golem.taskFetch=正在取回请求物品
 # wailaTip.golem.taskFetch.specific=Fetching %s %s
 wailaTip.tankFluidData=%s / %s mB %s
 wailaTip.tankFluidDataEmpty=0 / %s mB
-wailaTip.xp=%s 级(%s xp)
+wailaTip.xp=%s级（%s经验）

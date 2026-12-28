@@ -52,10 +52,10 @@ entity.EMT.shield.name=护盾
 
 #=============Item Names=============
 item.EMT.oreClusterUranium=铀矿簇
-item.EMT.crushedOreAmber.name=粉碎琥珀矿
-item.EMT.purifiedOreAmber.name=纯净的粉碎琥珀矿
-item.EMT.crushedOreCinnabar.name=粉碎朱砂矿
-item.EMT.purifiedOreCinnabar.name=纯净的粉碎朱砂矿
+item.EMT.crushedOreAmber.name=粉碎琥珀矿石
+item.EMT.purifiedOreAmber.name=纯净的粉碎琥珀矿石
+item.EMT.crushedOreCinnabar.name=粉碎朱砂矿石
+item.EMT.purifiedOreCinnabar.name=纯净的粉碎朱砂矿石
 item.EMT.thaumiumPlate.name=奇金板
 item.EMT.lightningSummoner.name=雷电碎片
 item.EMT.featherMesh.name=织羽
@@ -346,7 +346,7 @@ emt.text.Quantum Boots of the Traveller=你利用量子物理学来改良,使得
 
 emt.rsname.Electric Scribing Tools=电子抄写工具
 emt.tag.Electric Scribing Tools=保护墨鱼!
-emt.text.Electric Scribing Tools=你不想再杀墨鱼了.因此你研究出了一种补充书写工具的方法,使得他们不再需要墨水.通过静电和圆珠笔技术你做出了能在内部快速回复墨水的工具,只需要充电就能持续使用.
+emt.text.Electric Scribing Tools=你不想再杀墨鱼了.因此你研究出了一种补充抄写工具的方法,使得他们不再需要墨水.通过静电和圆珠笔技术你做出了能在内部快速回复墨水的工具,只需要充电就能持续使用.
 
 emt.rsname.Etheral Processor=天域加工机
 emt.tag.Etheral Processor=天空如此湛蓝...

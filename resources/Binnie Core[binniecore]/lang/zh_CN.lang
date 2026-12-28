@@ -217,13 +217,13 @@ binniecore.item.container.capsule.resin=树脂胶囊
 binniecore.item.container.capsule.latex=乳胶胶囊
 binniecore.item.container.capsule.turpentine=松节油胶囊
 
-binniecore.item.container.refractory.acid=酸液耐火胶囊
-binniecore.item.container.refractory.poison=毒液耐火胶囊
-binniecore.item.container.refractory.liquidnitrogen=液氮耐火胶囊
-binniecore.item.container.refractory.sap=树液耐火胶囊
-binniecore.item.container.refractory.resin=树脂耐火胶囊
-binniecore.item.container.refractory.latex=乳胶耐火胶囊
-binniecore.item.container.refractory.turpentine=松节油耐火胶囊
+binniecore.item.container.refractory.acid=酸液胶囊
+binniecore.item.container.refractory.poison=毒液胶囊
+binniecore.item.container.refractory.liquidnitrogen=液氮胶囊
+binniecore.item.container.refractory.sap=树液胶囊
+binniecore.item.container.refractory.resin=树脂胶囊
+binniecore.item.container.refractory.latex=乳胶胶囊
+binniecore.item.container.refractory.turpentine=松节油胶囊
 
 binniecore.item.container.can.acid=酸液胶囊
 binniecore.item.container.can.poison=毒液胶囊

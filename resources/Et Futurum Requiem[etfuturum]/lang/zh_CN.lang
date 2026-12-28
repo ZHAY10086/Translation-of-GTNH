@@ -2155,7 +2155,7 @@ tile.etfuturum.deepslate_boron_ore.name=深层硼矿石
 tile.etfuturum.ae2.deepslate_certus_quartz_ore.name=深层定质石英矿石
 tile.etfuturum.ae2.deepslate_charged_certus_quartz_ore.name=深层充能定质石英矿石
 
-tile.etfuturum.draconic.deepslate_draconium_ore.name=深层龙矿
+tile.etfuturum.draconic.deepslate_draconium_ore.name=深层龙素矿石
 
 tile.etfuturum.simpleores.deepslate_adamantium_ore.name=深层精金矿石
 
@@ -2199,9 +2199,9 @@ tile.etfuturum.fiskheroes.deepslate_eternium_ore.name=深层永恒金属矿石
 tile.etfuturum.fiskheroes.eternium_deepslate.name=灌注永恒之深板岩
 
 tile.etfuturum.dbc.deepslate_warenai_ore.name=高强度的深层晶体矿石
-tile.etfuturum.dbc.deepslate_jjay_ore.name=深层J界矿
-tile.etfuturum.dbc.deepslate_dlog_ore.name=深层迪罗格矿
-tile.etfuturum.dbc.deepslate_lehnori_ore.name=深层雷诺沃里矿
+tile.etfuturum.dbc.deepslate_jjay_ore.name=深层J界矿石
+tile.etfuturum.dbc.deepslate_dlog_ore.name=深层迪罗格矿石
+tile.etfuturum.dbc.deepslate_lehnori_ore.name=深层雷诺沃里矿石
 
 tile.etfuturum.dragonquest.deepslate_bakudanisi_ore.name=深层岩石炸弹矿石
 tile.etfuturum.dragonquest.deepslate_hikarinoisi_ore.name=深层光明矿石

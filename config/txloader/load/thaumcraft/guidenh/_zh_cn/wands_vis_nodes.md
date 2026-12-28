@@ -53,7 +53,7 @@ navigation:
 | 2(HV) | 充能合金 | <ItemLink id="dreamcraft:LichBone" showIcon="left" /> | MV |
 | 3(EV) | 振动合金 | <ItemLink id="TwilightForest:item.fieryBlood" showIcon="left" /> | HV |
 | 4(IV) | 钨钢 | <ItemLink id="TwilightForest:item.fieryTears" showIcon="left" /> | EV |
-| 5(LuV) | 末影(TE) | <ItemLink id="TwilightForest:item.carminite" showIcon="left" /> | EV |
+| 5(LuV) | 末影合金 | <ItemLink id="TwilightForest:item.carminite" showIcon="left" /> | EV |
 | 6(ZPM) | 奥利哈钢 | <ItemLink id="TwilightForest:item.carminite" showIcon="left" /> | EV |
 | 7(UV) | 铱锇合金 | <ItemLink id="dreamcraft:SnowQueenBlood" showIcon="left" /> | IV |
 
@@ -279,16 +279,16 @@ NH 的节点记录功能可以帮助管理已经扫描过的节点,默认可用 
 这一方式需要已有 Centi-Vis 来源完成初次充能.可使用现有充能节点,或<ItemLink id="ThaumicHorizons:essentiaDynamo" showIcon="left" />等供能设施.<br>
 源质反应炉通过消耗源质产生 Centi-Vis,而消耗法杖 Vis 的反应炉属于能量转移.
 
-### 充能蜂与节点培育
+### 赋能蜂与节点培育
 
-充能蜂,可以把养蜂用于魔法供能.效果作用在蜂箱的有效工作范围内,会受领地基因与蜂箱倍率影响；应查看蜜蜂实际继承的效果基因.
+赋能蜂,可以把养蜂用于魔法供能.效果作用在蜂箱的有效工作范围内,会受领地基因与蜂箱倍率影响；应查看蜜蜂实际继承的效果基因.
 
 
- - 充能蜂(Empowering):随机增加要素的基础上限与当前储量,也可能加入新的要素
- - 复兴蜂(Rejuvenating) :补满节点已有的 Vis,不靠此效果增加上限
- - 联结蜂(Nexus) :改善质量,可逐级从黯淡升到明亮；也能处理不稳定类型
+ - 赋能蜂(Empowering):随机增加要素的基础上限与当前储量,也可能加入新的要素
+ - 复苏蜂(Rejuvenating) :补满节点已有的 Vis,不靠此效果增加上限
+ - 枢纽蜂(Nexus) :改善质量,可逐级从黯淡升到明亮；也能处理不稳定类型
 
-充能蜂的要素选择随机,联结蜂的质量提升则可与扩容配合,改善后续供能表现.<br>
+赋能蜂的要素选择随机,枢纽蜂的质量提升则可与扩容配合,改善后续供能表现.<br>
 蜜蜂效果需要作用到目标节点,培育也需要持续工作.<br>
 罐中节点可以用于这类培育,但会排除空灵碎片这种人工容器；要对定制节点使用节点蜂,需要先完成封装转换.
 

@@ -327,7 +327,7 @@ ttresearch.page.ENCHANTER.2=这些柱子需要由2至12个黑曜石图腾方块�
 # -- TALISMAN OF WITHHOLD
 ttresearch.name.XP_TALISMAN=留存护身符
 ttresearch.lore.XP_TALISMAN=我要拿走你的“时间”
-ttresearch.page.XP_TALISMAN.0=在得知僵尸之脑能够储存经验后，你制作了一枚模仿这种能力的护身符，不过效果并不完美。<BR><BR>要切换储存经验的能力，需要潜行右键点击护身符。启用后，护身符会吸收附近的所有经验球；当携带有玻璃瓶时，右键点击护身符即可将玻璃瓶变成附魔之瓶，从而把这些经验转化回可用经验。必须将其佩戴在项链栏中才会生效。
+ttresearch.page.XP_TALISMAN.0=在得知僵尸大脑能够储存经验后，你制作了一枚模仿这种能力的护身符，不过效果并不完美。<BR><BR>要切换储存经验的能力，需要潜行右键点击护身符。启用后，护身符会吸收附近的所有经验球；当携带有玻璃瓶时，右键点击护身符即可将玻璃瓶变成附魔之瓶，从而把这些经验转化回可用经验。必须将其佩戴在项链栏中才会生效。
 
 # -- ESSENTIA FUNNEL
 ttresearch.name.FUNNEL=源质漏槽

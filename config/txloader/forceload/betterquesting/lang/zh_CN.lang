@@ -140,7 +140,7 @@ betterquesting.questline.AAAAAAAAAAAAAAAAAAAALA.desc=前人的智慧结晶，汇
 
 # Quest: Automating Power On/Off
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGdg.name=§6§l自动开关机器
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAGdg.desc=当你有了启动时间很长的GT大型锅炉或是大型内燃引擎后，可能就会想通过自动启停节省燃料，因为多余的能量或蒸汽只会白白浪费。另外，你的蒸汽/EU缓存越大，锅炉或引擎的预热时间占比就能越少，效率也会越高。%n%n在控制器上使用机器控制覆盖板可以实现自动化开关。你可以将其放在顶部、底部，或挨着机械方块——它们会传输红石信号。你可以用电烙铁右键点击，消耗细焊锡导线将控制器的红石信号强度设置为“强”。强信号可以穿过单个机械方块，但无法穿过仓室、总线或其他方块。如果你想接收控制器发出的红石信号，而不是用它来控制机器的启停，可以搭配一个设备活跃探测覆盖板使用。%n%n借助机器控制覆盖板，就可以用红石信号控制机器的开关。如果你不想频频使用软锤来手动关闭机器，这个技巧很好用。%n%n实现自动化的最佳方案是使用RS锁存器。其中一个输入端可以开启机器，另一个输入端可以关闭机器。用连接到阀门的比较器来检测多方块蓄水器中的蒸汽储量。将信号反转，这样蒸汽储量低时就会发送信号启动锅炉；蒸汽储量高时则关闭锅炉。试着用较长的红石线来降低信号强度。由于锅炉/涡轮机有预热时间，可以设置为在蒸汽储量为30%%时启用它们，在90%%储量时关闭它们。%n%n相比于常规的红石线，红色合金丝可以使红石信号传递更长的距离，而红石导管可以无限距离传递。还可以用增幅红晶提升信号强度，必要时可以多次中继。%n%n你可以将能量探测覆盖板设置为“常规”“电力缓存（含电池）”模式，监控电池箱中的能量，并用类似的方式开启/关闭发电机。可以使用螺丝刀更改模式。钝化红晶能够只让大于等于设定阈值的红石信号通过，非常适合这一场景。%n%n这里有视频版的教程：[url]https://www.youtube.com/watch?v=jPfnifJEO64[/url]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAGdg.desc=当你有了启动时间很长的GT大型锅炉或是大型内燃引擎后，可能就会想通过自动启停节省燃料，因为多余的能量或蒸汽只会白白浪费。另外，你的蒸汽/EU缓存越大，锅炉或引擎的预热时间占比就能越少，效率也会越高。%n%n在控制器上使用机器控制覆盖板可以实现自动化开关。你可以将其放在顶部、底部，或挨着机械方块——它们会传输红石信号。你可以用电烙铁右键点击，消耗细焊锡导线将控制器的红石信号强度设置为“强”。强信号可以穿过单个机械方块，但无法穿过仓室、总线或其他方块。如果你想接收控制器发出的红石信号，而不是用它来控制机器的启停，可以搭配一个设备活跃探测覆盖板使用。%n%n借助机器控制覆盖板，就可以用红石信号控制机器的开关。如果你不想频频使用软锤来手动关闭机器，这个技巧很好用。%n%n实现自动化的最佳方案是使用RS锁存器。其中一个输入端可以开启机器，另一个输入端可以关闭机器。用连接到阀门的比较器来检测多方块蓄水器中的蒸汽储量。将信号反转，这样蒸汽储量低时就会发送信号启动锅炉；蒸汽储量高时则关闭锅炉。试着用较长的红石线来降低信号强度。由于锅炉/涡轮机有预热时间，可以设置为在蒸汽储量为30%%时启用它们，在90%%储量时关闭它们。%n%n相比于常规的红石线，红色合金丝可以使红石信号传递更长的距离，而红石导管可以无限距离传递。还可以用增幅红晶提升信号强度，必要时可以多次中继。%n%n你可以将能量探测覆盖板设置为“常规”“电力缓存（含电池）”模式，监控电池箱中的能量，并用类似的方式开启/关闭发电机。可以使用螺丝刀更改模式。致密红晶能够只让大于等于设定阈值的红石信号通过，非常适合这一场景。%n%n这里有视频版的教程：[url]https://www.youtube.com/watch?v=jPfnifJEO64[/url]
 
 # Quest: Underground Fluids
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ-w.name=地下的流体
@@ -344,11 +344,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACtQ.name=§a§l从天而降
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACtQ.desc=你可能注意到了随处可见的巨大陨石，或许还想过它们到底有没有用？嗯，它们确实有用，但不是现在。不过现在收集一些，我会先给你点奖励。%n%n在陨石内部，你可以找到一个陨石箱子，其中装了一些处理器印压模板。把它们留好，没有这些东西，你以后可玩不了AE2。不过，等到EV，你也能自己做就是了。再说了，那箱子挺不错的，就算上面有方块也能打开。%n%n要是所有地表的陨石都被洗劫一空了，那就在寻矿魔杖中放入陨石，来寻找地下的陨石。要么就等到能做出陨石罗盘再说。
 
 # Quest: Copper Ore
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADOQ.name=§a§l铜矿
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADOQ.name=§a§l铜矿石
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADOQ.desc=铜矿石可以在Y轴5-60之间找到，以“铜矿石”或者“黄铜矿石”的形式生成。大多数时候，它会与“铁矿石”和“黄铁矿石”伴生在一起。%n%n要查看某种矿石的生成位置，只需在 NEI 中点击对应的原矿，它就会展示更多的详细信息。这个方法对贫瘠矿石也同样适用。
 
 # Quest: Iron Ore
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADOg.name=§a§l铁矿
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADOg.name=§a§l铁矿石
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADOg.desc=有了铁工具，你就能开采主世界的大多数矿石了。铁矿或磁铁矿你多半早就见过了，毕竟这玩意儿到处都是。那么，带些矿石来，把它们烧成铁锭吧。%n%n要查看某种矿石的生成位置，只需在 NEI 中点击对应的原矿，它就会展示更多的详细信息。这个方法对贫瘠矿石也同样适用。
 
 # Quest: Chad - A Better Way to Make Paper
@@ -405,7 +405,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHSA.desc=在这个整合包中，你得�
 
 # Quest: Options For Finding Zinc
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHSg.name=§a§l锌的来源
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHSg.desc=在前期，锌的主要来源是在地表少量生成的锌矿沙砾。%n%n如果你因为世界种子太非，或者服务器太老，找不到锌矿沙砾的话，也可以通过这些方式获得锌：%n%n1. 在主世界中寻找贫瘠锌矿%n2. 在工作台用经验桶合成%n3. 在自动售货机中购买（将在本章节解锁）%n%n[note]等你到达LV阶段之后，就能通过处理多种矿石获得锌，例如锑，闪锌，黝铜或者锡。你还可以通过研磨锌矿沙砾再处理，得到近两倍的锌，所以在那之前，能囤多少就囤多少吧！[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHSg.desc=在前期，锌的主要来源是在地表少量生成的锌沙砾矿石。%n%n如果你因为世界种子太非，或者服务器太老，找不到锌沙砾矿石的话，也可以通过这些方式获得锌：%n%n1. 在主世界中寻找贫瘠锌矿%n2. 在工作台用经验桶合成%n3. 在自动售货机中购买（将在本章节解锁）%n%n[note]等你到达LV阶段之后，就能通过处理多种矿石获得锌，例如锑，闪锌，黝铜或者锡。你还可以通过研磨锌沙砾矿石再处理，得到近两倍的锌，所以在那之前，能囤多少就囤多少吧！[/note]
 
 # Quest: Got a Flat Tire?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJYg.name=§a§l爆胎了？
@@ -991,7 +991,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACHA.desc=将钴黄铜和钻石粉组合�
 
 # Quest: A New Alloy - Cobalt Brass
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACHQ.name=§2§l新合金——钴黄铜
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACHQ.desc=如果你想把钻石块切成板，那就需要一种叫做钴黄铜的新合金。%n%n首先你需要用锌（主世界中仅以贫瘠矿或锌矿沙砾的形式存在，在下界可从闪锌矿中获取，也作为锡或黝铜矿的离心副产物出现）和铜来冶炼黄铜。然后将之与锡、钴粉（钴是多种矿石的副产物，也可以在下界找到，或是使用暮色森林的辉钴矿）混合。%n%n既然你已经一路走到了这里，我们相信你能够借助NEI自行查找所需的矿石。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACHQ.desc=如果你想把钻石块切成板，那就需要一种叫做钴黄铜的新合金。%n%n首先你需要用锌（主世界中仅以贫瘠矿或锌沙砾矿石的形式存在，在下界可从闪锌矿中获取，也作为锡或黝铜矿的离心副产物出现）和铜来冶炼黄铜。然后将之与锡、钴粉（钴是多种矿石的副产物，也可以在下界找到，或是使用暮色森林的辉钴矿）混合。%n%n既然你已经一路走到了这里，我们相信你能够借助NEI自行查找所需的矿石。
 
 # Quest: Electrically Separating Dusts
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACHg.name=§2§l电力分离粉末
@@ -1311,7 +1311,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHAA.desc=使用地震勘探者时，你�
 
 # Quest: Better Gallium and Arsenic Sources
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHBA.name=§2§l镓和砷的更好来源
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHBA.desc=有几种方法可以增加你的镓产量。%n%n1. 寻找锌矿沙砾并且处理它以获得镓。%n%n2. 培育锌蜜蜂，将获得的镓蜂窝和氢氯酸反应。这种蜜蜂不需要太多的蜜蜂育种进度，并且处理其蜂窝只要 LV 电压。%n%n3. 使用“绿色革命”章节中的作物获取锌叶子，可以将粉碎的锌矿石、闪锌矿石变为四倍的洗净矿石。%n%n4. 将热力离心后的矿石放入HV粉碎机，有10%%的几率获得镓粉。%n%n5. 使用月球上丰富的铝土矿。%n%n6. 击杀暮色森林中的红帽地精或红帽工兵。另外，地精会掉落砷粉。%n%n7. 通过奇术工艺的炼金来复制镓粒。该方法需要涉足§l禁忌§r研究，所以你可能不想这么做。%n%n至于砷，暮色森林中的辉钴矿是不错的来源，参见任务“钴和砷从辉钴来”。%n%n镍叶草作物可以使辉钴矿增产至四倍。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHBA.desc=有几种方法可以增加你的镓产量。%n%n1. 寻找锌沙砾矿石并且处理它以获得镓。%n%n2. 培育锌蜜蜂，将获得的镓蜂窝和氢氯酸反应。这种蜜蜂不需要太多的蜜蜂育种进度，并且处理其蜂窝只要 LV 电压。%n%n3. 使用“绿色革命”章节中的作物获取锌叶子，可以将粉碎的锌矿石、闪锌矿石变为四倍的洗净矿石。%n%n4. 将热力离心后的矿石放入HV粉碎机，有10%%的几率获得镓粉。%n%n5. 使用月球上丰富的铝土矿。%n%n6. 击杀暮色森林中的红帽地精或红帽工兵。另外，地精会掉落砷粉。%n%n7. 通过奇术工艺的炼金来复制镓粒。该方法需要涉足§l禁忌§r研究，所以你可能不想这么做。%n%n至于砷，暮色森林中的辉钴矿是不错的来源，参见任务“钴和砷从辉钴来”。%n%n镍叶草作物可以使辉钴矿增产至四倍。
 
 # Quest: Filling the World With Fluids...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHNg.name=§2§l用流体填充世界……
@@ -1398,7 +1398,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALow.name=§2§l铝储罐
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALow.desc=如果你的双层铝板有富余的话，可以造个新储罐，单方块容量 96,000L。
 
 # Quest: Mica Ore
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALpw.name=§2§l云母矿
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALpw.name=§2§l云母矿石
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALpw.desc=云母是一种非常稀有的矿石，用于制作电动高炉的加热线圈。白铜线圈同时有一个替代配方。%n%n如果你找不到云母矿脉，等你有探矿仪的时候可以试着用它找一找。%n%n如果你已经解锁了暮色森林，在Y轴20-32的位置寻找锡和锡石矿脉。留一块锡石矿石，把它放在寻矿魔杖中以在主世界定位云母矿脉。
 
 # Quest: Steam Regulator
@@ -2474,7 +2474,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAvA.desc=实际上，从其他两个星�
 
 # Quest: HEV Mark III Protective System
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAvQ.name=§8§lHEV Mk III 防护系统
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAvQ.desc=要是不做好防护，某些物品会给你带来辐射状态。辐射状态的持续时间取决于物品种类。有的物品会给你一个超长的，甚至无限时间的辐射状态，这会杀死你，因为你没法摆脱这种状态。%n%n另一些物品将会给你带来一些常见异常状态（debuff），而不是直接辐射状态。这样还能通过正常方式移除，比如用牛奶、盖亚疣、流水蜂等。%n%n如果你穿了一套防化服（别忘了橡胶靴子！），那就不会受到任何辐射debuff影响。 其他有防化服功能（Provides-full-hazmat-protection）的套装也有这个效果。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAvQ.desc=要是不做好防护，某些物品会给你带来辐射状态。辐射状态的持续时间取决于物品种类。有的物品会给你一个超长的，甚至无限时间的辐射状态，这会杀死你，因为你没法摆脱这种状态。%n%n另一些物品将会给你带来一些常见异常状态（debuff），而不是直接辐射状态。这样还能通过正常方式移除，比如用牛奶、盖亚疣、碧水蜂等。%n%n如果你穿了一套防化服（别忘了橡胶靴子！），那就不会受到任何辐射debuff影响。 其他有防化服功能（Provides-full-hazmat-protection）的套装也有这个效果。
 
 # Quest: Quit Exhaling Dusts
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAxw.name=§8§lQED（Quit Exhaling Dusts）
@@ -2534,7 +2534,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAE2w.desc=沥青铀矿脉可以为你的�
 
 # Quest: Other Ores
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAE3A.name=§8§l其他矿石
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAE3A.desc=在这些星球上还可以找到一些其他矿石（其中有些老实说没啥用），当前阶段最有可能用到的在右边列出。 还有龙矿、玉、芒硝、坦桑石、温特姆和幽冥剧毒结晶。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAE3A.desc=在这些星球上还可以找到一些其他矿石（其中有些老实说没啥用），当前阶段最有可能用到的在右边列出。 还有龙素、玉、芒硝、坦桑石、温特姆和幽冥剧毒结晶。
 
 # Quest: You're Gonna Hate This 1-4 in EV
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAE3Q.name=§8§l你会恨死这玩意的：EV篇 1-4
@@ -2641,12 +2641,12 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAGeQ.name=§8§l末影蛋
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGeQ.desc=下一步，我们得给它注入末地的精华。先加入末地金属粉和熔融末影珍珠，以获得一个末影蛋。
 
 # Quest: Draconium Egg
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAGeg.name=§8§l富集龙蛋
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAGeg.desc=下一步是在末影蛋中加入龙尘（龙锭粉）和末影黏浆，以得到富集龙蛋。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAGeg.name=§8§l龙素蛋
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAGeg.desc=下一步是在末影蛋中加入龙素粉和末影黏浆，以得到富集龙素蛋。
 
 # Quest: Dragon Egg Omelet
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGew.name=§8§l龙蛋
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAGew.desc=制造龙蛋的最后一步是加入熔融末影锭，这里用到龙之心作为催化剂，不会消耗。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAGew.desc=制造龙蛋的最后一步是加入末影合金，这里用到龙之心作为催化剂，不会消耗。
 
 # Quest: Glass Fiber
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGiw.name=§8§l玻璃纤维
@@ -3620,7 +3620,7 @@ betterquesting.quest.x79CeO4ORDWIbPLtdtp1wQ.desc=你是否曾在漫游下界时�
 
 # Quest: Intensely Bonded Netherite Nanoparticles
 betterquesting.quest.zb1nbwNuSFKuSEyW3mVj-Q.name=§d§l强键合下界合金纳米颗粒
-betterquesting.quest.zb1nbwNuSFKuSEyW3mVj-Q.desc=终于到了……制作下界合金材料前的最后一味原料。%n%n通过在§5§l电动高炉§r里结合下界合金纳米颗粒和地狱金属，你可以获得§4强键合下界合金纳米颗粒§r。作为给养蜂人们的一个福利，使用下界合金蜂后搭建的蜂窝，你可以得到§2§l2倍§r产物。%n%n它们并不只是致密下界合金板（用于搭建§3§l聚变反应堆§r）所需的主要前置材料，也是制作其他下界合金部件（在你制作了其中一个后）的前置材料。所以一定要生产尽可能多的下界合金纳米颗粒，并将它们囤积起来。%n%n[note]记住，这个配方需要硅岩线圈！[/note]
+betterquesting.quest.zb1nbwNuSFKuSEyW3mVj-Q.desc=终于到了……制作下界合金材料前的最后一味原料。%n%n通过在§5§l电动高炉§r里结合下界合金纳米颗粒和地狱金属，你可以获得§4强键合下界合金纳米颗粒§r。作为给养蜂员们的一个福利，使用下界合金蜂后搭建的蜂窝，你可以得到§2§l2倍§r产物。%n%n它们并不只是致密下界合金板（用于搭建§3§l聚变反应堆§r）所需的主要前置材料，也是制作其他下界合金部件（在你制作了其中一个后）的前置材料。所以一定要生产尽可能多的下界合金纳米颗粒，并将它们囤积起来。%n%n[note]记住，这个配方需要硅岩线圈！[/note]
 
 
 ## Quest Line: Tier 7 - ZPM
@@ -4119,7 +4119,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKTA.desc=想要制造生物系列电路�
 
 # Quest: The Final Frontier?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKWA.name=§4§l§n最后的边疆？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKWA.desc=这是进度中最后一个常规火箭。在这之后只有T9星系的母舰和漆黑世界了。漆黑世界内蕴含了几乎所有的矿石，还有更多的一些东西。%n%n虽然8阶火箭可以让你登陆6颗新的星球，但只有2种新矿脉。以及别抱怨Barnarda（巴纳德）应该拼写成Barnard，我们改不了。%n%n巴纳德星系在西北偏北，你可以到访巴纳德C、E和F。%n半人马座α星星系在东北方向，你可以登陆半人马座α星Bb（比邻星无法登陆）。[note]记得穿上宇航服！[/note]%n鲸鱼座T星系在西南偏南，你可以到访宜居行星鲸鱼座T星E。%n织女星系在西北偏西，而你可以登陆织女一B。%n%n新矿脉为镉和钐矿脉。 新矿石有： 镉、铯、铈、镧、钕、钐和熔火之石。%n%n在巴纳德E、巴纳德F、鲸鱼座T星E和织女一B都可以通过贫瘠矿获得觉醒龙粉。%n在巴纳德F有基岩锭的贫瘠矿。%n在织女一B有无尽催化剂的贫瘠矿。%n%n除了矿石和星球石头，建议收集一些巴纳德C树苗和泥土，这样如果你需要做拉多X的话，就能回去自己种植更多（哈哈）。同时也可以顺手收集地上彩虹晶体掉落的神秘水晶碎片。%n%n更重要的是，务必前往鲸鱼座T星E收集藻类。UEV的电路板需要这些藻类作为原料，虽然之后可以通过工业手段生产，但你需要一定数量的初始藻类。用于培育这些藻类的不明液体，则可以在巴纳德C通过地面湖泊或地下流体获取。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKWA.desc=这是进度中最后一个常规火箭。在这之后只有T9星系的母舰和漆黑世界了。漆黑世界内蕴含了几乎所有的矿石，还有更多的一些东西。%n%n虽然8阶火箭可以让你登陆6颗新的星球，但只有2种新矿脉。以及别抱怨Barnarda（巴纳德）应该拼写成Barnard，我们改不了。%n%n巴纳德星系在西北偏北，你可以到访巴纳德C、E和F。%n半人马座α星星系在东北方向，你可以登陆半人马座α星Bb（比邻星无法登陆）。[note]记得穿上宇航服！[/note]%n鲸鱼座T星系在西南偏南，你可以到访宜居行星鲸鱼座T星E。%n织女星系在西北偏西，而你可以登陆织女一B。%n%n新矿脉为镉和钐矿脉。 新矿石有： 镉、铯、铈、镧、钕、钐和熔火之石。%n%n在巴纳德E、巴纳德F、鲸鱼座T星E和织女一B都可以通过贫瘠矿获得觉醒龙素粉。%n在巴纳德F有基岩锭的贫瘠矿。%n在织女一B有无尽催化剂的贫瘠矿。%n%n除了矿石和星球石头，建议收集一些巴纳德C树苗和泥土，这样如果你需要做拉多X的话，就能回去自己种植更多（哈哈）。同时也可以顺手收集地上彩虹晶体掉落的神秘水晶碎片。%n%n更重要的是，务必前往鲸鱼座T星E收集藻类。UEV的电路板需要这些藻类作为原料，虽然之后可以通过工业手段生产，但你需要一定数量的初始藻类。用于培育这些藻类的不明液体，则可以在巴纳德C通过地面湖泊或地下流体获取。
 
 # Quest: It's Not Going Bad, I Swear!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKYQ.name=§4§l§n我发誓，它不会变质的！
@@ -4167,7 +4167,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKdA.desc=既然有了无尽锭，你就�
 
 # Quest: Soldering's Not Working Anymore
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKdw.name=§4§l§n焊料正在失效
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKdw.desc=你已经取得了很多进步，但有些东西似乎注定行不通。你用装配线造出的每台机器都能够正常运转，但最先进的那些……还是有待打磨。进一步的检查表明，铋铅合金还是不够好，无尽那永不停歇的振动似乎会破坏焊接处的稳定性，而你的活体电路板一直在抗拒这种粗制的焊料，至于原因，谁知道呢……%n%n新材料的引入很可能会完全摧毁铋铅合金的焊接能力，所以是时候在焊料上取得一点突破了，而活体电路板抵抗焊料的现象让你有了个绝妙的主意：既然任何新材料都可能拥有某些新特性，从而毁掉你的装配过程，那如果焊料自己就能学会应对这些麻烦，并向适应它们的方向突变呢？%n%n没错：§a突变活性焊料§r。%n%n这种化学反应只能在装有最先进外壳：博特姆合金的满配化工厂中才能实现。除此之外，反应所需的催化剂在反应后被彻底消耗殆尽，以至于在促进突变的超能硅岩之外，你还被迫加入了无尽。但即便如此，你仍需要为化工厂装配[note]钨钢管道方块[/note]和[warn]觉醒龙线圈[/warn]，来防止催化剂的损耗，否则催化剂中的无尽依旧会在反应中被消耗。任何更好的线圈也有同样的效果。%n%n至于新焊料，就完全是另一回事了。湿件技术对于它来说太过原始，而你的生物细胞拒绝和任何能成为焊料载体的流体结合。当你使用高温锡和铋时混合物时，融合终于成功了，但它依旧不具备焊接的能力——生物细胞似乎并未学会如何完成它们的新任务。这可以通过添加一种示例性的材料作为测试对象来解决，比如无尽催化剂这种相对简单的东西......但将细胞和无尽催化剂粉结合似乎又是道无法逾越的鸿沟。你需要更多能量……不仅仅是大量的EU，你需要某种浓缩的，炙热的，能量四射的东西！%n%n是的，当你决定加入等离子体而不是高温流体时，任何有生命的东西都瞬间死亡了。这并不奇怪。但过去的研究证明生物细胞确实能在高温流体中存活，所以我们只需要加点温度控制，再将细胞和等离子体适当隔离……对了，重力之星就能做到这一点。我们仍然需要冷却等离子体，这样强化后的细胞才能以液态形式与它们混合，而单靠EU制冷又太过昂贵。极寒之凛冰已被证明出奇的高效，也许是因为它就是从一种名叫暴雪人的生物身上取下来的吧。%n%n成了！突变活性焊料现已完成。由等离子体提供的致密热量驱动着高度智能的生物细胞，同时由于重力之星的影响，二者并未直接接触。它们分析无限催化剂粉以了解材料的不稳定性，这是一个非常缓慢的过程，但与此同时，极寒之凛冰和EU也在对等离子体进行着缓慢冷却。直到学习过程结束，生物细胞落入锡和铋的混合物中并形成流体，正如此前证明的那样。最后，在新知识的武装下，细胞流经基于超能硅岩，以无尽强化的催化剂，便能实时的研究焊接材料并执行对应的变异。%n%n这应该能满足未来任何焊接需求了，无论什么材料。至少，我们希望如此……
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKdw.desc=你已经取得了很多进步，但有些东西似乎注定行不通。你用装配线造出的每台机器都能够正常运转，但最先进的那些……还是有待打磨。进一步的检查表明，铋铅合金还是不够好，无尽那永不停歇的振动似乎会破坏焊接处的稳定性，而你的活体电路板一直在抗拒这种粗制的焊料，至于原因，谁知道呢……%n%n新材料的引入很可能会完全摧毁铋铅合金的焊接能力，所以是时候在焊料上取得一点突破了，而活体电路板抵抗焊料的现象让你有了个绝妙的主意：既然任何新材料都可能拥有某些新特性，从而毁掉你的装配过程，那如果焊料自己就能学会应对这些麻烦，并向适应它们的方向突变呢？%n%n没错：§a突变活性焊料§r。%n%n这种化学反应只能在装有最先进外壳：博特姆合金的满配化工厂中才能实现。除此之外，反应所需的催化剂在反应后被彻底消耗殆尽，以至于在促进突变的超能硅岩之外，你还被迫加入了无尽。但即便如此，你仍需要为化工厂装配[note]钨钢管道方块[/note]和[warn]觉醒龙素线圈[/warn]，来防止催化剂的损耗，否则催化剂中的无尽依旧会在反应中被消耗。任何更好的线圈也有同样的效果。%n%n至于新焊料，就完全是另一回事了。湿件技术对于它来说太过原始，而你的生物细胞拒绝和任何能成为焊料载体的流体结合。当你使用高温锡和铋时混合物时，融合终于成功了，但它依旧不具备焊接的能力——生物细胞似乎并未学会如何完成它们的新任务。这可以通过添加一种示例性的材料作为测试对象来解决，比如无尽催化剂这种相对简单的东西......但将细胞和无尽催化剂粉结合似乎又是道无法逾越的鸿沟。你需要更多能量……不仅仅是大量的EU，你需要某种浓缩的，炙热的，能量四射的东西！%n%n是的，当你决定加入等离子体而不是高温流体时，任何有生命的东西都瞬间死亡了。这并不奇怪。但过去的研究证明生物细胞确实能在高温流体中存活，所以我们只需要加点温度控制，再将细胞和等离子体适当隔离……对了，重力之星就能做到这一点。我们仍然需要冷却等离子体，这样强化后的细胞才能以液态形式与它们混合，而单靠EU制冷又太过昂贵。极寒之凛冰已被证明出奇的高效，也许是因为它就是从一种名叫暴雪人的生物身上取下来的吧。%n%n成了！突变活性焊料现已完成。由等离子体提供的致密热量驱动着高度智能的生物细胞，同时由于重力之星的影响，二者并未直接接触。它们分析无限催化剂粉以了解材料的不稳定性，这是一个非常缓慢的过程，但与此同时，极寒之凛冰和EU也在对等离子体进行着缓慢冷却。直到学习过程结束，生物细胞落入锡和铋的混合物中并形成流体，正如此前证明的那样。最后，在新知识的武装下，细胞流经基于超能硅岩，以无尽强化的催化剂，便能实时的研究焊接材料并执行对应的变异。%n%n这应该能满足未来任何焊接需求了，无论什么材料。至少，我们希望如此……
 
 # Quest: Industrial Scale Seaweed Production
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKeQ.name=§4§l§n工业化生产藻类
@@ -4336,11 +4336,11 @@ betterquesting.quest.WIx0jq8hS8ifWxZWTmC5yA.desc=光学超级计算机是第三�
 
 # Quest: The Final Frontier!
 betterquesting.quest.X1tb5rwVSVi5SR5rY7vQIw.name=§5§l§n最后的边疆！
-betterquesting.quest.X1tb5rwVSVi5SR5rY7vQIw.desc=借助§1§l母舰§r（搭建方法详见“太空竞赛”章节），你可以到访最后一个（真的！）星系：阿蒙-拉星系。它有6个可造访的星球，每个星球都有至少一个独有的矿脉。%n%n§l§n阿努比斯§r%n无尽催化剂矿脉（中子素、精金、无尽催化剂、基岩）%n%n§l§n荷鲁斯§r%n宇宙中子素矿脉（中子素、宇宙中子素、黑钚、基岩）%n%n§l§n马赫斯（注：塞赫美特的卫星）§r%n超能硅岩矿脉（硅岩、富集硅岩、超能硅岩、三元金属）%n%n§l§n迈罕带§r%n觉醒龙矿脉（龙、龙、觉醒龙、下界之星）%n%n§l§n奈佩里（注：巴里的卫星）§r%n双锂矿脉（双锂、双锂、神秘水晶、温特姆）%n%n§l§n赛特（注：塞赫美特的卫星）§r%n生镃矿脉（生镃、生镃、蓝石、钐）%n%n生镃大概是你最需要的矿脉，因为你可以把生镃处理成谐镃，它是磁化钐在UEV+时期的取代物。在荷鲁斯和奈佩里也会生成充能定质石英矿脉（定质石英、定质石英、充能定质石英、石英矿砂）。§m虽然我想不出来你为什么还会需要这个矿脉§r。
+betterquesting.quest.X1tb5rwVSVi5SR5rY7vQIw.desc=借助§1§l母舰§r（搭建方法详见“太空竞赛”章节），你可以到访最后一个（真的！）星系：阿蒙-拉星系。它有6个可造访的星球，每个星球都有至少一个独有的矿脉。%n%n§l§n阿努比斯§r%n无尽催化剂矿脉（中子素、精金、无尽催化剂、基岩）%n%n§l§n荷鲁斯§r%n宇宙中子素矿脉（中子素、宇宙中子素、黑钚、基岩）%n%n§l§n马赫斯（注：塞赫美特的卫星）§r%n超能硅岩矿脉（硅岩、富集硅岩、超能硅岩、三元金属）%n%n§l§n迈罕带§r%n觉醒龙素矿脉（龙素、龙素、觉醒龙素、下界之星）%n%n§l§n奈佩里（注：巴里的卫星）§r%n双锂矿脉（双锂、双锂、神秘水晶、温特姆）%n%n§l§n赛特（注：塞赫美特的卫星）§r%n生镃矿脉（生镃、生镃、蓝石、钐）%n%n生镃大概是你最需要的矿脉，因为你可以把生镃处理成谐镃，它是磁化钐在UEV+时期的取代物。在荷鲁斯和奈佩里也会生成充能定质石英矿脉（定质石英、定质石英、充能定质石英、石英矿砂）。§m虽然我想不出来你为什么还会需要这个矿脉§r。
 
 # Quest: Dimensional Breach Imminent
 betterquesting.quest._TtL1y6-SfCCNKRrWSvrNQ.name=§5§l§n维度超越近在咫尺
-betterquesting.quest._TtL1y6-SfCCNKRrWSvrNQ.desc=最终，你做到了。超维度等离子锻炉是一个强大的多方块机器，需要消耗大量能源和催化剂才能运作。持续运行8小时或更长时间可以将催化剂消耗降低50%%，因此你应当找到自动化的方法来节省昂贵的催化剂。%n%n你总共需要2112个线圈方块。接受的线圈等级为%n%n- 觉醒龙%n- 无尽%n- 海珀珍%n- 永恒%n%n虽然你可以从觉醒龙线圈开始，但至少需要无尽线圈来制造UIV的超立方体，所以直接跳到这些更高等级的线圈可能更划算。%n%n[note]也许它可以用来烘焙异星饼干？[/note]
+betterquesting.quest._TtL1y6-SfCCNKRrWSvrNQ.desc=最终，你做到了。超维度等离子锻炉是一个强大的多方块机器，需要消耗大量能源和催化剂才能运作。持续运行8小时或更长时间可以将催化剂消耗降低50%%，因此你应当找到自动化的方法来节省昂贵的催化剂。%n%n你总共需要2112个线圈方块。接受的线圈等级为%n%n- 觉醒龙素%n- 无尽%n- 海珀珍%n- 永恒%n%n虽然你可以从觉醒龙素线圈开始，但至少需要无尽线圈来制造UIV的超立方体，所以直接跳到这些更高等级的线圈可能更划算。%n%n[note]也许它可以用来烘焙异星饼干？[/note]
 
 # Quest: UEV Energy Hatch
 betterquesting.quest._hHt1iRERrywJiRVFpOnxw.name=§5§l§nUEV能源仓
@@ -5048,7 +5048,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFBA.desc=在下界可以找到巨型黄�
 
 # Quest: Really OP Food
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFyw.name=真正op的食物
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFyw.desc=你听说Dezil的棉花糖是非常OP的食物，偶尔能在宝箱中找到。让我来告诉你如何制作它怎么样？%n%n在梦之世界制作出水心之酿后，将一点面粉、糖、世界盐和龙尘放入你的IV搅拌机。%n放入水心之酿后，此配方会开始合成，最后生成难看的糖浆————一种恶臭的、令人厌恶的……玩意。%n%n当心，手持这玩意时，会获得失明 II效果。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFyw.desc=你听说Dezil的棉花糖是非常OP的食物，偶尔能在宝箱中找到。让我来告诉你如何制作它怎么样？%n%n在梦之世界制作出水心之酿后，将一点面粉、糖、世界盐和龙素粉放入你的IV搅拌机。%n放入水心之酿后，此配方会开始合成，最后生成难看的糖浆————一种恶臭的、令人厌恶的……玩意。%n%n当心，手持这玩意时，会获得失明 II效果。
 
 # Quest: Uncooked Slush
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFzA.name=难看的糖浆
@@ -6202,12 +6202,12 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACtA.name=复合背心
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACtA.desc=将高级合金的强度与钢铁胸甲结合，将使你非常非常硬。现在你有双倍的耐久度，以及额外的1.5护甲。
 
 # Quest: Dark Steel Armor Basic Upgrades
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAD3w.name=玄钢护甲基础升级
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAD3w.desc=为了升级玄钢护甲，你需要振动晶体和10级经验。 一些升级可以被直接应用，但更多高级升级需要先注能装甲。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAD3w.name=玄钢盔甲基础升级
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAD3w.desc=为了升级玄钢盔甲，你需要振动晶体和10级经验。 一些升级可以被直接应用，但更多高级升级需要先注能装甲。
 
 # Quest: Dark Steel Armor Advanced Upgrades
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAD5Q.name=玄钢护甲高级升级
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAD5Q.desc=你的玄钢护甲可以通过和多种物品相结合来增强他们的能力。 因此你需要一个铁砧和大量的经验值。%n%n制作药水时务必一次制作三瓶，以保证NBT数据匹配。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAD5Q.name=玄钢盔甲高级升级
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAD5Q.desc=你的玄钢盔甲可以通过和多种物品相结合来增强他们的能力。 因此你需要一个铁砧和大量的经验值。%n%n制作药水时务必一次制作三瓶，以保证NBT数据匹配。
 
 # Quest: Carbon Parts
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADBw.name=碳纤零件
@@ -7086,7 +7086,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAUw.desc=当然，那些焦炉是不错�
 
 # Quest: TPV Coil Upgrade
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAVg.name=§6§l升级钛铂钒合金线圈
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAVg.desc=要处理更高级的材料，比如钨钢、末影锭、铌钛合金，你需要超过3600K的温度。再次升级你的高炉……
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAVg.desc=要处理更高级的材料，比如钨钢、末影合金、铌钛合金，你需要超过3600K的温度。再次升级你的高炉……
 
 # Quest: Steel Multiblock Tanks
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAVw.name=§6§l钢质蓄水器
@@ -7234,14 +7234,14 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAH6w.desc=如果你想获得熔岩中的�
 
 # Quest: Electrum Flux Coil Upgrade
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHGQ.name=§6§l升级通流琥珀金线圈
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHGQ.desc=要处理更高级的材料，比如宇宙中子素、三钛、觉醒龙，你需要超过9000K的温度。将你的电动高炉温度提高到9900K。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHGQ.desc=要处理更高级的材料，比如宇宙中子素、三钛、觉醒龙素，你需要超过9000K的温度。将你的电动高炉温度提高到9900K。
 
 # Quest: Grinding With Wind
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHKA.name=§6§l用风来研磨
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHKA.desc=风车可以利用风力研磨物品和方块。它使用研磨机配方，并且只会产出配方中第一格的产物。%n%n发射器可以取代墙上的一个黏土方块。内部可以放置任何你喜欢的东西——床、楼梯、火把等等。%n%n如果这是你的第一个格雷科技多方块结构，那么，和此后的所有多方块结构一样，你需要用软锤敲击控制器来激活它。%n%n如果你的多方块结构没法成型，尝试破坏控制器方块，并重新放置。%n%n可以通过漏斗等方式向控制器输入物品，以进行大批量处理。只是不要让发射器装满，否则它会销毁产物。%n%n即使控制器方块停了或者没有配方，转子也会继续运转。不使用时请取下转子，否则它很快就会耗尽耐久。%n%n风速决定并行处理的物品数量。%n%n一次最多可研磨16个物品。%n%n如果无风或风力过强，风车将无法工作。%n%n转子耐久度会随着使用而降低。
 
 # Quest: Awakened Draconium Coil Upgrade
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHKQ.name=§6§l升级觉醒龙线圈
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHKQ.name=§6§l升级觉醒龙素线圈
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHKQ.desc=要处理最高级的材料，比如无尽催化剂、无尽，你需要超过9900K的温度。将你的电动高炉温度提高到10800K。%n%n[note]算上炉温调节的话，用双UHV能源仓超频可以把炉温提高到11601K，不过你未必需要就是了。[/note]
 
 # Quest: Helium is Not Just for Balloons
@@ -7254,7 +7254,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIFQ.desc=有了真空冷冻机之后，�
 
 # Quest: Playing With the Big Boys, Chemically
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJXQ.name=§6§l大男孩，咱们来玩玩化工吧
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJXQ.desc=该设施将为你处理稍后需要的某些化学配方。比如火箭燃料。 注意，只有达到配方所需化工厂等级才能运行相应配方。%n%n而且化工厂需要大量资源，开始采矿吧！ 某些配方需要催化剂，将它们放在催化剂仓内。 催化剂消耗耐久，包括看起来没有耐久的。%n%n[note]碳化硅可在搅拌机中获得，不一定需要合金冶炼炉。[/note]%n%n可用的固体外壳：（决定化工厂可运行的配方等级）%n1 强化青铜机械方块%n2 坚固钢机械方块%n3 强化铝机械方块%n4 洁净不锈钢机械方块%n5 加强钛机械方块%n6 强化钨钢机械方块%n7 强化劳伦姆合金机械方块%n8 强化博特姆合金机械方块%n%n可用的机械方块：（决定仓室/总线的等级上限）%nULV-UHV机械方块（UHV即可解锁所有仓室/总线）%n%n可用的管道方块：（从2并行，100%%催化剂消耗几率开始，每级管道方块提升+2并行，-20%%催化剂消耗几率）%n青铜%n钢%n钛%n钨钢%n%n从白铜线圈到永恒线圈，所有等级线圈都可用。每个等级提速+50%%，初始速度（白铜线圈）为50%%。%n%n[note]另外：使用觉醒龙及以上等级的线圈+钨钢管道方块，不会消耗催化剂耐久。[/note]%n%n[note]中文wiki 埃克森美孚化工厂：  §1§n[url]https://gtnh.huijiwiki.com/p/182[/url]§r[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJXQ.desc=该设施将为你处理稍后需要的某些化学配方。比如火箭燃料。 注意，只有达到配方所需化工厂等级才能运行相应配方。%n%n而且化工厂需要大量资源，开始采矿吧！ 某些配方需要催化剂，将它们放在催化剂仓内。 催化剂消耗耐久，包括看起来没有耐久的。%n%n[note]碳化硅可在搅拌机中获得，不一定需要合金冶炼炉。[/note]%n%n可用的固体外壳：（决定化工厂可运行的配方等级）%n1 强化青铜机械方块%n2 坚固钢机械方块%n3 强化铝机械方块%n4 洁净不锈钢机械方块%n5 加强钛机械方块%n6 强化钨钢机械方块%n7 强化劳伦姆合金机械方块%n8 强化博特姆合金机械方块%n%n可用的机械方块：（决定仓室/总线的等级上限）%nULV-UHV机械方块（UHV即可解锁所有仓室/总线）%n%n可用的管道方块：（从2并行，100%%催化剂消耗几率开始，每级管道方块提升+2并行，-20%%催化剂消耗几率）%n青铜%n钢%n钛%n钨钢%n%n从白铜线圈到永恒线圈，所有等级线圈都可用。每个等级提速+50%%，初始速度（白铜线圈）为50%%。%n%n[note]另外：使用觉醒龙素及以上等级的线圈+钨钢管道方块，不会消耗催化剂耐久。[/note]%n%n[note]中文wiki 埃克森美孚化工厂：  §1§n[url]https://gtnh.huijiwiki.com/p/182[/url]§r[/note]
 
 # Quest: Better Glass Upgrade, EV Glass
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_A.name=§8§l更好的玻璃，升级：EV玻璃
@@ -7362,7 +7362,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAM2A.desc=这一机制是完全可选的�
 
 # Quest: Catalyzing Miracles
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAM2Q.name=§6§l催化奇迹
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAM2Q.desc=量子操纵者使用化工厂也使用的那种催化剂。然而，就像拥有觉醒龙或更高等级线圈的化工厂一样，它不会在配方完成时消耗催化剂的耐久，更像是现实化学反应中的催化剂，它们在反应结束后会被重新生成为最初的物质。这使得这里使用的催化剂的制作成本更高，就像与高等级线圈配合来制作突变活性焊料的无限突变催化剂一样。%n%n鉴于没有耐久损失，似乎只需要制作一次催化剂。然而，两个原因使得你需要制作不止一份催化剂：首先，每个量子操纵者配方使用不同的催化剂；其次，量子操纵者通过计算大宗催化剂仓中所含催化剂的数量来确定并行（上限为2,147,483,647）。这套系统使你只制造一份催化剂就可以解锁配方的使用，但最好多制作一些。而且多份催化剂只会改变配方的运行速度，前提是你要提供足够的EU。%n%n每个能够使你跳过某个生产线的催化剂都需要该产线解锁的材料来制作。也就是说，必须使用原始加工线才能跳过它们。量子操纵者的每个配方都是如此。%n%n为了提高处理的总体速度，你的一种选择是添加更多催化剂来增加量子操纵者的并行。另一种更复杂的方法是通过向系统添加更多能量来增加成功输出的概率，但以一种特殊的方式：不是直接使用EU，而是生成大量的等离子体来提高量子处理过程。%n%n不同的等离子体有不同的功能。你也可以通过升级结构中的方块来增强量子操纵者。这些升级依赖于更高级和更强大的材料，主要来自于超维度等离子锻炉。然而，仅靠那些材料是不够的，因为这些常规来源的物质无法维持量子稳定性。幸运的是，量子操纵者本身就可以生产你所需要的这些奇异材料。你在尝试跳过一些生产线时发现了它们。因此，量子操纵者允许你更简单的生产现有材料，在这个过程中，它产出了一些全新的材料，供你升级结构本身。%n%n你总共发现了三种新物质，机器也就有了四个层级。第一级是初始层级，之后的每个层级都需要这些新物质来建造。在现实生活中，这些物质只是理论上的理想材料。它们的特性都neta自其对应的跳过的产线。%n%n你升级量子操纵者所需要的第一种奇异物品是超稳态自修复黏合剂。要制作这种材料，请使用黏合促进催化剂执行胶水/焊料配方。此外，制作其他催化剂来证明您在量子领域之旅中已经准备就绪。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAM2Q.desc=量子操纵者使用化工厂也使用的那种催化剂。然而，就像拥有觉醒龙素或更高等级线圈的化工厂一样，它不会在配方完成时消耗催化剂的耐久，更像是现实化学反应中的催化剂，它们在反应结束后会被重新生成为最初的物质。这使得这里使用的催化剂的制作成本更高，就像与高等级线圈配合来制作突变活性焊料的无限突变催化剂一样。%n%n鉴于没有耐久损失，似乎只需要制作一次催化剂。然而，两个原因使得你需要制作不止一份催化剂：首先，每个量子操纵者配方使用不同的催化剂；其次，量子操纵者通过计算大宗催化剂仓中所含催化剂的数量来确定并行（上限为2,147,483,647）。这套系统使你只制造一份催化剂就可以解锁配方的使用，但最好多制作一些。而且多份催化剂只会改变配方的运行速度，前提是你要提供足够的EU。%n%n每个能够使你跳过某个生产线的催化剂都需要该产线解锁的材料来制作。也就是说，必须使用原始加工线才能跳过它们。量子操纵者的每个配方都是如此。%n%n为了提高处理的总体速度，你的一种选择是添加更多催化剂来增加量子操纵者的并行。另一种更复杂的方法是通过向系统添加更多能量来增加成功输出的概率，但以一种特殊的方式：不是直接使用EU，而是生成大量的等离子体来提高量子处理过程。%n%n不同的等离子体有不同的功能。你也可以通过升级结构中的方块来增强量子操纵者。这些升级依赖于更高级和更强大的材料，主要来自于超维度等离子锻炉。然而，仅靠那些材料是不够的，因为这些常规来源的物质无法维持量子稳定性。幸运的是，量子操纵者本身就可以生产你所需要的这些奇异材料。你在尝试跳过一些生产线时发现了它们。因此，量子操纵者允许你更简单的生产现有材料，在这个过程中，它产出了一些全新的材料，供你升级结构本身。%n%n你总共发现了三种新物质，机器也就有了四个层级。第一级是初始层级，之后的每个层级都需要这些新物质来建造。在现实生活中，这些物质只是理论上的理想材料。它们的特性都neta自其对应的跳过的产线。%n%n你升级量子操纵者所需要的第一种奇异物品是超稳态自修复黏合剂。要制作这种材料，请使用黏合促进催化剂执行胶水/焊料配方。此外，制作其他催化剂来证明您在量子领域之旅中已经准备就绪。
 
 # Quest: Tier 2 Shielding
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAM2g.name=§6§l等级2：屏蔽
@@ -9000,7 +9000,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMWg.desc=有些化学元素是构建高�
 
 # Quest: How Much Power From One Reactor?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMWw.name=单堆发电量是多少？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMWw.desc=一座核聚变反应堆本身并不会产出EU，它只能消耗EU。当然，使用其产出的等离子体发电也非常简单，用等离子涡轮即可一步完成。等离子涡轮是一种特殊的涡轮机，它只接受等离子体，而且比之前的各种涡轮要贵得多，主体结构需要大量钨钢，而控制器方块需要硅岩和硅岩合金。%n%n首先，MK-I聚变反应堆可以生产多少等离子体？在当前阶段，最佳的发电等离子体为氦离子，它的原料非常便宜，同时每桶氦离子生产时间为6.4秒。考虑到每桶氦离子燃值为81,920,000EU，这相当于640,000EU/t（涡轮效率100%%），或是150%%效率下960,000EU/t。这几乎相当于8A ZPM，一个对LuV阶段而言还不错的数字，虽然可能比不上一些你可能已经在使用的发电手段。%n%n尽管如此，你还是需要用多方块涡轮来消耗产出的所有等离子体。在LuV阶段，每台涡轮只能输出1A ZPM，所以你需要输出不超过131,072 EU/t的高效涡轮转子。有三种选择，按效率降序排列如下：大型镀铑钯涡轮，效率150%%，输出功率124,740 EU/t；普通龙锭涡轮，效率145%%，输出功率121,800 EU/t；大型碳化钨涡轮，效率140%%，输出功率123,480 EU/t。%n%n[note]注意：这条任务线的建议可能有过时信息，也许存在其他类似甚至更好的方案。查询NEI，问问其他人，也许有更好的方案可以替代任务书的建议！[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMWw.desc=一座核聚变反应堆本身并不会产出EU，它只能消耗EU。当然，使用其产出的等离子体发电也非常简单，用等离子涡轮即可一步完成。等离子涡轮是一种特殊的涡轮机，它只接受等离子体，而且比之前的各种涡轮要贵得多，主体结构需要大量钨钢，而控制器方块需要硅岩和硅岩合金。%n%n首先，MK-I聚变反应堆可以生产多少等离子体？在当前阶段，最佳的发电等离子体为氦离子，它的原料非常便宜，同时每桶氦离子生产时间为6.4秒。考虑到每桶氦离子燃值为81,920,000EU，这相当于640,000EU/t（涡轮效率100%%），或是150%%效率下960,000EU/t。这几乎相当于8A ZPM，一个对LuV阶段而言还不错的数字，虽然可能比不上一些你可能已经在使用的发电手段。%n%n尽管如此，你还是需要用多方块涡轮来消耗产出的所有等离子体。在LuV阶段，每台涡轮只能输出1A ZPM，所以你需要输出不超过131,072 EU/t的高效涡轮转子。有三种选择，按效率降序排列如下：大型镀铑钯涡轮，效率150%%，输出功率124,740 EU/t；普通龙素锭涡轮，效率145%%，输出功率121,800 EU/t；大型碳化钨涡轮，效率140%%，输出功率123,480 EU/t。%n%n[note]注意：这条任务线的建议可能有过时信息，也许存在其他类似甚至更好的方案。查询NEI，问问其他人，也许有更好的方案可以替代任务书的建议！[/note]
 
 # Quest: Optional Tier 1 Fusion
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMXA.name=MK-I聚变的可选配方
@@ -10259,7 +10259,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAB1A.desc=什么？你装满了量子存�
 
 # Quest: Insurgence
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABbQ.name=革命
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABbQ.desc=你觉得注魔太慢了？唉，你要用世界加速器才能解决这个问题——但这会导致大量的卡顿。%n%n好在你再也不用担心了！试试全新的注魔截流者吧。将其直接放在你现有的注魔祭坛中央的奥术基座下面，通过源质供应器向其底面供应源质，即可让注魔直接消耗网络中的源质，显著加快你的注魔速度。%n%n[note]你可能还需要保留世界加速器，来加速注魔过程的吸收物品阶段。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABbQ.desc=你觉得注魔太慢了？唉，你要用世界加速器才能解决这个问题——但这会导致大量的卡顿。%n%n好在你再也不用担心了！试试全新的注魔劫持器吧。将其直接放在你现有的注魔祭坛中央的奥术基座下面，通过源质供应器向其底面供应源质，即可让注魔直接消耗网络中的源质，显著加快你的注魔速度。%n%n[note]你可能还需要保留世界加速器，来加速注魔过程的吸收物品阶段。[/note]
 
 # Quest: Item Void Cell
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABdg.name=物品虚空元件
@@ -11076,7 +11076,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAEWQ.desc=浸渍框架比未处理框架�
 
 # Quest: Production Frames
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEWg.name=标定框架（生产框架）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEWg.desc=标定框架比浸渍框架还要好。%n每个标定框架可提高一倍的产量。经过验证在三种林业原版框架中（未处理、浸渍和标定）标定框架是最经久耐用的！%n%n你可以制作它们或从村民那里购买。如果你找不到养蜂员村民，还有几个其他选择。治疗一个僵尸村民、在村庄中添加门来让村民们自己增加人口、或是用丘比特的弓和箭……%n%n魔法框架相关：%n魔法蜜蜂的所有框架都以魔法框架为核心。同时魔法框架本身也有特殊功能-打破最大产量提升。普通框架无法达到16倍以上的产量（4框架），但有了魔法框架，这个最大值可以继续提升-不过有一点需要注意，超过16倍的产量会让你的蜜蜂超负荷工作，有一定几率退化成卑贱种。这种退化可能发生在任何蜜蜂刻（bee-tick），不止是蜜蜂死亡时。降低基因衰退的框架可以降低发生这种情况的几率。%n%n当然，具有悠长的寿命，高产的基因，蜂拥而至和巨量的框架，你可能认为这是值得的。%n%n请注意，普通产物的生产上限为200%%，而特殊产物的生产上限为100%%.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEWg.desc=标定框架比浸渍框架还要好。%n每个标定框架可提高一倍的产量。经过验证在三种林业原版框架中（未处理、浸渍和标定）标定框架是最经久耐用的！%n%n你可以制作它们或从村民那里购买。如果你找不到养蜂员村民，还有几个其他选择。治疗一个僵尸村民、在村庄中添加门来让村民们自己增加人口、或是用丘比特的弓和箭……%n%n魔法框架相关：%n魔法蜜蜂的所有框架都以魔法框架为核心。同时魔法框架本身也有特殊功能-打破最大产量提升。普通框架无法达到16倍以上的产量（4框架），但有了魔法框架，这个最大值可以继续提升-不过有一点需要注意，超过16倍的产量会让你的蜜蜂超负荷工作，有一定几率退化成卑贱种。这种退化可能发生在任何蜜蜂工作周期，不止是蜜蜂死亡时。降低基因衰退的框架可以降低发生这种情况的几率。%n%n当然，具有悠长的寿命，高产的基因，蜂拥而至和巨量的框架，你可能认为这是值得的。%n%n请注意，普通产物的生产上限为200%%，而特殊产物的生产上限为100%%.
 
 # Quest: Alvearies
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEYw.name=蜂箱组
@@ -11088,7 +11088,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAF5w.desc=别再猜你所在生物群系�
 
 # Quest: Put the Drones in a Jar and Shake it Up
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAF6A.name=将雄蜂放入罐中摇匀
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAF6A.desc=如果你培育的蜜蜂可以给你一些正面buff的话，那与其把多余的雄蜂都丢了，还不如把它们放在蜜蜂收集者的罐子中，以便在基地的任何地方获得这些效果%n%n生命恢复？获得经验？还是中毒？%n%n蜜蜂收集者的罐子甚至可以连接到管道或传送带来自动传输，这样雄蜂给你的效果就可以持续很长时间。%n%n[note]注：帝皇蜂的普天同庆效果在推进血魔法时十分有效。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAF6A.desc=如果你培育的蜜蜂可以给你一些正面buff的话，那与其把多余的雄蜂都丢了，还不如把它们放在蜜蜂收藏家的罐子中，以便在基地的任何地方获得这些效果%n%n生命恢复？获得经验？还是中毒？%n%n蜜蜂收藏家的罐子甚至可以连接到管道或传送带来自动传输，这样雄蜂给你的效果就可以持续很长时间。%n%n[note]注：帝皇蜂的普天同庆效果在推进血魔法时十分有效。[/note]
 
 # Quest: Death to Bees!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAF6Q.name=蜜蜂之死
@@ -11104,7 +11104,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAF6w.desc=这些框架会使突变的发�
 
 # Quest: Breeding Bees Into Oblivion
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAF7A.name=以湮灭培育蜜蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAF7A.desc=如果养蜂是一场赌博，那么你想获胜需要控制的最大因素就是：%n%n1. 生育能力：每回合你能掷多少次骰子。%n2. 突变率：你需要多好的一掷才能成功。%n3. 寿命：你能玩这个游戏的频率。%n%n湮灭框架能显著帮助三号因素，通过将蜜蜂的寿命减少到你能够在27.5秒的一“蜜蜂刻”内玩完繁殖骰子游戏的程度。拥有“早夭”寿命性状的蜜蜂一轮生命是10蜜蜂刻（275秒），因此你至少可以将周期缩短整整一个数量级！%n%n你可以在要塞的图书馆中找到湮灭框架。这是你在游戏早期进行非常激进的蜜蜂育种时获得它的方法。之后，你可以用龙蛋制作它们。这些框架非常珍贵，你当然不会希望它们的耐用度耗尽。一种典型的修复方法是使用奇术修复台。%n%n§o等等，为了可靠地找到要塞，我需要一些末影之眼，而那可是HV等级的化学反应釜配方！§r如果你恰巧有一台大型化学反应釜，记住它可以无损超频，所以你可以用一堆MV能源仓来超频它。%n%n§n湮灭蜜蜂流派%n§r%n湮灭蜜蜂流派足以快速培育出大多数蜜蜂。你可以用它来完成整个蜜蜂繁殖任务线，不过随后你可以通过蜂箱组和基因编辑来优化。这个流派需要：%n%n1. 一个蜂箱%n2. 一个湮灭框架%n3. 一种修复框架的方法（通常是奇术修复台）%n4. 一台蜜蜂分析仪和大量蜂蜜%n%n这是一个需要亲自动手的过程。你不能自动将公主蜂和雄蜂送回去，因为你需要监视湮灭框架的耐久度。每个周期后，你都要检查所有的后代蜜蜂，并通过蜜蜂分析仪亲手挑选出接下来要尝试的蜜蜂。%n%n你可以使用世界加速器来加速蜂箱。[warn]务必保证世界加速器及其配套设备不会淋雨！[/warn]你可以使用玻璃或可破坏的通透玻璃，来在保护世界加速器的同时保证蜂箱露天。如果你需要使用电池，可以使用状态单元为世界加速器输出一个红石脉冲，使其运行时间刚刚好等于一个加速后的周期。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAF7A.desc=如果蜜蜂育种是一场掷骰子游戏，那么下面这些就是你能掌控、用来获胜的最大因素：%n%n1. 生育能力：每回合能掷多少颗骰子。%n2. 突变率：你需要掷出多好的点数。%n3. 寿命：你能多久玩一次这局游戏。%n%n湮灭框架对第3项帮助极大，它能将蜜蜂的寿命压缩到极致，让你只需一个27.5秒的蜜蜂工作周期就能掷一次育种的骰子。拥有“早夭”寿命性状的蜜蜂一轮生命是10蜜蜂工作周期（275秒），因此你至少可以将周期缩短整整一个数量级！%n%n你可以在要塞的图书馆中找到湮没框架。这是你在游戏早期进行非常激进的蜜蜂育种时获得它的方法。之后，你可以用龙蛋制作它们。这些框架非常珍贵，你当然不会希望它们的耐用度耗尽。一种典型的修复方法是使用奇术修复台。%n%n§o等等，为了可靠地找到要塞，我需要一些末影之眼，而那可是HV等级的化学反应釜配方！§r如果你恰巧有一台大型化学反应釜，记住它可以无损超频，所以你可以用一堆MV能源仓来超频它。%n%n§n湮灭蜜蜂流派%n§r%n湮灭蜜蜂流派足以快速培育出大多数蜜蜂。你可以用它来完成整个蜜蜂繁殖任务线，不过随后你可以通过蜂箱组和基因编辑来优化。这个流派需要：%n%n1. 一个蜂箱%n2. 一个湮没框架%n3. 一种修复框架的方法（通常是奇术修复台）%n4. 一台蜜蜂分析仪和大量蜂蜜%n%n这是一个需要亲自动手的过程。你不能自动将公主蜂和雄蜂送回去，因为你需要监视湮没框架的耐久度。每个周期后，你都要检查所有的后代蜜蜂，并通过蜜蜂分析仪亲手挑选出接下来要尝试的蜜蜂。%n%n你可以使用世界加速器来加速蜂箱。[warn]务必保证世界加速器及其配套设备不会淋雨！[/warn]你可以使用玻璃或可破坏的通透玻璃，来在保护世界加速器的同时保证蜂箱露天。如果你需要使用电池，可以使用状态单元为世界加速器输出一个红石脉冲，使其运行时间刚刚好等于一个加速后的周期。
 
 # Quest: Upgrade Your Forestry Backpack
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFVw.name=升级你的林业背包
@@ -11136,7 +11136,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIKg.desc=GT++的诱变框架可使你的
 
 # Quest: Upgrading the Alveary
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIKw.name=蜂箱组升级
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIKw.desc=这些蜂箱组的基础升级使它更强大。%n%n框架栏-自动化-使蜂箱组可以安装框架。每个蜜蜂刻（27s）消耗§55点耐久§r.如果在当前刻耐久耗尽，那么框架就会失效。%n稳定器-使蜜蜂突变的几率为0，但是不影响基因的自由组合。非常适合将某条特性培育进蜜蜂基因。%n蜂箱组能量接口-为蜂箱组中需要能量的框架供能%n蜂箱组滤网-收集蜜蜂工作范围内的花粉，而不是让它们给树授粉，收集的花粉可以手动使用。 需要手动将丝绸放入蜂箱组中。%n蜂箱组克隆盒-在蜂箱组周围生成蜂巢，其内为卑贱种蜂后。新生成的蜂后为内部蓝本的完全基因克隆体。克隆盒需要蜂王浆或芬芳块，而后者效率更高。%n%n[note]请注意，所有的升级方块都必须在蜂箱组的底部两层。同时中央方块不可为升级方块，不过底部中央方块可以为升级方块。[/note]%n%n[warn]需要能量时，蜂箱组能量接口会吸收所有电流，充满一个极小的缓存。所以请使用EIO电容或类似的设备，防止其浪费主线电流。[/warn]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIKw.desc=这些蜂箱组的基础升级使它更强大。%n%n框架栏-自动化-使蜂箱组可以安装框架。每个蜜蜂工作周期（27s）消耗§55点耐久§r.如果在当前刻耐久耗尽，那么框架就会失效。%n稳定器-使蜜蜂突变的几率为0，但是不影响基因的自由组合。非常适合将某条特性培育进蜜蜂基因。%n蜂箱组能量接口-为蜂箱组中需要能量的框架供能%n蜂箱组滤网-收集蜜蜂工作范围内的花粉，而不是让它们给树授粉，收集的花粉可以手动使用。 需要手动将丝绸放入蜂箱组中。%n蜂箱组克隆盒-在蜂箱组周围生成蜂巢，其内为卑贱种蜂后。新生成的蜂后为内部蓝本的完全基因克隆体。克隆盒需要蜂王浆或芬芳团块，而后者效率更高。%n%n[note]请注意，所有的升级方块都必须在蜂箱组的底部两层。同时中央方块不可为升级方块，不过底部中央方块可以为升级方块。[/note]%n%n[warn]需要能量时，蜂箱组能量接口会吸收所有电流，充满一个极小的缓存。所以请使用EIO电容或类似的设备，防止其浪费主线电流。[/warn]
 
 # Quest: Busy Bees Buzzing Boldly
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAILA.name=忙碌的蜜蜂尽情嗡鸣
@@ -11144,7 +11144,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAILA.desc=这些升级通过使蜜蜂保�
 
 # Quest: A Stim a Day Keeps the Doctor Awake
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAILQ.name=一天一刺激，医生找上门
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAILQ.desc=电刺激器支持可容纳4个电子管的电子板，提供多种功能。使用林业的电烙铁在先进电子板上设置四个插槽中的电子管。各种电子管的作用如下：%n%n铁电子管 -> +0.5产量%n钻石电子管 -> +1.5产量%n磷灰石电子管 -> 1.5x授粉（最大5x）%n黑曜石电子管 -> 0.8x寿命%n青金石电子管 -> 1.5x寿命（最大5x）%n烈焰电子管 -> 模拟地狱温度%n金电子管 -> 1.5x突变概率（最大5x）%n锡电子管 -> 0.4x范围（最小0.1x）和-0.1产量%n青铜电子管 -> 1.5x范围（最大5x）%n%n所有电子管都会导致基因衰退几率提高50%%。这会影响卑贱种的死亡时间，所以如果你用的是始祖种，那就不用担心。%n%n记住寿命是按蜜蜂刻而非时间计算的。如果你需要小于1蜜蜂刻的寿命，你需要世界加速器。%n%n[note]育种员笔记：%n8台电刺激器中的12个金电子管和20个黑曜石电子管足以创造出一台超级育种蜂箱组，拉满突变概率并显著减少寿命。如果你已经在蜂箱中使用湮灭框架来进行培育了，记住这两者*不能*互换，因为蜂箱组不能使用世界加速器，你能得到的最短的寿命只有1蜜蜂刻=27秒。另一方面，在蜂箱组中显著提升突变概率在杂交方面可能更快。%n%n养蜂人笔记：%n或者，你也可以给三个电刺激器换上：%n* 10x 钻石电子管%n* 2x 铁电子管%n这会让你刚好顶到产量的上限。更高的产量都得冒着让你的始祖种公主蜂因为过劳而变成卑贱种的风险。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAILQ.desc=电刺激器支持可容纳4个电子管的电子板，提供多种功能。使用林业的电烙铁在先进电子板上设置四个插槽中的电子管。各种电子管的作用如下：%n%n铁电子管 -> +0.5产量%n钻石电子管 -> +1.5产量%n磷灰石电子管 -> 1.5x授粉（最大5x）%n黑曜石电子管 -> 0.8x寿命%n青金石电子管 -> 1.5x寿命（最大5x）%n烈焰电子管 -> 模拟地狱温度%n金电子管 -> 1.5x突变概率（最大5x）%n锡电子管 -> 0.4x范围（最小0.1x）和-0.1产量%n青铜电子管 -> 1.5x范围（最大5x）%n%n所有电子管都会导致基因衰退几率提高50%%。这会影响卑贱种的死亡时间，所以如果你用的是始祖种，那就不用担心。%n%n记住寿命是按蜜蜂工作周期而非时间计算的。如果你需要小于1蜜蜂工作周期的寿命，你需要世界加速器。%n%n[note]育种员笔记：%n8台电刺激器中的12个金电子管和20个黑曜石电子管足以创造出一台超级育种蜂箱组，拉满突变概率并显著减少寿命。如果你已经在蜂箱中使用湮没框架来进行培育了，记住这两者*不能*互换，因为蜂箱组不能使用世界加速器，你能得到的最短的寿命只有1蜜蜂工作周期=27秒。另一方面，在蜂箱组中显著提升突变概率在杂交方面可能更快。%n%n养蜂员笔记：%n或者，你也可以给三个电刺激器换上：%n* 10x 钻石电子管%n* 2x 铁电子管%n这会让你刚好顶到产量的上限。更高的产量都得冒着让你的始祖种公主蜂因为过劳而变成卑贱种的风险。[/note]
 
 # Quest: X-Men, or Should I Say X-Bee?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAILg.name=X战警，或者我应该说X-蜜蜂？
@@ -11284,8 +11284,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABYQ.name=铱蜂
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABYQ.desc=一只铱蜂。你确实可以从它的蜂窝中得到少量纯锇和铱。%n%n[note]有了铱蜂窝和铀蜂窝，你就能制作用于工业蜂箱的气候控制模块了！[/note]
 
 # Quest: Enderium
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABYg.name=末影蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABYg.desc=一只末影蜂。最有趣的是它那几乎闪瞎眼的工作速度！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABYg.name=末影合金蜂
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABYg.desc=一只末影合金蜂。最有趣的是它那几乎闪瞎眼的工作速度！
 
 # Quest: Neutronium
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABYw.name=中子素蜂
@@ -11385,27 +11385,27 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAEXQ.desc=想要蜜蜂进行杂交，你�
 
 # Quest: Breed some noble bees
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEXg.name=培育一些高尚蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEXg.desc=用寻常蜂和田野蜂杂交可以得到高尚蜂。%n%n高尚蜂每3.8分钟会产出一次滴水蜂窝，这个蜂窝可以产出很多的蜂蜜！注意，生产时间是基于蜜蜂的基本生产速度和产品稀有性的近似值。它们不能反映实际的生产时间。%n%n你曾听到一个喝醉了的养蜂员说过，他更倾向于用蜂蜜汁与一点点魔法来制作框架。也许这值得你花时间自己实验一下。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEXg.desc=用寻常蜂和田野蜂杂交可以得到高尚蜂。%n%n高尚蜂每3.8分钟会产出一次淌蜜蜂窝，这个蜂窝可以产出很多的蜂蜜！注意，生产时间是基于蜜蜂的基本生产速度和产品稀有性的近似值。它们不能反映实际的生产时间。%n%n你曾听到一个喝醉了的养蜂员说过，他更倾向于用蜂蜜汁与一点点魔法来制作框架。也许这值得你花时间自己实验一下。
 
 # Quest: Dripping Combs
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEXw.name=滴水蜂窝
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEXw.desc=你的高尚蜂生产了一些滴水蜂窝。这可是获得蜂蜜的好来源。%n如果你有一个魔法脑子，你可以多准备一些，为了以后制作标定框架主要的蜂蜜汁来备一些货！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEXw.name=淌蜜蜂窝
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEXw.desc=你的高尚蜂生产了一些淌蜜蜂窝。这可是获得蜂蜜的好来源。%n如果你有一个魔法脑子，你可以多准备一些，为了以后制作标定框架主要的蜂蜜汁来备一些货！
 
 # Quest: Breed some majestic bees
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEYA.name=培育一些庄严蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEYA.desc=高尚蜂和田野蜂杂交能得到庄严蜂，庄严蜂有个非常重要的属性：高生育能力。它们在死亡后会留下4只雄蜂，这意味着可以留下大量的遗传样本。%n%n庄严蜂1.5分钟产出一次滴水蜂窝。注意，生产时间是基于蜜蜂的基本生产速度和产品稀有性的近似值，它们不能反映实际的生产时间。%n%n译者注： 其实凛冬蜂就有生育能力4这个属性……
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEYA.desc=高尚蜂和田野蜂杂交能得到庄严蜂，庄严蜂有个非常重要的属性：高生育能力。它们在死亡后会留下4只雄蜂，这意味着可以留下大量的遗传样本。%n%n庄严蜂1.5分钟产出一次淌蜜蜂窝。注意，生产时间是基于蜜蜂的基本生产速度和产品稀有性的近似值，它们不能反映实际的生产时间。%n%n译者注： 其实凛冬蜂就有生育能力4这个属性……
 
 # Quest: Breed some imperial bees
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEYQ.name=培育一些帝皇蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEYQ.desc=杂交高尚蜂和庄严蜂可以得到帝皇蜂，这些蜜蜂在它们的活动范围里可以提供生命恢复效果。%n%n当你遇到一些……意外情况时，你可能会用得上它们。帝皇蜂每3.8分钟产出一次滴水蜂窝，每5.1分钟产出一次蜂王浆。%n%n注意，生产时间是基于蜜蜂的基本生产速度和产品稀有性的近似值，它们不能反映实际的生产时间。%n%n蜂王浆是制作飘香镶板的原材料，后者用于制作蜂箱组（第三阶的蜂箱）。%n%n你现在可以开始完成“人来疯（蜂）”任务栏中的主要任务“全图鉴”了。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEYQ.desc=杂交高尚蜂和庄严蜂可以得到帝皇蜂，这些蜜蜂在它们的活动范围里可以提供生命恢复效果。%n%n当你遇到一些……意外情况时，你可能会用得上它们。帝皇蜂每3.8分钟产出一次淌蜜蜂窝，每5.1分钟产出一次蜂王浆。%n%n注意，生产时间是基于蜜蜂的基本生产速度和产品稀有性的近似值，它们不能反映实际的生产时间。%n%n蜂王浆是制作飘香镶板的原材料，后者用于制作蜂箱组（第三阶的蜂箱）。%n%n你现在可以开始完成“人来疯（蜂）”任务栏中的主要任务“全图鉴”了。
 
 # Quest: Royal Jelly
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEYg.name=蜂王浆
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEYg.desc=蜂王浆，蜜蜂巢中培育幼虫的青年工蜂咽头腺的分泌物，是蜂王以及幼虫的食物，它只能由帝皇蜂生产。它的产量可以被标定框架之类的框架提升，但灵魂框架是个例外。蜂王浆可以用来制作一种叫做仙馔蜜酒的美食，吃掉它可以补充8点饥饿值（4个鸡腿图标）并给予玩家40秒的生命回复。蜂王浆也可以用来制作飘香镶板，后者是制作蜂箱组的必要组件。
 
 # Quest: Aromatic Lump
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI0g.name=芬芳块
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI0g.desc=芬芳块用于蜂箱组克隆盒时的效率是蜂王浆的两倍。你需要奥能蜂产出的蕴魔液滴和敬业蜂产出的花粉。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI0g.name=芬芳团块
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI0g.desc=芬芳团块用于蜂箱组克隆盒时的效率是蜂王浆的两倍。你需要奥术蜂产出的附魔液滴和敬业蜂产出的花粉。
 
 # Quest: Magenta
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI3Q.name=品红色蜂
@@ -11428,16 +11428,16 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAI4Q.name=蓝色蜂
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI4Q.desc=蓝色蜂是蓝色染料的方便来源。由森林蜂和勤奋蜂杂交培育而来。
 
 # Quest: Batty
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI4g.name=火蝠蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI4g.desc=火蝠蜂会生成火蝠，所以准备战斗吧。它们的特产是火药，由诡隐蜂和疾风蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI4g.name=蝙蝠蜂
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI4g.desc=蝙蝠蜂会生成火蝠，所以准备战斗吧。它们的特产是火药，由潜隐蜂和疾风蜂杂交培育而来。
 
 # Quest: Ghastly
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI4w.name=幽魂蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI4w.desc=幽魂蜂会生成恶魂，这是有“蜂”险的。它们的特产是恶魂之泪，但只有x1的生育能力，所以最好使用你培养好其他属性的模板公主蜂来培育。由火蝠蜂和以太蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI4w.name=恶魂蜂
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI4w.desc=恶魂蜂会生成恶魂，这是有“蜂”险的。它们的特产是恶魂之泪，但只有x1的生育能力，所以最好使用你培养好其他属性的模板公主蜂来培育。由蝙蝠蜂和以太蜂杂交培育而来。
 
 # Quest: Smouldering
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI5A.name=闷烧蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI5A.desc=闷烧蜂会生成烈焰人，特产是烈焰棒。最好用你洗好基因的模板公主蜂来培育它们，否则它们的特殊效果可能会毁了你的基地。另外，它们的温度要求为地狱，但湿度要求却是普通，这很有趣——你得使用基因工业的适应性调整器来让蜜蜂适应环境，或者用别的什么方法来调整生物群系。必须在下界才可能培育出来，由幽魂蜂和憎恶蜂杂交培育而来。%n%n但是很遗憾，要使它们生产烈焰棒，你还是得将它们放置在符合其默认要求的生物群系中。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI5A.name=阴燃蜂
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI5A.desc=阴燃蜂会生成烈焰人，特产是烈焰棒。最好用你洗好基因的模板公主蜂来培育它们，否则它们的特殊效果可能会毁了你的基地。另外，它们的温度要求为地狱，但湿度要求却是普通，这很有趣——你得使用基因工业的适应性调整器来让蜜蜂适应环境，或者用别的什么方法来调整生物群系。必须在下界才可能培育出来，由恶魂蜂和憎恶蜂杂交培育而来。%n%n但是很遗憾，要使它们生产烈焰棒，你还是得将它们放置在符合其默认要求的生物群系中。
 
 # Quest: Refined
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI5Q.name=精炼蜂
@@ -11485,7 +11485,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAI8A.desc=像大多数农夫一样，这�
 
 # Quest: Sandwich
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI8Q.name=三明治蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI8Q.desc=给我来个三明治，或是能出产三明治原料之类的玩意儿的蜜蜂也行。由火蝠蜂和农耕蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI8Q.desc=给我来个三明治，或是能出产三明治原料之类的玩意儿的蜜蜂也行。由蝙蝠蜂和农耕蜂杂交培育而来。
 
 # Quest: Fertilizer
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI8g.name=肥料蜂
@@ -11597,7 +11597,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIgw.desc=归隐蜂是真正的隐居者�
 
 # Quest: Austere
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIhA.name=苦行蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIhA.desc=苦行蜂需要一名细心的养蜂员。要是不穿养蜂员套装的话，它会为你施加苦力怕爆炸效果。小心！它需要一个炎热或地狱的生物群系和干旱的湿度。由温和蜂和节俭蜂杂交培育而来。%n%n[note]育种员笔记：%n%n苦行蜂需要地狱的生物群系，但这并不意味着这种蜜蜂喜欢下界维度。默认情况下，它们需要露天环境。你要么需要使用带有修改气候的模块的蜂箱组，要么需要找到一个符合它们胃口的主世界维度群系。有一些方法，比如季节变迁药水，能够将一小块下界群系（如Boneyard）带到主世界来。你也可以碰运气找到一个足够热而能让它们开心的主世界维度，但那需要相当好的运气。%n%n通常来说苦力怕爆炸效果只是有点烦人，但我们也曾经有一位穿着全套钢盔甲、满§a绿§r心的养蜂人被§o一发§o§r变成墓碑。他正准备换上养蜂员套装，但不小心刚好处在了这种蜂的活动范围内。别对这种品种的蜜蜂掉以轻心！[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIhA.desc=苦行蜂需要一名细心的养蜂员。要是不穿养蜂员套装的话，它会为你施加苦力怕爆炸效果。小心！它需要一个炎热或地狱的生物群系和干旱的湿度。由温和蜂和节俭蜂杂交培育而来。%n%n[note]育种员笔记：%n%n苦行蜂需要地狱的生物群系，但这并不意味着这种蜜蜂喜欢下界维度。默认情况下，它们需要露天环境。你要么需要使用带有修改气候的模块的蜂箱组，要么需要找到一个符合它们胃口的主世界维度群系。有一些方法，比如季节变迁药水，能够将一小块下界群系（如Boneyard）带到主世界来。你也可以碰运气找到一个足够热而能让它们开心的主世界维度，但那需要相当好的运气。%n%n通常来说苦力怕爆炸效果只是有点烦人，但我们也曾经有一位穿着全套钢盔甲、满§a绿§r心的养蜂员被§o一发§o§r变成墓碑。他正准备换上养蜂员套装，但不小心刚好处在了这种蜂的活动范围内。别对这种品种的蜜蜂掉以轻心！[/note]
 
 # Quest: Frugal
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIhQ.name=节俭蜂
@@ -11617,7 +11617,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIiA.desc=育种红石蜂时，蜂箱下�
 
 # Quest: Monastic
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIiQ.name=僧侣蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIiQ.desc=僧侣蜂无法在野生蜂巢中发现，也无法培育出来。你只能寻找养蜂员村民交易获得它。有许多方法可以制造更多村民，研究研究吧。%n%n[note]交易员笔记：%n%n养蜂员村民生成于栅栏围成的后院中含有蜂箱的屋子里。如果蜂箱消失了，村民也不会生成。或者，额，另一位玩家已经过来搜刮走了蜂箱；他们也有可能把村民一块绑走了。养蜂员村民身着养蜂员套装。他们的初始交易大概率不包括这种蜂。你会需要通过交易可用交易来刷出它。如果交易需要公主蜂，卑贱种是可用的。值得一提的是他还提供用若干原木换取蜂房的交易。这可比自己做轻松多了！如果交易锁定了，进行一次“最右侧”交易应该能解锁之前的交易，从而你可以继续尝试刷出这个交易。%n%n你可以在LV阶段制作一个黄金套索然后带着村民跑路。如果你打算这么做的话，请准备一个高度要塞化的地点。即使一格宽的墙壁也无法完全阻挡所有僵尸。可以考虑在不需要交易的时候将村民留在黄金套索内。%n%n养蜂人笔记：%n%n僧侣蜂的基础生育能力是1x。这真的很讨厌。每个生命周期结束后，你只能获得一只公主蜂和一只雄蜂。就这么多。你不会获得多余的个体来进行持续繁殖。如果你不能直接改变基因组，那么你可以尝试用僧侣雄蜂转换凛冬公主蜂（或其他繁殖力高的蜂种），以获得更高的繁殖力。%n%n另一方面，它们的长寿命也有助于培育生产蜂，这样就不会很快让雄蜂充斥你的蜜蜂产品存储。%n%n“僧侣线”的蜜蜂还有其他怪癖。它们会以小麦和书架等物品作为授粉源。它们有时会表现出令人讨厌的攻击性。由于它们寿命较长，因此需要某种能缩短其繁殖周期的东西——比如湮灭框架。你一开始会得到一种喜欢平均温度和湿度的蜜蜂，但它们的后代会逐渐适应极端恶劣和干旱的环境（但不会适应下界！）。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIiQ.desc=僧侣蜂无法在野生蜂巢中发现，也无法培育出来。你只能寻找养蜂员村民交易获得它。有许多方法可以制造更多村民，研究研究吧。%n%n[note]交易员笔记：%n%n养蜂员村民生成于栅栏围成的后院中含有蜂箱的屋子里。如果蜂箱消失了，村民也不会生成。或者，额，另一位玩家已经过来搜刮走了蜂箱；他们也有可能把村民一块绑走了。养蜂员村民身着养蜂员套装。他们的初始交易大概率不包括这种蜂。你会需要通过交易可用交易来刷出它。如果交易需要公主蜂，卑贱种是可用的。值得一提的是他还提供用若干原木换取蜂房的交易。这可比自己做轻松多了！如果交易锁定了，进行一次“最右侧”交易应该能解锁之前的交易，从而你可以继续尝试刷出这个交易。%n%n你可以在LV阶段制作一个黄金套索然后带着村民跑路。如果你打算这么做的话，请准备一个高度要塞化的地点。即使一格宽的墙壁也无法完全阻挡所有僵尸。可以考虑在不需要交易的时候将村民留在黄金套索内。%n%n养蜂员笔记：%n%n僧侣蜂的基础生育能力是1x。这真的很讨厌。每个生命周期结束后，你只能获得一只公主蜂和一只雄蜂。就这么多。你不会获得多余的个体来进行持续繁殖。如果你不能直接改变基因组，那么你可以尝试用僧侣雄蜂转换凛冬公主蜂（或其他繁殖力高的蜂种），以获得更高的繁殖力。%n%n另一方面，它们的长寿命也有助于培育生产蜂，这样就不会很快让雄蜂充斥你的蜜蜂产品存储。%n%n“僧侣线”的蜜蜂还有其他怪癖。它们会以小麦和书架等物品作为授粉源。它们有时会表现出令人讨厌的攻击性。由于它们寿命较长，因此需要某种能缩短其繁殖周期的东西——比如湮没框架。你一开始会得到一种喜欢平均温度和湿度的蜜蜂，但它们的后代会逐渐适应极端恶劣和干旱的环境（但不会适应下界！）。[/note]
 
 # Quest: Vibrant Alloy
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIig.name=振动合金蜂
@@ -11712,24 +11712,24 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIoA.name=记恨蜂
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIoA.desc=当心点，这些蜜蜂不只憎恨所有的生物，甚至还憎恨方块。把它们的蜂箱放远点，远离一切。由僧侣蜂和恶魔蜂杂交培育而来。
 
 # Quest: Arcane
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIpA.name=奥能蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIpA.desc=奥能蜂产出的蕴魔液滴用于制造芬芳块，用于蜂箱组克隆盒，它比普通的蜂王浆有更高的成功率。这种蜜蜂也是奇术类蜜蜂培育线的基石之一。由玄奥蜂和奥秘蜂杂交培育而来。%n%n[note]奇术使手记：%n%n如果你在关闭了奇术工艺的研究、直接用要素解锁研究的模式下游玩，可以看看这条线下面的后续品种。你可以将其与僧侣蜂杂交，前往学徒蜂，随后继续抵达专家蜂。专家蜂后会产出卷章碎片，可以合成为知识碎片。这能帮助你囤积足够的要素，尤其是这个变体模式的研究所需的大量混沌要素。%n%n它并没有自己的任务，因为这个用处实在边缘。不过，这些……学术型蜜蜂还能产出能离心出纸的纸质蜂窝。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIpA.name=奥术蜂
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIpA.desc=奥术蜂产出的附魔液滴用于制造芬芳团块，用于蜂箱组克隆盒，它比普通的蜂王浆有更高的成功率。这种蜜蜂也是奇术类蜜蜂培育线的基石之一。由玄奥蜂和奥秘蜂杂交培育而来。%n%n[note]奇术使手记：%n%n如果你在关闭了奇术工艺的研究、直接用要素解锁研究的模式下游玩，可以看看这条线下面的后续品种。你可以将其与僧侣蜂杂交，前往学徒蜂，随后继续抵达专家蜂。专家蜂后会产出秘闻碎片，可以合成为知识碎片。这能帮助你囤积足够的要素，尤其是这个变体模式的研究所需的大量混沌要素。%n%n它并没有自己的任务，因为这个用处实在边缘。不过，这些……学术型蜜蜂还能产出能离心出纸的纸质蜂窝。[/note]
 
 # Quest: Eldritch
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIpQ.name=怪异蜂
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIpQ.desc=怪异蜂是奇术类蜜蜂的起点。由玄秘蜂和田野蜂杂交培育而来。 
 
 # Quest: Supernatural
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIpg.name=超能蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIpg.desc=这两兄弟又遇上什么麻烦了？超能蜂是奇术类蜜蜂的关键一环。查看NEI获知培育的最佳月相，由魅惑蜂和蕴魔蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIpg.name=超自然蜂
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIpg.desc=那两兄弟现在又惹出什么麻烦了？超自然蜜蜂是蜜蜂魔法分支的关键种。在NEI中查看最适合繁殖的月相。用魔韵蜂与附魔蜂繁殖获得。
 
 # Quest: Enchanted
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIpw.name=蕴魔蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIpw.desc=蕴魔蜂是你前进的下一步，由魅惑蜂和怪异蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIpw.name=附魔蜂
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIpw.desc=附魔蜂是你前进的下一步，由魔韵蜂和怪异蜂杂交培育而来。
 
 # Quest: Charmed
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIqA.name=魅惑蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIqA.desc=三之力！魅惑蜂是你奇术类蜜蜂培育线的下一步，由怪异蜂和田野蜂杂交培育而来。%n%n译者注：“三之力”（The-power-of-three）是系列剧《圣女魔咒》（Charmed，与游戏中的“魅惑蜂”同名）中一种强大的魔法，通过三姐妹的结合发挥巨大的力量。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIqA.name=魔韵蜂
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIqA.desc=三之力！魅惑蜂是你魔法类蜜蜂培育线的下一步，由怪异蜂和田野蜂杂交培育而来。%n%n译者注：“三之力”（The-power-of-three）是系列剧《圣女魔咒》（Charmed，与游戏中的“魔韵蜂”同名）中一种强大的魔法，通过三姐妹的结合发挥巨大的力量。
 
 # Quest: Mysterious
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIqQ.name=奥秘蜂
@@ -11741,71 +11741,71 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIqg.desc=另一种基础的魔法类蜜�
 
 # Quest: Ethereal
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIqw.name=以太蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIqw.desc=以太蜂对所有奇术要素蜂都很重要。由奥能蜂和超能蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIqw.desc=以太蜂对所有奇术要素蜂都很重要。由奥术蜂和超自然蜂杂交培育而来。
 
 # Quest: Aqua
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIrA.name=流水蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIrA.desc=你需要在蜂箱下方放个水之魔晶簇才能培育出它。它可以生产水之蕴魔尘。在其附近停留可清除药水效果，就像喝了桶牛奶一样。这对聪明的工程师很有用！由两个潮涌蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIrA.name=碧水蜂
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIrA.desc=你需要在蜂箱下方放个水之魔晶簇才能培育出它。它可以生产水之蕴魔尘。在其附近停留可清除药水效果，就像喝了桶牛奶一样。这对聪明的工程师很有用！由两个水润蜂杂交培育而来。
 
 # Quest: Firey
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIrQ.name=烈焰蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIrQ.desc=烈焰蜂只有在熔岩之上才能培育出来，由以太蜂和超能蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIrQ.desc=烈焰蜂只有在熔岩之上才能培育出来，由以太蜂和超自然蜂杂交培育而来。
 
 # Quest: Earthen
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIrg.name=陶土蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIrg.desc=陶土蜂只有在砖块之上才能培育出来。由以太蜂和超能蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIrg.name=厚土蜂
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIrg.desc=厚土蜂只有在砖块之上才能培育出来。由以太蜂和超自然蜂杂交培育而来。
 
 # Quest: Windy
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIrw.name=疾风蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIrw.desc=疾风蜂只有在橡树树叶之上才能培育出来，由以太蜂和超能蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIrw.desc=疾风蜂只有在橡树树叶之上才能培育出来，由以太蜂和超自然蜂杂交培育而来。
 
 # Quest: Aer
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIsA.name=清风蜂
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIsA.name=流风蜂
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIsA.desc=你需要在蜂箱下方放个风之魔晶簇才能培育出它，它可以生产风之蕴魔尘，在其附近可获得速度buff.由两个疾风蜂杂交培育而来。
 
 # Quest: Solum
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIsQ.name=泥土蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIsQ.desc=你需要在蜂箱下方放个地之魔晶簇才能培育出它。它可以生产地之蕴魔尘。它还可以提升你的挖掘速度。由两个陶土蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIsQ.name=壤土蜂
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIsQ.desc=你需要在蜂箱下方放个地之魔晶簇才能培育出它。它可以生产地之蕴魔尘。它还可以提升你的挖掘速度。由两个厚土蜂杂交培育而来。
 
 # Quest: Ignis
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIsg.name=灼热蜂
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIsg.name=炽炎蜂
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIsg.desc=你需要在蜂箱下方放个火之魔晶簇才能培育出它，它可以生产火之蕴魔尘。但是小心点，它们会点燃附近的实体！由两个烈焰蜂杂交培育而来。
 
 # Quest: Watery
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIsw.name=潮涌蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIsw.desc=潮涌蜂只有在水之上才能培育出来。由以太蜂和超能蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIsw.name=水润蜂
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIsw.desc=水润蜂只有在水之上才能培育出来。由以太蜂和超自然蜂杂交培育而来。
 
 # Quest: Aware
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAItA.name=感知蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAItA.desc=关于这种蜜蜂没什么好说的。由以太蜂和谐振蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAItA.name=灵觉蜂
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAItA.desc=关于这种蜜蜂没什么好说的。由以太蜂和谐律蜂杂交培育而来。
 
 # Quest: Spirit
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAItQ.name=精神蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAItQ.desc=精神蜂是第一种可以为你生产灵魂蜂窝的蜜蜂，灵魂蜂窝是灵魂蜜蜡的必需品，而灵魂蜜蜡用于多种魔法框架。由感知蜂和以太蜂或谐振蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAItQ.desc=精神蜂是第一种可以为你生产灵魂蜂窝的蜜蜂，灵魂蜂窝是灵魂蜂蜡的必需品，而灵魂蜂蜡用于多种魔法框架。由灵觉蜂和以太蜂或谐律蜂杂交培育而来。
 
 # Quest: Soul
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAItg.name=魂魄蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAItg.desc=魂魄蜂有最高的灵魂蜂窝生产率（20%%）……好吧，仅次于梦境蜂。无论如何，魂魄蜂由感知蜂和精神蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAItg.name=灵魂蜂
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAItg.desc=灵魂蜂有最高的灵魂蜂窝生产率（20%%）……好吧，仅次于梦境蜂。无论如何，灵魂蜂由灵觉蜂和精神蜂杂交培育而来。
 
 # Quest: Chaotic
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAItw.name=朴实蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAItw.desc=你需要在蜂箱下方放个混沌魔晶簇才能培育出它。它可以生产混沌蕴魔尘，由以太蜂和超能蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAItw.name=混乱蜂
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAItw.desc=你需要在蜂箱下方放个混沌魔晶簇才能培育出它。它可以生产混沌蕴魔尘，由以太蜂和超自然蜂杂交培育而来。
 
 # Quest: Ordered
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIuA.name=奇术蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIuA.desc=你需要在蜂箱下方放个秩序魔晶簇才能培育出它。它可以生产秩序蕴魔尘。由以太蜂和奥能蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIuA.name=守序蜂
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIuA.desc=你需要在蜂箱下方放个秩序魔晶簇才能培育出它。它可以生产秩序蕴魔尘。由以太蜂和奥术蜂杂交培育而来。
 
 # Quest: Vis
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIuQ.name=魔力蜂
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIuQ.name=Vis蜂
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIuQ.desc=魔力蜂可以培育出某些这个整合包中最强大的蜜蜂。这种蜜蜂需要在蜂箱75格之内有一个灵气节点，并确保月相符合培育要求。由以太蜂和地狱蜂杂交培育而来。%n%n[note]天文学家笔记：盈月和亏月相位会交替出现。月亮在日出时进入下一个相位，并将保持该相位直到下一次日出。你需要在头一天做好准备，早点上床以便开始新的一天，然后立刻投入工作。另外，如果你刚刚了解到MC中的月亮也有相位，恭喜你又长见识了！%n%n育种员笔记：这种蜜蜂只在特定的月相附近发生突变，但这并不意味着你无法在其他月相时做准备。要想让突变出现，确实需要正确的月相。不过，你还需要一只地狱或以太公主蜂才能开始，而这项工作你可以在任何时候准备。另外，一旦魔力蜂的种族基因出现在任何一只雄蜂和/或公主蜂身上，剩下的就是常规杂交来获得纯种公主蜂和纯种雄蜂的工作了，这也可以在任何时候去做。%n%n尽管强调月相，但你并不需要在夜间进行杂交来触发突变。%n%n以太蜂和地狱蜂是很棘手的组合。由于你需要为这种蜜蜂准备一只新的公主蜂，你可以考虑使用一只没有攻击性且更接近以太蜂气候环境的公主蜂来改善地狱蜂的基因。如果运气好，你也许能通过繁殖消除攻击性，并且培育出不需要活在“烤箱”里就能正常工作的地狱蜂。如果繁殖出的蜂后连续几代表现出举世皆敌的特性，你可能就需要穿上养蜂员套装了。[/note]
 
 # Quest: Rejuvenating
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIug.name=复兴蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIug.desc=复兴蜂只能在离灵气节点25格内的蜂箱中培育出来，它们会缓慢地为最近的节点充能。由谐振蜂和魔力蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIug.name=复苏蜂
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIug.desc=复苏蜂只能在离灵气节点25格内的蜂箱中培育出来，它们会缓慢地为最近的节点充能。由谐律蜂和Vis蜂杂交培育而来。
 
 # Quest: Empowering
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIuw.name=充能蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIuw.desc=充能蜂将会随机为附近节点添加要素，可以养出个超大的节点。在满月时有最高几率培育出它，由复兴蜂和魔力蜂杂交培育而来。%n%n[note]有几个版本中灵气节点体积是有上限的，但是现在上限被移除了！或许你可以去Discord频道，赞美赞美Runakai. :)[/note] %n%n译者注：实际上还是有软上限……但是足够用了。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIuw.name=赋能蜂
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIuw.desc=赋能蜂将会随机为附近节点添加要素，可以养出个超大的节点。在满月时有最高几率培育出它，由复苏蜂和Vis蜂杂交培育而来。%n%n[note]有几个版本中灵气节点体积是有上限的，但是现在上限被移除了！或许你可以去Discord频道，赞美赞美Runakai. :)[/note] %n%n译者注：实际上还是有软上限……但是足够用了。
 
 # Quest: Edenic
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIvA.name=伊甸蜂
@@ -11817,19 +11817,19 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIvQ.desc=小心，就像它的父母，�
 
 # Quest: Thaumium Dust
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIvg.name=奇金粉蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIvg.desc=虽然奇金本就很好做，但这种蜜蜂可以让你自动化地获取大量奇金。杂交时蜂箱下方需要放置一个奇金块。由伊甸蜂和灼热蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIvg.desc=虽然奇金本就很好做，但这种蜜蜂可以让你自动化地获取大量奇金。杂交时蜂箱下方需要放置一个奇金块。由伊甸蜂和炽炎蜂杂交培育而来。
 
 # Quest: Skulking
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIvw.name=诡隐蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIvw.desc=诡隐蜂是许多怪物蜂的核心。在NEI查看它的杂交树吧，这里写不下。由怪异蜂和温和蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIvw.name=潜隐蜂
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIvw.desc=潜隐蜂是许多怪物蜂的核心。在NEI查看它的杂交树吧，这里写不下。由怪异蜂和温和蜂杂交培育而来。
 
 # Quest: Spidery
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIwA.name=蜘蛛蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIwA.desc=小心，这种蜜蜂的特殊效果会吸引蜘蛛。但它有一种有用的特性： 拥有非常大的活动范围。所以非常适合用于大范围授粉或为你提供某些增益。由诡隐蜂和热带蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIwA.name=蛛形蜂
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIwA.desc=小心，这种蜜蜂的特殊效果会吸引蜘蛛。但它有一种有用的特性： 拥有非常大的活动范围。所以非常适合用于大范围授粉或为你提供某些增益。由潜隐蜂和热带蜂杂交培育而来。
 
 # Quest: Thaumic Shards
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIwQ.name=奇术碎片蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIwQ.desc=奇术碎片蜂有几率为你生产任意碎片蜂胶。它需要魔法森林生物群系。由奇金粉蜂和流水蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIwQ.desc=奇术碎片蜂有几率为你生产任意碎片蜂胶。它需要魔法森林生物群系。由奇金粉蜂和碧水蜂杂交培育而来。
 
 # Quest: Salis Mundus
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIwg.name=世界盐蜂
@@ -11841,15 +11841,15 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIww.desc=这种蜜蜂需要一点运气�
 
 # Quest: Nameless
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIxA.name=无名蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIxA.desc=需要无名蜂才能杂交出恶龙蜂。无名蜂也可以生产遗忘蜜蜡，由湮没蜂和以太蜂杂交培育而来。湮没蜂可以用硬币买到，或是在末地找到。%n%n[note]育种员笔记：如果你还没到达末地，湮没蜂会是这里的主要难题。你可以尝试在没有末地的情况下杂交，但当繁殖对产生需要末地授粉者的湮没蜂后时，你就会卡住。[/note]%n%n译者注： 事实上湮没，无名，遗忘，绝望蜂都可以产出遗忘蜜蜡。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIxA.desc=需要无名蜂才能杂交出恶龙蜂。无名蜂也可以生产遗忘蜂蜡，由湮没蜂和以太蜂杂交培育而来。湮没蜂可以用硬币买到，或是在末地找到。%n%n[note]育种员笔记：如果你还没到达末地，湮没蜂会是这里的主要难题。你可以尝试在没有末地的情况下杂交，但当繁殖对产生需要末地授粉者的湮没蜂后时，你就会卡住。[/note]%n%n译者注： 事实上湮没，无名，遗弃，孤寂蜂都可以产出遗忘蜂蜡。
 
 # Quest: Abandoned
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIxQ.name=遗忘蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIxQ.desc=遗忘蜂是下一步，由湮没蜂和无名蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIxQ.name=遗弃蜂
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIxQ.desc=遗弃蜂是下一步，由湮没蜂和无名蜂杂交培育而来。
 
 # Quest: Draconic
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIxg.name=恶龙蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIxg.desc=恶龙蜂可产出用魔法制造龙蛋所需的龙之尘，必须在末地才能培育出它，由帝皇蜂和遗忘蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIxg.desc=恶龙蜂可产出用魔法制造龙蛋所需的龙之尘，必须在末地才能培育出它，由帝皇蜂和遗弃蜂杂交培育而来。
 
 # Quest: Wither
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIxw.name=凋灵蜂
@@ -11865,7 +11865,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIyQ.desc=这只蜜蜂向你表现出纯�
 
 # Quest: Hateful
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIyg.name=憎恶蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIyg.desc=你能感觉到它眼中涌出的仇恨，如果没有穿着一整套养蜂员套装就别接近它。必须在下界由怪异蜂和地狱蜂杂交才能培育出来。%n%n[note]育种员笔记：地狱蜂同时用于制造这种蜂和恶毒蜂，即憎恶蜂线中的下一层。这意味着你可能在试图培育这个品种时最终得到了恶意蜂。既然这是前往更有趣品种路上的一次进步，你可能觉得这没关系，不过：%n%n1. 直接跳到恶毒蜂意味着没有完成这个任务，因而会失去你的后续进度。%n2. 你可能会需要闷烧蜂，它需要这种蜂。%n%n我们建议在培育出这种蜂之前先把所有恶毒蜂收到一边，假装什么都没有发生过。如果公主蜂变成了恶毒蜂，你可以用地狱或者怪异雄蜂（选一种）洗它，直到恶毒品种性状被洗掉。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIyg.desc=你能感觉到它眼中涌出的仇恨，如果没有穿着一整套养蜂员套装就别接近它。必须在下界由怪异蜂和地狱蜂杂交才能培育出来。%n%n[note]育种员笔记：地狱蜂同时用于制造这种蜂和恶毒蜂，即憎恶蜂线中的下一层。这意味着你可能在试图培育这个品种时最终得到了恶意蜂。既然这是前往更有趣品种路上的一次进步，你可能觉得这没关系，不过：%n%n1. 直接跳到恶毒蜂意味着没有完成这个任务，因而会失去你的后续进度。%n2. 你可能会需要阴燃蜂，它需要这种蜂。%n%n我们建议在培育出这种蜂之前先把所有恶毒蜂收到一边，假装什么都没有发生过。如果公主蜂变成了恶毒蜂，你可以用地狱或者怪异雄蜂（选一种）洗它，直到恶毒品种性状被洗掉。[/note]
 
 # Quest: Excited
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIyw.name=激动蜂
@@ -11901,7 +11901,7 @@ betterquesting.quest.B0XRo_S1RveAsKZSXms9vg.desc=你是否已经厌倦了不断�
 
 # Quest: Attuned
 betterquesting.quest.EM4Z9io4QGSBNdSnymJNmg.name=调谐
-betterquesting.quest.EM4Z9io4QGSBNdSnymJNmg.desc=你现在开始将接触魔法蜜蜂。这个模组里有一种普通蜜蜂叫谐振蜂，只能从主世界的深层蜂巢中获取。这些蜂巢找起来相当折磨人，所以我建议直接用硬币买蜂巢，直到你拿到一只公主蜂和一只雄蜂。不过如果你是个真正的受虐狂或者全收集强迫症肝帝，这里有一些关于它们的生成的信息：%n%n* 生成在 Y=1 到 Y=25 的高度%n* 生成在石头中，需要五面被包围，不限于原版石头%n* 所在的生物群系需要带有以下一个或多个标签：%n   * MOUNTAINS：实际的山地地形可能不算，重要的是生物群系类型%n      * 例如：峡谷%n   * HILLS：同理，实际的丘陵地形也不算%n      * 例如：积雪针叶林%n   * MAGICAL：和前两者不同，这里确实带点魔幻要素%n      * 例如：魔法森林是显而易见的，但樱花林也算%n* 周围会环绕一小条红石矿脉，这通常会把蜂巢旁边的任何空隙都填满%n%n它们偶尔也会莫名其妙地出现在其他群系里。我们的养蜂实习生就在繁茂沙漠里发现过一个深层蜂巢：%n%n繁茂沙漠 [炎热， 干燥， 热带草原， 繁茂， 沙地]%n%n你可以在NEI里导出群系数据：点击NEI选项按钮（那个扳手图标），然后点工具按钮，接着是数据导出按钮，最后点群系分类里的导出按钮。这会在整合包根目录下创建一个“dumps”文件夹，里面有 biome.csv 文件。列表中任何带有 HILLS、MOUNTAINS 和/或 MAGICAL 标签的群系都可能生成深层蜂巢。你可以把这些群系名称输入到自然指南针里，看看附近有没有。%n%n探矿仪可以探测到这些蜂巢周围的小型矿物囊（痕迹、少量样本）。如果你用的是那种带显示屏的电子探矿仪，它会显示成几个红色像素点。大块的显示通常只是普通的矿脉。在地表用寻矿法杖效果不好，顺着熔岩脉络和矿道找会更有帮助。充满红石的矿脉会让这两种工具的信号都爆表。%n%n当然，直接买蜂巢是最省事的办法。%n%n[note]养蜂人笔记：%n%n如果你运气实在差到家，得到了一只卑贱种公主蜂，那就先拿它多产些工蜂，以后拿来把其他优质公主蜂转成调谐蜂。不过，如果直接用原版的公主蜂，蜜蜂会被强制突变成寻常蜂。你有两个选择：%n%n1. 使用带有稳定器模块的蜂箱组来阻止突变%n2. 在开始前，先培养一只不会落入谐振蜂育种路线里的公主蜂[/note]
+betterquesting.quest.EM4Z9io4QGSBNdSnymJNmg.desc=你现在开始将接触魔法蜜蜂。这个模组里有一种普通蜜蜂叫谐律蜂，只能从主世界的深层蜂巢中获取。这些蜂巢找起来相当折磨人，所以我建议直接用硬币买蜂巢，直到你拿到一只公主蜂和一只雄蜂。不过如果你是个真正的受虐狂或者全收集强迫症肝帝，这里有一些关于它们的生成的信息：%n%n* 生成在 Y=1 到 Y=25 的高度%n* 生成在石头中，需要五面被包围，不限于原版石头%n* 所在的生物群系需要带有以下一个或多个标签：%n   * MOUNTAINS：实际的山地地形可能不算，重要的是生物群系类型%n      * 例如：峡谷%n   * HILLS：同理，实际的丘陵地形也不算%n      * 例如：积雪针叶林%n   * MAGICAL：和前两者不同，这里确实带点魔幻要素%n      * 例如：魔法森林是显而易见的，但樱花林也算%n* 周围会环绕一小条红石矿脉，这通常会把蜂巢旁边的任何空隙都填满%n%n它们偶尔也会莫名其妙地出现在其他群系里。我们的养蜂实习生就在繁茂沙漠里发现过一个深层蜂巢：%n%n繁茂沙漠 [炎热， 干燥， 热带草原， 繁茂， 沙地]%n%n你可以在NEI里导出群系数据：点击NEI选项按钮（那个扳手图标），然后点工具按钮，接着是数据导出按钮，最后点群系分类里的导出按钮。这会在整合包根目录下创建一个“dumps”文件夹，里面有 biome.csv 文件。列表中任何带有 HILLS、MOUNTAINS 和/或 MAGICAL 标签的群系都可能生成深层蜂巢。你可以把这些群系名称输入到自然指南针里，看看附近有没有。%n%n探矿仪可以探测到这些蜂巢周围的小型矿物囊（痕迹、少量样本）。如果你用的是那种带显示屏的电子探矿仪，它会显示成几个红色像素点。大块的显示通常只是普通的矿脉。在地表用寻矿法杖效果不好，顺着熔岩脉络和矿道找会更有帮助。充满红石的矿脉会让这两种工具的信号都爆表。%n%n当然，直接买蜂巢是最省事的办法。%n%n[note]养蜂员笔记：%n%n如果你运气实在差到家，得到了一只卑贱种公主蜂，那就先拿它多产些工蜂，以后拿来把其他优质公主蜂转成谐律蜂。不过，如果直接用原版的公主蜂，蜜蜂会被强制突变成寻常蜂。你有两个选择：%n%n1. 使用带有稳定器模块的蜂箱组来阻止突变%n2. 在开始前，先培养一只不会落入谐律蜂育种路线里的公主蜂[/note]
 
 # Quest: Uranus
 betterquesting.quest.L38n8nAGSHGtZuBgrrf1mg.name=天王星
@@ -11929,7 +11929,7 @@ betterquesting.quest.S8uP6eAqQ0Wc8ouKTvq2Hg.desc=这种蜜蜂可以让你在超�
 
 # Quest: Infernal
 betterquesting.quest.SlWASRc9TkKi7H0KiDPAlQ.name=地狱蜂
-betterquesting.quest.SlWASRc9TkKi7H0KiDPAlQ.desc=地狱蜂是一种平凡的蜜蜂：你可以从蜂巢中获得它们，且它们没有亲代。%n%n地狱蜂的蜂巢在下界，周围环绕着下界石英。避开矿脉区块中那些大块的下界石英，而要找小片的下界石英。任何有恶魂出没的开阔地带都会有几小片这样的石英。或者，如果你在挖隧道，也难免会撞见这些小片的石英矿。%n%n僵尸猪人如果看到你在挖掘它们的石英，就会发怒，所以不妨先把石英周围的下界岩挖掉，看看是不是一整块实心的石英簇，有可能里面就包着一个蜂巢。如果是的话，你只需再挥一两下矿锤，就可能挖出一个地狱蜂巢。%n%n还有另一种方式获得这种蜂巢：§o用硬币买！叮当！%n§o§r%n对于一种平凡的蜜蜂来说，它们的熔融蜂巢挺不错。离心后能得到耐火蜂蜡，可以用来做防火木材和耐火胶囊。%n%n[warn]地狱蜂具有举世皆敌性状，所以它们会伤害实体——也就是你——当你处于它们领地内时。在开始摆弄它们之前，你需要一套养蜂人套装。或者，如果你把它们安置在一个偏僻的地方，你也可以单纯的快速跑开。不过顺便说一句，这招对于所有攻击性蜜蜂来说并非长久之计。[/warn]%n%n[note]育种员笔记：如果你能找到炎热/干旱的气候，就可以在主世界养殖这些蜜蜂。不确定时，放一个蜂房，看看其GUI右上角显示的是什么气候。即便蜜蜂不是“欢欣鼓舞”的状态，只要能从中获得雄蜂用于育种就行。这样你在杂交时就不必为了伺候挑剔的蜂后而反复奔波于下界了。%n%n用下界疣让它们保持愉悦，别忘了还要灵魂沙！%n%n它们不会与其他普通蜜蜂（如普通蜂、栽培蜂等）杂交产出新种类，所以如果你有炼狱雄蜂，就可以把另一只普通公主蜂转化为炼狱公主蜂。只是操作时需要小心一些。例如，如果你对一只凛冬公主蜂这样做，最终可能会得到一只需要酷热/干旱气候，但同时需要雪来授粉的地狱公主蜂。[/note]
+betterquesting.quest.SlWASRc9TkKi7H0KiDPAlQ.desc=地狱蜂是一种平凡的蜜蜂：你可以从蜂巢中获得它们，且它们没有亲代。%n%n地狱蜂的蜂巢在下界，周围环绕着下界石英。避开矿脉区块中那些大块的下界石英，而要找小片的下界石英。任何有恶魂出没的开阔地带都会有几小片这样的石英。或者，如果你在挖隧道，也难免会撞见这些小片的石英矿。%n%n僵尸猪人如果看到你在挖掘它们的石英，就会发怒，所以不妨先把石英周围的下界岩挖掉，看看是不是一整块实心的石英簇，有可能里面就包着一个蜂巢。如果是的话，你只需再挥一两下矿锤，就可能挖出一个地狱蜂巢。%n%n还有另一种方式获得这种蜂巢：§o用硬币买！叮当！%n§o§r%n对于凡俗蜜蜂来说，它们的熔融蜂巢挺不错。离心后能得到耐火蜂蜡，可以用来做防火木材和耐火胶囊。%n%n[warn]地狱蜂具有举世皆敌性状，所以它们会伤害实体——也就是你——当你处于它们领地内时。在开始摆弄它们之前，你需要一套养蜂员套装。或者，如果你把它们安置在一个偏僻的地方，你也可以单纯的快速跑开。不过顺便说一句，这招对于所有攻击性蜜蜂来说并非长久之计。[/warn]%n%n[note]育种员笔记：如果你能找到炎热/干旱的气候，就可以在主世界养殖这些蜜蜂。不确定时，放一个蜂房，看看其GUI右上角显示的是什么气候。即便蜜蜂不是“欢欣鼓舞”的状态，只要能从中获得雄蜂用于育种就行。这样你在杂交时就不必为了伺候挑剔的蜂后而反复奔波于下界了。%n%n用下界疣让它们保持愉悦，别忘了还要灵魂沙！%n%n它们不会与其他普通蜜蜂（如普通蜂、栽培蜂等）杂交产出新种类，所以如果你有炼狱雄蜂，就可以把另一只普通公主蜂转化为炼狱公主蜂。只是操作时需要小心一些。例如，如果你对一只凛冬公主蜂这样做，最终可能会得到一只需要酷热/干旱气候，但同时需要雪来授粉的地狱公主蜂。[/note]
 
 # Quest: Trinium
 betterquesting.quest.V3flGsmJS0KdoLi63cw0lw.name=三元金属
@@ -11969,7 +11969,7 @@ betterquesting.quest.csd4ls5qRbSctFw65k9juw.desc=巴纳德F - 按F致敬
 
 # Quest: Gold
 betterquesting.quest.jvKBzB6tRpCQGlnboQxSAA.name=金蜂
-betterquesting.quest.jvKBzB6tRpCQGlnboQxSAA.desc=获取黄金的方法有很多，但这里还有一种方法适合专心致志的养蜂人。这个繁殖链最终会让你到达阳光化合物蜂。你需要一块黄金和一个温度较高的生物群落。用铜蜂和铅蜂繁殖它们。
+betterquesting.quest.jvKBzB6tRpCQGlnboQxSAA.desc=获取黄金的方法有很多，但这里还有一种方法适合专心致志的养蜂员。这个繁殖链最终会让你到达阳光化合物蜂。你需要一块黄金和一个温度较高的生物群落。用铜蜂和铅蜂繁殖它们。
 
 # Quest: Pluto
 betterquesting.quest.m6IZ4sQnQrekZK6pkb5dOg.name=冥王星
@@ -11981,7 +11981,7 @@ betterquesting.quest.mxb6nh1rQDS5d6WWov5ULQ.desc=海王星蜂可以让你获取�
 
 # Quest: Essentia
 betterquesting.quest.noSgUClGTO6zMgENR9pwtw.name=源质蜂
-betterquesting.quest.noSgUClGTO6zMgENR9pwtw.desc=这只蜜蜂不直接生产任何东西，而是牺牲自己的生命来产生液态源质，满足你所有的魔法需求。然而，要做到这一点。它需要在其蜂箱下安装一个养蜂人的沥水器。%n%n蜜蜂生产源质的速度取决于它的工作速度。你必须手持一个装满的源质安瓿右击养蜂人的沥水器来锁定源质类型。%n%n你可以从奇术蜂和朴实蜂来培育它们。%n%n§3你也可以平铺至多九个养蜂人的沥水器在蜂箱组方块下。
+betterquesting.quest.noSgUClGTO6zMgENR9pwtw.desc=这只蜜蜂不直接生产任何东西，而是牺牲自己的生命来产生液态源质，满足你所有的魔法需求。然而，要做到这一点。它需要在其蜂箱下安装一个驭蜂术士的汲取器。%n%n蜜蜂生产源质的速度取决于它的工作速度。你必须手持一个装满的源质安瓿右击汲取器来锁定源质类型。%n%n你可以从守序蜂和混乱蜂来培育它们。%n%n§3你也可以平铺至多九个汲取器在蜂箱组方块下。
 
 # Quest: Mars
 betterquesting.quest.oofRxeE1QBSGyew83metLg.name=火星
@@ -12078,7 +12078,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJOA.desc=一个以火为主题的生物�
 
 # Quest: Ghost Amulet
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJOQ.name=幽魂护符
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJOQ.desc=幽魂护符（未纯化）这种物品的唯一获取方式就是将一个绿宝石，一根线和一个末地粉丢进末影黏浆中。%n%n拥有不纯的幽魂护符后，你还需要进行奇术注魔，可能比较贵。或者将其制成真正的幽魂护符（或许末影全书中记载着更传统的注魔方式）。%n%n只要将它放在背包里，它就可以保护玩家免受森林幽灵的伤害，从而提供一种获取灵质的方法。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJOQ.desc=幽魂护符（未纯化）这种物品的唯一获取方式就是将一个绿宝石，一根线和一个末地粉丢进末影黏浆中。%n%n拥有未纯化的幽魂护符后，你还需要进行奇术注魔，可能比较贵。或者将其制成真正的幽魂护符（或许末影全书中记载着更传统的注魔方式）。%n%n只要将它放在背包里，它就可以保护玩家免受森林幽灵的伤害，从而提供一种获取灵质的方法。
 
 # Quest: Blank Gem
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJOg.name=空白宝石
@@ -12334,15 +12334,15 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACYg.name=铅、方铅、银和冰晶石
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACYg.desc=你无法在主世界或下界找到铅。该探索神秘的暮色森林了。在Y=5-40寻找冰晶石矿脉。%n%n从这个矿脉中，你能获得铅、银、冰晶石（用于生产铝）和方铅（更多的铅）。%n%n主世界和下界的贫瘠矿中有少量的银，但暮色森林中是更好的银的来源。
 
 # Quest: Enchanted Earth
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAD6g.name=魔法泥土
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAD6g.desc=魔法泥土可以让树苗或者作物在上面生长的更快。 多块魔法泥土堆叠在一起的时候会随机加速顶端的时间流逝。 变相随机让树苗或者作物的生长速度增加一点。 注：在奇术秘典：奇术养蜂学找到相关研究。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAD6g.name=附魔泥土
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAD6g.desc=附魔泥土能让种在其上的树苗和种子生长得更快。当多个附魔泥土上下堆叠时，它有概率给上方方块增加刻数，并一路累加到最顶层。这会随机略微加快生长速度。
 
 # Quest: Iron Capped Greatwood Wand
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADHg.name=铁端宏伟之木法杖
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADHg.name=铁封端的宏伟之木法杖
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADHg.desc=制作金端宏伟之木法杖需要30vis，但你的旧法杖的极限是25。所以先做一把铁或铜端的宏伟之木法杖，达到50vis容量，然后在下一个任务，制作一把金端宏伟之木法杖。%n%n§3你可以在杖端，核心，或是BOSS材料上按‘U’键使用NEI找到这个魔杖的正确GTNH配方。
 
 # Quest: Gold-Banded Greatwood Scepter
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADbQ.name=金纹宏伟之木权杖
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADbQ.name=金环箍的宏伟之木权杖
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADbQ.desc=权杖是用杖柄、元始符咒、三个杖端、一个暮色森林怪物掉落物、和一些螺丝制成的。可使用任何种类的杖柄和杖端，但三个杖端必须是同类的。权杖无法安装法杖核心，但魔力存储量是相同杖柄制成法杖的150%%，并提供额外10%%的Vis减免。%n%n这对于你的所有合成需求和进一步的发展都是理想的选择！%n%n[note]有多种方法可以获得足够的Vis容量来制作权杖。如果你还不能制作它，也许先进行融合，再给自己做一些具有更好的Vis减免的靴子。[/note]
 
 # Quest: Primal Charm
@@ -12358,7 +12358,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAELw.name=魔法地图
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAELw.desc=要制作魔法地图，你需要魔法地图核心和一叠纸。%n%n右键使用魔法地图后，它会为你绘制附近区域的地图，并标注出BOSS的位置。你需要按照成就指引，依次击杀不同BOSS，以探索剩下的暮色森林。%n%n首先需要击杀的是娜迦。除了成就指引外，任务书的另一章节也会告诉你击杀BOSS的顺序。 在24个小时之内你只能得到一张魔法地图，所以要小心使用！%n%n§4请记住！一定要在暮色森里中使用魔法地图。在主世界或其他任意维度使用都会给服务器带来延迟！
 
 # Quest: Scribing Tool
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAESA.name=书写工具
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAESA.name=抄写工具
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAESA.desc=需要笔和纸才可以解锁某项研究。 而想要进行研究，你需要在研究台中放入抄写工具、研究笔记进行连连看，所以你最好做两个。 哦别忘了你还需要一些墨水。%n%n注意：Thaumcraft-Research-Tweaks重做了研究台的GUI.现在，各要素之间的拖&放已经整合进了GUI.你还可以在拖动要素时右键，即可直接放下要素同时不影响继续拖动；在连连看的时候同样适用。 这些新特性都已经写入了奇术秘典，请查看‘研究’、‘研究专长’、‘研究精通’和‘研究拷贝’页。
 
 # Quest: Enchanting Table 1.0
@@ -12407,7 +12407,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFWQ.desc=每个奇术工艺的蕴魔石�
 
 # Quest: Just Tell Me What to Scan Already!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFtQ.name=告诉我要扫描什么！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFtQ.desc=不想再猜测什么物品含有什么要素？只想直接开始工作？那就扫描这些东西吧。第一组需要按顺序扫描。如果其中的某些物品无法扫描出结果，先尝试扫点别的（特别是第三组）。%n%n洒水壶%n火把%n煤%n草方块%n活板门%n箱子%n玻璃%n白骨方块%n鸡%n灵魂沙%n纸%n腐肉%n小麦%n燧石%n黑曜石%n%n灰云%n任意染料%n羊毛%n蜘蛛眼%n雪球%n牛奶%n原版锄%n原版镐%n箭%n原版护甲%n水银%n栅栏门%n铁粒%n金%n僵尸之脑%n末影珍珠%n黏液球%n任意腐化物；你可以往坩埚里塞满物品制造咒波黏浆，以生成奇术史莱姆（别在基地里这么干）%n任意要素的空灵精粹（游灵的掉落物，也可以手撸节点）%n%n锌曜钢锭%n铂金属粉%n细铜导线%n磁铁矿粉%n钍粉%n猪%n下界岩%n金制护甲%n床%n拴绳%n恶魂之泪%n时钟%n水晶矩阵锭%n%n剩下5种要素只能通过要素合成/创造节点获取。可以尝试结合以下要素：%n%nCognitio（思维） + Ordo（秩序）%nCognitio（思维） + Vitium（腐化）%nVacuos（虚空） + Motus（移动）%nLux（光明） + Primordium（始源）%nHumanus（人类） + Iter（旅行）%n%n请注意，以上列表仅用于解锁要素，你可能还需要扫描一些特定物品（比如下界传送门），以解锁某些隐藏研究。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFtQ.desc=不想再猜测什么物品含有什么要素？只想直接开始工作？那就扫描这些东西吧。第一组需要按顺序扫描。如果其中的某些物品无法扫描出结果，先尝试扫点别的（特别是第三组）。%n%n洒水壶%n火把%n煤%n草方块%n活板门%n箱子%n玻璃%n白骨方块%n鸡%n灵魂沙%n纸%n腐肉%n小麦%n燧石%n黑曜石%n%n灰云%n任意染料%n羊毛%n蜘蛛眼%n雪球%n牛奶%n原版锄%n原版镐%n箭%n原版护甲%n水银%n栅栏门%n铁粒%n金%n僵尸大脑%n末影珍珠%n黏液球%n任意腐化物；你可以往坩埚里塞满物品制造咒波黏浆，以生成奇术史莱姆（别在基地里这么干）%n任意要素的空灵精粹（游灵的掉落物，也可以手撸节点）%n%n锌曜钢锭%n铂金属粉%n细铜导线%n磁铁矿粉%n钍粉%n猪%n下界岩%n金制护甲%n床%n拴绳%n恶魂之泪%n时钟%n水晶矩阵锭%n%n剩下5种要素只能通过要素合成/创造节点获取。可以尝试结合以下要素：%n%nCognitio（思维） + Ordo（秩序）%nCognitio（思维） + Vitium（腐化）%nVacuos（虚空） + Motus（移动）%nLux（光明） + Primordium（始源）%nHumanus（人类） + Iter（旅行）%n%n请注意，以上列表仅用于解锁要素，你可能还需要扫描一些特定物品（比如下界传送门），以解锁某些隐藏研究。
 
 # Quest: Warp Warnings
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG8g.name=扭曲警报
@@ -12475,7 +12475,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIEw.desc=在你拥有了揭示护目镜�
 
 # Quest: BRRRRAAAAAAAIIIIIIINNNNNNNSSSSS
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIYg.name=脑脑脑脑脑脑子子子子子子
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIYg.desc=自动化魔法对于“聪明”的法师接下来该做什么总是有点含糊其辞。制作一些水晶之脑并扫描它们，以解锁下一阶段。你会想用上至今收集的僵尸之脑，它们来自凶险节点生成的危险狂怒僵尸。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIYg.desc=自动化魔法对于“聪明”的法师接下来该做什么总是有点含糊其辞。制作一些水晶之脑并扫描它们，以解锁下一阶段。你会想用上至今收集的僵尸大脑，它们来自凶险节点生成的危险狂怒僵尸。
 
 # Quest: Gimme gimme gimme
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIYw.name=给我给我给我
@@ -12503,7 +12503,7 @@ betterquesting.quest.HF-prjNuRP-RUOYzn170cQ.desc=比较器是非常有用的设�
 
 # Quest: Taint Warnings
 betterquesting.quest.JyVKlIbSSiaXjYfQ2FFLhQ.name=腐化警告
-betterquesting.quest.JyVKlIbSSiaXjYfQ2FFLhQ.desc=现在你已经能够以源质的形式使用魔力，这里是关于腐化的警告。%n%n如果存储的方法不正确，在源质状态下的魔力是不稳定的。如果放置太久，或者清空坩锅时，源质会分解。但它不是分解为魔力，而是分解为咒波。%n%n咒波可能是液态或者气态，但无论怎样，它的存在只会是个麻烦。 身处于在咒波环境下的奇术使可能会染上咒波流感，这种状态下引导魔力会更加困难，不过只是暂时的。%n%n更大浓度的咒波会固化成为奇术史莱姆，这些奇异的生物会试图相互融合以变得更大。它们虽然有点危险，但对和大多数怪物一样，他们也无法抵抗弩箭的攻击力。%n%n然而，如果让过多的咒波停留太久，它将腐蚀土地并形成触手。这是所谓的腐化。触手（以及其形成的腐化草丛）会传播并形成腐化之地，扭曲魔法并吞噬之。而节点尤其脆弱，如果节点处于在这种被扭曲的魔法中，它们会变为腐化节点。%n%n摧毁触手可以阻止传播，但除非§o所有§r的触手都被摧毁，否则这只是暂时的。更有效的解决方法是摧毁腐化之地本身，因为在这个特定生物群系之外，触手会迅速衰竭并死亡。%n%n如果你在用你的坩埚时§o极其§r粗心，实际上你是可以创造出腐化之地的。因此，你最好尽量减少浪费源质，并清理任何你所浪费的东西。
+betterquesting.quest.JyVKlIbSSiaXjYfQ2FFLhQ.desc=现在你已经能够以源质的形式使用魔力，这里是关于腐化的警告。%n%n如果存储的方法不正确，在源质状态下的魔力是不稳定的。如果放置太久，或者清空坩锅时，源质会分解。但它不是分解为魔力，而是分解为咒波。%n%n咒波可能是液态或者气态，但无论怎样，它的存在只会是个麻烦。 身处于在咒波环境下的奇术使可能会染上咒波流感，这种状态下引导魔力会更加困难，不过只是暂时的。%n%n更大浓度的咒波会固化成为奇术史莱姆，这些奇异的生物会试图相互融合以变得更大。它们虽然有点危险，但对和大多数怪物一样，他们也无法抵抗弩箭的攻击力。%n%n然而，如果让过多的咒波停留太久，它将腐蚀土地并形成触手。这是所谓的腐化。触手（以及其形成的纤维状腐化）会传播并形成腐化之地，扭曲魔法并吞噬之。而节点尤其脆弱，如果节点处于在这种被扭曲的魔法中，它们会变为腐化节点。%n%n摧毁触手可以阻止传播，但除非§o所有§r的触手都被摧毁，否则这只是暂时的。更有效的解决方法是摧毁腐化之地本身，因为在这个特定生物群系之外，触手会迅速衰竭并死亡。%n%n如果你在用你的坩埚时§o极其§r粗心，实际上你是可以创造出腐化之地的。因此，你最好尽量减少浪费源质，并清理任何你所浪费的东西。
 
 # Quest: Growing Glowstone the Magical Way
 betterquesting.quest.LUwrS4RnQGilkbdPQ_DrBg.name=用魔法的方式种植荧石
@@ -12511,7 +12511,7 @@ betterquesting.quest.LUwrS4RnQGilkbdPQ_DrBg.desc=有许多作物都能为你提�
 
 # Quest: Timewood Tree
 betterquesting.quest.LjblTeS1RdGLz6IeIq5oWw.name=时光树
-betterquesting.quest.LjblTeS1RdGLz6IeIq5oWw.desc=时光树的时钟是一种可以从暮色森林获取的特殊方块。它可以加速半径 16 格范围内原版作物的生长，让农场效率显著提升。%n%n想要获得它，你必须探索暮色森林巨树的内部，搜寻隐藏在其中的战利品宝箱。你有极小概率能找到时光树树苗。待树苗长成后，时钟便会生成在树木内部。%n[warn]%n树木长成后，你需要使用带有精准采集的工具才能获得时光树的时钟。[/warn]%n[note]%n如果你不用精准采集破坏它，则会掉落数个原版的时钟。[/note]
+betterquesting.quest.LjblTeS1RdGLz6IeIq5oWw.desc=时光树时钟是一种可以从暮色森林获取的特殊方块。它可以加速半径 16 格范围内原版作物的生长，让农场效率显著提升。%n%n想要获得它，你必须探索暮色森林巨树的内部，搜寻隐藏在其中的战利品宝箱。你有极小概率能找到时光树树苗。待树苗长成后，时钟便会生成在树木内部。%n[warn]%n树木长成后，你需要使用带有精准采集的工具才能获得时光树时钟。[/warn]%n[note]%n如果你不用精准采集破坏它，则会掉落数个原版的时钟。[/note]
 
 # Quest: Shadow Metal
 betterquesting.quest.NO4JlNzcR_-1gaQi-kb3JA.name=暗影金属
@@ -12543,11 +12543,11 @@ betterquesting.quest._N4B3gVMTZOoUdf9--7aPQ.desc=为了确保没有不速之客�
 
 # Quest: Pushing Back the Taint
 betterquesting.quest.aWvML-AaSIyjyNj5ElS4VQ.name=赶走腐化
-betterquesting.quest.aWvML-AaSIyjyNj5ElS4VQ.desc=那么，如何才能真正摧毁腐化之地？%n%n这些空灵花会清除自身周围小范围内的腐化之地，进而杀死任何腐化草丛。它们不能清除腐化节点。也不一定会让腐化的生物群系恢复原状，但它们会提供一个屏障。%n%n如果你很难在银树周围找到他们的材料微光叶，你可以通过LV组装机合成微光叶。他们还有一种CropsNH作物版本（Shimmerleaf）。
+betterquesting.quest.aWvML-AaSIyjyNj5ElS4VQ.desc=那么，如何才能真正摧毁腐化之地？%n%n这些空灵花会清除自身周围小范围内的腐化之地，进而杀死任何纤维状腐化。它们不能清除腐化节点。也不一定会让腐化的生物群系恢复原状，但它们会提供一个屏障。%n%n如果你很难在银树周围找到他们的材料微光叶，你可以通过LV组装机合成微光叶。他们还有一种CropsNH作物版本（Shimmerleaf）。
 
 # Quest: Adding More Functions
 betterquesting.quest.ad_fPxg-ThqyyuppTrG1gQ.name=添加更多功能
-betterquesting.quest.ad_fPxg-ThqyyuppTrG1gQ.desc=其中一种改进就是钝化红晶。%n%n钝化红晶允许你用法杖右击设置一个阈值，这能控制多强的红石信号才能通过。这对检测储罐储量或者电力缓存多少很有帮助。%n%n[note]红石专家需要注意一点： 钝化红晶会检查所在方块的信号强度，而不是像比较器那样检查前一个方块的信号强度。[/note]
+betterquesting.quest.ad_fPxg-ThqyyuppTrG1gQ.desc=其中一种改进就是致密红晶。%n%n致密红晶允许你用法杖右击设置一个阈值，这能控制多强的红石信号才能通过。这对检测储罐储量或者电力缓存多少很有帮助。%n%n[note]红石专家需要注意一点： 致密红晶会检查所在方块的信号强度，而不是像比较器那样检查前一个方块的信号强度。[/note]
 
 # Quest: Understanding Wand Progression
 betterquesting.quest.bfrxXr1iSpGQS8iV95nJeA.name=理解法杖进阶
@@ -12716,7 +12716,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABKw.desc=一个一个去检查你的罐�
 
 # Quest: Cleaning the Goo
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABLA.name=清理黏浆
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABLA.desc=如果你经常进行注魔，那么你肯定很讨厌注魔过程中产生的咒波黏浆。净化之锹可以帮你清理这些咒波黏浆，所以在注魔过程中这可是一个必不可少的工具！（奇术秘典-伪经）%n%n§3实际上，如果你对所做的注魔有充分的准备的话，可以让这东西完全无用武之地。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABLA.desc=如果你经常进行注魔，那么你肯定很讨厌注魔过程中产生的咒波黏浆。净化者之锹可以帮你清理这些咒波黏浆，所以在注魔过程中这可是一个必不可少的工具！（奇术秘典-伪经）%n%n§3实际上，如果你对所做的注魔有充分的准备的话，可以让这东西完全无用武之地。
 
 # Quest: One Does Not Simply...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABLQ.name=都不简单
@@ -12784,7 +12784,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFeQ.desc=尝试为你的震击核心添�
 
 # Quest: Oriharukon Screws
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFeg.name=奥利哈钢螺丝
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFeg.desc=末影螺丝很好，但是如果通过它们的vis太多，它们似乎会破裂。 做一些奥利哈钢螺丝吧。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFeg.desc=末影合金螺丝很好，但是如果流过的Vis太多，它们似乎会破裂。 做一些奥利哈钢螺丝吧。
 
 # Quest: A Magical Box
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAH5A.name=神奇的盒子
@@ -12856,7 +12856,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALRQ.desc=如果你稍微涉入一点黑�
 
 # Quest: So many options for the core!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMiA.name=太多杖芯可选！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMiA.desc=下个杖芯有太多可选！首先是六种元素杖芯：寒霜，烈焰，白骨，黑曜石，甘蔗和石英。它们都十分相似。%n%n剩下的两个选项更有意思。转化法杖的容量相同，但制作成本更低！它还有一种很不错的能力，让充能变得更容易。%n%n最后，奇金杖芯能做出容量略高的法杖。但它的制作成本也比其他杖芯更高。根据当前的Vis减免，你可能无法立刻制作它，得先选择其他选项之一。%n%n§3你只需要制作列出的其中一种杖芯来完成任务。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMiA.desc=下个杖芯有太多可选！首先是六种元素杖芯：寒霜，烈焰，白骨，黑曜石，甘蔗和石英。它们都十分相似。%n%n剩下的两个选项更有意思。嬗变法杖的容量相同，但制作成本更低！它还有一种很不错的能力，让充能变得更容易。%n%n最后，奇金杖芯能做出容量略高的法杖。但它的制作成本也比其他杖芯更高。根据当前的Vis减免，你可能无法立刻制作它，得先选择其他选项之一。%n%n§3你只需要制作列出的其中一种杖芯来完成任务。
 
 # Quest: Ignore the Glint in Their Eyes
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMyA.name=无视它们眼中的光芒
@@ -13182,7 +13182,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcw.desc=法杖核心：魔力碎片可�
 
 # Quest: A Taste of Their Own Medicine
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdA.name=以彼之道还施彼身
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdA.desc=法杖核心：邪术允许使用者发射与邪术守卫相同的邪术球。每次发射都有概率让施术者获得一般扭曲。%n%n[note]该核心可以在核心调制台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级提高造成的伤害%n§5腐蚀§r（3级）：邪术球会给目标造成凋零效果%n§5明晰§r（5级）：施术者使用该核心时不再获得扭曲值
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdA.desc=法杖核心：暗物质可让持有者发射与邪术守卫相同的弹射物。每发射一枚弹射物，施法者都有概率获得粘性扭曲。%n%n[note]该核心可以在核心调制台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级提高造成的伤害%n§5腐蚀§r（3级）：法球现在会对目标施加凋零效果%n§5理智§r（5级）：施法者使用此核心时不再获得扭曲
 
 # Quest: So Take Me Back in Time...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdQ.name=So Take Me Back in Time...
@@ -13190,11 +13190,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdQ.desc=法杖核心：时间会将时�
 
 # Quest: Can You Feel the Sunshine?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdg.name=Can You Feel the Sunshine?
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdg.desc=法杖核心：天气可以随心控制停雨降雨。是注魔太阳能发电机（水）的最好伙伴！%n%n[note]该核心可以在核心调制台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n%n译者注：任务标题“Can You Feel the Sunshine？”是游戏《索尼克R》中的一首曲子，中文翻译为“你能感受到阳光吗？”
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdg.desc=法杖核心：气象可以随心控制停雨降雨。是注魔太阳能发电机（水）的最好伙伴！%n%n[note]该核心可以在核心调制台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n%n译者注：任务标题“Can You Feel the Sunshine？”是游戏《索尼克R》中的一首曲子，中文翻译为“你能感受到阳光吗？”
 
 # Quest: A Battlemage's Best Friend
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdw.name=战斗法师的最佳伴侣
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdw.desc=法杖核心：法师之锤可以被任何法杖装备，并且可以增加最多15颗心的攻击伤害。将其装备在手杖上会造成双倍的伤害。%n%n[note]该核心可以在核心调制台上进行以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级提高造成的伤害%n§5嗜血§r（等级5）：击杀生物时可能如水晶匕首般掉落结晶血液
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdw.desc=法杖核心：法师之锤可以被任何法杖装备，并且可以增加最多15颗心的攻击伤害。将其装备在手杖上会造成双倍的伤害。%n%n[note]该核心可以在核心调制台上进行以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：每级提高造成的伤害%n§5嗜血§r（等级5）：击杀生物时可能如水晶匕首般掉落水晶之血
 
 # Quest: Walking is Too Hard...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFeA.name=行路难……
@@ -13202,7 +13202,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFeA.desc=法杖核心：闪烁是一个�
 
 # Quest: Scrub, Scrub, Scrub...
 betterquesting.quest.bGdFghCeQfuBhAeMWxJJ8A.name=洗刷刷洗刷刷
-betterquesting.quest.bGdFghCeQfuBhAeMWxJJ8A.desc=法杖核心：咒波净化是那些粗心大意和疯狂的奇术使们的趁手法杖核心。它能产生一道光束，清除咒波黏浆和咒波瓦斯。%n%n[note]该核心可以在核心调制台上进行以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：加速咒波净化%n§5结晶§r：1级时清除咒波时掉落结晶Potentia源质，2级时掉落随机要素的结晶源质。与§5扭曲§r和§5平静§r冲突%n§5扭曲§r：清除咒波时给予使用者临时扭曲。与§5结晶§r冲突%n§5平静§r（等级5，需要§5扭曲§r）：取消§5扭曲§r的效果。清除咒波时移除少量临时或黏性扭曲。与§5结晶§r冲突
+betterquesting.quest.bGdFghCeQfuBhAeMWxJJ8A.desc=法杖核心：咒波净化是那些粗心大意和疯狂的奇术使们的趁手法杖核心。它能产生一道光束，清除咒波黏浆和咒波气体。%n%n[note]该核心可以在核心调制台上进行以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5效能§r：加速咒波净化%n§5结晶§r：1级时清除咒波时掉落结晶Potentia源质，2级时掉落随机要素的结晶源质。与§5扭曲§r和§5平静§r冲突%n§5扭曲§r：清除咒波时给予使用者临时扭曲。与§5结晶§r冲突%n§5平静§r（等级5，需要§5扭曲§r）：取消§5扭曲§r的效果。清除咒波时移除少量临时或黏性扭曲。与§5结晶§r冲突
 
 # Quest: But Duct Tape Already is Magical!
 betterquesting.quest.l4q7oG79RfCZjnE_Ys57DA.name=胶带本身就已经够魔法了！
@@ -13223,7 +13223,7 @@ betterquesting.quest.7QI56xG-TnSlR4FA3EGzTw.desc=在获得魔力之后，你就�
 
 # Quest: The Roots of Magic
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMlA.name=魔法的根基
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMlA.desc=如果你熟悉植物魔法，会注意到主世界明显没有神秘花和微光蘑菇。很遗憾，如此漂亮的魔力展现方式需要你提升自己的魔法水平。现在你得利用这个新维度所提供的东西。%n%n暮色森林的深层洞穴中，在Y轴较低的地方，可以找到微光蘑菇。这些是你的起始材料，可以用来代替花瓣。注意，与花不同，你现在还不能种植它们，所以要小心使用。%n%n[note]如果你已发展巫术，或找到了获得龙矿的方法，可以用花肥种植一些真正的神秘花。这个任务需要白色的花，因为它们之后可用于白雏菊。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMlA.desc=如果你熟悉植物魔法，会注意到主世界明显没有神秘花和微光蘑菇。很遗憾，如此漂亮的魔力展现方式需要你提升自己的魔法水平。现在你得利用这个新维度所提供的东西。%n%n暮色森林的深层洞穴中，在Y轴较低的地方，可以找到微光蘑菇。这些是你的起始材料，可以用来代替花瓣。注意，与花不同，你现在还不能种植它们，所以要小心使用。%n%n[note]如果你已发展巫术，或找到了获得龙素的方法，可以用花肥种植一些真正的神秘花。这个任务需要白色的花，因为它们之后可用于白雏菊。[/note]
 
 # Quest: Flower Grafting
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMlQ.name=花卉嫁接
@@ -14673,7 +14673,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAEsA.desc=既然你已经有了一个聚�
 
 # Quest: Turbine Time
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEsQ.name=§d§l涡轮时间
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEsQ.desc=你崭新的等离子涡轮需要一个全新的转子来驱动它。你可以使用任何GT材料制造涡轮，但是目前涡轮的最佳材料是普通龙锭。%n%n[warn]请一定要先在创造模式或者GTNH发电计算器（以下链接）中测试！[/warn]%n[url]https://docs.google.com/spreadsheets/d/1FTFdfmY_UWbTbFOyNzARKeI90pbHvPBH6M3JHJmaC-E/edit?usp=dsharing[/url]%n%n使用涡轮时，需要注意流速。要手动计算最佳流速，只需将涡轮所列不同燃料的最佳流量除以对应等离子的燃值（EU/L）。你也可以在大型涡轮运行时（只需要提供很少的燃料让它动起来就行）直接扫描主方块，即可获知该涡轮转子使用某种燃料对应的最佳流速。使用流体校准器，确保所提供的燃料速度与涡轮的最佳流速匹配，以发挥最高的燃料效率；不过你也可以选择超出此最佳流速，以较低效率为代价获得更高的功率输出。等离子涡轮在超出最佳流量时的效率保持上表现最佳。%n%n当你为涡轮提供超过最佳流速的燃料时，涡轮的输出功率提高，但燃料效率降低，同时最高输出功率取决于涡轮转子类型及其超载效率等级。对于等离子涡轮，超载效率等级1：最高超载250%%，输出功率158%%；超载效率等级2：最高超载400%%，输出功率214%%；超载效率等级3：最高超载550%%，输出功率301%%。越接近超载极限，损失的燃料效率越多。决定权在你！%n%n译者注：计算流量时注意单位换算，并向上取整。%n%n[note]关于聚变的更多额外信息，请查看新任务章节“强大的核物理”。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEsQ.desc=你崭新的等离子涡轮需要一个全新的转子来驱动它。你可以使用任何GT材料制造涡轮，但是目前涡轮的最佳材料是普通龙素。%n%n[warn]请一定要先在创造模式或者GTNH发电计算器（以下链接）中测试！[/warn]%n[url]https://docs.google.com/spreadsheets/d/1FTFdfmY_UWbTbFOyNzARKeI90pbHvPBH6M3JHJmaC-E/edit?usp=dsharing[/url]%n%n使用涡轮时，需要注意流速。要手动计算最佳流速，只需将涡轮所列不同燃料的最佳流量除以对应等离子的燃值（EU/L）。你也可以在大型涡轮运行时（只需要提供很少的燃料让它动起来就行）直接扫描主方块，即可获知该涡轮转子使用某种燃料对应的最佳流速。使用流体校准器，确保所提供的燃料速度与涡轮的最佳流速匹配，以发挥最高的燃料效率；不过你也可以选择超出此最佳流速，以较低效率为代价获得更高的功率输出。等离子涡轮在超出最佳流量时的效率保持上表现最佳。%n%n当你为涡轮提供超过最佳流速的燃料时，涡轮的输出功率提高，但燃料效率降低，同时最高输出功率取决于涡轮转子类型及其超载效率等级。对于等离子涡轮，超载效率等级1：最高超载250%%，输出功率158%%；超载效率等级2：最高超载400%%，输出功率214%%；超载效率等级3：最高超载550%%，输出功率301%%。越接近超载极限，损失的燃料效率越多。决定权在你！%n%n译者注：计算流量时注意单位换算，并向上取整。%n%n[note]关于聚变的更多额外信息，请查看新任务章节“强大的核物理”。[/note]
 
 # Quest: All Alone in the Night
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAF1w.name=§9§l长夜漫漫，独身一人
@@ -14809,7 +14809,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIcQ.desc=以下是为格雷科技新手�
 
 # Quest: Moron's Guide to Breeding Better Bees
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIoQ.name=蜜蜂培育傻瓜指南
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIoQ.desc=首先，可别被这里看到的这么多蜜蜂吓到了。还有更多没列出来的，你得靠NEI去找！%n%n哈哈，开玩笑的，别慌！蜜蜂培育线大多会从上到下地逐步解锁，一步步地告诉你接下来能做什么。大图标则代表特别强大的蜜蜂。许多基础蜜蜂有多种培育路线，这里只展示了其中一种。%n%n蜜蜂有两套性状，活跃的（显性基因）和不活跃的（隐性基因），显性基因影响蜜蜂的活动方式，而隐性基因只会影响培育遗传。%n%n每种性状要么是[warn]显性的[/warn]，要么是§9隐性的§r，通常分别用红色和蓝色表示。当你培育出新的公主蜂和雄蜂时，记得检查两套性状，如果一致，就得到了纯种的目标蜜蜂。你可以用带有隐性基因的蜜蜂继续育种，尝试让它们在后续杂交中变成显性。实地考察工具包或者GT扫描仪看不到蜜蜂的隐性基因，需要用蜜蜂分析仪才行。%n%n育种时，有个好办法是先定下一个“模板蜂”。模板蜂是几乎没有杂交潜力的，但它拥有你想要的全部性状——短寿、夜行性、穴居性、耐雨飞行性、湿度与温度耐受性高、生育能力高等等。一旦你有了这只模板蜂，就可以培育出一批显性/隐性基因一致的纯种公主蜂和雄峰。这些就会成为你的种蜂基群。%n%n当你想培育新品种的蜜蜂时，你需要的是雄蜂——这样你就可以动用你的“基群”公主蜂与这只雄蜂杂交，培育出新品种，还不用忍受那些恼人的副作用或限制。如果在杂交中得到了属性不好的公主蜂，你可以用“基群”里的雄蜂把它们“洗”回正常；如果限制很烦人，那就干脆将其束之高阁。记得留着你想要的性状和品种，并逐步把“基群”那些好的性状融合过来。这一步不必在蜂箱里做，也可以用蜂房完成。切记，蜂房中不会发生任何物种突变。卑贱种的蜜蜂很适合用于交换性状，因为它们可以随意处置——在100个繁殖周期后，它们有几率死去，之后每多繁殖一代，死亡几率就会稍微增加一点，不过遗传稳定升级之类的框架可以让它们活得更长久些。%n%n一旦你稳定住了某个品种，就批量培育些雄蜂。你可以用它们把始祖种公主蜂转化成新的品种。始祖种公主蜂不会死亡，不过在某些情况下（比如使用了大量提高产量的框架），她们会退化为卑贱种。石头蜂就是始祖种极好的来源——它们所有的公主蜂都是始祖种，性状还不错，而且地下到处都是。要是有个末影采石场，就可以轻易获取它们。%n%n把两种不同品种的性状变成第三种品种的性状叫做 §o突变§r。只是把一种物种变成另一种则不算。突变的几率以及所需条件都会显示在蜜蜂育种标签页中。突变可能要求蜂箱下方有特定方块、处于特定的月相，或者附近有特定东西才能发生。突变会发生在“显性-隐性”和“隐性-显性”之间。所以，如果你有一只 A:B 的公主蜂（显性 A，隐性 B），想把它变成 C:C 的纯种蜂，你就需要用一只 A:B 的雄蜂来和它配种。这样，公主蜂的显性 A 与雄蜂的隐性 B 杂交，公主蜂的隐性 B 与雄蜂的显性 A 杂交。最终产出的公主蜂和雄蜂，在显性和隐性性状上都有机会发生突变。%n%n如果一只新突变出的蜜蜂在显性和隐性性状上都属于新品种，那它就是“纯种”了。这就是完成任务所需的，也是让这个品种能够长久保留下来的前提。如果突变出的性状只出现在其中一套性状里，那它后续的遗传就只是普通杂交，不会再保留当初引发突变的那些特殊条件。新蜜蜂品种还有一套默认的性状，突变后它会努力表现出这些默认性状。你可能刚开始用的是两个气候适应能力相近的品种，最后却会突变出一个对温湿度要求完全不同的品种。在你培育出纯种蜜蜂之后，还要继续强化你想要的性状，好从它身上拿到其他想要的性状。%n%n说到底，品种本身的性状决定了蜜蜂生产什么，而其余的都可以随意调整。除了品种本身之外，所有性状都可以导入到任何蜜蜂身上。品种也决定了该蜜蜂初始偏好的温度和湿度。特殊品种的蜜蜂需要在其最佳温度/湿度环境下才会产出特殊产物。你可以用蜂箱组或工业蜂箱来模拟类似的环境，但提高耐受性是绝对无效的。%n%n高级框架可以提升突变几率，或者缩短寿命以加快育种周期。但是，过高的倍率会增加基因衰退几率，让始祖种公主蜂退化成卑贱种。%n%n一个推荐的早期蜜蜂育种套路是：先去要塞图书馆里找到一个“湮灭框架”，然后用类似“奇术修复者”的手段让它一直保持修复。这样能极快地缩短蜂后变成后代的周转时间。你可以在蜂箱里手动盯着这个过程，再插上你能找到的其他框架来提高突变率。这个套路甚至可以用到你已经能做蜂箱组之后，不过蜂箱组里还有专门进一步加速的组件。%n%n看起来很复杂吧，因为本来就很复杂！但它也是危险与乐趣并存的！%n%n[note]中文wiki 林业蜜蜂：  [url]https://gtnh.huijiwiki.com/p/424[/url][/note]%n[note]中文wiki 养蜂员手册：  [url]https://gtnh.huijiwiki.com/p/79465[/url][/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIoQ.desc=首先，可别被这里看到的这么多蜜蜂吓到了。还有更多没列出来的，你得靠NEI去找！%n%n哈哈，开玩笑的，别慌！蜜蜂培育线大多会从上到下地逐步解锁，一步步地告诉你接下来能做什么。大图标则代表特别强大的蜜蜂。许多基础蜜蜂有多种培育路线，这里只展示了其中一种。%n%n蜜蜂有两套性状，活跃的（显性基因）和不活跃的（隐性基因），显性基因影响蜜蜂的活动方式，而隐性基因只会影响培育遗传。%n%n每种性状要么是[warn]显性的[/warn]，要么是§9隐性的§r，通常分别用红色和蓝色表示。当你培育出新的公主蜂和雄蜂时，记得检查两套性状，如果一致，就得到了纯种的目标蜜蜂。你可以用带有隐性基因的蜜蜂继续育种，尝试让它们在后续杂交中变成显性。实地考察工具包或者GT扫描仪看不到蜜蜂的隐性基因，需要用蜜蜂分析仪才行。%n%n育种时，有个好办法是先定下一个“模板蜂”。模板蜂是几乎没有杂交潜力的，但它拥有你想要的全部性状——短寿、夜行性、穴居性、耐雨飞行性、湿度与温度耐受性高、生育能力高等等。一旦你有了这只模板蜂，就可以培育出一批显性/隐性基因一致的纯种公主蜂和雄峰。这些就会成为你的种蜂基群。%n%n当你想培育新品种的蜜蜂时，你需要的是雄蜂——这样你就可以动用你的“基群”公主蜂与这只雄蜂杂交，培育出新品种，还不用忍受那些恼人的副作用或限制。如果在杂交中得到了属性不好的公主蜂，你可以用“基群”里的雄蜂把它们“洗”回正常；如果限制很烦人，那就干脆将其束之高阁。记得留着你想要的性状和品种，并逐步把“基群”那些好的性状融合过来。这一步不必在蜂箱里做，也可以用蜂房完成。切记，蜂房中不会发生任何物种突变。卑贱种的蜜蜂很适合用于交换性状，因为它们可以随意处置——在100个繁殖周期后，它们有几率死去，之后每多繁殖一代，死亡几率就会稍微增加一点，不过遗传稳定升级之类的框架可以让它们活得更长久些。%n%n一旦你稳定住了某个品种，就批量培育些雄蜂。你可以用它们把始祖种公主蜂转化成新的品种。始祖种公主蜂不会死亡，不过在某些情况下（比如使用了大量提高产量的框架），她们会退化为卑贱种。石头蜂就是始祖种极好的来源——它们所有的公主蜂都是始祖种，性状还不错，而且地下到处都是。要是有个末影采石场，就可以轻易获取它们。%n%n把两种不同品种的性状变成第三种品种的性状叫做 §o突变§r。只是把一种物种变成另一种则不算。突变的几率以及所需条件都会显示在蜜蜂育种标签页中。突变可能要求蜂箱下方有特定方块、处于特定的月相，或者附近有特定东西才能发生。突变会发生在“显性-隐性”和“隐性-显性”之间。所以，如果你有一只 A:B 的公主蜂（显性 A，隐性 B），想把它变成 C:C 的纯种蜂，你就需要用一只 A:B 的雄蜂来和它配种。这样，公主蜂的显性 A 与雄蜂的隐性 B 杂交，公主蜂的隐性 B 与雄蜂的显性 A 杂交。最终产出的公主蜂和雄蜂，在显性和隐性性状上都有机会发生突变。%n%n如果一只新突变出的蜜蜂在显性和隐性性状上都属于新品种，那它就是“纯种”了。这就是完成任务所需的，也是让这个品种能够长久保留下来的前提。如果突变出的性状只出现在其中一套性状里，那它后续的遗传就只是普通杂交，不会再保留当初引发突变的那些特殊条件。新蜜蜂品种还有一套默认的性状，突变后它会努力表现出这些默认性状。你可能刚开始用的是两个气候适应能力相近的品种，最后却会突变出一个对温湿度要求完全不同的品种。在你培育出纯种蜜蜂之后，还要继续强化你想要的性状，好从它身上拿到其他想要的性状。%n%n说到底，品种本身的性状决定了蜜蜂生产什么，而其余的都可以随意调整。除了品种本身之外，所有性状都可以导入到任何蜜蜂身上。品种也决定了该蜜蜂初始偏好的温度和湿度。特殊品种的蜜蜂需要在其最佳温度/湿度环境下才会产出特殊产物。你可以用蜂箱组或工业蜂箱来模拟类似的环境，但提高耐受性是绝对无效的。%n%n高级框架可以提升突变几率，或者缩短寿命以加快育种周期。但是，过高的倍率会增加基因衰退几率，让始祖种公主蜂退化成卑贱种。%n%n一个推荐的早期蜜蜂育种套路是：先去要塞图书馆里找到一个“湮没框架”，然后用类似“奇术修复者”的手段让它一直保持修复。这样能极快地缩短蜂后变成后代的周转时间。你可以在蜂箱里手动盯着这个过程，再插上你能找到的其他框架来提高突变率。这个套路甚至可以用到你已经能做蜂箱组之后，不过蜂箱组里还有专门进一步加速的组件。%n%n看起来很复杂吧，因为本来就很复杂！但它也是危险与乐趣并存的！%n%n[note]中文wiki 林业蜜蜂：  [url]https://gtnh.huijiwiki.com/p/424[/url][/note]%n[note]中文wiki 养蜂员手册：  [url]https://gtnh.huijiwiki.com/p/79465[/url][/note]
 
 # Quest: Basic Bee Stats
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIow.name=基础蜜蜂属性
@@ -14917,7 +14917,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMRg.desc=§W欢迎来到我的TED演讲�
 
 # Quest: UV Power Per Turbine
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMXQ.name=§b§l单涡轮UV发电
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMXQ.desc=当你的进度推进到可以制造ZPM动力仓后，你可以将每台涡轮的输出功率提升至524,288 EU/t。在这么高的数值下，对涡轮材料选择的限制会少很多，并且单个聚变反应堆的输出总功率也能得到显著提升。只要选择合适的涡轮材料，你就可以用3台大型等离子涡轮消化掉单堆输出的所有氦离子，推荐材料如下：%n%n大型高耐久性复合钢涡轮：效率235%%，输出功率473,759 EU/t%n大型原子分离催化剂涡轮：效率206%%，输出功率409,663 EU/t%n大型精金涡轮：效率206%%，输出功率413,280 EU/t%n大型龙锭涡轮：效率175%%，输出功率220,500 EU/t（耐久高）%n大型中子素涡轮：效率165%%，输出功率249,480 EU/t（耐久极高）%n%n根据你使用涡轮的不同，最终的效率与输出功率会有很大差异。一些涡轮（例如灵髓和中子素涡轮）耐久极高，可近于永久使用，而另一些涡轮效率更高但需要时不时进行更换。如果你想要单涡轮输出尽可能高的功率，尽可能迫近动力仓的极限的话，可以提高等离子体的流量，但一定要小心！千万不要超出动力仓的极限，而且在超过最佳流量后，随着流量的增加，涡轮的效率会逐渐降低。更具体的效率损失值，可以在LuV任务章节中的“涡轮时间”任务内找到。%n%n[note]此外，还可以看看特大等离子涡轮。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMXQ.desc=当你的进度推进到可以制造ZPM动力仓后，你可以将每台涡轮的输出功率提升至524,288 EU/t。在这么高的数值下，对涡轮材料选择的限制会少很多，并且单个聚变反应堆的输出总功率也能得到显著提升。只要选择合适的涡轮材料，你就可以用3台大型等离子涡轮消化掉单堆输出的所有氦离子，推荐材料如下：%n%n大型高耐久性复合钢涡轮：效率235%%，输出功率473,759 EU/t%n大型原子分离催化剂涡轮：效率206%%，输出功率409,663 EU/t%n大型精金涡轮：效率206%%，输出功率413,280 EU/t%n大型龙素锭涡轮：效率175%%，输出功率220,500 EU/t（耐久高）%n大型中子素涡轮：效率165%%，输出功率249,480 EU/t（耐久极高）%n%n根据你使用涡轮的不同，最终的效率与输出功率会有很大差异。一些涡轮（例如灵髓和中子素涡轮）耐久极高，可近于永久使用，而另一些涡轮效率更高但需要时不时进行更换。如果你想要单涡轮输出尽可能高的功率，尽可能迫近动力仓的极限的话，可以提高等离子体的流量，但一定要小心！千万不要超出动力仓的极限，而且在超过最佳流量后，随着流量的增加，涡轮的效率会逐渐降低。更具体的效率损失值，可以在LuV任务章节中的“涡轮时间”任务内找到。%n%n[note]此外，还可以看看特大等离子涡轮。[/note]
 
 # Quest: High Temperature Gas-cooled Reactor
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMbg.name=§6§l高温气冷反应堆
@@ -14925,7 +14925,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMbg.desc=你听说过气冷反应堆吗�
 
 # Quest: Two Million Turbines
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMcw.name=§2§l§n2M涡轮
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMcw.desc=希望一只手能把握得住。现在的目标是让每台涡轮都能输出接近2M EU/t。%n%n怎么做到呢？看看UV动力仓的合成表吧，然后你就有了新的目标。等你制造出UV动力仓后，每台配备它的涡轮都可以将输出功率上限提升为2,097,152 EU/t，这再次拓展了你选择涡轮的范围。以下有一些不错的选择：%n%n大型宇宙中子素涡轮：效率225%%，输出功率1,360,800 EU/t%n大型灵髓涡轮：效率225%%，输出功率1,360,800 EU/t（耐久极高）%n大型觉醒龙涡轮：效率195%%，输出功率491,400 EU/t%n大型三元金属涡轮：效率185%%，输出功率1,451,840 EU/t%n%n也许现在你正在考虑修建更多的1级核聚变反应堆，用以处理其他材料。其实，即便你停下生产等离子体的反应堆，重启它所消耗的EU也不到1桶等离子体，所以应该没什么大不了的。%n%n[note]到这个份上，你实在该去看看特大等离子涡轮线，从特大超临界蒸汽涡轮到高压蒸汽，再到普通蒸汽。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMcw.desc=希望一只手能把握得住。现在的目标是让每台涡轮都能输出接近2M EU/t。%n%n怎么做到呢？看看UV动力仓的合成表吧，然后你就有了新的目标。等你制造出UV动力仓后，每台配备它的涡轮都可以将输出功率上限提升为2,097,152 EU/t，这再次拓展了你选择涡轮的范围。以下有一些不错的选择：%n%n大型宇宙中子素涡轮：效率225%%，输出功率1,360,800 EU/t%n大型灵髓涡轮：效率225%%，输出功率1,360,800 EU/t（耐久极高）%n大型觉醒龙素涡轮：效率195%%，输出功率491,400 EU/t%n大型三元金属涡轮：效率185%%，输出功率1,451,840 EU/t%n%n也许现在你正在考虑修建更多的1级核聚变反应堆，用以处理其他材料。其实，即便你停下生产等离子体的反应堆，重启它所消耗的EU也不到1桶等离子体，所以应该没什么大不了的。%n%n[note]到这个份上，你实在该去看看特大等离子涡轮线，从特大超临界蒸汽涡轮到高压蒸汽，再到普通蒸汽。[/note]
 
 # Quest: Infinite Turbines
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMeA.name=§4§l§n无尽涡轮
@@ -14933,7 +14933,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMeA.desc=某些涡轮材料对你还不�
 
 # Quest: Hypogen Coil Upgrade
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMkg.name=§9§l§n§6§l升级海珀珍线圈
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMkg.desc=由永生之龙的血液铸造，经由聚变之力融合而成的这种材料，凌驾于你所认知的现实之上。任何自然元素，抑或那些元素的组合，都根本无法与你手中这块发光的橙色物质相媲美，甚至连你之前取得的觉醒龙比之也判若天渊。%n%n这血液究竟由何构成？%n%nMK-IV核聚变反应堆内究竟发生了什么？这§o究竟§r是何种材料？它会自行蠕动，仿佛由软泥构成，但摸起来却滚烫沸腾。虽然海珀珍蠕动的样子看似柔软黏糊，但海珀珍的触感却极为坚硬，极难切割或加工。海珀珍散发着不属于这个世界的气息，而你很清楚该拿它来做什么了。%n%n他们到底给这些龙喂了什么？%n%n海珀珍不费吹灰之力便能吸入或辐射能量，但试图不借助任何外部力量将其做成线圈是极为愚蠢的。湿件已经不堪一用，只有最先进的生物电路板才能承受海珀珍展现出的那种狂暴特性。%n%n提供12601K的基础炉温。几乎可以肯定地说，你会将其用在超维度等离子锻炉上。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMkg.desc=由永生之龙的血液铸造，经由聚变之力融合而成的这种材料，凌驾于你所认知的现实之上。任何自然元素，抑或那些元素的组合，都根本无法与你手中这块发光的橙色物质相媲美，甚至连你之前取得的觉醒龙素比之也判若天渊。%n%n这血液究竟由何构成？%n%nMK-IV核聚变反应堆内究竟发生了什么？这§o究竟§r是何种材料？它会自行蠕动，仿佛由软泥构成，但摸起来却滚烫沸腾。虽然海珀珍蠕动的样子看似柔软黏糊，但海珀珍的触感却极为坚硬，极难切割或加工。海珀珍散发着不属于这个世界的气息，而你很清楚该拿它来做什么了。%n%n他们到底给这些龙喂了什么？%n%n海珀珍不费吹灰之力便能吸入或辐射能量，但试图不借助任何外部力量将其做成线圈是极为愚蠢的。湿件已经不堪一用，只有最先进的生物电路板才能承受海珀珍展现出的那种狂暴特性。%n%n提供12601K的基础炉温。几乎可以肯定地说，你会将其用在超维度等离子锻炉上。
 
 # Quest: Power in the Ether
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMow.name=§9§l§n以太之力
@@ -15399,7 +15399,7 @@ betterquesting.quest.jAZpo1cHR56fqHckKP14lw.name=触发：跳过7阶火箭
 betterquesting.quest.jAZpo1cHR56fqHckKP14lw.desc=没有描述
 
 # Quest: Trigger: Profane Wand
-betterquesting.quest.kPOfft_mTjqocCR6z9GhVw.name=触发：渎神杖柄
+betterquesting.quest.kPOfft_mTjqocCR6z9GhVw.name=触发：亵渎杖柄
 betterquesting.quest.kPOfft_mTjqocCR6z9GhVw.desc=无描述
 
 # Quest: Trigger: Epoxy Board Skip
@@ -15431,7 +15431,7 @@ betterquesting.quest.vqM7dr7aT2OPNlwsar3VMA.name=冰淇淋奖杯
 betterquesting.quest.vqM7dr7aT2OPNlwsar3VMA.desc=冰淇淋奖杯
 
 # Quest: Trigger: Oblivion Frame
-betterquesting.quest.xV1gLYpLSoaTs-Fg-3jmdw.name=触发：湮灭框架
+betterquesting.quest.xV1gLYpLSoaTs-Fg-3jmdw.name=触发：湮没框架
 betterquesting.quest.xV1gLYpLSoaTs-Fg-3jmdw.desc=没有描述。
 
 # Quest: Trigger: Rocket Tier 6 Skip

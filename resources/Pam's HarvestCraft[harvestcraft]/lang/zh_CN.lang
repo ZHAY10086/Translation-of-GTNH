@@ -40,7 +40,7 @@ sink_1.name=石水池
 sink_2.name=黏土罐
 sink_3.name=砖井
 
-tile.salt.name=盐矿
+tile.salt.name=盐矿石
 tile.pamcompressedsaltBlock.name=压缩盐块
 
 tile.market.name=集市交易方块

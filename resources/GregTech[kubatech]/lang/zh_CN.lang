@@ -353,9 +353,9 @@ kubatech.tooltip.structure.flowers=花
 kubatech.tooltip.htgr_material=高温气冷反应堆材料
 defc.casing.7.name=硅岩合金聚合机械方块
 defc.casing.8.name=血腥灵髓聚合机械方块
-defc.casing.9.name=龙聚合机械方块
+defc.casing.9.name=龙素聚合机械方块
 defc.casing.10.name=双足飞龙聚合机械方块
-defc.casing.11.name=觉醒龙聚合机械方块
+defc.casing.11.name=觉醒龙素聚合机械方块
 defc.casing.12.name=混沌聚合机械方块
 
 kubatech.multiblock.DEFusionCrafter.machine_type=聚合装置，DEFC

@@ -309,16 +309,16 @@ item.gendustry.GeneSample.forestry.speedSlower.tooltip=速度：0.6（整体生�
 item.gendustry.GeneSample.forestry.speedSlowest.tooltip=速度：0.3（整体生产效率为0.64倍）
 item.gendustry.GeneSample.magicbees.speedBlinding.tooltip=速度：2.0（整体生产效率为1.29倍）
 
-item.gendustry.GeneSample.forestry.lifespanElongated.tooltip=基础蜜蜂刻：45（养蜂模式为 31:10.0）
-item.gendustry.GeneSample.forestry.lifespanLong.tooltip=基础蜜蜂刻：50（养蜂模式为 34:22.5）
-item.gendustry.GeneSample.forestry.lifespanLonger.tooltip=基础蜜蜂刻：60（养蜂模式为 41:15.0）
-item.gendustry.GeneSample.forestry.lifespanLongest.tooltip=基础蜜蜂刻：70（养蜂模式为 48:07.5）
-item.gendustry.GeneSample.forestry.lifespanNormal.tooltip=基础蜜蜂刻：40（养蜂模式为 27:30.0）
-item.gendustry.GeneSample.forestry.lifespanShort.tooltip=基础蜜蜂刻：30（养蜂模式为 20:37.5）
-item.gendustry.GeneSample.forestry.lifespanShortened.tooltip=基础蜜蜂刻：35（养蜂模式为 24:17.5）
-item.gendustry.GeneSample.forestry.lifespanShorter.tooltip=基础蜜蜂刻：20（养蜂模式为 13:45.0）
-item.gendustry.GeneSample.forestry.lifespanShortest.tooltip=基础蜜蜂刻：10（养蜂模式为 6:52.5）
-item.gendustry.GeneSample.gregtech.lifeEon.tooltip=基础蜜蜂刻：600（养蜂模式为 6:52:30.0）
+item.gendustry.GeneSample.forestry.lifespanElongated.tooltip=基础蜜蜂工作周期：45（养蜂模式为 31:10.0）
+item.gendustry.GeneSample.forestry.lifespanLong.tooltip=基础蜜蜂工作周期：50（养蜂模式为 34:22.5）
+item.gendustry.GeneSample.forestry.lifespanLonger.tooltip=基础蜜蜂工作周期：60（养蜂模式为 41:15.0）
+item.gendustry.GeneSample.forestry.lifespanLongest.tooltip=基础蜜蜂工作周期：70（养蜂模式为 48:07.5）
+item.gendustry.GeneSample.forestry.lifespanNormal.tooltip=基础蜜蜂工作周期：40（养蜂模式为 27:30.0）
+item.gendustry.GeneSample.forestry.lifespanShort.tooltip=基础蜜蜂工作周期：30（养蜂模式为 20:37.5）
+item.gendustry.GeneSample.forestry.lifespanShortened.tooltip=基础蜜蜂工作周期：35（养蜂模式为 24:17.5）
+item.gendustry.GeneSample.forestry.lifespanShorter.tooltip=基础蜜蜂工作周期：20（养蜂模式为 13:45.0）
+item.gendustry.GeneSample.forestry.lifespanShortest.tooltip=基础蜜蜂工作周期：10（养蜂模式为 6:52.5）
+item.gendustry.GeneSample.gregtech.lifeEon.tooltip=基础蜜蜂工作周期：600（养蜂模式为 6:52:30.0）
 
 item.gendustry.GeneSample.forestry.territoryAverage.tooltip=花朵搜索 / 效果范围：9x6x9\n花朵传播 / 授粉范围：27x18x27
 item.gendustry.GeneSample.forestry.territoryLarge.tooltip=花朵搜索 / 效果范围：11x8x11\n花朵传播 / 授粉范围：33x24x33

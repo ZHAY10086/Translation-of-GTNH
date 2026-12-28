@@ -9,13 +9,13 @@ botany.ceramicTile=瓷砖
 botany.ceramicBricks=陶瓷砖块
 tile.ceramicPattern.name=陶瓷块
 botany.strippedCeramicBricks=条纹陶瓷砖块
-botany.largeCeramicBricks=大型瓷砖
+botany.largeCeramicBricks=大型陶瓷砖块
 botany.splitCeramicTile=匀称瓷砖
 botany.chequeredCeramicTile=方格瓷砖
 botany.mixedCeramicTile=混合风格瓷砖
-botany.verticalCeramicBricks=竖纹瓷砖
-botany.verticalStripedCeramicBricks=竖状条纹陶瓷砖块
-botany.largeVerticalCeramicBricks=竖纹大型陶瓷砖块
+botany.verticalCeramicBricks=陶瓷砖块柱
+botany.verticalStripedCeramicBricks=竖纹陶瓷砖块
+botany.largeVerticalCeramicBricks=大型竖纹陶瓷砖块
 
 botany.design.blank=空白
 botany.design.octagon=八边形

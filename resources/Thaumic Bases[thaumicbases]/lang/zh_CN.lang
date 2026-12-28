@@ -166,7 +166,7 @@ item.tobaccoSeeds.name=烟草种子
 item.mortar.name=杵与臼
 item.voidSeed.name=虚空植物种子
 
-item.resourcebloodycloth.name=染血附魔布匹
+item.resourcebloodycloth.name=血腥附魔布匹
 item.bloodyChest.name=染血奇术使法袍
 item.bloodyLegs.name=染血奇术使护腿
 item.bloodyBoots.name=染血奇术使之靴
@@ -317,7 +317,7 @@ tb.rec.ashroom.page.0=那些Vis菇已经困扰奇术使很久了。它们究竟�
 
 tc.research_name.TB.Flaxium=咒波花
 tc.research_text.TB.Flaxium=污染太多了！
-tb.rec.flaxium.page.0=这株植物看起来挺滑稽。你本来并没打算造出这种东西，但——算了，你已经站在这儿，手里还拿着它，现在再担心也未免太晚了。你创造出了一朵能主动吸收附近空气中咒波的花——然而咒波会立刻重新积聚起来——等它收集到足够的咒波后，就会以咒波瓦斯的形式从上方释放出去。你不确定这植物有什么用，但它从周围吸收要素的能力似乎很有意思，也许能作为某种更宏大造物的基础？……
+tb.rec.flaxium.page.0=这株植物看起来挺滑稽。你本来并没打算造出这种东西，但——算了，你已经站在这儿，手里还拿着它，现在再担心也未免太晚了。你创造出了一朵能主动吸收附近空气中咒波的花——然而咒波会立刻重新积聚起来——等它收集到足够的咒波后，就会以咒波气体的形式从上方释放出去。你不确定这植物有什么用，但它从周围吸收要素的能力似乎很有意思，也许能作为某种更宏大造物的基础？……
 
 tc.research_name.TB.Glieonia=荧粉花
 tc.research_text.TB.Glieonia=这名字到底该怎么念啊

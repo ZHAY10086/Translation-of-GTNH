@@ -169,7 +169,7 @@ salisarcana:error_missing_research.infusion=你缺失启动该注魔的研究!�
 salisarcana:error_missing_research.crucible=你缺失在坩埚中合成该配方的研究!在制造该物品前,你必须先完成%2$s中的"%1$s"研究!
 salisarcana:error_missing_research.gui=缺失前置研究
 
-salisarcana:duplicate_research.extra_page=§l[Salis Arcana]§r<BR>此外,当鼠标悬停在奇术秘典中任何已完成的研究上时,将显示一个新按钮.<BR>按住Shift键点击该按钮,将消耗纸张,书写工具中的墨水以及部分研究要素,生成一份该研究完成的研究报告.
+salisarcana:duplicate_research.extra_page=§l[Salis Arcana]§r<BR>此外,当鼠标悬停在奇术秘典中任何已完成的研究上时,将显示一个新按钮.<BR>按住Shift键点击该按钮,将消耗纸张,抄写工具中的墨水以及部分研究要素,生成一份该研究完成的研究报告.
 salisarcana:duplicate_research.text="%s"副本
 salisarcana:duplicate_research.prompt=按住Shift键点击购买此项研究的副本
 salisarcana:duplicate_research.success=研究笔记副本已添加到库存

@@ -361,7 +361,7 @@ enderio.powderCopper.name=铜粉
 enderio.powderTin.name=锡粉
 enderio.powderEnder.name=末影珍珠粉
 enderio.powderObsidian.name=黑曜石粉
-enderio.ingotEnderiumBase.name=末影锭粗胚
+enderio.ingotEnderiumBase.name=末影合金粗胚
 
 #Capacitors
 enderio.itemBasicCapacitor.name=电容
@@ -996,7 +996,7 @@ enderio.darksteel.upgrade.gogglesOfRevealing.disabled=魔法隐藏在了普通�
 enderio.darksteel.upgrade.trackmansGoggles.name=铁路工护目镜
 enderio.darksteel.upgrade.trackmansGoggles.tooltip.detailed.line1=显示基础设施与锚光环
 
-enderio.darksteel.upgrade.naturalistEye.name=自然之眼
+enderio.darksteel.upgrade.naturalistEye.name=自然学家之眼
 enderio.darksteel.upgrade.naturalistEye.tooltip.detailed.line1=显示已授粉的树叶
 
 enderio.darksteel.upgrade.apiaristArmor.helmet.name=养蜂员之帽
@@ -1014,7 +1014,7 @@ enderio.darksteel.upgrade.apiaristArmor.boots.tooltip.detailed.line1=提供保�
 item.itemGliderWing.name=滑翔机翼
 item.itemGliderWings.name=滑翔机
 item.itemGliderWings.tooltip.detailed.line1=仅用于升级
-item.itemGliderWings.tooltip.detailed.line2=玄钢护甲
+item.itemGliderWings.tooltip.detailed.line2=玄钢盔甲
 
 enderio.darksteel.upgrade.jump.enabled=跳跃启用
 enderio.darksteel.upgrade.jump.disabled=跳跃禁用
@@ -1440,7 +1440,7 @@ enderio.config.spawner=电动刷怪笼设置
 enderio.config.spawner.tooltip=我已经想不出什么有趣的提示文本了.
 
 #Keybinds/Waila/NEI/Tooltips
-enderio.category.darksteelarmor=玄钢护甲
+enderio.category.darksteelarmor=玄钢盔甲
 enderio.category.tools=末影接口 - 工具
 enderio.keybind.glidertoggle=滑翔开关
 enderio.keybind.gogglesofrevealing=揭示护目镜

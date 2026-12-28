@@ -57,7 +57,7 @@ GTNH 还对超过 200 点的储量启用了额外分解,分解规模随过量程
 > [!WARNING]
 > 使用法杖潜行右键坩埚会清空其中的水和要素,并释放咒波.大量过剩要素的降解和排空都可能污染周围环境,炼金区应留出处理咒波的空间.
 
-<ItemLink id="Thaumcraft:blockStoneDevice:14" showIcon="left" />能够清理附近的咒波瓦斯与黏浆,需要 Aer 要素的 Vis 供给,并可回收部分源质.<br>
+<ItemLink id="Thaumcraft:blockStoneDevice:14" showIcon="left" />能够清理附近的咒波气体与黏浆,需要 Aer 要素的 Vis 供给,并可回收部分源质.<br>
 已经扩散的腐化还需要相应的净化设施处理.
 
 ## 奇术炼金塔

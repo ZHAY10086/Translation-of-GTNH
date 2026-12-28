@@ -19,7 +19,9 @@
 | `config/txloader/.../_zh_cn/*.md` | 指南 / 任务书相关 Markdown |
 | `docs/reference/paratranz-source/` | 从 ParaTranz 拉取的**英文原文**，判断译名的第一依据 |
 | `docs/TRANSLATION-NOTES.md` | 历次人工译名修改的分类汇总与提交索引（记录过程历史）；做批量术语改动后应更新 |
-| `docs/TERMINOLOGY.md` | 人工翻译更改对照（按主题以「原文 / 旧译文 / 新译文 / 简要说明」列出，不含提交过程）；查某词的英文原文与旧 / 新译法以此为准 |
+| `docs/TERMINOLOGY.md` | 译名更改记录（从分支建立点 `27a56ec4` 起，排除夜间同步）；以**名称变化**为主体，按「原文 / 旧译文 / 新译文 / 简要说明」列出物品、状态效果、魔咒、模组等名称；lore / 任务 / 描述单独分板块笼统介绍 |
+| `docs/TERMINOLOGY-NAMES.csv` | 名称类变更的逐键明细（类别、文件、键、原文、旧译文、新译文） |
+| `docs/BEE-SPECIES-COMBS.md` / `.csv` | 蜜蜂品种、特效、产出蜂窝与蜂窝用途中英文对照表；每次更新译名更改记录时同步更新 |
 | `.github/workflows/0-nightly-commit-to-branch.yml` | 夜间从 ParaTranz 同步 + 构建个人 Release |
 | `.github/scripts/nightly-merge.sh` | 夜间同步的「净变更逐条应用」逻辑 |
 | `scripts/fetch-paratranz-source.mjs` | 从 ParaTranz 拉取英文原文到本地参考目录 |
@@ -78,7 +80,7 @@
 - 下界：`地狱 → 下界`；熔岩：`岩浆 → 熔岩`（`Pahoehoe Lava` = 绳状熔岩）；`萤石 → 荧石`；`粘 → 黏`。
 - 中子素：`中子态素 / 中子 / 中子锭` 等统一为「中子素」。
 - GT：`末影钢 → 末地钢`、`脉冲 → 振动`（Vibrant Alloy/Crystal）、`复合体 → 综合体`、`沙石 → 砂岩`、`以太 → 耶塔`（Yeta Wrench）、`错位宝石 → 错位器`。
-- 设备/附魔等按英文原文定名，详见 `docs/TRANSLATION-NOTES.md`；该文件是译名变更的权威索引。
+- 设备/附魔等按英文原文定名，按提交的过程与统计见 `docs/TRANSLATION-NOTES.md`；查具体名称的旧 / 新译法以 `docs/TERMINOLOGY.md` 与 `docs/TERMINOLOGY-NAMES.csv` 为准。
 
 ### 未决问题
 
@@ -89,9 +91,10 @@
 
 1. 接到术语/译文任务：确定范围 → 读英文原文 → 列出命中清单并人工排除误报 → 小批量修改 → 校验格式 → 汇报或提交。
 2. 提交信息用中文简述改动范围，例如 `统一奇术术语：补全附属模组与指南译名`。
-3. 大批量术语工作完成后，更新 `docs/TRANSLATION-NOTES.md`（分提交说明、提交索引、统计口径）与 `docs/TERMINOLOGY.md`（「原文 / 旧译文 / 新译文 / 简要说明」对照、保留与例外）。
-4. 工作区中若存在用户自己的未提交改动，不要 `add -A` 或覆盖；只暂存/提交本次任务涉及的文件。
-5. 本地 CAT 是独立仓库 `gtnh-local-cat`，不属于本项目；不要把 CAT 代码或草稿文件放进本仓库。
+3. 大批量术语工作完成后，更新 `docs/TRANSLATION-NOTES.md`（分提交说明、提交索引、统计口径）与 `docs/TERMINOLOGY.md`（「原文 / 旧译文 / 新译文 / 简要说明」名称对照、文本笼统板块、保留与例外），并同步 `docs/TERMINOLOGY-NAMES.csv` 逐键明细。统计从分支建立点 `27a56ec4` 起，**包含暂存区 / 工作区尚未提交的人工改动**（`git diff HEAD`），夜间同步提交（`[自动化] ...`）不计入更改。
+4. 每次更新译名更改记录时，同步核对并更新 `docs/BEE-SPECIES-COMBS.md` / `.csv`，确保蜂种、蜂窝与基因译名与当前 `.lang` 一致；未收录译名标「（未收录）」，不臆造。
+5. 工作区中若存在用户自己的未提交改动，不要 `add -A` 或覆盖；只暂存/提交本次任务涉及的文件。
+6. 本地 CAT 是独立仓库 `gtnh-local-cat`，不属于本项目；不要把 CAT 代码或草稿文件放进本仓库。
 
 ## 6. 自动化边界
 

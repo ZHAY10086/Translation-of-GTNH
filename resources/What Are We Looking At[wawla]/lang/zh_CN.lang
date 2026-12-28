@@ -95,7 +95,7 @@ description.enchantment.lootBonus=该魔咒会使生物掉落更多战利品。�
 description.enchantment.digging=该魔咒可使方块被破坏的速度提升30%/69%/120%/186%/271%。要触发此效果，必须用工具挖掘对应的方块。该效果适用于镐、锹、斧和剪刀。
 description.enchantment.untouching=该魔咒使通常无法获得的方块变得可以获取，例如冰、草方块和矿石方块。此魔咒可适用于镐、锹、斧和剪刀。
 description.enchantment.durability=该魔咒可提高工具或盔甲的平均耐久度。只要物品具有耐久度，此效果几乎可应用于游戏中的任何物品，例如打火石、鱼竿、所有类型的盔甲和工具。
-description.enchantment.lootBonusDigger=该魔咒使某些方块有机会掉落双倍数量的物品。每提升一级，可触发的掉落倍率选项会增多；触发概率会降低，但掉落倍率会提高。对应2/3/4倍掉落时，概率分别为33%/25%/20%。对于西瓜等会掉落多个物品的方块，每级会使最大掉落数量增加1。砂砾掉落燧石的概率也会提高，分别为14%/25%/100%。该魔咒可适用于镐、锹和斧。
+description.enchantment.lootBonusDigger=该魔咒使某些方块有机会掉落双倍数量的物品。每提升一级，可触发的掉落倍率选项会增多；触发概率会降低，但掉落倍率会提高。对应2/3/4倍掉落时，概率分别为33%/25%/20%。对于西瓜等会掉落多个物品的方块，每级会使最大掉落数量增加1。沙砾掉落燧石的概率也会提高，分别为14%/25%/100%。该魔咒可适用于镐、锹和斧。
 description.enchantment.arrowDamage=该魔咒使弓造成的伤害提高25% * (等级 + 1)。伤害四舍五入到最近的半颗心。该魔咒仅适用于弓。
 description.enchantment.arrowKnockback=该魔咒会使被击中的生物被击退，远离玩家。该魔咒适用于弓。
 description.enchantment.arrowFire=该魔咒会使射出的箭矢着火。被击中的生物也会着火。这种火焰只会影响生物、玩家和TNT方块。该魔咒仅适用于弓。
@@ -271,7 +271,7 @@ description.enchantment.openblocks.laststand=当玩家只有一点生命值(半�
 
 #Forbidden Magic Enchantments
 description.enchantment.cluster=拥有炽心魔咒的避役镐采掘特定矿石时有一定几率掉落矿簇.矿簇比原矿纯净得多,可以像矿石一样被熔炼.炽心魔咒等级越高,掉落矿簇的几率越高.
-description.enchantment.consuming=使用挥霍魔咒的工具采掘圆石、泥土、沙砾或下界岩时,不会产生掉落.
+description.enchantment.consuming=使用吞噬魔咒的工具采掘圆石、泥土、沙砾或下界岩时,不会产生掉落.
 description.enchantment.corrupting=堕落魔咒可以让你无需前往下界即可获得七宗罪碎片.有堕落魔咒的镐开采蕴魔石时,有一定几率掉落七宗罪碎片.注意只有开采蕴魔石有效,直接采掘晶簇不会触发堕落.
 description.enchantment.educational=将知识注入武器中后,你创造了一种魔咒.使用带有教育魔咒的武器猛力捶击怪物头部,以使它们掉落更多的经验,增益取决于附魔等级.
 description.enchantment.greedy=每当资本家武器击杀敌对生物时，有几率掉落绿宝石碎片。如果击杀村民，则会改为掉落绿宝石。

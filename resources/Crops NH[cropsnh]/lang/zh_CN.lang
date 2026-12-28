@@ -849,8 +849,8 @@ cropsnh_soilList.graveyard.tooltip=可在黄泉土上生长
 cropsnh_soilList.graveyard.wrongSoil=这个种子只能种植在黄泉土上！
 cropsnh_soilList.slimy.tooltip=可在史莱姆泥土或史莱姆草上生长
 cropsnh_soilList.slimy.wrongSoil=这个种子只能种植在史莱姆泥土或史莱姆草上！
-cropsnh_soilList.gravel.tooltip=可在砂砾上生长
-cropsnh_soilList.gravel.wrongSoil=这个种子只能种植在砂砾上！
+cropsnh_soilList.gravel.tooltip=可在沙砾上生长
+cropsnh_soilList.gravel.wrongSoil=这个种子只能种植在沙砾上！
 cropsnh_soilList.oilSands.tooltip=可在油砂上生长
 cropsnh_soilList.oilSands.wrongSoil=这个种子只能种植在油砂上！
 cropsnh_soilList.mushroom.tooltip=可在石头、泥土、草方块或菌丝上生长
@@ -861,8 +861,8 @@ cropsnh_soilList.sugarcane.tooltip=可在沙子、泥土或草方块上生长
 cropsnh_soilList.sugarcane.wrongSoil=这个种子只能种植在沙子、泥土或草方块上！
 cropsnh_soilList.slimyDirt.tooltip=可在泥土、草方块或史莱姆泥土上生长
 cropsnh_soilList.slimyDirt.wrongSoil=这个种子只能种植在泥土、草方块或史莱姆泥土上！
-cropsnh_soilList.oil.tooltip=可在沙子、砂砾、灵魂沙或油砂上生长
-cropsnh_soilList.oil.wrongSoil=这个种子只能种植在沙子、砂砾、灵魂沙或油砂上！
+cropsnh_soilList.oil.tooltip=可在沙子、沙砾、灵魂沙或油砂上生长
+cropsnh_soilList.oil.wrongSoil=这个种子只能种植在沙子、沙砾、灵魂沙或油砂上！
 
 # Crop machine tooltips
 cropsnh_tooltip.cropBreeder.tooltip=机器类型：§e作物培育机§r\n可确定地培育作物\n产出种子的每级§c等级§7需要消耗%1$s§a富集肥料§7\n产出种子的每点§c属性§7需要消耗%2$s§a富集肥料§7\n输出的种子属性会是亲本的平均值\n成功率：%3$s\n可存储%4$s流体

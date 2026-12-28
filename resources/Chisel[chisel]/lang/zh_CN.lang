@@ -1,20 +1,20 @@
 #Key localizations
 
 #Stat localizations
-stat.blockChiseled=雕纹方块
+stat.blockChiseled=已凿刻方块数
 
 #Entity localizations
 entity.chisel.snowman.name=雪傀儡
 
-item.chisel.nomobspawnsonthisblock.desc=生物不会在这个方块上生成
+item.chisel.nomobspawnsonthisblock.desc=生物不会在此方块上生成
 
 #Item localizations
 item.chisel.chisel_iron.name=凿子
 
-item.chisel.chisel.desc.gui=右键打开界面
-item.chisel.chisel.desc.lc1=左键方块以直接在世界中进行雕刻
-item.chisel.chisel.desc.lc2=存放于凿子中的方块可定为雕刻目标
-item.chisel.chisel.desc.modes=拥有多种雕刻模式.
+item.chisel.chisel.desc.gui=右键打开GUI
+item.chisel.chisel.desc.lc1=左键点击以雕刻世界中的方块
+item.chisel.chisel.desc.lc2=可将方块存放于凿子物品栏中以设定为雕刻目标
+item.chisel.chisel.desc.modes=拥有多种凿刻模式。
 
 item.chisel.chisel_diamond.name=钻石凿子
 item.chisel.chisel_obsidian.name=黑曜石凿子
@@ -22,21 +22,21 @@ item.chisel.chisel_netherstar.name=下界之星凿子
 item.chisel.chisel_netherstar.gtnh.name=基岩凿子
 
 item.ballMoss.name=苔藓球
-item.ballMoss.desc=右键丢出.若碰到圆石则使其变成苔石.
+item.ballMoss.desc=右键点击投掷。命中时会将圆石变为苔石。
 item.cloudBottle.name=瓶装云朵
-item.cloudBottle.desc=右键丢出.可生成一大片云.
+item.cloudBottle.desc=右键点击投掷，落地时会生成大片云朵。
 item.smashingRock.name=碎石块
-item.smashingRock.desc=右键丢出。可使圆石变成沙砾；沙砾变为沙子。
+item.smashingRock.desc=右键点击投掷。撞击时会将圆石变为沙砾，将沙砾变为沙子等。
 item.upgrade.name=升级
 item.upgrade_speed.name=速度升级组件
 item.upgrade_automation.name=自动化升级组件
 item.upgrade_stack.name=堆叠升级组件
 item.upgrade_reversion.name=复原升级组件
 
-item.upgrade_speed.desc=加快雕刻速度.
-item.upgrade_automation.desc=允许雕刻机自动输入或输出.
-item.upgrade_stack.desc=允许整组进行雕刻.
-item.upgrade_reversion.desc=将基本栏位恢复为其初始状态
+item.upgrade_speed.desc=提高工作速度
+item.upgrade_automation.desc=允许自动雕刻机自动输入输出物品
+item.upgrade_stack.desc=允许整组进行雕刻
+item.upgrade_reversion.desc=将基础槽位恢复为其初始状态
 
 #Block localizations
 
@@ -96,7 +96,7 @@ tile.antiBlock.gray.desc=灰纯色方块
 tile.chisel.diorite.name=闪长岩
 tile.diorite.0.desc=会生成在世界中
 tile.diorite.1.desc=磨制闪长岩
-tile.diorite.2.desc=竖纹闪长岩
+tile.diorite.2.desc=闪长岩柱
 tile.diorite.3.desc=闪长岩砖块
 tile.diorite.4.desc=华丽闪长岩
 tile.diorite.5.desc=棱角闪长岩
@@ -112,7 +112,7 @@ tile.diorite.12.desc=角闪石富集闪长岩
 tile.chisel.andesite.name=安山岩
 tile.andesite.0.desc=会生成在世界中
 tile.andesite.1.desc=抛光安山岩
-tile.andesite.2.desc=竖纹安山岩
+tile.andesite.2.desc=安山岩柱
 tile.andesite.3.desc=安山岩砖块
 tile.andesite.4.desc=华丽安山岩
 tile.andesite.5.desc=棱角安山岩
@@ -127,7 +127,7 @@ tile.andesite.11.desc=风化安山岩
 tile.chisel.granite.name=花岗岩
 tile.granite.0.desc=会生成在世界中
 tile.granite.1.desc=抛光花岗岩
-tile.granite.2.desc=竖纹花岗岩
+tile.granite.2.desc=花岗岩柱
 tile.granite.3.desc=花岗岩砖块
 tile.granite.4.desc=华丽花岗岩
 tile.granite.5.desc=棱角花岗岩
@@ -209,7 +209,7 @@ tile.voidstoneRunic.black.desc=黑色符文虚空石
 
 #Void Stone Pillars
 tile.chisel.voidstonePillar.name=虚空石柱
-tile.voidstonePillar.0.desc=竖纹虚空石
+tile.voidstonePillar.0.desc=条纹虚空石柱
 
 #Warning
 tile.chisel.warningSign.name=警告标志
@@ -242,7 +242,7 @@ tile.voidstone2.7.desc=斜纹虚空石
 
 #Void Stone Pillars
 tile.chisel.voidstonePillar2.name=充能虚空石柱
-tile.voidstonePillar2.0.desc=竖纹虚空石
+tile.voidstonePillar2.0.desc=条纹充能虚空石柱
 
 #Arcane
 tile.chisel.arcane.name=奥术石块
@@ -915,7 +915,7 @@ tile.end_Stone.1.desc=末地混沌砖
 tile.end_Stone.2.desc=棋盘格瓷砖
 tile.end_Stone.3.desc=末影电路
 tile.end_Stone.4.desc=精制砖
-tile.end_Stone.5.desc=竖纹末地石
+tile.end_Stone.5.desc=末地石柱
 tile.end_Stone.6.desc=刻蚀末地石
 tile.end_Stone.7.desc=棱柱末地石
 tile.end_Stone.8.desc=末地石块
@@ -928,7 +928,7 @@ tile.end_Stone.13.desc=末地石大块瓷砖
 #Purpur
 tile.chisel.purpur.name=紫珀块
 tile.purpur.0.desc=紫珀瓷砖
-tile.purpur.1.desc=竖纹紫珀砖
+tile.purpur.1.desc=紫珀砖柱
 tile.purpur.2.desc=非潜影贝
 tile.purpur.3.desc=小块紫珀瓷砖
 tile.purpur.4.desc=破损小块紫珀瓷砖
@@ -1102,20 +1102,20 @@ tile.marblePillarSlabOld.14.desc=希腊大理石柱华丽底板
 tile.marblePillarSlabOld.15.desc=简朴大理石柱华丽底板
 
 #Marble Slabs (current)
-tile.marblePillarSlab.0.desc=竖纹大理石台阶
-tile.marblePillarSlab.1.desc=原始竖纹台阶
-tile.marblePillarSlab.2.desc=简约竖纹台阶
-tile.marblePillarSlab.3.desc=凸面竖纹台阶
-tile.marblePillarSlab.4.desc=粗雕竖纹台阶
-tile.marblePillarSlab.5.desc=希腊式竖纹台阶(精雕顶石)
-tile.marblePillarSlab.6.desc=希腊式竖纹台阶
-tile.marblePillarSlab.7.desc=希腊式竖纹台阶(简朴顶石)
-tile.marblePillarSlab.8.desc=简朴竖纹台阶(精雕顶石)
-tile.marblePillarSlab.9.desc=简朴竖纹台阶(希腊式顶石)
-tile.marblePillarSlab.10.desc=简朴竖纹台阶
-tile.marblePillarSlab.11.desc=宽竖纹台阶(精雕顶石)
-tile.marblePillarSlab.12.desc=宽竖纹台阶(希腊式顶石)
-tile.marblePillarSlab.13.desc=宽竖纹台阶(简朴顶石)
+tile.marblePillarSlab.0.desc=大理石柱台阶
+tile.marblePillarSlab.1.desc=原始大理石柱台阶
+tile.marblePillarSlab.2.desc=简约大理石柱台阶
+tile.marblePillarSlab.3.desc=凸面大理石柱台阶
+tile.marblePillarSlab.4.desc=粗雕大理石柱台阶
+tile.marblePillarSlab.5.desc=希腊式大理石柱台阶（精雕顶石）
+tile.marblePillarSlab.6.desc=希腊式大理石柱台阶
+tile.marblePillarSlab.7.desc=希腊式大理石柱台阶（简朴顶石）
+tile.marblePillarSlab.8.desc=简朴大理石柱台阶（精雕顶石）
+tile.marblePillarSlab.9.desc=简朴大理石柱台阶（希腊式顶石）
+tile.marblePillarSlab.10.desc=简朴大理石柱台阶
+tile.marblePillarSlab.11.desc=宽大理石柱台阶（精雕顶石）
+tile.marblePillarSlab.12.desc=宽大理石柱台阶（希腊式顶石）
+tile.marblePillarSlab.13.desc=宽大理石柱台阶（简朴顶石）
 tile.marblePillarSlab.14.desc=刻纹顶石台阶
 tile.marblePillarSlab.15.desc=华丽刻纹顶石台阶
 
@@ -1666,8 +1666,8 @@ tile.packedice_stairs.15.desc=雕纹浮夸的浮冰楼梯
 
 #Obsidian
 tile.chisel.obsidian.name=黑曜石
-tile.obsidian.1.desc=粗竖纹黑曜石
-tile.obsidian.2.desc=细竖纹黑曜石
+tile.obsidian.1.desc=大型黑曜石柱
+tile.obsidian.2.desc=黑曜石柱
 tile.obsidian.3.desc=雕纹黑曜石
 tile.obsidian.4.desc=亮色镶板黑曜石
 tile.obsidian.5.desc=磨面黑曜石
@@ -1744,7 +1744,7 @@ tile.redstone_block.6.desc=小碎石红石砖
 tile.redstone_block.7.desc=雕纹红石块
 tile.redstone_block.8.desc=希腊式雕纹红石块
 tile.redstone_block.9.desc=精雕红石瓷砖
-tile.redstone_block.10.desc=竖纹红石块
+tile.redstone_block.10.desc=红石柱
 tile.redstone_block.11.desc=红石瓷砖
 tile.redstone_block.12.desc=红石电路板
 tile.redstone_block.13.desc=迷宫式布线的红石电路板
@@ -1931,42 +1931,42 @@ tile.chisel.stained_glass_pane_red.name=染色玻璃板
 tile.chisel.stained_glass_pane_black.name=染色玻璃板
 
 #Fantasy block
-tile.chisel.fantasyblock.name=紫色幻想石
-tile.fantasyblock.0.desc=幻想石砖
-tile.fantasyblock.1.desc=褪色的幻想石
-tile.fantasyblock.2.desc=磨损的幻想石
-tile.fantasyblock.3.desc=破损的幻想石
-tile.fantasyblock.4.desc=纹饰幻想石
-tile.fantasyblock.5.desc=纹饰幻想石块
-tile.fantasyblock.6.desc=竖纹幻想石
-tile.fantasyblock.7.desc=竖纹纹饰幻想石
-tile.fantasyblock.8.desc=金蛇雕纹幻想石
-tile.fantasyblock.9.desc=十字雕纹幻想石
-tile.fantasyblock.10.desc=波浪雕纹幻想石
-tile.fantasyblock.11.desc=锁链雕纹幻想石
-tile.fantasyblock.12.desc=镶板纹饰幻想石
-tile.fantasyblock.13.desc=幻想石块
-tile.fantasyblock.14.desc=杂乱砌成的幻想石砖
-tile.fantasyblock.15.desc=杂乱砌成的磨损幻想石砖
+tile.chisel.fantasyblock.name=紫色幻想方块
+tile.fantasyblock.0.desc=紫色幻想砖块
+tile.fantasyblock.1.desc=褪色紫色幻想砖块
+tile.fantasyblock.2.desc=磨损紫色幻想砖块
+tile.fantasyblock.3.desc=破损紫色幻想砖块
+tile.fantasyblock.4.desc=紫色幻想装饰
+tile.fantasyblock.5.desc=紫色幻想装饰方块
+tile.fantasyblock.6.desc=紫色幻想柱
+tile.fantasyblock.7.desc=紫色幻想装饰柱
+tile.fantasyblock.8.desc=紫色幻想金色蛇纹装饰
+tile.fantasyblock.9.desc=紫色幻想金色杂点装饰
+tile.fantasyblock.10.desc=紫色幻想金色刻纹装饰
+tile.fantasyblock.11.desc=紫色幻想金色链纹装饰
+tile.fantasyblock.12.desc=紫色幻想镶板装饰
+tile.fantasyblock.13.desc=紫色幻想方块
+tile.fantasyblock.14.desc=杂乱的紫色幻想砖块
+tile.fantasyblock.15.desc=杂乱的磨损紫色幻想砖块
 
 #Fantasy block 2
-tile.chisel.fantasyblock2.name=幻想石
-tile.fantasyblock2.0.desc=幻想石砖
-tile.fantasyblock2.1.desc=褪色的幻想石
-tile.fantasyblock2.2.desc=磨损的幻想石
-tile.fantasyblock2.3.desc=破损的幻想石
-tile.fantasyblock2.4.desc=纹饰幻想石
-tile.fantasyblock2.5.desc=纹饰幻想石块
-tile.fantasyblock2.6.desc=竖纹幻想石
-tile.fantasyblock2.7.desc=竖纹纹饰幻想石
-tile.fantasyblock2.8.desc=金蛇雕纹幻想石
-tile.fantasyblock2.9.desc=十字雕纹幻想石
-tile.fantasyblock2.10.desc=波浪雕纹幻想石
-tile.fantasyblock2.11.desc=锁链雕纹幻想石
-tile.fantasyblock2.12.desc=镶板纹饰幻想石
-tile.fantasyblock2.13.desc=幻想石块
-tile.fantasyblock2.14.desc=杂乱砌成的幻想石砖
-tile.fantasyblock2.15.desc=杂乱砌成的磨损幻想石砖
+tile.chisel.fantasyblock2.name=幻想方块
+tile.fantasyblock2.0.desc=幻想砖块
+tile.fantasyblock2.1.desc=褪色幻想砖块
+tile.fantasyblock2.2.desc=磨损幻想砖块
+tile.fantasyblock2.3.desc=破损幻想砖块
+tile.fantasyblock2.4.desc=幻想装饰
+tile.fantasyblock2.5.desc=幻想装饰方块
+tile.fantasyblock2.6.desc=幻想柱
+tile.fantasyblock2.7.desc=幻想装饰柱
+tile.fantasyblock2.8.desc=幻想金色蛇纹装饰
+tile.fantasyblock2.9.desc=幻想金色杂点装饰
+tile.fantasyblock2.10.desc=幻想金色刻纹装饰
+tile.fantasyblock2.11.desc=幻想金色链纹装饰
+tile.fantasyblock2.12.desc=幻想镶板装饰
+tile.fantasyblock2.13.desc=幻想方块
+tile.fantasyblock2.14.desc=杂乱的幻想砖块
+tile.fantasyblock2.15.desc=杂乱的磨损幻想砖块
 
 #Paperwall
 tile.chisel.paperwall.name=障子
@@ -3020,7 +3020,7 @@ tile.stones.1.desc=砖块
 tile.stones.2.desc=雕纹
 tile.stones.3.desc=圆石
 tile.stones.4.desc=苔石
-tile.stones.5.desc=竖纹
+tile.stones.5.desc=柱
 tile.stones.6.desc=磨制
 tile.stones.7.desc=棱柱
 tile.stones.8.desc=瓷砖
