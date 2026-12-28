@@ -2,7 +2,7 @@
 
 > 按蜂种逐行展开，所有字段均给出**英文原文 / 中文译文**。译文优先取本仓库 `docs/reference/paratranz-source/`、`resources/` 中的语言文件条目及根目录 `GregTech.lang`；机制数据来自 GTNH 官方 wiki 与模组源码。
 
-> **同步约定**：随 `docs/TERMINOLOGY.md` 译名更改记录同步更新；蜂种 / 蜂窝 / 特效名称以当前工作区人工译名（含暂存 / 未提交改动，不含夜间同步内容）为准，对应逐键来源见 `docs/TERMINOLOGY-NAMES.csv`。
+> **同步约定**：随 `docs/TERMINOLOGY.md` 译名更改记录同步更新；蜂种 / 蜂窝 / 特效名称以 HEAD `44550f2d` 当前人工译名（不含夜间同步内容）为准，对应逐键来源见 `docs/TERMINOLOGY-NAMES.csv`。
 
 ## 数据来源与口径
 
