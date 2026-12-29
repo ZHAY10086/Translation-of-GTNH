@@ -2,7 +2,7 @@
 
 > 按蜂种逐行展开，所有字段均给出**英文原文 / 中文译文**。译文优先取本仓库 `docs/reference/paratranz-source/`、`resources/` 中的语言文件条目及根目录 `GregTech.lang`；机制数据来自 GTNH 官方 wiki 与模组源码。
 
-> **同步约定**：随 `docs/TERMINOLOGY.md` 译名更改记录同步更新；蜂种 / 蜂窝 / 特效名称以 HEAD `c33fb8f5` 当前人工译名（不含夜间同步内容）为准，对应逐键来源见 `docs/TERMINOLOGY-NAMES.csv`。
+> **同步约定**：随 `docs/TERMINOLOGY.md` 译名更改记录同步更新；蜂种 / 蜂窝 / 特效名称以 HEAD `6bd0ac12` 当前人工译名（不含夜间同步内容）为准，对应逐键来源见 `docs/TERMINOLOGY-NAMES.csv`。
 
 ## 数据来源与口径
 
@@ -82,7 +82,7 @@
 | 63 | Celebratory | 普天同庆 | Fireworks | 烟火 | — | — | No produce. Can be useful for running continuous bee effects without having to deal with outputs. | No produce. Can be useful for running continuous bee effects without having to deal with outputs. |
 | 64 | Centauri | 半人马 | — | — | Centauri Comb (35%) | 半人马蜂窝 (35%) | Beeswax (50%), Centauri Bb Stone Dust (30%), Centauri Bb Surface Dust (30%) · Centrifuge | 蜂蜡 (50%), Centauri Bb Stone 粉尘 (30%), Centauri Bb Surface 粉尘 (30%) · 离心机 |
 | 65 | Ceres | 谷神星 | — | — | Jupiter Comb (25%) | 木星蜂窝 (25%) | Beeswax (50%), Callisto Stone Dust (30%), Io Stone Dust (30%), Europa Ice Dust (30%), Europa Stone Dust (30%), Ganymede Stone Dust (30%), Tiny Pile of Callisto Ice Dust (5%) · Centrifuge | 蜂蜡 (50%), Callisto Stone 粉尘 (30%), Io Stone 粉尘 (30%), Europa Ice 粉尘 (30%), Europa Stone 粉尘 (30%), Ganymede Stone 粉尘 (30%), Tiny Pile of Callisto Ice 粉尘 (5%) · 离心机 |
-| 66 | Certus (GTNH) | 定质 | — | — | Stone Comb (30%); Certus Comb (15%) | 石头蜂窝 (30%); 定质石英蜂窝 (15%) | Basalt Dust (50%), Beeswax (50%), Black Granite Dust (50%), Marble Dust (50%), Red Granite Dust (50%), Redrock Dust (50%), Stone Dust (70%) / Purified Soapstone Ore (+Hydrochloric Acid) · Centrifuge Chem.Reactor | Basalt 粉尘 (50%), 蜂蜡 (50%), Black Granite 粉尘 (50%), Marble 粉尘 (50%), Red Granite 粉尘 (50%), Redrock 粉尘 (50%), Stone 粉尘 (70%) / 净化Soapstone矿 (+Hydrochloric Acid) · 离心机 化学反应釜 |
+| 66 | Certus (GTNH) | 定质 | — | — | Stone Comb (30%); Certus Comb (15%) | 石头蜂窝 (30%); 定质蜂窝 (15%) | Basalt Dust (50%), Beeswax (50%), Black Granite Dust (50%), Marble Dust (50%), Red Granite Dust (50%), Redrock Dust (50%), Stone Dust (70%) / Purified Soapstone Ore (+Hydrochloric Acid) · Centrifuge Chem.Reactor | Basalt 粉尘 (50%), 蜂蜡 (50%), Black Granite 粉尘 (50%), Marble 粉尘 (50%), Red Granite 粉尘 (50%), Redrock 粉尘 (50%), Stone 粉尘 (70%) / 净化Soapstone矿 (+Hydrochloric Acid) · 离心机 化学反应釜 |
 | 67 | Certus (ExB) | 定质 | — | — | Honey Comb (10%) | 蜜蜂蜂窝 (10%) | Beeswax, Honey Drop (90%) · Centrifuge | 蜂蜡, 蜂蜜滴 (90%) · 离心机 |
 | 68 | Chad | Chad | Birthday | 生日快乐 | Milky Comb (55%) | 牛奶蜂窝 (55%) | Honey Drop (90%), Milkdew · Centrifuge | 蜂蜜滴 (90%), Milkdew · 离心机 |
 | 69 | Chaos | 混沌 | — | — | Infusedperditio Comb (30%) | 混沌注魔蜂窝 (30%) | Chaos Shard · Centrifuge | Chaos Shard · 离心机 |
@@ -111,7 +111,7 @@
 | 92 | Damp | 潮湿 | Slowness | 缓慢 | Mossy Comb (30%) | 苔藓蜂窝 (30%) | Beeswax, Honey Drop (90%) · Centrifuge | 蜂蜡, 蜂蜜滴 (90%) · 离心机 |
 | 93 | Dark Steel | 玄钢 | — | — | Parched Comb (30%); Darksteel Comb (15%) | 炎热蜂窝 (30%); 玄钢蜂窝 (15%) | Beeswax, Honey Drop (90%) · Centrifuge | 蜂蜡, 蜂蜜滴 (90%) · 离心机 |
 | 94 | Darkened | 黑暗 | Darkness | 黑暗 | Shadow Comb (10%) | 暗影蜂窝 (10%) | Honey Drop (50%), Obsidian Dust (75%) · Centrifuge | 蜂蜜滴 (50%), 黑曜石 粉尘 (75%) · 离心机 |
-| 95 | Decaying | 衰败 | Zombies | 生成僵尸 | Barren Comb (10%); Rotten Comb (10%) | 贫瘠蜂窝 (10%); 腐肉蜂窝 (10%) | Beeswax, Honey Drop (50%) · Centrifuge | 蜂蜡, 蜂蜜滴 (50%) · 离心机 |
+| 95 | Decaying | 衰败 | Zombies | 生成僵尸 | Barren Comb (10%); Rotten Comb (10%) | 贫瘠蜂窝 (10%); 腐烂蜂窝 (10%) | Beeswax, Honey Drop (50%) · Centrifuge | 蜂蜡, 蜂蜜滴 (50%) · 离心机 |
 | 96 | Decomposing | 分解 | — | — | Barren Comb (30%); Decomposed Comb (8%) | 贫瘠蜂窝 (30%); 堆肥蜂窝 (8%) | Beeswax, Honey Drop (50%) · Centrifuge | 蜂蜡, 蜂蜜滴 (50%) · 离心机 |
 | 97 | Deimos | 火卫二 | — | — | Mars Comb (25%) | 火星蜂窝 (25%) | Beeswax (50%), Mars Stone Dust (30%) · Centrifuge | 蜂蜡 (50%), Mars Stone 粉尘 (30%) · 离心机 |
 | 98 | Demonic | 恶魔 | Flammable | 燃烧 | Simmering Comb (45%) | 激化蜂窝 (45%) | Phosphor x2 (70%), Refractory Wax · Centrifuge | Phosphor x2 (70%), 耐火蜜蜡 · 离心机 |
@@ -335,7 +335,7 @@
 | 316 | Red Garnet | 红石榴石 | — | — | Stone Comb (30%); Redgarnet Comb (15%); Pyrope Comb (5%) | 石头蜂窝 (30%); 红石榴石蜂窝 (15%); 镁铝榴石蜂窝 (5%) | Basalt Dust (50%), Beeswax (50%), Black Granite Dust (50%), Marble Dust (50%), Red Granite Dust (50%), Redrock Dust (50%), Stone Dust (70%) / Purified Soapstone Ore (+Hydrochloric Acid) · Centrifuge Chem.Reactor | Basalt 粉尘 (50%), 蜂蜡 (50%), Black Granite 粉尘 (50%), Marble 粉尘 (50%), Red Granite 粉尘 (50%), Redrock 粉尘 (50%), Stone 粉尘 (70%) / 净化Soapstone矿 (+Hydrochloric Acid) · 离心机 化学反应釜 |
 | 317 | Redstone | 红石 | — | — | Stone Comb (30%); Redstone Comb (15%); Rareearth Comb (15%) | 石头蜂窝 (30%); 红石蜂窝 (15%); 稀土蜂窝 (15%) | Basalt Dust (50%), Beeswax (50%), Black Granite Dust (50%), Marble Dust (50%), Red Granite Dust (50%), Redrock Dust (50%), Stone Dust (70%) / Purified Soapstone Ore (+Hydrochloric Acid) · Centrifuge Chem.Reactor | Basalt 粉尘 (50%), 蜂蜡 (50%), Black Granite 粉尘 (50%), Marble 粉尘 (50%), Red Granite 粉尘 (50%), Redrock 粉尘 (50%), Stone 粉尘 (70%) / 净化Soapstone矿 (+Hydrochloric Acid) · 离心机 化学反应釜 |
 | 318 | Redstone Alloy | 红石合金 | — | — | Parched Comb (30%); Redstonealloy Comb (15%) | 炎热蜂窝 (30%); 红石合金蜂窝 (15%) | Beeswax, Honey Drop (90%) · Centrifuge | 蜂蜡, 蜂蜜滴 (90%) · 离心机 |
-| 319 | Refined | 精炼 | — | — | Oily Comb (10%); Petroleum Comb (4%) | 含油蜂窝 (10%); 燃油蜂窝 (4%) | Honey Drop (75%), Oily Propolis (60%) · Centrifuge | 蜂蜜滴 (75%), Oily 蜂胶 (60%) · 离心机 |
+| 319 | Refined | 精炼 | — | — | Oily Comb (10%); Petroleum Comb (4%) | 含油蜂窝 (10%); 石油蜂窝 (4%) | Honey Drop (75%), Oily Propolis (60%) · Centrifuge | 蜂蜜滴 (75%), Oily 蜂胶 (60%) · 离心机 |
 | 320 | Rejuvenating | 复苏 | Recharging | 再充能 | — | — | — | — |
 | 321 | Relic | 遗迹 | — | — | — | — | — | — |
 | 322 | Resilient | 弹性 | — | — | — | — | — | — |
@@ -495,7 +495,7 @@
 | Callistoice Comb | 木卫四冰蜂窝 | IV | Callisto Ice | Purified Callisto Ice Ore (+Phthalic Acid) · Chem.Reactor | Purified Callisto Ice Ore (+Phthalic Acid) · 化学反应釜 |
 | Caustic Comb | 腐蚀蜂窝 | LV | Scummy | Caustic Drop (+30% chance of 2nd) · Centrifuge | Caustic 滴 (+30% chance of 2nd) · 离心机 |
 | Centauri Comb | 半人马蜂窝 | ZPM | aCentauri, Centauri | Beeswax (50%), Centauri Bb Stone Dust (30%), Centauri Bb Surface Dust (30%) · Centrifuge | 蜂蜡 (50%), Centauri Bb Stone 粉尘 (30%), Centauri Bb Surface 粉尘 (30%) · 离心机 |
-| Certus Comb | 定质石英蜂窝 | LV | Certus | Purified Certus Quartz Ore (+Hydrochloric Acid) · Chem.Reactor | Purified Certus Quartz Ore (+Hydrochloric Acid) · 化学反应釜 |
+| Certus Comb | 定质蜂窝 | LV | Certus | Purified Certus Quartz Ore (+Hydrochloric Acid) · Chem.Reactor | Purified Certus Quartz Ore (+Hydrochloric Acid) · 化学反应釜 |
 | Chromium Comb | 铬蜂窝 | HV | Chrome, Enderium, Stainless Steel | Purified Chrome Ore (+Hydrofluoric Acid) · Chem.Reactor | 净化Chrome矿 (+Hydrofluoric Acid) · 化学反应釜 |
 | Clay Comb | 黏土蜂窝 | LV | River | Beeswax (25%), Clay (80%), Honey Drop (80%) · Centrifuge | 蜂蜡 (25%), 黏土 (80%), 蜂蜜滴 (80%) · 离心机 |
 | Coal Comb | 煤蜂窝 | LV | Coal | Beeswax (50%), Coal (5%) / Purified Coal Ore (+Hydrochloric Acid) · Centrifuge Chem.Reactor | 蜂蜡 (50%), Coal (5%) / 净化Coal矿 (+Hydrochloric Acid) · 离心机 化学反应釜 |
@@ -540,7 +540,7 @@
 | Fluorine Comb | 氟蜂窝 | MV | Fluorine, Nitrogen | Fluorine Gas · Fluid Extractor | Fluorine Gas · Fluid Extractor |
 | Force Comb | 力量蜂窝 | EV | Force | Beeswax (50%), Force Drop (10%), Force Propolis (30%) · ExxonMobil Chemical Plant | 蜂蜡 (50%), Force 滴 (10%), Force 蜂胶 (30%) · ExxonMobil Chemical Plant |
 | Forgotten Comb | 遗忘蜂窝 | LV | Abandoned, Forlorn, Nameless, Oblivion | Amnesic Wax (50%0, Honey Drop (40%), Propolis (50%) · Centrifuge | Amnesic Wax (50%0, 蜂蜜滴 (40%), 蜂胶 (50%) · 离心机 |
-| Fossilised Comb | 煤炭蜂窝 | LV | Fossilised, Tarry | Beeswax (80%), Honey Drop (75%), Coal Grains · Centrifuge | 蜂蜡 (80%), 蜂蜜滴 (75%), Coal Grains · 离心机 |
+| Fossilised Comb | 化石蜂窝 | LV | Fossilised, Tarry | Beeswax (80%), Honey Drop (75%), Coal Grains · Centrifuge | 蜂蜡 (80%), 蜂蜜滴 (75%), Coal Grains · 离心机 |
 | Frozen Comb | 冻结蜂窝 | LV | Absolute, Coolant, Frigid, Glacial, Icy, Merry, Tipsy, Wintry | Beeswax (80%), Crystalline Pollen (20%), Honey Drop (70%), Snowball (40%) · Centrifuge | 蜂蜡 (80%), 晶化花粉 (20%), 蜂蜜滴 (70%), 雪球 (40%) · 离心机 |
 | Fruity Comb | 果汁蜂窝 | LV | Fruity, Ripening | Honey Drop (90%), Juicy Drop · Centrifuge | 蜂蜜滴 (90%), Juicy 滴 · 离心机 |
 | Fungal Comb | 蘑菇蜂窝 | LV | Fungal | Beeswax (90%), Mushroom (block, 1+ 75% chance 2nd) · Centrifuge | 蜂蜡 (90%), Mushroom (block, 1+ 75% chance 2nd) · 离心机 |
@@ -629,7 +629,7 @@
 | Palladium Comb | 钯蜂窝 | IV UEV | Iridium | Purified Palladium Ore (+Phthalic Acid) / Molten Palladium (QFT) · Chem.Reactor QFT | 净化Palladium矿 (+Phthalic Acid) / Molten Palladium (量子力场变换器) · 化学反应釜 量子力场变换器 |
 | Papery Comb | 纸质蜂窝 | LV | Pupil, Savant, Scholarly | Beeswax (80%), Magic Wax (20%), Paper (5.7%) · Centrifuge | 蜂蜡 (80%), 魔力蜜蜡 (20%), Paper (5.7%) · 离心机 |
 | Parched Comb | 炎热蜂窝 | LV | Austere, Conductive Iron, Crumbling, Dark Steel, Electrical Steel, Energetic Alloy, Frugal, Modest, Mutable, Pulsating Iron, Red Alloy, Redstone Alloy, Transmuting, Vibrant Alloy | Beeswax, Honey Drop (90%) · Centrifuge | 蜂蜡, 蜂蜜滴 (90%) · 离心机 |
-| Petroleum Comb | 燃油蜂窝 | LV | Refined | Honey Drop (50%), Petroleum Propolis (60%) · Centrifuge | 蜂蜜滴 (50%), Petroleum 蜂胶 (60%) · 离心机 |
+| Petroleum Comb | 石油蜂窝 | LV | Refined | Honey Drop (50%), Petroleum Propolis (60%) · Centrifuge | 蜂蜜滴 (50%), Petroleum 蜂胶 (60%) · 离心机 |
 | Phosphorus Comb | 磷蜂窝 | HV | Phosphorus | Beeswax, Phosphorus Dust, Tricalcium Phosphate x2 · Centrifuge | 蜂蜡, Phosphorus 粉尘, Tricalcium Phosphate x2 · 离心机 |
 | Platinum Comb | 铂蜂窝 | HV UEV | Mithril, Nickel, Platinum | Platinum Nugget, Platinum Concentrate (+Hydrofluoric Acid) / Molten Platinum (QFT) · Chem.Reactor QFT | Platinum Nugget, Platinum Concentrate (+Hydrofluoric Acid) / Molten Platinum (量子力场变换器) · 化学反应釜 量子力场变换器 |
 | Pluto Comb | 冥王星蜂窝 | LuV | Pluto | Beeswax (50%), Pluto Ice Dust (30%), Pluto Stone Dust (30%) · Centrifuge | 蜂蜡 (50%), Pluto Ice 粉尘 (30%), Pluto Stone 粉尘 (30%) · 离心机 |
@@ -646,7 +646,7 @@
 | Redstone Comb | 红石蜂窝 | LV | Electrotine, Redstone | Purified Redstone Ore (+Hydrochloric Acid) · Chem.Reactor | 净化红石矿 (+Hydrochloric Acid) · 化学反应釜 |
 | Redstonealloy Comb | 红石合金蜂窝 | LV | Redstone Alloy | Redstone Alloy Dust, Refractory Wax (50%) · Centrifuge | 红石 Alloy 粉尘, 耐火蜜蜡 (50%) · 离心机 |
 | Rocky Comb | 石头蜂窝 | LV | Corroded, Diamond, Emerald, Galvanized, Glittering, Lapis, Leaden, Lustered, Resilient, Robust, Rocky, Ruby, Rusty, Sapphire, Shining, Tarnished, Tolerant, Valuable | Beeswax (50%), Honey Drop (25%) · Centrifuge | 蜂蜡 (50%), 蜂蜜滴 (25%) · 离心机 |
-| Rotten Comb | 腐肉蜂窝 | LV | Decaying | Beeswax (20%), Honey Drop (20%), Rotten Flesh (80%) · Centrifuge | 蜂蜡 (20%), 蜂蜜滴 (20%), Rotten Flesh (80%) · 离心机 |
+| Rotten Comb | 腐烂蜂窝 | LV | Decaying | Beeswax (20%), Honey Drop (20%), Rotten Flesh (80%) · Centrifuge | 蜂蜡 (20%), 蜂蜜滴 (20%), Rotten Flesh (80%) · 离心机 |
 | Ruby Comb | 红宝石蜂窝 | LV | Ruby | Purified Ruby Ore (+Hydrochloric Acid) · Chem.Reactor | 净化Ruby矿 (+Hydrochloric Acid) · 化学反应釜 |
 | Rune{1/2} Comb | 1类符文蜂窝 / 2类符文蜂窝 | IV | Rune | Magic Wax (25%, both) Rune1 - Rune of Power, Agility, Vigor, Defense and Magic Fragments (5% each) Rune2 - Rune of Void Fragment (2.5%) · Centrifuge | 魔力蜜蜡 (25%, both) Rune1 - Rune of Power, Agility, Vigor, Defense and Magic Fragments (5% each) Rune2 - Rune of Void Fragment (2.5%) · 离心机 |
 | Salismundus Comb | 世界盐蜂窝 | MV | Hydra, Lich, Naga, Salis Mundus, Snowqueen, Ur Ghast | Salis Mundus, Magic Wax (50%) · Centrifuge | Salis Mundus, 魔力蜜蜡 (50%) · 离心机 |

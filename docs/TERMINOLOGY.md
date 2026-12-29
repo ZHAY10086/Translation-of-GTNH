@@ -2,9 +2,9 @@
 
 本文件按类别记录 `Personal-Customization` 分支上**人工完成的名称译名变更**：物品、方块、材料、流体、状态效果、魔咒、模组、生物实体、法杖部件、研究 / 成就 / 任务标题、蜂种 / 蜂窝等的名称变化。旧译文为分支建立时的初始汉化，新译文为最终译名；多轮修订合并为一条「旧 → 新」，净无变化的回退不列入。英文原文依据 `docs/reference/paratranz-source/` 与当前 `.lang` 键对照。
 
-- **统计起点**：分支建立点 `27a56ec4`（2026-12-13）；**统计截至**：2026-12-29，HEAD `c33fb8f5`（工作区干净）。
+- **统计起点**：分支建立点 `27a56ec4`（2026-12-13）；**统计截至**：2026-12-29，HEAD `6bd0ac12`（工作区干净）。
 - **排除范围**：所有 `[自动化] 夜间同步` 提交及其合并提交中的同步内容不计入更改；CI / 脚本 / 文档搬运 / 英文原文拉取类提交亦不计入。
-- **统计口径**：82 次涉及语言文件的人工提交；按「文件 + 键」去重并合并多轮修订后，相对基线共 **7754 处键**最终值发生变化，其中**名称类 5078 处键**（下表按规则归纳，去重后 2670 组），**其余 2676 处键**为 lore / 任务 / 描述 / 提示等文本与结构改动（文本部分见第八章笼统介绍，不逐条列出；键名 / 结构部分见第九章）。
+- **统计口径**：83 次涉及语言文件的人工提交；按「文件 + 键」去重并合并多轮修订后，相对基线共 **8206 处键**最终值发生变化，其中**名称类 5448 处键**（下表按规则归纳，去重后 2848 组），**其余 2758 处键**为 lore / 任务 / 描述 / 提示等文本与结构改动（文本部分见第八章笼统介绍，不逐条列出；键名 / 结构部分见第九章）。
 - **完整逐键明细**：`docs/TERMINOLOGY-NAMES.csv`（类别、文件、键、英文原文、旧译文、新译文）。
 - **按提交的过程与索引**：`docs/TRANSLATION-NOTES.md`。
 - **蜜蜂相关表格**：`docs/BEE-SPECIES-COMBS.md` / `docs/BEE-SPECIES-COMBS.csv`，随本记录同步更新（见第十二章）。
@@ -187,7 +187,7 @@
 | Familiar / Guardian Panther / Golden Chicken / Nether Hound | 神秘之子 / 守卫者美洲豹 / 黄金鸡 / 地狱猎犬 | **使魔 / 护卫美洲豹 / 金鸡 / 下界猎犬** | ThaumicHorizons 实体 |
 | Printing Press | 印刷机 | **拓印机** | BiblioCraft |
 
-> 以上 4.1–4.4 为「物品与方块」主体（共 1593 组名称变化），4.5 为「法杖部件与核心升级」（52 组）；逐键明细见 `docs/TERMINOLOGY-NAMES.csv` 对应类别。
+> 4.1–4.4 与 4.6 归入「物品与方块」类别（共 1693 组名称变化），4.5 为「法杖部件与核心升级」（52 组）；逐键明细见 `docs/TERMINOLOGY-NAMES.csv` 对应类别。
 
 ### 4.5 法杖部件与核心升级
 
@@ -223,7 +223,7 @@
 | Leather Bracer / Swift Bracer / Empty Leather Charm | 皮革护腕 / 迅捷护腕 / 空的皮革护符 | **皮革护臂 / 稳步掘进护臂 / 空白皮革护符** | 护具与护符 |
 | Pause on Focus Lost | 失去焦点暂停时 | **失去焦点时暂停** | Hodgepodge 调试选项 |
 
-> 以上 4.1–4.4 为「物品与方块」主体（共 1541 组名称变化），4.5 为「法杖部件与核心升级」（52 组），4.6 为本轮 Witching Gadgets 与联动模组；逐键明细见 `docs/TERMINOLOGY-NAMES.csv` 对应类别。
+> 4.1–4.4 与 4.6 归入「物品与方块」类别（共 1693 组名称变化），4.5 为「法杖部件与核心升级」（52 组）；逐键明细见 `docs/TERMINOLOGY-NAMES.csv` 对应类别。
 
 ## 五、蜜蜂 / 蜂种 / 蜂窝 / 基因名称
 
@@ -252,8 +252,10 @@
 | Attuned / Aware / Ordered / Chaotic / Empowering / Timely / Nexus | 谐振 / 感知 / 奇术 / 朴实 / 充能 / 瞬息 / 联结 | **谐律 / 灵觉 / 守序 / 混乱 / 赋能 / 守时 / 枢纽** | Magic Bees 蜂种未提交批次重译 |
 | Abandoned / Crumbling / Brainy / Catty / Cuprum / Esmeraldi / Diamandi | 遗忘 / 崩溃 / 怒尸 / 野猫 / 紫铜 / 宝石 / 碎片钻石 | **遗弃 / 崩解 / 聪慧 / 猫咪 / 赤铜 / 翠屑 / 碎钻** | Magic Bees 蜂种未提交批次重译 |
 | Pink Colored Comb | 粉色蜂窝 | **粉红色蜂窝** | Gendustry |
+| Rotten / Fossilised / Petroleum / Certus Comb（`extrabees.item.comb.*`） | 腐肉蜂窝 / 煤炭蜂窝 / 燃油蜂窝 / 定质石英蜂窝 | **腐烂蜂窝 / 化石蜂窝 / 石油蜂窝 / 定质蜂窝** | Binnie Core[extrabees] 按英文重订；Certus 与 `GregTech.lang` 定质蜂窝统一 |
+| Oil / Fuel Propolis（`extrabees.item.propolis.*`） | 石油蜂胶 / 燃油蜂胶 | **含油蜂胶 / 石油蜂胶** | Binnie Core[extrabees] 与蜂窝用词对应 |
 
-> 该类共 90 组名称变化（含蜂种、蜂窝、蜂胶与基因），逐键明细见 `docs/TERMINOLOGY-NAMES.csv`「蜜蜂 / 蜂种 / 蜂窝 / 基因」。
+> 该类共 93 组名称变化（含蜂种、蜂窝、蜂胶与基因），逐键明细见 `docs/TERMINOLOGY-NAMES.csv`「蜜蜂 / 蜂种 / 蜂窝 / 基因」。
 
 ## 六、材料、流体与颜色名称
 
@@ -294,13 +296,13 @@
 | Diabolist Fork / Arcane Packager / Infusion Enchantment | 妖魔之叉 / 奥法封包器 / 注魔法附魔 | **恶魔学者之叉 / 奥术封包器 / 注魔魔咒** | |
 | `betterquesting.quest.*.name` | 旧译任务标题 | 随术语替换后的新标题 | 共约 100 条任务标题变化；正文见第九章 |
 
-> 该类共 708 组名称变化，逐键明细见 `docs/TERMINOLOGY-NAMES.csv`「研究 / 成就 / 任务标题」。
+> 该类共 728 组名称变化，逐键明细见 `docs/TERMINOLOGY-NAMES.csv`「研究 / 成就 / 任务标题」。
 
 ## 八、lore、任务、描述与指南文本（不逐条列出）
 
-按新要求，以下非名称类文本不逐条罗列，仅按主题笼统介绍；提交索引见 `docs/TRANSLATION-NOTES.md`，如需精确回溯可用 `git diff 27a56ec4 c33fb8f5` 按提交查阅。
+按新要求，以下非名称类文本不逐条罗列，仅按主题笼统介绍；提交索引见 `docs/TRANSLATION-NOTES.md`，如需精确回溯可用 `git diff 27a56ec4 6bd0ac12` 按提交查阅。
 
-- **规模**：约 4000 处 `.lang` 文本键发生变化，涵盖 `.desc`、`.tooltip`、`.lore`、`*.text`、`*research_page*`、`*research_text*`、NEI 信息页、botanichorizons 正文、自定义提示、死亡消息、指令帮助等；另有指南 Markdown 约 900 行改动。近期批次含 Magic Bees 蜂种描述整批按英文重译（`Apinomicon` → 「蜜蜂之书」、人物署名调整为「姓名，身份」格式）、Automagy GUI 措辞与括号标点精修、Forestry 框架与 Witching Gadgets 研究页按英文重译、`betterquesting` 任务描述同步、WAWLA 揭示魔咒描述精修与注魔稳定性提示规范化等。
+- **规模**：约 4200 处 `.lang` 文本键发生变化，涵盖 `.desc`、`.tooltip`、`.lore`、`*.text`、`*research_page*`、`*research_text*`、NEI 信息页、botanichorizons 正文、自定义提示、死亡消息、指令帮助等；另有指南 Markdown 约 900 行改动。近期批次含 Magic Bees 蜂种描述整批按英文重译（`Apinomicon` → 「蜜蜂之书」、人物署名调整为「姓名，身份」格式）、Automagy GUI 措辞与括号标点精修、Forestry 框架与 Witching Gadgets 研究页按英文重译、Electro-Magic Tools 与 Dreamcraft 研究文本整批按英文重订、WarpTheory 扭曲事件提示与命令帮助精修、`betterquesting` 任务描述同步、WAWLA 揭示魔咒描述精修与注魔稳定性提示规范化等。
 - **奇术体系文本**：`魔力 → Vis`、`厘魔 → Centi-Vis`、`源质 → 要素（Aspect 语境）`、`魔灵 / 气场 → 灵气`、`咒流 → 咒波`、`污染 → 腐化`、`神秘时代 → 奇术工艺`、`魔导手册 → 奇术秘典`，以及 Thaumcraft 主文件 15 条扭曲事件文本、`INFUSION.1` 等研究页整体按英文原文重译；附属模组（Automagy、Gadomancy、Thaumic Bases / Horizons / Exploration、Forbidden Magic、Tainted Magic、Thaumic Tinkerer 等）研究页重写。
 - **GT 与整合包体系文本**：`工业高炉 → 电动高炉`、`中子态素 → 中子素`、`赛特斯石英 → 定质石英`、`福鲁伊克斯 → 流变`、`兰波顿 → 青金元`、`地狱 → 下界`、`岩浆 → 熔岩`、`铲 → 锹`、`錾制 → 雕纹 / 刻纹 / 纹饰` 等贯穿任务书、NEI 图与设置提示；部分任务正文按英文原文整段重译（如「凝视虚空，再凝视回来 → 凝视深渊，深渊亦回望你」「失却结构的物质 → 超越结构的物质」）。
 - **指南 Markdown**：`config/txloader/**/_zh_cn/*.md` 累计约 900 行改动，核心为奇术术语、电动高炉、猩红教团、颜色名与 AE2 定质石英 / 流变统一；空格规则按 `.lang` 约定处理（Markdown 不受限）。
@@ -331,7 +333,7 @@
 
 | 文件 | 内容 | 同步口径 |
 | --- | --- | --- |
-| `docs/BEE-SPECIES-COMBS.md` | 446 个蜂种总表（蜂种 / 特效 / 产出蜂窝 / 用途，均含原文与译文）、238 条蜂窝用途总表、74 条特效术语对照 | 名称取 `resources/*/lang/zh_CN.lang` 与根目录 `GregTech.lang` 当前人工译名（HEAD `c33fb8f5`，不含夜间同步内容） |
+| `docs/BEE-SPECIES-COMBS.md` | 446 个蜂种总表（蜂种 / 特效 / 产出蜂窝 / 用途，均含原文与译文）、238 条蜂窝用途总表、74 条特效术语对照 | 名称取 `resources/*/lang/zh_CN.lang` 与根目录 `GregTech.lang` 当前人工译名（HEAD `6bd0ac12`，不含夜间同步内容） |
 | `docs/BEE-SPECIES-COMBS.csv` | 蜂种总表的 CSV 版本（UTF-8 BOM），便于筛选与比对 | 与 Markdown 总表逐行一致 |
 
 - 蜂种 / 蜂窝 / 基因名称一旦在本记录中发生变更，必须同步改入上述两份表格；未收录译名标「（未收录）」，不臆造。
