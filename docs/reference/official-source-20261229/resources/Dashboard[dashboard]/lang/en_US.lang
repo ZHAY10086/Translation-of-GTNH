@@ -1,0 +1,1067 @@
+# Dashboard en_US translation file
+
+# Keys
+key.categories.dashboard=Dashboard
+key.dashboard.open_editor=Open Dashboard HUD Editor
+key.dashboard.toggle_images=Show/Hide Pictures
+key.dashboard.next_layout=Next HUD Layout
+
+key.categories.dashboard_editor=Dashboard Editor
+key.dashboard.reset=Reset
+key.dashboard.lock=Lock
+key.dashboard.attach=Attach
+key.dashboard.snap=Snap to Elements (hold)
+key.dashboard.avoid=Choose What to Avoid
+key.dashboard.avoid_direction=Change Avoid Direction
+key.dashboard.hide_menu=Hide Editor Menu
+key.dashboard.size_modifier=Resize (hold)
+key.dashboard.opacity_modifier=See-through (hold)
+key.dashboard.free_move_modifier=Move Without Snapping (hold)
+
+# Messages
+dashboard.message.images_shown=Pictures shown
+dashboard.message.images_hidden=Pictures hidden
+dashboard.message.layout=HUD layout %s
+
+# Editor gui
+dashboard.editor.title=Dashboard HUD Editor
+
+## Buttons
+dashboard.editor.button.done=Done
+dashboard.editor.button.reset=Reset
+dashboard.editor.button.customize=Customize
+dashboard.editor.customize_tooltip=Change how the HUD looks
+dashboard.editor.button.info_text=Info Text
+dashboard.editor.info_text_tooltip=Add your own info to the HUD
+dashboard.editor.info_text_tooltip.content=Text, live values like your position or FPS, and icons
+dashboard.editor.customize_tooltip.bars=Bars: themes, fill direction and numbers
+dashboard.editor.customize_tooltip.sections=Also the crosshair, status effects, screen overlays, hotbar and held items
+dashboard.editor.button.elements=Elements
+dashboard.editor.elements_tooltip=A list of the elements, to find hidden, small or covered ones
+dashboard.editor.elements_tooltip.hover=§6Hover§7 over a row to light up its element
+dashboard.editor.elements_tooltip.grab=§6Left-click§7 a row to pick its element up, click again to drop it
+dashboard.editor.elements_tooltip.toggle=§6Right-click§7 a row to show or hide its element
+dashboard.editor.button.mods=Mods
+dashboard.editor.mods_tooltip=Choose which mods' elements show in the editor
+dashboard.editor.mods_tooltip.game=Unticked mods still show in game
+dashboard.editor.mods_tooltip.ctrl=§6Ctrl+click§7 a mod to switch all the others
+dashboard.editor.button.grid=Grid
+dashboard.editor.button.grid.on=Grid: ON
+dashboard.editor.button.grid.off=Grid: OFF
+dashboard.editor.button.preview=Preview
+dashboard.editor.button.preview.on=Preview: ON
+dashboard.editor.button.preview.off=Preview: OFF
+dashboard.editor.button.labels=Labels
+dashboard.editor.button.labels.on=Labels: ON
+dashboard.editor.button.labels.off=Labels: OFF
+dashboard.editor.button.positions=Position
+dashboard.editor.button.positions.on=Position: ON
+dashboard.editor.button.positions.off=Position: OFF
+
+dashboard.search.hint=Search...
+dashboard.search.none=No matches
+
+## Help tooltip
+dashboard.editor.help_tooltip.title=Controls
+dashboard.editor.help_tooltip.title_3=Still need help?
+dashboard.editor.help_tooltip.title_5=Have you tried turning it off and on again?
+dashboard.editor.help_tooltip.title_7=The help is the same as 5 seconds ago
+dashboard.editor.help_tooltip.give_up=Okay, you're on your own now
+dashboard.editor.help_tooltip.point=Hover over an element, then:
+dashboard.editor.help_tooltip.move=§6Drag§7 to move (hold §6[%s]§7 to stop snapping)
+dashboard.editor.help_tooltip.nudge=§6Arrow keys§7 to move by 1 pixel
+dashboard.editor.help_tooltip.toggle=§6Right-click§7 to show or hide
+dashboard.editor.help_tooltip.reset=§6[%s]§7 to reset the position
+dashboard.editor.help_tooltip.resize=§6[%s]+scroll§7 to resize
+dashboard.editor.help_tooltip.reset_size=§6[%s]+[%s]§7 to reset the size
+dashboard.editor.help_tooltip.opacity=§6[%s]+scroll§7 to make the background see-through (some elements)
+dashboard.editor.help_tooltip.reset_opacity=§6[%s]+[%s]§7 to reset the see-through background
+dashboard.editor.help_tooltip.lock=§6[%s]§7 to lock, so it can not be changed by accident
+dashboard.editor.help_tooltip.attach=§6[%s]§7, then click another element to make it follow that one (§6[%s]§7 again to detach)
+dashboard.editor.help_tooltip.snap=§6Drag§7 while holding §6[%s]§7 to snap to other elements
+dashboard.editor.help_tooltip.avoid=§6[%s]§7, then click another element to make room for it (§6[%s]§7 again to stop)
+dashboard.editor.help_tooltip.avoid_direction=§6[%s]§7 to pick which way it makes room
+dashboard.editor.help_tooltip.menu=Drag this menu to move it, or press §6[%s]§7 to hide it
+dashboard.editor.help_tooltip.change_keys=Change some of these keys in Options > Controls > Dashboard Editor
+dashboard.editor.help_tooltip.layout=Editing layout %s of %s, switch in game with §6[%s]§7
+dashboard.editor.help_tooltip.ingameinfo=InGameInfoXML text only shows up here after it was toggled on in game
+dashboard.editor.help_tooltip.journeymap=The JourneyMap minimap only shows up here while it is turned on in JourneyMap
+
+## Element tooltip
+dashboard.editor.element_tooltip.hidden=Hidden
+dashboard.editor.element_tooltip.locked=§cLocked, press §6[%s]§c to unlock
+dashboard.editor.element_tooltip.attached=§cAttached to §7%s§c, press §6[%s]§c to detach
+dashboard.editor.element_tooltip.avoids=§cMakes room for §7%s§c, press §6[%s]§c to stop
+dashboard.editor.element_tooltip.avoid_direction=§cMakes room §7%s§c first, press §6[%s]§c to change
+dashboard.editor.avoid_side.below=downward
+dashboard.editor.avoid_side.above=upward
+dashboard.editor.avoid_side.right=to the right
+dashboard.editor.avoid_side.left=to the left
+dashboard.editor.element_tooltip.not_showing=Not showing right now
+dashboard.editor.element_tooltip.size=Size: %s (drawn at %s)
+dashboard.editor.element_tooltip.size_smallest=Size: %s (drawn at %s, smallest)
+dashboard.editor.element_tooltip.size_largest=Size: %s (drawn at %s, largest)
+dashboard.editor.element_tooltip.background=Background opacity: %s%%
+dashboard.editor.element_tooltip.own_settings=Own settings: %s
+dashboard.editor.element_tooltip.own_settings_moved=Moved here, so its own position setting is ignored until Reset
+dashboard.editor.element_tooltip.key_not_set=key not set
+
+# Elements
+## Minecraft
+dashboard.element.minecraft.hotbar=Hotbar
+dashboard.element.minecraft.experience=Experience Bar
+dashboard.element.minecraft.experience_level=Experience Level
+dashboard.element.minecraft.jump_bar=Horse Jump Bar
+dashboard.element.minecraft.boss_health=Boss Health
+dashboard.element.minecraft.health=Health
+dashboard.element.minecraft.armor=Armor
+dashboard.element.minecraft.food=Food
+dashboard.element.minecraft.air=Air
+dashboard.element.minecraft.mount_health=Mount Health
+dashboard.element.minecraft.item_name=Held Item Name
+dashboard.element.minecraft.action_bar=Action Bar
+dashboard.element.minecraft.scoreboard=Scoreboard
+dashboard.element.minecraft.achievement=Achievement Popup
+dashboard.element.minecraft.chat=Chat
+dashboard.element.minecraft.chat.description=Width, height, scale and opacity: Options > Chat Settings
+dashboard.element.minecraft.health_number=Health Number
+dashboard.element.minecraft.armor_number=Armor Number
+dashboard.element.minecraft.food_number=Food Number
+dashboard.element.minecraft.saturation_number=Saturation Number
+dashboard.element.minecraft.air_number=Air Number
+dashboard.element.minecraft.mount_health_number=Mount Health Number
+dashboard.element.minecraft.boss_health_number=Boss Health Number
+dashboard.element.minecraft.status_effects=Status Effects
+
+dashboard.preview.scoreboard=Scores
+
+## Inventory (added by Dashboard)
+dashboard.element.inventory=Inventory
+dashboard.element.inventory.description=Your 27 inventory slots on a see-through background.\n§6[%s]+scroll§7 to change how see-through it is.\nHidden by default.
+dashboard.element.armor.helmet=Armor: Helmet
+dashboard.element.armor.chestplate=Armor: Chestplate
+dashboard.element.armor.leggings=Armor: Leggings
+dashboard.element.armor.boots=Armor: Boots
+dashboard.element.armor.helmet_durability=Armor: Helmet Durability
+dashboard.element.armor.chestplate_durability=Armor: Chestplate Durability
+dashboard.element.armor.leggings_durability=Armor: Leggings Durability
+dashboard.element.armor.boots_durability=Armor: Boots Durability
+dashboard.element.armor.description=\nArmor slots placed right next to each other join into one strip.\n§6Hold [%s]§7 while dragging to snap it into place.\n§6[%s]§7 to attach it to another piece, so they move together.\nHidden by default.
+
+## Item Pickups (added by Dashboard)
+dashboard.element.pickup_feed=Item Pickups
+dashboard.element.info_text=Info Text: %s
+
+## Info Text editor
+dashboard.info_text.title=Info Text
+dashboard.info_text.new_block=Add new block
+dashboard.info_text.remove_block=Remove block
+dashboard.info_text.block_name=Block %s
+dashboard.info_text.align=Align
+dashboard.info_text.align.left=Left
+dashboard.info_text.align.center=Center
+dashboard.info_text.align.right=Right
+dashboard.info_text.add_line=Add a line
+dashboard.info_text.rename=Rename the block
+dashboard.info_text.view=Expanded view
+dashboard.info_text.view.tooltip.content=Lays out lines with ifs like code:\neach {if}, {else_if}, {else} and {end_if} on its own row\nStill saved as one line
+dashboard.info_text.syntax=Syntax highlight
+dashboard.info_text.syntax.tooltip.content=Colors tags, ifs, numbers, quoted text,\nformats and icons in the lines\nBroken parts turn red
+dashboard.info_text.line_up=Move line up
+dashboard.info_text.line_down=Move line down
+dashboard.info_text.line_remove=Remove line
+dashboard.info_text.preview=Preview
+dashboard.info_text.preview.tooltip.content=Shows the preview, Tags and Preset Lines below the lines\nOff gives the lines the whole height
+dashboard.info_text.panel.tags=Tags
+dashboard.info_text.panel.preset_lines=Preset Lines
+dashboard.info_text.empty=Make a block to start writing
+dashboard.info_text.import=Import IGI
+dashboard.info_text.import.tooltip=Import from InGame Info XML
+dashboard.info_text.import.tooltip.content=Adds its lines as new blocks, one per screen area\nReads the file named in config/InGameInfoXML.cfg\nfrom config/InGameInfoXML/, the one for your language first,\nor another language's when that is the only one\nIts second file (like InGameInfo2.xml) goes into the next layout\nYour blocks stay as they are
+dashboard.info_text.import.done=Imported %s blocks from %s
+dashboard.info_text.import.done_second=Imported %s blocks from %s, and %s from %s into layout %s
+dashboard.info_text.import.second_failed=Imported %s blocks from %s, but not %s into layout %s: %s
+dashboard.info_text.import.not_xml=Only .xml files can be imported, InGame Info XML is set to %s
+dashboard.info_text.import.no_file=No file found at %s
+dashboard.info_text.import.unreadable=Could not read %s: %s
+dashboard.info_text.import.no_lines=%s has no lines to import
+dashboard.info_text.import.no_room=Needs %s free blocks, remove some first
+dashboard.info_text.import.area.top_left=IGI Import - Top Left
+dashboard.info_text.import.area.top_center=IGI Import - Top Center
+dashboard.info_text.import.area.top_right=IGI Import - Top Right
+dashboard.info_text.import.area.middle_left=IGI Import - Middle Left
+dashboard.info_text.import.area.middle_center=IGI Import - Middle Center
+dashboard.info_text.import.area.middle_right=IGI Import - Middle Right
+dashboard.info_text.import.area.bottom_left=IGI Import - Bottom Left
+dashboard.info_text.import.area.bottom_center=IGI Import - Bottom Center
+dashboard.info_text.import.area.bottom_right=IGI Import - Bottom Right
+dashboard.info_text.layout=Layout %s of %s
+dashboard.info_text.layout.tooltip=Switch layout
+dashboard.info_text.layout.tooltip.content=Shows the next layout's blocks to edit\nThe same as the layout key: the HUD keeps showing it\nShift + click goes back
+dashboard.info_text.copy=Copy from layout
+dashboard.info_text.copy.cancel=Cancel
+dashboard.info_text.copy.tooltip=Copy a block from another layout
+dashboard.info_text.copy.tooltip.content=Lists the blocks of your other layouts, each after its layout's number\nClick one to add a copy here, with the same place, size and look\nYour blocks stay as they are
+dashboard.info_text.copy.entry=%s: %s
+dashboard.info_text.copy.done=Copied %s from layout %s
+dashboard.info_text.copy.none=Your other layouts have no blocks
+dashboard.element.pickup_feed.description=Shows the items you pick up for a moment.\nMore of the same item adds to its row.\nMore settings (time, slide out): Dashboard config > Other\nHidden by default.
+
+dashboard.info_text.group.position=Position
+dashboard.info_text.group.world=World
+dashboard.info_text.group.look=Looked at
+dashboard.info_text.group.time=Time
+dashboard.info_text.group.player=Player
+dashboard.info_text.group.movement=Movement
+dashboard.info_text.group.held=Held item
+dashboard.info_text.group.inventory=Inventory
+dashboard.info_text.group.armor=Armor
+dashboard.info_text.group.debug=Debug
+dashboard.info_text.group.server=Server
+dashboard.info_text.group.potions=Potions
+dashboard.info_text.group.nearby_players=Nearby players
+dashboard.info_text.group.colors=Colors
+dashboard.info_text.group.icons=Icons
+dashboard.info_text.group.formats=Formats
+
+### Tags
+dashboard.info_text.panel.tags.tooltip=Live values for your lines
+dashboard.info_text.panel.tags.tooltip.content=§6Click§7 a tag to add it where you are typing\n§6Shift+click§7 a tag to copy it\nFormat numbers after a |, like §6{x|round}§7 or §6{x|decimals=1}§7
+
+dashboard.info_text.tag.minecraft.x=Your X position
+dashboard.info_text.tag.minecraft.y=Your Y position (height)
+dashboard.info_text.tag.minecraft.z=Your Z position
+dashboard.info_text.tag.minecraft.chunk_x=The X of the chunk you are in
+dashboard.info_text.tag.minecraft.chunk_z=The Z of the chunk you are in
+dashboard.info_text.tag.minecraft.exact_x=Your exact X position, like 12.37
+dashboard.info_text.tag.minecraft.exact_y=Your exact Y position (height), like 64.5
+dashboard.info_text.tag.minecraft.exact_z=Your exact Z position, like -3.81
+dashboard.info_text.tag.minecraft.eye_y=The exact height of your eyes, like 65.62
+dashboard.info_text.tag.minecraft.in_chunk_x=Your X inside the chunk you are in, 0 to 15
+dashboard.info_text.tag.minecraft.in_chunk_z=Your Z inside the chunk you are in, 0 to 15
+dashboard.info_text.tag.minecraft.yaw=The way you look, -180 to 180 (0 is south, 90 is west)
+dashboard.info_text.tag.minecraft.pitch=How far up or down you look, -90 (up) to 90 (down)
+dashboard.info_text.tag.minecraft.biome=The biome you are in
+dashboard.info_text.tag.minecraft.biome_id=The id of the biome you are in
+dashboard.info_text.tag.minecraft.dimension=The dimension you are in
+dashboard.info_text.tag.minecraft.dimension_id=The id of the dimension you are in (0 is the Overworld)
+dashboard.info_text.tag.minecraft.difficulty=The difficulty: peaceful, easy, normal or hard
+dashboard.info_text.tag.minecraft.difficulty_id=The difficulty as a number: 0 (peaceful) to 3 (hard)
+dashboard.info_text.tag.minecraft.hardcore=true in a hardcore world
+dashboard.info_text.tag.minecraft.rainfall=How rainy the biome is, 0 (dry) to 1 (wet)
+dashboard.info_text.tag.minecraft.can_snow=true where rain falls as snow
+dashboard.info_text.tag.minecraft.day_time=The time of day in ticks, 0 to 23999 (0 is sunrise)
+dashboard.info_text.tag.minecraft.is_day=true during the day, like Minecraft decides it (rain makes it dark sooner)
+dashboard.info_text.tag.minecraft.is_night=true at night, when beds work
+dashboard.info_text.tag.minecraft.day=The world's day number
+dashboard.info_text.tag.minecraft.year=The world's year, 365 days each, starting at 1
+dashboard.info_text.tag.minecraft.time_24=The time of day, like 18:30
+dashboard.info_text.tag.minecraft.time_12=The time of day, like 06:30 PM
+dashboard.info_text.tag.minecraft.hour=The hour of the day, 0 to 23
+dashboard.info_text.tag.minecraft.minute=The minute of the hour, 0 to 59
+dashboard.info_text.tag.minecraft.world_age=Seconds this world has been running in total.\nShow it as 1:02:05 with {world_age|time}
+dashboard.info_text.tag.minecraft.fps=Frames per second
+dashboard.info_text.tag.minecraft.username=Your player name
+dashboard.info_text.tag.minecraft.facing=The way you look: north, south, east or west
+dashboard.info_text.tag.minecraft.fine_facing=The way you look in 8 directions, like north_west
+dashboard.info_text.tag.minecraft.facing_name=The way you look to read, like North
+dashboard.info_text.tag.minecraft.fine_facing_name=The way you look in 8 directions to read, like North West
+dashboard.info_text.tag.minecraft.facing_short=The way you look in short, like N
+dashboard.info_text.tag.minecraft.fine_facing_short=The way you look in 8 directions in short, like NW
+dashboard.info_text.tag.minecraft.compass=A small compass, like NW   N   NE, with the way you look in red.\nHalfway between two directions, it shows just those
+dashboard.info_text.tag.minecraft.speed=How fast you move, in blocks per second
+dashboard.info_text.tag.minecraft.horizontal_speed=How fast you move sideways, leaving out falling and jumping, in blocks per second
+dashboard.info_text.tag.minecraft.speed_x=How fast you move along X, in blocks per second
+dashboard.info_text.tag.minecraft.speed_y=How fast you move up or down, in blocks per second
+dashboard.info_text.tag.minecraft.speed_z=How fast you move along Z, in blocks per second
+dashboard.info_text.tag.minecraft.light=Block light at your feet, 0 to 15 (torches, not the sun)
+dashboard.info_text.tag.minecraft.sky_light=Sky light at your feet, 0 to 15 (15 under open sky, even at night)
+dashboard.info_text.tag.minecraft.sun_light=Sky light at your feet right now, 0 to 15 (lower at night and in rain)
+dashboard.info_text.tag.minecraft.total_light=The brighter of light and sun_light at your feet, what mob spawning uses
+dashboard.info_text.tag.minecraft.head_light=Block light at your head, 0 to 15
+dashboard.info_text.tag.minecraft.head_sun_light=Sky light at your head right now, 0 to 15
+dashboard.info_text.tag.minecraft.head_total_light=The brighter of head_light and head_sun_light
+dashboard.info_text.tag.minecraft.look_block=The name of the block you look at, empty when none
+dashboard.info_text.tag.minecraft.look_block_id=The id of the block you look at, to use in {icon:...}
+dashboard.info_text.tag.minecraft.look_distance=How far away the spot you look at is, in blocks
+dashboard.info_text.tag.minecraft.look_light=Block light on the side of the block you look at
+dashboard.info_text.tag.minecraft.look_sky_light=Sun light on the side of the block you look at
+dashboard.info_text.tag.minecraft.look_name=The name of the block or mob you look at, empty when none
+dashboard.info_text.tag.minecraft.look_id=The internal name of the block or mob you look at,\nlike minecraft:stone or Zombie. Empty when none
+dashboard.info_text.tag.minecraft.look_number_id=The number id of the block you look at, 0 when none.\nBlock numbers can differ between worlds. A mob's number is only its own
+dashboard.info_text.tag.minecraft.look_meta=The variant number (meta) of the block you look at.\nFor redstone dust, how strong its signal is
+dashboard.info_text.tag.minecraft.look_power=Redstone power reaching the block you look at, 0 to 15.\nWhat turns on lamps and machines. Power from comparators is not counted
+dashboard.info_text.tag.minecraft.look_strong_power=Strong redstone power reaching the block you look at, 0 to 15.\nThe kind that goes through solid blocks, like from a repeater
+dashboard.info_text.tag.minecraft.look_power_out=Strong redstone power the block you look at gives off, 0 to 15.\nLike 15 for a lever that is on
+dashboard.info_text.tag.minecraft.moon_name=The moon phase's name, like Full Moon
+dashboard.info_text.tag.minecraft.weather=The weather: clear, rain or thunder
+dashboard.info_text.tag.minecraft.raining=true while rain falls where you are (not snow, not in deserts)
+dashboard.info_text.tag.minecraft.snowing=true while snow falls where you are
+dashboard.info_text.tag.minecraft.thundering=true during a thunderstorm where you are (not in deserts)
+dashboard.info_text.tag.minecraft.moon_phase=The moon phase, 0 (full moon) to 7
+dashboard.info_text.tag.minecraft.temperature=The temperature where you stand, like 0.8 (below 0.15 it snows)
+dashboard.info_text.tag.minecraft.biome_temperature=The biome's own temperature, without the cooling higher up
+dashboard.info_text.tag.minecraft.slime_chunk=true in a slime chunk, where slimes spawn below Y 40.\nOn servers only for ops, or when the server shares the seed.\nNeeds Dashboard on the server
+dashboard.info_text.tag.minecraft.real_time=Your computer's clock, like 18:30
+dashboard.info_text.tag.minecraft.real_time_12=Your computer's clock, like 06:30 PM
+dashboard.info_text.tag.minecraft.real_date=Your computer's date, like 2026-12-31
+dashboard.info_text.tag.minecraft.real_day_of_week=Your computer's day of the week, like Monday
+dashboard.info_text.tag.minecraft.play_time=Seconds since you joined this world or server.\nShow it as 1:02:05 with {play_time|time}
+dashboard.info_text.tag.minecraft.chunk_updates=Chunks drawn again in the last second, from the F3 screen
+dashboard.info_text.tag.minecraft.memory_used=Memory the game uses right now, in MB
+dashboard.info_text.tag.minecraft.memory_max=The most memory the game may use, in MB
+dashboard.info_text.tag.minecraft.memory_allocated=Memory the game has set aside so far, in MB
+dashboard.info_text.tag.minecraft.resource_pack=The name of your top resource pack
+dashboard.info_text.tag.minecraft.entities=Entities loaded around you: mobs, items, players...
+dashboard.info_text.tag.minecraft.entities_rendered=Entities drawn on screen right now
+dashboard.info_text.tag.minecraft.loaded_chunks=Chunks your game has loaded
+dashboard.info_text.tag.minecraft.server_name=The server's name from your server list.\nIn singleplayer, the world's name
+dashboard.info_text.tag.minecraft.server_address=The server's address from your server list, empty in singleplayer
+dashboard.info_text.tag.minecraft.server_ip=The IP address you are connected to, empty in singleplayer
+dashboard.info_text.tag.minecraft.server_port=The port you are connected to, like 25565.\nEmpty in singleplayer
+dashboard.info_text.tag.minecraft.health=Your health, 2 per heart
+dashboard.info_text.tag.minecraft.max_health=Your most health, 2 per heart
+dashboard.info_text.tag.minecraft.food=Your food, 0 to 20
+dashboard.info_text.tag.minecraft.saturation=Your hidden saturation, used up before food
+dashboard.info_text.tag.minecraft.exhaustion=Your hidden exhaustion from running, jumping and fighting.\nEach time it fills up, you lose saturation or food.\nNeeds AppleCore
+dashboard.info_text.tag.minecraft.absorption=Your extra golden hearts, 2 per heart
+dashboard.info_text.tag.minecraft.air=Your air bubbles, 10 when full
+dashboard.info_text.tag.minecraft.air_ticks=Your air counted exactly, 300 when full.\nIt drops by 20 a second under water
+dashboard.info_text.tag.minecraft.xp_progress=How far you are to the next level, 0 to 1.\nShow it as 45% with {xp_progress|percent|round}
+dashboard.info_text.tag.minecraft.xp_this_level=Experience you have since your last level
+dashboard.info_text.tag.minecraft.xp_until_next=Experience you still need for the next level
+dashboard.info_text.tag.minecraft.xp_cap=Experience this level takes from start to end
+dashboard.info_text.tag.minecraft.score=Your score, the one shown when you die
+dashboard.info_text.tag.minecraft.alive=true unless you are on the death screen
+dashboard.info_text.tag.minecraft.burning=true while you are on fire
+dashboard.info_text.tag.minecraft.wet=true while you are in water or out in the rain
+dashboard.info_text.tag.minecraft.eating=true while you eat or drink
+dashboard.info_text.tag.minecraft.invisible=true while you are invisible
+dashboard.info_text.tag.minecraft.invulnerable=true while nothing can hurt you, like in creative
+dashboard.info_text.tag.minecraft.sneaking=true while you sneak
+dashboard.info_text.tag.minecraft.sprinting=true while you sprint
+dashboard.info_text.tag.minecraft.flying=true while you fly
+dashboard.info_text.tag.minecraft.on_ground=true while you stand on a block
+dashboard.info_text.tag.minecraft.in_water=true while you are in water
+dashboard.info_text.tag.minecraft.riding=true while you ride something, like a horse or a minecart
+dashboard.info_text.tag.minecraft.armor=Your armor points, 0 to 20
+dashboard.info_text.tag.minecraft.xp_level=Your experience level
+dashboard.info_text.tag.minecraft.xp_total=All the experience you collected, spent levels still count
+dashboard.info_text.tag.minecraft.gamemode=Your game mode: Survival, Creative or Adventure.\nSpectator too, with a mod that adds it like Et Futurum
+dashboard.info_text.tag.minecraft.gamemode_id=Your game mode as a number: 0 (Survival), 1 (Creative) or 2 (Adventure).\n3 for Spectator, with a mod that adds it like Et Futurum
+dashboard.info_text.tag.minecraft.held_name=The name of the item in your hand, empty when none
+dashboard.info_text.tag.minecraft.held_id=The id of the item in your hand, to use in {icon:...}
+dashboard.info_text.tag.minecraft.held_number_id=The number id of the item in your hand, 0 when none.\nIt can differ between worlds
+dashboard.info_text.tag.minecraft.held_meta=The variant number (meta) of the item in your hand.\nFor tools, how much they are used
+dashboard.info_text.tag.minecraft.held_count=How many items are in your hand, 0 when none
+dashboard.info_text.tag.minecraft.held_total=How many of the held item you have in your whole inventory
+dashboard.info_text.tag.minecraft.helmet_name=The name of your helmet, empty when none
+dashboard.info_text.tag.minecraft.helmet_id=The id of your helmet, to use in {icon:...}
+dashboard.info_text.tag.minecraft.helmet_number_id=The number id of your helmet, 0 when none.\nIt can differ between worlds
+dashboard.info_text.tag.minecraft.helmet_meta=The variant number (meta) of your helmet.\nFor most armor, how much it is used
+dashboard.info_text.tag.minecraft.helmet_durability=Uses left on your helmet
+dashboard.info_text.tag.minecraft.helmet_max_durability=Uses your helmet has when new
+dashboard.info_text.tag.minecraft.chestplate_name=The name of your chestplate, empty when none
+dashboard.info_text.tag.minecraft.chestplate_id=The id of your chestplate, to use in {icon:...}
+dashboard.info_text.tag.minecraft.chestplate_number_id=The number id of your chestplate, 0 when none.\nIt can differ between worlds
+dashboard.info_text.tag.minecraft.chestplate_meta=The variant number (meta) of your chestplate.\nFor most armor, how much it is used
+dashboard.info_text.tag.minecraft.chestplate_durability=Uses left on your chestplate
+dashboard.info_text.tag.minecraft.chestplate_max_durability=Uses your chestplate has when new
+dashboard.info_text.tag.minecraft.leggings_name=The name of your leggings, empty when none
+dashboard.info_text.tag.minecraft.leggings_id=The id of your leggings, to use in {icon:...}
+dashboard.info_text.tag.minecraft.leggings_number_id=The number id of your leggings, 0 when none.\nIt can differ between worlds
+dashboard.info_text.tag.minecraft.leggings_meta=The variant number (meta) of your leggings.\nFor most armor, how much it is used
+dashboard.info_text.tag.minecraft.leggings_durability=Uses left on your leggings
+dashboard.info_text.tag.minecraft.leggings_max_durability=Uses your leggings have when new
+dashboard.info_text.tag.minecraft.boots_name=The name of your boots, empty when none
+dashboard.info_text.tag.minecraft.boots_id=The id of your boots, to use in {icon:...}
+dashboard.info_text.tag.minecraft.boots_number_id=The number id of your boots, 0 when none.\nIt can differ between worlds
+dashboard.info_text.tag.minecraft.boots_meta=The variant number (meta) of your boots.\nFor most armor, how much it is used
+dashboard.info_text.tag.minecraft.boots_durability=Uses left on your boots
+dashboard.info_text.tag.minecraft.boots_max_durability=Uses your boots have when new
+dashboard.info_text.tag.minecraft.free_slots=Empty slots in your inventory and hotbar, 0 to 36
+dashboard.info_text.tag.minecraft.hotbar_slot=The hotbar slot you have picked, 1 to 9
+dashboard.info_text.tag.minecraft.mount_name=The name of what you ride, empty when on foot
+dashboard.info_text.tag.minecraft.mount_health=The health of what you ride, 2 per heart.\n0 on foot or in a minecart or boat
+dashboard.info_text.tag.minecraft.mount_max_health=The most health of what you ride, 2 per heart.\n0 on foot or in a minecart or boat
+dashboard.info_text.tag.minecraft.riding_horse=true while you ride a horse, donkey or mule
+dashboard.info_text.tag.minecraft.mount_speed=How fast your horse can run, in blocks per second.\n0 when not on a horse
+dashboard.info_text.tag.minecraft.mount_jump=How high your horse can jump, in blocks.\n0 when not on a horse
+dashboard.info_text.tag.minecraft.held_durability=Uses left on the tool in your hand
+dashboard.info_text.tag.minecraft.held_max_durability=Uses the tool in your hand has when new
+dashboard.info_text.tag.minecraft.ping=Your ping to the server in ms, from the Tab list
+dashboard.info_text.tag.minecraft.players=How many players are online
+dashboard.info_text.tag.minecraft.view_distance=The server's view distance, in chunks
+dashboard.info_text.tag.minecraft.tps=The server's ticks per second, 20 at most. Lower means it lags.\nNeeds Dashboard on the server
+dashboard.info_text.tag.minecraft.mspt=How long a server tick takes in ms. Over 50 means it lags.\nNeeds Dashboard on the server
+dashboard.info_text.tag.minecraft.dimension_tps=The ticks per second of the dimension you are in.\nNeeds Dashboard on the server
+dashboard.info_text.tag.minecraft.dimension_mspt=How long a tick of the dimension you are in takes, in ms.\nNeeds Dashboard on the server
+dashboard.info_text.tag.minecraft.server_chunks=Chunks the server has loaded in your dimension.\nNeeds Dashboard on the server
+dashboard.info_text.tag.minecraft.server_entities=Entities the server has loaded in your dimension.\nNeeds Dashboard on the server
+dashboard.info_text.tag.minecraft.server_tile_entities=Tile entities, like machines and chests, the server has loaded in your dimension.\nNeeds Dashboard on the server
+dashboard.info_text.tag.minecraft.server_memory_used=Memory the server uses right now, in MB.\nNeeds Dashboard on the server
+dashboard.info_text.tag.minecraft.server_memory_max=The most memory the server may use, in MB.\nNeeds Dashboard on the server
+dashboard.info_text.tag.minecraft.server_uptime=Seconds since the server started. The time format shows it as 1:02:05.\nNeeds Dashboard on the server
+dashboard.info_text.tag.minecraft.seed=The world seed.\nOn servers only for ops, or when the server shares it.\nNeeds Dashboard on the server
+dashboard.info_text.tag.minecraft.rain_time=Seconds until it starts raining, or stops when it rains.\nThe time format shows it as 1:02:05. {?} in dimensions without sky, like the Nether.\nNeeds Dashboard on the server
+dashboard.info_text.tag.minecraft.next_rain=Time until rain starts or stops, as text: 45s, 12m or 2h.\nnone where it can not rain, ? while not known. rain_time gives a number instead.\nNeeds Dashboard on the server
+dashboard.info_text.tag.minecraft.thunder_time=Seconds until a thunderstorm starts, or stops during one.\nThe time format shows it as 1:02:05. {?} in dimensions without sky, like the Nether.\nNeeds Dashboard on the server
+dashboard.info_text.tag.minecraft.potion_count=How many effects are on you
+dashboard.info_text.tag.minecraft.potions=Your effects, like Speed II 1:30, Haste 0:45
+dashboard.info_text.tag.minecraft.potion_ids=Your effects with their ids, like Speed (1), Haste (3)
+dashboard.info_text.tag.minecraft.speed_time=Seconds left of an effect, 0 when not on you.\nWorks for every effect: night_vision_time, haste_time...\nShow it as 1:30 with {speed_time|time}
+dashboard.info_text.tag.minecraft.speed_level=The level of an effect (Speed II is 2), 0 when not on you.\nWorks for every effect: night_vision_level, haste_level...
+dashboard.info_text.tag.minecraft.potion_1_time=Seconds left of an effect by its id, 0 when not on you.\nWorks for every effect, find ids with {potion_ids}
+dashboard.info_text.tag.minecraft.potion_1_level=The level of an effect by its id, 0 when not on you.\nWorks for every effect, find ids with {potion_ids}
+dashboard.info_text.tag.minecraft.effect_1_name=The name of the first effect on you, empty when none.\nWorks up to effect_10, in the same order as {potions}
+dashboard.info_text.tag.minecraft.effect_1_level=The level of the first effect on you, 0 when none.\nWorks up to effect_10_level
+dashboard.info_text.tag.minecraft.effect_1_time=Seconds left of the first effect on you, 0 when none.\nWorks up to effect_10_time. Show it as 1:30 with {effect_1_time|time}
+dashboard.info_text.tag.minecraft.effect_1_bad=True when the first effect on you is a bad one, like Poison.\nWorks up to effect_10_bad
+dashboard.info_text.tag.minecraft.nearby_player_count=How many other players your game can see near you. Sneaking players are not counted
+dashboard.info_text.tag.minecraft.nearby_player_1_name=The name of the closest other player, empty when none.\nWorks up to nearby_player_10_name
+dashboard.info_text.tag.minecraft.nearby_player_1_distance=Blocks to the closest other player, 0 when none.\nWorks up to nearby_player_10_distance
+
+dashboard.info_text.moon.0=Full Moon
+dashboard.info_text.moon.1=Waning Gibbous
+dashboard.info_text.moon.2=Last Quarter
+dashboard.info_text.moon.3=Waning Crescent
+dashboard.info_text.moon.4=New Moon
+dashboard.info_text.moon.5=Waxing Crescent
+dashboard.info_text.moon.6=First Quarter
+dashboard.info_text.moon.7=Waxing Gibbous
+dashboard.info_text.direction.north=North
+dashboard.info_text.direction.north_east=North-East
+dashboard.info_text.direction.east=East
+dashboard.info_text.direction.south_east=South-East
+dashboard.info_text.direction.south=South
+dashboard.info_text.direction.south_west=South-West
+dashboard.info_text.direction.west=West
+dashboard.info_text.direction.north_west=North-West
+dashboard.info_text.direction.short.north=N
+dashboard.info_text.direction.short.north_east=NE
+dashboard.info_text.direction.short.east=E
+dashboard.info_text.direction.short.south_east=SE
+dashboard.info_text.direction.short.south=S
+dashboard.info_text.direction.short.south_west=SW
+dashboard.info_text.direction.short.west=W
+dashboard.info_text.direction.short.north_west=NW
+
+dashboard.info_text.color=The text after it has this color, until the next color or {reset}.\nAlso ends styles like {bold}, so put those after the color
+dashboard.info_text.style=Changes how the text after it looks, until the next color or {reset}
+dashboard.info_text.reset=Back to plain white text, ending colors and styles
+
+dashboard.info_text.angelica.hex=Any color by its hex code, from #000000 to #FFFFFF
+dashboard.info_text.angelica.gradient=The text after it fades from the first color to the second
+dashboard.info_text.angelica.rainbow=The text after it cycles through all colors
+dashboard.info_text.angelica.wave=The text after it moves up and down like a wave
+dashboard.info_text.angelica.upside_down=The text after it is drawn upside down
+dashboard.info_text.angelica.shadow_color=Gives the text's shadow this color
+
+dashboard.info_text.icon.held=The item in your hand
+dashboard.info_text.icon.look_block=The block you look at. Nothing when none
+dashboard.info_text.icon.helmet=The helmet you wear
+dashboard.info_text.icon.chestplate=The chestplate you wear
+dashboard.info_text.icon.leggings=The leggings you wear
+dashboard.info_text.icon.boots=The boots you wear
+dashboard.info_text.icon.hotbar_1=A hotbar slot, hotbar_1 to hotbar_9
+dashboard.info_text.icon.clock=Any item by its id. Hold an item and use {held_id} to find its id
+dashboard.info_text.icon.effects=The icons of all effects on you, side by side
+dashboard.info_text.icon.effect_1=The icon of the first effect on you, up to effect_10. Nothing when none
+dashboard.info_text.icon.ping=Your signal bars from the Tab list, changing with your ping
+dashboard.info_text.icon.effect=Any effect's icon, by its name or id, like {icon:effect:1}.\nFind ids with {potion_ids}
+dashboard.info_text.icon.texture=Any picture from the game's or a mod's files, by its path.\nWith a mod first, like texture:thaumcraft:textures/aspects/aqua.png
+
+dashboard.info_text.format.round=Rounds to a whole number: 12.6 shows 13
+dashboard.info_text.format.floor=Rounds down to a whole number: 12.9 shows 12
+dashboard.info_text.format.decimals=Up to this many digits after the dot: 12.345 shows 12.3
+dashboard.info_text.format.short=Shortens big numbers: 12345 shows 12.35K
+dashboard.info_text.format.separators=Splits big numbers: 12345 shows 12,345
+dashboard.info_text.format.percent=As a percent: 0.25 shows 25%
+dashboard.info_text.format.time=Seconds as a time: 90 shows 1:30, 3725 shows 1:02:05
+dashboard.info_text.format.roman=As a Roman number: 2 shows II
+dashboard.info_text.format.lowercase=In small letters: Creative shows creative
+dashboard.info_text.format.uppercase=In capital letters: Creative shows CREATIVE
+dashboard.info_text.format.capitalize=Starts with a capital letter: rain shows Rain
+dashboard.info_text.format.copy=Underlined while chat is open.\nClick it there to copy it\nShift + click copies the whole line
+dashboard.info_text.click_copy=Click to copy
+dashboard.info_text.click_copy.shift=Shift + click copies the whole line
+dashboard.info_text.click_copy.line=Click to copy the whole line
+dashboard.info_text.click_copy.done=Copied: %s
+
+### Tags API
+#### Blood Magic
+dashboard.info_text.group.bloodmagic=Blood Magic
+dashboard.info_text.tag.bloodmagic.lp=Life Points (LP) in your Soul Network.\nNeeds Blood Magic
+dashboard.info_text.tag.bloodmagic.max_lp=The most LP your Soul Network can hold, set by the best Blood Orb you bound.\nNeeds Blood Magic
+
+#### GregTech
+dashboard.info_text.group.gregtech=GregTech
+dashboard.info_text.tag.gregtech.ore_chunk=true while you stand in a chunk where GregTech places an ore vein.\n{?} until the server has told its ore layout.\nNeeds GregTech
+dashboard.info_text.tag.gregtech.new_ore_gen=true when this world places ore veins evenly spaced, false for the older layout.\n{?} until the server has told it.\nNeeds GregTech
+
+#### Thaumcraft
+dashboard.info_text.group.thaumcraft=Thaumcraft
+dashboard.info_text.tag.thaumcraft.warp_total=All your warp: permanent, sticky and temporary.\nWarp from gear is not counted, see warp_equipped.\nNeeds Thaumcraft
+dashboard.info_text.tag.thaumcraft.warp_permanent=Your permanent warp, which never goes away.\nNeeds Thaumcraft
+dashboard.info_text.tag.thaumcraft.warp_sticky=Your sticky warp, which Sanitizing Soap can remove.\nNeeds Thaumcraft
+dashboard.info_text.tag.thaumcraft.warp_temporary=Your temporary warp, which goes away over time.\nNeeds Thaumcraft
+dashboard.info_text.tag.thaumcraft.warp_equipped=Warp from the item in your hand, your armor and your Baubles.\nNeeds Thaumcraft
+
+### Mistakes
+dashboard.info_text.mistakes=Mistakes in this line
+dashboard.info_text.mistake.unexpected=Not expected here: %s
+dashboard.info_text.mistake.inner_braces=Inside { } write tags without braces, like {day - 32}
+dashboard.info_text.mistake.unclosed_text=A " is never closed
+dashboard.info_text.mistake.ends_early=Something is missing at the end of a { }
+dashboard.info_text.mistake.missing_bracket=A ( is never closed with )
+dashboard.info_text.mistake.needs_two_values=%s needs two or more values, like max(a, b)
+dashboard.info_text.mistake.round_values=round needs a value and maybe its decimals, like round(x) or round(x, 2)
+dashboard.info_text.mistake.not_a_number=Not a number: %s
+dashboard.info_text.mistake.unknown_tag=Unknown tag: %s
+dashboard.info_text.mistake.unknown_item=Unknown item for an icon: %s
+dashboard.info_text.mistake.unknown_effect=Unknown effect for an icon: %s
+dashboard.info_text.mistake.unknown_texture=No picture at this path for an icon: %s
+dashboard.info_text.mistake.unclosed_part=A { is never closed with }
+dashboard.info_text.mistake.else_without_if={else} or {else_if} without an {if} before it
+dashboard.info_text.mistake.after_else=Nothing more can follow {else} in the same {if}
+dashboard.info_text.mistake.end_if_without_if={end_if} without an {if} before it
+dashboard.info_text.mistake.unclosed_if=An {if} is never closed with {end_if}
+dashboard.info_text.mistake.not_a_check=Not a check that gives true or false: %s
+dashboard.info_text.mistake.unknown_format=Unknown format: %s
+dashboard.info_text.mistake.empty_format=A | with no format after it
+dashboard.info_text.mistake.bad_hex=Not a color: %s. Write it with # and 6 digits, like #FF8800
+dashboard.info_text.mistake.needs_angelica=Needs Angelica, left out without it: %s
+dashboard.info_text.mistake.needs_angelica_color=Needs Angelica, the closest Minecraft color is used without it: %s
+dashboard.info_text.mistake.bad_gradient=A gradient needs two colors, like {gradient #FF0000 #00FF00}
+dashboard.info_text.mistake.bad_decimals=decimals= needs a whole number from 0 to %s
+
+### Presets
+dashboard.info_text.panel.preset_lines.tooltip=Ready-made lines
+dashboard.info_text.panel.preset_lines.tooltip.content=§6Click§7 a line to add it below the one you are typing in\n§6Shift+click§7 a line to copy it
+
+## Pictures (added by Dashboard)
+dashboard.element.image.pack=A picture from a resource pack\nHide or show all pictures with §6[%s]§7 (%s)\n§6Scroll§7 to zoom, §6middle-drag§7 to look around (in chat, just §6drag§7)
+dashboard.element.image.folder=A picture from config/dashboard/images\nHide or show all pictures with §6[%s]§7 (%s)\n§6Scroll§7 to zoom, §6middle-drag§7 to look around (in chat, just §6drag§7)
+
+## Tinkers' Construct (added by Dashboard)
+dashboard.element.tinkers.belt_hotbar=Belt Hotbar
+dashboard.element.tinkers.belt_hotbar.description=The items in your Traveller's Belt,\nswapped with your hotbar by pressing §6[%s]§7 (%s).\n§6[%s]+scroll§7 to change how see-through it is.\nHidden by default.
+
+## GraviSuite
+dashboard.element.gravisuite.status=GraviSuite Status
+dashboard.element.gravisuite.status.own_settings=GraviSuite config > hudPosition
+
+dashboard.preview.gravisuite.mode=Gravitation Engine: ON
+dashboard.preview.gravisuite.energy=Energy Level: 100%
+
+## Extra Utilities
+dashboard.element.extrautilities.tps=Server TPS
+dashboard.element.extrautilities.tps.description=Shows how fast the server runs.\nToggle it with the §6/xu_tps§7 command.\nDrawn behind open screens, change it in\nDashboard config > Other > Extra Utilities TPS With HUD.
+
+## Hunger Overhaul
+dashboard.element.hungeroverhaul.health_status=Health Status
+dashboard.element.hungeroverhaul.health_status.description=Shows Hurt, Injured or Dying while your health is low
+dashboard.element.hungeroverhaul.hunger_status=Hunger Status
+dashboard.element.hungeroverhaul.hunger_status.description=Shows Peckish, Hungry or Starving while your food is low
+
+## Galacticraft
+dashboard.element.galacticraft.oxygen=Oxygen & Temperature
+dashboard.element.galacticraft.oxygen.own_settings=Galacticraft config > Minimap Left / Minimap Bottom
+dashboard.element.galacticraft.oxygen_warning=Oxygen Warning
+dashboard.element.galacticraft.launch_countdown=Launch Countdown
+dashboard.element.galacticraft.lander=Lander Warning & Speed
+dashboard.element.galacticraft.rocket_altitude=Rocket Altitude
+
+## GalaxySpace
+dashboard.element.galaxyspace.pressure=Atmospheric Pressure
+dashboard.element.galaxyspace.pressure.own_settings=Galacticraft config > Minimap Left / Minimap Bottom
+
+## Waila
+dashboard.element.waila.info_box=Waila
+dashboard.element.waila.info_box.own_settings=§6[%s]§7 (%s)
+
+## Adventure Backpack
+dashboard.element.adventurebackpack.potion_icons=Backpack Potion Icons
+dashboard.element.adventurebackpack.potion_icons.own_settings=Adventure Backpack config > status
+dashboard.element.adventurebackpack.tanks=Backpack Tanks
+dashboard.element.adventurebackpack.tanks.own_settings=Adventure Backpack config > tanks
+
+## Backhand
+dashboard.element.backhand.offhand_slot=Off-hand Slot
+dashboard.element.backhand.offhand_slot.own_settings=Backhand config > offhand hotbar slot X/Y offset
+
+## InGameInfoXML
+dashboard.element.ingameinfo.top_left=Info Text: Top Left
+dashboard.element.ingameinfo.top_center=Info Text: Top Center
+dashboard.element.ingameinfo.top_right=Info Text: Top Right
+dashboard.element.ingameinfo.middle_left=Info Text: Middle Left
+dashboard.element.ingameinfo.middle_center=Info Text: Middle Center
+dashboard.element.ingameinfo.middle_right=Info Text: Middle Right
+dashboard.element.ingameinfo.bottom_left=Info Text: Bottom Left
+dashboard.element.ingameinfo.bottom_center=Info Text: Bottom Center
+dashboard.element.ingameinfo.bottom_right=Info Text: Bottom Right
+dashboard.element.ingameinfo.own_settings=InGameInfoXML config > alignment offsets
+
+## Draconic Evolution
+dashboard.element.draconicevolution.info_box=Draconic Info Box
+dashboard.element.draconicevolution.armor_hud=Draconic Armor HUD
+dashboard.element.draconicevolution.magnet_icon=Draconic Magnet Icon
+dashboard.element.draconicevolution.own_settings=§6[%s]§7 (%s) > Configure HUD Elements
+
+## Thaumcraft
+dashboard.element.thaumcraft.wand_dial=Wand Vis Dial
+dashboard.element.thaumcraft.wand_dial.own_settings=Thaumcraft config > wand_dial_bottom
+dashboard.element.thaumcraft.warp_meter=Warp Meter
+dashboard.element.thaumcraft.runic_shield=Runic Shielding
+dashboard.element.thaumcraft.hover_harness=Hover Harness
+dashboard.element.thaumcraft.notifications=Research Notifications
+dashboard.element.thaumcraft.notifications.own_settings=Thaumcraft config > notification_max
+
+dashboard.preview.thaumcraft.notification=New research discovered
+
+## Thaumic Tinkerer
+dashboard.element.thaumictinkerer.dislocation_focus=Dislocation Focus
+dashboard.element.thaumictinkerer.dislocation_focus.own_settings=Thaumcraft config > wand_dial_bottom
+dashboard.element.thaumictinkerer.tool_mode=Kami Tool Mode
+dashboard.element.thaumictinkerer.soul_hearts=Soul Hearts
+dashboard.element.thaumictinkerer.soul_hearts.own_settings=Thaumic Tinkerer config > soulHeart.height
+
+## Tainted Magic
+dashboard.element.taintedmagic.katana_charge=Katana Charge
+dashboard.element.taintedmagic.disassembler_mode=Thaumic Disassembler Mode
+
+## Witchery
+dashboard.element.witchery.side.own_settings=Witchery config > GUIOnLeft
+dashboard.element.witchery.blood_meter=Vampire Blood
+dashboard.element.witchery.target_blood=Target's Blood
+dashboard.element.witchery.infusion_energy=Infusion Energy
+dashboard.element.witchery.creature_power=Creature Power
+dashboard.element.witchery.infused_brew=Infused Brew
+dashboard.element.witchery.bark_belt=Bark Belt Charges
+
+## Battlegear 2
+dashboard.element.battlegear2.shield_bar=Shield Block Bar
+dashboard.element.battlegear2.shield_bar.description=Shows while holding a shield in the off hand
+dashboard.element.battlegear2.shield_bar.own_settings=Battlegear config > Shield bar relative position
+dashboard.element.battlegear2.quiver=Quiver Slots
+dashboard.element.battlegear2.quiver.description=Shows while holding a bow with a quiver in your inventory
+dashboard.element.battlegear2.quiver.own_settings=Battlegear config > Quiver hotbar relative position
+
+## Nature's Compass
+dashboard.element.naturescompass.biome_info=Biome Search Info
+dashboard.element.naturescompass.biome_info.description=Shows while holding a Nature's Compass
+dashboard.element.naturescompass.biome_info.own_settings=Nature's Compass config > overlaySide / lineOffset
+
+## Random Things
+dashboard.element.randomthings.notification=Notification
+dashboard.element.randomthings.notification.description=Sent by the Notification Interface or /rt notify
+
+## Bogosorter
+dashboard.element.bogosorter.usage_ticker=Usage Ticker
+dashboard.element.bogosorter.usage_ticker.description=Pops up for a moment when the held item or armor changes count\nThe hotbar swap column (§6hold Alt§7) moves with the hotbar
+
+## GregTech
+dashboard.element.gregtech.power_goggles=Power Goggles
+dashboard.element.gregtech.power_goggles.own_settings=Power Goggles config, opened with §6[%s]
+
+## EnderIO
+dashboard.element.enderio.conduit_probe=Conduit Probe
+dashboard.element.enderio.conduit_probe.description=Shows while holding a Conduit Probe, with its probe and copy mode
+dashboard.element.enderio.yeta_wrench_selector=Yeta Wrench Selector
+dashboard.element.enderio.yeta_wrench_selector.description=Shows for a moment after switching the Yeta Wrench mode\nOnly with the default overlay (EnderIO config > yetaWrenchOverlayMode 0)
+dashboard.element.enderio.yeta_wrench_mode=Yeta Wrench Mode
+dashboard.element.enderio.yeta_wrench_mode.description=Shows while holding a Yeta Wrench, the current conduit display mode
+dashboard.element.enderio.yeta_wrench_mode.own_settings=EnderIO config > yetaWrenchOverlayMode
+
+## TaskNH
+dashboard.element.tasknh.pinned_tasks=Pinned Tasks
+dashboard.element.tasknh.pinned_tasks.description=The tasks pinned to the HUD in the TaskNH task list
+dashboard.element.tasknh.pinned_tasks.own_settings=TaskNH task list > HUD settings
+dashboard.element.tasknh.pinned_tasks.sample=Build a power line
+dashboard.element.tasknh.pinned_tasks.sample_item=Craft cables
+
+## Akashic Tome
+dashboard.element.akashictome.book_hint=Book Hint
+dashboard.element.akashictome.book_hint.description=Shows which guide book the tome switches to for the block you look at, while holding an Akashic Tome
+
+## LootGames
+dashboard.element.lootgames.game_info=Minigame Info
+dashboard.element.lootgames.game_info.description=Shows while playing a LootGames minigame, Minesweeper or Sudoku
+
+## GTNHLib (+ServerUtilities)
+dashboard.element.gtnhlib.above_hotbar_text=Text Above Hotbar
+dashboard.element.gtnhlib.above_hotbar_text.description=Short messages GTNH mods show above the hotbar\nServerUtilities notifications move with it
+dashboard.element.gtnhlib.title=Title
+dashboard.element.gtnhlib.title.own_settings=GTNHLib config > titleOffsetX / titleOffsetY / titleScale
+
+## Infernal Mobs
+dashboard.element.infernalmobs.health_bar=Elite Mob Health
+dashboard.element.infernalmobs.health_bar.description=Shows while looking at an elite mob, when no boss bar shows\nWith the mob's name and its modifiers
+
+## Et Futurum
+dashboard.element.etfuturum.subtitles=Subtitles
+dashboard.element.etfuturum.subtitles.description=Sound captions: name nearby sounds and point where they come from
+dashboard.element.etfuturum.subtitles.own_settings=Et Futurum config > functions > enableSubtitles
+
+## Hardcore Ender Expansion
+dashboard.element.hardcoreenderexpansion.notifications=Notes
+dashboard.element.hardcoreenderexpansion.energy_cluster=Energy Cluster Info
+dashboard.element.hardcoreenderexpansion.energy_cluster.description=Shows while looking at an Energy Cluster
+
+## JourneyMap
+dashboard.element.journeymap.minimap=Minimap
+dashboard.element.journeymap.minimap.own_settings=JourneyMap MiniMap Options > Position
+
+## IndustrialCraft 2
+dashboard.element.ic2.armor_charge=Armor Charge
+dashboard.element.ic2.armor_charge.description=Shows while wearing a Nano or Quantum helmet with its HUD on\nSwitch the HUD mode with §6[%s]§7 (%s) + §6[%s]§7 (%s)
+dashboard.element.ic2.held_item=Held Item Info
+dashboard.element.ic2.held_item.description=Shows in the Nano or Quantum helmet's extended HUD mode\nSwitch the HUD mode with §6[%s]§7 (%s) + §6[%s]§7 (%s)
+
+# Customize screen
+dashboard.customize.title=Customize
+dashboard.customize.section.bars=Bars
+dashboard.customize.section.fold=Click to fold
+dashboard.customize.section.unfold=Click to unfold
+dashboard.customize.all_bars=All Bars
+dashboard.customize.crosshair=Crosshair
+dashboard.customize.crosshair_style=Style
+dashboard.customize.crosshair_size=Crosshair size
+dashboard.customize.tinkers_crosshair=Tinkers Crosshair
+dashboard.customize.tinkers_crosshair.on=On: Tinkers' own crosshair while holding its ranged weapons
+dashboard.customize.tinkers_crosshair.off=Off: always use the crosshair above
+dashboard.customize.shown=Shown
+dashboard.customize.hidden=Hidden
+dashboard.customize.more_settings=More settings
+dashboard.customize.more_settings.hint=Open the settings on All bars to see the button description
+dashboard.customize.reset_bar=Reset this bar
+dashboard.customize.fill_direction=Fill direction
+dashboard.customize.fill_direction.description=Which side the bar fills from
+dashboard.customize.fill_direction.left=From the left
+dashboard.customize.fill_direction.right=From the right
+dashboard.customize.fill_direction.default=Default
+dashboard.customize.fill_direction.flipped=Flipped
+dashboard.customize.decorations=Decorations
+dashboard.customize.decorations.description=Extra art on the bar. Not every theme has decorations
+dashboard.customize.mixed=Mixed
+dashboard.customize.number=Number next to the bar
+dashboard.customize.number.description=Shows a number next to the bar
+dashboard.customize.number.on=On
+dashboard.customize.number.off=Off
+dashboard.customize.number_style=Number style
+dashboard.customize.number_style.description=How the number is written
+dashboard.customize.number_style.slash=Current/Max
+dashboard.customize.number_style.spaced_slash=Current / Max
+dashboard.customize.number_style.current=Current
+dashboard.customize.number_style.max=Max
+dashboard.customize.number_style.percent=Percent
+dashboard.customize.number_decimals=Decimals
+dashboard.customize.number_decimals.description=How many decimals the number shows
+dashboard.customize.number_decimals.0=Whole numbers
+dashboard.customize.number_decimals.1=1 decimal
+dashboard.customize.number_decimals.2=2 decimals
+dashboard.customize.saturation=Saturation
+dashboard.customize.saturation_style=Saturation style
+dashboard.customize.saturation_decimals=Saturation decimals
+dashboard.customize.show_states=Show States
+dashboard.customize.hide_states=Hide States
+dashboard.customize.reset=Reset
+dashboard.customize.state.health_poisoned=Poisoned
+dashboard.customize.state.health_withered=Withered
+dashboard.customize.state.health_absorption=Absorption
+dashboard.customize.state.health_flash=Flash
+dashboard.customize.state.health_flash_poisoned=Flash (Poisoned)
+dashboard.customize.state.health_flash_withered=Flash (Withered)
+dashboard.customize.state.health_regen=Regeneration
+dashboard.customize.state.health_hardcore=Hardcore
+dashboard.customize.state.food_hunger=Hunger Effect
+dashboard.customize.state.food_saturation=AppleCore Saturation
+dashboard.customize.state.food_exhaustion=AppleCore Exhaustion
+dashboard.customize.state.air_pop=Pop
+dashboard.customize.status_effects=Status Effects
+dashboard.customize.screen_overlays=Screen Overlays
+dashboard.customize.hotbar=Hotbar
+dashboard.customize.rendering=Rendering
+dashboard.customize.scoreboard=Scoreboard
+dashboard.customize.armor=Armor
+dashboard.customize.placement=Placement
+dashboard.customize.avoid_overlap=Avoid Overlap
+dashboard.customize.avoid_overlap.on=On: elements move aside so they don't cover each other
+dashboard.customize.avoid_overlap.off=Off: elements always stay where you put them
+dashboard.customize.avoid_overlap_auto=All Elements
+dashboard.customize.avoid_overlap_auto.on=On: every element moves aside
+dashboard.customize.avoid_overlap_auto.off=Off: only supported elements move aside
+
+# Rendering section
+dashboard.rendering.hidden_held_items=Hidden Held Items
+dashboard.rendering.hint=minecraft:wool or minecraft:wool:14
+dashboard.rendering.add=Add
+dashboard.rendering.held.tooltip=Fill in the item in your hand
+dashboard.rendering.remove=Remove
+dashboard.rendering.unknown=Unknown item
+dashboard.scoreboard.numbers=Numbers
+dashboard.scoreboard.numbers.title=Scoreboard Numbers
+dashboard.scoreboard.numbers.tooltip=The red score next to each name.\nHidden, the scoreboard gets narrower and only fits the names
+
+# Armor section
+dashboard.armor.background=Slot Background
+dashboard.armor.background.tooltip=A hotbar slot behind each armor piece
+dashboard.armor.empty_icon=Empty Slot Icon
+dashboard.armor.empty_icon.tooltip=The outline of the missing piece, in slots without armor
+dashboard.armor.damage_bar=Damage Bar
+dashboard.armor.damage_bar.tooltip=The small bar under damaged armor, like in the inventory
+dashboard.armor.durability_style=Durability
+dashboard.armor.durability_style.tooltip=How the durability text is written
+dashboard.armor.helmet_durability=Helmet Durability
+dashboard.armor.chestplate_durability=Chestplate Durability
+dashboard.armor.leggings_durability=Leggings Durability
+dashboard.armor.boots_durability=Boots Durability
+dashboard.armor.durability.tooltip=Shows how much durability this piece has left
+
+# Hotbar section
+dashboard.hotbar.numbers=Slot Numbers
+dashboard.hotbar.text=Text
+dashboard.hotbar.text.bound_key=Bound Key
+dashboard.hotbar.text.numbers=Numbers
+dashboard.hotbar.position=Position
+dashboard.hotbar.position.0=Top Left
+dashboard.hotbar.position.1=Top
+dashboard.hotbar.position.2=Top Right
+dashboard.hotbar.position.3=Left
+dashboard.hotbar.position.4=Middle
+dashboard.hotbar.position.5=Right
+dashboard.hotbar.position.6=Bottom Left
+dashboard.hotbar.position.7=Bottom
+dashboard.hotbar.position.8=Bottom Right
+dashboard.hotbar.size=Size
+dashboard.hotbar.layer=Layer
+dashboard.hotbar.layer.over_items=Over Items
+dashboard.hotbar.layer.under_items=Under Items
+dashboard.hotbar.color=Color
+dashboard.hotbar.color.0=Black
+dashboard.hotbar.color.1=Dark Blue
+dashboard.hotbar.color.2=Dark Green
+dashboard.hotbar.color.3=Dark Aqua
+dashboard.hotbar.color.4=Dark Red
+dashboard.hotbar.color.5=Dark Purple
+dashboard.hotbar.color.6=Gold
+dashboard.hotbar.color.7=Gray
+dashboard.hotbar.color.8=Dark Gray
+dashboard.hotbar.color.9=Blue
+dashboard.hotbar.color.10=Green
+dashboard.hotbar.color.11=Aqua
+dashboard.hotbar.color.12=Red
+dashboard.hotbar.color.13=Light Purple
+dashboard.hotbar.color.14=Yellow
+dashboard.hotbar.color.15=White
+
+# Screen overlays screen
+dashboard.screen_overlays.pumpkin_opacity=Pumpkin Opacity
+dashboard.screen_overlays.portal_opacity=Portal Opacity
+dashboard.screen_overlays.fire_opacity=Fire Opacity
+dashboard.screen_overlays.fire_height=Fire Height
+dashboard.screen_overlays.preview=Preview
+dashboard.screen_overlays.water_opacity=Underwater Opacity
+dashboard.screen_overlays.vignette_strength=Vignette Strength
+dashboard.screen_overlays.sleep_fade_strength=Sleep Fade Strength
+dashboard.screen_overlays.hurt_shake_strength=Hurt Shake
+dashboard.screen_overlays.nausea_strength=Nausea Wobble
+dashboard.screen_overlays.night_vision_flicker=Night Vision Flicker
+dashboard.screen_overlays.overlays=Overlays
+dashboard.screen_overlays.camera=Camera
+
+# Status effects screen
+dashboard.status_effects.background=Background
+dashboard.status_effects.icon=Icon
+dashboard.status_effects.name=Name
+dashboard.status_effects.time=Time
+dashboard.status_effects.stack=Stack
+dashboard.status_effects.stack.vertical=Vertical
+dashboard.status_effects.stack.horizontal=Horizontal
+dashboard.status_effects.spacing=Spacing
+dashboard.status_effects.text_gap=Text Gap
+dashboard.status_effects.text_outline=Text Outline
+dashboard.status_effects.text_size=Text Size
+dashboard.status_effects.pulse=Pulse
+dashboard.status_effects.infinite=Infinite
+dashboard.status_effects.permanent=Permanent
+dashboard.status_effects.permanent.show=Show
+dashboard.status_effects.permanent.hide=Hide
+dashboard.status_effects.group=Good First
+dashboard.status_effects.sort=Sort
+dashboard.status_effects.sort.added=Added
+dashboard.status_effects.sort.time=Time Left
+dashboard.status_effects.sort.level=Level
+dashboard.status_effects.title.shown=Shown
+dashboard.status_effects.title.layout=Order and Layout
+dashboard.status_effects.title.level=Level
+dashboard.status_effects.pulse.seconds=%ss left
+dashboard.status_effects.level=Level
+dashboard.status_effects.level.name=In Name
+dashboard.status_effects.level.icon=On Icon
+dashboard.status_effects.level.hidden=Hidden
+dashboard.status_effects.level_style=Numbers
+dashboard.status_effects.level_style.roman=Roman
+dashboard.status_effects.level_style.plain=Plain
+dashboard.status_effects.level_corner=Position
+dashboard.status_effects.level_corner.top_left=Top Left
+dashboard.status_effects.level_corner.top_right=Top Right
+dashboard.status_effects.level_corner.bottom_left=Bottom Left
+dashboard.status_effects.level_corner.bottom_right=Bottom Right
+dashboard.status_effects.level_corner.middle=Middle
+dashboard.status_effects.level_size=Size
+dashboard.status_effects.level_one=Level I
+dashboard.status_effects.level_outline=Level Outline
+
+# Counting sheep in bed; don't ask
+dashboard.counting_sheep.sleep=Go to Sleep
+dashboard.counting_sheep.counter=%s sheep
+dashboard.counting_sheep.enough=That's enough!
+
+# Bar themes
+dashboard.theme.vanilla=Vanilla
+
+# Config
+dashboard.config.title=Dashboard Configuration
+dashboard.config.open_editor=Open HUD Editor
+dashboard.config.open_editor.tooltip=Opens the HUD editor, to move, resize and hide parts of the HUD\nOnly while in a world, since the editor shows the HUD
+
+dashboard.config.editor=Editor and Customize
+dashboard.config.editor.tooltip=Settings you can also change in the HUD editor and its Customize screen
+
+dashboard.config.editor.show_grid=Show Grid
+dashboard.config.editor.show_grid.tooltip=Show the grid in the HUD editor and snap elements to it
+dashboard.config.editor.show_preview=Show Preview
+dashboard.config.editor.show_preview.tooltip=Show sample content for elements that are not showing in the HUD editor
+dashboard.config.editor.show_labels=Show Labels
+dashboard.config.editor.show_labels.tooltip=Show the element names inside their boxes in the HUD editor
+dashboard.config.editor.show_positions=Show Positions
+dashboard.config.editor.show_positions.tooltip=Show the element position, measured from the middle of the screen, next to its box in the HUD editor
+dashboard.config.editor.shown_editor_mods=Mods Shown in the Editor
+dashboard.config.editor.shown_editor_mods.tooltip=Mod ids whose elements show in the HUD editor. Other mods are left out, to tidy it. They still show in game
+dashboard.config.editor.avoid_overlap=Avoid Overlap
+dashboard.config.editor.avoid_overlap.tooltip=HUD elements move aside so they don't cover each other, like Waila's box moving below the boss bar
+dashboard.config.editor.avoid_overlap_auto=Avoid Overlap for All Elements
+dashboard.config.editor.avoid_overlap_auto.tooltip=Every element moves aside, not just supported ones. The one that shows up last moves. Minecraft's own and locked elements stay put
+dashboard.config.editor.crosshair_style=Crosshair Style
+dashboard.config.editor.crosshair_style.tooltip=Crosshair shape: 0 is vanilla, 1 and up are the shapes on the crosshair sheet
+dashboard.config.editor.crosshair_size=Crosshair Size
+dashboard.config.editor.crosshair_size.tooltip=Crosshair size, 1 to 5 times
+dashboard.config.editor.tinkers_crosshair=Tinkers Crosshair
+dashboard.config.editor.tinkers_crosshair.tooltip=Let Tinkers' Construct draw its own crosshair while holding its bows, crossbows and throwing weapons
+dashboard.config.editor.hidden_held_items=Hidden Held Items
+dashboard.config.editor.hidden_held_items.tooltip=Items drawn as an empty hand in first person, as modid:name for every meta or modid:name:meta
+dashboard.config.editor.hotbar_numbers=Hotbar Slot Numbers
+dashboard.config.editor.hotbar_numbers.tooltip=Show the bound key on each hotbar slot
+dashboard.config.editor.hotbar_number_bound_key=Hotbar Slot Bound Key
+dashboard.config.editor.hotbar_number_bound_key.tooltip=Show the key bound in Controls instead of the slot number 1 to 9
+dashboard.config.editor.hotbar_number_under_items=Hotbar Slot Numbers Under Items
+dashboard.config.editor.hotbar_number_under_items.tooltip=Draw the hotbar slot keys under the items instead of over them
+dashboard.config.editor.hotbar_number_position=Hotbar Slot Number Position
+dashboard.config.editor.hotbar_number_position.tooltip=Where the key sits in each hotbar slot: 0 top left, 1 top, 2 top right, 3 left, 4 middle, 5 right, 6 bottom left, 7 bottom, 8 bottom right
+dashboard.config.editor.hotbar_number_size=Hotbar Slot Number Size
+dashboard.config.editor.hotbar_number_size.tooltip=Size of the hotbar slot keys, in percent of normal text
+dashboard.config.editor.hotbar_number_color=Hotbar Slot Number Color
+dashboard.config.editor.hotbar_number_color.tooltip=Color of the hotbar slot keys, one of the 16 chat colors: 0 black to 15 white
+dashboard.config.editor.status_effect_background=Status Effect Background
+dashboard.config.editor.status_effect_background.tooltip=Show the background behind each status effect
+dashboard.config.editor.status_effect_icon=Status Effect Icon
+dashboard.config.editor.status_effect_icon.tooltip=Show the icon of each status effect
+dashboard.config.editor.status_effect_name=Status Effect Name
+dashboard.config.editor.status_effect_name.tooltip=Show the name of each status effect
+dashboard.config.editor.status_effect_level=Status Effect Level
+dashboard.config.editor.status_effect_level.tooltip=Where the status effect level shows: 0 in the name, 1 on the icon, 2 hidden
+dashboard.config.editor.status_effect_roman_level=Status Effect Level in Roman
+dashboard.config.editor.status_effect_roman_level.tooltip=Write the status effect level in roman numerals (II) instead of plain numbers (2)
+dashboard.config.editor.status_effect_level_corner=Status Effect Level Position
+dashboard.config.editor.status_effect_level_corner.tooltip=Where on the icon the status effect level sits: 0 top left, 1 top right, 2 bottom left, 3 bottom right, 4 middle
+dashboard.config.editor.status_effect_level_size=Status Effect Level Size
+dashboard.config.editor.status_effect_level_size.tooltip=Size of the status effect level on the icon, in percent of normal text
+dashboard.config.editor.status_effect_show_level_one=Show Status Effect Level I (one)
+dashboard.config.editor.status_effect_show_level_one.tooltip=Show level I (one) too, which vanilla leaves out
+dashboard.config.editor.status_effect_level_outline=Status Effect Level Outline
+dashboard.config.editor.status_effect_level_outline.tooltip=Draw the status effect level on the icon with a black outline like the XP level, instead of a shadow
+dashboard.config.editor.status_effect_time=Status Effect Time
+dashboard.config.editor.status_effect_time.tooltip=Show the time left of each status effect
+dashboard.config.editor.status_effect_horizontal=Status Effects in a Row
+dashboard.config.editor.status_effect_horizontal.tooltip=Put the status effects in a row instead of a column
+dashboard.config.editor.status_effect_spacing=Status Effect Spacing
+dashboard.config.editor.status_effect_spacing.tooltip=Pixels between the status effects, negative to overlap them
+dashboard.config.editor.status_effect_text_gap=Status Effect Text Gap
+dashboard.config.editor.status_effect_text_gap.tooltip=Pixels between the status effect icon and its name and time, negative to put the text over the icon
+dashboard.config.editor.status_effect_text_outline=Status Effect Text Outline
+dashboard.config.editor.status_effect_text_outline.tooltip=Draw the status effect name and time with a black outline like the XP level, instead of a shadow
+dashboard.config.editor.status_effect_text_size=Status Effect Text Size
+dashboard.config.editor.status_effect_text_size.tooltip=Size of the status effect name and time, in percent of normal text
+dashboard.config.editor.status_effect_pulse_seconds=Status Effect Pulse
+dashboard.config.editor.status_effect_group=Status Effects Good First
+dashboard.config.editor.status_effect_group.tooltip=Show good status effects before bad ones
+dashboard.config.editor.status_effect_permanent=Show Permanent Status Effects
+dashboard.config.editor.status_effect_permanent.tooltip=Show infinite status effects and the ones kept up by a beacon, equipment or food
+dashboard.config.editor.pumpkin_opacity=Pumpkin Opacity
+dashboard.config.editor.pumpkin_opacity.tooltip=How visible the pumpkin blur is, in percent
+dashboard.config.editor.portal_opacity=Portal Opacity
+dashboard.config.editor.portal_opacity.tooltip=How visible the nether portal swirl is, in percent
+dashboard.config.editor.fire_opacity=Fire Opacity
+dashboard.config.editor.fire_opacity.tooltip=How visible the flames are while burning, in percent
+dashboard.config.editor.fire_height=Fire Height
+dashboard.config.editor.fire_height.tooltip=How high the flames reach while burning, in percent
+dashboard.config.editor.water_opacity=Underwater Opacity
+dashboard.config.editor.water_opacity.tooltip=How visible the underwater overlay is, in percent
+dashboard.config.editor.vignette_strength=Vignette Strength
+dashboard.config.editor.vignette_strength.tooltip=How dark the corners of the screen get, in percent
+dashboard.config.editor.sleep_fade_strength=Sleep Fade Strength
+dashboard.config.editor.sleep_fade_strength.tooltip=How dark the screen gets while falling asleep, in percent
+dashboard.config.editor.hurt_shake_strength=Hurt Shake
+dashboard.config.editor.hurt_shake_strength.tooltip=How much the camera tilts when you get hurt, in percent
+dashboard.config.editor.nausea_strength=Nausea Wobble
+dashboard.config.editor.nausea_strength.tooltip=How much the screen wobbles from nausea and portals, in percent
+dashboard.config.editor.night_vision_flicker=Night Vision Flicker
+dashboard.config.editor.night_vision_flicker.tooltip=Flash the screen while night vision runs out
+dashboard.config.editor.scoreboard_numbers=Scoreboard Numbers
+dashboard.config.editor.scoreboard_numbers.tooltip=Show the red score numbers on the scoreboard
+dashboard.config.editor.armor_slot_background=Armor Slot Background
+dashboard.config.editor.armor_slot_background.tooltip=Draw a hotbar slot behind each armor piece
+dashboard.config.editor.armor_empty_icon=Armor Empty Slot Icon
+dashboard.config.editor.armor_empty_icon.tooltip=Show the empty slot icon in armor slots without armor
+dashboard.config.editor.armor_damage_bar=Armor Damage Bar
+dashboard.config.editor.armor_damage_bar.tooltip=Show the durability bar under damaged armor
+dashboard.config.editor.armor_durability_style=Armor Durability Style
+dashboard.config.editor.armor_durability_style.tooltip=How the armor durability text is written
+dashboard.config.editor.status_effect_sort_by_time=Sort Status Effects by Time
+dashboard.config.editor.status_effect_sort_by_time.tooltip=Sort status effects by time left instead of the order they were added
+dashboard.config.editor.status_effect_sort_by_level=Sort Status Effects by Level
+dashboard.config.editor.status_effect_sort_by_level.tooltip=Sort status effects by level, strongest first, instead of the order they were added. Wins over sorting by time
+dashboard.config.editor.status_effect_pulse_seconds.tooltip=Pulse status effects with this many seconds left, in steps of 5, 0 to never pulse
+
+dashboard.config.other=Other
+dashboard.config.other.tooltip=Settings you can only change here
+
+dashboard.config.other.esc_menu_button=Esc Menu Button
+dashboard.config.other.esc_menu_button.tooltip=Show a button in the Esc menu that opens the HUD editor
+dashboard.config.other.counting_sheep=Counting Sheep
+dashboard.config.other.counting_sheep.tooltip=For when you can't sleep
+dashboard.config.other.counting_sheep_chance=Counting Sheep Chance
+dashboard.config.other.counting_sheep_chance.tooltip=How often it happens, in percent
+dashboard.config.other.show_images=Show Pictures
+dashboard.config.other.show_images.tooltip=Show pictures from resource packs and the config/dashboard/images folder, toggled with a key
+dashboard.config.other.pickup_feed_seconds=Item Pickups Time
+dashboard.config.other.pickup_feed_seconds.tooltip=How long each row of the item pickups shows, in seconds
+dashboard.config.other.pickup_feed_slide_out=Item Pickups Slide Out
+dashboard.config.other.pickup_feed_slide_out.tooltip=How long each row of the item pickups takes to slide away, in milliseconds, 0 to just disappear
+dashboard.config.other.extra_utilities_tps_with_hud=Extra Utilities TPS With HUD
+dashboard.config.other.extra_utilities_tps_with_hud.tooltip=Draw the Extra Utilities /xu_tps line with the HUD, behind open screens\nOff: over everything, like Extra Utilities does
+dashboard.config.other.active_layout=Active Layout
+dashboard.config.other.active_layout.tooltip=Which of the HUD layouts is used. Each one remembers its own element positions, sizes and looks
+
+dashboard.config.server=Server
+dashboard.config.server.tooltip=Read by the server, which is your own world's in singleplayer
+
+dashboard.config.server.server_tags=Server Tags
+dashboard.config.server.server_tags.tooltip=Send values only the server knows, like TPS, to players with Dashboard whose Info Text shows them
+dashboard.config.server.debug_tags=Debug Tags
+dashboard.config.server.debug_tags.tooltip=Send the debug tags too, like TPS
+dashboard.config.server.debug_tags_ops_only=Debug Tags Only For Ops
+dashboard.config.server.debug_tags_ops_only.tooltip=Send the debug tags only to ops
+dashboard.config.server.share_seed=Share Seed
+dashboard.config.server.share_seed.tooltip=Send the world seed, which also shows slime chunks.\nWith it players can find every ore and structure.\nWho may use /seed always gets it: ops, and everyone in singleplayer
