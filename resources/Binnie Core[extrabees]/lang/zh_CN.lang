@@ -3,11 +3,11 @@
 
 item.honeyComb.name=蜂窝
 extrabees.item.comb.barren=贫瘠蜂窝
-extrabees.item.comb.rotten=腐肉蜂窝
+extrabees.item.comb.rotten=腐烂蜂窝
 extrabees.item.comb.bone=骨头蜂窝
 extrabees.item.comb.oil=含油蜂窝
-extrabees.item.comb.coal=煤炭蜂窝
-extrabees.item.comb.fuel=燃油蜂窝
+extrabees.item.comb.coal=化石蜂窝
+extrabees.item.comb.fuel=石油蜂窝
 extrabees.item.comb.water=潮湿蜂窝
 extrabees.item.comb.milk=牛奶蜂窝
 extrabees.item.comb.fruit=果汁蜂窝
@@ -69,7 +69,7 @@ extrabees.item.comb.glowstone=荧石蜂窝
 extrabees.item.comb.saltpeter=硝石蜂窝
 extrabees.item.comb.compost=堆肥蜂窝
 extrabees.item.comb.sawdust=木屑蜂窝
-extrabees.item.comb.certus=定质石英蜂窝
+extrabees.item.comb.certus=定质蜂窝
 extrabees.item.comb.enderpearl=微光蜂窝
 extrabees.item.comb.yellorium=黄铀蜂窝
 extrabees.item.comb.cyanite=蓝晶蜂窝
@@ -108,8 +108,8 @@ extrabees.item.honeydrop.lightgray=染色蜜汁（淡灰）
 
 item.propolis.name=蜂胶
 extrabees.item.propolis.water=含水蜂胶
-extrabees.item.propolis.oil=石油蜂胶
-extrabees.item.propolis.fuel=燃油蜂胶
+extrabees.item.propolis.oil=含油蜂胶
+extrabees.item.propolis.fuel=石油蜂胶
 extrabees.item.propolis.creosote=杂酚油蜂胶
 extrabees.item.propolis.peat=泥炭蜂胶
 

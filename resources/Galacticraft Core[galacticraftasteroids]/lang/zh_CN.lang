@@ -28,11 +28,11 @@ item.titanium_shovel.name=钛锹
 item.titanium_sword.name=钛剑
 
 # ARMOR
-item.thermalPadding.name=隔热充能头盔
-item.thermalHelm.name=隔热充能头盔
-item.thermalChestplate.name=隔热充能胸甲
-item.thermalLeggings.name=隔热充能护腿
-item.thermalBoots.name=隔热充能靴
+item.thermalPadding.name=隔热头盔
+item.thermalHelm.name=隔热头盔
+item.thermalChestplate.name=隔热胸甲
+item.thermalLeggings.name=隔热护腿
+item.thermalBoots.name=隔热靴
 item.titanium_helmet.name=钛头盔
 item.titanium_chestplate.name=钛胸甲
 item.titanium_leggings.name=钛护腿

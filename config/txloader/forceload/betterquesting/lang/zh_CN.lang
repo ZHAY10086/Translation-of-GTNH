@@ -906,7 +906,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAZA.name=§2§l冲压万物
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAZA.desc=使用基础冲压机床，你可以制作各种食物、玻璃箭头和一些红石计划（Project-Red）部件。%n%n在MV/HV阶段，你可以制造转子、各种AE组件，还能复制已有的模具和模头。
 
 # Quest: Mjolnir!!!
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAZQ.name=§2§l雷神之锤！！！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAZQ.name=§2§l妙尔尼尔！！！
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAZQ.desc=非必须品，但比蒸汽锻造锤快得多，且支持自动化。如果你觉得洗矿太慢，使用这台锻造锤吧。%n%n[note]你也可以考虑使用蒸汽多方块版本的锻造锤。[/note]
 
 # Quest: Cutting Things Apart
@@ -5942,11 +5942,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHwQ.desc=电梯非常适合在你的基�
 
 # Quest: Better Boots with a little pizzazz
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI1A.name=更炫酷的靴子
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI1A.desc=电子旅行者之靴有2%%的Vis减免，以及普通旅行者之靴的所有优点。%n%n此外，感谢我们超绝的魔法开发者，它还具备一系列新功能：%n%n- 可配置的跳跃提升：你可以选择0%%、25%%、50%%、75%%或者100%%的跳跃提升。%n%n- 可配置的速度提升：与跳跃提升类似，你可以根据自己的喜好调整速度提升百分比。%n%n-飞行惯性：开启时，该功能可以在飞行时取消惯性，即使在高速移动时也能精确控制方向。%n%n- 全方位移动：此选项允许你决定速度提升应用于所有方向，还是仅在直线奔跑时生效。%n%n[note]这些快捷键默认未设置。最简单的配置方式是进入“选项”->“控制”，开启“类别”按钮，输入“Thaumic Boots”。然后根据需要为各功能分配快捷键。[/note]%n%n[note]如果你想在黑魔法之中深入下去可以将其升级为虚空行者之靴。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI1A.desc=电动旅行者之靴有2%%的Vis减免，以及普通旅行者之靴的所有优点。%n%n此外，感谢我们超绝的魔法开发者，它还具备一系列新功能：%n%n- 可配置的跳跃提升：你可以选择0%%、25%%、50%%、75%%或者100%%的跳跃提升。%n%n- 可配置的速度提升：与跳跃提升类似，你可以根据自己的喜好调整速度提升百分比。%n%n-飞行惯性：开启时，该功能可以在飞行时取消惯性，即使在高速移动时也能精确控制方向。%n%n- 全方位移动：此选项允许你决定速度提升应用于所有方向，还是仅在直线奔跑时生效。%n%n[note]这些快捷键默认未设置。最简单的配置方式是进入“选项”->“控制”，开启“类别”按钮，输入“Thaumic Boots”。然后根据需要为各功能分配快捷键。[/note]%n%n[note]如果你想在黑魔法之中深入下去可以将其升级为虚空行者之靴。[/note]
 
 # Quest: Walk all over you
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI1Q.name=蹬鼻子上脸
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI1Q.desc=纳米旅行者之靴有电子旅行者之靴的所有优点，还拥有更高的Vis减免，跑得更快，跳得更高。对大师级的魔法工程师来说，这是双完美的靴子。%n%n[note]如果你想在黑魔法之中深入下去可以将其升级为纳米虚空行者之靴。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI1Q.desc=纳米旅行者之靴有电动旅行者之靴的所有优点，还拥有更高的Vis减免，跑得更快，跳得更高。对大师级的魔法工程师来说，这是双完美的靴子。%n%n[note]如果你想在黑魔法之中深入下去可以将其升级为纳米虚空行者之靴。[/note]
 
 # Quest: Walking across the stars
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI1g.name=跨越星河
@@ -6339,7 +6339,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIQg.desc=如果你想深潜或者进行�
 
 # Quest: Walk Through Fire
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIQw.name=赴汤蹈火
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIQw.desc=僵尸猪人背包会提供火焰保护，这让下界变成坦途。想要获得它，你得想办法在背着猪背包的时候被闪电击中……  译者注：可以试试雷神之锤或者直接去找会放闪电的精英怪。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIQw.desc=僵尸猪人背包会提供火焰保护，这让下界变成坦途。想要获得它，你得想办法在背着猪背包的时候被闪电击中……  译者注：可以试试妙尔尼尔或者直接去找会放闪电的精英怪。
 
 # Quest: Creeper Repellent
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIRA.name=驱逐苦力怕
@@ -7839,47 +7839,47 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADqQ.name=§6§l太阳之力（LV）1x1
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADqQ.desc=历尽千辛万苦你终于可以制造LV级别的太阳能发电机了。 把LV机器外壳和LV级太阳能覆盖板放到MV的组装机里面。
 
 # Quest: Compressed Solar LV
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFNA.name=§6§l压缩太阳能 LV
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFNA.name=§6§l压缩太阳能板 LV
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFNA.desc=太阳之力x10。这块太阳能板抵得上10块普通的太阳能板，但制作时只用了8块。这怎么可能？魔法之力！注意：它们输出GT的EU。不需要变压器！
 
 # Quest: Essentia Generator: Potentia
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFNQ.name=§6§l能量源质发电机
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFNQ.name=§6§l源质发电机：Potentia
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFNQ.desc=厌倦了销毁无用的能量源质吗？ 那么这就是解决方案：%n消耗能量源质并输出GT-EU！不需要变压器！
 
 # Quest: Essentia Generator: Auram
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFNg.name=§6§l灵气源质发电机
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFNg.name=§6§l源质发电机：Auram
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFNg.desc=这台发电机相当棘手。它需要灵气源质，这并不常见，但它的输出很棒。
 
 # Quest: Infused Solars
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFNw.name=注魔太阳能
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFNw.desc=压缩太阳能可通过注魔提高发电量。查看它们的tooltip，选择一种吧。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFNw.name=注魔太阳能板
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFNw.desc=压缩太阳能板可通过注魔提高发电量。查看它们的tooltip，选择一种吧。
 
 # Quest: Double Compressed Solar
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFOA.name=§6§l双重压缩太阳能
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFOA.name=§6§l双重压缩太阳能板
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFOA.desc=用64个1EU/t的太阳能换取100EU/t？听起来很划算。做一个吧。它们也可以注魔。
 
 # Quest: Even More Infused
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFOQ.name=更多压缩注魔
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFOQ.desc=你可以注魔压缩太阳能，获得某种场合下更高的发电量。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFOQ.desc=你可以注魔压缩太阳能板，获得某种场合下更高的发电量。
 
 # Quest: Triple Compressed Solar
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFOg.name=§9§l三重压缩的太阳能
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFOg.desc=三重压缩的太阳能。没错。它们比之前几级贵一丁点，共计需要512个太阳能发电机。但是它们每刻可产生1000 GT EU，而且不需要清洗。怎么做到的？魔法之力。
 
 # Quest: Essentia Generator: Ignis
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFOw.name=§6§l火之源质发电机
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFOw.name=§6§l源质发电机：Ignis
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFOw.desc=所以，你摆脱了多余的能量源质，也许你也不想要火之源质？ 制造这个能够燃烧火之源质产生电力。
 
 # Quest: Essentia Generator: Arbor
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFPA.name=§6§l木之源质发电机
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFPA.name=§6§l源质发电机：Arbor
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFPA.desc=当使用神奇的植物来获得源质时，你最终会得到几十个装满木之源质的罐子。 但不用担心！ 这台发电机使用木之源质运行！真棒！
 
 # Quest: Essentia Generator: Aer
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFPQ.name=§6§l风之源质发电机
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFPQ.name=§6§l源质发电机：Aer
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFPQ.desc=甘蔗能发电吗？这台发电机使用风之源质运行，它可能不如它的同类强大，但燃料很便宜。
 
 # Quest: Essentia Generator: Lucrum
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFPg.name=§6§l贪婪源质发电机
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFPg.name=§6§l源质发电机：Lucrum
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFPg.desc=当你耗尽能源时，这种高度扭曲的高功率源质发电机是救命稻草。 只需将一些金制品扔进你的奥术熔炉中，然后烧掉你得到的贪婪源质。
 
 # Quest: HV Steam Turbine
@@ -8111,7 +8111,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAK_g.name=§b§l风力动能发生机（Z
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAK_g.desc=这是ZPM版本。
 
 # Quest: Quadruple Compressed Solar
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAK_w.name=§d§l四重压缩太阳能
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAK_w.name=§d§l四重压缩太阳能板
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAK_w.desc=4,096个太阳能发电机！可输出10000-32768EU/t。
 
 # Quest: This is Not How You Get Into Space
@@ -8127,15 +8127,15 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAL3g.name=§b§l耐超高温网
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAL3g.desc=§o*拍拍耐超高温网* 这个坏小子可以承受巨量热量！§r%n%n如果你想使用戴森云多方块结构的话，自动化合成耐超高温网是不可或缺的前提条件之一。
 
 # Quest: Quintuple Compressed Solar
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALAA.name=§b§l五重压缩太阳能
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALAA.name=§b§l五重压缩太阳能板
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALAA.desc=32,768个太阳能发电机！可输出100，000-131，072EU/t。
 
 # Quest: Sextuple Compressed Solar
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALAQ.name=§2§l§n六重压缩太阳能
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALAQ.name=§2§l§n六重压缩太阳能板
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALAQ.desc=262,144个太阳能发电机！可输出1,000，000-2，097，152EU/t。
 
 # Quest: Septuple Compressed Solar
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALAg.name=§4§l§n七重压缩太阳能
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALAg.name=§4§l§n七重压缩太阳能板
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALAg.desc=2,097,152个太阳能发电机！可输出10,000，000-33，554，432EU/t。
 
 # Quest: Toss Your Magic Junk in Here LV
@@ -12852,7 +12852,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALKQ.desc=这种玻璃看起来用途挺�
 
 # Quest: Can You Really See Out of Those?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALRQ.name=你真的能看到那些吗？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALRQ.desc=如果你稍微涉入一点黑暗面的话，应该就能制作这些护目镜。 它们的魔力减免仅次于无尽头盔。 而且谁会去做无尽套呢？%n%n不过首先，你需要注魔和一些会带来扭曲的研究。%n%n如果你是个§o胆小鬼§r，也可以制造‘摆脱死亡，游历四方’任务栏中的电子揭示护目镜。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALRQ.desc=如果你稍微涉入一点黑暗面的话，应该就能制作这些护目镜。 它们的魔力减免仅次于无尽头盔。 而且谁会去做无尽套呢？%n%n不过首先，你需要注魔和一些会带来扭曲的研究。%n%n如果你是个§o胆小鬼§r，也可以制造‘摆脱死亡，游历四方’任务栏中的电动揭示护目镜。
 
 # Quest: So many options for the core!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMiA.name=太多杖芯可选！
@@ -13065,8 +13065,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFQw.name=修好了！
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFQw.desc=不幸的是，锤子坏了。但是你有修复它的技能和知识，不是吗？
 
 # Quest: Super-Mjolnir
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFRA.name=高压雷神之锤
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFRA.desc=给你的雷神之锤附加的调整改变了它。现在你可以召唤一些守护雪人来帮助你了！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFRA.name=高压妙尔尼尔
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFRA.desc=给你的妙尔尼尔附加的调整改变了它。现在你可以召唤一些守护雪人来帮助你了！
 
 # Quest: Sparking Nitor...?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFSQ.name=点燃闪耀之光……?
@@ -13190,7 +13190,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdQ.desc=法杖核心：时间会将时�
 
 # Quest: Can You Feel the Sunshine?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdg.name=Can You Feel the Sunshine?
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdg.desc=法杖核心：气象可以随心控制停雨降雨。是注魔太阳能发电机（水）的最好伙伴！%n%n[note]该核心可以在核心调制台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n%n译者注：任务标题“Can You Feel the Sunshine？”是游戏《索尼克R》中的一首曲子，中文翻译为“你能感受到阳光吗？”
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdg.desc=法杖核心：气象可以随心控制停雨降雨。是水注魔太阳能板的最好伙伴！%n%n[note]该核心可以在核心调制台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n%n译者注：任务标题“Can You Feel the Sunshine？”是游戏《索尼克R》中的一首曲子，中文翻译为“你能感受到阳光吗？”
 
 # Quest: A Battlemage's Best Friend
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdw.name=战斗法师的最佳伴侣
@@ -15227,12 +15227,12 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAByA.name=触发：生命
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAByA.desc=在凋灵死亡后触发红心容器任务。
 
 # Quest: Trigger: Mjolnir
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFVA.name=触发：雷神之锤
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFVA.desc=寻找雷神之锤。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFVA.name=触发：妙尔尼尔
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFVA.desc=寻找妙尔尼尔。
 
 # Quest: Trigger: Ballthingy
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFVQ.name=触发：球状物
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFVQ.desc=找到？或做个雷电碎片
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFVQ.desc=找到？或做个闪电召唤器
 
 # Quest: Bees Template
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIbw.name=蜜蜂模板
@@ -15351,7 +15351,7 @@ betterquesting.quest.SjBDdQ9oT8qQAK5K64z7Jw.name=触发：跳过3阶火箭
 betterquesting.quest.SjBDdQ9oT8qQAK5K64z7Jw.desc=没有描述
 
 # Quest: Trigger: Electric Boots of the Traveller Skip
-betterquesting.quest.SsBfuluoR5m5D-dEuoKgsg.name=触发：跳过电子旅行者之靴
+betterquesting.quest.SsBfuluoR5m5D-dEuoKgsg.name=触发：跳过电动旅行者之靴
 betterquesting.quest.SsBfuluoR5m5D-dEuoKgsg.desc=
 
 # Quest: Trigger: Boots of the Traveller Skip

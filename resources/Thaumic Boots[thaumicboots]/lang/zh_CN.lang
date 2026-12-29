@@ -27,15 +27,15 @@ tc.research_text.TI_DeliciousKromer=一次[购买]，终身[后悔]！
 item.ItemArcaniumInterfacer.name=奥秘棱镜
 
 #Items
-item.ItemElectricMeteor.name=「电子」流星之靴
+item.ItemElectricMeteor.name=「电动」流星之靴
 item.ItemNanoMeteor.name=「纳米」流星之靴
 item.ItemQuantumMeteor.name=「量子」流星之靴
 
-item.ItemElectricComet.name=「电子」彗星之靴
+item.ItemElectricComet.name=「电动」彗星之靴
 item.ItemNanoComet.name=「纳米」彗星之靴
 item.ItemQuantumComet.name=「量子」彗星之靴
 
-item.ItemElectricVoid.name=「电子」虚空行者之靴
+item.ItemElectricVoid.name=「电动」虚空行者之靴
 item.ItemNanoVoid.name=「纳米」虚空行者之靴
 item.ItemQuantumVoid.name=「量子」虚空行者之靴
 

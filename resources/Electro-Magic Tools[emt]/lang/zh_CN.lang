@@ -1,20 +1,20 @@
 #=============Creative Tab Name=============
-itemGroup.EMT.creativeTab=电子魔法工具
+itemGroup.EMT.creativeTab=电动魔法工具
 
 #=============Thaumonomicon Tab Name=============
-tc.research_category.EMT=电子魔法工具
+tc.research_category.EMT=电动魔法工具
 
 #=============GUI=============
-gui.EMT.config.title=电子魔法工具选项
+gui.EMT.config.title=电动魔法工具配置
 gui.EMT.etherealMacerator.title=天域加工机
 gui.EMT.wandRecharge.title=工业法杖充能站
 gui.EMT.inventory=物品栏
-gui.EMT.book.aspect.output.eu.title=源质发电机
-gui.EMT.book.aspect.output.essentia.eu=源质发电功率
+gui.EMT.book.aspect.output.eu.title=源质发电手册
+gui.EMT.book.aspect.output.essentia.eu=每点源质EU产出
 gui.EMT.key.unequip=卸下装备
 emt.Output=输出：
-emt.Storage=存储：
-emt.PressShift=<按下Shift>
+emt.Storage=储能：
+emt.PressShift=<按住Shift>
 emt.Generating=发电：
 emt.Fuel=燃料
 emt.OutputMax=最大输出：
@@ -22,28 +22,28 @@ emt.remaining_second=剩余秒数：
 
 #=============Tooltips=============
 #This comes after a player name. The 's is depicting ownership.
-tooltip.EMT.hammer.broken.The Hammer of Thor=破碎的雷神之锤
-tooltip.EMT.hammer.electric=%player%的雷神之锤
-tooltip.EMT.hammer.broken.thor=它曾经是属于托尔的雷神之锤
-tooltip.EMT.hammer.broken.danger=现在它充满着危险的能量
-tooltip.EMT.hammer.broken.plsNoRightClick=千万不要使用
-tooltip.EMT.hammer.broken.plsRightClick=右键使用
+tooltip.EMT.hammer.broken.The Hammer of Thor=雷神之锤
+tooltip.EMT.hammer.electric=%player%之锤
+tooltip.EMT.hammer.broken.thor=它曾是雷神之锤。
+tooltip.EMT.hammer.broken.danger=而如今，它极其危险。
+tooltip.EMT.hammer.broken.plsNoRightClick=千万别右键点击。
+tooltip.EMT.hammer.broken.plsRightClick=快右键点击试试。
 tooltip.EMT.visDiscount=Vis减免
 tooltip.EMT.specialEffect=特殊效果
 tooltip.EMT.normalConditions=普通状态
 tooltip.EMT.euPerTick=EU/t
-tooltip.EMT.night=夜晚时发电量
-tooltip.EMT.day=白天时发电量
-tooltip.EMT.forget=我忘记写下提示信息了吗?
-tooltip.EMT.raining=降雨时发电量
-tooltip.EMT.thunder=雷雨时发电量
-tooltip.EMT.underwater=水下发电量
-tooltip.EMT.output.double=输出2倍电量
-tooltip.EMT.output.triple=输出3倍电量
-tooltip.EMT.output.double.nether=处于下界时发电量
-tooltip.EMT.output.double.lava=供给§cIgnis§7 Centi-Vis时发电量
-tooltip.EMT.output.double.half.height=位置越高发电量越高(y=5时1倍，y=220时3倍)
-tooltip.EMT.output.double.half.low=位置越低发电量越高(y=220时1倍，y=5时3倍)
+tooltip.EMT.night=夜晚时
+tooltip.EMT.day=白天时
+tooltip.EMT.forget=我是不是忘了写条tooltip？
+tooltip.EMT.raining=降雨时
+tooltip.EMT.thunder=雷暴时
+tooltip.EMT.underwater=水下时
+tooltip.EMT.output.double=输出x2
+tooltip.EMT.output.triple=输出x3
+tooltip.EMT.output.double.nether=位于下界时
+tooltip.EMT.output.double.lava=供给Ignis Centi-Vis时
+tooltip.EMT.output.double.half.height=高度越高输出越高（y=5时1倍，y=220时3倍）
+tooltip.EMT.output.double.half.low=深度越深输出越高（y=220时1倍，y=5时3倍）
 
 #=============Entity Names=============
 entity.EMT.laser.name=镭射器
@@ -51,19 +51,19 @@ entity.EMT.archer.name=雪人守卫
 entity.EMT.shield.name=护盾
 
 #=============Item Names=============
-item.EMT.oreClusterUranium=铀矿簇
+item.EMT.oreClusterUranium=原生铀矿簇
 item.EMT.crushedOreAmber.name=粉碎琥珀矿石
 item.EMT.purifiedOreAmber.name=纯净的粉碎琥珀矿石
 item.EMT.crushedOreCinnabar.name=粉碎朱砂矿石
 item.EMT.purifiedOreCinnabar.name=纯净的粉碎朱砂矿石
 item.EMT.thaumiumPlate.name=奇金板
-item.EMT.lightningSummoner.name=雷电碎片
+item.EMT.lightningSummoner.name=闪电召唤器
 item.EMT.featherMesh.name=织羽
 item.EMT.glue.name=黏合剂
 item.EMT.ductTape.name=布基胶带
 item.EMT.rubberBall.name=橡胶球
 item.EMT.cardboard.name=硬纸板
-item.EMT.featherGluedCardboardWing.name=纸板羽翼
+item.EMT.featherGluedCardboardWing.name=纸板胶合羽翼
 item.EMT.denseIronSheet.name=致密铁片
 item.EMT.taintedFeather.name=腐化羽毛
 item.EMT.thaumiumWing.name=奇金强化羽翼
@@ -72,40 +72,40 @@ item.EMT.draconicSchematic.name=[弃用]龙芯图纸
 item.EMT.wyvernSchematic.name=[弃用]双足飞龙核心图纸
 item.EMT.awakenedSchematic.name=[弃用]觉醒核心图纸
 item.EMT.chaoticSchematic.name=[弃用]混沌核心图纸
-item.EMT.bauble.euMaker.armor.name=装备充电指环
+item.EMT.bauble.euMaker.armor.name=盔甲充能指环
 item.EMT.bauble.euMaker.inventory.name=物品栏充能指环
-item.EMT.bauble.oneRing.name=魔戒
-item.EMT.goggles.electric.name=电子揭示护目镜
+item.EMT.bauble.oneRing.name=至尊魔戒
+item.EMT.goggles.electric.name=电动揭示护目镜
 item.EMT.goggles.nano.name=纳米揭示护目镜
 item.EMT.goggles.quantum.name=量子揭示护目镜
 item.EMT.goggles.solar.name=太阳能揭示护目镜
-item.EMT.boots.traveller.electric.name=电子旅行者之靴
+item.EMT.boots.traveller.electric.name=电动旅行者之靴
 item.EMT.boots.traveller.nano.name=纳米旅行者之靴
 item.EMT.boots.traveller.quantum.name=量子旅行者之靴
-item.EMT.scribingtools.electric.name=电子抄写工具
-item.EMT.wing.feather.name=黏合纸板羽翼
+item.EMT.scribingtools.electric.name=电动抄写工具
+item.EMT.wing.feather.name=胶带粘合羽翼
 item.EMT.wing.thaumium.name=奇金强化羽翼
 item.EMT.wing.nano.name=纳米羽翼
 item.EMT.wing.quantum.name=量子羽翼
 ic2.EMT.quantum.name=注魔量子胸甲
 item.EMT.chestplates.infusedQuantum.name=注魔量子胸甲
-item.EMT.hammer.broken.name=破损的雷神之锤
-item.EMT.hammer.name=雷神之锤
-item.EMT.hammer.electric.name=高压雷神之锤
+item.EMT.hammer.broken.name=破损的妙尔尼尔遗物
+item.EMT.hammer.name=妙尔尼尔
+item.EMT.hammer.electric.name=高压妙尔尼尔
 item.EMT.drill.thaumium.name=奇金钻头
-item.EMT.chainsaw.diamond.name=钻石链锯
-item.EMT.chainsaw.thaumium.name=奇金链锯
-item.EMT.omnitool.iron.name=铁制钻锯
-item.EMT.omnitool.diamond.name=钻石钻锯
-item.EMT.omnitool.thaumium.name=奇金钻锯
+item.EMT.chainsaw.diamond.name=钻石电锯
+item.EMT.chainsaw.thaumium.name=奇金电锯
+item.EMT.omnitool.iron.name=铁制万能工具
+item.EMT.omnitool.diamond.name=钻石万能工具
+item.EMT.omnitool.thaumium.name=奇金万能工具
 item.EMT.chainsaw.stream.name=奔流电锯
-item.EMT.drill.rockbreaker.name=岩石粉碎者
-item.EMT.hoeofgrowth.electric.name=电子丰饶之锄
+item.EMT.drill.rockbreaker.name=碎岩者之钻
+item.EMT.hoeofgrowth.electric.name=电动丰饶之锄
 item.EMT.focus.explosion.name=法杖核心：爆炸
 item.EMT.focus.christmas.name=法杖核心：圣诞
 item.EMT.focus.shield.name=法杖核心：护盾
-item.EMT.focus.charge.name=法杖核心：充电
-item.EMT.focus.chargeWand.name=法杖核心：化魔
+item.EMT.focus.charge.name=法杖核心：充能
+item.EMT.focus.chargeWand.name=法杖核心：法杖充能
 item.EMT.focus.maintenance.name=法杖核心：维护
 item.EMT.focus.electricCloud.name=雷云之光
 item.EMT.focus.energyBall.name=法杖核心：能量球
@@ -116,316 +116,316 @@ item.EMT.focus.EU.cost.tick= §r%s §eEU/t§0
 #=============Block Names=============
 tile.EMT.electricCloud.name=雷云之光
 tile.EMT.shield.name=护盾方块
-tile.EMT.portablenode.name=便携式节点
+tile.EMT.portablenode.name=便携节点
 tile.EMT.essentia.name=源质发电机
-tile.EMT.essentia.potentia.name=能量源质发电机
-tile.EMT.essentia.ignis.name=火之源质发电机
-tile.EMT.essentia.auram.name=灵气源质发电机
-tile.EMT.essentia.arbor.name=木之源质发电机
-tile.EMT.essentia.aer.name=风之源质发电机
-tile.EMT.essentia.lucrum.name=贪婪源质发电机
+tile.EMT.essentia.potentia.name=Potentia源质发电机
+tile.EMT.essentia.ignis.name=Ignis源质发电机
+tile.EMT.essentia.auram.name=Auram源质发电机
+tile.EMT.essentia.arbor.name=Arbor源质发电机
+tile.EMT.essentia.aer.name=Aer源质发电机
+tile.EMT.essentia.lucrum.name=Lucrum源质发电机
 tile.EMT.machine.name=机器
 tile.EMT.machine.wandrecharge.name=工业法杖充能站
 tile.EMT.machine.etheralprocessor.name=天域加工机
 tile.EMT.machine.essentiafiller.name=源质填充机 - 即将弃用
-tile.EMT.solar.name=压缩太阳能
-tile.EMT.solar2.name=风注魔二重压缩太阳能
-tile.EMT.solar3.name=四重压缩太阳能
-tile.EMT.solar4.name=混沌注魔六重压缩太阳能
-tile.EMT.solar5.name=地注魔八重压缩太阳能
-tile.EMT.solar.compressed.name=压缩太阳能
-tile.EMT.solar.doublecompressed.name=二重压缩太阳能
-tile.EMT.solar.triplecompressed.name=三重压缩太阳能
-tile.EMT.Quadruple_Compressed_Solar.name=四重压缩太阳能
-tile.EMT.Quintuple_Compressed_Solar.name=五重压缩太阳能
-tile.EMT.Sextuple_Compressed_Solar.name=六重压缩太阳能
-tile.EMT.Septuple_Compressed_Solar.name=七重压缩太阳能
-tile.EMT.Octuple_Compressed_Solar.name=八重压缩太阳能
-tile.EMT.solar.water.name=水注魔压缩太阳能
-tile.EMT.solar.doublewater.name=水注魔二重压缩太阳能
-tile.EMT.solar.triplewater.name=水注魔三重压缩太阳能
-tile.EMT.Quadruple_Compressed_Aqua_Solar.name=水注魔四重压缩太阳能
-tile.EMT.Quintuple_Compressed_Aqua_Solar.name=水注魔五重压缩太阳能
-tile.EMT.Sextuple_Compressed_Aqua_Solar.name=水注魔六重压缩太阳能
-tile.EMT.Septuple_Compressed_Aqua_Solar.name=水注魔七重压缩太阳能
-tile.EMT.Octuple_Compressed_Aqua_Solar.name=水注魔八重压缩太阳能
-tile.EMT.solar.dark.name=混沌注魔压缩太阳能
-tile.EMT.solar.doubledark.name=混沌注魔二重压缩太阳能
-tile.EMT.solar.tripledark.name=混沌注魔三重压缩太阳能
-tile.EMT.Quadruple_Compressed_Perditio_Solar.name=混沌注魔四重压缩太阳能
-tile.EMT.Quintuple_Compressed_Perditio_Solar.name=混沌注魔五重压缩太阳能
-tile.EMT.Sextuple_Compressed_Perditio_Solar.name=混沌注魔六重压缩太阳能
-tile.EMT.Septuple_Compressed_Perditio_Solar.name=混沌注魔七重压缩太阳能
-tile.EMT.Octuple_Compressed_Perditio_Solar.name=混沌注魔八重压缩太阳能
-tile.EMT.solar.order.name=秩序注魔压缩太阳能
-tile.EMT.solar.doubleorder.name=秩序注魔二重压缩太阳能
-tile.EMT.solar.tripleorder.name=秩序注魔三重压缩太阳能
-tile.EMT.Quadruple_Compressed_Ordo_Solar.name=秩序注魔四重压缩太阳能
-tile.EMT.Quintuple_Compressed_Ordo_Solar.name=秩序注魔五重压缩太阳能
-tile.EMT.Sextuple_Compressed_Ordo_Solar.name=秩序注魔六重压缩太阳能
-tile.EMT.Septuple_Compressed_Ordo_Solar.name=秩序注魔七重压缩太阳能
-tile.EMT.Octuple_Compressed_Ordo_Solar.name=秩序注魔八重压缩太阳能
-tile.EMT.solar.fire.name=火注魔压缩太阳能
-tile.EMT.solar.doublefire.name=火注魔二重压缩太阳能
-tile.EMT.solar.triplefire.name=火注魔三重压缩太阳能
-tile.EMT.Quadruple_Compressed_Ignis_Solar.name=火注魔四重压缩太阳能
-tile.EMT.Quintuple_Compressed_Ignis_Solar.name=火注魔五重压缩太阳能
-tile.EMT.Sextuple_Compressed_Ignis_Solar.name=火注魔六重压缩太阳能
-tile.EMT.Septuple_Compressed_Ignis_Solar.name=火注魔七重压缩太阳能
-tile.EMT.Octuple_Compressed_Ignis_Solar.name=火注魔八重压缩太阳能
-tile.EMT.solar.air.name=风注魔压缩太阳能
-tile.EMT.solar.doubleair.name=风注魔二重压缩太阳能
-tile.EMT.solar.tripleair.name=风注魔三重压缩太阳能
-tile.EMT.Quadruple_Compressed_Aer_Solar.name=风注魔四重压缩太阳能
-tile.EMT.Quintuple_Compressed_Aer_Solar.name=风注魔五重压缩太阳能
-tile.EMT.Sextuple_Compressed_Aer_Solar.name=风注魔六重压缩太阳能
-tile.EMT.Septuple_Compressed_Aer_Solar.name=风注魔七重压缩太阳能
-tile.EMT.Octuple_Compressed_Aer_Solar.name=风注魔八重压缩太阳能
-tile.EMT.solar.earth.name=地注魔压缩太阳能
-tile.EMT.solar.doubleearth.name=地注魔二重压缩太阳能
-tile.EMT.solar.tripleearth.name=地注魔三重压缩太阳能
-tile.EMT.Quadruple_Compressed_Terra_Solar.name=地注魔四重压缩太阳能
-tile.EMT.Quintuple_Compressed_Terra_Solar.name=地注魔五重压缩太阳能
-tile.EMT.Sextuple_Compressed_Terra_Solar.name=地注魔六重压缩太阳能
-tile.EMT.Septuple_Compressed_Terra_Solar.name=地注魔七重压缩太阳能
-tile.EMT.Octuple_Compressed_Terra_Solar.name=地注魔八重压缩太阳能
+tile.EMT.solar.name=压缩太阳能板
+tile.EMT.solar2.name=风注魔二重压缩太阳能板
+tile.EMT.solar3.name=四重压缩太阳能板
+tile.EMT.solar4.name=混沌注魔六重压缩太阳能板
+tile.EMT.solar5.name=地注魔八重压缩太阳能板
+tile.EMT.solar.compressed.name=压缩太阳能板
+tile.EMT.solar.doublecompressed.name=二重压缩太阳能板
+tile.EMT.solar.triplecompressed.name=三重压缩太阳能板
+tile.EMT.Quadruple_Compressed_Solar.name=四重压缩太阳能板
+tile.EMT.Quintuple_Compressed_Solar.name=五重压缩太阳能板
+tile.EMT.Sextuple_Compressed_Solar.name=六重压缩太阳能板
+tile.EMT.Septuple_Compressed_Solar.name=七重压缩太阳能板
+tile.EMT.Octuple_Compressed_Solar.name=八重压缩太阳能板
+tile.EMT.solar.water.name=水注魔压缩太阳能板
+tile.EMT.solar.doublewater.name=水注魔二重压缩太阳能板
+tile.EMT.solar.triplewater.name=水注魔三重压缩太阳能板
+tile.EMT.Quadruple_Compressed_Aqua_Solar.name=水注魔四重压缩太阳能板
+tile.EMT.Quintuple_Compressed_Aqua_Solar.name=水注魔五重压缩太阳能板
+tile.EMT.Sextuple_Compressed_Aqua_Solar.name=水注魔六重压缩太阳能板
+tile.EMT.Septuple_Compressed_Aqua_Solar.name=水注魔七重压缩太阳能板
+tile.EMT.Octuple_Compressed_Aqua_Solar.name=水注魔八重压缩太阳能板
+tile.EMT.solar.dark.name=混沌注魔压缩太阳能板
+tile.EMT.solar.doubledark.name=混沌注魔二重压缩太阳能板
+tile.EMT.solar.tripledark.name=混沌注魔三重压缩太阳能板
+tile.EMT.Quadruple_Compressed_Perditio_Solar.name=混沌注魔四重压缩太阳能板
+tile.EMT.Quintuple_Compressed_Perditio_Solar.name=混沌注魔五重压缩太阳能板
+tile.EMT.Sextuple_Compressed_Perditio_Solar.name=混沌注魔六重压缩太阳能板
+tile.EMT.Septuple_Compressed_Perditio_Solar.name=混沌注魔七重压缩太阳能板
+tile.EMT.Octuple_Compressed_Perditio_Solar.name=混沌注魔八重压缩太阳能板
+tile.EMT.solar.order.name=秩序注魔压缩太阳能板
+tile.EMT.solar.doubleorder.name=秩序注魔二重压缩太阳能板
+tile.EMT.solar.tripleorder.name=秩序注魔三重压缩太阳能板
+tile.EMT.Quadruple_Compressed_Ordo_Solar.name=秩序注魔四重压缩太阳能板
+tile.EMT.Quintuple_Compressed_Ordo_Solar.name=秩序注魔五重压缩太阳能板
+tile.EMT.Sextuple_Compressed_Ordo_Solar.name=秩序注魔六重压缩太阳能板
+tile.EMT.Septuple_Compressed_Ordo_Solar.name=秩序注魔七重压缩太阳能板
+tile.EMT.Octuple_Compressed_Ordo_Solar.name=秩序注魔八重压缩太阳能板
+tile.EMT.solar.fire.name=火注魔压缩太阳能板
+tile.EMT.solar.doublefire.name=火注魔二重压缩太阳能板
+tile.EMT.solar.triplefire.name=火注魔三重压缩太阳能板
+tile.EMT.Quadruple_Compressed_Ignis_Solar.name=火注魔四重压缩太阳能板
+tile.EMT.Quintuple_Compressed_Ignis_Solar.name=火注魔五重压缩太阳能板
+tile.EMT.Sextuple_Compressed_Ignis_Solar.name=火注魔六重压缩太阳能板
+tile.EMT.Septuple_Compressed_Ignis_Solar.name=火注魔七重压缩太阳能板
+tile.EMT.Octuple_Compressed_Ignis_Solar.name=火注魔八重压缩太阳能板
+tile.EMT.solar.air.name=风注魔压缩太阳能板
+tile.EMT.solar.doubleair.name=风注魔二重压缩太阳能板
+tile.EMT.solar.tripleair.name=风注魔三重压缩太阳能板
+tile.EMT.Quadruple_Compressed_Aer_Solar.name=风注魔四重压缩太阳能板
+tile.EMT.Quintuple_Compressed_Aer_Solar.name=风注魔五重压缩太阳能板
+tile.EMT.Sextuple_Compressed_Aer_Solar.name=风注魔六重压缩太阳能板
+tile.EMT.Septuple_Compressed_Aer_Solar.name=风注魔七重压缩太阳能板
+tile.EMT.Octuple_Compressed_Aer_Solar.name=风注魔八重压缩太阳能板
+tile.EMT.solar.earth.name=地注魔压缩太阳能板
+tile.EMT.solar.doubleearth.name=地注魔二重压缩太阳能板
+tile.EMT.solar.tripleearth.name=地注魔三重压缩太阳能板
+tile.EMT.Quadruple_Compressed_Terra_Solar.name=地注魔四重压缩太阳能板
+tile.EMT.Quintuple_Compressed_Terra_Solar.name=地注魔五重压缩太阳能板
+tile.EMT.Sextuple_Compressed_Terra_Solar.name=地注魔六重压缩太阳能板
+tile.EMT.Septuple_Compressed_Terra_Solar.name=地注魔七重压缩太阳能板
+tile.EMT.Octuple_Compressed_Terra_Solar.name=地注魔八重压缩太阳能板
 
 #=============Thaumonomicon Texts=============
 emt.rsname.Electric Magic Tools=电力魔法工具
-emt.tag.Electric Magic Tools=谁说科技和魔法不能互相结合?
-emt.text.Electric Magic Tools=谁说魔法和科技不能共同工作?我们的研究者们集合了魔法学院顶尖的奇术使们带来了魔法与电子工具的组合.
+emt.tag.Electric Magic Tools=谁说魔法与科技不能结合？
+emt.text.Electric Magic Tools=谁说魔法不能与科技协同？我们的研究人员与奇术学派顶尖法师合作，将魔法的效能与电动工具的便利带给你。
 
 emt.rsname.Energy Ball Focus=法杖核心：能量球
 emt.tag.Energy Ball Focus=这可不是玩具
-emt.text.Energy Ball Focus=要使用此法杖核心必须装备电池背包或纳米/量子胸甲.每制造一个能量球需要消耗5120EU.请勿在密闭空间内使用此法杖核心!
+emt.text.Energy Ball Focus=使用此核心需要装备储电背包或纳米/量子胸甲。制造一个能量球需要5120 EU。不建议在封闭空间内使用！
 
 emt.rsname.Electric Cloud=雷云之光
-emt.tag.Electric Cloud=闪耀之光?
+emt.tag.Electric Cloud=依旧是同样的闪耀之光
 emt.text.Electric Cloud.1=所有奇术使（我猜那些猩红教徒除外）都喜欢名为闪耀之光的魔法火焰所散发的光辉与热量，不是吗？你决定让它变得更……有活力。好吧，你做到了。<BR><BR>你创造了一种新的魔法火焰——雷云之光。它的行为和外观都像普通的闪耀之光，但呈紫色，并会在自身周围产生淡紫色的闪电电荷。要使其电子化，需要手持强化充电电池（或更好的电池）对闪耀之光右键点击。
 emt.text.Electric Cloud.2=<IMG>emt:textures/researches/electric_cloud.png:0:0:255:255:0.6</IMG>
 
 emt.rsname.Thaumium Drill=奇金钻头
-emt.tag.Thaumium Drill=魔法式采矿
-emt.text.Thaumium Drill=你已发现了一种向奇术力量注入普通电子的方法.将奇术材料融入钻石产生了一个能快速采集石头的高性能工具<BR><BR>尽管奇金板是十分有用并强力的材料,它还不能与铱相比.它更像是一个过渡工具.<BR><BR>这个工具不是最强的,但你觉得你未来能升级它.
+emt.tag.Thaumium Drill=魔法采矿
+emt.text.Thaumium Drill=你找到了一种为奇金注入普通电能的方法。将奇金与钻石钻头融合，便能制成一把挖掘石头更快、容量更高的工具。<BR><BR>尽管奇金是一种非常实用且强大的材料，但它的强度远不及铱，因此这把工具被视为中等级工具。<BR><BR>它或许不是最强大的，但你隐约觉得，不久之后就能将它升级。
 
-emt.rsname.Thaumium Chainsaw=奇金链锯
-emt.tag.Thaumium Chainsaw=以魔法之力来砍树木和御敌
-emt.text.Thaumium Chainsaw=你发现了一个将奇金融入钻石电锯的方法,使得它能更快的砍伐树并储存更多电力.然而这种改良并不是没有缺陷的:在加入这些材料的过程中,电锯失去了处理树叶,草堆和伤害动物的能力.<BR><BR>你觉得不远的未来你还能升级这个工具.
+emt.rsname.Thaumium Chainsaw=奇金电锯
+emt.tag.Thaumium Chainsaw=以一抹魔法伐木斩首
+emt.text.Thaumium Chainsaw=你找到了将奇金融合进钻石电锯的方法，使其能更快地伐木，并储存更多能量。不过，这些改良并非没有代价：在融合这些材料的过程中，电锯失去了修剪树叶、高草以及剪切动物的能力。<BR><BR>你隐约觉得，不久之后就能升级这件工具。
 
-emt.rsname.Electric Goggles=电子揭示护目镜
+emt.rsname.Electric Goggles=电动护目镜
 emt.tag.Electric Goggles=两侧的顶尖技术
-emt.text.Electric Goggles=你已发现了一种用纯电子设备观测灵气的方法,这意味着你不必再消耗奇术的能量.你现在可以制作出一副能被充电的揭示护目镜,你能像之前那样用它观测节点.为了给电路提供空间并保护敏感的Vis感知电路你需要一个钻石头盔,这也提供了额外的护甲保护.
+emt.text.Electric Goggles=你找到了一种纯靠电子手段探测灵气的方法，不再需要会随时间耗尽的神秘能量。现在你可以制作一副揭示护目镜，它可以用EU充电，同时仍能像以前一样看见灵气节点。制作需要一顶钻石头盔来容纳精密的Vis感应电路并防止其受损，附带的好处是还能提供额外防护。
 
 emt.rsname.Nanosuit Goggles of Revealing=纳米揭示护目镜
-emt.tag.Nanosuit Goggles of Revealing=高级眼部防护
-emt.text.Nanosuit Goggles of Revealing=你已发现了一种无需移动太多就能将你之前的Vis感应器融入纳米头盔的方法.通过给纳米头盔注魔,你将能用它看见灵气节点.在这个魔法过程中,夜视用的控制芯片被用于代替吸收多余魔法能量的电容和Vis感应微芯片.以防你不小心关闭了夜视.
+emt.tag.Nanosuit Goggles of Revealing=顶级眼部防护
+emt.text.Nanosuit Goggles of Revealing=你找到了一种无需大改就能将先前的Vis传感器整合进纳米套装头盔的方法。通过为纳米头盔注魔，你将能用它看见灵气节点。在注魔过程中，夜视功能的控制电路会被替换为电容，用以吸收多余的魔法能量，并装入Vis感应微芯片。
 
 emt.rsname.Quantum Goggles of Revealing=量子揭示护目镜
-emt.tag.Quantum Goggles of Revealing=更高级的双重保护
+emt.tag.Quantum Goggles of Revealing=防护与实用兼备
 emt.text.Quantum Goggles of Revealing=经过大量的试错，你终于找到了将Vis感应器嵌入量子头盔的方法。给量子头盔注魔后，你就能用它来观测灵气节点了。在设计的过程中，你不得不将几个涉及夜视和自动喂食的控制电路，替换为Vis侦测电路和用于吸收过剩魔法能量的电容器。你发现借助激光采矿枪来约束能量，能够安全地聚焦并引导爆炸脉冲，指向头盔内夜视与喂食组件的位置。好好享受被强行灌输能量的滋味吧。
 
-emt.rsname.Iron Omnitool=铁制钻锯
-emt.tag.Iron Omnitool=为农夫准备的便利工具
-emt.text.Iron Omnitool=当你研究是否能用魔法融合你所用的一些工具的用途时,你已发现了一种结合电钻和电锯的方法,结果你得到了一个同时可采矿,砍树和御敌的工具!在处理普通金属矿物时,并不需要什么魔法效应.
+emt.rsname.Iron Omnitool=铁制万能工具
+emt.tag.Iron Omnitool=换工具是平民才干的事
+emt.text.Iron Omnitool=在改造某些工具的内部结构、试探能否进行魔法融合时，你找到了一种将电钻与电锯合二为一的方法，造出了一把既能挖矿、砍树，又能攻击敌人的工具！由于你使用的是普通金属，因此不需要魔法影响就能把这些工具合并在一起。
 
-emt.rsname.Diamond Omnitool=钻石钻锯
-emt.tag.Diamond Omnitool=万能的工具
-emt.text.Diamond Omnitool=铁制钻锯的发现让你试着将同样的结合用在一些更强力的设备上.你已发现了一种结合钻石电锯和电钻的方法,结果得到了一个拥有砍树和挖矿并御敌的工具,同时保持着钻石工具的特性.由于钻石在被制成电钻电锯这样的工具后很难被重塑,所以你将需要一点魔法的力量来融合它们.
+emt.rsname.Diamond Omnitool=钻石万能工具
+emt.tag.Diamond Omnitool=样样精通
+emt.text.Diamond Omnitool=发现了铁制万能工具工具后，你便想用更强大的设备实现同样的效果。你找到了将钻石电锯与电钻结合起来的方法，制成了一把既能挖掘、砍树，又能攻击敌人的工具，同时保留了钻石工具的速度与容量加成。由于钻石极其坚硬，原钻一旦被制成电钻或电锯之类的工具，几乎无法再重新塑形，因此你需要借助一点魔法，才能引导它们融合在一起。
 
-emt.rsname.Thaumium Omnitool=奇金钻锯
-emt.tag.Thaumium Omnitool=神秘复合工具
-emt.text.Thaumium Omnitool=在创作了钻石钻锯和铁钻锯之后,下一步就是用在奇术材料上了.不幸的是,这不是一个容易事,你发现了一种结合奇金电钻和奇金电锯的方法,而得到了一个有挖矿和砍树能力的工具.这些工具已被注入Vis.你不确定下次注入时将会发生什么.
+emt.rsname.Thaumium Omnitool=奇金万能工具
+emt.tag.Thaumium Omnitool=神秘多功能工具
+emt.text.Thaumium Omnitool=在制作出钻石与铁制万能工具后，顺理成章的下一步便是用奇金如法炮制。可惜，事情并没有那么简单。你发现了一种将奇金电钻与奇金电锯结合起来的方法，制成了一把既能高速采矿又能高速伐木、且能量容量很高的工具。这些工具曾经已被注入过魔法。你并不确定，若再次注入魔法会发生什么。
 
 emt.rsname.Explosion Focus=法杖核心：爆炸
-emt.tag.Explosion Focus=请在开阔处使用
-emt.text.Explosion Focus=你已发现了一种修改九狱核心的方法:将蝙蝠换为更具爆炸性的采矿激光.<BR>这个核心工作时类似激光采矿枪,但是它使用Vis而不是电力.<BR>这个核心很不稳定,所以记着小心点.
+emt.tag.Explosion Focus=仅限通风良好处使用
+emt.text.Explosion Focus=你找到了改进九狱核心的方法。通过让蝙蝠接触采矿激光的爆炸特性，你打造出了一枚作用类似激光、但以Vis而非EU驱动的核心。不过它的效果极不稳定，因此你特意记下要小心使用。
 
 emt.rsname.Kris-tmas Focus=法杖核心：圣诞
 emt.tag.Kris-tmas Focus=吼!吼!吼!
-emt.text.Kris-tmas Focus=圣诞快乐!<BR><BR>你已发现了寒霜核心的全新用法.你可以随意召唤你的雪人朋友们,向庆祝节日的邻居们砸雪球,圣诞节的魔法!
+emt.text.Kris-tmas Focus=圣诞快乐！<BR><BR>你发现了寒霜核心的一种新奇用法。只要让它沐浴在圣诞的魔法中，你就能随时召唤雪人伙伴，向那些庆祝“菲斯提弗斯节”的邻居们投掷雪球！
 
 emt.rsname.Shield Focus=法杖核心：护盾
 emt.tag.Shield Focus=S.H.I.E.L.D.
-emt.text.Shield Focus=经过对次元洞的一些实验，你进一步了解了将物体传送至其他维度的机制。你相信可以逆转这些效果，从某个充满物质的维度召来一大片方块，以抵挡任何即将到来的灾难。使用这个核心时必须谨慎：将这些方块带入我们所在的维度时，挡路的方块会被置换去它们原本的维度，且再也无法回来。护盾存在期间，你也将无法移动。
+emt.text.Shield Focus=在对次元洞进行一番试验后，你进一步了解了将物体传送至其他维度的方式。你相信可以逆转这些效果，从某个充满物质的维度召唤出一大片方块，为自己挡下任何即将到来的灾祸。使用这枚核心时需格外谨慎：将这些方块带入我们所在维度时，挡路的方块会被置换到它们原本来自的维度，再也无法返回。此外，只要这面护盾存在，你就无法移动。
 
 emt.rsname.Wand Focus: Maintenance=奇术维护
-emt.tag.Wand Focus: Maintenance=有了魔法谁还需要工具箱？
-emt.text.Wand Focus: Maintenance=在深入研究了设备的机械特性之后,你终于做到了,发现了一种可以在修理中使用Vis的方法.<BR>在纯粹的进步面前,几座爆炸的超净间算什么?现在你可以摆脱那些卑鄙的世俗工具了...
+emt.tag.Wand Focus: Maintenance=有了魔法，谁还需要工具箱？
+emt.text.Wand Focus: Maintenance=在深入研究你那些看似纯属机械构造的仪器设备后，你终于成功了，你找到了一种利用Vis进行修复的方法。<BR>在纯粹的科学进步面前，区区几座被炸毁的超净间又算得了什么？现在，你可以彻底丢掉那些讨厌的凡俗工具了……
 
-emt.rsname.Potentia Generator=能量源质发电机
-emt.tag.Potentia Generator=利用源质来发电
-emt.text.Potentia Generator=在许多的学习与研究后,你终于发现了如何从多余的源质中提取电力.<BR><BR>只需要在机器边8格范围内放置一个装有能量源质的罐子它就会吸收源质产生电力.<BR><BR>尽管能量是产生电力最合理的选择,但你相信经过一些探索在未来你能从其他不同的源质中获得电力.
+emt.rsname.Potentia Generator=Potentia源质发电机
+emt.tag.Potentia Generator=发掘源质的发电潜能
+emt.text.Potentia Generator=经过大量研究与探索，你终于找到了用剩余源质发电的方法。<BR><BR>只需在机器半径8格内放置一个装有Potentia的结界罐子，它便会自动从中抽取源质并转化为EU。<BR><BR>虽然Potentia看起来是用源质生产EU最合理的选择，但你相信，再稍加改造，不久后就能用其他源质来发电。
 
-emt.rsname.Lucrum Generator=贪婪源质发电机
-emt.tag.Lucrum Generator=贪婪也是能量...?
-emt.text.Lucrum Generator=你的贪婪驱使你不断前进,所以你找到了将贪婪源质转化为电力的方法.<BR><BR>通过向能量源质发电机中注入大量的金、交换源质和贪婪源质,你成功地建造了一个强大的发电机.<BR><BR>但如你所料,注魔并不稳定，若是没有准备完全那将很容易失败.
+emt.rsname.Lucrum Generator=Lucrum源质发电机
+emt.tag.Lucrum Generator=贪婪即黄金……？
+emt.text.Lucrum Generator=你的贪婪驱使你不断前行，于是你找到了将Lucrum转化为电力的方法。<BR><BR>通过向Potentia源质发电机注入大量金、Permutatio与Lucrum，你成功造出了一台真正靠黄金运转的强力发电机。<BR><BR>但正如你所料，注魔并不稳定，若准备不足便很容易失败。
 
-emt.rsname.Ignis Generator=火之源质发电机
-emt.tag.Ignis Generator=如果你不能掌控那热量...
-emt.text.Ignis Generator=就如你所想的,通过一点调整,你已经找到了代替火源质产生能量的方法.在机器内部,它会消耗火来加热水.通过这种热量产生的蒸汽驱动涡轮机运作,就像一个典型的发电机.
+emt.rsname.Ignis Generator=Ignis源质发电机
+emt.tag.Ignis Generator=要是你受不了这热度……
+emt.text.Ignis Generator=正如你所想，稍作调整后，你找到了一种改用Ignis源质来发电的方法。这台机器内部会消耗Ignis来加热水，由此产生的蒸汽再驱动涡轮旋转，与普通发电机颇为相似。
 
-emt.rsname.Auram Generator=灵气源质发电机
-emt.tag.Auram Generator=利用空气中的魔力
-emt.text.Auram Generator=尽管比你最初的想法用了更多的努力，你已经发现了一种用灵气源质产生电力的方法。这需要一个完全的机器改造，依靠灵气脉动的魔法能量来带动发电机工作。
+emt.rsname.Auram Generator=Auram源质发电机
+emt.tag.Auram Generator=利用空气中的魔法
+emt.text.Auram Generator=虽然这比你最初预想的要费些功夫，但你还是找到了利用Auram源质生产EU的方法。为此需要对机器进行彻底改造，依靠Auram脉动的魔法能量来驱动发电机运转。
 
-emt.rsname.Arbor Generator=木之源质发电机
-emt.tag.Arbor Generator=让发电回到基础
-emt.text.Arbor Generator=总有许多多余的树木源质在你的身边.不再是这样了!通过修改最初的能量源质发电机,你已经发现了使用树木源质发电的方法.
+emt.rsname.Arbor Generator=Arbor源质发电机
+emt.tag.Arbor Generator=让发电回归本源
+emt.text.Arbor Generator=你手头似乎总是囤积着大量用不完的Arbor源质。这种情况再也不会发生了！通过改造原本的Potentia源质发电机，你找到了一种改用Arbor源质来产生能量的方法。
 
-emt.rsname.Aer Generator=风之源质发电机
-emt.tag.Aer Generator=压缩周围的风
-emt.text.Aer Generator=你已经发现了蕴藏在风中的巨大能量,并试着修改最初的能量源质发电机,使其具有压缩风源质的能力,并提供300EU的电力.
+emt.rsname.Aer Generator=Aer源质发电机
+emt.tag.Aer Generator=压缩周围的空气
+emt.text.Aer Generator=你发现了空气中蕴藏的巨大力量，因此决定对原有的Potentia源质发电机进行一番改装，尝试利用附近罐子中的Aer源质来压缩空气。
 
 emt.rsname.Chainsaw of the Stream=奔流电锯
-emt.tag.Chainsaw of the Stream=你只需要一个劲的砍树
+emt.tag.Chainsaw of the Stream=一挥砍倒整棵树
 emt.text.Chainsaw of the Stream=在研究了奔流之斧和奇金电锯后，你成功将二者的大部分能力合二为一，打造出一把能轻松砍倒整棵树的电动工具。
 
-emt.rsname.Drill of the Rockbreaker=岩石粉碎者
-emt.tag.Drill of the Rockbreaker=疯狂挖矿
+emt.rsname.Drill of the Rockbreaker=碎岩者之钻
+emt.tag.Drill of the Rockbreaker=大范围开采
 emt.text.Drill of the Rockbreaker=在研究了炽心之镐、撼地之锹和奇金电钻后，你成功整合了它们的大部分能力，制造出一种电动工具，能够极快地挖掘3x3x1范围内的镐类方块与泥土类方块。<BR><BR>这件奇妙的装置可以在按住Shift的同时右击，以找出最近的矿簇，不过会消耗一些EU。
 
 emt.rsname.Shield Block=护盾方块
 emt.tag.Shield Block=魔法保护
-emt.text.Shield Block=研究了盾牌核心制造出的方块后,你已发现了如何自己制作它们,再也不用需要核心来召唤.它们有很高的爆炸抗性,并且甚至能防止核弹的破坏.然而,在一次核爆炸试验中,尽管盾方块毫发无损,它周围的方块却不是.<BR><BR>这些方块不稳定并且破坏时不会掉落,就算你使用精准采集也是如此.
+emt.text.Shield Block=在研究过由护盾核心生成的方块后，你发现了如何自行复现它们，而无需再依赖核心召唤。它们具有极高的抗爆性，甚至能抵御核弹。不过，若真的发生核爆，虽然护盾方块能在余波中存留，周围的方块却不会。<BR><BR>这些方块并不稳定，破坏时不会掉落，即使使用精准采集也是如此。
 
 emt.rsname.Tiny Uranium=小撮铀
-emt.tag.Tiny Uranium=可能会有些缩减
-emt.text.Tiny Uranium=在你将自己所有的矿物都用在了核反应堆的材料上后,你终于用尽了用来做你所需燃料棒的铀.在很长时间的研究后,你试着将你剩下的铀转化为更有用的粒!<BR><BR>不幸的是,这个过程有些浪费,不过你相信它会有所值.
+emt.tag.Tiny Uranium=可能会有所缩水
+emt.text.Tiny Uranium=在处理完所有矿石，并用它们建造了核反应堆之后，你终于用光了制作心爱燃料棒所需的铀粒。经过长时间的研究，你成功地将手头剩余的铀转化成了急需的铀粒！<BR><BR>遗憾的是，这个过程有点浪费，但你认为这点代价完全值得。<BR><BR>在你将自己所有的矿物都用在了核反应堆的材料上后,你终于用尽了用来做你所需燃料棒的铀.在很长时间的研究后,你试着将你剩下的铀转化为更有用的粒!
 
-emt.rsname.Mjolnir=雷神之锤
-emt.tag.Mjolnir=感受神之力吧
-emt.text.Mjolnir=你走遍了世界,为了找到这个可能存在的雷神之锤.一天,你偶然发现了它的碎片,你很沮丧.<BR>经过长时间辛苦的研究,你找到了让这个魔法工具重现昔日荣光的方法.<BR><BR>你有种感觉(似乎常常有这种感觉),尽管这个工具十分强力,但你还能让它更强.
+emt.rsname.Mjolnir=妙尔尼尔
+emt.tag.Mjolnir=神力
+emt.text.Mjolnir=你踏遍世界，只为寻找托尔那柄威猛的战锤。某一天，你偶然发现了它残破的遗骸，你的心也随之碎裂。经过漫长而枯燥的研究，你终于找到了让这件宏伟工具重归昔日荣光的方法。<BR><BR>你有一种奇怪的感觉（你似乎常有这种感觉）：尽管这件工具已经强大得惊人，你却还能用它做到更多。
 
-emt.rsname.The Legend=传说之物
-emt.tag.The Legend=童年的记忆...
-emt.text.The Legend=你总是听到关于那个锤子的传说.<BR><BR>传说有一个闪电之神,托尔,有一把能够召唤闪电的锤子.<BR><BR>传说神在他的次元隐退,留下了他的锤子,在某个被保护好的地牢里藏了起来,只有有能力的家伙才能找到它.<BR><BR>你有很多时间去探索这个世界,去试着找到这把锤子.
+emt.rsname.The Legend=传说
+emt.tag.The Legend=童年回忆……
+emt.text.The Legend=你从小就听说过关于那柄神锤的传说。<BR><BR>相传雷电之神托尔曾拥有一柄能够召唤雷霆的战锤。<BR><BR>传说中还提到，当这位神明退隐于自己的维度时，他将战锤留在了某处守卫森严的地牢深处，唯有配得上的凡人才能找到它。<BR><BR>长久以来，你一直渴望踏上探索世界的旅途，试着去找到它。
 
-emt.rsname.Lightning Summoner=雷电碎片
-emt.tag.Lightning Summoner=从死敌那里所得
-emt.text.Lightning Summoner=这个物品是你的死敌:高压苦力怕所掉落的.你觉得它以后会派上用场.
+emt.rsname.Lightning Summoner=闪电召唤器
+emt.tag.Lightning Summoner=取自最凶恶的宿敌
+emt.text.Lightning Summoner=这件物品由你的头号死敌，高压苦力怕掉落。你觉得它以后会大有用处。
 
-emt.rsname.Supercharged Mjolnir=高压雷神之锤
+emt.rsname.Supercharged Mjolnir=高压妙尔尼尔
 emt.tag.Supercharged Mjolnir=将它据为己有
-emt.text.Supercharged Mjolnir=在对遍布各个世界与维度的地牢进行了更多探索后，你终于找到了一种能够压过托尔力量的方法，使他的锤子归你所有。此外，你还设法让自己的锤子召唤出守卫（类似雪傀儡的奇异生物）来保护你。然而，这把锤子失去了在你所指之处召唤闪电的力量，并且使用时会在你的周围召唤一圈闪电。
+emt.text.Supercharged Mjolnir=在进一步探索遍布各个世界与维度的地牢后，你终于找到了一种方法，能让你凌驾于托尔的力量之上，使他的锤子归你所有。此外，你还成功让自己的锤子能够召唤守卫者——一些类似雪傀儡的古怪生物，它们会保护你。不过，这把锤子失去了在指定位置召唤闪电的能力，转而会在你周围生成一圈闪电。
 
 emt.rsname.Industrial Wand Charging Station=工业法杖充能站
 emt.tag.Industrial Wand Charging Station=用工业的方式为你的法杖充能
-emt.text.Industrial Wand Charging Station=你已试着将法杖充能基座和强大的UU物质结合起来.结果得到了一个能复制法杖上要素Vis的机器,回复法杖上每种要素1点Vis将消耗50000 EU.
+emt.text.Industrial Wand Charging Station=你成功将法杖充能基座与强大的UU物质之力相结合，造出了一台能够复制你法杖上要素的机器，每复制1单位法杖上的要素需消耗50,000 EU。
 
-emt.rsname.Compressed Solars=压缩太阳能发电机
-emt.tag.Compressed Solars=增加发电效率!
-emt.text.Compressed Solars=你找到了一种将9普通太阳能压缩为1个魔法太阳能的方法,它工作起来就像是10个普通太阳能发电10eu/t.你将这个过程在压缩太阳能上重复以增加每个方块的产能.你也可以用魔法注魔做出三重压缩的太阳能大大提高发电效率.
+emt.rsname.Compressed Solars=压缩太阳能板板
+emt.tag.Compressed Solars=提升效率！
+emt.text.Compressed Solars=你找到了将9块普通太阳能板压缩为1块魔法太阳能板的方法，其效果相当于10块普通太阳能板，可产出10 EU/t。你可以对压缩太阳能板板重复此过程，进一步提高每格方块的输出潜力。你还可以通过注魔制作三重压缩太阳能板板，把这份荒唐再推进一步。
 
 emt.rsname.Solar Helmet of Revealing=太阳能揭示护目镜
 emt.tag.Solar Helmet of Revealing=阳光太刺眼了
-emt.text.Solar Helmet of Revealing=你现在有了一顶可以像你的量子揭示护目镜一样工作的头盔,也能给你的胸甲充电!在白天可以产生65536 EU的电,在夜晚则是4096 EU.
+emt.text.Solar Helmet of Revealing=你现在拥有一顶头盔，它的效果与你的量子揭示护目镜完全相同，但还能为胸甲充能！白天产出65,536 EU，夜晚产出4,096 EU。
 
-emt.rsname.Diamond Chainsaw=钻石链锯
+emt.rsname.Diamond Chainsaw=钻石电锯
 emt.tag.Diamond Chainsaw=更硬，更好，更快，更强
-emt.text.Diamond Chainsaw=你不知道为何用钻石升级电锯就像钻石升级电钻那样的想法从未出现在脑海中.这个升级使得电锯能储存更多的电力并且更快的破坏方块.
+emt.text.Diamond Chainsaw=你不禁纳闷，自己明明已经用类似方式给电钻做过升级，却怎么从没想过也给电锯镶上钻石。这次升级让电锯能够储存更多能量，并更快地破坏方块。
 
 emt.rsname.Thaumium Plate=奇金板
-emt.tag.Thaumium Plate=奇金的工业处理
-emt.text.Thaumium Plate=就如每个电子工程师所知道的，板材是许多设备的基础。我们知道把奇金锭压制成板材将会是把魔法方便地融入工具的必要途径，但这让奇术学派的魔法师们十分心烦。他们不愿意让我们对珍贵的金属材料瞎捣鼓。你可以像所示的那样制作出这些贵重的板材，或是在金属成型机内制作，只需要一个奇金锭，但别让那些恼火的魔法师们看见。
+emt.tag.Thaumium Plate=奇金的工业化打开方式
+emt.text.Thaumium Plate=正如每位电气工程师所知，板材是许多装置的基础。我们知道，将奇金压制成板是将魔法融入工具所必需的一步，但这让奇术学院的法师们非常不悦。他们不喜欢我们随意摆弄他们珍贵的金属。你可以按图示生产这些板，成本会稍高一些；也可以在金属成型机中制作，只需1块奇金锭。小心那些气急败坏的法师。
 
-emt.rsname.Macerating Native Ore Clusters=矿簇粉碎工艺
+emt.rsname.Macerating Native Ore Clusters=粉碎原生矿簇
 emt.tag.Macerating Native Ore Clusters=增加你的矿物产量
-emt.text.Macerating Native Ore Clusters=你可以磨粉所有的矿簇,除了朱砂矿簇.你将会从每个矿簇中得到22个小堆粉.
+emt.text.Macerating Native Ore Clusters=你可以研磨除朱砂外的所有天然矿簇。每研磨一个天然矿簇可获得22份小撮粉。
 
-emt.rsname.Electric Boots of the Traveller=电子旅行者之靴
-emt.tag.Electric Boots of the Traveller=我充满了力量
-emt.text.Electric Boots of the Traveller=通过许多精密机械部件和对魔法的接触,你用更稳定的形式重现了旅行者之靴.这些靴子,不像初始的,不会因长时间穿着而损坏,用电力代替耐久.这些靴子免疫一切掉落伤害(不消耗电力),并保有旅行者之靴的所有特性.
+emt.rsname.Electric Boots of the Traveller=电动旅行者之靴
+emt.tag.Electric Boots of the Traveller=我掌握了力量
+emt.text.Electric Boots of the Traveller=借助大量精密机械部件和一丝魔法，你以更稳定的形式重现了旅行者之靴的效果。与原版不同，这双靴子不会随时间磨损，而是消耗EU。这双靴子可免疫所有摔落伤害，并具备旅行者之靴的全部常规特性。
 
 emt.rsname.Nano Boots of the Traveller=纳米旅行者之靴
-emt.tag.Nano Boots of the Traveller=速度之魔
-emt.text.Nano Boots of the Traveller=你的电子旅行者之靴还不错,但你觉得你能做的更好.你已发现了一种将这些靴子升级到纳米的方法,改良机械零件和靴子的符文.这些靴子提供了比以往更高的跳跃高度和更快的奔跑速度.
+emt.tag.Nano Boots of the Traveller=飙车狂魔
+emt.text.Nano Boots of the Traveller=电动旅行者之靴固然不错，但你觉得还能做得更好。你找到了一种将这些靴子升级到纳米等级的方法，改进了机械部件，也强化了施加在鞋履上的法术。这双靴子能让你跳得更高、跑得更快。
 
 emt.rsname.Quantum Boots of the Traveller=量子旅行者之靴
 emt.tag.Quantum Boots of the Traveller=超越光速
 emt.text.Quantum Boots of the Traveller=你利用量子物理学来改良,使得这些量子旅行者之靴如此之快,让你总能在第一时间达到各个地点.但是别忘了薛定谔的猫发生了什么....
 
-emt.rsname.Electric Scribing Tools=电子抄写工具
-emt.tag.Electric Scribing Tools=保护墨鱼!
-emt.text.Electric Scribing Tools=你不想再杀墨鱼了.因此你研究出了一种补充抄写工具的方法,使得他们不再需要墨水.通过静电和圆珠笔技术你做出了能在内部快速回复墨水的工具,只需要充电就能持续使用.
+emt.rsname.Electric Scribing Tools=电动抄写工具
+emt.tag.Electric Scribing Tools=救救鱿鱼！
+emt.text.Electric Scribing Tools=你决定不再猎杀任何鱿鱼。因此，你研究出了一种为抄写工具充能的方法，让它们不再需要墨水。借助静电与圆珠笔技术，你成功让抄写工具里的墨水高速旋转，从而可以用EU为其补充能量。
 
 emt.rsname.Etheral Processor=天域加工机
-emt.tag.Etheral Processor=天空如此湛蓝...
-emt.text.Etheral Processor=在借助炼狱熔炉汲取地狱之力、从采矿过程中获得一些回报之后，你现在脑海里有了截然不同的想法。如今，你正运用着来自“善”、天空以及所谓“天堂”的力量。这台天域加工机能使熔炼配方的产量翻倍，并有10%的概率额外获得一个奇金粒。你知道它有两个缺点：由于熔炼产量翻倍，处理物品所需的时间也会加倍。由于它是一台高度魔法化的设备，一些普通的熔炼配方似乎无法工作。你确信将圆石熔炼成石头的配方在这台奇迹机器上是行不通的。
+emt.tag.Etheral Processor=天空是蓝色的……
+emt.text.Etheral Processor=在借助炼狱熔炉汲取地狱之力、从采矿过程中获得一些回报之后，你现在脑海里有了截然不同的想法。如今，你正运用着来自“善”、天空以及所谓“天堂”的力量。这台天域加工机能使熔炼配方的产量翻倍，并有10%的概率额外获得一个奇金粒。不过你也能看出两个缺点：由于熔炼产出翻倍，处理物品所需的时间也会翻倍。而作为一台高度魔法的装置，某些普通的熔炼配方似乎无法运作。你确信，在这台奇妙的机器里把圆石熔炼成石头是行不通的。
 
-emt.rsname.Water Infused Solar Panels=水注魔太阳能
+emt.rsname.Water Infused Solar Panels=水注魔太阳能板
 emt.tag.Water Infused Solar Panels=该死又下雨了!
-emt.text.Water Infused Solar Panels=你总是讨厌下雨,他别是当你所有的能源来自太阳能时.你如此讨厌它于是你决定寻找一种让太阳能在雨天工作的方法.你做出来了...这种..水注魔太阳能能在下雨时工作,并且只在下雨时发电.
+emt.text.Water Infused Solar Panels=你一直都很讨厌下雨，尤其是当你的全部电力都来自太阳能板时。你讨厌它到决定想办法让太阳能板在雨天也能继续运转。你做到了……算是吧。水注魔太阳能板可以在雨天工作，而且只能在雨天工作。
 
-emt.rsname.Entropy Infused Solar Panels=混沌注魔太阳能
-emt.tag.Entropy Infused Solar Panels=不要惧怕黑暗
-emt.text.Entropy Infused Solar Panels=你知道太阳能晚上会停止工作.为了解决这个问题,你找到了一种让你的太阳能在晚上工作的方法!(只能在晚上工作)
+emt.rsname.Entropy Infused Solar Panels=混沌注魔太阳能板
+emt.tag.Entropy Infused Solar Panels=无惧黑暗
+emt.text.Entropy Infused Solar Panels=众所周知，太阳能板在夜间会停止工作。为了解决这个问题，你找到了一种让太阳能板在夜里也能发电的方法！
 
-emt.rsname.Order Infused Solar Panels=秩序注魔太阳能
-emt.tag.Order Infused Solar Panels=我得到了能量!
-emt.text.Order Infused Solar Panels=利用秩序的力量,你已经有办法让你的太阳能在白天输出三倍的电力!
+emt.rsname.Order Infused Solar Panels=秩序注魔太阳能板
+emt.tag.Order Infused Solar Panels=我掌握了力量！
+emt.text.Order Infused Solar Panels=借助秩序之力，你成功让太阳能板在白天的输出提升至三倍！
 
-emt.rsname.Fire Infused Solar Panels=火注魔太阳能
-emt.tag.Fire Infused Solar Panels=炽热的危险之地...
-emt.text.Fire Infused Solar Panels=你被下界所吸引,做出了一个怪物.这些太阳能在主世界正常工作,但放在下界也能发电!它真是个怪物...
+emt.rsname.Fire Infused Solar Panels=火注魔太阳能板
+emt.tag.Fire Infused Solar Panels=炽热而危险之地……
+emt.text.Fire Infused Solar Panels=因痴迷于下界，你造出了一个怪物。这些太阳能板在主世界照常工作，但置于下界时还能产出更多能量！我可说了，这是个怪物……
 
-emt.rsname.Air Infused Solar Panels=风注魔太阳能
-emt.tag.Air Infused Solar Panels=高度不是问题
-emt.text.Air Infused Solar Panels=你的大胆的想法和在高空存在的大量的风使得这些太阳能在Y=160层以上能提供更多的电力.
+emt.rsname.Air Infused Solar Panels=风注魔太阳能板
+emt.tag.Air Infused Solar Panels=别恐高
+emt.text.Air Infused Solar Panels=你那颗冒险的心，加上世界之巅天然存在的风，使这些太阳能板在Y = 160以上时能产出更多能量。
 
-emt.rsname.Earth Infused Solar Panels=地注魔太阳能
-emt.tag.Earth Infused Solar Panels=非幽闭症患者定制
-emt.text.Earth Infused Solar Panels=你已决定向地心更进一步.这些太阳能在Y=10层以下的地方工作,但是记住它们仍需要在太阳的沐浴下才能工作.
+emt.rsname.Earth Infused Solar Panels=地注魔太阳能板
+emt.tag.Earth Infused Solar Panels=幽闭恐惧者请勿使用
+emt.text.Earth Infused Solar Panels=你决定更接近地核。这些太阳能板在Y = 10以下会产出更多能量，但请记住，叛逆之灵需要能看见太阳才能工作。
 
 emt.rsname.UU-Matter Infusion=UU物质注魔
-emt.tag.UU-Matter Infusion=蕴含魔力的百变液体...
-emt.text.UU-Matter Infusion=你总是觉得UU物质拥有的力量十分奇特,甚至...看起来像魔法般神奇,特别是大量种类的正确排列能合成物质.然后现在,你已发现了通过注魔合成塑造uu液体的方法.你能使用许多种合成,并且他们大都消耗4~32单位每种元始要素.
+emt.tag.UU-Matter Infusion=蕴含魔法的百变液体……
+emt.text.UU-Matter Infusion=你一直觉得UU物质所拥有的力量十分诡异，甚至……透着几分魔法般的色彩，尤其是只要操控得当，它便能化作各式各样的形态。而如今，你发现了一种通过注魔工艺来塑造这种液体的方法。可用的配方很多，每一种都会消耗4至32点每种元始要素。
 
-emt.rsname.Portable Node=便携式节点
-emt.tag.Portable Node=处处实用
-emt.text.Portable Node=在对罐中节点进行深入研究后,你成功制作出了一个能生成随机节点的道具.然而,由于你无法理解节点的一些魔法部分所以这个便携及节点将会是黯淡且不稳定的.<BR><BR>你只能通过shift+右键去除它,并且你觉得你应该早些处理它,因为不稳定节点是...十分无法预料的.
+emt.rsname.Portable Node=便携节点
+emt.tag.Portable Node=随缘的便利
+emt.text.Portable Node=在深入研究了节点装罐的奥秘之后，你成功造出了一件能够生成随机节点的物品。然而，由于节点魔法中仍有一些你尚未参透的奥秘，这个便携节点将始终处于黯淡与不稳定状态。<BR><BR>你只能通过潜行+右键点击来摆脱它，而且你认为应当尽快处理掉它，因为不稳定的节点……实在难以预料。
 
-emt.rsname.Electric Hoe of Growth=电子丰饶之锄
-emt.tag.Electric Hoe of Growth=惊人的自然力量
-emt.text.Electric Hoe of Growth=你试着升级你的丰饶之锄.现在它对土地和植物就像之前的丰饶之锄一样工作.<BR><BR>然而,对你来说这个工具里的魔力过于强力难以全部转为使用一般电力的性能,在它用坏前你还会有几次使用的次数,它是可充电的.
+emt.rsname.Electric Hoe of Growth=电动丰饶之锄
+emt.tag.Electric Hoe of Growth=触电般的自然
+emt.text.Electric Hoe of Growth=你成功升级了你的丰饶之锄。它现在会向周围的土地与植物释放轻微电击，效果与普通的丰饶之锄十分相似。<BR><BR>不过，这件工具中蕴含的魔法过于强大，无法将其彻底改造为完全依赖凡俗电力驱动；它仍会在使用次数耗尽后损坏，但可以进行充能。
 
-emt.rsname.Wand Focus: Charging=法杖核心：充电
-emt.tag.Wand Focus: Charging=从电力到Vis
-emt.text.Wand Focus: Charging=你意识到你总是随身带着一支法杖和你的电子设备.但有时,你用光了电子工具里的电.因此你做出了这个核心.它很简单也很实用,将法杖中的Vis转化为普通的电力来给物品充电.
+emt.rsname.Wand Focus: Charging=法杖核心：充能
+emt.tag.Wand Focus: Charging=将Vis转化为电力
+emt.text.Wand Focus: Charging=你意识到自己总是随身带着法杖和电动设备。但有时，电动工具会耗尽电量。正因如此，你创造了这枚法杖核心。它十分简单，却非常实用：它会从法杖储存中抽取Vis，并转化为普通电力为物品充能。
 
-emt.rsname.Wand Focus: Wand Charging=法杖核心：化魔
-emt.tag.Wand Focus: Wand Charging=从电力到Vis
-emt.text.Wand Focus: Wand Charging=你发现了一种方法利用工业充能站的能力并将其嵌入法杖核心,逆转原有的过程.现在它会从物品中抽取电力给你的法杖充能,尽管消耗率很高.此外,你意识到你需要一整套符文护甲才能启动法杖充能的过程.
+emt.rsname.Wand Focus: Wand Charging=法杖核心：法杖充能
+emt.tag.Wand Focus: Wand Charging=将电力转化为Vis
+emt.text.Wand Focus: Wand Charging=你找到了一种方法，将工业充能站的优势内置于充能核心中，并反转其极性。现在它会从你的物品中抽取电力来为法杖充能，不过代价相当高昂。此外，你还意识到需要穿上一整套电动盔甲才能启动法杖充能过程。
 
 emt.rsname.Inventory Charging Ring=物品栏充能指环
-emt.tag.Inventory Charging Ring=被动充电
+emt.tag.Inventory Charging Ring=被动充电器
 emt.text.Inventory Charging Ring=尽管其他奇术使只使用指环给符文护盾充能，但你觉得它们还有更好的应用。通过给凡俗指环注入能量源，你就能使用它对物品栏里的耗电物品进行充电。它的发电效率仅有32 EU/t，但这不正说明它还有提升的空间么。
 
-item.EMT.bauble.name=装备充电指环
-emt.rsname.Armor Charging Ring=装备充电指环
-emt.tag.Armor Charging Ring=或许能救你的命
+item.EMT.bauble.name=盔甲充能指环
+emt.rsname.Armor Charging Ring=盔甲充能指环
+emt.tag.Armor Charging Ring=被动保命装置
 emt.text.Armor Charging Ring=新指环低但稳定的充电率比预期的还要有用.当没有工具需要能量时它给护甲充电还是不错的.通过注入多一点的能量源和一点护甲你做到了.可惜的是,这个新的能量源没有增加充电效率,但不都是慢慢来的么.
 
-item.EMT.item.bauble.name=魔戒
-emt.rsname.The One Ring=魔戒
-emt.tag.The One Ring=在末日山的坑中所埋藏...
-emt.text.The One Ring=天下精灵铸三戒,地底矮人得七戒,寿定凡人持九戒,魔多妖境暗影伏,闇王坐拥至尊戒.至尊戒,驭众戒;至尊戒,寻众戒,魔戒至尊引众戒,禁锢众戒黑暗中,魔多妖境暗影伏.-J.R.R.Tolkien指环王题词.<BR>你梦想着从隐于众目,免于一切的攻击.你听说这个戒指在某处的遗迹中遗留着,时间流逝恒久不变...
+item.EMT.item.bauble.name=至尊魔戒
+emt.rsname.The One Ring=至尊魔戒
+emt.tag.The One Ring=铸于末日火山的熔岩深渊之中……
+emt.text.The One Ring=穹苍下，精灵众王得其三；石殿中，矮人诸侯得其七；尘世间，必死凡人得其九；魔多翳影，王座乌沉；魔多翳影，邪暗深处；统御余众，魔戒至尊；网罗余众，魔戒至尊；禁锢余众，魔戒至尊。——J.R.R. 托尔金《魔戒》扉页题词<BR>你梦想能从视线中消失，从而免疫一切攻击。你听闻这枚魔戒就静静躺在某处废墟之中，未被岁月改变……
 
-emt.rsname.Feather Wings=羽毛羽翼
-emt.tag.Feather Wings=在动漫里才会起效...
-emt.text.Feather Wings=把羽毛黏上硬纸板再做成翅膀的形状听着是个好主意.至少,你可以按住空格键在空中推动自己.虽然不是太明显但会起效.但在水下和下雨天使用翅膀听起来可不好.摔落伤害减免:25%.
+emt.rsname.Feather Wings=羽翼
+emt.tag.Feather Wings=这玩意儿只在动漫里管用……
+emt.text.Feather Wings=把羽毛用胶带粘在纸板上，再做成翅膀的形状，听上去是个不错的主意。至少按下空格键时，你能把自己往空中推一把。飞不高，但凑合能用。在水下或下雨时使用任何翅膀听起来都非常不妙。附带效果：25%摔落伤害减免。
 
 emt.rsname.Thaumium Reinforced Wings=奇金强化羽翼
-emt.tag.Thaumium Reinforced Wings=好多了
-emt.text.Thaumium Reinforced Wings=众所周知，奇金蕴含魔法。因此，用奇金来强化你的纸板翼听起来是个不错的主意。按下空格键时，你能向上推进得更高；按住空格键时，则可减缓下落速度。潜行则可以稳定的速度下降。附带：50%摔落伤害减免。
+emt.tag.Thaumium Reinforced Wings=已经好太多了
+emt.text.Thaumium Reinforced Wings=众所周知，奇金蕴含魔法。因此，用奇金来强化你的硬纸板翅膀听起来是个不错的主意。按下空格键时，你能向上推进得更高；按住空格键时，则可减缓下落速度。潜行则可以稳定的速度下降。附带：50%摔落伤害减免。
 
 emt.rsname.Nanosuit Wings=纳米羽翼
-emt.tag.Nanosuit Wings=纳米大法好!
-emt.text.Nanosuit Wings=将奇金所拥有的魔法与翅膀中的纳米技术相结合……似乎是合乎逻辑的选择。按住空格键时，你能把自己推向更高的地方，下落也会更慢。附带：75%摔落伤害减免。
+emt.tag.Nanosuit Wings=纳米技术来救场！
+emt.text.Nanosuit Wings=将奇金所拥有的魔法与羽翼中的纳米技术相结合……似乎是合乎逻辑的选择。按住空格键时，你能把自己推向更高的地方，下落也会更慢。附带：75%摔落伤害减免。
 
 emt.rsname.Quantum Wings=量子羽翼
-emt.tag.Quantum Wings=量子科技
-emt.text.Quantum Wings=在探索完纳米科技所有的可能性后,你决定做最后一搏,量子.你可以在空中再跳几格的高度,极好的防护,并且的下降的过程极大减缓了.然而,量子的不可预测又一次发生了.同时按住潜行键和空格键时你的下降会完全停止.你不知道为何会这样,但它就是这样.摔落伤害减免:100%.
+emt.tag.Quantum Wings=量子技术。
+emt.text.Quantum Wings=在探索了纳米技术的所有可能性后，你决定迈出最后一步：量子。你能把自己推高许多格，获得极好的防护，下落速度也会大幅减缓。然而，量子的不可预测性又一次发生了。同时按住空格键和潜行键时，你的下落会完全停止。你不知道为什么，但它确实有效。附带：100%跌落伤害减免。
 
 emt.rsname.Infused Quantum Armor=注魔量子胸甲
-emt.tag.Infused Quantum Armor=最后的一步...
-emt.text.Infused Quantum Armor=你已经无事可做,于是你决定做一些有用的东西.你的脑海中浮现出一个想法,在制作盔甲时可以把羽翼或者背包系在一起以保证你自己在飞行时的安全.持有羽翼或者背包时在潜行状态下右击可以将它们系在盔甲上.要将它们拿下来时只需要按住Shift + [卸下装备]键(详见[选项]-[控制]).
+emt.tag.Infused Quantum Armor=最后一步来了……
+emt.text.Infused Quantum Armor=你闲来无事，决定做点有用的事。你脑子里冒出一个想法：打造一套能固定羽翼或背包的护甲，让你在飞行时保护自己。手持羽翼或背包并潜行，即可把它们装到护甲上。要卸下它们，请按住Shift并按下“卸下装备”键（可在控制选项中查看绑定键位）。

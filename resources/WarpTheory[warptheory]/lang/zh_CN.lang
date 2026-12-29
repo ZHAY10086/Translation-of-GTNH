@@ -3,104 +3,104 @@
 itemGroup.warptheory.tab=扭曲理论
 
 # << chat item effects >>
-chat.warptheory.purgeminor=你感觉好些了
-chat.warptheory.purge=对此你有一种糟糕的预感...
-chat.warptheory.purgefail=没什么特别的事情发生
-chat.warptheory.purgefailed=它看起来没什么用
-chat.warptheory.addwarp=你恍觉什么奇怪的东西朝你蠕动而来...
-chat.warptheory.minorwarp=没什么反应.
+chat.warptheory.purgeminor=你感觉稍微好些了
+chat.warptheory.purge=你隐约觉得这事不太妙……
+chat.warptheory.purgefail=什么特别的事也没发生
+chat.warptheory.purgefailed=看来没起作用
+chat.warptheory.addwarp=感觉好像有什么诡异的东西钻进了你体内……
+chat.warptheory.minorwarp=没有任何反应
 chat.warptheory.averagewarp=试纸呈现出一种病态的颜色.
-chat.warptheory.majorwarp=试纸碎成了粉屑.
-chat.warptheory.deadlywarp=试纸燃烧起来.
+chat.warptheory.majorwarp=试纸化为齑粉
+chat.warptheory.deadlywarp=试纸燃起了火
 chat.warptheory.warpcounts=（%s永久扭曲，%s普通扭曲，%s临时扭曲）
-chat.warptheory.potionwarning.1=§c§l§n警告§r§c：饮用此药水将重置§l所有扭曲、研究、扫描物品以及已发现要素§r§c！
-chat.warptheory.potionwarning.2=如果你真的确定要重置所有内容，§c请继续保持饮用§l10秒§r§c。
+chat.warptheory.potionwarning.1=§c§l§n警告§r§c：饮用此药水将重置§l所有扭曲、研究、已扫描物品与已发现要素§r§c！
+chat.warptheory.potionwarning.2=§c如果你确信要重置一切，请继续饮用§l10秒§r§c。
 
 # << Item names >>
 item.warptheory.cleanserminor.name=污秽泪水
 item.warptheory.cleanser.name=纯净泪水
 item.warptheory.amulet.name=净化护身符
-item.warptheory.something.name=块状物
+item.warptheory.something.name=不明肉块
 item.warptheory.paper.name=奥术石蕊试纸
 item.warptheory.oblivionpotion.name=极乐遗忘药水
 
 # << entity names >>
 entity.WarpTheory.taintSheepSafe.name=腐化羊
 entity.WarpTheory.creeperFake.name=虚假苦力怕
-entity.WarpTheory.creeperPassive.name=友好苦力怕
-entity.WarpTheory.doppelganger.name=另一个自我
+entity.WarpTheory.creeperPassive.name=被动苦力怕
+entity.WarpTheory.doppelganger.name=二重身
 entity.WarpTheory.phantom.name=幻影
 
 # << tooltips >>
-tooltip.warptheory.cleanserminor=它缺了些什么...
-tooltip.warptheory.cleanser=咔咔作响
-tooltip.warptheory.amulet=祛除扭曲
-tooltip.warptheory.something=没准能吃...
+tooltip.warptheory.cleanserminor=好像少了点什么……
+tooltip.warptheory.cleanser=嘎嘣脆
+tooltip.warptheory.amulet=净化扭曲
+tooltip.warptheory.something=大概能吃……
 tooltip.warptheory.paper=对扭曲产生反应
 tooltip.warptheory.portableshower=洗掉你的污垢
-tooltip.warptheory.oblivionpotion=§c§l§n终极应急预案§r
+tooltip.warptheory.oblivionpotion=§c§l§n终极应急方案§r
 
 # << portable shower >>
-tc.research_name.warptheory.portableshower=便携式沐浴器
-tc.research_text.warptheory.portableshower=一种更世俗的方法来洗净思维
-research.warptheory.portableshower=你意识到,当你穿上你最喜欢的盔甲时,你仍然感到很疯狂.因此,你花了很长时间思考解决这个问题的方法……当你在摆弄你的SPA设施时,你突然灵光一现:“洗澡一时爽,一直洗澡一直爽!”.于是,你制作了这个简单的护身符,它会为你酿造神秘的SPA水,使用天然的源质以及从环境中汲取的一些Vis.
+tc.research_name.warptheory.portableshower=便携淋浴器
+tc.research_text.warptheory.portableshower=一种更凡俗的清醒头脑之法
+research.warptheory.portableshower=你意识到，即便穿着最喜爱的盔甲，自己依然觉得脑子发疯。于是你苦苦思索解决办法……在摆弄温泉时，你忽然灵光一现：“为什么不干脆一直泡着澡，让自己时刻保持清爽呢？”就这样，你造出了这枚简单的护身符。它会利用自然源质和环境中的些许Vis，为你调配奥术温泉水。
 
 # << hunk of something >>
-tc.research_name.warptheory.something=腐化梅
+tc.research_name.warptheory.something=不明肉块
 tc.research_text.warptheory.something=绝对不是什么令人愉快的东西
-research.warptheory.warpsomething=你无意之中发现如果把一些肉暴露在邪术能量中它们会变成别的玩意儿.额……什么事情都追究到底可不是好事.
+research.warptheory.warpsomething=你偶然发现，许多普通肉类一旦暴露在邪术能量下，就能被转化成别的东西。至于最终产物……最好还是别细看。
 
 # << Impure tear >>
 tc.research_name.warptheory.cleanserminor=污秽泪水
-tc.research_text.warptheory.cleanserminor=魔法药剂
-research.warptheory.warpcleanserminor=你为了处理扭曲已经花了太多时间,是时候尝试找到一种摆脱它的方法了.你决定尝试将发现的几种清洁类物品混合起来.<BR>你成功了,但它的效果基于百分比,所以你无法完全摆脱扭曲.但至少可以避免那些最严重的扭曲效果(人形自走凋灵刷怪笼,拆家冠军)(50扭曲时,生效几率为1%.150扭曲时,生效几率为100%)<BR>你怀疑如果有更好的材料,也许你能制作出更有效的版本.
+tc.research_text.warptheory.cleanserminor=似是而非的魔药
+research.warptheory.warpcleanserminor=你已经和扭曲打了够久的交道，是时候想办法摆脱它了。你决定试着把找到的一些净化类物品混在一起。<BR>你成功了，但它的药效只有在你积累了相当多扭曲时才会起作用，所以没法把扭曲彻底清除。不过至少能避开最糟的后果，不像鲍勃，招出了凋灵还把自家基地炸了。可怜的鲍勃。（需要50+扭曲才会生效，每次可移除5点扭曲）<BR>你怀疑要是有更好的材料，或许就能做出效果更完美的成品。
 
 # << pure tear >>
 tc.research_name.warptheory.cleanser=纯净泪水
-tc.research_text.warptheory.cleanser=魔法药剂
-research.warptheory.warpcleanser=通过融合幽魂眼泪治愈的特性,世界盐的魔力特性以及水晶的稳定特性,你发现一种祛除体内负面魔法能量的方法.<BR>但这种方法并非毫无代价,所有这些负面的魔法能量都汇集往某个地方.
+tc.research_text.warptheory.cleanser=魔法灵药
+research.warptheory.warpcleanser=通过将恶魂之泪的治愈特性、世界盐的魔法能量以及水晶的稳定特性相结合，你发现了一种能够彻底净化体内负面魔法能量的方法。<BR>不过这一过程并非毫无代价，毕竟这些能量总得有个去处。
 
 # << purification talisman >>
 tc.research_name.warptheory.amulet=净化护身符
-tc.research_text.warptheory.amulet=不仅仅是一个简单的幸运符
-research.warptheory.amulet=你已经找到一种处理纯净泪水的方式, 经过这种处理, 净化泪水的持续时间延长而且不会产生消化不良.<BR>通过简单地将两个泪水合成护身符并使其具有某种魔力, 一种能够持续吸收负面魔法能量并释放到环境中的护身符就做好了.
+tc.research_text.warptheory.amulet=可不只是简单的幸运符
+research.warptheory.amulet=你发现了一种可以将纯净泪水的净化之力随时间缓缓引导出来的方法，从而免去了直接吞服所带来的剧烈“消化不良”。<BR>只需将两滴纯净之泪嵌入护身符，再注入特定魔法，便能制成一件持续将负面魔法能量排散到环境中的饰品。
 
 # << litmus paper >>
 tc.research_name.warptheory.paper=奥术石蕊试纸
 tc.research_text.warptheory.paper=近乎科学
-research.warptheory.paper=你已经决定, 你需要更精确的东西来衡量你体内负面魔法能量的积累, 而不是统计你周围发生了什么扭曲反应.<BR>通过将世界盐与水之源质注入纸张中, 你制造出一种能精确读取你自己究竟暴露在多高的危险之中的试纸.
+research.warptheory.paper=你意识到，想要衡量体内负面魔法能量，光靠数自己身边发生了多少桩怪事显然不够精确。<BR>通过向纸中注入世界盐与水之精华，你制出了一种能够准确读出自己究竟身处何种险境的检测工具。
 
 # << Oblivion Potion >>
 tc.research_name.warptheory.oblivionpotion=极乐遗忘药水
-tc.research_text.warptheory.oblivionpotion=紧急时开启
-research.warptheory.oblivionpotion.1=知识或许是力量，但有人说无知便是福。若你发现自己陷入了真正的绝境，头脑因扭曲而负担过重，无法恢复，你便设计出了一套终极应急方案：极乐遗忘药水。<BR>饮用此药水后，你身上的扭曲将被彻底清除。然而，这份安宁会带来可怕的代价：你所有研究的知识、所有用奇术视镜扫描过的物品，以及发现的所有要素，都将被遗忘。
-research.warptheory.oblivionpotion.2=这种损失是绝对且不可逆转的。你将被迫从头开始你的求知之路。尽管可能存在更精妙的净化心灵的方法，但这种药水仍然是一种绝望但可靠的最后手段。
+tc.research_text.warptheory.oblivionpotion=紧急情况时拔塞服用
+research.warptheory.oblivionpotion.1=知识或许就是力量，但也有人说无知便是福。倘若你真的陷入死路，心智被扭曲压垮至无法挽回，你便备好了最后的应急手段：极乐遗忘药水。<BR>饮下这剂药剂后，你的扭曲将被彻底净化。然而这份安宁代价惨重：你所有研究知识、用奇术测量仪扫描过的每个物件，以及发现过的每一项要素，都将统统遗失。
+research.warptheory.oblivionpotion.2=这种损失是彻底且不可逆转的。你将被迫从最起点重新开始求知之路。或许存在更精细的净化心智之法，但这瓶药水仍是绝望却可靠的最后手段。
 
 # << chat warp effects >>
-chat.warptheory.bats=扑响声回荡在空气中...
-chat.warptheory.blink=你突然迷失了方向...
-chat.warptheory.poison=你的血管里仿佛流淌着火焰...
-chat.warptheory.nausea=你的胃开始疼痛...
-chat.warptheory.jump=你感到身体轻盈起来...
-chat.warptheory.blind=世界陷入黑暗当中...
-chat.warptheory.biomeDecay=你感到陷入了衰老...
-chat.warptheory.ears=你听到一阵耳鸣...
-chat.warptheory.biomeSwamp=你感到充满活力...
-chat.warptheory.tongue=你的舌头麻木了...
-chat.warptheory.friend=孤独感突然袭上心头...
-chat.warptheory.livestock=你觉得有一点饿了...
-chat.warptheory.wind=一阵怪风刮过...
-chat.warptheory.chests=一阵凉意顺着脊骨爬下...
-chat.warptheory.blood=你嗅到一阵内脏的腥味...
-chat.warptheory.acceleration=好像是很快的东西...
-chat.warptheory.lightning=你的头发根根竖立...
-chat.warptheory.fall=你猛然间觉得晕头转向...
-chat.warptheory.rain=你听到远处隆隆作响...
-chat.warptheory.wither=你感到惶恐而不知所措...
+chat.warptheory.bats=空气中回荡着振翅声……
+chat.warptheory.blink=你突然感到一阵晕头转向……
+chat.warptheory.poison=你的血管像着了火一样……
+chat.warptheory.nausea=你感到胃里翻江倒海……
+chat.warptheory.jump=你感觉身体轻了许多……
+chat.warptheory.blind=眼前的一切陷入黑暗……
+chat.warptheory.biomeDecay=你感觉自己苍老了许多……
+chat.warptheory.ears=你的耳朵开始嗡嗡作响……
+chat.warptheory.biomeSwamp=你感到精神焕发……
+chat.warptheory.tongue=你的舌头失去了知觉……
+chat.warptheory.friend=你感到有些孤单……
+chat.warptheory.livestock=你觉得肚子有些饿了……
+chat.warptheory.wind=一阵怪风骤然刮起……
+chat.warptheory.chests=一阵寒意顺着脊背爬下……
+chat.warptheory.blood=你闻到一股令人反胃的血腥味……
+chat.warptheory.acceleration=似乎有什么东西变快了……
+chat.warptheory.lightning=你的头发都竖了起来……
+chat.warptheory.fall=你突然感到一阵眩晕……
+chat.warptheory.rain=你听见远处传来隆隆声……
+chat.warptheory.wither=无尽的恐惧将你彻底吞没……
 
 # << GTNH new warp effects >>
 chat.warptheory.blazefireball=你感到喉咙阵阵灼痛
-chat.warptheory.coin=你的脚边发现有闪闪发亮的东西！
+chat.warptheory.coin=你瞥见脚边有个闪闪发光的东西！
 chat.warptheory.countdownbomb.10=10
 chat.warptheory.countdownbomb.9=9
 chat.warptheory.countdownbomb.8=8
@@ -111,42 +111,42 @@ chat.warptheory.countdownbomb.4=4
 chat.warptheory.countdownbomb.3=3
 chat.warptheory.countdownbomb.2=2
 chat.warptheory.countdownbomb.1=1
-chat.warptheory.countdownbomb.0=BOOM！
-chat.warptheory.doppelganger=你察觉到自己旁边...
-chat.warptheory.doppelganger.name=%s的幻影
-chat.warptheory.doppelganger.heal=你感觉另一个自己正在助你度过难关
-chat.warptheory.doppelganger.hurt=你感觉到自己的幻影在呐喊
-chat.warptheory.doppelganger.die=你感觉到自己的幻影消失了
-chat.warptheory.enderpearl=你咳出了一些奇怪的东西
-chat.warptheory.endermen=他们在这儿！快跑！
-chat.warptheory.firebats=扑响声回荡在空气中...
-chat.warptheory.insomnia=你感觉自己精神抖擞
-chat.warptheory.insomnia.wakeup=你无法入睡！
-chat.warptheory.junk=嘿，免费的东西！
-chat.warptheory.litmuspaper=在你耳边的声音低语着,"你应该需要这个"
-chat.warptheory.message.0=你好像听到了风妖的嚎叫...
-chat.warptheory.message.1=你记不起来之前要做什么了
-chat.warptheory.message.2=感觉身体被掏空
-chat.warptheory.message.3=你颤抖了一会儿
-chat.warptheory.message.4=你感觉很糟...
-chat.warptheory.message.5=你有点心不在焉
-chat.warptheory.message.6=你的余光好像看到了些什么
-chat.warptheory.message.7=黑暗的景象充斥着你的脑海
-chat.warptheory.message.8=该停下玩耍休息一下了
-chat.warptheory.biomeMushrooms=孢子和霉菌的气息充斥着你的鼻腔...
-chat.warptheory.obsidian=你的思维实质化
-chat.warptheory.pumpkin=你看起来阴森可怖...
-chat.warptheory.biomeSnow=你的吐息在寒冷的空气中凝结...
-chat.warptheory.wanddrain=你的法杖摸起来微微发热...
-chat.warptheory.witherpotion=你感觉非常糟糕...
+chat.warptheory.countdownbomb.0=BOOM!
+chat.warptheory.doppelganger=你感觉自己仿佛神智抽离……
+chat.warptheory.doppelganger.name=%s的二重身
+chat.warptheory.doppelganger.heal=你感觉到你的二重身正在助你一臂之力
+chat.warptheory.doppelganger.hurt=你感觉到你的二重身发出了一声痛呼
+chat.warptheory.doppelganger.die=你感觉到你的二重身渐渐消散了
+chat.warptheory.enderpearl=你咳出了什么奇怪的东西
+chat.warptheory.endermen=它们来了！快跑！
+chat.warptheory.firebats=空气中回荡着振翅声……
+chat.warptheory.insomnia=你感觉自己睡意全无
+chat.warptheory.insomnia.wakeup=你根本无法入睡！
+chat.warptheory.junk=嘿，白捡的玩意儿！
+chat.warptheory.litmuspaper=一个声音在你耳边低语：“看样子你正需要这个”
+chat.warptheory.message.0=你听见狂风正在呼啸……
+chat.warptheory.message.1=你一时间忘了自己刚才在做什么
+chat.warptheory.message.2=你感到精疲力竭
+chat.warptheory.message.3=你打了个寒颤
+chat.warptheory.message.4=你有一种不祥的预感……
+chat.warptheory.message.5=你莫名感到一阵莫名的心慌
+chat.warptheory.message.6=你仿佛用眼角余光瞥见了什么东西
+chat.warptheory.message.7=阴暗的幻象充斥着你的脑海
+chat.warptheory.message.8=或许是时候停下游戏、休息一会儿了？
+chat.warptheory.biomeMushrooms=孢子与霉菌的土腥味钻进了你的鼻孔……
+chat.warptheory.obsidian=你的思绪骤然凝固
+chat.warptheory.pumpkin=你觉得气氛阴森森的……
+chat.warptheory.biomeSnow=你呼出的气息在刺骨的寒气中凝结成霜……
+chat.warptheory.wanddrain=你的法杖感觉有点发烫……
+chat.warptheory.witherpotion=你感觉糟糕透顶……
 
 # << /warptheory command >>
-commands.warptheory.usage=/warptheory <event> [player]
-commands.warptheory.events=语法无效，可用事件为：%s
-commands.warptheory.additional=附加命令：print purge
-commands.warptheory.noeffects=没有激活的扭曲效果！
+commands.warptheory.usage=/warptheory <事件> [玩家]
+commands.warptheory.events=语法无效，可用的事件包括：%s
+commands.warptheory.additional=附加子命令：print purge
+commands.warptheory.noeffects=没有生效中的扭曲效果！
 commands.warptheory.purged=已清除%s！
-commands.warptheory.notfound=无法找到扭曲事件：%s
+commands.warptheory.notfound=找不到扭曲事件：%s
 commands.warptheory.triggered=已触发扭曲事件：%s
 
 # << Research stuff >>
