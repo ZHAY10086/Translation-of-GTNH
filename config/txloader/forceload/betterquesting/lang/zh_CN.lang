@@ -11080,7 +11080,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAEWg.desc=精制框架比浸渍框架还�
 
 # Quest: Alvearies
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEYw.name=蜂箱组
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEYw.desc=蜂箱组是蜂房的进阶版。 可自然增加蜜蜂的生产速度（以及通过蜂箱组框架支架添加多达六个框架的能力），并且还可以用组件赋予其他的能力。%n%n可以使用蜂箱组加热器或蜂箱组风扇来调节蜂箱组的内部温度，以适应需要更热或更冷气候的蜜蜂。%n%n除非对环境正欢欣鼓舞中，否则某些特定的蜜蜂将不会生产其特产。 想要满足这一点，你需要使环境的温度和湿度完全符合该蜜蜂的初始要求，即未培育强化过温度/湿度适应性时的要求。 某些蜜蜂还需要在蜂箱组下方有特定方块。%n%n也可以使用基因突变器来增加突变的机会，蜂箱组日光灯和挡雨方块允许蜜蜂分别在夜间和下雨期间工作，即使没有夜行和耐雨飞行性基因也没关系。 还可加入孵化室以使用多余的蜂王浆制造持续数代的公主蜂。%n%n[note]如果想要培育对蜂箱下方方块有特殊要求的蜜蜂，你需要将所需的方块放在底部正中，然后将蜂箱组当做普通蜂箱使用。%n%n译者注：对于需要提交大量物品的任务，提交站是不错的选择。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEYw.desc=蜂箱组是蜂房的进阶版。 可自然增加蜜蜂的生产速度（以及通过蜂箱组框架支架添加多达六个框架的能力），并且还可以用组件赋予其他的能力。%n%n可以使用蜂箱组加热器或蜂箱组风扇来调节蜂箱组的内部温度，以适应需要更热或更冷气候的蜜蜂。%n%n除非对环境正欢欣鼓舞中，否则某些特定的蜜蜂将不会生产其特产。 想要满足这一点，你需要使环境的温度和湿度完全符合该蜜蜂的初始要求，即未培育强化过温度/湿度适应性时的要求。 某些蜜蜂还需要在蜂箱组下方有特定方块。%n%n也可以使用基因突变器来增加突变的机会，蜂箱组照明器和防雨罩允许蜜蜂分别在夜间和下雨期间工作，即使没有夜行和耐雨飞行性基因也没关系。 还可加入孵化室以使用多余的蜂王浆制造持续数代的公主蜂。%n%n[note]如果想要培育对蜂箱下方方块有特殊要求的蜜蜂，你需要将所需的方块放在底部正中，然后将蜂箱组当做普通蜂箱使用。%n%n译者注：对于需要提交大量物品的任务，提交站是不错的选择。[/note]
 
 # Quest: Humid and Warm?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAF5w.name=潮湿而温暖？
@@ -11140,7 +11140,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIKw.desc=这些蜂箱组的基础升级�
 
 # Quest: Busy Bees Buzzing Boldly
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAILA.name=忙碌的蜜蜂尽情嗡鸣
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAILA.desc=这些升级通过使蜜蜂保持工作（不因环境因素停止工作），极大地提升你的生产效率。%n%n挡雨方块-可在雨中工作%n蜂箱组日光灯-为没有夜行性的蜜蜂提供光照%n蜂箱组加热器-将平均温度提高30%%（需要能量）%n蜂箱组风扇-将平均温度降低20%%（需要能量）%n蜂箱组保湿器-有两种模式，水和熔岩%n熔岩-温度提高10%%，湿度降低20%%%n水-温度降低10%%，湿度提高20%%%n%n很遗憾，暂时没有升级可以让这些蜜蜂喜欢穴居环境……
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAILA.desc=这些升级通过使蜜蜂保持工作（不因环境因素停止工作），极大地提升你的生产效率。%n%n防雨罩-可在雨中工作%n蜂箱组照明器-为没有夜行性的蜜蜂提供光照%n蜂箱组加热器-将平均温度提高30%%（需要能量）%n蜂箱组风扇-将平均温度降低20%%（需要能量）%n蜂箱组保湿器-有两种模式，水和熔岩%n熔岩-温度提高10%%，湿度降低20%%%n水-温度降低10%%，湿度提高20%%%n%n很遗憾，暂时没有升级可以让这些蜜蜂喜欢穴居环境……
 
 # Quest: A Stim a Day Keeps the Doctor Awake
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAILQ.name=一天一刺激，医生找上门
@@ -11500,8 +11500,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAI9A.name=灰烬蜂
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI9A.desc=制造灰烬的蜜蜂？正常人会需要这种东西？不过至少你可以从它们那里获取“活动范围大”的基因。你需要去下界转转，由黏土蜂和煤蜂杂交培育而来。
 
 # Quest: Fruity bees
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIaQ.name=水果蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIaQ.desc=水果蜂将会让你的林业树更快地结出果实。由甜美蜂和兴旺蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIaQ.name=果香蜂
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIaQ.desc=果香蜂将会让你的林业树更快地结出果实。由甜美蜂和兴旺蜂杂交培育而来。
 
 # Quest: Sweetened
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIag.name=甜美蜂
@@ -11509,7 +11509,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIag.desc=甜美蜂可以为你产糖。�
 
 # Quest: Thriving
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIaw.name=兴旺蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIaw.desc=兴旺蜂没啥用，但它是培育出水果蜂的必要步骤。由生长蜂和不倦蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIaw.desc=兴旺蜂没啥用，但它是培育出果香蜂的必要步骤。由生长蜂和不倦蜂杂交培育而来。
 
 # Quest: Diligent
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIbA.name=勤奋蜂
@@ -11521,7 +11521,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIbQ.desc=不倦蜂是两条培育线的�
 
 # Quest: Growing
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIbg.name=生长蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIbg.desc=生长蜂是水果蜂培育线的开端。由森林蜂和勤奋蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIbg.desc=生长蜂是果香蜂培育线的开端。由森林蜂和勤奋蜂杂交培育而来。
 
 # Quest: Copper
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIcg.name=铜蜂
