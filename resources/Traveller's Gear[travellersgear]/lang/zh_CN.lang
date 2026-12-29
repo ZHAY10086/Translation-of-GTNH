@@ -7,7 +7,7 @@ item.TravellersGear.simpleGear.pauldrons.name=肩铠
 item.TravellersGear.simpleGear.vambraces.name=臂铠
 item.TravellersGear.simpleGear.title.name=头衔卷轴
 # -- Blocks -- 
-tile.TravellersGear.armorstand.name=衣架
+tile.TravellersGear.armorstand.name=盔甲架
 
 #-- GUI --
 TG.guitext.equipment=装备界面

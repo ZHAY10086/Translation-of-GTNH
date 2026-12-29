@@ -695,7 +695,7 @@ item.for.foresterBag.name=林业员背包
 item.for.foresterBagT2.name=林业员编织背包
 
 item.for.frameImpregnated.name=浸渍框架
-item.for.frameProven.name=标定框架
+item.for.frameProven.name=精制框架
 item.for.frameUntreated.name=未处理框架
 
 for.frame.tooltip.durability=耐久：
@@ -1510,7 +1510,7 @@ tile.for.fencesFireproof.name=栅栏（抗燃）
 tile.for.fireproof=抗燃%s
 
 item.for.grafter.name=剪枝器
-item.for.grafterProven.name=标定剪枝器
+item.for.grafterProven.name=精制剪枝器
 
 tile.for.arboriculture.name=林业员箱子
 tile.for.arboriculture.0.name=林业员箱子

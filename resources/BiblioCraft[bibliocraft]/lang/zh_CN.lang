@@ -33,7 +33,7 @@ gui.recipe.wrong=错误.未找到可用合成手册.
 gui.clock.pulse=脉冲
 gui.clock.solid=持续信号
 
-jds.tileentityarmorstand=衣架
+jds.tileentityarmorstand=盔甲架
 jds.tileentitybookcase=书架
 jds.teclipboard=写字板
 jds.tileentitycookiejar=曲奇罐
@@ -401,7 +401,7 @@ gui.typesetting.enableDiscard=放弃
 
 
 // Gui stuff
-gui.armorstand=衣架
+gui.armorstand=盔甲架
 gui.bookcase=书架
 gui.cookiejar=曲奇罐
 gui.shelf=架子
@@ -452,7 +452,7 @@ CookieJar.name=曲奇罐
 MarkerPole.name=标杆
 tile.BiblioType.name=排版台
 tile.BiblioPress.name=拓印机
-tile.BiblioArmorStand.name=衣架
+tile.BiblioArmorStand.name=盔甲架
 OakBookcase.name=橡木书架
 SpruceBookcase.name=云杉木书架
 BirchBookcase.name=白桦木书架

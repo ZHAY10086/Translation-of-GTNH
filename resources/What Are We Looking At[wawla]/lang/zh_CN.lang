@@ -291,7 +291,7 @@ description.enchantment.wg.invisibleGear=此魔咒的第一级可在玩家隐身
 description.enchantment.wg.rideProtect=当有东西跳到你头上的时候移动会变得困难.将此魔咒赋予你的头盔就能解决这个问题.每个试图跳到你头上的家伙都会被甩下来并受到伤害.
 description.enchantment.wg.soulbound=附有灵魂绑定魔咒的物品/工具/装备在玩家死亡后仍然留在物品栏中,不会掉落.
 description.enchantment.wg.stealth=将此魔咒赋予你的靴子或护腿,在蹲下时有几率不被发现.这个几率每级提升10%,但如果你在目标的视野内,此几率会减少10%.一旦被发现,将通知半径5格内的所有敌人.
-description.enchantment.wg.unveiling=此魔咒可赋予揭示护目镜或其他具有相同功能的头部装备. 装备带有揭示魔咒的物品时,你可以看到处于隐身状态的生物.此外,可使他人的幻影魔咒无效,而幽灵斗篷的使用者会更加显眼.
+description.enchantment.wg.unveiling=该魔咒可应用于揭示护目镜或其他具备相同功能的头部装备。佩戴附有此魔咒的物品时，你将能看见拥有隐身增益效果的生物。此外，他人身上的半透明魔咒将对你失效，而灵体斗篷穿戴者的身形也会更加清晰地显现出来。
 
 #Thaumic Exploration Enchantments
 description.enchantment.binding=I级束缚魔咒可以使被攻击的生物获得几秒缓慢buff. 而II级魔咒不仅可以阻止末影人的瞬移而且还可以暂时阻止苦力怕的自爆几秒.

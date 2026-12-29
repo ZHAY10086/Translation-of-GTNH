@@ -346,9 +346,9 @@ boss房大门
 <ItemLink id="Thaumcraft:ItemPrimalCrusher" showIcon="left" />整合撼地之锹、炽心之镐和虚空金属工具的能力,可在 **3×3** 范围内挖掘土石,并有机会从符合转化条件的矿石中取得原生矿簇.<br>
 它能自行恢复耐久,适合大范围挖掘,也具有战斗用途.
 
-**元始手套与附属设备**
+**元始护手与附属设备**
 
-巫术学的<ItemLink id="WitchingGadgets:item.WG_PrimordialGlove" showIcon="left" />能够容纳节点,并利用节点为镶嵌的蕴魔宝石补充能量.其插槽会稳定宝石,使用后通过回充继续利用宝石能力.
+巫术学的<ItemLink id="WitchingGadgets:item.WG_PrimordialGlove" showIcon="left" />能够容纳节点,并利用节点为镶嵌的注魔宝石补充能量.其插槽会稳定宝石,使用后通过回充继续利用宝石能力.
 
 珍珠还参与高级指环、元始装备,以及奇术疆界、污秽魔法等附属内容.<br>
 不同路线会消耗相当多的源质和高级材料,持续取得珍珠之后可以分别发展生产设备、工具与防护.
@@ -392,7 +392,7 @@ GTNH 还提供了<ItemLink id="dreamcraft:PrimordialPearlFragment" showIcon="lef
 完成**珍珠焕活(Pearl Revitalization)**研究后,可以通过注魔将它恢复为元始珍珠.
 
 焕活配方使用六种元始要素的魔晶各一个,再加入<ItemLink id="Thaumcraft:blockCrystal:6" showIcon="left" />,消耗**六种元始源质各 64 点**和**魔力源质 384 点**,不稳定度为 **10**.<br>
-制造元始手套、武器与护甲时,可以将这些留下的珍珠纳入后续供料.
+制造元始护手、武器与护甲时,可以将这些留下的珍珠纳入后续供料.
 
 **极元始珍珠**
 

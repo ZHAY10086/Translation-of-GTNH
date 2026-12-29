@@ -5962,15 +5962,15 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIDQ.desc=啊哈，这个更棒！  有�
 
 # Quest: Working While Flying?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIDg.name=飞行时工作？ 
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIDg.desc=有了这些设备，你现在可以在不被减速的情况下同时飞行和工作了。  你可以在奇术秘典的巫师宝具章节找到它们。你需要一些迅捷药水。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIDg.desc=有了这些设备，你现在可以在不被减速的情况下同时飞行和工作了。  你可以在奇术秘典的巫术巧具章节找到它们。你需要一些迅捷药水。
 
 # Quest: Long Distance Power Delivery
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIDw.name=长距离能量输送
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIDw.desc=没有法师愿意被短暂的飞行时间所限制。借助这座来自自动化魔法学派的尖塔，你可以将魔法能量直接传输到你的飞行束具上。若要获得正确的奇金块，将9个奇金锭压缩成GT奇金块，然后对该方块进行凿刻以得到正确的类型。%n%n这座多方块结构需要Centi-Vis才能运行。你可以使用2-6个奇术静力柱，额外的柱子用于扩展范围。为其提供Aer Centi-Vis即可运作，它还会接受Potentia源质并将其传输给飞行者。该结构还会接受Aer和Volatus源质，分别用于提升传输范围与传输速率。右键点击控制器的各个侧面，可以设定每一面接受哪种类型的源质。
 
 # Quest: Flying Like a Eag - I Mean Raven
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIEg.name=像鹰……我是说乌鸦一样飞
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIEg.desc=这个斗篷是滑翔翼不错的替代品。在巫师宝具章节中还有许多有趣的物品值得一看。%n%n如果你想为“gliding（滑翔）”绑定快捷键 - 在控制中配置“用于激活某些穿戴物品的快捷键”（Hotkey for activating some worn items）。%n%n[warn]不建议在空间站使用！[/warn]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIEg.name=像鹰……我是说渡鸦一样飞
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIEg.desc=这个斗篷是滑翔翼不错的替代品。在巫术巧具章节中还有许多有趣的物品值得一看。%n%n如果你想为“gliding（滑翔）”绑定快捷键 - 在控制中配置“用于激活某些穿戴物品的快捷键”（Hotkey for activating some worn items）。%n%n[warn]不建议在空间站使用！[/warn]
 
 # Quest: 'Easy' Teleportation
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJnQ.name=‘简便’传送
@@ -11068,15 +11068,15 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAEVw.desc=只能存储蜜蜂的箱子。 
 
 # Quest: Frames
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEWA.name=框架
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEWA.desc=未处理框架是最简单的框架。 你不能在简易蜂房使用它们，只能用于蜂箱或蜂箱组。 它们还可用于合成蜂箱。%n%n将框架安装在蜂箱中，它们可以提高蜜蜂的各项属性。 每个未处理框架都将使蜜蜂的产量翻倍。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEWA.desc=未处理框架是最简单的框架。 你不能在简易蜂房使用它们，只能用于蜂箱或蜂箱组。 你需要它们来合成简易蜂房。%n%n它们会提升蜜蜂的工作表现。每个未处理框架都会使蜜蜂的产出效率翻倍。
 
 # Quest: Impregnated Frames
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEWQ.name=浸渍框架
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEWQ.desc=浸渍框架比未处理框架更好，每一个浸渍框架都可以使蜜蜂的产量翻倍。%n相比未处理框架来说浸渍框架拥有更高的耐久，但是比标定框架的耐久要低一些。 
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEWQ.desc=浸渍框架比未处理框架还要好。%n每个框架都会让蜜蜂的产出翻倍。它的耐久度高于未处理框架，但低于精制框架。
 
 # Quest: Production Frames
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEWg.name=标定框架（生产框架）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEWg.desc=标定框架比浸渍框架还要好。%n每个标定框架可提高一倍的产量。经过验证在三种林业原版框架中（未处理、浸渍和标定）标定框架是最经久耐用的！%n%n你可以制作它们或从村民那里购买。如果你找不到养蜂员村民，还有几个其他选择。治疗一个僵尸村民、在村庄中添加门来让村民们自己增加人口、或是用丘比特的弓和箭……%n%n魔法框架相关：%n魔法蜜蜂的所有框架都以魔法框架为核心。同时魔法框架本身也有特殊功能-打破最大产量提升。普通框架无法达到16倍以上的产量（4框架），但有了魔法框架，这个最大值可以继续提升-不过有一点需要注意，超过16倍的产量会让你的蜜蜂超负荷工作，有一定几率退化成卑贱种。这种退化可能发生在任何蜜蜂工作周期，不止是蜜蜂死亡时。降低基因衰退的框架可以降低发生这种情况的几率。%n%n当然，具有悠长的寿命，高产的基因，蜂拥而至和巨量的框架，你可能认为这是值得的。%n%n请注意，普通产物的生产上限为200%%，而特殊产物的生产上限为100%%.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEWg.name=精制框架（生产框架）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEWg.desc=精制框架比浸渍框架还要好。%n每个精制框架可提高一倍的产量。经过验证在三种林业原版框架中（未处理、浸渍和精制）精制框架是最经久耐用的！%n%n你可以制作它们或从村民那里购买。如果你找不到养蜂员村民，还有几个其他选择。治疗一个僵尸村民、在村庄中添加门来让村民们自己增加人口、或是用丘比特的弓和箭……%n%n魔法框架相关：%n魔法蜜蜂的所有框架都以魔法框架为核心。同时魔法框架本身也有特殊功能-打破最大产量提升。普通框架无法达到16倍以上的产量（4框架），但有了魔法框架，这个最大值可以继续提升-不过有一点需要注意，超过16倍的产量会让你的蜜蜂超负荷工作，有一定几率退化成卑贱种。这种退化可能发生在任何蜜蜂工作周期，不止是蜜蜂死亡时。降低基因衰退的框架可以降低发生这种情况的几率。%n%n当然，具有悠长的寿命，高产的基因，蜂拥而至和巨量的框架，你可能认为这是值得的。%n%n请注意，普通产物的生产上限为200%%，而特殊产物的生产上限为100%%.
 
 # Quest: Alvearies
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEYw.name=蜂箱组
@@ -11128,7 +11128,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIKA.desc=恒温箱是一种通用生产�
 
 # Quest: Bees By the Millions
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIKQ.name=百万蜜蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIKQ.desc=如果你想要终极的蜜蜂生产速度，工业蜂箱是唯一的道路。  工业蜂箱中类似框架的升级是不会损坏的。 产量升级可以叠加最多8个。还有许多环境模拟类的升级、基因寿命类升级、授粉升级之类的，还有最关键的自动化升级-工业化量产的关键。%n%n现在工业蜂箱是GT机器。它最高可以接受UV电压，最大4A电流，但是基础功率只有37EU/t.你不再需要世界加速器了，并且工业蜂箱只有一个电压等级，所以也不存在超频。但是有全新的，作用类似于世界加速器的§o速度升级§r，可以直接放入机器中。你会用得上它们的，它们可以大幅提升速度--同时也会大幅增加能耗。最后一级的速度升级也会提升产量。%n%n不过我想不该唠叨太多，去做一个，自己琢磨吧。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIKQ.desc=如果你想要终极的蜜蜂生产速度，工业蜂箱是唯一的道路。  工业蜂箱中类似框架的升级是不会损坏的。 产量升级可以叠加最多8个。还有许多环境模拟类的升级、基因寿命类升级、授粉升级之类的，还有最关键的自动化升级-工业化量产的关键。%n%n工业蜂箱现在是GT机器。它最高可以接受UV电压，最大4A电流，但是基础功率只有37 EU/t.你不再需要世界加速器了，并且工业蜂箱只有一个电压等级，所以也不存在超频。但是有全新的，作用类似于世界加速器的§o速度升级§r，可以直接放入机器中。你会用得上它们的，它们可以大幅提升速度--同时也会大幅增加能耗。最后一级的速度升级也会提升产量。%n%n不过我想不该唠叨太多，去做一个，自己琢磨吧。
 
 # Quest: Fastest Way to Get There
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIKg.name=最快突变
@@ -11389,7 +11389,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAEXg.desc=用寻常蜂和田野蜂杂交�
 
 # Quest: Dripping Combs
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEXw.name=淌蜜蜂窝
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEXw.desc=你的高尚蜂生产了一些淌蜜蜂窝。这可是获得蜂蜜的好来源。%n如果你有一个魔法脑子，你可以多准备一些，为了以后制作标定框架主要的蜂蜜汁来备一些货！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEXw.desc=你的高尚蜂生产了一些淌蜜蜂窝。这可是获得蜂蜜的好来源。%n如果你有一个魔法脑子，你可以多准备一些，为了以后制作精制框架主要的蜂蜜汁来备一些货！
 
 # Quest: Breed some majestic bees
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEYA.name=培育一些庄严蜂
@@ -11401,7 +11401,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAEYQ.desc=杂交高尚蜂和庄严蜂可�
 
 # Quest: Royal Jelly
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEYg.name=蜂王浆
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEYg.desc=蜂王浆，蜜蜂巢中培育幼虫的青年工蜂咽头腺的分泌物，是蜂王以及幼虫的食物，它只能由帝皇蜂生产。它的产量可以被标定框架之类的框架提升，但灵魂框架是个例外。蜂王浆可以用来制作一种叫做仙馔蜜酒的美食，吃掉它可以补充8点饥饿值（4个鸡腿图标）并给予玩家40秒的生命回复。蜂王浆也可以用来制作飘香镶板，后者是制作蜂箱组的必要组件。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEYg.desc=蜂王浆，蜜蜂巢中培育幼虫的青年工蜂咽头腺的分泌物，是蜂王以及幼虫的食物，它只能由帝皇蜂生产。它的产量可以被精制框架之类的框架提升，但灵魂框架是个例外。蜂王浆可以用来制作一种叫做仙馔蜜酒的美食，吃掉它可以补充8点饥饿值（4个鸡腿图标）并给予玩家40秒的生命回复。蜂王浆也可以用来制作飘香镶板，后者是制作蜂箱组的必要组件。
 
 # Quest: Aromatic Lump
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI0g.name=芬芳团块
@@ -12351,7 +12351,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADbw.desc=有了新的可存储50单位vi
 
 # Quest: Magic Feather
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAELg.name=魔法羽毛
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAELg.desc=想要知道自己所处的位置，以及§o想要§r去的地方，你需要制作一张地图。 这是一个充满魔力的地方，所以需要的是魔法地图！ 它的主要部分就是魔法地图核心。%n%n首先，去搞点乌鸦的羽毛，杀死暮色森林里的乌鸦就能拿到。它们经常在黑曜石柱边出没。%n%n然后你需要一点火炬浆果（通常在地下）和荧石粉。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAELg.desc=想要知道自己所处的位置，以及§o想要§r去的地方，你需要制作一张地图。 这是一个充满魔力的地方，所以需要的是魔法地图！ 它的主要部分就是魔法地图核心。%n%n首先，去搞点渡鸦的羽毛，杀死暮色森林里的渡鸦就能拿到。它们经常在黑曜石柱边出没。%n%n然后你需要一点火炬浆果（通常在地下）和荧石粉。
 
 # Quest: Magic Map
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAELw.name=魔法地图
@@ -12467,7 +12467,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAICw.desc=骑士金属锭是从地精骑�
 
 # Quest: Clothes Make the Magical Man or Woman
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIEQ.name=人靠衣装……巫师也一样
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIEQ.desc=巫师宝具（Witching-Gadgets）的纺车会解锁一些有用的材料与物品。希望没有讨厌的侏儒妖（格林童话中可以将稻草纺成金子的侏儒妖）。  确认你做的是巫师宝具的纺车而不是巫术的转轮。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIEQ.desc=巫术巧具（Witching-Gadgets）的纺车会解锁一些有用的材料与物品。希望没有讨厌的侏儒妖（格林童话中可以将稻草纺成金子的侏儒妖）。  确认你做的是巫术巧具的纺车而不是巫术的转轮。
 
 # Quest: Everything Fuzzy? Try Some Lenses
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIEw.name=一切都很模糊？试试镜片吧
@@ -14305,7 +14305,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALEw.name=杀戮时刻（森林兔）
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALEw.desc=哦，这只小兔子多么可爱啊。  砰！ .... 死了？
 
 # Quest: Time to Kill (Raven)
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALFA.name=杀戮时刻（乌鸦）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALFA.name=杀戮时刻（渡鸦）
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALFA.desc=阿布拉卡达布拉 。。。 把你的黑色羽毛给我。
 
 # Quest: Time to Kill (Penguin)
@@ -14841,7 +14841,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJaA.desc=现在你有了MV电路板和�
 
 # Quest: Bringing the Biome to You
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJbw.name=我不去就山，让山来就我
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJbw.desc=你也许找不到适合你的农作物或蜜蜂的沼泽或热带森林，也有可能是离得太远很不方便，你的还可能位于较冷的气候下，不得不经常面对狼群。 别急着打包所有东西，搬到其他地方，何不试试改变生物群系呢？ 在这个整合包中有几种不同的方法可以做到：%n%n§§§r§l使用巫师宝具（Witching-Gadgets）中的奥术群系转化器§r%n-需要EV电路板、钨钢、三阶火箭%n-还需要注魔、虚空金属（足够的扭曲）、提供CV的充能节点、大量源质%n-半径16格%n-只能把生物群系更改为几种特定原版或奇术工艺的生物群系%n-有点慢%n%n§l使用血魔法（Blood-Magic）的盖亚仪式（Ritual-of-Gaia's-Transformation）§r%n-需要虚空金属、注魔、钨钢%n-需要深入研究血魔法（以及随之而来的扭曲）%n-需要1,000,000 LP、导师鲜血宝珠、4阶祭坛和［觉醒］激活水晶%n-半径10格，可用血石砖（任意类型）精确指定%n-无法指定生物群系，你只能在0.0到2.0的范围内修改温度/湿度，然后听天由命%n-由于范围有限以及范围重叠等问题，某些生物群系无法出现%n-通过主仪式石周围8个基座上的物品来调节温度/湿度%n-需要重新登录才能看到改变%n-文字与解释都很少%n-速度快%n%n§l使用巫术（Witchery）的季节变迁药水§r%n-小范围，范围与药水等级有关（强度等级而不是喷溅等级）%n-可以明确指定生物群系%n-需使用复杂的定制酿造系统制作%n-可以添加不同的成分以改变药水的范围%n-最小修改一个方块%n-最大为半径3格的圆%n-立即生效（你使用后）%n%n§l使用巫术的季节变迁仪式§r%n-需要不锈钢、宏伟之木权杖或更好的法杖来制造巫术的蒸馏器%n-你必须搓一堆巫术配套设备%n-只要完成一次，以后就简单了%n-超大范围，16/32/48格半径的圆%n-可以明确指定生物群系%n-有时在特定的区块中会失败%n-速度很快%n%n如果你想知道巫术的相关教程，请查看“替代魔法”任务栏。%n%n注意：IC2和星系（Galacticraft）的地形转换（改造）机只能改变地表，无法改变生物群系。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJbw.desc=你也许找不到适合你的农作物或蜜蜂的沼泽或热带森林，也有可能是离得太远很不方便，你的还可能位于较冷的气候下，不得不经常面对狼群。 别急着打包所有东西，搬到其他地方，何不试试改变生物群系呢？ 在这个整合包中有几种不同的方法可以做到：%n%n§§§r§l使用巫术巧具（Witching-Gadgets）中的奥术群系转化器§r%n-需要EV电路板、钨钢、三阶火箭%n-还需要注魔、虚空金属（足够的扭曲）、提供CV的充能节点、大量源质%n-半径16格%n-只能把生物群系更改为几种特定原版或奇术工艺的生物群系%n-有点慢%n%n§l使用血魔法（Blood-Magic）的盖亚仪式（Ritual-of-Gaia's-Transformation）§r%n-需要虚空金属、注魔、钨钢%n-需要深入研究血魔法（以及随之而来的扭曲）%n-需要1,000,000 LP、导师鲜血宝珠、4阶祭坛和［觉醒］激活水晶%n-半径10格，可用血石砖（任意类型）精确指定%n-无法指定生物群系，你只能在0.0到2.0的范围内修改温度/湿度，然后听天由命%n-由于范围有限以及范围重叠等问题，某些生物群系无法出现%n-通过主仪式石周围8个基座上的物品来调节温度/湿度%n-需要重新登录才能看到改变%n-文字与解释都很少%n-速度快%n%n§l使用巫术（Witchery）的季节变迁药水§r%n-小范围，范围与药水等级有关（强度等级而不是喷溅等级）%n-可以明确指定生物群系%n-需使用复杂的定制酿造系统制作%n-可以添加不同的成分以改变药水的范围%n-最小修改一个方块%n-最大为半径3格的圆%n-立即生效（你使用后）%n%n§l使用巫术的季节变迁仪式§r%n-需要不锈钢、宏伟之木权杖或更好的法杖来制造巫术的蒸馏器%n-你必须搓一堆巫术配套设备%n-只要完成一次，以后就简单了%n-超大范围，16/32/48格半径的圆%n-可以明确指定生物群系%n-有时在特定的区块中会失败%n-速度很快%n%n如果你想知道巫术的相关教程，请查看“替代魔法”任务栏。%n%n注意：IC2和星系（Galacticraft）的地形转换（改造）机只能改变地表，无法改变生物群系。
 
 # Quest: Unlimited LP
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJlw.name=§4§l§n无限的LP

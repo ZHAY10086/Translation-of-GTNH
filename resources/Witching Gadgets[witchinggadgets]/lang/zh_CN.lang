@@ -1,9 +1,9 @@
 # -- Blocks --
 tile.WG_WallMirror.name=墙上的魔镜
-tile.WG_VoidWalkway.name=虚空走道
+tile.WG_VoidWalkway.name=虚空步道
 tile.WG_StoneDevice.name=石制设备
 tile.WG_StoneDevice.etherealWall.name=空灵墙
-tile.WG_StoneDevice.magicTileLock.name=奇异之锁
+tile.WG_StoneDevice.magicTileLock.name=魔法锁
 tile.WG_StoneDevice.obsidianPlate.name=黑曜石板
 tile.WG_StoneDevice.obsidianDecoration0.name=黑曜石符文
 tile.WG_StoneDevice.obsidianDecoration1.name=黑曜石符文
@@ -15,10 +15,10 @@ tile.WG_StoneDevice.blastFurnace.name=炼狱高炉
 tile.WG_WoodenDevice.name=木制设备
 tile.WG_WoodenDevice.spinningWheel.name=纺车
 tile.WG_WoodenDevice.loom.name=织机
-tile.WG_WoodenDevice.snowGen.name=奇术造雪机
+tile.WG_WoodenDevice.snowGen.name=奇术雪球机
 tile.WG_WoodenDevice.iceGen.name=奇术制冰机
 tile.WG_WoodenDevice.cobbleGen.name=奇术造石机
-tile.WG_WoodenDevice.armorStand.name=衣架
+tile.WG_WoodenDevice.armorStand.name=盔甲架
 tile.WG_WoodenDevice.cuttingTable.name=切割台
 tile.WG_WoodenDevice.saunaStove.name=奇术桑拿炉
 tile.WG_WoodenDevice.labelLibrary.name=要素标记库
@@ -28,9 +28,9 @@ tile.WG_MetalDevice.essentiaPump.name=源质泵
 tile.WG_MetalDevice.voidmetalBlock.name=虚空金属块
 tile.WG_MetalDevice.terraformer.name=奥术群系转化器
 tile.WG_MetalDevice.tfFocusPlains.name=群系核心：平原
-tile.WG_MetalDevice.tfFocusColdTaiga.name=群系核心：冻原
+tile.WG_MetalDevice.tfFocusColdTaiga.name=群系核心：积雪针叶林
 tile.WG_MetalDevice.tfFocusDesert.name=群系核心：沙漠
-tile.WG_MetalDevice.tfFocusJungle.name=群系核心：雨林
+tile.WG_MetalDevice.tfFocusJungle.name=群系核心：丛林
 tile.WG_MetalDevice.tfFocusHell.name=群系核心：地狱
 tile.WG_MetalDevice.tfFocusTaint.name=群系核心：腐化之地
 tile.WG_MetalDevice.tfFocusMushroom.name=群系核心：蘑菇岛
@@ -44,7 +44,7 @@ tile.WG_CustomAir.name=微光
 
 #
 # -- Items --
-item.WG_Material.name=原料
+item.WG_Material.name=材料
 item.WG_Material.threadSimple.name=纱线
 item.WG_Material.threadGold.name=金丝线
 item.WG_Material.threadThaumium.name=奇金丝线
@@ -53,28 +53,28 @@ item.WG_Material.clothGolden.name=黄金布匹
 item.WG_Material.clothBewitched.name=秘法布匹
 item.WG_Material.wolfPelt.name=狼皮
 item.WG_Material.calculator.name=奥术算盘
-item.WG_Material.cuttingTools.name=宝石切刀
-item.WG_Material.photoPlate.name=成像底片
-item.WG_Material.developedPhoto.name=成像洗片
+item.WG_Material.cuttingTools.name=宝石切割工具
+item.WG_Material.photoPlate.name=映象底板
+item.WG_Material.developedPhoto.name=显影映象
 item.WG_Material.clusterAluminum.name=铝矿簇
 item.WG_Material.clusterCobalt.name=钴矿簇
 item.WG_Material.clusterArdite.name=阿迪特矿簇
 item.WG_Material.clusterNickel.name=镍矿簇
 item.WG_Material.clusterFZDarkIron.name=玄铁矿簇
 item.WG_Material.guidingString.name=引路线卷
-item.WG_Material.powerlessPearl.name=黯影珍珠
+item.WG_Material.powerlessPearl.name=失能珍珠
 item.WG_Material.gemstoneDust.name=宝石粉
 
 item.WG_Cluster.name=原生%1$s矿簇
 
-item.WG_Bag.name=口袋
+item.WG_Bag.name=袋子
 item.WG_Bag.normal.name=魔术袋
 item.WG_Bag.void.name=虚空链接袋
 item.WG_Bag.ender.name=末影链接袋
 item.WG_Bag.hungry.name=饕餮口袋
 
 item.WG_ThaumiumShears.name=奇金剪刀
-item.WG_MagicFood.name=奇术食物
+item.WG_MagicFood.name=魔法食物
 item.WG_MagicFood.sweetwart.name=糖渍下界疣
 item.WG_MagicFood.nethercake.name=下界蛋糕
 item.WG_MagicFood.brainjerky.name=僵脑肉干
@@ -85,15 +85,15 @@ item.WG_AdvancedScribingTools.name=发光抄写工具
 
 item.WG_Cloak.name=斗篷
 item.WG_Cloak.standard.name=斗篷
-item.WG_Cloak.storage.name=奇术斗篷
-item.WG_Cloak.raven.name=乌鸦斗篷
-item.WG_Cloak.spectral.name=幽灵斗篷
+item.WG_Cloak.storage.name=大口袋斗篷
+item.WG_Cloak.raven.name=渡鸦斗篷
+item.WG_Cloak.spectral.name=灵体斗篷
 item.WG_Cloak.wolf.name=野狼斗篷
 
-item.WG_Kama.name=短袍
+item.WG_Kama.name=卡玛短袍
 item.WG_Kama.standard.name=卡玛短袍
-item.WG_Kama.storage.name=奇术短袍
-item.WG_Kama.raven.name=乌鸦短袍
+item.WG_Kama.storage.name=大口袋斗篷
+item.WG_Kama.raven.name=渡鸦短袍
 item.WG_Kama.spectral.name=幽灵短袍
 item.WG_Kama.wolf.name=野狼短袍
 
@@ -103,17 +103,17 @@ item.WG_Baubles.name=饰品
 item.WG_EliteArmorHelm.ANGELIC_0.name=座天使头盔
 item.WG_EliteArmorChest.ANGELIC_1.name=炽天使胸铠
 item.WG_EliteArmorLegs.ANGELIC_2.name=智天使护胫
-item.WG_EliteArmorBoots.ANGELIC_3.name=女武神的安息日
+item.WG_EliteArmorBoots.ANGELIC_3.name=瓦尔基里的重靴
 
 item.WG_EliteArmorHelm.DEMONIC_0.name=利维坦的头盔
 item.WG_EliteArmorChest.DEMONIC_1.name=阿撒泻勒的胸铠
 item.WG_EliteArmorLegs.DEMONIC_2.name=狼人的护胫
 item.WG_EliteArmorBoots.DEMONIC_3.name=贝希摩斯的爪子
 
-item.WG_InfusedGem.name=蕴魔宝石
+item.WG_InfusedGem.name=注魔宝石
 item.WG_InfusedGem.innert.name=惰性宝石
 
-item.WG_PrimordialGlove.name=元始手套
+item.WG_PrimordialGlove.name=元始护手
 item.WG_PrimordialHammer.name=元始战锤
 item.WG_PrimordialAxe.name=元始巨斧
 item.WG_PrimordialSword.name=元始大剑
@@ -124,40 +124,40 @@ item.WG_PrimordialLegs.name=元始护腿
 item.WG_PrimordialBoots.name=元始靴子
 
 item.WG_Baubles.ring_primordial.name=元始指环
-item.WG_Baubles.ring_lifeProtection.name=生命保护指环
+item.WG_Baubles.ring_lifeProtection.name=生命护佑指环
 
-item.WG_Baubles.charmEmpty.name=空的皮革护符
-item.WG_Baubles.vambraceEmpty.name=皮革护腕
+item.WG_Baubles.charmEmpty.name=空白皮革护符
+item.WG_Baubles.vambraceEmpty.name=皮革护臂
 item.WG_Baubles.charmDoublejump.name=炽天使护符
 item.WG_Baubles.charmKnockback.name=磐石护符
 item.WG_Baubles.vambraceStrength.name=狂战士护腕
-item.WG_Baubles.vambraceHaste.name=迅捷护腕
+item.WG_Baubles.vambraceHaste.name=稳步掘进护臂
 item.WG_Baubles.titleCrimsonCult.name=称号：猩红教团
 wg.title.crimsonCultist=§4猩红教徒
 wg.title.crimsonKnight=§4猩红骑士
 wg.title.crimsonPraetor=§6猩红禁卫
-item.WG_Baubles.ringLuck.name=贪婪指环
-item.WG_Baubles.ringSniper.name=狙击指环
+item.WG_Baubles.ringLuck.name=贪婪金币指环
+item.WG_Baubles.ringSniper.name=狙击手指环
 
-item.WG_ScanCamera.name=奇术相机
+item.WG_ScanCamera.name=奇术映象仪
 
 item.WG_CrystalFlask.name=水晶容器
 
 item.modifiedTC.luckyCoin=幸运金币
 
 # -- Creative --
-itemGroup.witchinggadgets=巫师宝具
+itemGroup.witchinggadgets=巫术巧具
 
 # -- Enchant --
-enchantment.wg.gemstonePotency=闪耀
-enchantment.wg.gemstoneBrittle=脆弱
-enchantment.wg.invisibleGear=幻影
-enchantment.wg.unveiling=揭示
-enchantment.wg.stealth=潜行
+enchantment.wg.gemstonePotency=璀璨
+enchantment.wg.gemstoneBrittle=易碎
+enchantment.wg.invisibleGear=半透明
+enchantment.wg.unveiling=揭障
+enchantment.wg.stealth=隐匿
 enchantment.wg.backstab=背刺
-enchantment.wg.rideProtect=解缚
-enchantment.wg.soulbound=灵魂绑定
-enchantment.wg.soultether=灵魂绑定
+enchantment.wg.rideProtect=甩落
+enchantment.wg.soulbound=灵魂系缚
+enchantment.wg.soultether=灵魂系缚
 #
 # -- Random bits of text --
 wg.config.activateKey=用于激活某些穿戴物品的快捷键。
@@ -168,26 +168,26 @@ wg.chat.baglocked=§7袋子已上锁，除你之外无人能打开。§r
 
 wg.gui.textCurNest=当前巢穴：
 wg.gui.buttonSetNest=设置新巢穴
-wg.gui.buttonMigrate=回到巢穴
-wg.gui.noFeathersToMigrate=你没有回到巢穴需要的物品
+wg.gui.buttonMigrate=返回巢穴
+wg.gui.noFeathersToMigrate=你没有返回巢穴所需的物品
 
 wg.desc.noGlide=滑翔已禁用
 wg.desc.glide=滑翔已启用
-wg.desc.enableCloak=§7按下 §a%s1§7 来启用或禁用。
-wg.desc.cycleArmor=§7按住 §a%s1§7 然后按下 §a%s2§7 来循环此物品。
+wg.desc.enableCloak=§7按§a%s1§7可启用或禁用。
+wg.desc.cycleArmor=§7按住§a%s1§7并按§a%s2§7来切换亲和。
 
 wg.gui.visSize=Vis容量
 wg.gui.shiftForAspectList=§7按住§aShift§7查看要素列表§r
-wg.gui.activeGem=主宝石
-wg.gui.passiveGem=副宝石
-wg.chat.gem.shatter=你的蕴魔宝石碎掉了！
+wg.gui.activeGem=主动宝石
+wg.gui.passiveGem=被动宝石
+wg.chat.gem.shatter=你的注魔宝石碎裂了！
 wg.desc.gemcut.POINT=尖琢型
 wg.desc.gemcut.TABLE=台式琢型
 wg.desc.gemcut.STEP=阶梯琢型
 wg.desc.gemcut.ROSE=玫瑰琢型
 wg.desc.gemcut.OVAL=椭圆琢型
-wg.desc.gemaffinity=自然亲和：
-wg.desc.gemaversion=自然疏离：
+wg.desc.gemaffinity=天然亲和：
+wg.desc.gemaversion=天然排斥：
 
 wg.desc.ctrlForAspectList=§7按住§aCtrl§7查看要素列表§r
 wg.desc.scanCompleted=扫描完成
@@ -204,21 +204,21 @@ wg.desc.filteredItems=接受物品：
 
 wg.desc.active=激活
 
-wg.desc.primal=元始校准
+wg.desc.primal=元始调谐
 
 wg.desc.infusionStabilizer=可用作注魔祭坛的稳定物
 
 wg.gui.search=搜索
 wg.chat.nodeContents.primal=该节点所含的元始要素：§eAer: %1$s§f，§2Terra: %2$s§f，§cIgnis: %3$s§f，§3Aqua: %4$s§f，§7Ordo: %5$s§f，§8Perditio: %6$s
-wg.chat.infusionWarning.pedestalHeight=位于%1$s， %2$s， %3$s的注魔基座不能高于注魔祭坛
-wg.chat.infusionWarning.pedestalPos=位于%1$s， %2$s， %3$s的基座与矩阵的水平距离不能超过8格
-wg.chat.infusionWarning.noPartnerItem=位于%1$s， %2$s， %3$s的基座缺少物品来维持对称
-wg.chat.infusionWarning.noPartnerPedestal=位于%1$s， %2$s， %3$s的基座需要保持对称结构
-wg.chat.infusionWarning.noPartnerStabilizer=位于%1$s， %2$s， %3$s的稳定物需要保持对称结构
-wg.chat.infusionInfo.stabilityTotal=稳定性加成： %1$s
-wg.chat.infusionInfo.instability=该注魔合成的不稳定性： %1$s
-wg.chat.infusionInfo.essentiaMod=该注魔法附魔会消耗相当于书中所示%1$s倍量的源质：
-wg.chat.infusionInfo.essentiaRunicMod=该增广符文护盾源质消耗的指数为%1$s:
+wg.chat.infusionWarning.pedestalHeight=位于 [%1$s, %2$s, %3$s] 的注魔基座不能高于注魔祭坛
+wg.chat.infusionWarning.pedestalPos=位于 [%1$s, %2$s, %3$s] 的基座与注魔矩阵的水平距离不能超过8格
+wg.chat.infusionWarning.noPartnerItem=位于 [%1$s, %2$s, %3$s] 的基座应放置物品以与其对称基座匹配
+wg.chat.infusionWarning.noPartnerPedestal=位于 [%1$s, %2$s, %3$s] 的基座缺少对称的配对基座
+wg.chat.infusionWarning.noPartnerStabilizer=位于 [%1$s, %2$s, %3$s] 的稳定物缺少对称的配对稳定物
+wg.chat.infusionInfo.stabilityTotal=总稳定性加成：%1$s
+wg.chat.infusionInfo.instability=本次注魔的总不稳定性：%1$s
+wg.chat.infusionInfo.essentiaMod=此次注魔魔咒将消耗奇术秘典中显示源质用量的%1$s倍：
+wg.chat.infusionInfo.essentiaRunicMod=此次符文强化的源质消耗为原数值的%1$s次方：
 
 
 wg.potionKnockbackRes=击退抗性
@@ -241,7 +241,7 @@ wg.potionCinderCoat=余烬涂层
 #  witchinggadgets_research_text.KEY=Research subtext
 #  witchinggadgets_research_page.KEY.NUMBER=Research text on page of number NUMBER
 #
-tc.research_category.WITCHGADG=巫师宝具
+tc.research_category.WITCHGADG=巫术巧具
 #
 
 #WGPOTIONS
@@ -324,43 +324,43 @@ witchinggadgets_research_page.ADVANCEDROBES.r1=<IMG>witchinggadgets:textures/gui
 #-----------------------#
 #TG ITEMS
 #-----------------------#
-witchinggadgets_research_name.WGBAUBLES=巫师装备
-witchinggadgets_research_text.WGBAUBLES=[WG]就像神奇的魔法
-witchinggadgets_research_page.WGBAUBLES.0=这几页看上去是从巫术装备商店取来的，实际上居然是魔法装备的制作图！§o所有的这些都可在饰品栏中装备。§r <BR>§l 空的皮革护符：§r<BR>这个基础的护符随时可以被附魔。§r
-witchinggadgets_research_page.WGBAUBLES.1=§l皮革护腕：§r<BR>这些基础护腕已准备好接受进一步的改进。
-witchinggadgets_research_page.WGBAUBLES.2=§l磐石护符：§r<BR>这些肩铠并没有设计得多么好看，保护作用也可以忽略不计。然而其中所蕴含的魔法能让你扎根于地面，从而不会被敌人的攻击所击退，§o赋予你60%的击退抗性。§r
-witchinggadgets_research_page.WGBAUBLES.3=§l狂战士护腕：§r<BR>这些覆盖着狼皮的护腕禁不住刀刃的攻击。但有了注入其中的魔力，就能让使用者如狼般的凶猛。另外，它们也是毛茸茸的。<BR>§o会让你的攻击伤害提升2点。§r
-witchinggadgets_research_page.WGBAUBLES.4=§l迅捷护腕：§r<BR>这些护腕由矮人中的奇术使所设计，能赋予你快速挖掘的能力。它们的效果随工作环境而变化，提升水下，空中以及对坚硬材料的挖掘速度。<BR>它们也会提升爬梯子的速度，以便你能快速从地下脱离。
-witchinggadgets_research_page.WGBAUBLES.5=§l炽天使护符：§r<BR>飞行是许多人渴望拥有的能力，那是一种太过高级的魔法。不过你能在空中小跳一下。<BR>这个魔咒会召唤出一对强大的魔法翅膀，让你在空中进行第二次跳跃。
-witchinggadgets_research_page.WGBAUBLES.6=§l狙击指环：§r<BR>有些黑暗生物由于太过强大而最好不要和它们肉搏，因此和它们保持一定距离是一个明智的选择。使用狙击指环会使得这个任务更加容易。<BR>戴上这个指环的时候，你会提升拉开弓时候的移动速度。潜行时可以让你更容易瞄准一个目标。
-witchinggadgets_research_page.WGBAUBLES.7=§l贪婪指环：§r<BR>幸运万岁！但没人能一直保持好运气。你想出了一个办法来增加自己的运气，给戒指镶上一枚金币然后施以魔法。<BR>§o戴着这个指环时你的时运和抢夺等级就会提升2级。<BR>制作金币的附魔书所带的魔咒种类不限。§r
-witchinggadgets_research_page.WGBAUBLES.8=§l 幸运金币：§r<BR>一枚被施加了魔法的幸运金币，随时可以使用。§r
+witchinggadgets_research_name.WGBAUBLES=巫术穿戴物
+witchinggadgets_research_text.WGBAUBLES=[WG] 就像一家魔法精品店
+witchinggadgets_research_page.WGBAUBLES.0=看似巫师装备商店的目录页，实际上竟是魔法服饰的奥术图纸！§o这些全部需要装备在饰品栏中。§r<BR>§l空白皮革护符：§r<BR>这枚基础皮革护符已准备好接受附魔。§r
+witchinggadgets_research_page.WGBAUBLES.1=§l皮革护臂：§r<BR>这副基础护臂已准备好承受进一步的魔咒加持。
+witchinggadgets_research_page.WGBAUBLES.2=§l磐石护符：§r<BR>这枚护符的设计算不上多么时髦，提供的防护值也微乎其微。然而，注入其中的魔法能将你牢牢钉在地面上，使你在受到敌人攻击时不会动摇。§o赋予你60%的击退抗性。§r
+witchinggadgets_research_page.WGBAUBLES.3=§l狂战士护腕：§r<BR>这副覆满狼毛的护臂无法抵挡刀剑劈砍，但凭借注魔其中的魔力，它能赋予穿戴者如恶狼般的凶猛战意。而且，它们摸起来毛茸茸的，手感好极了。<BR>§o使你的攻击伤害提高2点。§r
+witchinggadgets_research_page.WGBAUBLES.4=§l稳步掘进护臂：§r<BR>这副由矮人奇术使设计的护臂，旨在让你能够不受干扰地以稳定速度挖掘。为此，它们会根据作业环境动态响应：在水中、空中飞行时，或面对极高韧性的材料时，自动提升使用者的挖掘速度。<BR>它还能加快你攀爬梯子的速度，以便当你最终在幽暗地底深处惊醒了某个可怕之物时，能够及时逃出生天。
+witchinggadgets_research_page.WGBAUBLES.5=§l炽天使护符：§r<BR>飞行是许多人梦寐以求的能力。让人自由翱翔属于相当高深的魔法，但在空气中轻轻跃起一步对你而言并非难事。<BR>这枚护符能幻化出一对强大的魔法羽翼，让你在半空中施展二段跳。
+witchinggadgets_research_page.WGBAUBLES.6=§l狙击手指环：§r<BR>某些黑暗生物实在过于强悍，不适合正面肉搏，因此远距离解决它们似乎更为明智。戴上狙击手指环后，这项任务会轻松许多。<BR>只要佩戴这枚指环，你在拉弓瞄准时的移动速度便会加快。搭箭状态下潜行，还能让你聚焦远处的目标。
+witchinggadgets_research_page.WGBAUBLES.7=§l贪婪金币指环：§r<BR>走运真是太棒了！但运气永远不嫌多。你想出了一个提升自身运气的方法：将一枚金币镶嵌进戒指，再为其注入魔法。<BR>§o佩戴这枚指环会使你的时运和抢夺等级各提高2级。<BR>用于制作这枚金币的附魔书可以带有任意魔咒。§r
+witchinggadgets_research_page.WGBAUBLES.8=§l幸运金币：§r<BR>一枚附魔的幸运金币，随时可以使用。§r
 
 #
 witchinggadgets_research_name.CLOAK=斗篷
-witchinggadgets_research_text.CLOAK=[WG]飕飕！
-witchinggadgets_research_page.CLOAK.1=注意到附魔布匹“飕飕”的性质后，你想到它能用于制作斗篷。尽管这种普通的斗篷缺乏特殊能力，但制作所用的魔法布匹应该能作为高级符文的绝佳载体。<BR>§o它可以装备在旅行者装备栏中，默认的键位是'数字键7'。高级斗篷的特殊能力也能激活。只需要使用旅行者装备栏的'激活能力'菜单。默认的键位是'R'。§r
+witchinggadgets_research_text.CLOAK=[WG] 唰！
+witchinggadgets_research_page.CLOAK.1=在注意到附魔布匹出色的“唰唰”特性后，你迅速绘制了几份草图，打算用它制作一件斗篷。虽然这件基础斗篷没有任何特殊能力，但它的魔法织物无疑是制作更高阶织法披风的绝佳基底。<BR>§o可以装备在旅行者装备栏中，默认按键为'数字键7'。高级斗篷的部分能力可以激活，通过旅行者装备栏的'激活能力'菜单完成，默认按键为'R'。§r
 #
-witchinggadgets_research_name.CLOAK_STORAGE=奇术斗篷
-witchinggadgets_research_text.CLOAK_STORAGE=[WG]我丢了这里的钥匙……
-witchinggadgets_research_page.CLOAK_STORAGE.1=将魔术袋和炫酷的斗篷相结合，你就有了更多的储存空间！斗篷也有了50%的额外容量。
+witchinggadgets_research_name.CLOAK_STORAGE=大口袋斗篷
+witchinggadgets_research_text.CLOAK_STORAGE=[WG] 我把钥匙掉在里面了……
+witchinggadgets_research_page.CLOAK_STORAGE.1=将魔术袋的构想与时尚的斗篷相结合，你如今在自己身上就能拥有更多的储物空间！这件斗篷的容量还额外提升了50%。
 #
-witchinggadgets_research_name.CLOAK_RAVEN=乌鸦斗篷
-witchinggadgets_research_text.CLOAK_RAVEN=[WG] CA-CAW!
-witchinggadgets_research_page.CLOAK_RAVEN.1=在穿过暮色森林的旅行中，你遇到了最迷人的森林乌鸦。这只非凡的鸟在空中表现出高度的敏捷性和操控性十分令人羡慕。<BR>你也可以用羽毛装饰你的斗篷，并灌注神奇的力量，而不是坐着嫉妒它……<BR>穿着这件斗篷，你飞行时的速度明显增加。如果你不飞行，斗篷会让你滑翔。可以在ActiveAbility菜单中禁用滑翔。
+witchinggadgets_research_name.CLOAK_RAVEN=渡鸦斗篷
+witchinggadgets_research_text.CLOAK_RAVEN=[WG] 嘎——嘎！
+witchinggadgets_research_page.CLOAK_RAVEN.1=在穿越暮色森林的旅途中，你遇见了最迷人的森林渡鸦。这种非凡的鸟儿在空中展现出极高的敏捷性与机动性，令人羡慕不已。<BR>与其羡慕，不如用它的羽毛装饰你的斗篷，再为其注入魔力……<BR>穿着这件斗篷时，你的飞行速度会明显提升。若未处于飞行状态，斗篷会让你滑翔。可在主动能力菜单中禁用滑翔。
 #
-witchinggadgets_research_name.CLOAK_SPECTRAL=幽灵斗篷
-witchinggadgets_research_text.CLOAK_SPECTRAL=[WG]现在你看到我了……
-witchinggadgets_research_page.CLOAK_SPECTRAL.1=对于大多数普通人来说，幽灵生物位面是个谜，幸运的是，你不是这大多数人。在为斗篷灌注邪术与幽灵能量后，它将使你能够“转移”自己到那个位面。在那个位面中行走，相对于那些正常位面的普通生物，你将是隐形的。敌人不会看到或瞄准你，除非他们是邪术生物，豁免者或戴着揭示护目镜。<BR>这种能力是以无法与物质世界互动为代价的。你不能攻击，使用物品，破坏或激活方块。此外，它会每隔5秒从你的库存中消耗1点风Vis。
+witchinggadgets_research_name.CLOAK_SPECTRAL=灵体斗篷
+witchinggadgets_research_text.CLOAK_SPECTRAL=[WG] 现在你看见我了……
+witchinggadgets_research_page.CLOAK_SPECTRAL.1=灵体生物的位面对绝大多数凡人而言都是谜。所幸，你并非寻常凡人。将邪术与灵体能量注入斗篷后，它便赋予你将自己“转移”到那个位面的能力。行走于其中时，处于普通位面的存在无法看见你。敌人不会发现或锁定你，除非它们是邪术生物、拥有特殊能力，或佩戴着揭示护目镜。<BR>这项能力的代价是无法与物质世界互动。你不能攻击、使用物品、破坏或激活方块。此外，它每5秒会从你的物品栏中消耗1点Aer Vis。
 witchinggadgets_research_page.CLOAK_SPECTRAL.2=§o免责声明： 仍然可以看到你的生物包括：邪术守卫，邪术典狱官，邪术魔像，猩红禁卫，以及凋灵或末影龙这类Boss生物。出于连最狡诈的奇术使也无法知晓的原因，蜘蛛和史莱姆似乎能够以不同的方式探测到你。任何使用相同斗篷的人也能看见你。§r
 #
 witchinggadgets_research_name.CLOAK_WOLF=野狼斗篷
-witchinggadgets_research_text.CLOAK_WOLF=[WG]你有这么大一个嘴！
-witchinggadgets_research_page.CLOAK_WOLF.1=古老的传说讲述了那些狂战士的故事，它们是被赋予了古魔法之力，隐藏在狼皮之下的冷漠战士。<BR>你的研究发现了类似的魔法装备，由于注重外观和怀旧的原因你决心使用狼皮来制作斗篷。当你在装备它的情况下受到伤害时，会获得攻击力和速度的加成，就如那些古老而无畏的战士们那样。
+witchinggadgets_research_text.CLOAK_WOLF=[WG] 你的嘴巴可真大呀！
+witchinggadgets_research_page.CLOAK_WOLF.1=古老的传说中曾提及狂战士：那些受远古魔法灌注、身披狼皮、百折不挠的勇士。<BR>你的研究发掘出了类似的魔法仪式，出于格调与怀旧情怀，你决定将它们融入一件狼皮斗篷之中。穿戴此斗篷时若受到伤害，你将获得额外的攻击伤害与移动速度，宛如昔日无所畏惧的狂战士。
 #
 witchinggadgets_research_name.CLOAKKAMA=卡玛短袍
-witchinggadgets_research_text.CLOAKKAMA=[WG]这不是一个短裙！
-witchinggadgets_research_page.CLOAKKAMA.1=斗篷及其派生物都兼顾了外观与实用性，但未必太大而显得有点笨重了。将它们缩短然后连接到腰带上就有了卡玛短袍，一种半遮蔽式的护腿。它们的功能保持不变，只是穿着的位置发生了变化。<BR>§l§4警告： 由于未知的错误，shift点击取出工作台的合成物会丢失NBT数据。如果想要保留斗篷的魔咒，染色及其内容物，请确保以正常的点击取出合成品。
+witchinggadgets_research_text.CLOAKKAMA=[WG] 这不是苏格兰短裙！
+witchinggadgets_research_page.CLOAKKAMA.1=事实证明，斗篷及其高阶衍生品既时尚又实用，但同时也显得相当宽大笨重。将它们裁短并系在腰带上，便改造成了卡玛短袍，一种遮盖双腿后侧的半身裙。它们依然履行着相同的职责，只是如今换到了你身体的另一处位置罢了。<BR>§l§4警告：由于未知错误，通过按住Shift点击工作台输出槽来取出成品会导致NBT数据丢失。为了保留斗篷原有的魔咒、染色以及内部存放的物品，请务必使用普通左键点击从槽位中取出短袍。
 #
 
 
@@ -368,9 +368,9 @@ witchinggadgets_research_page.CLOAKKAMA.1=斗篷及其派生物都兼顾了外�
 #-----------------------#
 #ALCHEMY
 #-----------------------#
-witchinggadgets_research_name.ALCHEMICALTRANSMOGRIFY=炼金转变
-witchinggadgets_research_text.ALCHEMICALTRANSMOGRIFY=[WG]绿草生长，孢子纷飞
-witchinggadgets_research_page.ALCHEMICALTRANSMOGRIFY.1=扩展你的炼金学知识，让你能进一步活化泥土，粉碎圆石，或是纯化沙砾。
+witchinggadgets_research_name.ALCHEMICALTRANSMOGRIFY=炼金变形
+witchinggadgets_research_text.ALCHEMICALTRANSMOGRIFY=[WG] 草木生长，孢子飞扬
+witchinggadgets_research_page.ALCHEMICALTRANSMOGRIFY.1=拓展你那琳琅满目的炼金工艺，这些嬗变配方可用于令泥土重焕生机、粉碎圆石，或是提纯沙砾。
 #
 witchinggadgets_research_name.PURECINNABAR=朱砂纯化
 witchinggadgets_research_text.PURECINNABAR=[WG]将朱砂提纯为原生矿簇
@@ -378,11 +378,11 @@ witchinggadgets_research_page.PURECINNABAR.1=原生矿簇是呈最纯净形态�
 #
 witchinggadgets_research_name.METALLURGICPERFECTION_CLUSTERS=冶金精通：纯化
 witchinggadgets_research_text.METALLURGICPERFECTION_CLUSTERS=[WG]将大多数矿石提纯为原生矿簇
-witchinggadgets_research_page.METALLURGICPERFECTION_CLUSTERS.1=事实证明，到目前为止你所尝试过的所有金属，其纯化过程都非常相似。<BR>遵循这一逻辑，你建立了一套适用于该过程的通用理论，使你能够将遇到的大多数矿石转化为金属浓度更高的提纯矿簇。你的知识还进一步提高了这一流程的效率。
+witchinggadgets_research_page.METALLURGICPERFECTION_CLUSTERS.1=事实证明，迄今为止你所尝试过的每一种金属，其纯化过程都非常相似。<BR>遵循这一逻辑，你建立了一套适用于该过程的通用理论，使你能够将遇到的大多数矿石转化为金属浓度更高的提纯矿簇。你的知识还进一步提高了这一流程的效率。
 #
 witchinggadgets_research_name.METALLURGICPERFECTION_TRANSMUTATION=冶金精通：嬗变
 witchinggadgets_research_text.METALLURGICPERFECTION_TRANSMUTATION=[WG]将大多数金属转化为其他金属
-witchinggadgets_research_page.METALLURGICPERFECTION_TRANSMUTATION.1=事实证明，到目前为止你所尝试过的所有金属，其嬗变过程都非常相似。<BR>遵循这一逻辑，你建立了一套适用于该过程的通用理论，使你能够通过混合§5Metallum§0与金属对应的标识要素，合成额外的粒。
+witchinggadgets_research_page.METALLURGICPERFECTION_TRANSMUTATION.1=事实证明，迄今为止你所尝试过的每一种金属，其嬗变过程都极为相似。<BR>遵循这一逻辑，你建立了一套适用于该过程的通用理论，使你能够通过混合§5Metallum§0与金属对应的标识要素，合成额外的粒。
 #
 witchinggadgets_research_name.PUREALUMINUM=铝纯化
 witchinggadgets_research_text.PUREALUMINUM=[WG]将铝提纯为原生矿簇
@@ -411,145 +411,145 @@ witchinggadgets_research_page.TRANSALUMINUM.1=你发现了一种增殖铝的方�
 
 #INFERNALBLASTFURNACE
 witchinggadgets_research_name.INFERNALBLASTFURNACE=炼狱高炉
-witchinggadgets_research_text.INFERNALBLASTFURNACE=[WG]火焰跃动……
-witchinggadgets_research_page.INFERNALBLASTFURNACE.1.GT5u=这座熔炉燃烧着炽热无比的魔法火焰，是奇术使对工程师繁琐矿石提纯工序的回应。投入其中的任何金属矿簇都会被熔炼成三块金属锭，偶尔还会额外产出金属粒。<BR>与炼狱熔炉不同，此装置需要持续供给Ignis源质，才能维持火焰燃烧。
-witchinggadgets_research_page.INFERNALBLASTFURNACE.1.External=这座熔炉燃烧着炽热无比的魔法火焰，是奇术使对工程师繁琐矿石提纯工序的回应。投入其中的任何金属矿簇都会被熔炼成三块金属锭，偶尔还会额外产出金属粒。<BR>此外，若你在其他工序中需要钢铁，这件恶魔造物中的不纯火焰便是获取钢铁的可靠途径。只需投入铁锭或铁块，静候片刻即可。<BR>与炼狱熔炉不同，此装置需要持续供给Ignis源质，才能维持火焰燃烧。
-witchinggadgets_research_page.INFERNALBLASTFURNACE.2=对于普通的烧制而言，它的火焰温度实在是太高了，因此请不要将鸡肉投入炼狱高炉。<BR>免责声明：尽管炉子中的熔岩经过了魔法的增强，危险性依然存在。任何不该投入的物品在炉中都会被气化，包括那些蠢到掉进炉子的奇术使。
-witchinggadgets_research_page.INFERNALBLASTFURNACE.3=§o奇术秘典中对于建造结构的显示不太准确。该结构顶部的楼梯方块需要对着中心放置，四角的则与其相适。§r
+witchinggadgets_research_text.INFERNALBLASTFURNACE=[WG] 烧起来了！……确切地说，是熔炼起来了……
+witchinggadgets_research_page.INFERNALBLASTFURNACE.1.GT5u=这座高炉燃烧着炽烈无比的魔法烈焰，正是奇术使对工程师那套繁琐洗矿工序的绝妙回应。它能将投入其中的任何金属矿簇熔炼为三块金属锭，偶尔还会额外附带几粒金属粒。<BR>与炼狱熔炉不同，此装置需要持续供给Ignis源质，才能维持火焰燃烧。
+witchinggadgets_research_page.INFERNALBLASTFURNACE.1.External=这座高炉燃烧着炽烈无比的魔法烈焰，正是奇术使对工程师那套繁琐洗矿工序的绝妙回应。它能将投入其中的任何金属矿簇熔炼为三块金属锭，偶尔还会额外附带几粒金属粒。<BR>此外，若你在其他工序中需要用到钢，这件魔鬼造物的不纯烈焰便是获取它的稳妥之道。只需将铁锭或铁块投入其中静候即可。<BR>与炼狱熔炉不同，此装置需要持续供给Ignis源质，才能维持火焰燃烧。
+witchinggadgets_research_page.INFERNALBLASTFURNACE.2=不过，对于常规熔炼来说，这火焰实在太热了，所以别试着往里扔鸡肉。<BR>免责声明：尽管这座高炉中的熔岩经过了魔法强化，但它依然同样危险，甚至更危险。任何不该投入炉中的物品都会被汽化，包括那些蠢到掉进炉子的奇术使。
+witchinggadgets_research_page.INFERNALBLASTFURNACE.3=§o奇术秘典对这个构造结构的描绘有些不太准确。顶部的楼梯方块实际上需要朝向中心方块，角落处则相应嵌合。§r
 
 
 
 #MIRRORPUMP
 witchinggadgets_research_name.MIRRORPUMP=源质泵
-witchinggadgets_research_text.MIRRORPUMP=[WG]吸干它！
-witchinggadgets_research_page.MIRRORPUMP.1=源质魔镜能让注魔祭坛远距离抽取源质，但大部分其他的设备却没法使用这些源质。为了省去铺设管道的麻烦，你发明了源质泵。当它接入管道系统时，它会识别系统中当前的吸力并从邻近的镜子抽取对应要素的源质。
+witchinggadgets_research_text.MIRRORPUMP=[WG] 吸干它！
+witchinggadgets_research_page.MIRRORPUMP.1=源质之镜或许能让注魔祭坛远距离抽取源质，但大多数其他设备都无法利用它们。为了省下大量导管，你发明了源质泵。当它连接到导管系统时，会识别系统当前的吸力，并从附近的镜子里抽取对应的要素。
 
 witchinggadgets_research_name.ROSEVINE=玫瑰藤
-witchinggadgets_research_text.ROSEVINE=[WG]尖刺！
-witchinggadgets_research_page.ROSEVINE.1=这些带刺的植物来自某位研究植物学的奇术使。尽管算不上什么装饰物，但它们有着锋利的尖刺，生长迅猛，对于任何藏有§m沉睡§r宝藏的§m城堡§r而言都可以提供天然的保护。蔓延的藤蔓可以用剪刀采集。
+witchinggadgets_research_text.ROSEVINE=[WG] 带刺！
+witchinggadgets_research_page.ROSEVINE.1=这些带刺植物是奇术使钻研草药学的最初成果。虽然不太具观赏性，但锋利的尖刺与迅速的生长速度，使它们非常适合为任何藏有§m睡美人§r宝藏的§m城堡§r基地布置天然警戒线，以守护其中的珍宝。蔓延开的藤蔓可用剪刀采集。
 #
-witchinggadgets_research_name.SCANCAMERA=奇术相机
-witchinggadgets_research_text.SCANCAMERA=[WG]里面并没有小淘气！
-witchinggadgets_research_page.SCANCAMERA.1=镜面玻璃的研究显示，在特定情况下它不会映射图像而是储存它们。利用这一原理，你就能将旅途中所见之物的扫描信息存入玻璃板中。之后，再将这些信息转移到纸上，就能与其他奇术使分享了。
-witchinggadgets_research_page.SCANCAMERA.2=§l奇术相机§r的用法和奇术测量仪类似。你可以用它来扫描物体，消耗背包中的§l镜面玻璃§r以获取§l成像底片§r。即便是先前扫描过的物体也能再次成像，但只有使用§l成像洗片§r才能获得研究要素。通过这种方式获取的点数会受到和透镜扫描相同的限制。增加所用的纸墨数量可以制作更多的成像副本。
+witchinggadgets_research_name.SCANCAMERA=奇术映象
+witchinggadgets_research_text.SCANCAMERA=[WG] 里面没有小恶魔！
+witchinggadgets_research_page.SCANCAMERA.1=对魔法镜面玻璃的实验表明，在特定条件下，它不会反射影像，而是将其储存起来。善加利用这一点，你便可以把旅途中发现的物体的奇术印记储存在玻璃板上。之后，你还能将这些印记转印到纸上，以便在下一次奥术议会上与其他奇术使分享自己的见闻。
+witchinggadgets_research_page.SCANCAMERA.2=像使用奇术测量仪那样使用§l奇术映象盒§r。只要消耗物品栏中的一块§l镜面玻璃§r，你就能为任何通常可扫描的事物拍摄一张§l映象底板§r。即便对于此前已经扫描过的事物，你依然可以为其拍摄映象，但唯有使用§l显影映象§r才能为你提供研究要素。对照片进行研读时，遵循与奇术测量仪扫描完全相同的规则。在显影配方中增加墨囊与纸张的数量，即可冲印出多份照片副本。
 #
 #SAUNASTOVE
 witchinggadgets_research_name.SAUNASTOVE=奇术桑拿炉
-witchinggadgets_research_text.SAUNASTOVE=[WG]芬兰的魔法！
-witchinggadgets_research_page.SAUNASTOVE.1=清洁卫生以及浴场似乎成为了奇术使们的新潮流。在此之下就有了奇术桑拿炉，它会向周围的空间释放出洁净而怡人的蒸汽。<BR>沉浸在这蒸汽中时，你可以免受扭曲效果的影响，同时也有小几率减少临时扭曲值。然而这伴随着轻微的副作用，一次桑拿过后你也会倍感饥饿！<BR>炉子本身只需要水就能运行，你可以用流体容器或是管道来输入。一桶水就能让它持续运行10分钟！
-witchinggadgets_research_page.SAUNASTOVE.2=如果你安装了EnviroMine，桑拿会使你口渴以及轻微的过热，但它也有助于保持神智清醒！
+witchinggadgets_research_text.SAUNASTOVE=[WG] 芬兰魔法！
+witchinggadgets_research_page.SAUNASTOVE.1=个人清洁与水疗体验似乎成了奇术使之间的新潮流。顺应这一潮流，这台桑拿炉会让周围区域充满令人愉悦、具有净化效果的蒸汽。<BR>身处这种蒸汽中时，你会受到保护，免受扭曲效果影响，并有一定几率降低临时扭曲。不过，洗完桑拿后你也会变得相当饿！<BR>桑拿炉只需水即可运作，可用桶之类的流体容器加入，也可直接泵入。一桶水能让桑拿炉持续运行10分钟！
+witchinggadgets_research_page.SAUNASTOVE.2=如果你使用了EnviroMine，桑拿还会让你口渴并略微过热，但对保持神智大有裨益！
 
 #CRYSTALCAPSULE
 witchinggadgets_research_name.CRYSTALCAPSULE=水晶容器
-witchinggadgets_research_text.CRYSTALCAPSULE=[WG]威尼斯而来的爱
-witchinggadgets_research_page.CRYSTALCAPSULE.1=谁都能用桶！……然而，这并没有什么用。一些流体不能与平凡的桶共存，但即便是最热或最黏的物质都无法拒绝水晶容器。<BR>这些水晶体并非雕刻而成，而是由源质塑造而来，这也使得它们如水晶般剔透无瑕，并且不受其他物质的影响。<BR>§o使用起来和桶一样，但它对所有的流体方块都有效。§r
+witchinggadgets_research_text.CRYSTALCAPSULE=[WG] 来自威尼斯的爱
+witchinggadgets_research_page.CRYSTALCAPSULE.1=人人都会用桶！……可惜，并不尽然。有些液体可不愿意配合普通桶，但哪怕是最炽热或最黏稠的物质，也无法抗拒玻璃棱镜的魔法吸力。<BR>这些容器并非切割而成，而是由源质塑形制成，因此晶莹剔透、毫无瑕疵，且能抵御腐蚀性物质。<BR>§o用法与水桶类似，但可作用于任何流体方块。§r
 
 
 
 #-----------------------#
 #ENCHANTMENTS
 #-----------------------#
-witchinggadgets_research_name.ENCH_INVISIBLEGEAR=魔咒：幻影
-witchinggadgets_research_text.ENCH_INVISIBLEGEAR=[WG]透明装甲！
-witchinggadgets_research_page.ENCH_INVISIBLEGEAR.1=每个人都会认同护甲的重要性。在大多数战斗中它们都能救你一命。但若你想要隐蔽自己，这些护甲也会成为累赘。<BR>哪怕你喝下了隐身药水变得隐形，这些笨重的盔甲仍然不受影响。但聪明的奇术使轻松解决了这个问题，只要给这些护甲施以魔法就能让它们变得透明！
+witchinggadgets_research_name.ENCH_INVISIBLEGEAR=魔咒：半透明
+witchinggadgets_research_text.ENCH_INVISIBLEGEAR=[WG] 才不要那些花里胡哨的闪亮玩意儿！
+witchinggadgets_research_page.ENCH_INVISIBLEGEAR.1=盔甲极其有用，这点大家都能认同。在大多数战斗中，它能救你一命。但当你想潜行时，它反而会成了累赘。<BR>比方说，你喝下隐身药水。效果完美，几乎让人无从追踪，若不是身上那套笨重盔甲的话。不过技艺娴熟的奇术使能轻松解决这个问题：通过注魔，将魔咒施加到盔甲上，让它在寻常观察者眼中隐形！<BR>该魔咒的第一级会在你自身隐身时让装备变为半透明，第二级则会让装备永久隐形。
 #
-witchinggadgets_research_name.ENCH_UNVEILING=魔咒：揭示
-witchinggadgets_research_text.ENCH_UNVEILING=[WG]X光眼镜
-witchinggadgets_research_page.ENCH_UNVEILING.1=每个奇术使都有过这样的经历：总感觉有人或什么东西在盯着自己。但四下张望却又什么都没有。有了正确的眼镜，你就能看见这些家伙，然后盯回去！<BR>这个魔咒能用于揭示护目镜或其他拥有相同功能的头部装备。穿戴着附魔的装备时你就能看见隐身的生物。其次，被其他人使用时会失效，装备了幽灵斗篷的人则会显示得更清晰。
+witchinggadgets_research_name.ENCH_UNVEILING=魔咒：揭障
+witchinggadgets_research_text.ENCH_UNVEILING=[WG] 捉鬼敢死队护目镜
+witchinggadgets_research_page.ENCH_UNVEILING.1=每位奇术使都有这样的时刻：总觉得有什么人或什么东西在盯着自己，可环顾四周却什么也看不见。戴上合适的眼镜，你就能看见那些潜藏的家伙，并直直地回望过去！<BR>该魔咒可应用于揭示护目镜或其他具备相同功能的头部装备。佩戴附有此魔咒的物品时，你将能看见拥有隐身增益效果的生物。此外，他人身上的半透明魔咒将对你失效，而灵体斗篷穿戴者的身形也会更加清晰地显现出来。
 #
-witchinggadgets_research_name.ENCH_STEALTH=魔咒：潜行
-witchinggadgets_research_text.ENCH_STEALTH=[WG]潜伏！
-witchinggadgets_research_page.ENCH_STEALTH.1=通常对于你面对的这些感官敏锐的生物而言，潜行不会起到多大的效果。但现在可不一样了！给你的靴子或护腿附魔潜行就能增加不被发现的几率。每级增加10%。但如果你在目标的视野内则会降低10%。<BR>如果你被发现了，那么5格以内的所有敌人都会注意到你。
+witchinggadgets_research_name.ENCH_STEALTH=魔咒：隐匿
+witchinggadgets_research_text.ENCH_STEALTH=[WG] 鬼鬼祟祟！
+witchinggadgets_research_page.ENCH_STEALTH.1=面对感知敏锐的生物时，潜行往往根本行不通。不过现在可以了！将该魔咒应用于靴子或护腿，可让你在潜行时有一定几率不被发现。每提升一级，几率增加10%，但若处于目标视野内，几率会降低10%。<BR>一旦被识破，5格半径内的所有敌人都会收到警报。
 #
 witchinggadgets_research_name.ENCH_BACKSTAB=魔咒：背刺
-witchinggadgets_research_text.ENCH_BACKSTAB=[WG]刺客之道
-witchinggadgets_research_page.ENCH_BACKSTAB.1=有了潜行的附魔后，你想到了一种新的战斗方式。通过从敌人背后发动攻击，你就能突破它们的防御。附魔了背刺的物品在敌人后方发动攻击时都会造成额外的伤害，每级增加20%，如果目标没有发现你，则会再附加40%的额外伤害。
+witchinggadgets_research_text.ENCH_BACKSTAB=[WG] 盗贼总是从背后下手
+witchinggadgets_research_page.ENCH_BACKSTAB.1=随着你新获得的隐匿能力，一种全新的战斗方式也随之而来。从背后攻击敌人时，你可以利用出人意料的优势绕过敌人的防御。附有背刺魔咒的物品在从背后攻击时，每级额外造成20%伤害；若目标尚未察觉到你，还会再额外造成40%伤害。
 #
-witchinggadgets_research_name.ENCH_RIDEPROTECT=魔咒：解缚
-witchinggadgets_research_text.ENCH_RIDEPROTECT=[WG]下来，小子！
-witchinggadgets_research_page.ENCH_RIDEPROTECT.1=当有人骑在你头上时移动会很困难。给头盔加上这个魔咒就能解决那个问题。每个试图跳到你头上的家伙都会被甩下来并受到伤害。
+witchinggadgets_research_name.ENCH_RIDEPROTECT=魔咒：甩落
+witchinggadgets_research_text.ENCH_RIDEPROTECT=[WG] 从我身上下去！
+witchinggadgets_research_page.ENCH_RIDEPROTECT.1=被人骑在背上时，行动会变得极其困难。给你的头盔附上这种排斥魔咒就能解决这个问题。所有试图跳到你身上的人都会被甩开并受到伤害。
 #
-witchinggadgets_research_name.ENCH_SOULBOUND=魔咒： 灵魂绑定
-witchinggadgets_research_text.ENCH_SOULBOUND=[WG]死亡只是另一个开始。
-witchinggadgets_research_page.ENCH_SOULBOUND.1=死亡总有点不方便。除了死了，你也往往失去重要的东西，如工具，有价值的材料和盔甲。<BR>通过将末影人产物的奇怪属性注入物品，它似乎与你的精神联系在一起并随你从一个生命到另一个生命。不再失去你最喜欢的袜子了！<BR>由于注魔祭坛总是挑剔的，它也可以制成附魔书。
+witchinggadgets_research_name.ENCH_SOULBOUND=魔咒：灵魂系缚
+witchinggadgets_research_text.ENCH_SOULBOUND=[WG] 直至死亡将我们分开。或许未必如此。
+witchinggadgets_research_page.ENCH_SOULBOUND.1=死亡多少有些不便。除了死掉之外，你往往还会弄丢工具、珍贵材料和盔甲这类重要东西。<BR>将末影遗物的奇异特性注魔到物品中，它似乎便会与你的灵魂绑定，伴随你从一生去往下一生。再也不用弄丢你最爱的袜子了！<BR>由于注魔祭坛有时有点挑剔，它也有书籍形式。
 
 
 #-----------------------#
 #GEMCUTTING
 #-----------------------#
-witchinggadgets_research_name.GEMCUTTING=宝石雕琢
-witchinggadgets_research_text.GEMCUTTING=[WG]一切都晶莹剔透！
-witchinggadgets_research_page.GEMCUTTING.1=在各种通过物理形式赋予魔法的方法中，宝石雕琢算是较为古老的了。如果将魔法注入宝石中，那么它的使用就不再受限于持有者了。谁都能使用雕琢过的宝石中所存的力量。即便是不精于奇术的人，也能通过这些宝石获取力量。<BR>宝石的功能取决于它们的琢型和注入的魔法源质。
+witchinggadgets_research_name.GEMCUTTING=宝石切割
+witchinggadgets_research_text.GEMCUTTING=[WG] 一切都晶莹剔透！
+witchinggadgets_research_page.GEMCUTTING.1=宝石切割是赋予魔法实体形态最古老、也最精妙的方式之一。若将魔法注入宝石，它便不再依赖使用者。任何凡人都能使用切割宝石中储存的力量，因此这也是为不精通奇术技艺者提供力量的可行方案。<BR>宝石的功能会随其切割方式与所注入的魔法精华而变化。
 
-witchinggadgets_research_page.GEMCUTTING.2=你可以用新造的切割台来制作这些宝石，并向其中注入源质。<BR>在左侧放入一颗有效的宝石，另外三个槽放入空灵精粹或源质安瓿。它们所含的要素必须相同，要素类型也会决定蕴魔宝石最终的强度。通过箭头可以选择雕刻的琢型，然后就可以在右侧取出制作完成的宝石。宝石一旦被加工出来，就无法重新加工了。
-witchinggadgets_research_page.GEMCUTTING.3=§l自然亲和§r<BR>一些石头与生俱来就对特定要素有自然亲和，这会增强它们的效果。如果亲和属性与注入的要素匹配，宝石就会被附魔“闪耀”，附魔等级取决于制作时所用的源质数量。<BR>§l自然疏离§r<BR>类似的，一些宝石对特定要素也会有自然疏离，如果向宝石注入了这些要素就会使其变得脆弱，削弱它们的效果，并且会让可反复使用的宝石的损坏几率增大。<BR>按住shift就可以查看宝石的自然亲和与自然疏离属性。
+witchinggadgets_research_page.GEMCUTTING.2=你可以使用新制作的切割台来制作这些宝石，并为其注入源质。<BR>将一颗合适的宝石放入左侧槽位，并在其余三个槽位中放入空灵精粹或源质安瓿。精粹必须属于同种要素，并决定成品注魔宝石的强度。用箭头选择切割方式，然后从右侧槽位取出成品宝石。宝石一旦制成，便无法再改作他用。
+witchinggadgets_research_page.GEMCUTTING.3=§l天然亲和§r<BR>某些石头天生对特定要素具有亲和性，会自然增强其效果。若亲和要素与注入要素一致，宝石将被附魔“璀璨”，等级取决于制作时使用的要素数量。<BR>§l天然排斥§r<BR>同样，某些宝石天生排斥特定要素，为其注入这些要素会使成品变得易碎，削弱其效果，并增加可重复使用宝石破碎的概率。<BR>按住Shift查看宝石时，可看到它的亲和与排斥要素。
 
-witchinggadgets_research_page.GEMCUTTING.4=            §l结晶体琢型§r<LINE>结晶体琢型是蕴魔宝石最基础的琢型。尽管它能储存魔法能量，但你只能通过粉碎宝石来释放。使用过后的宝石会变为一摊宝石粉末。各要素的效果如下：<BR>§e§lAer:§r§0让你短暂获得大幅的跳跃力提升。<BR>§2§lTerra:§r§0赋予你对击退效果的抗性。<BR>§c§lIgnis:§r§0用临时的光源照亮你周围的区域。
-witchinggadgets_research_page.GEMCUTTING.5=§3§lAqua:§r§0释放出一阵极寒的能量，使附近的水结冰，熔岩凝固。<BR>§f§lOrdo:§r§0让你回复一些生命值。<BR>§8§lPerditio:§r§0增加一些临时扭曲值。
+witchinggadgets_research_page.GEMCUTTING.4=            §l尖琢型§r<LINE>尖琢型是你能为注魔宝石赋予的最基础切割形式。虽然它能储存奇术能量，但释放能量的唯一方式是将宝石碾碎，留下一些宝石粉尘。不同要素的效果如下：<BR>§e§lAer：§r§0获得短时强力的跳跃提升。<BR>§2§lTerra：§r§0赋予你击退抗性。<BR>§c§lIgnis：§r§0用短暂闪烁的光芒照亮周围区域。
+witchinggadgets_research_page.GEMCUTTING.5=§3§lAqua：§r§0释放一股极寒能量，将水变成冰，并凝固你周围的熔岩。<BR>§f§lOrdo：§r§0恢复部分生命值。<BR>§8§lPerditio：§r§0使你承受一定临时扭曲。
 
-witchinggadgets_research_page.GEMCUTTING.6=              §l椭圆琢型§r<LINE>椭圆琢型是蕴魔宝石的高级琢型。增多雕琢的翻光面后，它就能储存更多的能量。并且会以更集中的脉冲来释放能量。它们的效果与结晶体琢型的截然不同，此外这种琢型的宝石能通过对应要素的Vis充能。<BR>由于其结构的复杂性，若原石对相应要素没有自然亲和，成品就会非常脆弱，同时制作闪耀宝石所需的源质也会增多。
-witchinggadgets_research_page.GEMCUTTING.7=§e§lAer:§r§0风之力会推动你前行，每次使用消耗1充能。<BR>§2§lTerra:§r§0在一个方块上使用时，它会检测相连的方块来搜寻矿物，每次使用消耗1充能。<BR>§c§lIgnis:§r§0在所指方块上燃起一团火焰，每次使用消耗1充能。<BR>§3§lAqua:§r§0在所指方块上生成水方块。每次使用消耗2充能。<BR>§7§lOrdo:§r§0为你指出最近的节点所在的方位。每次使用消耗2充能。<BR>§8§lPerditio:§r§0对魔镜使用时，会将你传送到相连的另一个魔镜，每次使用消耗16充能。（需要shift右击）
-witchinggadgets_research_page.GEMCUTTING.7.noMirrors=§e§lAer:§r§0风之力会推动你前行，每次使用消耗1充能。<BR>§2§lTerra:§r§0在一个方块上使用时，它会检测相连的方块来搜寻矿物，每次使用消耗1充能。<BR>§c§lIgnis:§r§0在所指方块上燃起一团火焰，每次使用消耗1充能。<BR>§3§lAqua:§r§0在所指方块上生成水方块。每次使用消耗2充能。<BR>§7§lOrdo:§r§0为你指出最近的节点所在的方位。每次使用消耗2充能。<BR>§8§lPerditio:§r§0释放一阵能量波，推开周围的敌人并致盲。每次使用消耗2充能。
+witchinggadgets_research_page.GEMCUTTING.6=              §l椭圆琢型§r<LINE>椭圆琢型是注魔宝石的进阶形式。随着刻面增加，它能储存更多能量，并以更小、更集中的爆发释放出来。其效果与尖琢型宝石大不相同，并且可以用匹配要素的Vis重新充能。<BR>由于其复杂性，若使用对该要素没有天然亲和的基础宝石，成品会非常易碎；同时，制作璀璨宝石所需的源质也增加了。
+witchinggadgets_research_page.GEMCUTTING.7=§e§lAer：§r§0风之力会推动你前行。每次使用消耗1点充能。<BR>§2§lTerra：§r§0对方块使用时，会在相连方块中检测矿物。每次使用消耗1点充能。<BR>§c§lIgnis：§r§0在目标方块处点燃火焰。每次使用消耗1点充能。<BR>§3§lAqua：§r§0在目标方块处生成1块纯净水源。每次使用消耗2点充能。<BR>§7§lOrdo：§r§0引导你前往最近的节点。每次使用消耗2点充能。<BR>§8§lPerditio：§r§0若瞄准魔镜，会将你传送至与之链接的镜子。每次使用消耗16点充能。（可能需要潜行右键点击来操作）
+witchinggadgets_research_page.GEMCUTTING.7.noMirrors=§e§lAer：§r§0风之力会推动你前行。每次使用消耗1点充能。<BR>§2§lTerra：§r§0在你周围生成一间小型安全房间。材料取决于强度。每次使用消耗1点充能。<BR>§c§lIgnis：§r§0在目标方块处点燃火焰。每次使用消耗1点充能。<BR>§3§lAqua：§r§0在目标方块处生成1块纯净水源。每次使用消耗2点充能。<BR>§f§lOrdo：§r§0引导你前往最近的节点。每次使用消耗2点充能。<BR>§8§lPerditio：§r§0释放一道能量波，击退并使周围敌人失明。每次使用消耗2点充能。
 #
-witchinggadgets_research_name.GEMCUT_TABLE=桌形琢型
-witchinggadgets_research_text.GEMCUT_TABLE=[WG]辉煌
-witchinggadgets_research_page.GEMCUT_TABLE.1=<IMG>witchinggadgets:textures/gui/research/gemcuts.png:80:0:80:80:1</IMG>The table cut is
+witchinggadgets_research_name.GEMCUT_TABLE=台式琢型
+witchinggadgets_research_text.GEMCUT_TABLE=[WG] 闪亮
+witchinggadgets_research_page.GEMCUT_TABLE.1=<IMG>witchinggadgets:textures/gui/research/gemcuts.png:80:0:80:80:1</IMG>台式琢型是
 witchinggadgets_research_name.GEMCUT_STEP=阶梯琢型
-witchinggadgets_research_text.GEMCUT_STEP=[WG]寒芒
-witchinggadgets_research_page.GEMCUT_STEP.1=<IMG>witchinggadgets:textures/gui/research/gemcuts.png:160:0:80:80:1</IMG>The table cut is
+witchinggadgets_research_text.GEMCUT_STEP=[WG] 铮亮
+witchinggadgets_research_page.GEMCUT_STEP.1=<IMG>witchinggadgets:textures/gui/research/gemcuts.png:160:0:80:80:1</IMG>台式琢型是
 witchinggadgets_research_name.GEMCUT_ROSE=玫瑰琢型
-witchinggadgets_research_text.GEMCUT_ROSE=[WG]闪耀
-witchinggadgets_research_page.GEMCUT_ROSE.1=<IMG>witchinggadgets:textures/gui/research/gemcuts.png:0:80:80:80:1</IMG>The table cut is
+witchinggadgets_research_text.GEMCUT_ROSE=[WG] 闪耀
+witchinggadgets_research_page.GEMCUT_ROSE.1=<IMG>witchinggadgets:textures/gui/research/gemcuts.png:0:80:80:80:1</IMG>台式琢型是
 witchinggadgets_research_name.GEMCUT_OVAL=椭圆琢型
-witchinggadgets_research_text.GEMCUT_OVAL=[WG]微光
-witchinggadgets_research_page.GEMCUT_OVAL.1=<IMG>witchinggadgets:textures/gui/research/gemcuts.png:80:80:80:80:1</IMG>椭圆琢型是宝石雕琢的顶点。这种琢型的宝石会用在饰品制作上，也可镶嵌在大多数的护甲和工具上，为其赋予对应效果。查看后续页面中的列表以了解更多。
+witchinggadgets_research_text.GEMCUT_OVAL=[WG] 莹辉
+witchinggadgets_research_page.GEMCUT_OVAL.1=<IMG>witchinggadgets:textures/gui/research/gemcuts.png:80:80:80:80:1</IMG>椭圆琢型是宝石切割中的完美之作。它可用于制作饰品，也可镶嵌到大多数盔甲和工具上，为其赋予镶嵌效果。列表见后续页面。
 
 
 #-----------------------#
 #ELDRITCH
 #-----------------------#
 witchinggadgets_research_name.WGELDRITCHBASE=邪术研究
-witchinggadgets_research_text.WGELDRITCHBASE=[WG]凝视虚空
-witchinggadgets_research_page.WGELDRITCHBASE.1=你的研究表明虚空金属是制作工具的绝佳选择，但它们也能作出强有力的屏障，使得除所有者以外的任何人都无法通过。
+witchinggadgets_research_text.WGELDRITCHBASE=[WG] 凝视虚空
+witchinggadgets_research_page.WGELDRITCHBASE.1=你的研究已经证明，虚金属不仅适合制作精良工具，也能用来构筑坚固屏障：它在外人看来仿佛坚不可摧，却能让主人径直穿过。
 
 #PRIMORDIALGLOVE
-witchinggadgets_research_name.PRIMORDIALGLOVE=元始手套
-witchinggadgets_research_text.PRIMORDIALGLOVE=[WG]各自独立
-witchinggadgets_research_page.PRIMORDIALGLOVE.1=元始珍珠的研究让你开始进一步破解先前所遇到的邪术文字。其中包括了一套装备的设计，它们似乎能通过宝石引导虚空之力。可惜的是，只有手套部分的文本勉强可以辨别出。<BR>该手套内置一个§5节点换能器§0，它一旦抓取到节点，就再也不会将其释放出来，新的节点会替代现有的。<BR>在上面的5个接口安装蕴魔宝石后，你就能引导出宝石的力量了。宝石的充能速度取决于手套内节点所含的要素。
-witchinggadgets_research_page.PRIMORDIALGLOVE.2=接口会稳定其中的宝石，因此一旦安装，宝石就不会粉碎而是再充能<BR>若要选择激活的宝石，只需使用切换法杖核心的键位即可。潜行时按切换键可以打开它的界面，在这里就可以添加或取出宝石。<BR>制作过程不会消耗珍珠。
+witchinggadgets_research_name.PRIMORDIALGLOVE=元始护手
+witchinggadgets_research_text.PRIMORDIALGLOVE=[WG] 其他物品另行出售
+witchinggadgets_research_page.PRIMORDIALGLOVE.1=借助元始珍珠的知识，你得以解读此前接触过的一些邪术文字。其中记载着一套盔甲的图纸，旨在通过宝石引导虚空能量。遗憾的是，其中只有护手部分的草图可以被解读。<BR>这只护手内置§5节点换能器§0，当它的利爪夹住一个节点后，便再也不会松开，除非被另一个节点替代。<BR>该装置上的五个插槽可嵌入注魔宝石，并能引导其中的力量，而它们的充能速度取决于所容纳节点的元素。
+witchinggadgets_research_page.PRIMORDIALGLOVE.2=需要注意的是，插槽会稳定其中的宝石，因此它们在使用时不会破碎，只会单纯地重新充能。<BR>要切换当前启用的宝石，使用与切换法杖核心相同的按键绑定。潜行时按下该键可打开物品栏，以添加或移除宝石。<BR>合成过程中不会消耗珍珠。
 
 #PRIMORDIALGEARSET
-witchinggadgets_research_name.PRIMORDIALGEARSET=元始启示录
-witchinggadgets_research_text.PRIMORDIALGEARSET=[WG]异域战争！
-witchinggadgets_research_page.PRIMORDIALGEARSET.1=就像一道闪电划过，之前所见的笔迹突然变得如水晶一般澄澈。你修复的页面所记载的是元始锻造术，一种高能的注魔工艺。有了它你应该就能制作出更卓越的装备了。它的设计表明这些物品并不适合旅行的奇术使。它们是为了与虚空生物间不可避免的冲突而准备的。与它们战斗的话，以其人之道还至其人之身不是最好的么？<BR>为了武装并保护自己，你需要使用虚空金属块和含有元始之力的物品。
-witchinggadgets_research_page.PRIMORDIALGEARSET.2=还没有结束！这些装备上的符文和槽位表明它们还能进一步强化。每一件都能被注入元素之力，极大地发掘其潜能！
+witchinggadgets_research_name.PRIMORDIALGEARSET=元始启示
+witchinggadgets_research_text.PRIMORDIALGEARSET=[WG] 向邪术族裔宣战！
+witchinggadgets_research_page.PRIMORDIALGEARSET.1=如闪电划过一般，先前还难以辨认的字迹此刻变得清晰无比。你已复原了关于元始锻造的书页，一种高能的注魔工艺。凭借它，你将打造出远超当前装备的部件。其设计清楚地表明，这些物品并非为游历的奇术使所备。这是为与虚空生物那无可避免的冲突所做的准备。而还有什么比用它们的知识铸成的金属更适合对抗它们呢？<BR>你将用整块虚空金属塑造器物，以蕴含元始力量的装备护身、武装自己。
+witchinggadgets_research_page.PRIMORDIALGEARSET.2=但还不止如此！上述装备上的符文与插槽非常适合进行灌注强化，进一步提升其潜力。每一件都注入了元素能力，使其潜能大幅增长！
 
 #PRIMORDIALWEAPONRY
 witchinggadgets_research_name.PRIMORDIALWEAPONRY=元始武器
-witchinggadgets_research_text.PRIMORDIALWEAPONRY=[WG]移动式始源能量发射平台
-witchinggadgets_research_page.PRIMORDIALWEAPONRY.1=元始武器是为了斩杀邪恶生物而设计的，它们超越了你先前制作的任何魔法武器。各自不仅拥有不同的能力，还能被赋予元始亲和力，进一步获取特殊效果。不要被它们巨大的外观所吓倒，持有者并不会感觉到其重量，而被攻击的目标就不一样了。
-witchinggadgets_research_page.PRIMORDIALWEAPONRY.2=元始大剑似乎能助你攻击敌人的弱点。它的剑刃会攻击目标的颈部并将其斩首。<BR>元始战锤则会凭借自身巨大的重量将对手击垮。对史莱姆和蜘蛛的伤害加倍，其他的目标则有几率受到冲击。它也能破坏3x3区域的方块，潜行时无效。<BR>元始巨斧可以轻而易举地切除树叶，或是撕裂盔甲。敌人的护甲越高武器的伤害也就越高，护甲本身也会受到额外伤害的影响。
-witchinggadgets_research_page.PRIMORDIALWEAPONRY.3=§l§n     元始亲和：     §r<BR>§nAer:§r武器会攻击多个目标。<BR>§nTerra:§r用武器格挡后会获得抗性，最多叠加3级。<BR>§nIgnis:§r引燃攻击目标，并提升其受到的所有火焰伤害。<BR>§nAqua:§r目标会被覆上消融之水，持续受到伤害。受该影响致死的目标会掉落晶化源质。<BR>§nOrdo:§r 极大提升击杀的经验值，目标会掉落更多经验球。<BR>§nPerditio:§r 攻击会使目标虚弱并陷入饥饿。
+witchinggadgets_research_text.PRIMORDIALWEAPONRY=[WG] 移动式元始能量发射平台
+witchinggadgets_research_page.PRIMORDIALWEAPONRY.1=元始武器只为斩杀邪恶生物而打造，其威能已远超你此前制作过的任何魔法武器。它们不仅各自带有一项独特的被动能力，还可调谐至某种元始亲和，从而获得额外效果。别被它们庞大的外形吓到，持有者不会感受到其重量，被挥击命中的目标可就不一样了。
+witchinggadgets_research_page.PRIMORDIALWEAPONRY.2=元始大剑似乎会助你校准挥击方向，剑刃常会命中敌人的颈部，造成斩首。<BR>元始战锤凭借惊人的重量，能直接把敌人压扁。对史莱姆和蜘蛛造成双倍伤害，并有机会使其他目标受到重伤。挖掘时还会破坏3x3范围内的方块，除非你正在潜行。<BR>元始巨斧劈开树叶如热刀切黄油，破开盔甲也同样轻松。武器伤害会随敌人护甲值提高，护甲自身也会承受更高的损耗。
+witchinggadgets_research_page.PRIMORDIALWEAPONRY.3=§l§n     元始亲和：     §r<BR>§nAer：§r武器可同时命中多个敌人，而非单个。<BR>§nTerra：§r用该武器格挡时，你会获得抗性增益，最多可叠加至3级。<BR>§nIgnis：§r攻击会点燃目标，并为其覆上余烬，使其受到的所有火焰伤害提高。<BR>§nAqua：§r目标会被覆上消融之水，持续受到伤害。受影响的敌人会掉落结晶化源质。<BR>§nOrdo：§r击杀敌人获得的经验值大幅提升，使其掉落远多于平常的经验球。<BR>§nPerditio：§r攻击会使目标陷入虚弱和饥饿。
 
 #PRIMORDIALCLAYMORE
 witchinggadgets_research_name.PRIMORDIALCLAYMORE=元始大剑
-witchinggadgets_research_text.PRIMORDIALCLAYMORE=[WG]与头颅同在！
+witchinggadgets_research_text.PRIMORDIALCLAYMORE=[WG] 砍掉他们的脑袋！
 witchinggadgets_research_page.PRIMORDIALCLAYMORE.1=元始大剑只是为了战斗和铲除邪恶而生。它的重量极其惊人，但不知为何，使用者却感觉不到。而被它所砍中的敌人就不同了。它的剑刃似乎能助你瞄向敌人的颈部，因此斩首发生得相当频繁。
 
 #PRIMORDIALHAMMER
 witchinggadgets_research_name.PRIMORDIALHAMMER=元始战锤
-witchinggadgets_research_text.PRIMORDIALHAMMER=[WG]pia~
-witchinggadgets_research_page.PRIMORDIALHAMMER.1=元始战锤拥有着巨大的锤头，能破坏你前方3x3区域的方块。<BR>它能对史莱姆一类的生物施以毁灭性的打击，造成双倍的伤害并将它们击飞。
+witchinggadgets_research_text.PRIMORDIALHAMMER=[WG] 压扁
+witchinggadgets_research_page.PRIMORDIALHAMMER.1=元始战锤。它的锤头不仅巨大，散发出的力量似乎还波及更广，能破坏你前方3x3区域内的方块。<BR>对史莱姆类生物的效果极其致命，伤害翻倍，还能把它们拍得四处飞溅。
 
 #PRIMORDIALGREATAXE
 witchinggadgets_research_name.PRIMORDIALGREATAXE=元始巨斧
-witchinggadgets_research_text.PRIMORDIALGREATAXE=[WG]将它们撕碎
-witchinggadgets_research_page.PRIMORDIALGREATAXE.1=元始巨斧可以轻而易举地破坏树叶和木头。但它那锋利的边缘可不是只能用来砍树的。
+witchinggadgets_research_text.PRIMORDIALGREATAXE=[WG] 将它们劈开
+witchinggadgets_research_page.PRIMORDIALGREATAXE.1=元始巨斧可切开枝叶与木头，就像热刀切过黄油一般轻松。但它锋利的刃口能劈开的可远不止木头。
 
-witchinggadgets_research_name.PRIMORDIALARMOR=元始护甲
-witchinggadgets_research_text.PRIMORDIALARMOR=[WG]双足坦克
-witchinggadgets_research_page.PRIMORDIALARMOR.1=元始护甲能为你提供绝佳的保护。它不仅能抵御许多伤害，还能接受符文附魔，让你能进一步强化它。它们的特殊效果取决于其元始亲和，这些效果也能来回切换。§o（默认键位：Shift+右击）§r<BR>和要塞盔甲一样，它也能装上揭示护目镜和其他的面具。
-witchinggadgets_research_page.PRIMORDIALARMOR.2=§l§n     元始亲和：     §r<BR>§nAer§r：任何射向你的弹射物都会被一阵气流捕获并原路弹回射击者。<BR>§nTerra§r：对通常能穿透你护甲的伤害提供更强防护。<BR>§nIgnis§r：你受到的火焰与爆炸伤害大幅降低，并在需要时自动熄灭火焰。<BR>§nAqua§r：能治愈腐化之毒、中毒、失明，凋零和反胃这类轻微症状。对扭曲效果无效。<BR>§nOrdo§r：所有扭曲类状态效果的严重程度与持续时间都会降低。<BR>§nPerditio§r：对使用者的大部分攻击都会让攻击者陷入失明和缓慢效果。
+witchinggadgets_research_name.PRIMORDIALARMOR=元始盔甲
+witchinggadgets_research_text.PRIMORDIALARMOR=[WG] 双足坦克
+witchinggadgets_research_page.PRIMORDIALARMOR.1=元始盔甲能让你对敌人的防护趋于完美。它自身就能抵挡相当多的伤害，同时还可接受符文强化，让你进一步增强它。除此之外，它还会根据你所切换的元始亲和产生不同效果。§o（默认键位：Shift + 右键点击）§r<BR>和要塞盔甲一样，它也能装上揭示护目镜和其他的面具。
+witchinggadgets_research_page.PRIMORDIALARMOR.2=§l§n     元始亲和：     §r<BR>§nAer：§r任何射向你的弹射物都会被一阵气流截住，并原样弹回射击者。<BR>§nTerra：§r提升对通常会穿透护甲的攻击的防护。<BR>§nIgnis：§r你受到的火焰与爆炸伤害大幅降低，并在需要时自动熄灭火焰。<BR>§nAqua：§r能治愈腐化之毒、中毒、失明，凋零和反胃这类轻微症状。对扭曲效果无效。<BR>§nOrdo：§r所有基于扭曲的状态效果的强度与持续时间都会降低。<BR>§nPerditio：§r大多数命中使用者的攻击都会招致复仇，使攻击者陷入失明与缓慢。
 #witchinggadgets_research_name.PRIMORDIALHELMET=Primordial Helm
 #witchinggadgets_research_text.PRIMORDIALHELMET=[WG] 
 #witchinggadgets_research_page.PRIMORDIALHELMET.1=
@@ -566,51 +566,51 @@ witchinggadgets_research_page.PRIMORDIALARMOR.2=§l§n     元始亲和：     �
 #EMPOWERPEARL
 witchinggadgets_research_name.EMPOWERPEARL=珍珠焕活
 witchinggadgets_research_text.EMPOWERPEARL=[WG]120 bpm
-witchinggadgets_research_page.EMPOWERPEARL.1=元始珍珠昔日的力量已然消失。不，还没有消失，它只是变成了另一个物品。还有希望。珍珠本身仍然保存完好，你只是需要再一次给它注入能量……
+witchinggadgets_research_page.EMPOWERPEARL.1=曾流淌于元始珍珠中的力量已然消散。嗯，倒也不是消失，只是被注入了另一件物品。但并非全无希望！珍珠本身依旧存在，你只需再次通过注魔为它赋能……
 
 #TERRAFORMER
 witchinggadgets_research_name.TERRAFORMER=奇术群系转化
-witchinggadgets_research_text.TERRAFORMER=[WG]随我心意，速速转变！
-witchinggadgets_research_page.TERRAFORMER.1=当普通的园艺不再足够，当你想要将那苦闷的雨变为美丽的雪，当你那该死的蜜蜂们不愿在当前的气候下工作：是时候用上奥术群系转化器了。<BR>在它的顶端放上核心，它就会调谐到某种要素。这个装置会消耗对应要素的源质以及§2Terra§0 Vis。每消耗4点源质和4点Vis，它就会改变周围16格以内某一处的生物群系。
+witchinggadgets_research_text.TERRAFORMER=[WG] 斯拉提巴法斯特！
+witchinggadgets_research_page.TERRAFORMER.1=当简单的园艺已不再够用，当你想把那苦闷的雨变成美丽的雪，或是你那该死的蜜蜂在当前气候下拒绝工作时：就该动用奥术群系转化器了。<BR>在顶部放置一枚核心，它便会调谐至某个要素。该装置会消耗对应要素的源质以及§2Terra§0 Vis。每消耗4点源质和4点Vis，它就会改变16格半径内附近某一坐标处的生物群系。
 
 witchinggadgets_research_name.TERRAFORMFOCUS_PLAINS=群系核心：平原
-witchinggadgets_research_text.TERRAFORMFOCUS_PLAINS=[WG]一望无垠
-witchinggadgets_research_page.TERRAFORMFOCUS_PLAINS.1=代表最基础的群系核心。<BR>……<BR> 它需要§2Herba§0源质来运行。
-witchinggadgets_research_name.TERRAFORMFOCUS_COLDTAIGA=群系核心：冰原
-witchinggadgets_research_text.TERRAFORMFOCUS_COLDTAIGA=[WG]凛冬将至
-witchinggadgets_research_page.TERRAFORMFOCUS_COLDTAIGA.1=与沙漠核心截然相反，群系核心：冰原会将周围的区域转化为冬季乐园。<BR>……  <BR>需要§bGelum§0源质才能工作。
+witchinggadgets_research_text.TERRAFORMFOCUS_PLAINS=[WG] 平原平平无奇
+witchinggadgets_research_page.TERRAFORMFOCUS_PLAINS.1=最基础的群系核心，代表平原群系。<BR>...<BR>要让它发挥作用，需要为其提供§2Herba§0源质。
+witchinggadgets_research_name.TERRAFORMFOCUS_COLDTAIGA=群系核心：积雪针叶林
+witchinggadgets_research_text.TERRAFORMFOCUS_COLDTAIGA=[WG] 凛冬将至
+witchinggadgets_research_page.TERRAFORMFOCUS_COLDTAIGA.1=与沙漠核心截然相反，群系核心：积雪针叶林能将周围区域化作一片冬日仙境。<BR>...<BR>需要§bGelum§0源质才能运作。
 witchinggadgets_research_name.TERRAFORMFOCUS_DESERT=群系核心：沙漠
-witchinggadgets_research_text.TERRAFORMFOCUS_DESERT=[WG]不是你喜欢的甜点！
-witchinggadgets_research_page.TERRAFORMFOCUS_DESERT.1=炎热的太阳，滚烫的沙子，没有水，还有一堆尖刺仙人掌。即便是邪术学也没法解释为什么会有人想要生活在这样的环境里。<BR>……<BR>对于那些疯狂的家伙们，给这个核心供应§cIgnis§0源质就能实现了。
-witchinggadgets_research_name.TERRAFORMFOCUS_JUNGLE=群系核心：雨林
-witchinggadgets_research_text.TERRAFORMFOCUS_JUNGLE=[WG]欢迎！
-witchinggadgets_research_page.TERRAFORMFOCUS_JUNGLE.1=这位热爱动物的奇术使竭尽全力让他的猫咪们开心。住在丛林中虽然极其容易出汗，但应该能让它们回想起自己曾是灌木丛中凶猛捕食者的过去……在它们变成挡箱子的烦人家伙之前。<BR>……<BR>为了让此核心生效，需要§6Arbor§0源质。
+witchinggadgets_research_text.TERRAFORMFOCUS_DESERT=[WG] 不是甜点，你这贪吃鬼！
+witchinggadgets_research_page.TERRAFORMFOCUS_DESERT.1=烈日、热沙、滴水不见，还有一堆带刺的仙人掌。就连邪术知识也解释不了为什么会有人想把这种环境留在身边。<BR>...<BR> 给那些疯子们准备吧：向这个核心供给§cIgnis§0源质就行了。
+witchinggadgets_research_name.TERRAFORMFOCUS_JUNGLE=群系核心：丛林
+witchinggadgets_research_text.TERRAFORMFOCUS_JUNGLE=[WG] 欢迎！
+witchinggadgets_research_page.TERRAFORMFOCUS_JUNGLE.1=这位爱护动物的奇术使竭尽全力让他的猫咪们开心。住在丛林里虽然热得让人汗流浃背，却能让它们想起自己曾在灌木丛中作为凶猛掠食者的往昔……在它们变成挡箱子的烦人精之前。<BR>...<BR>要让此核心生效，需要§6Arbor§0源质。
 witchinggadgets_research_name.TERRAFORMFOCUS_HELL=群系核心：地狱
-witchinggadgets_research_text.TERRAFORMFOCUS_HELL=[WG]钻穿下界
-witchinggadgets_research_page.TERRAFORMFOCUS_HELL.1=实话说，就算这些神智被扭曲的家伙们都不会想要住在熔岩和硫磺环绕的地方。<BR>……<BR>什么？！你想？！好吧，随你了。给这个核心供应§cInfernus§0源质，然后享受你的人间地狱吧。
+witchinggadgets_research_text.TERRAFORMFOCUS_HELL=[WG] 去他的下界
+witchinggadgets_research_page.TERRAFORMFOCUS_HELL.1=说实话，就连那些被脑中扭曲逼疯的人也不想住在满是熔岩与硫磺的地方。<BR>...<BR>什么？！你想？！那随你便。给核心供给§cInfernus§0源质，然后享受人间地狱吧。
 witchinggadgets_research_name.TERRAFORMFOCUS_MUSHROOM=群系核心：蘑菇岛
-witchinggadgets_research_text.TERRAFORMFOCUS_MUSHROOM=[WG]哞~！
-witchinggadgets_research_page.TERRAFORMFOCUS_MUSHROOM.1=颜色可能令人不适，牛的样子也很滑稽，但凭借其保证无怪物的特性，蘑菇岛是理想的度假胜地。<BR>…… <BR>现在，你可以将这种感觉带到你家门口，只需为此核心提供§aLimus§0源质。
+witchinggadgets_research_text.TERRAFORMFOCUS_MUSHROOM=[WG] 哞——菇！
+witchinggadgets_research_page.TERRAFORMFOCUS_MUSHROOM.1=颜色也许有点让人不适，牛看起来也挺滑稽，但蘑菇岛能保证不刷怪，简直是理想的度假胜地。<BR>……<BR>而现在，只要给这枚核心供给§aLimus§0源质，你就能把这种氛围带到自家门口。
 witchinggadgets_research_name.TERRAFORMFOCUS_TAINT=群系核心：腐化之地
-witchinggadgets_research_text.TERRAFORMFOCUS_TAINT=[WG]带走我的眼泪！
-witchinggadgets_research_page.TERRAFORMFOCUS_TAINT.1=你已经这般疯狂了。人工制造腐化之地？不仅仅是腐化瓶，而是想要更大的面积？<BR>你还在为此研究？好吧，你只要给这个核心供应§5Vitium§0源质然后一个人疯去吧。
+witchinggadgets_research_text.TERRAFORMFOCUS_TAINT=[WG] 拿走我的眼泪吧，可那还远远不够！
+witchinggadgets_research_page.TERRAFORMFOCUS_TAINT.1=就是这样。到这一步，你基本已经够得上“疯子”的资格了。人工制造腐化之地？而且不只是用点装瓶的腐化，而是大规模地改造地形？<BR>...<BR>哦，你是为了研究才这么干的？那没问题。只要给这个核心供一些§5Vitium§0源质，然后尽情发疯吧。
 witchinggadgets_research_name.TERRAFORMFOCUS_END=群系核心：末地
-witchinggadgets_research_text.TERRAFORMFOCUS_END=[WG]末地降临
-witchinggadgets_research_page.TERRAFORMFOCUS_END.1=不知何故我突然觉得已经习惯了末地冰冷的气息以及末影人们。<BR>……<BR>给这个核心供应§5Alienis§0源质然后生活在冰冷孤寂的末地吧。
+witchinggadgets_research_text.TERRAFORMFOCUS_END=[WG] 去他的末地
+witchinggadgets_research_page.TERRAFORMFOCUS_END.1=不知为何，我总觉得这事不会有好结局，寒冷的小行星和末影人。<BR>...<BR>给它供应§5Alienis§0源质，然后住在寒冷又孤寂的地方吧。
 witchinggadgets_research_name.TERRAFORMFOCUS_RIVER=群系核心：河流
-witchinggadgets_research_text.TERRAFORMFOCUS_RIVER=[WG]如生命一般的河流
-witchinggadgets_research_page.TERRAFORMFOCUS_RIVER.1=钓鱼是每个奇术使最喜欢的事情。这就是为什么他们通常喜欢住在河边。<BR>……<BR>给这个核心供应§bAqua§0源质。
+witchinggadgets_research_text.TERRAFORMFOCUS_RIVER=[WG] 生命如河
+witchinggadgets_research_page.TERRAFORMFOCUS_RIVER.1=钓鱼是奇术使最喜爱的技术。正因如此，他们中的许多人都决定在河边定居。<BR>...<BR>为其提供§bAqua§0源质。
 witchinggadgets_research_name.TERRAFORMFOCUS_OCEAN=群系核心：海洋
-witchinggadgets_research_text.TERRAFORMFOCUS_OCEAN=[WG]漂流
-witchinggadgets_research_page.TERRAFORMFOCUS_OCEAN.1=你为什么想要在你的房子里看到比河流更多的水呢？ 海上的空阔是如此浪漫？ 将你的河流核心升级至海洋等级然后享受水之苦力怕们的热情招待吧。<BR>……<BR>只需供给此群系核心§bAqua§0源质你就能和你的苦力怕新朋友愉快地玩耍了，顺便欣赏下这浪漫的景色吧。
+witchinggadgets_research_text.TERRAFORMFOCUS_OCEAN=[WG]住在船上
+witchinggadgets_research_page.TERRAFORMFOCUS_OCEAN.1=家里都有一条河了，为什么还想要更多水？海洋上那片空荡荡的水面很浪漫吗？把你的河流核心升级到海洋级，尽情享受那些传说中的水之苦力怕吧。<BR>...<BR>只要给这东西喂点§bAqua§0源质，就能和你的新苦力怕朋友们玩得开心，顺便欣赏浪漫海景。
 witchinggadgets_research_name.TERRAFORMFOCUS_MAGIC=群系核心：魔法森林
-witchinggadgets_research_text.TERRAFORMFOCUS_MAGIC=[WG]这是某种魔力
-witchinggadgets_research_page.TERRAFORMFOCUS_MAGIC.1=这个世界充斥着魔法，但你从未见过集中的魔法之地，所以是时候创造一个完全的魔法群系了。<BR>……<BR>给这个核心供应§cSano§0源质，感受周围充盈的魔力吧。
+witchinggadgets_research_text.TERRAFORMFOCUS_MAGIC=[WG] 这就是魔法
+witchinggadgets_research_page.TERRAFORMFOCUS_MAGIC.1=世界充满了魔法，但某些地方你却几乎感受不到，所以是时候创造一整个魔法群系了。<BR>...<BR>向其中投入§cSano§0，感受身边的魔法。
 
 # ADVANCED SCRIBING TOOLS
 witchinggadgets_research_name.ADVANCEDSCRIBINGTOOLS=进阶抄写工具
-witchinggadgets_research_text.ADVANCEDSCRIBINGTOOLS=[WG]比剑更有效
-witchinggadgets_research_page.ADVANCEDSCRIBINGTOOLS.1=每个奇术使都知道获取进一步研究所必需的墨水的痛苦。他经常不得不自己寻找鱿鱼！为了避免将来遇到这些麻烦，你已经想到了一套更有效的抄写工具。它们的制作成本可能很高，但它们神奇的墨水池是普通抄写工具的十倍。最重要的是，它不能由墨囊填充，而是从最纯净的光和少量的金子中重新填充。
+witchinggadgets_research_text.ADVANCEDSCRIBINGTOOLS=[WG] 笔锋胜于利剑
+witchinggadgets_research_page.ADVANCEDSCRIBINGTOOLS.1=每位奇术使都深知为继续研究而获取墨水的痛苦。多半时候，他还得亲自去猎杀鱿鱼！为避免日后再生波折，你构思出了一套强效得多的抄写工具。它们的制作成本或许不菲，但魔法墨水储量是普通抄写工具的十倍。更妙的是，补充墨水不再需要剖开黏滑鱿鱼取出的墨囊，而是用最纯净的光与少量黄金即可。
 
 
 #-----------------------#
@@ -618,73 +618,73 @@ witchinggadgets_research_page.ADVANCEDSCRIBINGTOOLS.1=每个奇术使都知道�
 #-----------------------#
 
 witchinggadgets_research_name.RUNICCLOAK=符文斗篷
-witchinggadgets_research_text.RUNICCLOAK=[WG]两全其美
-witchinggadgets_research_page.RUNICCLOAK.1=尽管符文护甲的保护很重要，你也想要魔法斗篷的能力。为什么不能两者兼得呢？<BR>将符文胸甲的魔力赋予魔法斗篷，你就能同时保有两者的能力。
+witchinggadgets_research_text.RUNICCLOAK=[WG] 两全其美
+witchinggadgets_research_page.RUNICCLOAK.1=虽然符文护甲提供的保护至关重要，但你也很喜欢魔法斗篷赋予的能力。何不两者兼得？<BR>将符文胸甲的附魔饰物固定到任意魔法斗篷上，你就能同时享受两者的好处。
 #
 witchinggadgets_research_name.LOOM=织机
-witchinggadgets_research_text.LOOM=[WG]编织魔力
-witchinggadgets_research_page.LOOM.1=为了进一步处理纺出的纱线，巫师就需要制作一台魔法织机来纺得魔法布匹。这个装置不仅能纺织丝线，还能给其注入各种§l要素§r，赋予其魔法特性。为此你需要在附近放置装有源质的§l结界罐子§r。<BR>设定好配方后，只要用法杖轻触织机就能开始纺织了。
+witchinggadgets_research_text.LOOM=[WG] 编织魔法
+witchinggadgets_research_page.LOOM.1=要进一步加工纺纱得到的纱线与线，巫师需要亲手制作一台魔法织机，用来织造自己的魔法布匹。这个装置不仅会将线交织在一起，还会向其中注入各种§l要素§r，赋予它们魔法属性。要为织物注入要素，只需确保附近有一个装有要素的§l结界罐子§r即可<BR>设置好配方后，只需用法杖轻点织机即可开始纺织。
 #
 witchinggadgets_research_name.ARCANEAUTOCRAFTER=奥术合成器
-witchinggadgets_research_text.ARCANEAUTOCRAFTER=[WG]奥术自动合成！
-witchinggadgets_research_page.ARCANEAUTOCRAFTER.1=那些发现了永生秘密的法师拥有无尽的时间（你可以通过那些长长的白胡子认出他们）。但像你这样平凡的奇术使们又如何呢？为了尽可能的节省时间，为何不让其他人代替你进行枯燥无味的合成工作呢？当然，没人敢将法杖这样危险的东西交付给魔像，但这个有着半意识的木桌却可以胜任。
-witchinggadgets_research_page.ARCANEAUTOCRAFTER.2=只需要设定好想要的配方（普通配方或奥术合成），提供原料，必要的话还要一根充能的法杖，然后就可以让它为你工作了。要注意的是，合成的研究知识需求受限于放置方块的那个玩家。
+witchinggadgets_research_text.ARCANEAUTOCRAFTER=[WG] 自动奥术合成！
+witchinggadgets_research_page.ARCANEAUTOCRAFTER.1=那些发现了永生秘密的法师（认出他们靠的是长长的白胡子）拥有无尽的时间。可普通的奇术使呢？为了给自己省点时间，何不把枯燥又重复的合成操作交给别人来做？当然，没人会把法杖这种威力强大的东西托付给魔像，但这张半智能的木桌正合适。
+witchinggadgets_research_page.ARCANEAUTOCRAFTER.2=只需设定好想要的配方（普通配方或奥术合成），放入材料，必要时再提供一根充能法杖，然后等着它替你完成即可。不过请注意，它掌握的合成知识仅限于放置该方块的玩家所掌握的内容。
 #
 witchinggadgets_research_name.VORPALBLADE=斩首之剑
 witchinggadgets_research_text.VORPALBLADE=咔吱咔嚓
 witchinggadgets_research_page.VORPALBLADE.1=§o砍剁突刺好个翻飞宝剑<BR>修辞利刃一如雷鸣闪电<BR>空洞巨龙终于身首异处<BR>年轻英雄这才挂剑凯旋§r<LINE>传说中的利剑。其锋锐足以干净利落地劈开世人所知的一切物质，更有极大概率对绝大多数敌人造成致命一击并将其斩首。
 #
 witchinggadgets_research_name.WALLMIRROR=墙上的魔镜
-witchinggadgets_research_text.WALLMIRROR=[WG]最魔的法！
-witchinggadgets_research_page.WALLMIRROR.1=深入研究镜子的魔法让你发现了处于世界间虚空中的避风港。<BR>虽然这里充满了魔力，但除此之外什么都没有。尽管你能站立，这里却没有可见的地面。<BR>这是个绝妙的旅行空间。这片存在于世界和世界间的虚空广袤又空旷，在这里存储你的物品也很方便。
-witchinggadgets_research_page.WALLMIRROR.2=§l进入：§r<BR>把镜子放在合适的地方。右键它打开传送门。从任何镜子进入的都是同一片空间，但是生成的出去的传送门只会通向来时的镜子。也就是说只有一块镜子放置在主世界时才能出去。<BR><BR>§l指引：§r<BR>当你走动时，脚下的5x5会出现隐形的地板。这些地板可以用普通方块右键来替换，由此可以放置方块。跳跃上升时地板也会生成在脚下。按住下蹲可以下降。
+witchinggadgets_research_text.WALLMIRROR=[WG] 最魔的法！
+witchinggadgets_research_page.WALLMIRROR.1=对镜子魔法的进一步钻研，让你在世界之间的虚空里发现了一处安全的庇护所。<BR>此地充盈着魔法，除此之外却仿佛空无一物。这里看不到任何地面，可你竟能稳稳站在上面。<BR>这片空间似乎极佳的通行手段。由于它广阔而空旷，把你的任何物品存放在这处世界间的虚空中应该都很容易。
+witchinggadgets_research_page.WALLMIRROR.2=§l进入方式：§r<BR>将镜子放在任意喜欢的位置。想开启传送门时，只需右键点击它。无论从哪面镜子进入，所抵达的维度都是同一个，但返回用的传送门只会在进入处生成。这意味着你只能在主世界放置了另一面镜子的位置离开。<BR><BR>§l移动方式：§r<BR>无论你走到哪里，脚下都会生成一片5x5的隐形地面。右键点击这些方块即可将它们替换为普通方块，方便你在那里建造。跳跃即可上升，地面会随你移动。按住潜行键则会下降。
 #
 
 
 # ELITE RUNIC ARMOR
 witchinggadgets_research_name.ELITERUNICARMOR=精英符文护甲
-witchinggadgets_research_text.ELITERUNICARMOR=[WG]防护过当！
-witchinggadgets_research_page.ELITERUNICARMOR.1=虽然符文护甲可以提供优秀的防护，但你还发现你能把这些符文附加到其他的盔甲之上。这样你不仅能得到普通的护甲，他们更大的表面可以附加更多的符文，从而增加盔甲可以提供的符文护盾容量。聪明的魔法师会使用全新装填的抄写工具，因为这个过程会消耗一百单位的墨水，一般的笔会因此损坏。
+witchinggadgets_research_text.ELITERUNICARMOR=[WG] 超载护盾！
+witchinggadgets_research_page.ELITERUNICARMOR.1=虽然符文护甲是一种出色的防护手段，但你逐渐意识到，也可以把这些符文刻到真正的盔甲上。这样一来，你不仅能获得常规护甲值，更大的表面积还能容纳更多符文，从而提升这套盔甲提供的符文池。明智的法师会使用新获得的抄写工具，因为这个过程会消耗一百单位墨水，普通羽毛笔会因此损坏。
 #
 # ELITE ARMOR SETS
 witchinggadgets_research_name.DEMONIC_HELM=利维坦的头盔
-witchinggadgets_research_text.DEMONIC_HELM=[WG]一个兽从海中上来，有十角七头
-witchinggadgets_research_page.DEMONIC_HELM.1=穿戴此头盔时，你能轻松穿越怪物居住的深渊。你能在那里呼吸，能看穿最浓稠的黑暗。
+witchinggadgets_research_text.DEMONIC_HELM=[WG] 一个兽从海中上来，有十角七头
+witchinggadgets_research_page.DEMONIC_HELM.1=戴上这顶头盔后，那头怪兽所栖身的深渊也将变得易于穿行。即便身处深处，你也能找到可供呼吸的空气，并能穿透最浓重的黑暗视物。
 #
 witchinggadgets_research_name.DEMONIC_CHEST=阿撒泻勒的胸铠
-witchinggadgets_research_text.DEMONIC_CHEST=[WG]我就观看，见有一匹灰色马。骑在马上的，名字叫作死。
-witchinggadgets_research_page.DEMONIC_CHEST.1=他杀的人倒在他的脚下。穿上这个胸铠的人会获得飞行效果和吸血。穿着这件地狱盔甲时，击杀任何生物都将吸取它们的生命力，穿戴者会吸收20%所击杀生物的生命值，转换为自己的伤害吸收值。这些临时的心只会持续10分钟。只有击杀10颗心以上生命值的生物才会触发这个效果。如果不足10颗心，击杀只会获得20秒的饱和效果。
+witchinggadgets_research_text.DEMONIC_CHEST=[WG] 我就观看，见有一匹灰色马。骑在马上的，名字叫作死。
+witchinggadgets_research_page.DEMONIC_CHEST.1=凡遭他害的，都仆倒在他脚前。穿戴这件胸甲时，穿戴者不仅会获得飞行能力，还会获得生命吸取能力。杀死任何生物时，这件地狱铠甲的穿戴者都会吸收其一部分生命力，使上述穿戴者获得被杀生物生命值的20%，表现为伤害吸收心。这些额外生命值仅持续十分钟。只有拥有10颗心或更多的生物才是此法术的有效猎物。若这还不够，穿戴者杀死任何生物时还会获得20秒的饱和效果。
 #
 witchinggadgets_research_name.DEMONIC_LEGS=狼人的护胫
-witchinggadgets_research_text.DEMONIC_LEGS=[WG]这些利爪生来就是为了猛扑！
-witchinggadgets_research_page.DEMONIC_LEGS.1=狼人是凶猛的野兽，被激怒时更是如此。这些护胫注入了代表狼人的要素，赋予你巨大的速度。如果你受到攻击，它们会让你怒火中烧，大大增加你的伤害。冲刺时，按住指定的键（默认：Ctrl）以获得加速效果。
+witchinggadgets_research_text.DEMONIC_LEGS=[WG] 这双爪子生来就是为了飞扑的！
+witchinggadgets_research_page.DEMONIC_LEGS.1=狼人是凶猛的野兽，被激怒时更是如此。这副注入了代表它们的要素的护胫，会赋予你惊人的速度。若你遭到攻击，它会让你陷入血怒，大幅提升伤害。疾跑时按住指定按键（默认：Ctrl）可获得急迫效果。
 #
 witchinggadgets_research_name.DEMONIC_BOOTS=贝希摩斯的爪子
-witchinggadgets_research_text.DEMONIC_BOOTS=[WG] 所到之处，寸草不生
-witchinggadgets_research_page.DEMONIC_BOOTS.1=这些爪型靴子让你跑得更快，同时免疫跌落伤害。它们的爪子还能让你爬墙。先下蹲再跳可以跳得更高，但有可能损坏脚下的方块。
+witchinggadgets_research_text.DEMONIC_BOOTS=[WG] 凡他脚掌所踏之地，他必使那地荒凉
+witchinggadgets_research_page.DEMONIC_BOOTS.1=这双带爪靴子能让你以更高速度奔跑，且不会因坠落而受伤。它的爪子还能让你攀爬墙壁。跳跃前潜行可跳得更高，但可能会损坏你下方的方块。
 #
 #
 witchinggadgets_research_name.ANGELIC_HELM=座天使头盔
-witchinggadgets_research_text.ANGELIC_HELM=[WG]光芒指引回家的路
-witchinggadgets_research_page.ANGELIC_HELM.1=就算在最深邃的黑暗中，一束光芒仍然为你闪耀。无论走到哪里，一个微弱的魔法光亮会伴你左右。它只会在黑暗的区域出现，一旦移动会很快消失。
+witchinggadgets_research_text.ANGELIC_HELM=[WG] 光芒指引回家的路
+witchinggadgets_research_page.ANGELIC_HELM.1=即使在最深邃的黑暗中，仍会有一束光为你闪耀。无论你走到哪里，一缕魔法微光都会伴随左右。它会在你离开后不久消散，且只会出现在黑暗区域。
 #
 witchinggadgets_research_name.ANGELIC_CHEST=炽天使胸铠
-witchinggadgets_research_text.ANGELIC_CHEST=[WG]圣光致盲！
-witchinggadgets_research_page.ANGELIC_CHEST.1=穿上这件胸甲，奇术使被光的力量所强化。他们被赋予了飞翔的能力，并获得更多力量。所站在的位置越亮，有更高的机会再生一些生命值。最后，这个胸甲包含一个异世界的口袋，可以让你在里面存放物品。用绑定的斗篷快捷键打开它们（默认：'G'）。
+witchinggadgets_research_text.ANGELIC_CHEST=[WG] 强光刺眼！
+witchinggadgets_research_page.ANGELIC_CHEST.1=穿戴这件胸甲时，奇术使会被光的力量强化。你将获得飞行能力，并受到光照增益。你所处环境越明亮，恢复一定生命值的概率就越高。此外，这件胸甲内还藏有异界口袋，可用于存放物品。使用斗篷快捷键（默认：'G'）即可打开它们。
 #
 witchinggadgets_research_name.ANGELIC_LEGS=智天使护胫
-witchinggadgets_research_text.ANGELIC_LEGS=[WG]绿……膝盖骨？
-witchinggadgets_research_page.ANGELIC_LEGS.1=当你在某位奇术使自力更生的田地周围潜行时，泥土将被耕种，耕地将被湿润。此外，如果不巧遇到危机，试着蹲下然后跳跃。你会跳到高空中，周围的生物会被暂时瘫痪。
+witchinggadgets_research_text.ANGELIC_LEGS=[WG] 绿……膝盖？
+witchinggadgets_research_page.ANGELIC_LEGS.1=当你潜行穿过某位奇术使种植补给品的田地时，泥土会被耕成耕地，耕地也会被润湿。此外，若你陷入困境，试试蹲下并跳跃。你会被高高弹向空中，周围的所有生物也会短暂瘫痪。
 #
-witchinggadgets_research_name.ANGELIC_BOOTS=女武神的安息日
-witchinggadgets_research_text.ANGELIC_BOOTS=[WG]羽毛般轻灵的脚步
-witchinggadgets_research_page.ANGELIC_BOOTS.1=这双靴子的魔法让你跑得更快，同时免疫跌落伤害。<BR>此外，你获得了能在任何液体表面行走的能力。包括水和熔岩。按住下蹲会下沉。
+witchinggadgets_research_name.ANGELIC_BOOTS=瓦尔基里的重靴
+witchinggadgets_research_text.ANGELIC_BOOTS=[WG] 轻如羽翼的步伐
+witchinggadgets_research_page.ANGELIC_BOOTS.1=借由这双战靴的魔法，你的移动速度将大幅提升，且不会受到摔落伤害。<BR>此外，你还将获得在任何液体表面行走的能力，包括水与熔岩。若按下潜行键，则会下沉。
 #
 witchinggadgets_research_name.THAUMICAPPLICATOR=
 witchinggadgets_research_text.THAUMICAPPLICATOR=[WG] 
 witchinggadgets_research_page.THAUMICAPPLICATOR.1=
 #
 
-tc.research_page.PRIMORDRIALPEARL.1=你开始理解如何使用元始珍珠，还发现了一种复制的方法以便日后使用。将元始珍珠锤成3枚碎片，你发现它们正在快速流失能量。应该有办法把这些碎片重新变回元始珍珠。
+tc.research_page.PRIMORDRIALPEARL.1=你已开始理解元始珍珠的运作原理，并找到了将其复制以备后用的方法。通过将元始珍珠锤碎成3块碎片，你发现它正在飞速流失能量。或许，有某种方法能将这些碎片各自重新聚合成一颗完整的珍珠。
 tc.research_name.PRIMORDRIALPEARL=元始珍珠
-tc.research_text.PRIMORDRIALPEARL=[GT:NH]你发现了一种魔法侧的复制方法;
+tc.research_text.PRIMORDRIALPEARL=[GT:NH] 你发现了一种魔法侧的复制方法;
