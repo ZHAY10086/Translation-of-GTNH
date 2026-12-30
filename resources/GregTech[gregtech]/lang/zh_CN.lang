@@ -548,9 +548,9 @@ gt.blockmachines.solarreflector.simple.single.name=太阳能反射器
 gt.blockmachines.solarreflector.simple.single.tooltip=清洁绿色能源运动的一份子\n请把我对准太阳能塔
 
 gt.blockmachines.tesseract.generator.name=超立方体发生器
-gt.blockmachines.tesseract.generator.tooltip=为相连的物品栏生成超立方体\n连接管道以输入物品\n同维度传输消耗512EU/t\n跨维度传输消耗2048EU/t
+gt.blockmachines.tesseract.generator.tooltip=为相连的物品栏生成超立方体\n连接管道以输入物品\n同维度传输消耗512 EU/t\n跨维度传输消耗2048 EU/t
 gt.blockmachines.tesseract.terminal.name=超立方体终端
-gt.blockmachines.tesseract.terminal.tooltip=远程访问超立方体发生器\n连接管道以抽取物品或流体\n从背面输出\n同维度传输消耗512EU/t\n跨维度传输消耗2048EU/t
+gt.blockmachines.tesseract.terminal.tooltip=远程访问超立方体发生器\n连接管道以抽取物品或流体\n从背面输出\n同维度传输消耗512 EU/t\n跨维度传输消耗2048 EU/t
 
 gt.blockmachines.vacuum.hatch.input.name=真空传送输入端口
 gt.blockmachines.vacuum.hatch.output.name=真空传送输出端口
@@ -1018,7 +1018,7 @@ gt.blockmachines.basicmachine.microwave.tier.12.name=史诗UFO引擎 IV
 gt.blockmachines.basicmachine.miner.tier.01.name=基础采矿机
 gt.blockmachines.basicmachine.miner.tier.02.name=优良采矿机
 gt.blockmachines.basicmachine.miner.tier.03.name=进阶采矿机
-gt.blockmachines.basicmachine.miner.tooltip=为你挖掘矿物\n使用螺丝刀调整工作区域\n使用软锤关机并回收管道\n§e%s§7EU/t，挖掘每个方块需要§f%s§7秒，不间断\n最大工作范围：§f%sx%s\n贫瘠矿石时运§f%s
+gt.blockmachines.basicmachine.miner.tooltip=为你挖掘矿物\n使用螺丝刀调整工作区域\n使用软锤关机并回收管道\n§e%s§7 EU/t，挖掘每个方块需要§f%s§7秒，不间断\n最大工作范围：§f%sx%s\n贫瘠矿石时运§f%s
 gt.blockmachines.basicmachine.mixer.tier.01.name=基础搅拌机
 gt.blockmachines.basicmachine.mixer.tier.02.name=进阶搅拌机
 gt.blockmachines.basicmachine.mixer.tier.03.name=进阶搅拌机 II
@@ -1099,7 +1099,7 @@ gt.blockmachines.basicmachine.printer.tier.08.name=终极印刷机
 gt.blockmachines.basicmachine.pump.tier.01.name=基础泵
 gt.blockmachines.basicmachine.pump.tier.02.name=优质泵
 gt.blockmachines.basicmachine.pump.tier.03.name=进阶泵
-gt.blockmachines.basicmachine.pump.tooltip=抽干海洋的最佳方案！\n§e%s§7EU运行一次，§f%s§7秒抽取1桶，不间断\n最大工作范围：§f%sx%s\n使用螺丝刀调整抽取范围\n使用软锤关机并回收管道\n默认情况下，管道碰到岩石时不会自动收回！\n使用电烙铁来让管道在碰到岩石时自动收回
+gt.blockmachines.basicmachine.pump.tooltip=抽干海洋的最佳方案！\n§e%s§7 EU运行一次，§f%s§7秒抽取1桶，不间断\n最大工作范围：§f%sx%s\n使用螺丝刀调整抽取范围\n使用软锤关机并回收管道\n默认情况下，管道碰到岩石时不会自动收回！\n使用电烙铁来让管道在碰到岩石时自动收回
 gt.blockmachines.basicmachine.recycler.tier.01.name=基础回收机
 gt.blockmachines.basicmachine.recycler.tier.02.name=进阶回收机
 gt.blockmachines.basicmachine.recycler.tier.03.name=进阶回收机 II
@@ -10087,7 +10087,7 @@ gt.book.punch_card_manual_v0.page12=为什么穿孔卡片要墨水制作？因�
 # Microwave Oven Manual
 gt.Book.Microwave Oven Manual.Name=微波炉手册
 gt.Book.Microwave Oven Manual.Page00=恭喜，你随意地将一本看上去空空如也的书塞进了微波炉，一些字符竟然凭空浮现而出！
-gt.Book.Microwave Oven Manual.Page01=你对着方才到手的微波炉扪心自问：“我为什么会需要这玩意儿？” 答案很简单。一台微波炉只要128EU即可工作，并且能以疯狂的速度烹饪食物。你再也不能找出什么别的机器——甚至是电炉，能将这件事做得像它一样又快又便宜了！
+gt.Book.Microwave Oven Manual.Page01=你对着方才到手的微波炉扪心自问：“我为什么会需要这玩意儿？” 答案很简单。一台微波炉只要128 EU即可工作，并且能以疯狂的速度烹饪食物。你再也不能找出什么别的机器——甚至是电炉，能将这件事做得像它一样又快又便宜了！
 gt.Book.Microwave Oven Manual.Page02=它是你烹饪食物最经济快捷的方式了——这也就是为什么几乎每个厨房都有一台微波炉 （详见 www.youwannabuyakitchen.ly）。
 gt.Book.Microwave Oven Manual.Page03=长时间暴露在微波下会导致癌症，但是我们怀疑Steve是否真的能活到他死于癌症的那一天。
 gt.Book.Microwave Oven Manual.Page04=不要放入任何金属，否则你将会获得一次“轻而易举”。
@@ -10313,7 +10313,7 @@ gt.blockmachines.basicgenerator.gasturbine.tooltip=需要可燃气体\n每秒产
 gt.blockmachines.basicgenerator.steamturbine.tier.01.name=基础蒸汽轮机
 gt.blockmachines.basicgenerator.steamturbine.tier.02.name=进阶蒸汽轮机
 gt.blockmachines.basicgenerator.steamturbine.tier.03.name=涡轮蒸汽轮机
-gt.blockmachines.basicgenerator.steamturbine.tooltip=将蒸汽转化为 EU\n基础比率：2L蒸汽 -> 1EU\n燃料效率：%s%%\n每秒消耗至多 %sL 蒸汽
+gt.blockmachines.basicgenerator.steamturbine.tooltip=将蒸汽转化为 EU\n基础比率：2L蒸汽 -> 1 EU\n燃料效率：%s%%\n每秒消耗至多 %sL 蒸汽
 
 # Basic Generators - Naquadah Reactor
 gt.blockmachines.basicgenerator.naquadah.tier.04.name=硅岩反应堆 Mk-I
@@ -10346,7 +10346,7 @@ gt.blockmachines.basicgenerator.magicenergyabsorber.tier.01.name=新手魔法能
 gt.blockmachines.basicgenerator.magicenergyabsorber.tier.02.name=达人魔法能源吸收器
 gt.blockmachines.basicgenerator.magicenergyabsorber.tier.03.name=大师魔法能源吸收器
 gt.blockmachines.basicgenerator.magicenergyabsorber.tier.04.name=宗师魔法能源吸收器
-gt.blockmachines.basicgenerator.magicenergyabsorber.tooltip=§n摄取附近的§d§n魔力§7§n：\n- %s\n- 每个范围内的§d末地水晶§7 %sEU\n§r\n§n 搜索范围（使用螺丝刀调整）：\n默认：§a%s\n最大：§a%s\n§r\n§n输入§d§n魔咒§7§n作为燃料：\n- 物品：每个§d魔咒§7质量×等级/最大 %sEU\n- 物品：每个§d魔咒§7质量×等级/最大 10000EU\n§r\n效率：§a%s%%
+gt.blockmachines.basicgenerator.magicenergyabsorber.tooltip=§n摄取附近的§d§n魔力§7§n：\n- %s\n- 每个范围内的§d末地水晶§7 %sEU\n§r\n§n 搜索范围（使用螺丝刀调整）：\n默认：§a%s\n最大：§a%s\n§r\n§n输入§d§n魔咒§7§n作为燃料：\n- 物品：每个§d魔咒§7质量×等级/最大 %sEU\n- 物品：每个§d魔咒§7质量×等级/最大 10000 EU\n§r\n效率：§a%s%%
 gt.blockmachines.basicgenerator.magicenergyabsorber.tooltip.dragon_egg.shared=机器上的§7§d龙蛋§7
 gt.blockmachines.basicgenerator.magicenergyabsorber.tooltip.dragon_egg.exclusive=机器上的§e§n专属§r§7§d龙蛋§7
 gt.blockmachines.basicgenerator.magicenergyabsorber.tooltip.thaumcraft=- 从§d充能节点§7 %sCV/t\n- 搜索范围内容器的每点§d源质§7 %sEU

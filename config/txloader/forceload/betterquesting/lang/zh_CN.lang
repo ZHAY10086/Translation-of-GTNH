@@ -1011,11 +1011,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACIQ.desc=我希望你脑子里想的，�
 
 # Quest: Your Oil is Too Crude? Refine it!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACIw.name=§2§l石油不够纯净？精炼一下！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACIw.desc=用石油做内燃发电机的燃料是一种非常低效的事情，每单元石油只能提供20,000EU。是时候精炼它了。%n%n%n你需要用编程电路选择想要获取的产物，之后的多方块蒸馏塔可以获得所有产物，但现在还远着呢。%n%n你还可以蒸馏许多其他流体！有两种流体很有用，但蒸馏需要很长时间，所以你应该提前做好产线。它们是：润滑油（来自杂酚油）和蒸馏水（来自水）。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACIw.desc=用石油做内燃发电机的燃料是一种非常低效的事情，每单元石油只能提供20,000 EU。是时候精炼它了。%n%n%n你需要用编程电路选择想要获取的产物，之后的多方块蒸馏塔可以获得所有产物，但现在还远着呢。%n%n你还可以蒸馏许多其他流体！有两种流体很有用，但蒸馏需要很长时间，所以你应该提前做好产线。它们是：润滑油（来自杂酚油）和蒸馏水（来自水）。
 
 # Quest: Sulfuric Light Fuel
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACJA.name=§2§l含硫轻燃油
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACJA.desc=将你的石油提炼成含硫轻燃油吧，它的热值为每单元40,000EU。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACJA.desc=将你的石油提炼成含硫轻燃油吧，它的热值为每单元40,000 EU。
 
 # Quest: Light Fuel
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACJQ.name=§2§l轻燃油
@@ -1027,11 +1027,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACJg.desc=用离心机处理黄褐铁矿�
 
 # Quest: Heavy Sulfuric Fuel
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACJw.name=§2§l含硫重燃油
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACJw.desc=你可以将石油蒸馏成含硫重燃油，其热值为每单元80,000EU。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACJw.desc=你可以将石油蒸馏成含硫重燃油，其热值为每单元80,000 EU。
 
 # Quest: Heavy Fuel
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACKA.name=§2§l重燃油
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACKA.desc=在化学反应釜中让含硫重燃油和氢反应，即可制得重燃油，它的热值高达每单元360,000EU！除此之外，它也是MV阶段制作柴油所必需的原料，而柴油是一种更好的燃料；重燃油还可以蒸馏得到三种非常有用的流体：苯、甲苯和苯酚。%n%n如果你想将重燃油用作能源，可能需要使用半流质发电机；这不同于轻燃油和柴油，后两者使用的是内燃发电机。%n%n老实说，用普通石油来提炼重燃油并不算特别高效。你应该尽量用重油来提炼它。比如说，在进入MV后就可以离心油砂矿石获取重油，然后提炼重燃油以制作柴油。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACKA.desc=在化学反应釜中让含硫重燃油和氢反应，即可制得重燃油，它的热值高达每单元360,000 EU！除此之外，它也是MV阶段制作柴油所必需的原料，而柴油是一种更好的燃料；重燃油还可以蒸馏得到三种非常有用的流体：苯、甲苯和苯酚。%n%n如果你想将重燃油用作能源，可能需要使用半流质发电机；这不同于轻燃油和柴油，后两者使用的是内燃发电机。%n%n老实说，用普通石油来提炼重燃油并不算特别高效。你应该尽量用重油来提炼它。比如说，在进入MV后就可以离心油砂矿石获取重油，然后提炼重燃油以制作柴油。
 
 # Quest: Hey DJ, Mix it!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACKg.name=§2§l嘿，DJ，搅起来！
@@ -1103,23 +1103,23 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACcg.desc=你想移动刷怪笼，并建�
 
 # Quest: Sulfuric Naphtha
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACfw.name=§2§l含硫石脑油
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACfw.desc=你可以从石油中蒸馏出的另一种馏分是含硫石脑油，在燃气轮机中每单元有40,000EU的热值。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACfw.desc=你可以从石油中蒸馏出的另一种馏分是含硫石脑油，在燃气轮机中每单元有40,000 EU的热值。
 
 # Quest: LPG
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACgA.name=§2§l液化石油气（LPG）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACgA.desc=离心丙烷和丁烷可以得到液化石油气，其热值为每单元320,000EU。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACgA.desc=离心丙烷和丁烷可以得到液化石油气，其热值为每单元320,000 EU。
 
 # Quest: Naphtha
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACgQ.name=§2§l石脑油
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACgQ.desc=你可以将含硫石脑油处理成石脑油，它在燃气发电机中有每单元220,000EU的热值。石脑油可以加工成乙烯，并最终制成聚乙烯，不过炼油气和轻燃油也能产出乙烯，你可以自己决定用哪种。%n%n如果EV阶段以后你选择制作高辛烷值汽油，将会需要大量的石脑油。它也可以加工成聚己内酰胺（尼龙）——这种材料现在没什么用，但过不久就可能派上用场了。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACgQ.desc=你可以将含硫石脑油处理成石脑油，它在燃气发电机中有每单元220,000 EU的热值。石脑油可以加工成乙烯，并最终制成聚乙烯，不过炼油气和轻燃油也能产出乙烯，你可以自己决定用哪种。%n%n如果EV阶段以后你选择制作高辛烷值汽油，将会需要大量的石脑油。它也可以加工成聚己内酰胺（尼龙）——这种材料现在没什么用，但过不久就可能派上用场了。
 
 # Quest: Sulfuric Gas
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACgg.name=§2§l含硫炼油气
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACgg.desc=另一种你可以从石油中蒸馏出的馏分是含硫炼油气，热值为每单元25,000EU。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACgg.desc=另一种你可以从石油中蒸馏出的馏分是含硫炼油气，热值为每单元25,000 EU。
 
 # Quest: Refinery Gas
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACgw.name=§2§l炼油气
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACgw.desc=在化学反应釜中使用氢气精炼你的含硫气体，可得到炼油气。其有较佳的热值160,000EU。曾经，它是石油中最没用的馏分，但现在你可以先将其蒸汽裂化，再蒸馏以获取大量乙烯。%n%n现在你得在化学反应釜中裂化，不过以后会有一台专门用于裂化的多方块机器——石油裂化机。要获取最佳的乙烯产出，你要将其重度蒸汽裂化，与此同时你也能获得大量甲烷。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACgw.desc=在化学反应釜中使用氢气精炼你的含硫气体，可得到炼油气。其有较佳的热值160,000 EU。曾经，它是石油中最没用的馏分，但现在你可以先将其蒸汽裂化，再蒸馏以获取大量乙烯。%n%n现在你得在化学反应釜中裂化，不过以后会有一台专门用于裂化的多方块机器——石油裂化机。要获取最佳的乙烯产出，你要将其重度蒸汽裂化，与此同时你也能获得大量甲烷。
 
 # Quest: Methane
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAChA.name=§2§l甲烷
@@ -1263,7 +1263,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAEkA.desc=通过洗矿厂洗涤海绿石�
 
 # Quest: Cheaper Annealed Production
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAElA.name=§2§l量产退火铜
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAElA.desc=相比在电动高炉中生产退火铜，使用电弧炉在耗能和速度上都要出色很多。%n%n你会发现退火铜是一种优良的MV导线材料，每格只会损失1EU。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAElA.desc=相比在电动高炉中生产退火铜，使用电弧炉在耗能和速度上都要出色很多。%n%n你会发现退火铜是一种优良的MV导线材料，每格只会损失1 EU。
 
 # Quest: Personal Chunkloading
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAF-A.name=§2§l个人区块加载
@@ -1552,7 +1552,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAC4A.desc=使用MV发酵槽，可以将�
 
 # Quest: Extrude All the Things
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC5A.name=§6§l压出所有东西（Extrude all the things）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC5A.desc=我知道你已经垂涎这个很久了……%n%n现在你达到了MV阶段，制作杆、齿轮、环该有更好的产出比了。大部份的压模机配方都超过32EU/t，所以最好制作一台MV压模机。做好机器之后你还需要制作对应零件的模头。%n%n这里并未列举所有模头，记得根据自己的需要检查一下。%n%n[note]大部份格雷添加的匠魂工具部件都由压模机制作。 鉴于它们的实用性，为了平衡，其加工时间都很长。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC5A.desc=我知道你已经垂涎这个很久了……%n%n现在你达到了MV阶段，制作杆、齿轮、环该有更好的产出比了。大部份的压模机配方都超过32 EU/t，所以最好制作一台MV压模机。做好机器之后你还需要制作对应零件的模头。%n%n这里并未列举所有模头，记得根据自己的需要检查一下。%n%n[note]大部份格雷添加的匠魂工具部件都由压模机制作。 鉴于它们的实用性，为了平衡，其加工时间都很长。[/note]
 
 # Quest: Solar Grade Ingots
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC6g.name=§6§l太阳能级硅锭
@@ -1576,11 +1576,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAC8A.desc=高级电路板需要晶体管�
 
 # Quest: Stainless Steel EBF processing
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC8Q.name=§6§l不锈钢与电动高炉
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC8Q.desc=不锈钢锭需要在电动高炉中进行烧制方可获得，炉温要求1700K。%n%n需要480EU/t烧制80秒，如果加入氧气则需要60秒。 如果条件允许，请尽量为高炉提供保护气，这可以节省大量的能源，另外你也需要用到大量的不锈钢。 石油裂化机、大型蒸汽涡轮、蒸馏塔都是吃不锈钢大户。单单一座蒸馏塔就会消耗几组不锈钢，而你需要远远不止一座蒸馏塔。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC8Q.desc=不锈钢锭需要在电动高炉中进行烧制方可获得，炉温要求1700K。%n%n需要480 EU/t烧制80秒，如果加入氧气则需要60秒。 如果条件允许，请尽量为高炉提供保护气，这可以节省大量的能源，另外你也需要用到大量的不锈钢。 石油裂化机、大型蒸汽涡轮、蒸馏塔都是吃不锈钢大户。单单一座蒸馏塔就会消耗几组不锈钢，而你需要远远不止一座蒸馏塔。
 
 # Quest: MV Energy Hatch
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC8g.name=§6§lMV级能源仓
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC8g.desc=有些原料如不锈钢，需要480EU/t。你的LV级能源仓已经不敷使用。制造至少两个MV级能源仓，来将你的电动高炉升级到HV。%n如果你没有所需的超低功率IC，先做点晶圆吧。%n%n[note]顺便一提，如果多方块的配方哪怕只超过了某个电压等级1A功率1V，你也必须使用第二个能源仓为其供能。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC8g.desc=有些原料如不锈钢，需要480 EU/t。你的LV级能源仓已经不敷使用。制造至少两个MV级能源仓，来将你的电动高炉升级到HV。%n如果你没有所需的超低功率IC，先做点晶圆吧。%n%n[note]顺便一提，如果多方块的配方哪怕只超过了某个电压等级1A功率1V，你也必须使用第二个能源仓为其供能。[/note]
 
 # Quest: Ruby Electrolyzing
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC9Q.name=§6§l电解红宝石
@@ -1592,7 +1592,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAC9w.desc=聚乙烯由乙烯和氧气在�
 
 # Quest: Diesel Fuel
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACKQ.name=§6§l柴油
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACKQ.desc=当你能制造MV搅拌机之后，就可以将5份轻燃油单元和1份重燃油单元搅拌，获得6份柴油单元。 柴油是一种十分强大的燃料，1单元的柴油（1000mB）在内燃发电机中理论上能提供480,000EU的电量！忽略搅拌耗电，简单计算一下，相当于把原来的1,885,000EU搅拌一下，就变为了2,880,000EU。血赚！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACKQ.desc=当你能制造MV搅拌机之后，就可以将5份轻燃油单元和1份重燃油单元搅拌，获得6份柴油单元。 柴油是一种十分强大的燃料，1单元的柴油（1000mB）在内燃发电机中理论上能提供480,000 EU的电量！忽略搅拌耗电，简单计算一下，相当于把原来的1,885,000 EU搅拌一下，就变为了2,880,000 EU。血赚！
 
 # Quest: RF Batteries
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACXA.name=§6§l基础电容库
@@ -1652,19 +1652,19 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADRg.desc=最后，HV电路板。制造�
 
 # Quest: Methane Gas
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADSg.name=§6§l甲烷
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADSg.desc=甲烷可以在燃气轮机中作为燃料使用，每单位（1000mB）的甲烷可以产生104,000EU的电力。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADSg.desc=甲烷可以在燃气轮机中作为燃料使用，每单位（1000mB）的甲烷可以产生104,000 EU的电力。
 
 # Quest: Methanol
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADSw.name=§6§l甲醇
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADSw.desc=甲醇可以作为内燃发电机的燃料。每单位（1000mB）的甲醇可以产生84,000EU的电力。 甲醇也是制造生物柴油或者其他液体（如氯甲烷、乙酸甲酯、二甲胺）的重要原料。它也用于制造某种火箭燃料。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADSw.desc=甲醇可以作为内燃发电机的燃料。每单位（1000mB）的甲醇可以产生84,000 EU的电力。 甲醇也是制造生物柴油或者其他液体（如氯甲烷、乙酸甲酯、二甲胺）的重要原料。它也用于制造某种火箭燃料。
 
 # Quest: Ethanol
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADTA.name=§6§l乙醇
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADTA.desc=乙醇可以作为内燃发电机的燃料。每单位（1000mB）的乙醇可以产生192,000EU的电力。乙醇也是制造生物柴油或者其他液体（如乙烯）的重要原料
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADTA.desc=乙醇可以作为内燃发电机的燃料。每单位（1000mB）的乙醇可以产生192,000 EU的电力。乙醇也是制造生物柴油或者其他液体（如乙烯）的重要原料
 
 # Quest: Bio Diesel Fuel
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADTQ.name=§6§l生物柴油
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADTQ.desc=你可以使用甲醇、乙醇、种子油或者鱼油来制作生物柴油。每单位（1000mB）的生物柴油燃烧后能产生320,000EU的电力，低于普通的柴油，但这是可再生能源。柴油和生物柴油都可以驱动内燃发电机，而且柴油和生物柴油都可以在搅拌机中搅拌四硝基甲烷得到高十六烷值柴油。在生产生物柴油的过程中你能获得一些甘油副产物，把他们收集起来，这样就可以为你以后制造用于生产炸药的硝化甘油或者环氧树脂。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADTQ.desc=你可以使用甲醇、乙醇、种子油或者鱼油来制作生物柴油。每单位（1000mB）的生物柴油燃烧后能产生320,000 EU的电力，低于普通的柴油，但这是可再生能源。柴油和生物柴油都可以驱动内燃发电机，而且柴油和生物柴油都可以在搅拌机中搅拌四硝基甲烷得到高十六烷值柴油。在生产生物柴油的过程中你能获得一些甘油副产物，把他们收集起来，这样就可以为你以后制造用于生产炸药的硝化甘油或者环氧树脂。
 
 # Quest: O like Oxygen
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADTg.name=§6§lO似乎是氧
@@ -3681,7 +3681,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABgQ.desc=好，我觉得我应该有造�
 
 # Quest: Energy Infuser
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAByQ.name=§b§l能量注入仪
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAByQ.desc=能量注入仪，是科技版的奇术修复台，可以修复物品，也可以为物品充能。%n%n给能量注入仪供能，即可为其输入总线中的物品充能。充能完毕的物品将被移至输出总线。物品将由使用的能源仓提供相应数量的能量。%n%n当同时提供UU物质和能量时，能量注入仪可基于其充能功能，延伸出修复物品的能力。但是无法修复GT工具。修复模式下，每修复1点耐久，消耗1升UU物质以及1000EU。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAByQ.desc=能量注入仪，是科技版的奇术修复台，可以修复物品，也可以为物品充能。%n%n给能量注入仪供能，即可为其输入总线中的物品充能。充能完毕的物品将被移至输出总线。物品将由使用的能源仓提供相应数量的能量。%n%n当同时提供UU物质和能量时，能量注入仪可基于其充能功能，延伸出修复物品的能力。但是无法修复GT工具。修复模式下，每修复1点耐久，消耗1升UU物质以及1000 EU。
 
 # Quest: Quantum Anomaly
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAByg.name=§b§l量子反常
@@ -3761,7 +3761,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKYg.desc=想要制造三钛，首先需�
 
 # Quest: Wasn't This Only Found in the Center of Neutron Stars?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKbQ.name=§b§l这不是只有中子星核心才有的吗？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKbQ.desc=UV阶段你需要用到中子素，T7火箭也是，所以来做点吧。%n%n首先寻找拥有中子素贫瘠矿的星球。然后将其与氦等离子体混合制成粗制中子素粉。你需要一台炉温9000K且功率491,520EU/t的高炉，而且此配方会消耗大量的时间和电力，你最好另起一座电动高炉或者炽焱高炉。当然你多起几台，或者升级到放热壁炉都行。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKbQ.desc=UV阶段你需要用到中子素，T7火箭也是，所以来做点吧。%n%n首先寻找拥有中子素贫瘠矿的星球。然后将其与氦等离子体混合制成粗制中子素粉。你需要一台炉温9000K且功率491,520 EU/t的高炉，而且此配方会消耗大量的时间和电力，你最好另起一座电动高炉或者炽焱高炉。当然你多起几台，或者升级到放热壁炉都行。
 
 # Quest: Data Bank
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKbw.name=§b§l数据库
@@ -4006,7 +4006,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKcQ.desc=现在让我们来制作宇宙�
 
 # Quest: Quantum Mechanics is Hot
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKiw.name=§2§l§n量子力学有点热
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKiw.desc=量子计算机根据机器的长度有2到24个计算机机柜。每个计算机机柜有四个插槽，可以放置电路板（用于产生热量和算力）或散热片（用于散热）。虽然概念上类似于核反应堆，但组件的具体位置并不重要。每个计算机机柜都是独立的，这意味着不可能有一个计算机机柜全部放电路，另一个计算机机柜全部放散热片。%n%n计算机机柜的总算力是所有组件各自算力的总和。例如，两个APU（T3）和两个冷却核心的计算能力为240+240+0+0=480基础算力每秒。然而，算力会根据超频比和过压比显著变化：%n%n[note]算力 = 基础算力 * (1 + 超频比^2) / (1 + （超频比 - 过压比）^2)[/note]%n%n计算机机柜的热量介于0和10,000之间，可以通过量子计算机的界面或便携式扫描仪查看。每个组件都有其热量限度，如果组件的热量超过其限度，该组件会被破坏。如果在热量大于2000时破坏或用扳手拆除计算机机柜，里面的组件也会被破坏。如果热量超过10,000，量子计算机会爆炸，但没有组件的热量限度超过这个值，因此不必太担心你的基地因此被夷为平地。%n%n[note]热量 α 热常数 * 超频 * 超压^2[/note]%n%n每个计算机机柜的电力消耗为1A ZPM，无论内部组件如何。此外，量子计算机本身也消耗1A ZPM。然而，EU/t值与超频和超压直接成正比，随着你解锁更高级电路，这些值应该会增加。确保在研究站之前打开量子计算机，并且只在需要时开启。%n%n[note] EU/t = 131,072 * 超频 * 超压 * （机架数量 + 1）[/note]%n%n为了让你入门，制作4个APU（T3）和4个冷却核心。在两个计算机机柜中放入每种组件各两个，量子计算机将安全地产生1920算力每秒，只消耗393,215EU/t（0.75A UV），这足以进行湿件主机的研究。如果你想以耗电为代价进一步提高每秒算力，可以将超频比和过压比分别调整为1.44和1.03，这样可以生成2526算力每秒，代价是消耗583,217EU/t（1.11A UV）。%n%n如果制造APU过于麻烦，可以尝试使用晶体主机，但你需要为它们设置不同的超频比和过压比以获得最佳性能。这适用于所有独特的电路和散热片组合。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKiw.desc=量子计算机根据机器的长度有2到24个计算机机柜。每个计算机机柜有四个插槽，可以放置电路板（用于产生热量和算力）或散热片（用于散热）。虽然概念上类似于核反应堆，但组件的具体位置并不重要。每个计算机机柜都是独立的，这意味着不可能有一个计算机机柜全部放电路，另一个计算机机柜全部放散热片。%n%n计算机机柜的总算力是所有组件各自算力的总和。例如，两个APU（T3）和两个冷却核心的计算能力为240+240+0+0=480基础算力每秒。然而，算力会根据超频比和过压比显著变化：%n%n[note]算力 = 基础算力 * (1 + 超频比^2) / (1 + （超频比 - 过压比）^2)[/note]%n%n计算机机柜的热量介于0和10,000之间，可以通过量子计算机的界面或便携式扫描仪查看。每个组件都有其热量限度，如果组件的热量超过其限度，该组件会被破坏。如果在热量大于2000时破坏或用扳手拆除计算机机柜，里面的组件也会被破坏。如果热量超过10,000，量子计算机会爆炸，但没有组件的热量限度超过这个值，因此不必太担心你的基地因此被夷为平地。%n%n[note]热量 α 热常数 * 超频 * 超压^2[/note]%n%n每个计算机机柜的电力消耗为1A ZPM，无论内部组件如何。此外，量子计算机本身也消耗1A ZPM。然而，EU/t值与超频和超压直接成正比，随着你解锁更高级电路，这些值应该会增加。确保在研究站之前打开量子计算机，并且只在需要时开启。%n%n[note] EU/t = 131,072 * 超频 * 超压 * （机架数量 + 1）[/note]%n%n为了让你入门，制作4个APU（T3）和4个冷却核心。在两个计算机机柜中放入每种组件各两个，量子计算机将安全地产生1920算力每秒，只消耗393,215 EU/t（0.75A UV），这足以进行湿件主机的研究。如果你想以耗电为代价进一步提高每秒算力，可以将超频比和过压比分别调整为1.44和1.03，这样可以生成2526算力每秒，代价是消耗583,217 EU/t（1.11A UV）。%n%n如果制造APU过于麻烦，可以尝试使用晶体主机，但你需要为它们设置不同的超频比和过压比以获得最佳性能。这适用于所有独特的电路和散热片组合。
 
 # Quest: Fluids for Copying Cultures
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKlw.name=§2§l§n复制细菌-液体
@@ -4429,7 +4429,7 @@ betterquesting.quest.-HsIRcNoQYS35kDJwhdUpQ.desc=目前，在高强度激光蚀�
 
 # Quest: Quantum Tank X
 betterquesting.quest.0U_ex_O9TKWF-ShWD_4UuQ.name=§9§l§n量子缸X
-betterquesting.quest.0U_ex_O9TKWF-ShWD_4UuQ.desc=玻色-爱因斯坦凝聚态物质可不能简简单单的倒进一个大储罐里。组成它的粒子放弃了其独立身份，并且表现出同一个相干量子态。存储它需要持续施加力使这一量子态保持受限状态，一旦这种限制力消失，你所存储的一切也会随之消失。%n%n§5§l玻色-爱因斯坦凝聚态物质约束场§r储存其所在网络中的每一种纠缠凝聚态物质。它的场强同时决定了它的容量和能量需求：每单位的场强都提供1L存储容量并增加1EU/t消耗。存储的物质无法被分割或过滤，所以你会需要仔细监控它的。%n%n超出设定容量不会阻止更多凝聚态物质进入，而会导致不稳定的约束场每秒吞噬存储的所有种类凝聚态物质的11%%，直到物质量降到设定容量以下。%n%n[warn]跳电或手动关闭机器会立刻销毁约束场中的所有物质。保证其供电格外稳定。[/warn]%n%n[note]玻色-爱因斯坦凝聚态物质探测仓可用于监控总的或特定种类的凝聚态物质的储量，从而在约束场溢出前停止纠缠装置。[/note]
+betterquesting.quest.0U_ex_O9TKWF-ShWD_4UuQ.desc=玻色-爱因斯坦凝聚态物质可不能简简单单的倒进一个大储罐里。组成它的粒子放弃了其独立身份，并且表现出同一个相干量子态。存储它需要持续施加力使这一量子态保持受限状态，一旦这种限制力消失，你所存储的一切也会随之消失。%n%n§5§l玻色-爱因斯坦凝聚态物质约束场§r储存其所在网络中的每一种纠缠凝聚态物质。它的场强同时决定了它的容量和能量需求：每单位的场强都提供1L存储容量并增加1 EU/t消耗。存储的物质无法被分割或过滤，所以你会需要仔细监控它的。%n%n超出设定容量不会阻止更多凝聚态物质进入，而会导致不稳定的约束场每秒吞噬存储的所有种类凝聚态物质的11%%，直到物质量降到设定容量以下。%n%n[warn]跳电或手动关闭机器会立刻销毁约束场中的所有物质。保证其供电格外稳定。[/warn]%n%n[note]玻色-爱因斯坦凝聚态物质探测仓可用于监控总的或特定种类的凝聚态物质的储量，从而在约束场溢出前停止纠缠装置。[/note]
 
 # Quest: Heliofusion Exoticizer
 betterquesting.quest.0YrjX7i4QfeSo98gSE0SWg.name=§9§l太阳聚变异化器
@@ -4698,7 +4698,7 @@ betterquesting.quest.VYn4yi1TSiqJRhtK8YOjjQ.desc=你的鸿蒙之眼可能不需�
 
 # Quest: Convergence
 betterquesting.quest.XoEzTtuPQjyeHTyqp9eY8Q.name=§c§l§n维度收敛
-betterquesting.quest.XoEzTtuPQjyeHTyqp9eY8Q.desc=在长时间运行你的DTPF[note]（8小时）[/note]之后，可以让多维空间完美对齐。%n%n凭借你新获得的技术，你现在可以完美同步地利用这些空间，让你的等离子锻炉以难以置信的速度运行。%n%n超维校准矩阵可以让DTPF以无损超频的方式运行。要做到这一点，你需要让DTPF达到最大催化剂减免状态，而额外的电力成本可以通过使用更多与配方所需相同的催化剂来抵消。%n%n总的来说，它的效率更高，而且完全值得。%n%n这个过程极其耗费催化剂。确保生产足够的催化剂来维持其运转。%n%n对于没有催化剂的配方，必须在GUI中右击维度收敛按钮来指定催化剂，否则将默认为粗制超维度催化剂。[/note]%n%n[note]写给好奇者的数学计算：%n%n为了弄清楚后台到底发生了什么，下面以一个例子来解释额外催化剂消耗值是如何计算的：%n%n所选的示例配方是使用平凡超维度催化剂的熔融中子素配方，以64安UMV（8,589,934,592EU/t）运行。%n%n在不使用超频或DTPF催化剂减免的情况下。每次配方运行会使用14,753L平凡超维度催化剂和36,484,545,600EU。有了催化剂减免，催化剂用量减半，即7,376.5L催化剂，取整后为7,376L。由于机器被供应了64安UMV，配方超频3次，即配方每次实际使用36,484,545,600*2^3=291,876,364,800EU。%n%n知道了超频次数和配方的基础电压，就可以计算出配方每次在有无损超频和没有无损超频的情况下所需EU的差值，本例中有损超频造成的额外EU是291,876,364,800-36,484,545,600=255,391,819,200EU。%n%n要得出所需的额外催化剂量，需要将这一额外的EU值除以对应催化剂（本例中为平凡超维度催化剂）的能量密度。%n%n商值等于255,391,819,200EU/66,768,460EU/L=3,825.037L，取整为配方每次额外需要3,825L平凡超维度催化剂。在最后一步中，该值需要乘以0.5,因为它会受到催化剂减免的影响。这意味着配方中额外添加的催化剂总量为3,825L*0.5=1,912.5L，取整为1,912L。%n%n用一个公式来概括：%n每个配方的额外催化剂数量=（B*（（2^x）-1））/2L%n其中：%nB是配方的基础EU消耗%nx是超频次数%nL是对应催化剂的EU/L[/note]
+betterquesting.quest.XoEzTtuPQjyeHTyqp9eY8Q.desc=在长时间运行你的DTPF[note]（8小时）[/note]之后，可以让多维空间完美对齐。%n%n凭借你新获得的技术，你现在可以完美同步地利用这些空间，让你的等离子锻炉以难以置信的速度运行。%n%n超维校准矩阵可以让DTPF以无损超频的方式运行。要做到这一点，你需要让DTPF达到最大催化剂减免状态，而额外的电力成本可以通过使用更多与配方所需相同的催化剂来抵消。%n%n总的来说，它的效率更高，而且完全值得。%n%n这个过程极其耗费催化剂。确保生产足够的催化剂来维持其运转。%n%n对于没有催化剂的配方，必须在GUI中右击维度收敛按钮来指定催化剂，否则将默认为粗制超维度催化剂。[/note]%n%n[note]写给好奇者的数学计算：%n%n为了弄清楚后台到底发生了什么，下面以一个例子来解释额外催化剂消耗值是如何计算的：%n%n所选的示例配方是使用平凡超维度催化剂的熔融中子素配方，以64安UMV（8,589,934,592 EU/t）运行。%n%n在不使用超频或DTPF催化剂减免的情况下。每次配方运行会使用14,753L平凡超维度催化剂和36,484,545,600 EU。有了催化剂减免，催化剂用量减半，即7,376.5L催化剂，取整后为7,376L。由于机器被供应了64安UMV，配方超频3次，即配方每次实际使用36,484,545,600*2^3=291,876,364,800 EU。%n%n知道了超频次数和配方的基础电压，就可以计算出配方每次在有无损超频和没有无损超频的情况下所需EU的差值，本例中有损超频造成的额外EU是291,876,364,800-36,484,545,600=255,391,819,200 EU。%n%n要得出所需的额外催化剂量，需要将这一额外的EU值除以对应催化剂（本例中为平凡超维度催化剂）的能量密度。%n%n商值等于255,391,819,200 EU/66,768,460 EU/L=3,825.037L，取整为配方每次额外需要3,825L平凡超维度催化剂。在最后一步中，该值需要乘以0.5,因为它会受到催化剂减免的影响。这意味着配方中额外添加的催化剂总量为3,825L*0.5=1,912.5L，取整为1,912L。%n%n用一个公式来概括：%n每个配方的额外催化剂数量=（B*（（2^x）-1））/2L%n其中：%nB是配方的基础EU消耗%nx是超频次数%nL是对应催化剂的EU/L[/note]
 
 # Quest: T7: Perfect
 betterquesting.quest.bKW2YJfES6yvbes8JQRb0g.name=§c§l§nT7：完美
@@ -5834,7 +5834,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACng.desc=与其他小艇不同，这惊�
 
 # Quest: Electric Boat
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACnw.name=电动船
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACnw.desc=电动船的运作和原版的船相似，以相当快的速度穿过水面。当撞击时将会掉出他的原型，而不是通常的木棒。这当然非常好，但如果我们利用电力引擎呢？在胸甲一栏穿上电力储存装置，例如电池背包或储电背包。电动船将会吸取背包的电力，并推动你以超音速前进！每前进一格约消耗100EU，所以就算很好的电池背包也持续不了多久！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACnw.desc=电动船的运作和原版的船相似，以相当快的速度穿过水面。当撞击时将会掉出他的原型，而不是通常的木棒。这当然非常好，但如果我们利用电力引擎呢？在胸甲一栏穿上电力储存装置，例如电池背包或储电背包。电动船将会吸取背包的电力，并推动你以超音速前进！每前进一格约消耗100 EU，所以就算很好的电池背包也持续不了多久！
 
 # Quest: Boat Shape?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACoA.name=船模具
@@ -6817,7 +6817,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACTw.desc=有了农场控制盒你可以�
 
 # Quest: Multifarm: Gearbox
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACUA.name=农场齿轮箱
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACUA.desc=农场齿轮箱可以为你的农场提供动力，让农场可以自动收割庄稼。一个农场至少需要一个农场齿轮箱，你也可以配置额外的农场齿轮箱来提供更多的能量加速农场运转速度。你可以采用RF或EU供能。如果使用EU供能的话，请使用线缆将能量转化。%n%n测试表明，使用4A-ULV供能4个齿轮箱时的工作效率强于1A-LV供能4个齿轮箱。%n%n一块最大尺寸的CropsNH杂交作物田(5x4x5)，种植满属性(31/31/31)低级作物（生长速度快），只需6A-ULV即可维持正常工作。%n%n类似的，一块稍小一点的杂交作物田(3x4x3)，种植满属性(31/31/31)高级作物（生长速度慢），仅需要4A-ULV供能。%n%n向同一个齿轮箱输入更多能量不起作用。当齿轮箱RF存满但农场还是没有满速运行时，提高电压无效，只能添加更多的齿轮箱。%n%n当然之前说的是理想情况，实际上如果用ULV供电，你可能会损失2/8EU，所以这么算的话就比不上LV供电有效率了。总之，只需要记住中心思想：多A供多齿轮箱优于单A供单齿轮箱。%n%n当然，如果你的高速作物和低速作物混合种植，那么以上数据仅供参考。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACUA.desc=农场齿轮箱可以为你的农场提供动力，让农场可以自动收割庄稼。一个农场至少需要一个农场齿轮箱，你也可以配置额外的农场齿轮箱来提供更多的能量加速农场运转速度。你可以采用RF或EU供能。如果使用EU供能的话，请使用线缆将能量转化。%n%n测试表明，使用4A-ULV供能4个齿轮箱时的工作效率强于1A-LV供能4个齿轮箱。%n%n一块最大尺寸的CropsNH杂交作物田(5x4x5)，种植满属性(31/31/31)低级作物（生长速度快），只需6A-ULV即可维持正常工作。%n%n类似的，一块稍小一点的杂交作物田(3x4x3)，种植满属性(31/31/31)高级作物（生长速度慢），仅需要4A-ULV供能。%n%n向同一个齿轮箱输入更多能量不起作用。当齿轮箱RF存满但农场还是没有满速运行时，提高电压无效，只能添加更多的齿轮箱。%n%n当然之前说的是理想情况，实际上如果用ULV供电，你可能会损失2/8 EU，所以这么算的话就比不上LV供电有效率了。总之，只需要记住中心思想：多A供多齿轮箱优于单A供单齿轮箱。%n%n当然，如果你的高速作物和低速作物混合种植，那么以上数据仅供参考。
 
 # Quest: Enhanced Farm Logic
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACUQ.name=中型电路板
@@ -7122,7 +7122,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAC-w.desc=工业TNT是HV版本的TNT。�
 
 # Quest: Better Than Duct Tape
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC8w.name=§6§l比胶带更好
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC8w.desc=使用电烙铁可以移除“电路短路了”的故障讯息，比用胶带更便宜。%n%n电烙铁需要一份焊料和10,000EU。由锡、铅或焊锡制成的细导线、杆或锭都可作为焊料。电烙铁会在玩家物品栏中寻找可用焊料，并消耗最先找到的那种。因为你的焊锡往往多的用不完，所以细焊锡导线可能是最佳的选择。%n%n电烙铁的其他用处：%n%n- 将GT机器的红石信号强度从弱充能调整为强充能。%n- 手持电烙铁时，所有的管道、导线以及线缆都会显示为一根细线，使你可以看到它们后面的东西，并确认其连接状态。%n- 对着机器Shift+右键可以开关“多组输入”功能，在实现部分组装机配方的自动化时非常有用。%n%n修复其他故障需要别的工具。记住，你可以把所有需要的工具放在工具盒里，再用工具盒点击一次即可修复所有问题。%n%n可能的故障                维修工具%n“管道松了”                 扳手%n“螺丝没拧紧”               螺丝刀%n“有什么东西卡住了”        软锤%n“外壳出现凹陷”             锻造锤%n“电路短路了”               电烙铁%n“有个零件不应该在这里”    撬棍%n%n[warn]为了完成这个任务。你需要把你制作好的电烙铁充满电。此任务接受LV，MV或HV等级的电烙铁。[/warn]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC8w.desc=使用电烙铁可以移除“电路短路了”的故障讯息，比用胶带更便宜。%n%n电烙铁需要一份焊料和10,000 EU。由锡、铅或焊锡制成的细导线、杆或锭都可作为焊料。电烙铁会在玩家物品栏中寻找可用焊料，并消耗最先找到的那种。因为你的焊锡往往多的用不完，所以细焊锡导线可能是最佳的选择。%n%n电烙铁的其他用处：%n%n- 将GT机器的红石信号强度从弱充能调整为强充能。%n- 手持电烙铁时，所有的管道、导线以及线缆都会显示为一根细线，使你可以看到它们后面的东西，并确认其连接状态。%n- 对着机器Shift+右键可以开关“多组输入”功能，在实现部分组装机配方的自动化时非常有用。%n%n修复其他故障需要别的工具。记住，你可以把所有需要的工具放在工具盒里，再用工具盒点击一次即可修复所有问题。%n%n可能的故障                维修工具%n“管道松了”                 扳手%n“螺丝没拧紧”               螺丝刀%n“有什么东西卡住了”        软锤%n“外壳出现凹陷”             锻造锤%n“电路短路了”               电烙铁%n“有个零件不应该在这里”    撬棍%n%n[warn]为了完成这个任务。你需要把你制作好的电烙铁充满电。此任务接受LV，MV或HV等级的电烙铁。[/warn]
 
 # Quest: Less Power Loss
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC9A.name=§6§l减少电力损失
@@ -7190,23 +7190,23 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADEA.desc=在你有能力储存大量的�
 
 # Quest: Steam is Never Enough
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADEg.name=§6§l蒸汽永远不够
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADEg.desc=现在你可以制造高级电路板了，也是时候造几台大型钢锅炉了。每台锅炉可以产出相当于1000EU/t的蒸汽，这意味着你需要多台蒸汽涡轮才能将这些蒸汽都转化为电能！注意，MV锅炉的效率较低，所以在建造之前先算清楚你的损失吧。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADEg.desc=现在你可以制造高级电路板了，也是时候造几台大型钢锅炉了。每台锅炉可以产出相当于1000 EU/t的蒸汽，这意味着你需要多台蒸汽涡轮才能将这些蒸汽都转化为电能！注意，MV锅炉的效率较低，所以在建造之前先算清楚你的损失吧。
 
 # Quest: Moooooore Steam
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADEw.name=§6§l更多更多更多蒸汽
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADEw.desc=大型钛锅炉是青铜锅炉和钢锅炉的远房表哥，它们有着显着的差异。钛锅炉只支持特定种类燃料并拒收其他燃料。查看相应的NEI标签页，即可获知其接受的燃料，不过固体超级燃料保证能用。%n%n这是一个很大的缺点，不过作为交换，这些高级锅炉在各自阶段都可以输出相当可观的能量。无需任何其他输入，钛锅炉可以输出相当于4000EU/t的过热蒸汽（涡轮效率100%%）。如果是150%%的涡轮，同样的蒸汽输出可以产生6000EU/t，几乎和大型内燃引擎的增压模式一样！%n%n不过，想要完整转化锅炉产出的能量，还需要高压蒸汽涡轮，再配合普通蒸汽涡轮，如果蒸汽流量相对你选择的涡轮转子太大了，你还得多配几对涡轮才行。记得循环利用蒸馏水！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADEw.desc=大型钛锅炉是青铜锅炉和钢锅炉的远房表哥，它们有着显着的差异。钛锅炉只支持特定种类燃料并拒收其他燃料。查看相应的NEI标签页，即可获知其接受的燃料，不过固体超级燃料保证能用。%n%n这是一个很大的缺点，不过作为交换，这些高级锅炉在各自阶段都可以输出相当可观的能量。无需任何其他输入，钛锅炉可以输出相当于4000 EU/t的过热蒸汽（涡轮效率100%%）。如果是150%%的涡轮，同样的蒸汽输出可以产生6000 EU/t，几乎和大型内燃引擎的增压模式一样！%n%n不过，想要完整转化锅炉产出的能量，还需要高压蒸汽涡轮，再配合普通蒸汽涡轮，如果蒸汽流量相对你选择的涡轮转子太大了，你还得多配几对涡轮才行。记得循环利用蒸馏水！
 
 # Quest: Even More Steam? Are You Sure?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADFA.name=§6§l还要更多蒸汽？你确定吗？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADFA.desc=在四种锅炉中，大型钨钢锅炉是最大也是最强的。它与钛锅炉类似，只接受特定燃料，主要就是固体超级燃料，不过它输出过热蒸汽的速度相当于100%%效率下的16000EU/t。如果你有更好的涡轮转子材料，比如奥利哈钢，那么你就能获得远超这个数字的功率输出，约为24000EU/t或是更高。%n%n你建造的大型锅炉数量，决定了你可能需要大量的大型涡轮。而为了解决这个问题，你可以考虑让每台涡轮进入超载状态，或者直接切换到松模式，不过只有在松模式下匹配最佳流量，这才算是个不错的选择。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADFA.desc=在四种锅炉中，大型钨钢锅炉是最大也是最强的。它与钛锅炉类似，只接受特定燃料，主要就是固体超级燃料，不过它输出过热蒸汽的速度相当于100%%效率下的16000 EU/t。如果你有更好的涡轮转子材料，比如奥利哈钢，那么你就能获得远超这个数字的功率输出，约为24000 EU/t或是更高。%n%n你建造的大型锅炉数量，决定了你可能需要大量的大型涡轮。而为了解决这个问题，你可以考虑让每台涡轮进入超载状态，或者直接切换到松模式，不过只有在松模式下匹配最佳流量，这才算是个不错的选择。
 
 # Quest: Cleanroom
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADrA.name=§6§l超净间
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADrA.desc=更加先进（也更加洁净！）的电路板需要在无尘环境下才能制作。为了得到无尘环境我们需要超净间。超净间是个有趣的多方块结构，因为你将在它的§o内部§r放置其他机器！%n%n超净间是整体大小在3x4x3到15x15x15之间的中空多方块结构。超净间的底部并不需要是正方形，长方形也可以。顶层由过滤机外壳构成，除了边缘，它是塑料混凝土方块。控制器必须位于顶层的中心。如果超净间的长或宽是双数，那么控制器可以放在中心两块（或四块）中的任意一块。结构的其余部分均由塑料混凝土方块搭建而成。%n%n其中最多30%%的塑料混凝土方块可以用其它的方块或材料代替：%n%n一扇防爆门可以让你进出无尘室。请确保门是关着的，否则超净间会迅速失去洁净度。旅行锚和电梯也可以使用，如果需要，甚至可以将它们嵌入地板中。如果你喜欢的话，也可以使用超凡玻璃作为“门”。%n%n你可以使用线缆二极管或机器外壳，来自动通过墙壁输送电力和材料。但是在为你的内部机器更新换代时你要万分小心。务必拆下旧的机器外壳和线缆二级管，然后用新的更高电压的替换，否则你一定会很伤心的。如果只是用于传输物品，那就不用管等级的事。%n%n如果你想看到内部，可以使用任何EV级别以上的玻璃，例如防爆玻璃、魔力玻璃和超凡玻璃。如果超净间没有成型，请注意30%%的限制：问题往往由你放置了太多玻璃导致的。%n%n最后，超净间本身还需要维护仓和能源仓来运转。这个多方块结构的耗电量有点不同寻常，一开始是40EU/t，然后逐渐降低。但即使是在使用40EU/t的情况下，要给它足够的电，单个LV能源仓就足够了，因为它接收2A-LV。请记住，这只适用于超净间，并不是一个普适规则。%n%n让我们现在先造一个5x5x5大小的超净间，你以后可以根据需要对它进行扩建。给它通电，让它运行，直到洁净度达到100%%。如果洁净度低于100%%，超净间内的机器就有几率吞掉在其中制作的物品，因此您要让超净间始终保持运行状态！%n%n任何维护问题都会使洁净度上限降低10%%。你可以使用便携式扫描仪手动监控超净间，或是使用工业信息屏或维护提示覆盖板配上红石灯或蜂鸣报警器来自动监控。%n%n[note]多方块机器，如大型化学反应釜或是高强度激光蚀刻机，都可以提供无尘环境，所以这些机器无需放入超净间。不过，你在使用其他机器，例如生物实验室时还是会需要超净间的。[/note]%n%n[note]其它有用的提示：你可以使用AE的无线接入器或跨载接口，来跳过机器外壳，进行物品运输，你还可以使用更高级的能源仓以更快地达到100%%的洁净度。[/note]%n%n[warn]请注意：你不能在超净间内使用任何会产生污染的机器，否则超净间会停止工作。[/warn]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADrA.desc=更加先进（也更加洁净！）的电路板需要在无尘环境下才能制作。为了得到无尘环境我们需要超净间。超净间是个有趣的多方块结构，因为你将在它的§o内部§r放置其他机器！%n%n超净间是整体大小在3x4x3到15x15x15之间的中空多方块结构。超净间的底部并不需要是正方形，长方形也可以。顶层由过滤机外壳构成，除了边缘，它是塑料混凝土方块。控制器必须位于顶层的中心。如果超净间的长或宽是双数，那么控制器可以放在中心两块（或四块）中的任意一块。结构的其余部分均由塑料混凝土方块搭建而成。%n%n其中最多30%%的塑料混凝土方块可以用其它的方块或材料代替：%n%n一扇防爆门可以让你进出无尘室。请确保门是关着的，否则超净间会迅速失去洁净度。旅行锚和电梯也可以使用，如果需要，甚至可以将它们嵌入地板中。如果你喜欢的话，也可以使用超凡玻璃作为“门”。%n%n你可以使用线缆二极管或机器外壳，来自动通过墙壁输送电力和材料。但是在为你的内部机器更新换代时你要万分小心。务必拆下旧的机器外壳和线缆二级管，然后用新的更高电压的替换，否则你一定会很伤心的。如果只是用于传输物品，那就不用管等级的事。%n%n如果你想看到内部，可以使用任何EV级别以上的玻璃，例如防爆玻璃、魔力玻璃和超凡玻璃。如果超净间没有成型，请注意30%%的限制：问题往往由你放置了太多玻璃导致的。%n%n最后，超净间本身还需要维护仓和能源仓来运转。这个多方块结构的耗电量有点不同寻常，一开始是40 EU/t，然后逐渐降低。但即使是在使用40 EU/t的情况下，要给它足够的电，单个LV能源仓就足够了，因为它接收2A-LV。请记住，这只适用于超净间，并不是一个普适规则。%n%n让我们现在先造一个5x5x5大小的超净间，你以后可以根据需要对它进行扩建。给它通电，让它运行，直到洁净度达到100%%。如果洁净度低于100%%，超净间内的机器就有几率吞掉在其中制作的物品，因此您要让超净间始终保持运行状态！%n%n任何维护问题都会使洁净度上限降低10%%。你可以使用便携式扫描仪手动监控超净间，或是使用工业信息屏或维护提示覆盖板配上红石灯或蜂鸣报警器来自动监控。%n%n[note]多方块机器，如大型化学反应釜或是高强度激光蚀刻机，都可以提供无尘环境，所以这些机器无需放入超净间。不过，你在使用其他机器，例如生物实验室时还是会需要超净间的。[/note]%n%n[note]其它有用的提示：你可以使用AE的无线接入器或跨载接口，来跳过机器外壳，进行物品运输，你还可以使用更高级的能源仓以更快地达到100%%的洁净度。[/note]%n%n[warn]请注意：你不能在超净间内使用任何会产生污染的机器，否则超净间会停止工作。[/warn]
 
 # Quest: A Very Useful Scanner
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADrQ.name=§6§l一个非常有用的扫描仪
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADrQ.desc=这个便携扫描仪是一个非常有用的工具，他可以扫描游戏中几乎每一个方块并且显示很多有用的信息。 这个工具首先你需要给它充电。它可以接受MV级别128EU/t的充电速率，并且可以储存400kEU的电量。%n%n它可以右键扫描在作物架上面的作物。%n%n它可以扫描GT的各种机器，能看到当前工作的进度，储存的能量、效率、CPU负载等。%n%n对于游戏中任何方块，它都会获得它的ID、元数据、位置及硬度值。 并且还可以扫描当前区块的污染数值！%n%n除此之外还可显示超净间内的洁净水平。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADrQ.desc=这个便携扫描仪是一个非常有用的工具，他可以扫描游戏中几乎每一个方块并且显示很多有用的信息。 这个工具首先你需要给它充电。它可以接受MV级别128 EU/t的充电速率，并且可以储存400kEU的电量。%n%n它可以右键扫描在作物架上面的作物。%n%n它可以扫描GT的各种机器，能看到当前工作的进度，储存的能量、效率、CPU负载等。%n%n对于游戏中任何方块，它都会获得它的ID、元数据、位置及硬度值。 并且还可以扫描当前区块的污染数值！%n%n除此之外还可显示超净间内的洁净水平。
 
 # Quest: The 'Water Problems' Are Solved
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADug.name=§6§l解决‘用水问题’
@@ -7298,7 +7298,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKcA.desc=你可以升级精密电子单�
 
 # Quest: TFFT
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKzQ.name=§6§lTFFT
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKzQ.desc=TFFT非常有用，只要你不想弄一堆超级缸，同时它还有模块化结构，可以达到比任务描述大4.33倍的容量。%n%nT1的存储库方块搭成的TFFT，消耗27 EU/t，但每种流体的储量仅为超级缸I的0.27倍。%n%n而T5的存储库方块搭成的TFFT，消耗1134 EU/t而每种流体的储量为量子缸III的0.54倍。%n%nT10存储库方块搭成的TFFT 消耗 0EU/t （只有T10消耗 0） 且拥有T7 YOT储罐约 3.3 倍的总容量 （除以 25 便是每种流体的容量）%n%n通过贴在T.F.F.T输入/输出仓上的ME流体存储总线或是EIO的末影流体导管，你可以直接访问所有流体。%n%n[note]记得打开自动销毁功能如果需要的话。[/note]%n%n[note]中文wiki T.F.F.T:  §1§n[url]https://gtnh.huijiwiki.com/p/409[/url]§r[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKzQ.desc=TFFT非常有用，只要你不想弄一堆超级缸，同时它还有模块化结构，可以达到比任务描述大4.33倍的容量。%n%nT1的存储库方块搭成的TFFT，消耗27 EU/t，但每种流体的储量仅为超级缸I的0.27倍。%n%n而T5的存储库方块搭成的TFFT，消耗1134 EU/t而每种流体的储量为量子缸III的0.54倍。%n%nT10存储库方块搭成的TFFT 消耗 0 EU/t （只有T10消耗 0） 且拥有T7 YOT储罐约 3.3 倍的总容量 （除以 25 便是每种流体的容量）%n%n通过贴在T.F.F.T输入/输出仓上的ME流体存储总线或是EIO的末影流体导管，你可以直接访问所有流体。%n%n[note]记得打开自动销毁功能如果需要的话。[/note]%n%n[note]中文wiki T.F.F.T:  §1§n[url]https://gtnh.huijiwiki.com/p/409[/url]§r[/note]
 
 # Quest: Expert MB-Construction
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAL1g.name=§6§l专业多方块搭建
@@ -7812,19 +7812,19 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAB6g.desc=为那些真正疯狂的核工�
 
 # Quest: Power of the Sun at MV Level
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAD6w.name=§a§l太阳之力（MV）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAD6w.desc=现在你可以制造MV级别的太阳能板了。它可以提供最大128EU/t的输出，同样可以作为覆盖板直接贴到GT的机器上面来给设备供电。不过，要制造MV太阳能板你首先需要制造一些阳光化合物。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAD6w.desc=现在你可以制造MV级别的太阳能板了。它可以提供最大128 EU/t的输出，同样可以作为覆盖板直接贴到GT的机器上面来给设备供电。不过，要制造MV太阳能板你首先需要制造一些阳光化合物。
 
 # Quest: Power of the Sun 1x1 MV
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAD7A.name=§a§l太阳之力（MV）1x1
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAD7A.desc=把那些128EU的太阳能板制造成方块，这样他们能够被放置到世界中。 使用HV级别的组装机将MV级太阳能板、MV机器外壳、一个电池和一个机械臂组装到一起。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAD7A.desc=把那些128 EU的太阳能板制造成方块，这样他们能够被放置到世界中。 使用HV级别的组装机将MV级太阳能板、MV机器外壳、一个电池和一个机械臂组装到一起。
 
 # Quest: Power of the Sun at HV Level
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAD7g.name=§9§l太阳之力（HV）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAD7g.desc=接下来要开始制作HV级别太阳能板，它可以提供最大512EU/t的输出。可以用作大多数GT机器的覆盖板。首先你需要生产富集阳光化合物，将光辉铀锭与阳光化合物混合在一起。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAD7g.desc=接下来要开始制作HV级别太阳能板，它可以提供最大512 EU/t的输出。可以用作大多数GT机器的覆盖板。首先你需要生产富集阳光化合物，将光辉铀锭与阳光化合物混合在一起。
 
 # Quest: Power of the Sun 1x1 HV
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAD7w.name=§9§l太阳之力（HV）1x1
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAD7w.desc=把那些512EU的太阳能板制造成方块，这样它们能够被放置到世界中。 使用HV级别的组装机将HV级太阳能板、HV机器外壳、一个电池和一个机械臂组装到一起。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAD7w.desc=把那些512 EU的太阳能板制造成方块，这样它们能够被放置到世界中。 使用HV级别的组装机将HV级太阳能板、HV机器外壳、一个电池和一个机械臂组装到一起。
 
 # Quest: We Need Big Toys
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADDw.name=§5§l我们需要些大家伙
@@ -7832,7 +7832,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADDw.desc=你的基础蒸汽轮机太占�
 
 # Quest: Power of the Sun at LV Level
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADqA.name=§6§l太阳之力（LV）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADqA.desc=现在你可以制造LV级别的太阳能板了。它可以提供最大32EU/t的输出。%n%n[warn]如你所料，把它们贴到电压更低的机器上，反应可不会太好！[/warn]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADqA.desc=现在你可以制造LV级别的太阳能板了。它可以提供最大32 EU/t的输出。%n%n[warn]如你所料，把它们贴到电压更低的机器上，反应可不会太好！[/warn]
 
 # Quest: Power of the Sun 1x1 LV
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADqQ.name=§6§l太阳之力（LV）1x1
@@ -7856,7 +7856,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFNw.desc=压缩太阳能板可通过注�
 
 # Quest: Double Compressed Solar
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFOA.name=§6§l双重压缩太阳能板
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFOA.desc=用64个1EU/t的太阳能换取100EU/t？听起来很划算。做一个吧。它们也可以注魔。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFOA.desc=用64个1 EU/t的太阳能换取100 EU/t？听起来很划算。做一个吧。它们也可以注魔。
 
 # Quest: Even More Infused
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFOQ.name=更多压缩注魔
@@ -7892,7 +7892,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFyQ.desc=极限内燃引擎是大型内�
 
 # Quest: Power of the Sun at EV Level
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGiA.name=§9§l太阳之力（EV）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAGiA.desc=你可以制作的下一个太阳能覆盖板是EV等级的。它最多产生2048EU/t。可以用作大多数GT机器的覆盖板。 首先，你需要生产四重阳光化合物板。 制作这种太阳能覆盖板需要无尽贪婪的9x9终极工作台。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAGiA.desc=你可以制作的下一个太阳能覆盖板是EV等级的。它最多产生2048 EU/t。可以用作大多数GT机器的覆盖板。 首先，你需要生产四重阳光化合物板。 制作这种太阳能覆盖板需要无尽贪婪的9x9终极工作台。
 
 # Quest: Power of the Sun 1x1 EV
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGtw.name=§9§l太阳之力（EV）1x1
@@ -7904,7 +7904,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAGuA.desc=你可以制作的下一个太�
 
 # Quest: Power of the Sun 1x1 IV
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGuQ.name=§d§l太阳之力（IV）1x1
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAGuQ.desc=将这些8192EU/t太阳能覆盖板贴到方块上，使其可以放置在世界上。 或使用LuV组装机将太阳能覆盖板与IV机器外壳、电池和机械臂结合在一起。那么此太阳能覆盖板将不再需要手动清洁。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAGuQ.desc=将这些8192 EU/t太阳能覆盖板贴到方块上，使其可以放置在世界上。 或使用LuV组装机将太阳能覆盖板与IV机器外壳、电池和机械臂结合在一起。那么此太阳能覆盖板将不再需要手动清洁。
 
 # Quest: Do You Hear That Engine Revving?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGzA.name=§8§l你听到引擎声了吗？
@@ -7960,7 +7960,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAK-w.desc=这是LuV版本。
 
 # Quest: Power of the Sun at LuV Level
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAK1g.name=§d§l太阳之力（LuV）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAK1g.desc=LuV太阳能覆盖板发电量为32768EU/t。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAK1g.desc=LuV太阳能覆盖板发电量为32768 EU/t。
 
 # Quest: Power of the Sun 1x1 LuV
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAK1w.name=§d§l太阳之力（LuV）1x1
@@ -7968,11 +7968,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAK1w.desc=这是不需要清洁的方块�
 
 # Quest: Power of the Sun at ZPM Level
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAK2A.name=§2§l§n太阳之力（ZPM）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAK2A.desc=ZPM太阳能覆盖板发电量为131072EU/t。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAK2A.desc=ZPM太阳能覆盖板发电量为131072 EU/t。
 
 # Quest: Power of the Sun at UV Level
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAK2Q.name=§4§l§n太阳之力（UV）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAK2Q.desc=UV太阳能覆盖板发电量为524288EU/t。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAK2Q.desc=UV太阳能覆盖板发电量为524288 EU/t。
 
 # Quest: Power of the Sun 1x1 ZPM
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAK2g.name=§2§l§n太阳之力（ZPM）1x1
@@ -8068,11 +8068,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAK8A.desc=这是LuV版本。就算配合�
 
 # Quest: Radioisotope Thermoelectric Generator
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAK8Q.name=§8§l放射性同位素温差发电机
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAK8Q.desc=可以运行相当相当长的时间。根据提供的靶丸输出能量。%n%n镅-241：16EU/t，69875天%n锶-90：30EU/t，62640天%n钚-238：64EU/t，42982天%n钋-210：480EU/t，34560天%n%n坦白来说，这玩意完全不值。特别是考虑到为了制造这些靶丸，还需要新修一台回旋加速器……甚至制造过程还要看脸！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAK8Q.desc=可以运行相当相当长的时间。根据提供的靶丸输出能量。%n%n镅-241：16 EU/t，69875天%n锶-90：30 EU/t，62640天%n钚-238：64 EU/t，42982天%n钋-210：480 EU/t，34560天%n%n坦白来说，这玩意完全不值。特别是考虑到为了制造这些靶丸，还需要新修一台回旋加速器……甚至制造过程还要看脸！
 
 # Quest: Radioisotope Thermoelectric Generator
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAK8g.name=§9§l放射性同位素温差发电机
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAK8g.desc=可以运行相当相当长的时间。根据提供的靶丸输出能量。%n%n镅-241：16EU/t，69875天%n锶-90：30EU/t，62640天%n钚-238：64EU/t，42982天%n钋-210：480EU/t，34560天
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAK8g.desc=可以运行相当相当长的时间。根据提供的靶丸输出能量。%n%n镅-241：16 EU/t，69875天%n锶-90：30 EU/t，62640天%n钚-238：64 EU/t，42982天%n钋-210：480 EU/t，34560天
 
 # Quest: Kinetic Power EV
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAK8w.name=§8§l动能发电机（EV）
@@ -8112,7 +8112,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAK_g.desc=这是ZPM版本。
 
 # Quest: Quadruple Compressed Solar
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAK_w.name=§d§l四重压缩太阳能板
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAK_w.desc=4,096个太阳能发电机！可输出10000-32768EU/t。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAK_w.desc=4,096个太阳能发电机！可输出10000-32768 EU/t。
 
 # Quest: This is Not How You Get Into Space
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKyg.name=§9§l这不是去太空的路
@@ -8128,15 +8128,15 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAL3g.desc=§o*拍拍耐超高温网* 这�
 
 # Quest: Quintuple Compressed Solar
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALAA.name=§b§l五重压缩太阳能板
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALAA.desc=32,768个太阳能发电机！可输出100，000-131，072EU/t。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALAA.desc=32,768个太阳能发电机！可输出100，000-131，072 EU/t。
 
 # Quest: Sextuple Compressed Solar
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALAQ.name=§2§l§n六重压缩太阳能板
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALAQ.desc=262,144个太阳能发电机！可输出1,000，000-2，097，152EU/t。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALAQ.desc=262,144个太阳能发电机！可输出1,000，000-2，097，152 EU/t。
 
 # Quest: Septuple Compressed Solar
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALAg.name=§4§l§n七重压缩太阳能板
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALAg.desc=2,097,152个太阳能发电机！可输出10,000，000-33，554，432EU/t。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALAg.desc=2,097,152个太阳能发电机！可输出10,000，000-33，554，432 EU/t。
 
 # Quest: Toss Your Magic Junk in Here LV
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALAw.name=§6§l把你的魔法垃圾都扔到这里来（LV）
@@ -8188,15 +8188,15 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALhA.desc=这是硅岩反应堆的多方�
 
 # Quest: Nuclear Based Fuel (Th)
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALjA.name=钍基流体燃料
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALjA.desc=最便宜的流体燃料，每mB产出2,200EU/t，持续25秒。%n%n它还是镨的来源，而镨可用于合成硅岩燃料。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALjA.desc=最便宜的流体燃料，每mB产出2,200 EU/t，持续25秒。%n%n它还是镨的来源，而镨可用于合成硅岩燃料。
 
 # Quest: Nuclear Based Fuel (U)
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALjQ.name=铀基流体燃料
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALjQ.desc=每mB产出12,960EU/t，持续5秒。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALjQ.desc=每mB产出12,960 EU/t，持续5秒。
 
 # Quest: Nuclear Based Fuel (Pu)
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALjg.name=钚基流体燃料
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALjg.desc=每mB产出32,400EU/t，持续7.5秒。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALjg.desc=每mB产出32,400 EU/t，持续7.5秒。
 
 # Quest: Naquadah Fuel Refinery
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALjw.name=§4§l§n硅岩燃料精炼厂
@@ -8224,7 +8224,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALlA.desc=每升出产88,540,000 EU/t，�
 
 # Quest: Naquadah Based Fuel MkV
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALlQ.name=硅岩基流体燃料 Mk-V
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALlQ.desc=每升出产399,576,000EU/t，持续8秒。无尽粉和重拉多X的来源可能需要之后才能解决。%n%n高级配方需要灿茶合金和创律合金，不过只需要牺牲一点超时空金属产能就能获得50%%的增产。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALlQ.desc=每升出产399,576,000 EU/t，持续8秒。无尽粉和重拉多X的来源可能需要之后才能解决。%n%n高级配方需要灿茶合金和创律合金，不过只需要牺牲一点超时空金属产能就能获得50%%的增产。
 
 # Quest: Tier 3 Coil
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALlg.name=3阶线圈
@@ -8252,7 +8252,7 @@ betterquesting.quest.J2ok3rFLS7quyIlHPaN0FQ.desc=在UV你解锁了给涡轮自�
 
 # Quest: Naquadah Based Fuel MkVI
 betterquesting.quest.KHL_yx4XTKOtsHHZ60ZZpg.name=硅岩基流体燃料 Mk-VI
-betterquesting.quest.KHL_yx4XTKOtsHHZ60ZZpg.desc=每升产出2,077,795,200EU/t，持续12s。相当离谱的发电，也有相当离谱的消耗。这条产线需要大量的基建，不过能够产出数以万亿计的EU/t。%n%n配方所需的星体钛和天体钨可以从激光蚀刻或者等离子线产出。%n%n三钛可以通过聚变或者DD采矿产出。%n%n调律源金需要大量的聚变和DTPF来维持产出。%n%n在拥有鸿蒙之眼以后，你可以使用浓缩原始恒星等离子体混合物来提高产率以产出更多的能量。%n%n为了充分利用MkVI燃料，你还得考虑使用富快子时间流体。
+betterquesting.quest.KHL_yx4XTKOtsHHZ60ZZpg.desc=每升产出2,077,795,200 EU/t，持续12s。相当离谱的发电，也有相当离谱的消耗。这条产线需要大量的基建，不过能够产出数以万亿计的EU/t。%n%n配方所需的星体钛和天体钨可以从激光蚀刻或者等离子线产出。%n%n三钛可以通过聚变或者DD采矿产出。%n%n调律源金需要大量的聚变和DTPF来维持产出。%n%n在拥有鸿蒙之眼以后，你可以使用浓缩原始恒星等离子体混合物来提高产率以产出更多的能量。%n%n为了充分利用MkVI燃料，你还得考虑使用富快子时间流体。
 
 # Quest: Tier 4 Coil
 betterquesting.quest.KlI9Fbh9SsK4ckVNMJqGFA.name=4阶线圈
@@ -8288,7 +8288,7 @@ betterquesting.quest.X_rOgp6GRKiyGzwRV_p7GA.desc=还记得铌钛合金吗？这�
 
 # Quest: Harnessing Chaos
 betterquesting.quest._O6stWM3RR-qJdcvs0i-Mw.name=§9§l§n掌控混沌
-betterquesting.quest._O6stWM3RR-qJdcvs0i-Mw.desc=你已经精通反物质的生产了，但是单有反物质可不能让你的机器跑起来。为了将这种潜能转化为无与伦比的能量，是时候[warn]掌控混沌[/warn]本身了！%n%n[quest]隆重介绍屏蔽拉格朗日湮灭矩阵！[/quest]%n%n反物质发电机通过在可控环境中让半稳定反物质和普通物质发生反应来产生能量。%n%n每轮循环，发电机都会立即消耗输入仓中所有的物质与反物质，直接将其全部转换为能量.EU输出基于等量的物质和反物质发生湮灭。因此，如果输入数量不平衡，那就会浪费你宝贵的电力。%n%n根据用于湮灭的物质的种类，反物质的量会被进行一次乘方，直接增加每L反物质能产出的能量-这意味着一轮循环你湮灭的量越多，效率就越高！%n%n每轮循环的最大能量输出受到结构中所有激光源仓（至多64个）的容量限制，即使在无线模式也是如此。%n%n[note]它每轮循环不能输出超过9.22e18EU,或者说刚刚好不到43个UXV16,777,216A激光源仓（如果你真是够疯了的话）。[/note]%n%n产出公式和所有可用物质对应的指数如下：%n%n发电量=(§3反物质§r^§6指数§r)*1,000,000,000,000%n%n熔融铜-§61.00§r%n熔融UEV超导粗胚-§61.02§r%n熔融UMV超导粗胚-§61.03§r
+betterquesting.quest._O6stWM3RR-qJdcvs0i-Mw.desc=你已经精通反物质的生产了，但是单有反物质可不能让你的机器跑起来。为了将这种潜能转化为无与伦比的能量，是时候[warn]掌控混沌[/warn]本身了！%n%n[quest]隆重介绍屏蔽拉格朗日湮灭矩阵！[/quest]%n%n反物质发电机通过在可控环境中让半稳定反物质和普通物质发生反应来产生能量。%n%n每轮循环，发电机都会立即消耗输入仓中所有的物质与反物质，直接将其全部转换为能量.EU输出基于等量的物质和反物质发生湮灭。因此，如果输入数量不平衡，那就会浪费你宝贵的电力。%n%n根据用于湮灭的物质的种类，反物质的量会被进行一次乘方，直接增加每L反物质能产出的能量-这意味着一轮循环你湮灭的量越多，效率就越高！%n%n每轮循环的最大能量输出受到结构中所有激光源仓（至多64个）的容量限制，即使在无线模式也是如此。%n%n[note]它每轮循环不能输出超过9.22e18 EU,或者说刚刚好不到43个UXV16,777,216A激光源仓（如果你真是够疯了的话）。[/note]%n%n产出公式和所有可用物质对应的指数如下：%n%n发电量=(§3反物质§r^§6指数§r)*1,000,000,000,000%n%n熔融铜-§61.00§r%n熔融UEV超导粗胚-§61.02§r%n熔融UMV超导粗胚-§61.03§r
 
 # Quest: Welcome to the Plasma Chain
 betterquesting.quest.bNiieqPgSFqwFpC2DZkj-g.name=欢迎来到等离子体系列任务
@@ -8389,11 +8389,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAE8Q.desc=想要更便宜的EV电池？ �
 
 # Quest: Low Voltage Transformer
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAE8g.name=LV变压器
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAE8g.desc=使用LV电压驱动MV机器是可以实现的。制造一个变压器，并使用4个32EU/t的电源来给一个128EU/t的设备供电。%n%n变压器可将电压升高或降低（升压模式/降压模式），用软锤切换。 升压模式就是将4A-LV输入转换为1A-MV输出；降压模式相反。 %n%n如果你不想让你的基地成为火山口，确保你理解了下面的内容： %n%n降压模式是默认模式。在降压模式，大点的一面是输入面。 而升压模式时，这一面是输出面。 要是不想爆炸，千万不要弄混了！LV机器接收到MV电就会爆炸！ %n%n如果变压器直接与电源相连，或是经过电源，在连接了电器的情况下请勿切换变压器模式。最好拆掉后重新放以清空缓存的能量，而不是用扳手旋转后炸掉一排机器。 请确认已经用剪线钳断开了附近的线缆。 %%不过值得记住的是，如果安培数超过了机器所需的，是不会爆炸的。 它们会因为更高等级的电压爆炸。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAE8g.desc=使用LV电压驱动MV机器是可以实现的。制造一个变压器，并使用4个32 EU/t的电源来给一个128 EU/t的设备供电。%n%n变压器可将电压升高或降低（升压模式/降压模式），用软锤切换。 升压模式就是将4A-LV输入转换为1A-MV输出；降压模式相反。 %n%n如果你不想让你的基地成为火山口，确保你理解了下面的内容： %n%n降压模式是默认模式。在降压模式，大点的一面是输入面。 而升压模式时，这一面是输出面。 要是不想爆炸，千万不要弄混了！LV机器接收到MV电就会爆炸！ %n%n如果变压器直接与电源相连，或是经过电源，在连接了电器的情况下请勿切换变压器模式。最好拆掉后重新放以清空缓存的能量，而不是用扳手旋转后炸掉一排机器。 请确认已经用剪线钳断开了附近的线缆。 %%不过值得记住的是，如果安培数超过了机器所需的，是不会爆炸的。 它们会因为更高等级的电压爆炸。
 
 # Quest: Medium Voltage Transformer
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAE8w.name=MV变压器
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAE8w.desc=使用MV电压驱动HV机器是可以实现的。制造一个MV变压器，并使用4个128EU/t的电源来给一个512EU/t的设备供电。你可以使用软锤来调整变压器的模式。 注意：如果变压器已经接入电网，或者变压器已经负载机器工作，那么千万不要改变模式，否则你将会看到机器组成的烟花。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAE8w.desc=使用MV电压驱动HV机器是可以实现的。制造一个MV变压器，并使用4个128 EU/t的电源来给一个512 EU/t的设备供电。你可以使用软锤来调整变压器的模式。 注意：如果变压器已经接入电网，或者变压器已经负载机器工作，那么千万不要改变模式，否则你将会看到机器组成的烟花。
 
 # Quest: LV High-Amp Transformer
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAE9A.name=LV高电流变压器
@@ -8461,7 +8461,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIZQ.desc=青金元能量球是IV等级�
 
 # Quest: One BILLION EU
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIZg.name=10亿EU
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIZg.desc=如果你想要一个固定的电池，你可以制作AFSU：它能储存1,000,000,000EU，还能为物品充电。你可以使用扳手（译者注：IC2扳手）拆卸它，但这样会使你损失一定比例的EU。记得用右键拆卸而不是左键挖掘（译者注：使用镐）。挖掘拆卸会导致存储的EU全部损失。%n%n作为替代方案，如果你能做得起的话，试试GT++的能量缓冲器吧。它们更贵而且无法为物品充电，但容量更大、不会损失EU，并且输出可在1-16A间调节。%n%n[note]它们会请求任意大的电流输入，所以或许应该搭配二极管或其他什么东西使用。[/note]%n%n§5译者注：扳手拆卸会损失20%%的EU；你可以用手推车搬运AFSU，避免EU损失。§r
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIZg.desc=如果你想要一个固定的电池，你可以制作AFSU：它能储存1,000,000,000 EU，还能为物品充电。你可以使用扳手（译者注：IC2扳手）拆卸它，但这样会使你损失一定比例的EU。记得用右键拆卸而不是左键挖掘（译者注：使用镐）。挖掘拆卸会导致存储的EU全部损失。%n%n作为替代方案，如果你能做得起的话，试试GT++的能量缓冲器吧。它们更贵而且无法为物品充电，但容量更大、不会损失EU，并且输出可在1-16A间调节。%n%n[note]它们会请求任意大的电流输入，所以或许应该搭配二极管或其他什么东西使用。[/note]%n%n§5译者注：扳手拆卸会损失20%%的EU；你可以用手推车搬运AFSU，避免EU损失。§r
 
 # Quest: Storage of the Gods
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKGg.name=上帝的蓄电池
@@ -8594,7 +8594,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALrQ.desc=“多方块时代”，什么�
 
 # Quest: Generator Power
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALrg.name=发电
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALrg.desc=欢迎来到EV阶段！ 在上一阶段石油处理获得了一次飞跃，而在EV阶段，它将再次飞跃！%n%n在EV阶段并没有像HV阶段一样解锁新的石油处理多方块机器，但有个更棒的玩意可以用了---大型发电机。 从此以后，你的主要发电机基本都会换成多方块机器（便携的单方块发电机可用于多方块采矿场等野外机器）。 对于柴油类燃料，下一级为大型内燃引擎（LCE），一如既往，它的相关任务在“多方块结构”任务栏。 不过，这玩意是吃钛大户，希望你已经完成了自动化炼钛。%n%n大型内燃引擎还有提高模式，可以同时大幅提高输出功率与效率。对比一下HV单方块内燃引擎，只能以85%%的效率输出512EU/t；而这台昂贵的多方块机器可以以150%%的效率输出6144EU/t！记得准备好4A EV动力仓，才能驾驭这在当前阶段略显暴躁的输出。%n与大型内燃引擎同级的还有大型燃气涡轮，你之前可能也用过炼油气为石油处理设备供能。大型燃气涡轮的造价相对低廉，但其输出主要依赖内部的涡轮，而在现阶段除非能搞到类似钨钢或者暗影金属这样的高级材料做涡轮，否则其输出是赶不上大型内燃引擎的。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALrg.desc=欢迎来到EV阶段！ 在上一阶段石油处理获得了一次飞跃，而在EV阶段，它将再次飞跃！%n%n在EV阶段并没有像HV阶段一样解锁新的石油处理多方块机器，但有个更棒的玩意可以用了---大型发电机。 从此以后，你的主要发电机基本都会换成多方块机器（便携的单方块发电机可用于多方块采矿场等野外机器）。 对于柴油类燃料，下一级为大型内燃引擎（LCE），一如既往，它的相关任务在“多方块结构”任务栏。 不过，这玩意是吃钛大户，希望你已经完成了自动化炼钛。%n%n大型内燃引擎还有提高模式，可以同时大幅提高输出功率与效率。对比一下HV单方块内燃引擎，只能以85%%的效率输出512 EU/t；而这台昂贵的多方块机器可以以150%%的效率输出6144 EU/t！记得准备好4A EV动力仓，才能驾驭这在当前阶段略显暴躁的输出。%n与大型内燃引擎同级的还有大型燃气涡轮，你之前可能也用过炼油气为石油处理设备供能。大型燃气涡轮的造价相对低廉，但其输出主要依赖内部的涡轮，而在现阶段除非能搞到类似钨钢或者暗影金属这样的高级材料做涡轮，否则其输出是赶不上大型内燃引擎的。
 
 # Quest: Desulfurizing
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALrw.name=脱硫
@@ -8735,11 +8735,11 @@ betterquesting.questline.AAAAAAAAAAAAAAAAAAAAFQ.desc=使用植物和树木发电
 
 # Quest: Renewable Energy
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMFA.name=可再生能源
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMFA.desc=尽管在野外找到了不少油泉，但你可能也考虑过拓展更加多种多样的能源，以应对进入电力时代后膨胀的能源需求。蒸汽是你之前的主要能量，而各种可燃物是蒸汽的能量源泉，所以你的第一条自动化能源产线，原木与木炭应该是最有可能的候选者。但是，蒸汽并不是此后阶段的最佳能源选择，那么问题来了：原木还能做什么？ 而本任务线将详细讲解此问题。%n%n你对能源的需求，随着不断到达新的阶段而不断膨胀。不止是因为新阶段的电压是原来的4倍（LV阶段32EU/t，MV阶段128，HV阶段512，等等。），还因为你搭建的产线越来越多，新的产线步骤也越来越多，同时还越发复杂。而要支持整合包中科技的不断进步，你可能需要一种完全自动化且无限的能量、化学品来源。为了实现这一目标，本章节中的任务一定会有所帮助的。%n%n最后一个注意事项，这类完全可再生能源产出能量可能不及石油那么高效，而这也是可再生的代价。想要达到相同的功率输出，可再生能源需要更加庞大的产线，但如果你可以接受这一缺点，可再生能源仍是一种可接受且有价值的选择。另一方面，建造这些与原木相关的产线，可以为你提供一些有趣的化学品，可用于之后的合成，而这些化学品是石油无法直接提炼的。你可以选择两者之一，或者如果你感兴趣的话，也可以同时选择这两条路，决定权在你。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMFA.desc=尽管在野外找到了不少油泉，但你可能也考虑过拓展更加多种多样的能源，以应对进入电力时代后膨胀的能源需求。蒸汽是你之前的主要能量，而各种可燃物是蒸汽的能量源泉，所以你的第一条自动化能源产线，原木与木炭应该是最有可能的候选者。但是，蒸汽并不是此后阶段的最佳能源选择，那么问题来了：原木还能做什么？ 而本任务线将详细讲解此问题。%n%n你对能源的需求，随着不断到达新的阶段而不断膨胀。不止是因为新阶段的电压是原来的4倍（LV阶段32 EU/t，MV阶段128，HV阶段512，等等。），还因为你搭建的产线越来越多，新的产线步骤也越来越多，同时还越发复杂。而要支持整合包中科技的不断进步，你可能需要一种完全自动化且无限的能量、化学品来源。为了实现这一目标，本章节中的任务一定会有所帮助的。%n%n最后一个注意事项，这类完全可再生能源产出能量可能不及石油那么高效，而这也是可再生的代价。想要达到相同的功率输出，可再生能源需要更加庞大的产线，但如果你可以接受这一缺点，可再生能源仍是一种可接受且有价值的选择。另一方面，建造这些与原木相关的产线，可以为你提供一些有趣的化学品，可用于之后的合成，而这些化学品是石油无法直接提炼的。你可以选择两者之一，或者如果你感兴趣的话，也可以同时选择这两条路，决定权在你。
 
 # Quest: Carbon, Chemically
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMFQ.name=碳，化学制法
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMFQ.desc=这些有机物如何转化为能量呢？当然是燃烧！燃烧获得的热量，把水加热成蒸汽，而蒸汽可以驱动蒸汽涡轮旋转，从而产生旋转能，再通过旋转切割磁场直接转化为电能。妙极了，对吧？原木/木炭作为可燃材料，而大气提供氧气以维持燃烧。借助某些化学反应，还有GTNH魔法手段，我们可以把这些原理以其他方式运用到发电上。%n%n真的很魔法。一氧化碳（CO）是燃气轮机的有效燃料，而它可以用木炭和氧气制得。CO比起制造它所需的木炭来说，拥有更多能量，但是其中需要添加的氧气，无论是用电解水还是离心空气制备都不太值，因为合成氧气所消耗的EU让这一过程效率低下。 但是，还有一种更有效率的方式进行自动化氧气生产，不过你还需要相应作物。%n%n你的目标是糖和一台MV电解机，你可以用接近每桶1000EU的耗电量电解糖产出氧气。而每桶氧气产出的CO可以产生24000EU，而作为原料的木炭如果用来产蒸汽可以大约获得16000EU，另外合成CO还需要消耗560EU。这样算下来，整个处理过程中，每个木炭可以多产出大约6000EU，差不多白嫖了30%%！%n%n而想要从作物中自动化获取糖，最佳作物就是甜菜（Sugar-Beet）。虽然甘蔗也能产糖，但它的加工需要消耗更多EU。 可能还有其他方法，但就目前而言，获取大量的糖吧。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMFQ.desc=这些有机物如何转化为能量呢？当然是燃烧！燃烧获得的热量，把水加热成蒸汽，而蒸汽可以驱动蒸汽涡轮旋转，从而产生旋转能，再通过旋转切割磁场直接转化为电能。妙极了，对吧？原木/木炭作为可燃材料，而大气提供氧气以维持燃烧。借助某些化学反应，还有GTNH魔法手段，我们可以把这些原理以其他方式运用到发电上。%n%n真的很魔法。一氧化碳（CO）是燃气轮机的有效燃料，而它可以用木炭和氧气制得。CO比起制造它所需的木炭来说，拥有更多能量，但是其中需要添加的氧气，无论是用电解水还是离心空气制备都不太值，因为合成氧气所消耗的EU让这一过程效率低下。 但是，还有一种更有效率的方式进行自动化氧气生产，不过你还需要相应作物。%n%n你的目标是糖和一台MV电解机，你可以用接近每桶1000 EU的耗电量电解糖产出氧气。而每桶氧气产出的CO可以产生24000 EU，而作为原料的木炭如果用来产蒸汽可以大约获得16000 EU，另外合成CO还需要消耗560 EU。这样算下来，整个处理过程中，每个木炭可以多产出大约6000 EU，差不多白嫖了30%%！%n%n而想要从作物中自动化获取糖，最佳作物就是甜菜（Sugar-Beet）。虽然甘蔗也能产糖，但它的加工需要消耗更多EU。 可能还有其他方法，但就目前而言，获取大量的糖吧。
 
 # Quest: Burning the Carbon
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMFg.name=燃烧碳元素
@@ -8787,7 +8787,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMIA.desc=某些产线确实占用了你�
 
 # Quest: Large Steel Boiler
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMIQ.name=大型钢锅炉
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMIQ.desc=如果你想继续走木炭蒸汽路线的话，一样有相应直接消耗木炭的升级手段。第二种大型锅炉由钢制成，不过需要HV电路板，你在本阶段也可以完成，只需要在电路基板上安装一些含有聚乙烯的电子元件即可。 大型钢锅炉生产蒸汽的速度在100%%效率下相当于1000EU/t，而这种蒸汽速度几乎无法用效率低下的蒸汽涡轮完全消耗。它还需要两台高级焦炉供应木炭，虽然它跳过了进一步处理，但代价是你将不得不以某种方式应付的严重污染。%n%n这是直接消耗木炭的绝唱，是最后一种可以接受这种便宜燃料的大型锅炉（下一个等级的锅炉只接受某些更复杂的燃料），不过你依然可以通过共享墙壁构建阵列，以提升你的处理系统供能。 和往常一样，最大的问题是，想要避免直接用线缆长距离输电损失太多能量，就需要足够庞大的管道输送蒸汽（虽然这不太科学……），这并非最好的选择，不过奏效就行。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMIQ.desc=如果你想继续走木炭蒸汽路线的话，一样有相应直接消耗木炭的升级手段。第二种大型锅炉由钢制成，不过需要HV电路板，你在本阶段也可以完成，只需要在电路基板上安装一些含有聚乙烯的电子元件即可。 大型钢锅炉生产蒸汽的速度在100%%效率下相当于1000 EU/t，而这种蒸汽速度几乎无法用效率低下的蒸汽涡轮完全消耗。它还需要两台高级焦炉供应木炭，虽然它跳过了进一步处理，但代价是你将不得不以某种方式应付的严重污染。%n%n这是直接消耗木炭的绝唱，是最后一种可以接受这种便宜燃料的大型锅炉（下一个等级的锅炉只接受某些更复杂的燃料），不过你依然可以通过共享墙壁构建阵列，以提升你的处理系统供能。 和往常一样，最大的问题是，想要避免直接用线缆长距离输电损失太多能量，就需要足够庞大的管道输送蒸汽（虽然这不太科学……），这并非最好的选择，不过奏效就行。
 
 # Quest: Wood Tar
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMIg.name=木焦油
@@ -8952,7 +8952,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMTg.desc=此分支始于IV中期。在�
 
 # Quest: Thorium as Early Power
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMTw.name=钍——早期能源
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMTw.desc=步入核能时代的第一步，是在IC2核反应堆中使用钍。这种多方块机器在任务书中已经有了详尽的介绍，分别在EV章节和“如何发电”章节，所以如果你想获知更多这里没有提到的信息，请转到那些任务吧。 为了防止赘述，这里仅为概论。%n译者：？？？%n%n比起发电，钍核反应堆更适合用来制造其他元素，尤其是镥。最佳产线需要最高数量的6个腔室，以及大量反应堆中的部件，燃烧10个四联钍燃料棒并产出1920EU/t，已经接近EV电压了。如果造四台这样的反应堆，那就能获得接近IV的电压，但总计36个腔室以及相应的内部部件资源投入相当巨大。好消息是钍是一种非常便宜的燃料，在下界可以很容易地开采，且枯竭燃料棒中还能回收大部分原料。%n%n这套装置以及许多其他设施都可以在GTNH的wiki中，"Nuclear-Reactors"页面找到：[url]https://gtnh.miraheze.org/wiki/Nuclear_Reactors[/url].你可以根据自己的意愿决定用哪一种设置，下一个任务的唯一要求是10个单联钍燃料棒。%n%n[note]中文wiki 核反应堆： §1§n[url]https://gtnh.huijiwiki.com/p/977[/url]§r[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMTw.desc=步入核能时代的第一步，是在IC2核反应堆中使用钍。这种多方块机器在任务书中已经有了详尽的介绍，分别在EV章节和“如何发电”章节，所以如果你想获知更多这里没有提到的信息，请转到那些任务吧。 为了防止赘述，这里仅为概论。%n译者：？？？%n%n比起发电，钍核反应堆更适合用来制造其他元素，尤其是镥。最佳产线需要最高数量的6个腔室，以及大量反应堆中的部件，燃烧10个四联钍燃料棒并产出1920 EU/t，已经接近EV电压了。如果造四台这样的反应堆，那就能获得接近IV的电压，但总计36个腔室以及相应的内部部件资源投入相当巨大。好消息是钍是一种非常便宜的燃料，在下界可以很容易地开采，且枯竭燃料棒中还能回收大部分原料。%n%n这套装置以及许多其他设施都可以在GTNH的wiki中，"Nuclear-Reactors"页面找到：[url]https://gtnh.miraheze.org/wiki/Nuclear_Reactors[/url].你可以根据自己的意愿决定用哪一种设置，下一个任务的唯一要求是10个单联钍燃料棒。%n%n[note]中文wiki 核反应堆： §1§n[url]https://gtnh.huijiwiki.com/p/977[/url]§r[/note]
 
 # Quest: The Path of Fusion
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMUA.name=聚变之道
@@ -9000,7 +9000,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMWg.desc=有些化学元素是构建高�
 
 # Quest: How Much Power From One Reactor?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMWw.name=单堆发电量是多少？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMWw.desc=一座核聚变反应堆本身并不会产出EU，它只能消耗EU。当然，使用其产出的等离子体发电也非常简单，用等离子涡轮即可一步完成。等离子涡轮是一种特殊的涡轮机，它只接受等离子体，而且比之前的各种涡轮要贵得多，主体结构需要大量钨钢，而控制器方块需要硅岩和硅岩合金。%n%n首先，MK-I聚变反应堆可以生产多少等离子体？在当前阶段，最佳的发电等离子体为氦离子，它的原料非常便宜，同时每桶氦离子生产时间为6.4秒。考虑到每桶氦离子燃值为81,920,000EU，这相当于640,000EU/t（涡轮效率100%%），或是150%%效率下960,000EU/t。这几乎相当于8A ZPM，一个对LuV阶段而言还不错的数字，虽然可能比不上一些你可能已经在使用的发电手段。%n%n尽管如此，你还是需要用多方块涡轮来消耗产出的所有等离子体。在LuV阶段，每台涡轮只能输出1A ZPM，所以你需要输出不超过131,072 EU/t的高效涡轮转子。有三种选择，按效率降序排列如下：大型镀铑钯涡轮，效率150%%，输出功率124,740 EU/t；普通龙素锭涡轮，效率145%%，输出功率121,800 EU/t；大型碳化钨涡轮，效率140%%，输出功率123,480 EU/t。%n%n[note]注意：这条任务线的建议可能有过时信息，也许存在其他类似甚至更好的方案。查询NEI，问问其他人，也许有更好的方案可以替代任务书的建议！[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMWw.desc=一座核聚变反应堆本身并不会产出EU，它只能消耗EU。当然，使用其产出的等离子体发电也非常简单，用等离子涡轮即可一步完成。等离子涡轮是一种特殊的涡轮机，它只接受等离子体，而且比之前的各种涡轮要贵得多，主体结构需要大量钨钢，而控制器方块需要硅岩和硅岩合金。%n%n首先，MK-I聚变反应堆可以生产多少等离子体？在当前阶段，最佳的发电等离子体为氦离子，它的原料非常便宜，同时每桶氦离子生产时间为6.4秒。考虑到每桶氦离子燃值为81,920,000 EU，这相当于640,000 EU/t（涡轮效率100%%），或是150%%效率下960,000 EU/t。这几乎相当于8A ZPM，一个对LuV阶段而言还不错的数字，虽然可能比不上一些你可能已经在使用的发电手段。%n%n尽管如此，你还是需要用多方块涡轮来消耗产出的所有等离子体。在LuV阶段，每台涡轮只能输出1A ZPM，所以你需要输出不超过131,072 EU/t的高效涡轮转子。有三种选择，按效率降序排列如下：大型镀铑钯涡轮，效率150%%，输出功率124,740 EU/t；普通龙素锭涡轮，效率145%%，输出功率121,800 EU/t；大型碳化钨涡轮，效率140%%，输出功率123,480 EU/t。%n%n[note]注意：这条任务线的建议可能有过时信息，也许存在其他类似甚至更好的方案。查询NEI，问问其他人，也许有更好的方案可以替代任务书的建议！[/note]
 
 # Quest: Optional Tier 1 Fusion
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMXA.name=MK-I聚变的可选配方
@@ -9008,7 +9008,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMXA.desc=锇 - 氦与钨聚变。 铂系
 
 # Quest: Powering-up Fluid Nukes
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMXg.name=流体核反应堆，启动
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMXg.desc=核反应堆内部的部件越来越复杂，所以现在我需要请你移步到wiki，在“Nuclear-Reactors”页面下（[url]https://wiki.gtnewhorizons.com/wiki/Nuclear_Reactors [/url]），向下滚动到流体核反应堆设施，特别是输出为1352HU，2个四联铀燃料棒，以及输出为1408HU，3个四联铀燃料棒、1个二联铀燃料棒这两种摆法。这两者之间的主要区别在于，第一种需要铱中子反射板，这在你完成铂系处理线之前十分昂贵；而第二种无需反射板，但由于有两种燃料棒，所以自动化更加困难。%n%n那么这两种摆法的最终输出功率有多少呢？在涡轮效率170%%下，分别为36288和38016EU/t。%n%n不过，在核反应堆自身完成自动化之后，还有许多工作要做。一如既往，大型热交换机是必不可少的，但是这些摆法带来了新东西：由于接收热冷却液的流量增大，大型热交换机开始输出过热蒸汽，这意味着你需要再添一套涡轮。过热蒸汽必须通入大型高压蒸汽涡轮，而这台多方块机器需要大量的钨钢制造控制器方块，以及成吨的钛制造机械方块。过热蒸汽通过大型高压蒸汽涡轮后，即可正常通入常规的大型蒸汽涡轮，整个发电过程也再次完结。%n%n等你把以上都搞定后，还有一个新问题需要注意，那就是蒸汽流量非常高，远超此前，这也意味着你可能需要三套或三套以上的大型蒸汽涡轮才能消化这些过热蒸汽，这会进一步提升此发电设施的成本投入。%n%n在IV阶段你的最佳选择是涡轮效率为170%%的高速钢-E。%n%n还可以使用高速钢-S制造效率为180%%的涡轮。然而，该涡轮需要一条稳定的铂系生产线来为其生产资源。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMXg.desc=核反应堆内部的部件越来越复杂，所以现在我需要请你移步到wiki，在“Nuclear-Reactors”页面下（[url]https://wiki.gtnewhorizons.com/wiki/Nuclear_Reactors [/url]），向下滚动到流体核反应堆设施，特别是输出为1352HU，2个四联铀燃料棒，以及输出为1408HU，3个四联铀燃料棒、1个二联铀燃料棒这两种摆法。这两者之间的主要区别在于，第一种需要铱中子反射板，这在你完成铂系处理线之前十分昂贵；而第二种无需反射板，但由于有两种燃料棒，所以自动化更加困难。%n%n那么这两种摆法的最终输出功率有多少呢？在涡轮效率170%%下，分别为36288和38016 EU/t。%n%n不过，在核反应堆自身完成自动化之后，还有许多工作要做。一如既往，大型热交换机是必不可少的，但是这些摆法带来了新东西：由于接收热冷却液的流量增大，大型热交换机开始输出过热蒸汽，这意味着你需要再添一套涡轮。过热蒸汽必须通入大型高压蒸汽涡轮，而这台多方块机器需要大量的钨钢制造控制器方块，以及成吨的钛制造机械方块。过热蒸汽通过大型高压蒸汽涡轮后，即可正常通入常规的大型蒸汽涡轮，整个发电过程也再次完结。%n%n等你把以上都搞定后，还有一个新问题需要注意，那就是蒸汽流量非常高，远超此前，这也意味着你可能需要三套或三套以上的大型蒸汽涡轮才能消化这些过热蒸汽，这会进一步提升此发电设施的成本投入。%n%n在IV阶段你的最佳选择是涡轮效率为170%%的高速钢-E。%n%n还可以使用高速钢-S制造效率为180%%的涡轮。然而，该涡轮需要一条稳定的铂系生产线来为其生产资源。
 
 # Quest: Vacuum Nukes
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMXw.name=强冷核反应堆
@@ -9573,7 +9573,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKVA.desc=有了8阶火箭，你现在可
 
 # Quest: RP-1 Rocket Fuel
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKfA.name=§9§lRP-1火箭燃料
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKfA.desc=T1/T2火箭可以选择用RP-1火箭燃料驱动。首先，你需要柴油或者煤焦。 从长远来看，煤焦是更好的选择，它蒸馏出的其他产物可用于生产其他火箭燃料。[note]%n%n柴油需要20单元，煤焦需要30单元。 除非你用的是蒸馏塔，在这种情况下，它不能配平 :([/note]%n%n在蒸馏室中蒸馏获得煤油，再蒸馏就能获得RP-1。 最后一步你需要化工厂。%n%nRP-1火箭燃料是一个4阶240EU/t的配方，所以你需要不锈钢与HV机械方块建造的化工厂。%n%n因为太空中没有氧气，你还需要氧化剂。但由于GC的火箭只能携带一种流体，所以我们稍稍简化了一下。只要将液氧与RP-1混合就可以得到功能齐备的RP-1火箭燃料。%n%n如果你对建造/使用化工厂感到困惑的话，请参考同名手册或GT++任务栏中的同名任务。%n%n[note]PS：火箭燃料也可用作火箭引擎发电机或者多方块机器大型火箭引擎的燃料.[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKfA.desc=T1/T2火箭可以选择用RP-1火箭燃料驱动。首先，你需要柴油或者煤焦。 从长远来看，煤焦是更好的选择，它蒸馏出的其他产物可用于生产其他火箭燃料。[note]%n%n柴油需要20单元，煤焦需要30单元。 除非你用的是蒸馏塔，在这种情况下，它不能配平 :([/note]%n%n在蒸馏室中蒸馏获得煤油，再蒸馏就能获得RP-1。 最后一步你需要化工厂。%n%nRP-1火箭燃料是一个4阶240 EU/t的配方，所以你需要不锈钢与HV机械方块建造的化工厂。%n%n因为太空中没有氧气，你还需要氧化剂。但由于GC的火箭只能携带一种流体，所以我们稍稍简化了一下。只要将液氧与RP-1混合就可以得到功能齐备的RP-1火箭燃料。%n%n如果你对建造/使用化工厂感到困惑的话，请参考同名手册或GT++任务栏中的同名任务。%n%n[note]PS：火箭燃料也可用作火箭引擎发电机或者多方块机器大型火箭引擎的燃料.[/note]
 
 # Quest: Coal Tar Distilling
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKfQ.name=§9§l煤焦蒸馏
@@ -9689,7 +9689,7 @@ betterquesting.quest.FMul7onaSFmWwPZRUSR3FA.desc=这个方块用来配置母舰�
 
 # Quest: Fancy Stripes!
 betterquesting.quest.OaE5CLFfQ8CNDmlmBWB6ZA.name=炫酷！
-betterquesting.quest.OaE5CLFfQ8CNDmlmBWB6ZA.desc=你需要引擎来驱动你的母舰。有两种不同等级的引擎及其基座，你可以在一台引擎上按§n水平直线§r安装1~10个基座。每个额外的基座都会按加算提升推力。如果你想，可以安装多个引擎，但其基座必须分开，并且所有引擎应当面向相同方向以获得最大效率。引擎和基座会组装为一个可右键打开的机器，并可以装填燃料。%n%n母舰根据可用推力和飞行距离决定其燃料消耗和总飞行时间。不过如果飞行时间如果超过一个游戏日，母舰不会允许起飞；这意味着要抵达目的地你需要足够高的推力。%n%n要抵达拉星系，使用每种引擎所需的最低配置如下：%n%n一台§5火箭引擎喷口§r（T1）提供每个§5火箭引擎基座§r§22MN§r推力，并且在飞行中消耗§32L/t§r的§6硅岩基流体燃料-MkII§r。要抵达拉星系，你至少需要§n9§r个火箭引擎基座和92,440L燃料。%n%n一台§5离子推进器喷口§r（T2）提供每个§5离子推进器基座§r§225MN§r推力，并且在飞行中消耗§31L/t§r的§6氙§r和§c10EU/t§r能量。要抵达拉星系，你至少需要§n7§r个离子推进器基座，20,970L氙和31,970EU。%n%n不论使用哪一种配置，若从主世界出发，你都需要先在比邻星停下补充燃料，然后再继续前往拉星系。%n%n[note]强烈推荐使用T1路线，因为所需材料要便宜得多！[/note]
+betterquesting.quest.OaE5CLFfQ8CNDmlmBWB6ZA.desc=你需要引擎来驱动你的母舰。有两种不同等级的引擎及其基座，你可以在一台引擎上按§n水平直线§r安装1~10个基座。每个额外的基座都会按加算提升推力。如果你想，可以安装多个引擎，但其基座必须分开，并且所有引擎应当面向相同方向以获得最大效率。引擎和基座会组装为一个可右键打开的机器，并可以装填燃料。%n%n母舰根据可用推力和飞行距离决定其燃料消耗和总飞行时间。不过如果飞行时间如果超过一个游戏日，母舰不会允许起飞；这意味着要抵达目的地你需要足够高的推力。%n%n要抵达拉星系，使用每种引擎所需的最低配置如下：%n%n一台§5火箭引擎喷口§r（T1）提供每个§5火箭引擎基座§r§22MN§r推力，并且在飞行中消耗§32L/t§r的§6硅岩基流体燃料-MkII§r。要抵达拉星系，你至少需要§n9§r个火箭引擎基座和92,440L燃料。%n%n一台§5离子推进器喷口§r（T2）提供每个§5离子推进器基座§r§225MN§r推力，并且在飞行中消耗§31L/t§r的§6氙§r和§c10 EU/t§r能量。要抵达拉星系，你至少需要§n7§r个离子推进器基座，20,970L氙和31,970 EU。%n%n不论使用哪一种配置，若从主世界出发，你都需要先在比邻星停下补充燃料，然后再继续前往拉星系。%n%n[note]强烈推荐使用T1路线，因为所需材料要便宜得多！[/note]
 
 # Quest: A T0 Rocket? What?
 betterquesting.quest.Oiy66UDmTVeZ95pN0yunBg.name=0阶火箭？什么？
@@ -10503,7 +10503,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ5A.desc=ME破坏面板可以像玩家�
 
 # Quest: Moar Patterns!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ5g.name=增强样板！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ5g.desc=你可能已经注意到了ME接口的GUI有了一些变化。那是因为有了这张卡，你就能在一个ME接口中放入更多的样板，每张卡增加9个，一共可以有36个样板。 但是，接口的每次工作将会消耗原来4倍的能量，而且每添加一张卡这个数字将按乘法叠加（意味着加满卡的ME接口耗能为原来的64倍）。 如果进行某些复杂自动合成处理的话，请确保你有一些致密能源元件作为能量缓存。%n%n所以基础耗电：（接口内的物品总数）*配置加成（GTNH是10倍……）。 插上样板容量卡后，耗能需要乘以4^（样板容量卡数量）%n%n举个例子：合成（原木->木板）没有升级的接口耗能为：1*10AE，也就是5EU（别忘了1EU=2AE）%n9木炭->木炭块 这个压缩合成，插入3张升级卡的ME接口耗能为 9*10*4^3*0.5=2070EU，而如果不加升级的话只需45EU %n%n有点贵是吧，所以如果资源不够或者供电不足的话，享受大接口的时间可就得推迟咯。 另外当你移除样板容量卡的时候，所有额外的样板都会被弹出，所以移动接口的时候要小心。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ5g.desc=你可能已经注意到了ME接口的GUI有了一些变化。那是因为有了这张卡，你就能在一个ME接口中放入更多的样板，每张卡增加9个，一共可以有36个样板。 但是，接口的每次工作将会消耗原来4倍的能量，而且每添加一张卡这个数字将按乘法叠加（意味着加满卡的ME接口耗能为原来的64倍）。 如果进行某些复杂自动合成处理的话，请确保你有一些致密能源元件作为能量缓存。%n%n所以基础耗电：（接口内的物品总数）*配置加成（GTNH是10倍……）。 插上样板容量卡后，耗能需要乘以4^（样板容量卡数量）%n%n举个例子：合成（原木->木板）没有升级的接口耗能为：1*10AE，也就是5 EU（别忘了1 EU=2AE）%n9木炭->木炭块 这个压缩合成，插入3张升级卡的ME接口耗能为 9*10*4^3*0.5=2070 EU，而如果不加升级的话只需45 EU %n%n有点贵是吧，所以如果资源不够或者供电不足的话，享受大接口的时间可就得推迟咯。 另外当你移除样板容量卡的时候，所有额外的样板都会被弹出，所以移动接口的时候要小心。
 
 # Quest: Singular Singularities Signify Something
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ5w.name=一个奇点意味着……（Singular Singularities Signify Something）
@@ -10511,7 +10511,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ5w.desc=有时很难找到任务名称�
 
 # Quest: Quantum Bridging Your Outposts
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ6A.name=量子桥连接你的前哨基地
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ6A.desc=量子桥使你能够将距离遥远的ME网络连接起来，即便是不同维度都可以。 所以你可以把像巨型高炉这种污染大户扔到虚空世界，然后通过量子桥与你安全的主基地连接以实现自动合成。 量子桥由8个ME量子环围绕一个ME量子链接仓构成。 然后在量子链接仓内放上量子纠缠奇点，记得用线缆给量子环供电并提供频道（只有量子仓上下左右那四个块能提供频道，量子环本身不占用频道）。 每个量子桥消耗约1000EU/t。%n%n量子桥可以传输能量，但未链接的量子环需要供能才可以启动，所以安装时需要携带能源元件。 请记住，量子桥连接的网络还是同一个网络，所以只能有一个控制器，同时它能够传输的频道也由你连接的线缆决定，所以使用P2P通道以传输更多频道是个不错的选择。%n%n要是你有不止一对量子桥，命名量子纠缠奇点以进行区分吧。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ6A.desc=量子桥使你能够将距离遥远的ME网络连接起来，即便是不同维度都可以。 所以你可以把像巨型高炉这种污染大户扔到虚空世界，然后通过量子桥与你安全的主基地连接以实现自动合成。 量子桥由8个ME量子环围绕一个ME量子链接仓构成。 然后在量子链接仓内放上量子纠缠奇点，记得用线缆给量子环供电并提供频道（只有量子仓上下左右那四个块能提供频道，量子环本身不占用频道）。 每个量子桥消耗约1000 EU/t。%n%n量子桥可以传输能量，但未链接的量子环需要供能才可以启动，所以安装时需要携带能源元件。 请记住，量子桥连接的网络还是同一个网络，所以只能有一个控制器，同时它能够传输的频道也由你连接的线缆决定，所以使用P2P通道以传输更多频道是个不错的选择。%n%n要是你有不止一对量子桥，命名量子纠缠奇点以进行区分吧。
 
 # Quest: Tools of the Trade
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ6Q.name=必备工具
@@ -10747,7 +10747,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJzw.desc=可以在内部存储128^3范�
 
 # Quest: Short Guide - A Basic AE2 System
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKwQ.name=简易教学 - 基础AE系统
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKwQ.desc=现在你解锁了AE2，但不知道怎么用？ 别担心，这个任务线就是教你怎么用AE的。 制作右侧的物品，你就能搭建一个基础的AE系统（并非完全没有用）。 在完成任务后，你就可以正常使用它们了。%n%n[note]理论上你可以做个ME箱子，但它与普通箱子相比没任何优势。[/note]%n%n将电源接到能源接收器，并将ME驱动器紧贴它放置，在其上方放置ME玻璃线缆用于连接ME终端。 最后放入存储元件，就大功告成了！ 别忘了网络工具，它能让你拆卸更方便，同时可以查看网络的耗电情况（内部还能放9格卡片）。%n%n为了节能，我们需要做些额外工作。 在ME终端前方2格放置一块压力板，在压力板与能源接收器之间放上红石。 拆除能源接收器并放上ME玻璃线缆，然后在驱动器和能源接收器预计位置之间装上ME触发总线。 最后重新接上电源。 这样就可以实现当你站在终端前时，ME网络才会接入电源。 这个微型网络本身耗电约38EU，知道AE网络不便宜了吧，不管是材料还是耗电……%n%n你应该制作1k或4k存储元件放在ME驱动器中。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKwQ.desc=现在你解锁了AE2，但不知道怎么用？ 别担心，这个任务线就是教你怎么用AE的。 制作右侧的物品，你就能搭建一个基础的AE系统（并非完全没有用）。 在完成任务后，你就可以正常使用它们了。%n%n[note]理论上你可以做个ME箱子，但它与普通箱子相比没任何优势。[/note]%n%n将电源接到能源接收器，并将ME驱动器紧贴它放置，在其上方放置ME玻璃线缆用于连接ME终端。 最后放入存储元件，就大功告成了！ 别忘了网络工具，它能让你拆卸更方便，同时可以查看网络的耗电情况（内部还能放9格卡片）。%n%n为了节能，我们需要做些额外工作。 在ME终端前方2格放置一块压力板，在压力板与能源接收器之间放上红石。 拆除能源接收器并放上ME玻璃线缆，然后在驱动器和能源接收器预计位置之间装上ME触发总线。 最后重新接上电源。 这样就可以实现当你站在终端前时，ME网络才会接入电源。 这个微型网络本身耗电约38 EU，知道AE网络不便宜了吧，不管是材料还是耗电……%n%n你应该制作1k或4k存储元件放在ME驱动器中。
 
 # Quest: Short Guide - External Storage
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKwg.name=简易教学 - 外部存储
@@ -13082,7 +13082,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFTQ.desc=虽然普通的锄头容易破�
 
 # Quest: EU->VIS
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFTg.name=电力->魔法（EU->VIS）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFTg.desc=该设备允许你使用EU为法杖充能，但每点Vis恢复的消耗为10000EU.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFTg.desc=该设备允许你使用EU为法杖充能，但每点Vis恢复的消耗为10000 EU.
 
 # Quest: Press and Hold the B Button to Block!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFTw.name=按住B键以阻止！
@@ -14461,7 +14461,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAmA.desc=使用天域之剑，你的杀�
 
 # Quest: Appropriate Power
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAvg.name=§8§l合适的能源
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAvg.desc=不管你之前在使用魔法、蒸汽、石油还是沼气发电，在进入更高阶段时你都会碰到问题。所以你需要升级你的电网——至少包括电动高炉的那部分。所以，让我们来使用一种更强大的能源：核能！%n%n如果你想了解反应堆的工作原理，请参阅互联网，或是 [url]https://github.com/MauveCloud/Ic2ExpReactorPlanner/releases[/url] 这里的核电计算器。%n%n注：本整合包中核反应堆的EU产出系数为10倍。这意味着反应堆的效率比原本高10倍。使用计算器时，请确保在“高级”中将其设置为GTNH模式。另外，所有部件悬停显示的都是（x10之前的）基础数据。%n%n如果你只是想使用反应堆，可以参见 [url]https://wiki.gtnewhorizons.com/wiki/Nuclear_Reactors[/url] 上的反应堆设计。目前1920EU/t的钍堆应该是最佳选择。%n%n[note]中文wiki 核反应堆：  §1§n[url]https://gtnh.huijiwiki.com/p/977[/url]§r[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAvg.desc=不管你之前在使用魔法、蒸汽、石油还是沼气发电，在进入更高阶段时你都会碰到问题。所以你需要升级你的电网——至少包括电动高炉的那部分。所以，让我们来使用一种更强大的能源：核能！%n%n如果你想了解反应堆的工作原理，请参阅互联网，或是 [url]https://github.com/MauveCloud/Ic2ExpReactorPlanner/releases[/url] 这里的核电计算器。%n%n注：本整合包中核反应堆的EU产出系数为10倍。这意味着反应堆的效率比原本高10倍。使用计算器时，请确保在“高级”中将其设置为GTNH模式。另外，所有部件悬停显示的都是（x10之前的）基础数据。%n%n如果你只是想使用反应堆，可以参见 [url]https://wiki.gtnewhorizons.com/wiki/Nuclear_Reactors[/url] 上的反应堆设计。目前1920 EU/t的钍堆应该是最佳选择。%n%n[note]中文wiki 核反应堆：  §1§n[url]https://gtnh.huijiwiki.com/p/977[/url]§r[/note]
 
 # Quest: Basic Nuclear Fuel: Thorium
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAwQ.name=§8§l基础核燃料：钍
@@ -14589,11 +14589,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADZg.desc=同时熔炼至多八个物品�
 
 # Quest: Power of the Sun
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADpQ.name=§6§l太阳能
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADpQ.desc=现在我们应该研究一些别的可再生能源了。让我们从太阳能开始，最低等级的太阳能板发电量是1EU/t。这些太阳能板可以作为大部分GT机器的覆盖板使用，让这些机器能从太阳中获取能源（但前提是它可以看见太阳，即顶部没有不透明遮挡）。%n%n千万记住挡雨，在机器上方放一层玻璃，也别忘了机器紧邻的方块也不能淋雨。%n%n[note]铝铁板需要MV冲压机床。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADpQ.desc=现在我们应该研究一些别的可再生能源了。让我们从太阳能开始，最低等级的太阳能板发电量是1 EU/t。这些太阳能板可以作为大部分GT机器的覆盖板使用，让这些机器能从太阳中获取能源（但前提是它可以看见太阳，即顶部没有不透明遮挡）。%n%n千万记住挡雨，在机器上方放一层玻璃，也别忘了机器紧邻的方块也不能淋雨。%n%n[note]铝铁板需要MV冲压机床。[/note]
 
 # Quest: Power of the Sun ULV
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADpg.name=§6§l太阳之力（ULV）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADpg.desc=下一个等级的太阳能板等级是ULV级，他们可以提供8EU/t的能源。同样他们也可以作为大部分格雷机器的覆盖板使用。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADpg.desc=下一个等级的太阳能板等级是ULV级，他们可以提供8 EU/t的能源。同样他们也可以作为大部分格雷机器的覆盖板使用。
 
 # Quest: Power of the Sun 1x1
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADpw.name=§6§l太阳之力（ULV）1x1
@@ -14805,7 +14805,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIYQ.desc=错误：键位过多，连104�
 
 # Quest: Safety First
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIcQ.name=§c§l安全第一
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIcQ.desc=以下是为格雷科技新手准备的，关于电力的一些提示和警告。%n%n机器不喜欢淋雨，否则附近就会着火。而机器附近的火有一定几率引爆机器。此外，向机器传输高于其等级的电压也会引发爆炸。如果你像许多人那样，把东西都堆在一起，这一炸可就是一串了。不过，传输超过某台机器所需安培数的电流是不会造成损害的。%n%n在线缆里传输过高电压或过大电流，会造成线缆烧毁，引发火灾，进而可能引爆附近的机器。确保发电机和电池箱输出的电流数不超过线缆/导线的承载上限。%n%n一台产生1A电流的发电机，理论上能为多台机器供电——如果那些机器运行的配方耗电低于满额电压的话。%n%n举个例子，研磨机处理矿石时只需2EU/t，所以只要线缆不太长，你就可以用一台1A发电机带动好几台研磨机。为何线缆长度很重要？因为线损计算单位为/电流/米。请注意，线缆比导线性能更好。%n%n但是要当心！有些配方的耗电量远超你的预期，比如研磨机处理“沙子→石英矿砂”的配方。%n%n大部分机器只消耗1A电流，但也有例外，比如热力离心机、世界加速器和质量发生器。注意，为了确保运行时电力充足，机器可以接收比自身配方消耗更多的安培数（通常上限为 2A）——尤其是在因线损（常见于LV阶段）导致机器接收的1A电力包损失太多的情况下。机器接收最大电流的公式是：[(配方所需 EU/t * 2) / 电压等级] + 1。在选用线缆时，请牢记这一点。%n%n某些机器专用于处理多A电流，比如电池箱、变压器和线缆二级管。请查阅“EU的存储与变压”任务栏，了解更多信息。%n%n如果你想输送更大的电流，那就用更粗的电缆，或者超导导线（MV+，不过ULV和LV也有自己的无线损线缆）。到了后期，你还可以用激光仓来输送巨量电流。甚至还有无线EU网络，不过现在还可望而不可即。%n%n单方块机器跳电会重置配方进度，不会吞掉物品。但多方块机器跳电就会吞掉物品了。%n%n请注意，任何向外输出EU的方块，都存在内阻，EU损失为：每安培损失2 ^ (电压等级 - 1) EU。比如说，LV下每安培损耗1EU，MV下损耗2EU，依此类推。因此，串联大量电池箱会浪费大量电能。在LV后期搭建第一台电力高炉时，你就必须留意这些损耗了——或许用发电机贴脸供电更合适？当然，如果你想在更远的距离上保持电流充足，可以偶尔放个电池箱来给电流“加加油”，不过随着游戏流程推进，机器内阻造成的损失影响会越来越小。%n%n如果这里还没有看明白的话，请前往[url]https://wiki.gtnewhorizons.com/wiki/Electricity[/url] 阅读更多信息。%n%n如果你更喜欢看视频学习，那么Youtube上也有些很棒的资源，比如HamCorp的电力指南：[url]https://www.youtube.com/watch?v=lpDPY8J-4QY[/url]%n%n[note]中文wiki 电力： §1§n[url]https://gtnh.huijiwiki.com/p/149[/url]§r[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIcQ.desc=以下是为格雷科技新手准备的，关于电力的一些提示和警告。%n%n机器不喜欢淋雨，否则附近就会着火。而机器附近的火有一定几率引爆机器。此外，向机器传输高于其等级的电压也会引发爆炸。如果你像许多人那样，把东西都堆在一起，这一炸可就是一串了。不过，传输超过某台机器所需安培数的电流是不会造成损害的。%n%n在线缆里传输过高电压或过大电流，会造成线缆烧毁，引发火灾，进而可能引爆附近的机器。确保发电机和电池箱输出的电流数不超过线缆/导线的承载上限。%n%n一台产生1A电流的发电机，理论上能为多台机器供电——如果那些机器运行的配方耗电低于满额电压的话。%n%n举个例子，研磨机处理矿石时只需2 EU/t，所以只要线缆不太长，你就可以用一台1A发电机带动好几台研磨机。为何线缆长度很重要？因为线损计算单位为/电流/米。请注意，线缆比导线性能更好。%n%n但是要当心！有些配方的耗电量远超你的预期，比如研磨机处理“沙子→石英矿砂”的配方。%n%n大部分机器只消耗1A电流，但也有例外，比如热力离心机、世界加速器和质量发生器。注意，为了确保运行时电力充足，机器可以接收比自身配方消耗更多的安培数（通常上限为 2A）——尤其是在因线损（常见于LV阶段）导致机器接收的1A电力包损失太多的情况下。机器接收最大电流的公式是：[(配方所需 EU/t * 2) / 电压等级] + 1。在选用线缆时，请牢记这一点。%n%n某些机器专用于处理多A电流，比如电池箱、变压器和线缆二级管。请查阅“EU的存储与变压”任务栏，了解更多信息。%n%n如果你想输送更大的电流，那就用更粗的电缆，或者超导导线（MV+，不过ULV和LV也有自己的无线损线缆）。到了后期，你还可以用激光仓来输送巨量电流。甚至还有无线EU网络，不过现在还可望而不可即。%n%n单方块机器跳电会重置配方进度，不会吞掉物品。但多方块机器跳电就会吞掉物品了。%n%n请注意，任何向外输出EU的方块，都存在内阻，EU损失为：每安培损失2 ^ (电压等级 - 1) EU。比如说，LV下每安培损耗1 EU，MV下损耗2 EU，依此类推。因此，串联大量电池箱会浪费大量电能。在LV后期搭建第一台电力高炉时，你就必须留意这些损耗了——或许用发电机贴脸供电更合适？当然，如果你想在更远的距离上保持电流充足，可以偶尔放个电池箱来给电流“加加油”，不过随着游戏流程推进，机器内阻造成的损失影响会越来越小。%n%n如果这里还没有看明白的话，请前往[url]https://wiki.gtnewhorizons.com/wiki/Electricity[/url] 阅读更多信息。%n%n如果你更喜欢看视频学习，那么Youtube上也有些很棒的资源，比如HamCorp的电力指南：[url]https://www.youtube.com/watch?v=lpDPY8J-4QY[/url]%n%n[note]中文wiki 电力： §1§n[url]https://gtnh.huijiwiki.com/p/149[/url]§r[/note]
 
 # Quest: Moron's Guide to Breeding Better Bees
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIoQ.name=蜜蜂培育傻瓜指南

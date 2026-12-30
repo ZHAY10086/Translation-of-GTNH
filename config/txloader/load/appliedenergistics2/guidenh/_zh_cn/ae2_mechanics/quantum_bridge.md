@@ -10,7 +10,7 @@ item_ids:
 # 量子环
 
 # 什么是量子环？
-量子环时AE原版自带的无线传输频道解决方案，它不仅支持无线传输频道，还可以跨维度。其耗能较高，在刚解锁AE系统的电压阶段可能对电网造成压力，请提前计算好需求。作为参考，每对量子环耗电约1000EU/t。
+量子环时AE原版自带的无线传输频道解决方案，它不仅支持无线传输频道，还可以跨维度。其耗能较高，在刚解锁AE系统的电压阶段可能对电网造成压力，请提前计算好需求。作为参考，每对量子环耗电约1000 EU/t。
 
 # 量子纠缠奇点
 <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:48" showIcon="left" />是由一个<ItemLink id="appliedenergistics2:item.ItemMultiMaterial:47" showIcon="left" />分裂而来，它们具有独特的NBT条目，可以用来连接一对量子环，创造模式直接拿出的量子纠缠奇点没有任何作用，因为它们没有有效的配对NBT。
