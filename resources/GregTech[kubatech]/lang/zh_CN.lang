@@ -378,7 +378,7 @@ kubatech.infodata.eig.running_mode.operational=运行模式：§a运行§r
 kubatech.infodata.eig.running_mode.setup_mode.input=运行模式：§e输入§r
 kubatech.infodata.eig.running_mode.setup_mode.output=运行模式：§e输出§r
 
-kubatech.multiblock.MegaIndustrialApiary.machine_type=巨型工业蜂箱，Mapiary
+kubatech.multiblock.MegaIndustrialApiary.machine_type=巨型工业蜂箱，巨蜂箱
 kubatech.multiblock.MegaIndustrialApiary.dirt_or_grass=泥土或草方块
 kubatech.multiblock.MegaIndustrialApiary.wood_plank=木板
 kubatech.multiblock.MegaIndustrialApiary.water=水

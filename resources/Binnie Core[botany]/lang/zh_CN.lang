@@ -465,7 +465,7 @@ botany.gui.database.tab.genome.lifespan.value=%s 天
 botany.gui.database.tab.genome.nectar=花蜜：
 botany.gui.database.tab.genome.varieties=品种:
 
-botany.gui.database.tab.species.classification=科学分类
+botany.gui.database.tab.species.classification=分类
 botany.gui.database.tab.species.resultant=导向突变
 botany.gui.database.tab.species.further=次代突变
 botany.gui.database.tab.branches.overview=概述

@@ -6820,16 +6820,16 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACUA.name=农场齿轮箱
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACUA.desc=农场齿轮箱可以为你的农场提供动力，让农场可以自动收割庄稼。一个农场至少需要一个农场齿轮箱，你也可以配置额外的农场齿轮箱来提供更多的能量加速农场运转速度。你可以采用RF或EU供能。如果使用EU供能的话，请使用线缆将能量转化。%n%n测试表明，使用4A-ULV供能4个齿轮箱时的工作效率强于1A-LV供能4个齿轮箱。%n%n一块最大尺寸的CropsNH杂交作物田(5x4x5)，种植满属性(31/31/31)低级作物（生长速度快），只需6A-ULV即可维持正常工作。%n%n类似的，一块稍小一点的杂交作物田(3x4x3)，种植满属性(31/31/31)高级作物（生长速度慢），仅需要4A-ULV供能。%n%n向同一个齿轮箱输入更多能量不起作用。当齿轮箱RF存满但农场还是没有满速运行时，提高电压无效，只能添加更多的齿轮箱。%n%n当然之前说的是理想情况，实际上如果用ULV供电，你可能会损失2/8EU，所以这么算的话就比不上LV供电有效率了。总之，只需要记住中心思想：多A供多齿轮箱优于单A供单齿轮箱。%n%n当然，如果你的高速作物和低速作物混合种植，那么以上数据仅供参考。
 
 # Quest: Enhanced Farm Logic
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACUQ.name=中型电子板
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACUQ.name=中型电路板
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACUQ.desc=这个芯片也是可选的，它比小型电子版更加的先进。可以提供2个电子管的焊接位置，可以指定你的农场2/4面积的模式。
 
 # Quest: Refined Farm Logic
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACUg.name=大型电子板
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACUg.name=大型电路板
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACUg.desc=这个芯片也是可选的，它比中型电子版更加的先进。可以提供3个电子管的焊接位置，可以用于指定你的农场3/4面积的模式。
 
 # Quest: Intricate Farm Logic
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACUw.name=先进电子板
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACUw.desc=这个芯片也是可选的，它比大型电子板更加先进。可以提供4个电子管的焊接位置，可以用于指定你的农场4/4面积的模式。老实说，你也许应该跳过前三种来做这个。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACUw.name=先进电路板
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACUw.desc=这个芯片也是可选的，它比大型电路板更加先进。可以提供4个电子管的焊接位置，可以用于指定你的农场4/4面积的模式。老实说，你也许应该跳过前三种来做这个。
 
 # Quest: The Centrifuge
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAD4g.name=离心机（林业MOD）
@@ -6840,12 +6840,12 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAEvg.name=发条引擎
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEvg.desc=传说中的手撸发电引擎，撸完之后就可以发电了。你可以用它来给炮塔充电。
 
 # Quest: Bio Gas Engine
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEvw.name=生物燃油引擎
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEvw.name=生物燃气引擎
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEvw.desc=加热生物质来产生RF能量的引擎。 首先你需要向引擎中加入熔岩作为热源，燃料可以选用水、菜籽油、牛奶、生物质或者其他什么玩意。 引擎最大输出50RF/t，具体的输出功率取决于你的燃料类型。 水：10RF/t，可燃烧1000t. 果汁：10RF/t，可燃烧2500t. 蜂蜜：20RF/t，可燃烧2500t. 种子油：30RF/t，可燃烧2500t. 牛奶：10RF/t，可燃烧10000t. 生物质：50RF/t，可燃烧2500t。
 
 # Quest: Peat Fired Engine
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEwA.name=泥炭引擎
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEwA.desc=泥炭引擎可以用泥炭或者沥青泥碳作为燃料。 泥炭可以燃烧5000t（250秒），功率为10RF/t。每个泥炭燃烧后都会得到0.66个灰烬，因此你烧3个泥炭将会得到2个灰烬。%n沥青泥炭可以燃烧6000t（300秒），功率为20RF/t。%n%n你可以使用锡电子管来建造自动的泥炭农场，或者手动农场也可以。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEwA.name=泥炭燃烧引擎
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEwA.desc=泥炭燃烧引擎可以用泥炭或者沥青泥碳作为燃料。 泥炭可以燃烧5000t（250秒），功率为10RF/t。每个泥炭燃烧后都会得到0.66个灰烬，因此你烧3个泥炭将会得到2个灰烬。%n沥青泥炭可以燃烧6000t（300秒），功率为20RF/t。%n%n你可以使用锡电子管来建造自动的泥炭农场，或者手动农场也可以。
 
 # Quest: Copper, Tin, Bronze Tubes
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEwQ.name=铜、锡、青铜电子管
@@ -11144,7 +11144,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAILA.desc=这些升级通过使蜜蜂保�
 
 # Quest: A Stim a Day Keeps the Doctor Awake
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAILQ.name=一天一刺激，医生找上门
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAILQ.desc=电刺激器支持可容纳4个电子管的电子板，提供多种功能。使用林业的电烙铁在先进电子板上设置四个插槽中的电子管。各种电子管的作用如下：%n%n铁电子管 -> +0.5产量%n钻石电子管 -> +1.5产量%n磷灰石电子管 -> 1.5x授粉（最大5x）%n黑曜石电子管 -> 0.8x寿命%n青金石电子管 -> 1.5x寿命（最大5x）%n烈焰电子管 -> 模拟地狱温度%n金电子管 -> 1.5x突变概率（最大5x）%n锡电子管 -> 0.4x范围（最小0.1x）和-0.1产量%n青铜电子管 -> 1.5x范围（最大5x）%n%n所有电子管都会导致基因衰退几率提高50%%。这会影响卑贱种的死亡时间，所以如果你用的是始祖种，那就不用担心。%n%n记住寿命是按蜜蜂工作周期而非时间计算的。如果你需要小于1蜜蜂工作周期的寿命，你需要世界加速器。%n%n[note]育种员笔记：%n8台电刺激器中的12个金电子管和20个黑曜石电子管足以创造出一台超级育种蜂箱组，拉满突变概率并显著减少寿命。如果你已经在蜂箱中使用湮没框架来进行培育了，记住这两者*不能*互换，因为蜂箱组不能使用世界加速器，你能得到的最短的寿命只有1蜜蜂工作周期=27秒。另一方面，在蜂箱组中显著提升突变概率在杂交方面可能更快。%n%n养蜂员笔记：%n或者，你也可以给三个电刺激器换上：%n* 10x 钻石电子管%n* 2x 铁电子管%n这会让你刚好顶到产量的上限。更高的产量都得冒着让你的始祖种公主蜂因为过劳而变成卑贱种的风险。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAILQ.desc=电刺激器支持可容纳4个电子管的电路板，提供多种功能。使用林业的电烙铁在先进电路板上设置四个插槽中的电子管。各种电子管的作用如下：%n%n铁电子管 -> +0.5产量%n钻石电子管 -> +1.5产量%n磷灰石电子管 -> 1.5x授粉（最大5x）%n黑曜石电子管 -> 0.8x寿命%n青金石电子管 -> 1.5x寿命（最大5x）%n烈焰电子管 -> 模拟地狱温度%n金电子管 -> 1.5x突变概率（最大5x）%n锡电子管 -> 0.4x范围（最小0.1x）和-0.1产量%n青铜电子管 -> 1.5x范围（最大5x）%n%n所有电子管都会导致基因衰退几率提高50%%。这会影响卑贱种的死亡时间，所以如果你用的是始祖种，那就不用担心。%n%n记住寿命是按蜜蜂工作周期而非时间计算的。如果你需要小于1蜜蜂工作周期的寿命，你需要世界加速器。%n%n[note]育种员笔记：%n8台电刺激器中的12个金电子管和20个黑曜石电子管足以创造出一台超级育种蜂箱组，拉满突变概率并显著减少寿命。如果你已经在蜂箱中使用湮没框架来进行培育了，记住这两者*不能*互换，因为蜂箱组不能使用世界加速器，你能得到的最短的寿命只有1蜜蜂工作周期=27秒。另一方面，在蜂箱组中显著提升突变概率在杂交方面可能更快。%n%n养蜂员笔记：%n或者，你也可以给三个电刺激器换上：%n* 10x 钻石电子管%n* 2x 铁电子管%n这会让你刚好顶到产量的上限。更高的产量都得冒着让你的始祖种公主蜂因为过劳而变成卑贱种的风险。[/note]
 
 # Quest: X-Men, or Should I Say X-Bee?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAILg.name=X战警，或者我应该说X-蜜蜂？
@@ -11500,8 +11500,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAI9A.name=灰烬蜂
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI9A.desc=制造灰烬的蜜蜂？正常人会需要这种东西？不过至少你可以从它们那里获取“活动范围大”的基因。你需要去下界转转，由黏土蜂和煤蜂杂交培育而来。
 
 # Quest: Fruity bees
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIaQ.name=果香蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIaQ.desc=果香蜂将会让你的林业树更快地结出果实。由甜美蜂和兴旺蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIaQ.name=水果蜂
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIaQ.desc=水果蜂将会让你的林业树更快地结出果实。由甜美蜂和兴旺蜂杂交培育而来。
 
 # Quest: Sweetened
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIag.name=甜美蜂
@@ -11509,7 +11509,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIag.desc=甜美蜂可以为你产糖。�
 
 # Quest: Thriving
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIaw.name=兴旺蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIaw.desc=兴旺蜂没啥用，但它是培育出果香蜂的必要步骤。由生长蜂和不倦蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIaw.desc=兴旺蜂没啥用，但它是培育出水果蜂的必要步骤。由生长蜂和不倦蜂杂交培育而来。
 
 # Quest: Diligent
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIbA.name=勤奋蜂
@@ -11521,7 +11521,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIbQ.desc=不倦蜂是两条培育线的�
 
 # Quest: Growing
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIbg.name=生长蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIbg.desc=生长蜂是果香蜂培育线的开端。由森林蜂和勤奋蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIbg.desc=生长蜂是水果蜂培育线的开端。由森林蜂和勤奋蜂杂交培育而来。
 
 # Quest: Copper
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIcg.name=铜蜂
@@ -11533,7 +11533,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIcw.desc=想要培育出黏土蜂，你�
 
 # Quest: Industrious
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIdA.name=敬业蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIdA.desc=敬业蜂可生产花粉-蜂箱组的关键原料。它还可用于培育许多其他蜜蜂。它们的授粉速度很快，比大多数蜜蜂都快。由不倦蜂和勤奋蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIdA.desc=敬业蜂可产出花粉团，这是蜂箱组的关键材料。它们也用于培育许多其他蜜蜂。其授粉速度为较快，优于大多数蜜蜂。由不倦蜂和勤奋蜂杂交培育而来。
 
 # Quest: Slimeball
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIdQ.name=黏液球蜂
@@ -11776,16 +11776,16 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIsw.name=水润蜂
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIsw.desc=水润蜂只有在水之上才能培育出来。由以太蜂和超自然蜂杂交培育而来。
 
 # Quest: Aware
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAItA.name=灵觉蜂
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAItA.name=感知蜂
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAItA.desc=关于这种蜜蜂没什么好说的。由以太蜂和谐律蜂杂交培育而来。
 
 # Quest: Spirit
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAItQ.name=精神蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAItQ.desc=精神蜂是第一种可以为你生产灵魂蜂窝的蜜蜂，灵魂蜂窝是灵魂蜂蜡的必需品，而灵魂蜂蜡用于多种魔法框架。由灵觉蜂和以太蜂或谐律蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAItQ.desc=精神蜂是第一种可以为你生产灵魂蜂窝的蜜蜂，灵魂蜂窝是灵魂蜂蜡的必需品，而灵魂蜂蜡用于多种魔法框架。由感知蜂和以太蜂或谐律蜂杂交培育而来。
 
 # Quest: Soul
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAItg.name=灵魂蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAItg.desc=灵魂蜂有最高的灵魂蜂窝生产率（20%%）……好吧，仅次于梦境蜂。无论如何，灵魂蜂由灵觉蜂和精神蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAItg.desc=灵魂蜂有最高的灵魂蜂窝生产率（20%%）……好吧，仅次于梦境蜂。无论如何，灵魂蜂由感知蜂和精神蜂杂交培育而来。
 
 # Quest: Chaotic
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAItw.name=混乱蜂

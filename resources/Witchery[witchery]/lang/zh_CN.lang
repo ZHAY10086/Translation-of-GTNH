@@ -447,14 +447,14 @@ witchery.book.herbology.bloodrose=在女巫花园里务必留神，玫瑰茎叶�
 entity.witchery.covenwitch.name=聚会女巫
 item.witchery:ingredient.seerStone.name=先知之石
 witchery.rite.infusionseerstone=注魔仪式{r||向石头注魔以参加女巫聚会的交流。夜晚才能施展。
-witchery.rite.climatechange=季节变迁仪式{r||使用群落核心和荧石来选择生态群落。需要至少4名聚会女巫。
+witchery.rite.climatechange=季节变迁仪式{r||使用群落核心和荧石来选择生物群系。需要至少4名聚会女巫。
 witchery.rite.iceshell=寒冰蔓延仪式{r||制造一个冰球。需要至少2名聚会女巫。
 witchery.rite.curseoverheating=过热之咒{r||诅咒巫媒对象过热。
 witchery.rite.cureoverheating=诅咒祛除仪式{r||驱散巫媒对象的过热效果。事情亦有可能更糟。
 tile.witcheryStatusGoddess.cureoverheating=女神保佑你远离高温的烦恼。
 witchery.rite.wrongdimension=该仪式不能在这个位面进行。
 witchery.rite.coventoosmall=你需要更多聚会女巫才能施展该仪式。
-witchery.rite.missingbiomefoci=缺少物品来代表目标生态群落。
+witchery.rite.missingbiomefoci=缺少物品来代表目标生物群系。
 witchery.rite.rainoffrogs=雨蟾之咒{r||剧毒的蟾蜍如雨水般从天而降。需要至少1名聚会女巫。
 witchery.rite.glyphictransform=雕文转换仪式{r||使用目标颜色的粉笔绘制法阵，根据聚会女巫数量分别有：1=小， 2=中， 3=大。
 witchery.rite.callbeasts=野兽召唤仪式{r||召唤动物。需要至少3名聚会女巫。
@@ -552,7 +552,7 @@ witchery.item.seerstone.nightmare=行走梦魇之咒 (%d)
 witchery.rite.cursenightmare=行走梦魇之咒{r||诅咒目标生物。
 witchery.rite.curenightmare=诅咒祛除仪式{r||清除巫媒对象的梦魇。事情可能变得更糟。
 
-witchery.book.biomes1={o{l生态之书{r{r||理解世界上那些生态群落的第一步是改变它们。下面数页能发现完成{o季节变迁仪式{r所需要的核心物品以及荧石粉的消耗量。
+witchery.book.biomes1={o{l生态之书{r{r||理解世界上那些生物群系的第一步是改变它们。下面数页能发现完成{o季节变迁仪式{r所需要的核心物品以及荧石粉的消耗量。
 witchery.book.biomes.foci=核心
 witchery.book.biomes.forest.name=森林
 witchery.book.biomes.forest.item=橡树树苗
