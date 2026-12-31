@@ -66,7 +66,7 @@ navigation:
 
 ## 要素与研究点
 
-六种<Color color="#B7A0D6">元始要素</Color>是 <ItemImage id='aspectrecipeindex:aspect:1:{Aspect:"aer"}' scale="0.75" />风(Aer)、<ItemImage id='aspectrecipeindex:aspect:1:{Aspect:"terra"}' scale="0.75" />土(Terra)、<ItemImage id='aspectrecipeindex:aspect:1:{Aspect:"ignis"}' scale="0.75" />火(Ignis)、<ItemImage id='aspectrecipeindex:aspect:1:{Aspect:"aqua"}' scale="0.75" />水(Aqua)、<ItemImage id='aspectrecipeindex:aspect:1:{Aspect:"ordo"}' scale="0.75" />秩序(Ordo)和 <ItemImage id='aspectrecipeindex:aspect:1:{Aspect:"perditio"}' scale="0.75" />混沌(Perditio).复合要素由两种其他要素组合而成；NH 的附属模组还会扩展要素体系.
+六种<Color color="#B7A0D6">元始要素</Color>是 <ItemImage id='aspectrecipeindex:aspect:1:{Aspect:"aer"}' scale="0.75" />风(Aer)、<ItemImage id='aspectrecipeindex:aspect:1:{Aspect:"terra"}' scale="0.75" />地(Terra)、<ItemImage id='aspectrecipeindex:aspect:1:{Aspect:"ignis"}' scale="0.75" />火(Ignis)、<ItemImage id='aspectrecipeindex:aspect:1:{Aspect:"aqua"}' scale="0.75" />水(Aqua)、<ItemImage id='aspectrecipeindex:aspect:1:{Aspect:"ordo"}' scale="0.75" />秩序(Ordo)和 <ItemImage id='aspectrecipeindex:aspect:1:{Aspect:"perditio"}' scale="0.75" />混沌(Perditio).复合要素由两种其他要素组合而成；NH 的附属模组还会扩展要素体系.
 
 扫描物品、生物等对象,可以发现要素并取得研究点.部分对象需要先认识其组成要素才能扫描；研究台中的要素组合也能帮助你发现新的复合要素.研究点不足时,需要补充研究资源,给法杖充能不能解决这个问题.
 
@@ -76,7 +76,7 @@ navigation:
 
 源质则通常通过炼金炉等设施从物品中提取,并收集到罐子等容器中.配方需要金属、生命等复合要素时,往往是在要求对应的源质,而不是法杖中的 Vis.
 
-奥术工作台要求的风 Vis 与注魔要求的金属源质,分别来自法杖与源质供给设施.**研究点、法杖 Vis 和罐子中的源质,不能互相替代.**
+奥术工作台要求的 Aer Vis 与注魔要求的 Metallum 源质,分别来自法杖与源质供给设施.**研究点、法杖 Vis 和罐子中的源质,不能互相替代.**
 
 ## 节点与魔法能量来源
 

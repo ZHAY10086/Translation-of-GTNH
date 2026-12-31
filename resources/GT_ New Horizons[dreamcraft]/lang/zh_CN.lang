@@ -1257,7 +1257,7 @@ tc.research_name.EtheralProcessor=天域加工机
 tc.research_text.EtheralProcessor=天空是蓝色的……
 tc.research_page.EtheralProcessor=在借助炼狱熔炉汲取地狱之力、从采矿过程中获得一些回报之后，你现在脑海里有了截然不同的想法。如今，你正运用着来自善、天空以及所谓天堂的力量。这台天域加工机能使熔炼配方的产量翻倍，并有10%的概率额外获得一个奇金粒。不过你也能看出两个缺点：由于熔炼产出翻倍，处理物品所需的时间也会翻倍。而作为一台高度魔法的装置，某些普通的熔炼配方似乎无法运作。你确信，在这台奇妙的机器里把圆石熔炼成石头是行不通的。
 tc.research_name.ResearchCompleter=自动化研究
-tc.research_text.ResearchCompleter=再也不用担心秩序危机了
+tc.research_text.ResearchCompleter=不再刷Ordo了
 tc.research_page.ResearchCompleter=连连看一开始很有趣，但你已经决定寻找一种更好的方法解决所有的研究。<BR>最终，你结合科技与魔法，制造出了一台多方块机器，可以自动完成研究笔记。<BR><BR>需要将灵气节点放在机器内部才能使其正常运行，而且在运行过程中，机器会缓慢摧毁这些节点。 节点稳定器不是必须品，但为了让这么多节点不互相打架，我们还是推荐使用节点稳定器。
 tc.research_name.MagicalMaintenanceHatch=Vis自动维护仓
 tc.research_text.MagicalMaintenanceHatch=维护自动化，用魔法 <3
@@ -1293,7 +1293,7 @@ tc.research_text.CAP_manasteel=Mana的奥秘
 derp.research_page.CAP_manasteel=魔力钢在植物魔法中的地位相当于奇术工艺中的奇金，所以它应该也能被制成杖端。<BR><BR>通过向银质杖端注入一些蓝石和星辰银，你制成了拥有蓝色合金强度以及超越一般银质杖端Vis减免的魔钢杖端。<BR><BR>它拥有与奇金杖端相同的Vis减免，你想这就是为什么魔力钢被称为植物魔法的奇金的原因吧。
 tc.research_name.CAP_terrasteel=泰拉钢杖端
 tc.research_text.CAP_terrasteel=完成！
-derp.research_page.CAP_terrasteel=你知道这种材料，它充满了魔法能量甚至能用来召唤恶魔，你不认为这是真的，但值得一试。<BR><BR>向魔钢杖端注入一些钢叶、魔晶簇以及几罐子魔法源质，你就能获得这种杖端。<BR><BR>可能它是世界上最好的法杖杖端了吧。
+derp.research_page.CAP_terrasteel=你曾读到过一种金属，它完全充溢着魔法能量，甚至能召唤恶魔；你并不相信这是真的，但值得一试。向魔钢杖端注入一些钢叶、魔晶簇以及几罐子Praecantatio源质，看看会发生什么，也许它会成为世上最强的杖端。
 tc.research_name.CAP_elementium=源质钢杖端
 tc.research_text.CAP_elementium=生态友好型杖端
 derp.research_page.CAP_elementium=若是将魔钢杖端与元素碎片的力量结合或发生什么呢？<BR><BR>你没有思考到底可能发生什么，而是直接尝试。 由于元素碎片似乎对杖端有些抵触，你决定使用一些钨钢螺丝来把它们固定起来。（强行解释233）<BR><BR>你成功做出了一种新材料的杖端，它拥有比奇金杖端更高的Vis减免。<BR><BR>遗憾的是它还需要再次注魔，大概是钨钢螺丝这种非魔法配件的锅吧。
@@ -1434,7 +1434,7 @@ tb.rec.capthauminite.page.NH.0=奇术使总是在寻找让已发现材料派上�
 tb.rec.capthauminite.page.NH.1=这对新杖端似乎比奇金杖端更为优秀,但你感觉它们的能力不止于此…或许还有你未知的力量沉睡其中?
 tc.research_name.TB.TaintFlask=浓缩腐化瓶
 tc.research_text.TB.TaintFlask=可能会出什么问题？
-tb.rec.TB.TaintFlask.page.NH.0=关于腐化的实验很成功,但你觉得自己可以做得更好.<BR>所以你尝试向腐化瓶中注入一些腐化源质.结果非常好,腐化瓶变得更加强大了,所以何不试试注入满满一罐的腐化源质?<BR>你肯定不想把自己的整个基地都变成腐化之地,所以你需要一个能控制的环境,比如注魔.<BR>但是,你最好用些世界盐来稳定这个瓶子,以确保腐化不会泄露出去.
+tb.rec.TB.TaintFlask.page.NH.0=你对腐化的实验相当成功，但你知道自己还能做得更好。于是你试着给瓶装腐化喂入一些Vitium源质。结果相当不错，它不断生长并变得更强，所以何不拿一整罐Vitium来试试呢。不过你肯定不想让整个家都被腐化，因此需要一个受控环境，比如注魔。不过，最好还是用一些世界盐来稳定烧瓶，以确保不会有腐化逸出。
 tb.rec.knose.page.1NH=新生的神秘玫瑰在常规土壤里太脆弱了,它很快就会死于缺少所需的要素.你也尝试过将它种植在世界盐上,然而并没有什么效果.不过,这些要素方块似乎足以支持它们生长.它们生长时会吸收下方方块中的要素.当它成熟的时候,你可以收获对应要素种类的调和知识碎片.在复相晶簇块上种植的神秘玫瑰会生成复相碎片.在腐化方块上种植的神秘玫瑰会产出什么样的知识碎片呢?你大可以自行实验,然而你感觉并不会有什么好事发生...
 tc.research_name.DiacountringsGTNH=碎片指环
 tc.research_text.DiacountringsGTNH=Vis减免
@@ -1594,8 +1594,8 @@ tc.research_name.INCENSECRUCIBLE=香炉
 tc.research_text.INCENSECRUCIBLE=现实中不会让你闻起来好闻
 tc.research_page.INCENSECRUCIBLE=不知为何，闻起来香香的，流血多多的。
 
-tc.research_page.MIRROR.3fixed=通过镜子传输物品会对魔力玻璃造成压力;为免于破碎，镜子会自动降低从另一端的镜面喷吐出物品的频率。不稳定性越高，传输速度越慢。<BR>这种不稳定性会随着时间推移而下降，或者也可以向镜子直接通入Ordo Vis来抵消它。
-tc.research_page.CAP_copper.1fixed=铜作为杖端和铁性质相似，但是它在传导秩序(Ordo)或混沌(Periditio)Vis时效率堪比金杖端。
+tc.research_page.MIRROR.3fixed=通过镜面传输物品会给魔法玻璃造成负担，为防止其碎裂，镜面会自动降低另一侧吐出物品的速度。不稳定性越高，传输速率降低得越多。<BR>这种不稳定性会随时间缓慢减弱，但也可以通过将Ordo Vis直接传导至镜面来将其抵消。
+tc.research_page.CAP_copper.1fixed=铜用作杖端时性质与铁相似，但在引导Ordo或Perditio Vis时却与金同样高效。
 
 # Tinker's Construct manual contents
 item.tconstruct.manual.common.recipes=配方

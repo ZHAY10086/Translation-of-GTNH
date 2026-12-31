@@ -7844,11 +7844,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFNA.desc=太阳之力x10。这块太阳�
 
 # Quest: Essentia Generator: Potentia
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFNQ.name=§6§l源质发电机：Potentia
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFNQ.desc=厌倦了销毁无用的能量源质吗？ 那么这就是解决方案：%n消耗能量源质并输出GT-EU！不需要变压器！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFNQ.desc=厌倦了销毁无用的Potentia源质吗？ 那么这就是解决方案：%n消耗Potentia源质并输出GT EU！不需要变压器！
 
 # Quest: Essentia Generator: Auram
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFNg.name=§6§l源质发电机：Auram
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFNg.desc=这台发电机相当棘手。它需要灵气源质，这并不常见，但它的输出很棒。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFNg.desc=这台发电机相当棘手。它需要Auram源质，这并不常见，但它的输出很棒。
 
 # Quest: Infused Solars
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFNw.name=注魔太阳能板
@@ -7868,19 +7868,19 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFOg.desc=三重压缩的太阳能。没�
 
 # Quest: Essentia Generator: Ignis
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFOw.name=§6§l源质发电机：Ignis
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFOw.desc=所以，你摆脱了多余的能量源质，也许你也不想要火之源质？ 制造这个能够燃烧火之源质产生电力。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFOw.desc=所以，你摆脱了多余的Potentia源质，也许你也不想要Ignis源质？ 制造这个能够燃烧Ignis源质产生电力。
 
 # Quest: Essentia Generator: Arbor
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFPA.name=§6§l源质发电机：Arbor
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFPA.desc=当使用神奇的植物来获得源质时，你最终会得到几十个装满木之源质的罐子。 但不用担心！ 这台发电机使用木之源质运行！真棒！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFPA.desc=当使用神奇的植物来获得Praecantatio源质时，你最终会得到几十个装满Arbor源质的罐子。 但不用担心！ 这台发电机使用Arbor源质运行！真棒！
 
 # Quest: Essentia Generator: Aer
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFPQ.name=§6§l源质发电机：Aer
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFPQ.desc=甘蔗能发电吗？这台发电机使用风之源质运行，它可能不如它的同类强大，但燃料很便宜。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFPQ.desc=甘蔗能发电吗？这台发电机使用Aer源质运行，它可能不如它的同类强大，但燃料很便宜。
 
 # Quest: Essentia Generator: Lucrum
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFPg.name=§6§l源质发电机：Lucrum
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFPg.desc=当你耗尽能源时，这种高度扭曲的高功率源质发电机是救命稻草。 只需将一些金制品扔进你的奥术熔炉中，然后烧掉你得到的贪婪源质。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFPg.desc=当你耗尽能源时，这种高度扭曲的高功率源质发电机是救命稻草。 只需将一些金制品扔进你的奥术熔炉中，然后烧掉你得到的Lucrum源质。
 
 # Quest: HV Steam Turbine
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFew.name=§5§l高压蒸汽轮机
@@ -10542,8 +10542,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ8Q.name=按需供应源质
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ8Q.desc=源质供应器和注魔供应器做的都是同一件事，为设备提供其所需的源质。%n%n源质供应器需要紧贴该设备，最常用于奇术炼金塔（自动炼金）。 其实源质供应器就是个ME源质接口，你可以将其放置于蒸馏器或者高级炼金炉旁边充当源质输入总线。%n%n注魔供应器则用于那些凭空抽取源质的设备，比如符文矩阵（注魔祭坛）或超吟附魔台。 无需紧贴设备。%n%n当然，这两种供应器可提供的源质都必须是网络内的。
 
 # Quest: Ordering Essentia
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ8g.name=自动蒸馏源质
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ8g.desc=蒸馏样板编码台类似于源质版的样板编码台，用它编写出的样板使你能够自动将相应物品投入炼金炉并获得所需的源质。%n首先，将扫描过的物品放入编码台，同时放入空白样板。 如果物品包含不止一种源质，你可以通过点击源质将其置顶，再点击右侧按钮即可编码样板，编写出物品->源质的样板。 将此样板插入炼金炉边的ME接口，你就能自动合成这种源质了，与普通的物品合成类似的方式。%n%n[warn]不过目前还没有自动合成在奥术合成过程中所需源质的方法。[/warn]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ8g.name=下单源质
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ8g.desc=蒸馏样板编码台可让你自动在炼金炉中熔炼物品以提供源质。%n首先，将已扫描过的物品与空白样板放入设备。你可以点击按钮创建样板，或点击不同要素来选择一个产出非最高的要素。这将创建一条物品->源质的样板。随后使用指向炼金炉的ME接口，并将该样板放入其中。现在你就可以像普通合成一样制作这种源质了。%n%n[warn]遗憾的是，目前没有办法让系统在合成时按需制作源质。[/warn]
 
 # Quest: Autocrafting Magic Stuff
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ8w.name=自动奥术合成
@@ -11713,7 +11713,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIoA.desc=当心点，这些蜜蜂不只�
 
 # Quest: Arcane
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIpA.name=奥术蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIpA.desc=奥术蜂产出的附魔液滴用于制造芬芳团块，用于蜂箱组克隆盒，它比普通的蜂王浆有更高的成功率。这种蜜蜂也是奇术类蜜蜂培育线的基石之一。由玄奥蜂和奥秘蜂杂交培育而来。%n%n[note]奇术使手记：%n%n如果你在关闭了奇术工艺的研究、直接用要素解锁研究的模式下游玩，可以看看这条线下面的后续品种。你可以将其与僧侣蜂杂交，前往学徒蜂，随后继续抵达专家蜂。专家蜂后会产出秘闻碎片，可以合成为知识碎片。这能帮助你囤积足够的要素，尤其是这个变体模式的研究所需的大量混沌要素。%n%n它并没有自己的任务，因为这个用处实在边缘。不过，这些……学术型蜜蜂还能产出能离心出纸的纸质蜂窝。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIpA.desc=奥术蜂产出的附魔液滴用于制造芬芳团块，用于蜂箱组克隆盒，它比普通的蜂王浆有更高的成功率。这种蜜蜂也是奇术类蜜蜂培育线的基石之一。由玄奥蜂和奥秘蜂杂交培育而来。%n%n[note]奇术使手记：%n%n如果你在关闭了奇术工艺的研究、直接用要素解锁研究的模式下游玩，可以看看这条线下面的后续品种。你可以将其与僧侣蜂杂交，前往学徒蜂，随后继续抵达专家蜂。专家蜂后会产出秘闻碎片，可以合成为知识碎片。这能帮助你囤积足够的要素，尤其是这个变体模式的研究所需的大量Praecantatio要素。%n%n它并没有自己的任务，因为这个用处实在边缘。不过，这些……学术型蜜蜂还能产出能离心出纸的纸质蜂窝。[/note]
 
 # Quest: Eldritch
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIpQ.name=怪异蜂
@@ -12487,7 +12487,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALRg.desc=这台设备相当于自动化�
 
 # Quest: Growing Auram
 betterquesting.quest.BiGj2-sBQ62nf0YtAKpGMw.name=生长的灵气
-betterquesting.quest.BiGj2-sBQ62nf0YtAKpGMw.desc=灵气可能是一种可能很难获得的源质。可能你已经从空灵精粹中得到了一些，空灵精粹是下界中少见的飞行球体（译注：奇术工艺的精灵）所掉落的，或者是破坏灵气节点。这显然不是一个好的获取方式。%n%n当满月出现在头顶时，灵气花会张开花瓣，大概是为了吸收月华。对你的意义是，它们偶尔会脱落花瓣，这些花瓣可以从地上收集起来作为优秀的灵气源质来源。%n%n你应该保证灵气花附近地面没有其他花草，便于你稍后收集灵气花花瓣。灵气花本身只需要种在草方块上，而不是耕地方块上，所以附近也不需要有水源。%n%n[note]盖亚疣也是一个可再生的灵气源质来源。它在绿色革命任务选项卡中有一个任务。[/note]
+betterquesting.quest.BiGj2-sBQ62nf0YtAKpGMw.desc=Auram可能是一种可能很难获得的源质。可能你已经从空灵精粹中得到了一些，空灵精粹是下界中少见的飞行球体（译注：奇术工艺的游灵）所掉落的，或者是破坏灵气节点。这显然不是一个好的获取方式。%n%n当满月出现在头顶时，灵气花会张开花瓣，大概是为了吸收月华。对你的意义是，它们偶尔会脱落花瓣，这些花瓣可以从地上收集起来作为优秀的Auram源质来源。%n%n你应该保证灵气花附近地面没有其他花草，便于你稍后收集灵气花花瓣。灵气花本身只需要种在草方块上，而不是耕地方块上，所以附近也不需要有水源。%n%n[note]盖亚疣也是一个可再生的Auram源质来源。它在绿色革命任务选项卡中有一个任务。[/note]
 
 # Quest: Thauminite Helmet
 betterquesting.quest.CAqER5QVQg2Hq9lLZ9zDzg.name=奇晶头盔
@@ -13138,7 +13138,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFaA.desc=法杖核心：伊芙利特之�
 
 # Quest: Pocket Dolly
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFaQ.name=便携滑轨
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFaQ.desc=法杖核心：转移可以拾取和放置任何方块，甚至是方块实体和通常无法移动的东西，比如刷怪笼，已种植的作物等等。%n%n[warn]请谨慎使用，不要移动你无法移动的东西，比如门扉组件或者某些多方块结构部件，除非你非常喜欢游戏崩溃摧毁你的存档。换言之，如果你是单人游玩并且有存档备份，那就悉听尊便，只要你知道其中的风险。[/warn]%n%n它消耗：%n5单位秩序+5单位混沌+1单位地之Vis采集任何固体方块。%n25单位秩序+25单位混沌+5单位地之要素Vis可以采集任何实体方块（例如箱子）。%n100单位秩序+100单位混沌+20单位地之要素Vis采集刷怪笼。%n%n[note]该核心可以在核心调制台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFaQ.desc=法杖核心：转移可以拾取和放置任何方块，甚至是方块实体和通常无法移动的东西，比如刷怪笼，已种植的作物等等。%n%n[warn]请谨慎使用，不要移动你无法移动的东西，比如门扉组件或者某些多方块结构部件，除非你非常喜欢游戏崩溃摧毁你的存档。换言之，如果你是单人游玩并且有存档备份，那就悉听尊便，只要你知道其中的风险。[/warn]%n%n它消耗：%n5 Ordo+5 Perditio+1 Terra：采集任何固体方块。%n25 Ordo+25 Perditio+5 Terra：可以采集任何实体方块（例如箱子）。%n100 Ordo+100 Perditio+20 Terra：采集刷怪笼。%n%n[note]该核心可以在核心调制台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗
 
 # Quest: Medic!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFag.name=医疗兵！

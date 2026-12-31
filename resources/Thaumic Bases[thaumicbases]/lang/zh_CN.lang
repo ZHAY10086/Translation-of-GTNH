@@ -135,15 +135,15 @@ item.plaxSeeds.name=纤化麦种子
 item.metalleatSeeds.name=金属种子
 item.lucriteSeeds.name=贪金草种子
 item.knoseSeed.name=神秘玫瑰芽
-item.knoseFragment..name=知识
-item.knoseFragment.fire.name=火之知识
-item.knoseFragment.aqua.name=水之知识
-item.knoseFragment.terra.name=地之知识
-item.knoseFragment.air.name=风之知识
-item.knoseFragment.order.name=秩序知识
-item.knoseFragment.entropy.name=混沌知识
-item.knoseFragment.mixed.name=复合知识
-item.knoseFragment.tainted.name=腐化知识
+item.knoseFragment..name=知识碎片
+item.knoseFragment.fire.name=Ignis知识碎片
+item.knoseFragment.aqua.name=Aqua知识碎片
+item.knoseFragment.terra.name=Terra知识碎片
+item.knoseFragment.air.name=Aer知识碎片
+item.knoseFragment.order.name=Ordo知识碎片
+item.knoseFragment.entropy.name=Perditio知识碎片
+item.knoseFragment.mixed.name=复相知识碎片
+item.knoseFragment.tainted.name=腐化知识碎片
 item.sweedSeeds.name=芦苇种子
 item.lazulliaSeeds.name=青金种子
 item.redlonSeeds.name=红石瓜种子
@@ -196,60 +196,60 @@ item.tb.voidFAS.name=虚空打火石
 tc.research_name.TB.CRUCIBLE=基础炼金术
 tc.research_text.TB.CRUCIBLE=沸腾并且冒着泡
 
-tc.research_name.TB.AdvancedEntropy=高等混沌过程
-tc.research_text.TB.AdvancedEntropy=小型粉碎机！
-tb.rec.advEntr.page.0=炼金术提供了更多你想要的东西！以前你只能使用混沌粉碎一些简单的物品。然而，你已经发现了一种用混沌粉碎更多的物品的方法。然而你意识到有一个可以使这个过程更为高效的方法，但为了得到这个方法，你需要更多的研究。
+tc.research_name.TB.AdvancedEntropy=高等混沌制造
+tc.research_text.TB.AdvancedEntropy=坩埚研磨
+tb.rec.advEntr.page.0=炼金术能做到的远比你想象的多！此前你只能用混沌分解简单的物品。然而，你已经发现了一种方法，可以为更多物品注入混沌，而不再局限于最普通的那几样。一定存在让这一过程更高效的方法，但那还需要更多研究。
 
 #Alchemy holds a lot of potential you've yet to explore
 
 
-tc.research_name.TB.MasterEntropy=混沌过程精通
+tc.research_name.TB.MasterEntropy=混沌制造精通！
 tc.research_text.TB.MasterEntropy=110%的效率！
-tb.rec.mastEntr.page.0=最后你终于达到了！在进行了深入的混沌过程研究之后，你终于精通了这项技术。你现在可以在分解羊毛和沙子的时候得到100%的产出，分解烈焰棒的时候可以得到200%的产出。
+tb.rec.mastEntr.page.0=终于完成了！在对这些混沌操控进行了更多研究后，你已经掌握了它们——现在处理羊毛和沙子时可返还100%的材料成本，而烈焰棒可返还200%！
 
 tc.research_name.TB.StrongEntropy=混沌分解
-tc.research_text.TB.StrongEntropy=坩埚能当锤子使？
-tb.rec.strEntr.page.0=你已经发现了在坩埚中对于一些特定物品使用的极端的混沌过程。这将会把这些物品打碎为它们的构成组件。然而，100%的效率是不可能实现的。
+tc.research_text.TB.StrongEntropy=坩埚能锤碎它吗？
+tb.rec.strEntr.page.0=你发现了一种利用坩埚对特定物品施加极端混沌的方法。这会使这些物品分解为组成成分。不过，此处无法达到100%的效率。
 
-tc.research_name.TB.SimpleDublication=初等炼金复制
-tc.research_text.TB.SimpleDublication=更多！
-tb.rec.simDup.page.0=你已经成功地掌握了炼金术复制的艺术！你的想法是复制箭，然后它成功了！然而，你也发现了复制雪球的方法，奇怪的是，这种方法也能应用于红石。
+tc.research_name.TB.SimpleDublication=简易复制
+tc.research_text.TB.SimpleDublication=咕噜咕噜，辛苦劳作，成双成对！
+tb.rec.simDup.page.0=你已经掌握了炼金复制之术！你最初的设想是复制箭，而且成功了！不过，你还发现了复制雪球的方法，更奇怪的是，连红石也能复制。
 
 tc.research_name.TB.OreDestruction=矿石分解
 tc.research_text.TB.OreDestruction=混沌过程
-tb.rec.oreDestr.page.0=掌握了混沌过程的知识之后，你发现了一个方法来处理矿石，然而这些矿石必须使用精准采集得到。这个过程需要更多的要素但是仅仅是混沌是不够的，如果不加入Praecantatio源质强化魔力碎片的话，碎片也会被粉碎。对应的矿石的原始源质也是必要的，否则碎片会在坩埚中被瞬间溶解。这是你可以达到的最好的混沌过程研究……仅仅在这个阶段…… 
+tb.rec.oreDestr.page.0=凭借你在混沌与方块破坏方面的知识，你解锁了一种处理矿石的方法，前提是用精准采集镐开采它们。这需要更多要素——仅有混沌还不够，若不用Praecantatio源质加固，碎屑会直接碎裂。还需要被处理矿石对应的元始源质——否则碎屑会在坩埚中瞬间沸腾。这是你目前对熵能研究能达到的极限……暂时如此……
 
-tc.research_name.TB.Amber=琥珀制造
-tc.research_text.TB.Amber=被时间捕获！
-tb.rec.amber.page.0=你发现了一种方法来创造琥珀，只需要把足够的陷阱源质与云杉树苗放进坩埚。有趣的是，其他类型的树苗对于琥珀来说太过平凡而没法得到成品。
+tc.research_name.TB.Amber=制造琥珀
+tc.research_text.TB.Amber=被时光封存
+tb.rec.amber.page.0=你发现了一种在坩埚中将足量Vinculum与一些云杉木放在一起以制造琥珀的方法。相当有趣的是，其他种类的树木似乎太普通，无法用来制作琥珀。
 
 tc.research_name.TB.DecoBlocks=装饰方块
-tc.research_text.TB.DecoBlocks=这些都是真的吗？
-tb.rec.decoBlocks.page.0=在很长一段时间里，奇术使只能使用琥珀块作为装饰。最近，增加一系列装饰方块的研究被发现了——这些就是奇术使最新的装饰方块：
+tc.research_text.TB.DecoBlocks=精致
+tb.rec.decoBlocks.page.0=很长一段时间里，奇术使们只能用琥珀方块来作装饰。增加装饰种类的能力是不久前才出现的——这些便是奇术使们最新捣鼓出的装饰：
 
-tc.research_name.TB.Quicksilver=水银制造
-tc.research_text.TB.Quicksilver=这危险吗？
-tb.rec.cinnabar.page.0=每次你把银树原木分解为木板时总会产生疑惑——那些是什么气体？经过一些研究，你发现那是一些微小的水银蒸汽！之后你找到了一种方法把它们收集在坩埚中并且使用秩序要素进行结晶。然而，从银树原木中得到的水银不是真正的水银，它并不会结晶。要使它结晶你还需要加入一些Venenum要素。
+tc.research_name.TB.Quicksilver=制取水银
+tc.research_text.TB.Quicksilver=别吸入那些蒸气
+tb.rec.cinnabar.page.0=每次把银树分解成木板时，你都会好奇——那些蒸气到底是什么？经过一番研究，结果发现那是微量的水银蒸气！你找到了一种方法，用坩埚将它们困住，再借助秩序要素使其结晶。不过，银树中产出的水银并非真正的水银——它无法结晶。要想把它变成晶体，你还必须再施加一些Venenum。
 
 tc.research_name.TB.SM=世界盐复制
-tc.research_text.TB.SM=这合理吗？
-tb.rec.sm.page.0=最近的研究让你得到了一个非常有趣的想法——世界盐是由具有所有原始要素的平衡碎片得到的。好吧，如果你给一个坩埚和所有的原始要素，能让世界盐在坩埚中呆一段时间吗？然而这样是不够的——世界盐太脆弱，在坩埚中会瞬间溶解，但是如果在坩埚中加入魔力源质，世界盐将会被强化到可以吸收额外的原始要素，之后你就会得到2堆世界盐了！
+tc.research_text.TB.SM=这真的合规吗？
+tb.rec.sm.page.0=你最近的研究引出了一个非常有趣的想法——世界盐是由蕴含全部元始要素的平衡碎片制成的。那么，如果你向坩埚中加入所有这些元始要素，再让世界盐在里面待上一会儿会怎样？嗯，单靠这样还不够：世界盐太脆弱，会在炼坩埚直接沸腾殆尽，但在向坩埚中加入Praecantatio后，世界盐便足以吸收这些元始要素，仅仅一秒之后，你手里就已经有了两堆世界盐！
 
 tc.research_name.TB.AlchemyRestoration=炼金复原
 tc.research_text.TB.AlchemyRestoration=一次简单的提纯
-tb.rec.alcRest.page.0=你发现了一种方法使某些物品更有条理。通过将方块与一些Ordo源质一起放入坩埚，之后它们将会成型——例如，沙砾可以变回圆石。虽然奇术使并不缺乏圆石。然而这个发现也可以应用于压缩冰——但是这时候Ordo源质并不能很好完成这个工作——相反这里需要的是Terra源质。
+tb.rec.alcRest.page.0=你发现了一种让特定物品变得更有条理的方法。将一些方块与些许Ordo源质一同放入坩埚，它们便会重新成形——例如，沙砾可以复原为圆石。虽说奇术使从不需要圆石，但这也算是个发现。奇怪的是，这一发现同样适用于浮冰——不过这里Ordo可不管用，必须改用Terra。
 
-tc.research_name.TB.Backprocessing=炼金回溯
-tc.research_text.TB.Backprocessing=反向工程
-tb.rec.backProc.page.0=非常遗憾的是很多物品一旦分解之后是不能通过正常手段还原了……等一下，你是一个奇术使！你可以克服这个难题，甚至可以创造额外的资源！你已经解开了这个难题的秘密，之后你可以将一些物品变回原来的状态。把糖和仙人掌绿变回它们原始的状态很简单，然而，不寻常的材料则需要更多的努力。例如，你可以将一个烈焰粉变回烈焰棒的状态，但是这不仅仅需要Ordo,Ignis和Praecantatio源质来回溯烈焰粉，你还需要一些Potentia源质使它恢复活力，加入一些Permutatio源质来恢复它的性质，最后需要Fabrico源质将他们黏合在一起！
+tc.research_name.TB.Backprocessing=炼金逆加工
+tc.research_text.TB.Backprocessing=把东西还原回去
+tb.rec.backProc.page.0=很遗憾，许多东西一旦被分解，便再也无法用常规手段复原了……等等，你是奇术使！你能克服这一点，甚至还能额外造出资源！你已经解锁了一种让部分物品恢复原状的方法。把糖和仙人掌绿变回原本的状态还算简单，但没那么平凡的材料就需要更多功夫了。例如，你可以把一份烈焰粉重新变回烈焰棒的状态，但不仅复原粉末需要Ordo、Ignis和Praecantatio，你还需要一些Potentia让它重新变得有用，加入一些Permutatio恢复它原有的属性，再加一点Fabrico让这一切维系在一起！
 
 tc.research_name.TB.CrystalBlocks=晶簇块
 tc.research_text.TB.CrystalBlocks=从第二版回归！
 tb.rec.cBlocks.page.0=研究出Ordo在坩埚中与方块相互作用的方式后，你认为可以着手一个更大的项目了。你发现，将魔晶簇放入坩埚，并加入一些Ordo、该魔晶簇所对应的要素以及一些Fabrico，魔晶簇就会坍缩成固体形态！这种固体形态的用途尚待发掘，但它保留了原魔晶簇的全部特性。你还发现，在此过程中加入Vitium源质会使魔晶簇腐化，得到腐化魔晶块。它们的用途同样尚待发掘……所有方块都可用于稳定注魔祭坛。
 
 tc.research_name.TB.SMB=世界盐块
-tc.research_text.TB.SMB=让我们勇敢！
-tb.rec.smb.page.0=在学会如何复制世界盐之后，下一步就是如何把世界盐变成块。由于世界盐本身就是一堆粉末，因此把它做成块需要用额外的要素对其进行强化。你对这个方块除了强化注魔祭坛稳定性的用处之外的用处还不是很明了，但是你坚信你可以在今后的研究中有所发现。
+tc.research_text.TB.SMB=勇敢一点吧！
+tb.rec.smb.page.0=学会复制世界盐之后，下一步便是学会用它制作方块。由于世界盐默认呈粉尘堆形态，要将其制成方块，还需要用源质额外加固。除了用作注魔稳定器之外，你尚不确定这个方块还有什么用途，但你确信以后会发现更多用法。
 
 tc.research_name.TB.Thauminite=奇晶
 tc.research_text.TB.Thauminite=更好的冶金
@@ -280,23 +280,23 @@ tc.research_text.TB.BasicPlants=当魔法遇到生命
 tb.rec.basicPlants.page.0=奇术在其影响的诸多方向上内容丰富。炼金术、注魔、附魔……奇术无所不能……然而，大多数奇术使忽略了一个非常重要的方面——植物与植物生命。然而，你并不是那种“大多数奇术使”。这一研究方向前景广阔，你已经能看到其中的可能性。嗯，它的研究内容如此丰富，以至于仅凭这一事实就足以让你领悟出第一种奇术植物的创造——芦苇。严格来说，这是一种杂草。然而，如果你让它生长一段时间——等待它生长完全，然后你就可以收获糖与甘蔗。不过，你应该十分小心地控制它们，它们蔓延的速度实在是太快了！
 
 tc.research_name.TB.Knose=神秘玫瑰
-tc.research_text.TB.Knose=失落世界的遗忘之物
-tb.rec.knose.page.0=聪明的奇术使会小心保存知识书籍和论文，这就是为什么有如此多的知识碎片分散在世界各地。然而，每一个生物都有它的记忆与知识——动物和人类使用脑子，僵尸使用其他脑子……那么植物呢？它们也应该有类似的记忆，不是吗？哦，在你向一株植物注入Cognitio源质时发生了什么？结果是有趣的。只有一种植物在源质注入时存活了下来——那就是玫瑰。你尝试过种植它让它生长，然而并没有成功……奇术使
-tb.rec.knose.page.1=一株新生的神秘玫瑰太脆弱了，常规的土壤中并没有让它生长的要素。你也尝试过将它种植在世界盐上，虽然这并没有什么卵用。最后，你终于发现这些要素方块能够支持这种植物的生长。当它需要吸收它下方方块中的要素进行生长。当它成熟的时候，你将会收获对应方块生长要素种类的调和知识碎片。这些知识碎片可以在坩埚中清洗来清除要素调和，但是这样会使碎片损失大部分内容。在复相晶簇块上种植的神秘玫瑰会生成复相碎片。在腐化方块上种植的神秘玫瑰会产出什么样的知识碎片呢？这取决于你，然而你感觉并不会有什么好事发生。
+tc.research_text.TB.Knose=来自失落世界的一株被遗忘的植物……
+tb.rec.knose.page.0=睿智的奇术使会把知识保存在书本与纸页中——正因如此，世界上才散落着这么多知识碎片。然而，每一种生灵都有属于自己的记忆：动物和人类使用大脑，僵尸使用别人的大脑……那植物呢？它们也有记忆，不是吗？那么，如果把一株植物注入大量Cognitio源质，会发生什么？结果……确实挺有意思。只有一种植物挺过了注魔——玫瑰。你试着把它种下，让它生长。没有成功……几乎成功了。
+tb.rec.knose.page.1=刚诞生的神秘玫瑰对普通土壤来说似乎太过脆弱——没有任何要素支撑它生长，它就会枯死。你试过把它种在世界盐上——没用。不过，这些要素方块倒足以作为植物生长的基座。生长时，它会从下方的方块中积累要素。成熟后，可以收获某种知识碎片。它会依据玫瑰所生长的方块，调谐至特定要素。这种碎片可以在坩埚中洗净以去除调谐，但过程中会损失大量内容。把玫瑰种在复相晶簇块上会得到复相知识碎片。至于把玫瑰种在腐化方块上会发生什么，就由你自己去发现了，但你有种预感：不会有什么好事……
 
 tc.research_name.TB.Lazullia=青金草
-tc.research_text.TB.Lazullia=当魔法与美人相遇
-tb.rec.lazullia.page.0_ec3=有时候奇术使会需要一点青金石来进行魔法研究，而且他们十分懒惰而不愿意花15个小时到洞穴中去寻找这种蓝色的矿石。你再次使用植物来帮助你面对这个难题。青金草会缓慢生长直到成熟收获。当青金草被收获时奇术使会得到一些青金石与一粒种子。<LINE>十分有趣的是，这种作物遵循着奇术的\“末影之星的脉冲\”，因此如果满足了要求之后，它能使Mythriline结晶化。
-tb.rec.lazullia.page.0=有时候奇术使会需要一点青金石来进行魔法研究，而且他们十分懒惰而不愿意花15个小时到洞穴中去寻找这种蓝色的矿石。你再次使用植物来帮助你面对这个难题。青金草会缓慢生长直到成熟收获。当青金草被收获时奇术使会得到一些青金石与一粒种子。
+tc.research_text.TB.Lazullia=当魔法遇到美
+tb.rec.lazullia.page.0_ec3=有时，奇术使需要一些青金石来施展……奇术。而有时，奇术使又懒得钻进洞穴，只为花上整整5小时寻找那种蓝色矿石。你又一次用植物来协助处理这种荒唐事。青金草会缓慢生长，成熟后即可收获。收获时，奇术使会得到一些青金石和一颗种子。<LINE>说来有趣，这种作物还会遵循你可能听过、也可能没听过的神秘“末影之星脉冲”，因此只要前置条件满足，它也会结晶出米斯莱水晶。
+tb.rec.lazullia.page.0=有时，奇术使需要一些青金石来施展……奇术。而有时，奇术使又懒得钻进洞穴，只为花上整整5小时寻找那种蓝色矿石。你又一次用植物来协助处理这种荒唐事。青金草会缓慢生长，成熟后即可收获。收获时，奇术使会得到一些青金石和一颗种子。
 
 tc.research_name.TB.RainbowCacti=彩虹仙人掌
-tc.research_text.TB.RainbowCacti=抓住彩虹，品尝彩虹！
-tb.rec.rainCacti.page.0=魔法不总是严谨且符合逻辑的，毕竟它可是魔法。生命也是如此，它有许多形态：有时令人震惊，有时十分滑稽。好吧，你成功创造出一种植物，它几乎就是“滑稽”这个词的定义。这种植物就像普通仙人掌那样生长，必须种在沙子上，且能生长到三格高。然而，当被破坏时，只有当它是最后一个仙人掌时才会掉落自身，否则会掉落各种染料。然而，这些仙人掌无法生成特定种类的染料，比如骨粉和青金石。此外，相比其他染料，它更有可能掉落绿色染料。
-tb.rec.rainCacti.page.0.gt=魔法不总是严格而且富有逻辑性的，毕竟它是魔法。生命也遵循同样的法则——它也有很多种形态，有时候令人震惊，有时候十分滑稽。你创造出了一种植物，它几乎就是“滑稽”这个词的定义。它就像普通仙人掌那样生长，也就是必须种植在沙子上，它会生长到3格高。然而如果被破坏时，只有在它是最后一个仙人掌方块时才会掉落自身，否则会掉落各种染料。
+tc.research_text.TB.RainbowCacti=种下彩虹，品尝彩虹！
+tb.rec.rainCacti.page.0=魔法并不总是严谨而合乎逻辑，它毕竟是魔法。生命也是如此——它可以呈现多种形态：有时令人震惊，有时滑稽有趣。好吧，你成功培育出了一种几乎就是“有趣”这个词本身定义的植物。这种植物的运作方式与普通仙人掌一样——必须放在沙子上，最高可长到3格。不过，破坏它时，只有当它是最后剩下的仙人掌方块时才会掉落自身。否则，它会掉落各式各样的染料。然而，这些仙人掌无法产出某些染料，例如骨粉和青金石。此外，它掉落绿色染料的概率也高于其他染料。
+tb.rec.rainCacti.page.0.gt=魔法并不总是严谨而合乎逻辑，它毕竟是魔法。生命也是如此——它可以呈现多种形态：有时令人震惊，有时滑稽有趣。好吧，你成功培育出了一种几乎就是“有趣”这个词本身定义的植物。这种植物的运作方式与普通仙人掌一样——必须放在沙子上，最高可长到3格。不过，破坏它时，只有当它是最后剩下的仙人掌方块时才会掉落自身。否则，它会掉落各式各样的染料。
 
 tc.research_name.TB.Metalleat=金属麦
 tc.research_text.TB.Metalleat=铁有利于你的健康
-tb.rec.metalleat.page.0=有时候奇术使在处理矿石的时候需要Metallum源质，他会使用一个铁锭。有时候奇术使在制作物品的时候需要Metallum源质，他需要更多的铁锭。你终于找到了一个避免这个噩梦的方法。在坩埚中将一些Metallum源质，Victus源质注入小麦种子中，你终于创造出了一种新的植物。它会像普通小麦一样生长，但是在最后的阶段会变得粗糙和金属化。收获它们将会获得铁粒。然而，这个研究向你提出了更多的问题，你需要更加深入的研究……直到你意识到你不能用相同的方法获得奇金。
+tb.rec.metalleat.page.0=有时，奇术使在矿石加工时需要一些Metallum，于是一块铁锭就没了。有时，奇术使为了合成又需要Metallum，于是又搭进去更多铁。如今你找到了终结这份苦恼的办法：在坩埚中用一些Metallum和维持种子生命的Victus对普通小麦种子进行注魔，成功培育出一种植物。它生长方式与小麦完全相同，但在生长后期会变得坚硬而金属化，收获后可得到一些铁粒。不过，这项发现引出的疑问比解答的还多，你或许还需要进一步研究……就目前所知，你无法用奇金如法炮制出同样的效果。
 
 tc.research_name.TB.Lucrite=贪金草
 tc.research_text.TB.Lucrite=贪婪是好事？
@@ -398,7 +398,7 @@ tb.rec.drainFoci.page.2=<LINE>§l          下界升级§r<LINE>在等级3时可
 tc.research_name.TB.Foci.Experience=法杖核心：经验
 tc.research_text.TB.Foci.Experience=经验永远不嫌多
 tb.rec.expFoci.page.0=对寻常奇术使而言，附魔的方式不外乎两种：用自己的生命精华掷骰子，或借助注魔矩阵来掌控过程。无论哪种方式，都需要一些生命精华。收集它的最高效方式是……击杀生物？挖矿？你大概会觉得，奇术总该提供点更“魔法”的办法。那就是这个了。这枚核心会瞬间破坏所指向的方块，为奇术使提供该方块通常掉落经验的两倍！通常不提供经验的方块也会依据核心的效能等级掉落一些经验。
-tb.rec.expFoci.page.1=<LINE>§l          分解升级 §r<LINE>在等级3和等级5时可用。此升级可让奇术使依据生物当前的生命值，瞬间将任意活体分解为经验。源质消耗同样取决于该生物的生命值。注意，被分解的生物仍会照常掉落常规物品和经验。<BR>§l等级 II§r减半分解生物的源质消耗。<BR>§l与§6蒸发§0§l升级冲突！§r
+tb.rec.expFoci.page.1=<LINE>§l          分解升级 §r<LINE>在等级3和等级5时可用。此升级可让奇术使依据生物当前的生命值，瞬间将任意活体分解为经验。要素消耗同样取决于该生物的生命值。注意，被分解的生物仍会照常掉落常规物品和经验。<BR>§l等级 II§r减半分解生物的要素消耗。<BR>§l与§6蒸发§0§l升级冲突！§r
 tb.rec.expFoci.page.2=<LINE>§l          蒸发升级 §r<LINE>在等级3和等级5时可用。此升级会让被摧毁的方块依据其要素额外掉落一些晶化源质。掉落概率为50%。某些源质极为丰富的方块不会掉落。<BR>§l等级 II§r将获得晶化源质的概率提升到100%<BR>§l与§6分解§0§l升级冲突！§r
 
 tc.research_name.TB.Foci.Flux=法杖核心：咒波洗涤器

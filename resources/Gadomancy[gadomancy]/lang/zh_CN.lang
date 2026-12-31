@@ -50,10 +50,10 @@ gadomancy.research_page.REMOTEJAR.1=源质之镜非常适合在注魔过程中�
 gadomancy.research_page.REMOTEJAR.2=若已有既存网络，罐子将会加入这个网络中。和源质魔镜不同，镜像罐子网络可以容纳多个罐子。各个罐子彼此共享并平摊其空间，简单来说就是一个有两个罐子的网络会有两个罐子共同持有源质，若有三个罐子那就是三个，以此类推。另外，若镜像罐子满了，它就会试图将源质分摊到同网络中的别的罐子中去。
 
 tc.research_name.GADOMANCY.ETHEREAL_FAMILIAR=空灵使魔
-tc.research_text.GADOMANCY.ETHEREAL_FAMILIAR=一位奥术追随者
+tc.research_text.GADOMANCY.ETHEREAL_FAMILIAR=奥术随从
 gadomancy.research_page.ETHEREAL_FAMILIAR.1=游灵已经让你好奇了一段时间。这些有感知能力的空灵魔法碎片大多似乎都很被动，但一旦受到攻击，它们就会以惊人的速度和效率反击。不仅如此，有时只是过快靠近游灵也会引发攻击。<LINE>这种行为给了你意想不到的灵感。通过利用游灵异常敏锐的特性，或许可以扭转它的防御本能，让它成为你的私人护卫。可惜的是，野生游灵已被证明太过难以捉摸，无法捕捉。
 gadomancy.research_page.ETHEREAL_FAMILIAR.3=通过向一份空灵精粹中注入大量魔法和少量绑定剂，可以创造出人造游灵。这个空灵“使魔”会锚定在佩戴者的灵气场中，当装备在护符栏位时，它的作用类似于炮塔，会向任何攻击佩戴者的敌对生物发射火花。不过，它比野生同类要弱得多，也慢得多；但你确信一定有办法强化它。
-gadomancy.research_page.ETHEREAL_FAMILIAR.4=制作空灵使魔时，可以使用任意要素的空灵精粹，只要两者相匹配即可。同时还需要10点对应要素的源质。所选要素会影响使魔的颜色，同时使魔的升级配方也需要相同要素的空灵精粹与源质。所有使魔配方默认显示选用地要素时地源质的消耗量（注意：除了地要素使魔，升级配方也默认不需要地源质）
+gadomancy.research_page.ETHEREAL_FAMILIAR.4=制作空灵使魔时可使用任意要素的空灵精粹，只要两者要素一致即可，同时还需要10点同要素源质。所选要素会决定所造使魔的颜色，其升级配方同样需要该要素的空灵精粹与源质。所有配方默认显示Terra要素使魔的材料消耗（注意：若使魔并未调谐至Terra要素，则升级配方也不需要Terra）。
 
 tc.research_name.GADOMANCY.AI_SHUTDOWN=无
 tc.research_text.GADOMANCY.AI_SHUTDOWN=无
@@ -61,19 +61,19 @@ gadomancy.research_page.AI_SHUTDOWN.1=无
 
 tc.research_name.GADOMANCY.FAMILIAR_SHOCK=使魔升级：天雷冲击
 tc.research_text.GADOMANCY.FAMILIAR_SHOCK=这真是个可怕的经历
-gadomancy.research_page.FAMILIAR_SHOCK.1=对于该项的注魔将会在攻击时产生一个强大的电弧， 从而造成更多伤害以及产生击退效果。<LINE>每次的攻击平均消耗0.03单位的风Vis及0.02单位的混沌Vis。
+gadomancy.research_page.FAMILIAR_SHOCK.1=装备此升级的使魔攻击时将释放威力显著更强的电弧，造成更高伤害并附带适度的击退。<LINE>每次攻击每等级消耗0.03 Aer与0.02 Perditio Vis。
 
 tc.research_name.GADOMANCY.FAMILIAR_FIRE=使魔升级：闪耀灼烧
 tc.research_text.GADOMANCY.FAMILIAR_FIRE=令光芒释放
-gadomancy.research_page.FAMILIAR_FIRE.1=当你对其进行闪耀灼烧注魔之后 使魔的力量将被用来提高自身的热量而不是造成伤害， 点燃它们的敌人并且将他们置入火焰地狱，这一力量还能让被攻击者在阳光下陷入虚弱状态。<LINE>平均每次会消耗0.04单位的火焰Vis与0.02单位的秩序Vis
+gadomancy.research_page.FAMILIAR_FIRE.1=在升级闪耀灼烧后，使魔的能量会被改用于攻击时产生高得离谱的热量，而非造成伤害，从而点燃敌人，使其焦黑并更易受到日光灼伤。<LINE>每次攻击每级消耗0.04Ignis与0.02Ordo Vis。
 
 tc.research_name.GADOMANCY.FAMILIAR_POISON=使魔升级：蚀骨剧毒
 tc.research_text.GADOMANCY.FAMILIAR_POISON=白骨化灰——死灵术士卢德维
-gadomancy.research_page.FAMILIAR_POISON.1=一个经受此项升级的使魔会将大量的毒液注入被攻击者体内而不是直接伤害他，这将造成严重的中毒。经历此升级的使魔似乎能够发现对方是否可以中毒，结果就是它们只会去攻击那些未中毒的目标。<LINE>这个特性在每次攻击时将消耗0.03单位的水Vis与0.04单位的混沌Vis。
+gadomancy.research_page.FAMILIAR_POISON.1=装有此升级的使魔不会对目标造成伤害，而是向其置入一大剂高浓度毒液，使其陷入重度中毒。装有此升级的使魔似乎能分辨哪些敌人可中毒，因此只会攻击那些可中毒的目标。<LINE>每次攻击每级额外消耗0.03Aqua与0.04Perditio Vis。
 
 tc.research_name.GADOMANCY.FAMILIAR_WEAKNESS=使魔升级：衰微
 tc.research_text.GADOMANCY.FAMILIAR_WEAKNESS=如今你的力量在何方？
-gadomancy.research_page.FAMILIAR_WEAKNESS.1=该项升级移除了使魔的伤害性，从而使他们获得令敌人疲于奔命的力量。敌人将会变得脆弱，昏昏欲睡，并且难以控制手中的武器。<LINE>此项特性每次使用会消耗0.03单位的地Vis与0.03单位的混沌Vis。
+gadomancy.research_page.FAMILIAR_WEAKNESS.1=此升级会完全移除使魔的伤害能力，改为突然从目标身上抽取大量能量。被衰弱使魔击中的敌人会变得虚弱、迟钝，用一把普普通通的剑就能非常、非常轻松地应付。<LINE>每次攻击每级消耗0.03Terra和0.03Perditio Vis。
 
 tc.research_name.GADOMANCY.FAMILIAR_DAMAGE=使魔升级：弧光强化
 tc.research_text.GADOMANCY.FAMILIAR_DAMAGE=那些童子军在说什么？
@@ -85,42 +85,42 @@ gadomancy.research_page.FAMILIAR_RANGE.1=通过增强游灵对外部影响的感
 
 tc.research_name.GADOMANCY.FAMILIAR_SPEED=使魔升级：超速攻击
 tc.research_text.GADOMANCY.FAMILIAR_SPEED=某科学的超电磁炮
-gadomancy.research_page.FAMILIAR_SPEED.1=某些使魔在同时面对大量敌人时可能会吃不消。此项升级可强化空灵使魔，使其攻击速度提升至原来的两倍。第二阶段不仅会进一步提高攻击速度，还能使其一击同时命中多个敌人。<LINE>每次攻击消耗0.02单位的秩序Vis和0.01单位的火焰Vis，且消耗随等级提升。
+gadomancy.research_page.FAMILIAR_SPEED.1=某些使魔在同时面对大量敌人时可能会吃不消。此项升级可强化空灵使魔，使其攻击速度提升至原来的两倍。第二阶段不仅会进一步提高攻击速度，还能使其一击同时命中多个敌人。<LINE>每次攻击每级消耗0.02 Ordo Vis和0.01 Ignis Vis。
 
 tc.research_name.GADOMANCY.KNOWLEDGE_BOOK=知识之书
-tc.research_text.GADOMANCY.KNOWLEDGE_BOOK=知识又是力量
+tc.research_text.GADOMANCY.KNOWLEDGE_BOOK=知识就是力量
 gadomancy.research_page.KNOWLEDGE_BOOK.1=研究与发现构成了奇术的核心本质，但有时繁重的文书工作，足以让最坚韧的奇术使在没有奇术静力束具的情况下从悬崖上一跃而下。这个问题的解决方案似乎相对简单。让一本书自己动起来替你写字应该很容易，对吧？……好吧，没这么简单。<BR>让一本书能够储存知识相对容易，因为那本来就是书的默认功能（显然）。让它能够将知识汇编成可用且易于理解的研究成果，则完全是另一回事了。
-gadomancy.research_page.KNOWLEDGE_BOOK.3=为了能让这本书做任何事情，他必须能够自动打开，关闭，并且翻到自己所在的页面。 在制作好知识之书后， 它应当被放置在一个奥术基座之上，荣耀它的名，研究开始之时它便沦为知识的奴隶。<BR>一旦它被放置在基座之上， 这本书将会获得奇术秘典般的能力。将一页研究笔记投向书本上方，那妖异的光芒一边吸收周围的思维源质一边进行研究 。无聊的等待游戏就此开始。
-gadomancy.research_page.KNOWLEDGE_BOOK.4=你发现任何一种记录在案的源质帮助都会加快法术台的研究进程，尽管这种方式并没有什么意义。<BR> 除了用于研究之外，知识之书还有一个用途。它能够像奇术秘典一样使用，从此你的背包里少了一本厚重的典籍。
+gadomancy.research_page.KNOWLEDGE_BOOK.3=为了让这本书能做任何事，必须先赋予它活性，使它能够自行翻开、合上并翻动书页。知识之书本体组装完成后，需要放在能传导魔法的平面上才能激活，而奥术基座正好能完美胜任这一职责。<BR>一旦放置在基座上，知识之书便可用于研究。只需把一张研究笔记丢在书附近的地面上，并为其提供Cognitio源质，就会启动研究流程。从那一刻起，等待游戏便开始了。
+gadomancy.research_page.KNOWLEDGE_BOOK.4=你发现，在附近放置任何能影响附魔台的增幅装置都会加快这一过程，不过效果并不显著。<BR>知识之书除了进行研究外还有另一种用途。它可以像其他奇术秘典一样打开并使用，让你不必再走到哪儿都随身拖着一本奇术秘典。
 
 tc.research_name.GADOMANCY.ESSENTIA_COMPRESSOR=源质冷凝器
-tc.research_text.GADOMANCY.ESSENTIA_COMPRESSOR=不再烦躁的源质贮存
-gadomancy.research_page.ESSENTIA_COMPRESSOR.1=当你在实验虚空类材料时，虚空种子与液体源质间发生了一个奇怪的反应。当虚空种子长时间靠近罐子时，它释放的能量会产生一种奇特的倾向，使罐中的源质凝结成略为密集的状态，从而在罐中腾出少量空间，而实际并没有破坏任何源质。进行了进一步的测试之后，你发现虚空种子自身并没有足够的力量去造就这种奇异的现象，但是随着提高这枚异界虚空之物的能量，或许源质能被压缩至一个极度致密的状态。
-gadomancy.research_page.ESSENTIA_COMPRESSOR.2=通过压缩大量虚空物质，将所得产物注入虚空种子中制造一个微小的跨维度裂隙，再将由此产生的异常冻结在晶体外壳内，就可以将虚空种子的力量释放几千倍。尽管这个崭新的“暗影元素”看上去十分稳定，但是它所造成的影响绝不是一个普通的罐子所能完成的。自然，它也有不幸的副作用，空间中所有的光线都将被它吞噬，只要从包裹中掏出它亦或是它不小心掉在了地上……
-gadomancy.research_page.ESSENTIA_COMPRESSOR.4=通过把暗影元素装配在稳定的灵气法柱之上，该设备便能贮存大量的源质。为了完成这一多方块结构，需要将三块共同放在它们彼此之上，并且摇动你的魔杖。源质冷凝器可以在其内部存储任何类型的源质，但是就像只能储存200多点源质的源质库一样，这台设备确实也受到一些限制。
-gadomancy.research_page.ESSENTIA_COMPRESSOR.6=难以置信的能量盘旋在该储存器的核心，所以管道无法与其安全相连，其中储存的源质也并不会直接被供应至设备之中。魔像必须与第一个源质冷凝器绑定才能开始转移。然而，源质冷凝器将会平均地将内中源质分摊给每个罐子，源质库或是源质之镜，它们在该网络中最多存在五个，但是它们所能接受到的源质总是会比冷凝器中现存源质少。虽然物理层面上只能借助魔像来对其中的源质进行操作，但是在用于注魔时，它们也能通过源质之镜传输。
-gadomancy.research_page.ESSENTIA_COMPRESSOR.8=源质冷凝器与大多数储存大量液态源质的设备一样，无法很好地承受巨大的物理压力。如果结构中仍含有任何源质时其中任意方块被破坏，整个设备就会猛烈爆炸，留下大量咒波和腐化。与相对温和的源质储罐不同，只要源质冷凝器内部仍含有源质，它就会释放出足以立即腐化土地的失稳咒波。
-gadomancy.research_page.ESSENTIA_COMPRESSOR.9=如果暗影元素被放置在荒古基座附近的冷凝器中，冷凝器器内部的核心将会被消耗并让其内部 的容量升至一个合适的位置，通过此方法最高可以让其容纳每种要素3000点。<LINE>你注意到身处设备附近时，暗影元素中的虚空之力能将你缓慢拉向它，它可以变得更加巨大吗？你不这么认为……希望如此……
+tc.research_text.GADOMANCY.ESSENTIA_COMPRESSOR=无噪音源质储存
+gadomancy.research_page.ESSENTIA_COMPRESSOR.1=在对虚空材料进行实验时，你发现了虚空种子与液态源质之间一种奇特的反应。当一颗虚空种子长时间贴近结界罐子放置时，它释放出的能量会有一种古怪的倾向：让罐子里的源质凝结成略微更致密的状态，从而腾出少量空间，却不会实际销毁任何源质。经过进一步测试，你发现单靠种子本身还不足以带来显著变化，但若能强化种子释放能量的效力，就可以制造出一台将源质压缩至超级致密状态的装置。
+gadomancy.research_page.ESSENTIA_COMPRESSOR.2=通过凝结大量虚空材料，将所得物质注入虚空种子以制造一道小型跨维度裂隙，再把由此产生的异常体冻结在晶体外壳中，就能把种子可释放的虚空能量效力提升数千倍。尽管这枚新的“黑暗要素”似乎极其稳定，但它的效果对普通结界罐子来说实在太强，根本无法承受。它还有一个令人遗憾的副作用：无论把它丢在何处，都会吸走周围空间里的所有光线；若掉在地上，任何拿着它或站在附近的东西都会被致盲。
+gadomancy.research_page.ESSENTIA_COMPRESSOR.4=通过在黑暗要素外围组装一层强化外壳，并用Aqua灵气核心稳定源质流动，就能造出一台能够储存海量源质的装置。要组装这台机器，请将三个方块依次叠放，然后手持法杖右键点击。源质冷凝器可以在同一个结构中储存所有类型的源质，基础容量为200源质。不过，这台设备也存在一些机械限制。
+gadomancy.research_page.ESSENTIA_COMPRESSOR.6=由于源质冷凝器核心中蕴含惊人的能量，它无法安全地与管道交互，也无法用手直接把源质放入设备。必须使用魔像先将第一份源质送入冷凝器，它才会开始自行接收源质。不过，一旦储存了源质，冷凝器就会主动从设备5格范围内所有可用的罐子、源质库和源质之镜中抽取源质，但它似乎只会从内部源质少于冷凝器的容器中抽取。虽然与源质冷凝器的直接物理交互仅限魔像，但注魔祭坛以及任何能从源质之镜抽取源质的设备都可以自行供能。
+gadomancy.research_page.ESSENTIA_COMPRESSOR.8=和大多数装有大量液态源质的东西一样，源质冷凝器不太能承受剧烈的物理冲击。如果结构中的任意方块在内部仍存有源质时被破坏，整台设备就会猛烈爆炸，留下大量咒波与腐化。与相对温和的对应物源质库不同，只要源质冷凝器内还有任何源质，它就会释放出足以立刻令土地腐化的失稳咒波。
+gadomancy.research_page.ESSENTIA_COMPRESSOR.9=如果将一枚黑暗要素放在冷凝器附近的荒古基座上，冷凝器核心会将其消耗，使冷凝器的内部容量提升一定幅度。通过这种方法，冷凝器容量最高可被提升至每种要素3000单位。<LINE>你站在结构旁时注意到，冷凝器核心中黑暗要素的牵引力足以慢慢把你拉近。它是不是在变大？应该不是吧……但愿如此……
 
 tc.research_name.GADOMANCY.NODE_MANIPULATOR=节点操纵
-tc.research_text.GADOMANCY.NODE_MANIPULATOR=和轮盘赌差不多
+tc.research_text.GADOMANCY.NODE_MANIPULATOR=简直像轮盘赌
 gadomancy.research_page.NODE_MANIPULATOR.1=灵气节点自一开始就一直吸引着你的注意力。它们到底从何而来？为什么会有这么多变种？片刻后，你发现你问出了一个终极问题：有无可能，改变一个节点的运作方式？游历五湖四海，潜入邪术迷宫，在旅途中你找到不少能改变灵气场运作方式的材料。小心处理这些材料，并利用这些东西，对你手头唯一能从节点中提取纯净Vis的设备进行增强，最终你终于解开了你的问题，而答案是：一台极端危险的机械。
 gadomancy.research_page.NODE_MANIPULATOR.3=节点扰动仪，是台和法杖充能基座工作方式完全相反的机械：从法杖中抽取Vis，使得节点变得些许不稳定化。<LINE>操纵仪的基座本身稳定性并不好，不能够独立完成节点操纵的任务。通过追加特制核心来持有用于提取Vis的法杖（或手杖），以及一系列用于导流Vis的魔法柱，最终这个机械终于可以开动了。将操纵仪放置在节点下方，在基座上放置法杖（或手杖），设备便会自动启动转。
 gadomancy.research_page.NODE_MANIPULATOR.6=节点扰动仪需要至少六种元始要素各70单位方可开始工作，但若超过70单位，效果似乎会更加明显。<BR>尽管你对节点行为进行了大量研究，但对于节点扰动仪究竟会对灵气节点造成什么影响，你仍毫无头绪。现在，似乎只有亲自测试这一条路了……
 
 tc.research_name.GADOMANCY.E_PORTAL_CREATOR=虚空行者之门
-tc.research_text.GADOMANCY.E_PORTAL_CREATOR=步入虚空……
-gadomancy.research_page.E_PORTAL_CREATOR.1=“与怪物战斗的人，应当小心自己不要成为怪物。当你远远凝视深渊时，深渊也在凝视你。”<BR>-弗雷德里希。尼采，《善恶的彼岸》，1886<LINE>一开始只有一个奇迹：元始珍珠的发现。珍珠的光芒，揭示了世界和创世的秘密，但片刻后你感到一个珍珠还不够。珍珠的光芒确实很温暖，但却断断续续，似是暗淡无光，犹若一粒火星。
-gadomancy.research_page.E_PORTAL_CREATOR.3=古老而黑暗的低声细语开始在你的思虑中弥漫开来。这声音比以前的要更大，也更坚定，这声音在揭示一条道路，一条不是用来走的道路，黑暗无边，却通向力量之上的最强之力，隐没于纯粹虚空之边际。你认为你知道这声音究竟在说什么，因为，你作为你的存在，已经触及了这力量的一角。现在你只需要知道，如何找到这不可见不可及的道路了。
-gadomancy.research_page.E_PORTAL_CREATOR.4=毫无意外的是，这道路的问题的解，就在那邪术方尖碑里。这古代装置中各自包含一个节点，当有足够的Vis被导入时，就能将其拓宽成一个稳定的小型传送门。通过修改复合源质换能器的工作方式，以模仿方尖碑的工作方式，你可以做到和方尖碑一样的Vis重定向。<BR>这个新的核心和普通的随机核心不同，因为它需要放置在节点扰动仪上才能工作。
-gadomancy.research_page.E_PORTAL_CREATOR.6=要搭建门的框架，必须按照正常方式制作节点扰动仪，但要用重定向核心替换节点下方的常规随机化核心。虚空行者之门需要六种元始要素各150点Vis才能完成建造。<BR>建造完成后，必须在传送门周围的荒古基座上放置四个邪术之眼，且节点扰动仪需要从法杖或手杖中抽取六种元始要素各120点Vis才能开始工作。当所有条件满足时，邪术之眼会被消耗，迫使节点张开成为邪术传送门。
-gadomancy.research_page.E_PORTAL_CREATOR.8=第一眼望去，你认为它和邪术传送门很像，但靠近了看，你能感受到它强大的力量，而且很不稳定。你已经看到了结局：这个门绝不可能在一个实体通过后生还，所以你不可能再从这个门回来。步入虚空行者之门后，你感受到了一种奇怪的预感和启示，同时你感觉有几百双上古时代的眼睛在注视着你缓缓走向深渊……
+tc.research_text.GADOMANCY.E_PORTAL_CREATOR=坠入深渊……
+gadomancy.research_page.E_PORTAL_CREATOR.1=“与怪物搏斗的人，应当留意自己别也变成了怪物。当你长久凝视深渊时，深渊也在凝视你。”<BR>-弗里德里希·尼采<LINE>起初，发现元始珍珠不过是个奇迹。它的光芒揭示了世界与创世的诸多秘密，但过了一阵子，你开始觉得仅有一颗珍珠远远不够。它的光温暖，却忽明忽暗、显得微弱，仿佛只是一点火星。
+gadomancy.research_page.E_PORTAL_CREATOR.3=黑暗而古老的低语开始弥漫在你的意识中。它们比以往更有力量，也更执拗，诉说着一条不该踏足的道路，一条昏暗到无法看清的路，一条通往至高力量的路径，隐匿于虚空边缘之外。你怀疑自己已确切明白这些声音在指什么，因为你手中正握着那份力量的一角。如今，你只需解决如何找到这条无形无质之路的问题。
+gadomancy.research_page.E_PORTAL_CREATOR.4=毫不意外，进入这条路径的办法直接来自邪术方尖碑。这些古老装置各自含有一个节点，只要导入足够的Vis，便能将其拓宽成一道稳定小型传送门。通过改动复合充能核心的功能，使其模拟方尖碑的运作，就能实现同样类型的Vis导流。<BR>这种新的核心与普通的随机核心并无太大不同，因为它同样需要放置在节点扰动仪上才能发挥作用。
+gadomancy.research_page.E_PORTAL_CREATOR.6=要搭建门的框架，需按常规方式建造节点扰动仪，只是要用重定向核心替代节点下方通常放置的随机化核心。组装虚空行者之门需要每种元始要素各150点Vis。<BR>组装完成后，必须在门周围的某处将四枚邪术之眼放置于古老基座上，且节点扰动仪需要从法杖或手杖中消耗全部六种元始要素各120点才能开始运作。当所有条件满足时，邪术之眼将被消耗，强行把节点撑开为邪术传送门。
+gadomancy.research_page.E_PORTAL_CREATOR.8=乍看之下，它与其他邪术传送门别无二致，然而凑近细看，你会发现它远比其他的更强，也更不稳定。你能看出，这道门撑不住第二个实体通过，因此无法从同一传送门返回。当你踏入虚空行者之门时，一种奇异的期待与不祥感涌上心头，仿佛数百只古老的眼眸正静静注视着你步入深渊深处……
 
-tc.research_name.GADOMANCY.BLOCK_PROTECTOR=虚弱力场发射器
-tc.research_text.GADOMANCY.BLOCK_PROTECTOR=我！受！够！那！帮！该！死！的！爬！行！者！了！
-gadomancy.research_page.BLOCK_PROTECTOR.1=所有人——痛恨——苦力怕。毫无例外，在那些建筑师们的生涯中，总有那么几次，这些难以名状的满怀怒火的诡异生物，从各种方向，甚至是正前方，瞬间爆炸，将他们的杰作瞬间毁于一旦。<LINE>几乎是偶然的机遇，你找到了一种彻底解决这个问题的有趣方法：一种源质气体。将火药于少量秩序源质混合，你发现这种混合物点燃后可以令它们无法爆炸。
-gadomancy.research_page.BLOCK_PROTECTOR.3=将源质直接转化为气体，并避免它们溶解为咒波，这绝对是不可能的事情。但，若是对那些炼金机械元件进行谨慎修改，并辅以红石的帮助，也可以另辟蹊径，利用液体源质达成一样的效果。<BR>奥术弱化力场发射器会在有限的范围内散布明亮的秩序灵气场。任何苦力怕，在这个灵气场的影响下都无法爆炸。发射器启动是个缓慢的过程。它会吸收秩序源质，在被红石信号激活的情况下，缓慢地扩大其灵气场的覆盖范围，直到其极限。
-gadomancy.research_page.BLOCK_PROTECTOR.4=发射器覆盖的范围可由红石信号强度控制，还可以由比较器检测。<BR>使用过一段时间后，你注意到一些令你喜出望外的事情：发射器产生的灵气场已经变强了，不仅阻止了苦力怕的爆炸，还阻止了其它生物破坏方块。当然，这灵气场的强度还不足以阻止玩家……
+tc.research_name.GADOMANCY.BLOCK_PROTECTOR=弱化力场发射器
+tc.research_text.GADOMANCY.BLOCK_PROTECTOR=我！受！够！那！帮！该！死！的！苦！力！怕！了！
+gadomancy.research_page.BLOCK_PROTECTOR.1=所有人都讨厌苦力怕。可以说，在建造者的生涯中，总会有那么一刻，这些令人怒火中烧、难以形容的怪物会从背后、上方、下方，甚至就在你面前悄悄摸过来并爆炸，把正在进行的工程彻底毁掉。<LINE>几乎是机缘巧合，你发现了一种用源质气体解决这个问题的有趣办法。只要让火药接触微量的Ordo源质，你就能完全抵消它点燃后爆炸的能力。
+gadomancy.research_page.BLOCK_PROTECTOR.3=直接把源质转化为气体，而不让它溶解成咒波几乎是不可能的，但仔细摆弄各种炼金机械部件和红石后，你造出了一台装置，能用略有不同的流程获得与液态源质相同的效果。<BR>奥术弱化力场发射器会在有限范围内扩散一层淡淡的Ordo光环。受影响区域内的所有苦力怕都将无法爆炸。这台装置启动较慢；当它接收到Ordo源质作为燃料以及红石信号时，会逐渐扩大作用范围，直到达到最大尺寸。
+gadomancy.research_page.BLOCK_PROTECTOR.4=它的作用范围大小可通过改变激活装置所用的红石信号强度来控制，并可通过在装置输出端放置比较器来监测。<BR>使用这台装置一段时间后，你欣喜地发现，奥术弱化力场发射器释放的力场强到不只影响苦力怕。它似乎还能阻止多种破坏性生物行为，并抑制末影人瞬移。不过，它还不足以影响玩家……
 
 tc.research_name.GADOMANCY.ANCIENT_STONES=荒古之石
 tc.research_text.GADOMANCY.ANCIENT_STONES=邪术装饰
