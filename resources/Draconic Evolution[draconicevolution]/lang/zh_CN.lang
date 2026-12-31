@@ -12,9 +12,9 @@ tile.draconicevolution:playerDetectorAdvanced.name=高级玩家探测器
 tile.draconicevolution:energyInfuser.name=能量注入器
 tile.draconicevolution:earth.name=地
 tile.draconicevolution:customSpawner.name=稳定刷怪笼
-tile.draconicevolution:longRangeDislocator.name=长距离错位宝石
-tile.draconicevolution:longRangeDislocator1.name=创造错位宝石
-tile.draconicevolution:longRangeDislocator0.name=长距离错位宝石
+tile.draconicevolution:longRangeDislocator.name=长距离移位器
+tile.draconicevolution:longRangeDislocator1.name=管理员移位器
+tile.draconicevolution:longRangeDislocator0.name=长距离移位器
 tile.draconicevolution:generator.name=发电机
 tile.draconicevolution:energyStorageCore.name=能量核心
 tile.draconicevolution:invisibleMultiblock.name=能量核心（隐藏）
@@ -25,11 +25,11 @@ tile.draconicevolution:draconium1.name=复活石
 tile.draconicevolution:draconium2.name=充能龙素块
 tile.draconicevolution:cKeyStone.name=创造锁
 tile.draconicevolution:dissEnchanter.name=祛魔台
-tile.draconicevolution:teleporterStand.name=错位宝石底座
+tile.draconicevolution:teleporterStand.name=移位护符基座
 tile.draconicevolution:draconiumChest.name=龙箱
 tile.draconicevolution:draconicBlock.name=觉醒龙素块
 tile.draconicevolution:infusedObsidian.name=龙素灌注黑曜石
-tile.draconicevolution:dislocatorReceptacle.name=错位容器
+tile.draconicevolution:dislocatorReceptacle.name=移位护符容器
 tile.draconicevolution:portal.name=门
 tile.draconicevolution:flowGate.name=门
 tile.draconicevolution:flowGateFlux.name=能量阀门
@@ -50,7 +50,7 @@ tile.draconicevolution:energyCrystal2.name=能量收发器
 tile.draconicevolution:energyCrystal3.name=高级能量收发器
 tile.draconicevolution:energyCrystal4.name=无线能量收发器
 tile.draconicevolution:energyCrystal5.name=高级无线收发器
-tile.draconicevolution:dislocatorInhibitor.name=错位宝石抑制器
+tile.draconicevolution:dislocatorInhibitor.name=移位器抑制器
 
 
 //Item Information ----------------------------------------------------------------------------------------------------------------------------------------
@@ -63,8 +63,8 @@ item.draconicevolution:wyvernCore.name=双足飞龙核心
 item.draconicevolution:sunFocus.name=日光焦点
 item.draconicevolution:tclogo.name=TCLogo
 item.draconicevolution:draconicCore.name=龙芯
-item.draconicevolution:teleporterMKI.name=错位宝石
-item.draconicevolution:teleporterMKII.name=高级错位宝石
+item.draconicevolution:teleporterMKI.name=移位护符
+item.draconicevolution:teleporterMKII.name=强化移位护符
 
 info.teleporterInfGUI.txt=Shift + 鼠标右键打开 GUI
 info.teleporterInfScroll.txt=Shift + 鼠标滚轮选择目的地
@@ -121,9 +121,9 @@ item.draconicevolution:chaosFragment2.name=大的混沌残片
 item.draconicevolution:nugget.name=龙素粒
 item.draconicevolution:nugget.draconium.name=龙素粒
 item.draconicevolution:nugget.awakened.name=觉醒龙素粒
-item.draconicevolution:magnet.name=物品错位器
-item.draconicevolution:magnet.wyvern.name=物品错位器
-item.draconicevolution:magnet.draconic.name=觉醒物品错位器
+item.draconicevolution:magnet.name=物品移位器
+item.draconicevolution:magnet.wyvern.name=物品移位器
+item.draconicevolution:magnet.draconic.name=觉醒物品移位器
 item.draconicevolution:adminSpawnEgg.name=刷怪蛋
 
 //Item Groups ----------------------------------------------------------------------------------------------------------------------------------------
@@ -151,7 +151,7 @@ msg.teleporterEntityDimensional.txt=§c你不能跨维度传送生物！
 msg.teleporterAlreadySet.txt=§c[错误]传送石只能被绑定到一个位置! 
 msg.teleporterOutOfFuel.txt=§c燃料耗尽! ! !
 msg.teleporterOutOfPearls.txt=§c末影珍珠耗尽! ! !
-msg.teleporterPlayerT1.txt=你需要一个更强大的错位宝石
+msg.teleporterPlayerT1.txt=你需要一个更强大的移位护符
 msg.teleporterPlayerConsent.txt=玩家必须用潜行(Shift)同意他们
 msg.spawnerInfo1.txt=生物类型
 msg.spawnerInfo2.txt=需要玩家
@@ -333,7 +333,7 @@ achievement.draconicevolution.core2=不够好!
 achievement.draconicevolution.core2.desc=把龙之核心升级成双足飞龙核心
 
 achievement.draconicevolution.dislocator=末影人一穷二白
-achievement.draconicevolution.dislocator.desc=造一个错位器
+achievement.draconicevolution.dislocator.desc=造一个移位器
 achievement.draconicevolution.chest=没有足够的存储空间!
 achievement.draconicevolution.chest.desc=造一个龙箱
 achievement.draconicevolution.particles=噢，火花!
@@ -363,7 +363,7 @@ achievement.draconicevolution.wboots.desc=造一双龙之靴
 achievement.draconicevolution.resurrection=满是激情!
 achievement.draconicevolution.resurrection.desc=造一个复活石
 achievement.draconicevolution.dislocator2=末影规则!
-achievement.draconicevolution.dislocator2.desc=做一个高级错位宝石
+achievement.draconicevolution.dislocator2.desc=做一个高级移位器
 achievement.draconicevolution.flux=1.21 jiggawatts!
 achievement.draconicevolution.flux.desc=造一个双足飞龙通量电容器
 
@@ -453,7 +453,7 @@ key.placeItem=把物品放置到世界里
 key.toolConfig=工具和装甲配置 GUI
 key.toolProfileChange=更改工具配置
 key.toggleFlight=切换创造飞行模式
-key.toggleMagnet=开关物品错位器
+key.toggleMagnet=开关物品移位器
 key.toggleMagnetSelfPickup=切换磁铁拾取功能
 key.toggleNightVision=开关夜视
 
@@ -563,7 +563,7 @@ gui.de.generator.main.title=发电机
 gui.de.dissEnchanter.main.title=祛魔台
 gui.de.draconiumChest.main.title=龙箱
 gui.de.upgradeModifier.main.title=升级调整器
-gui.de.dislocatorInhibitor.main.title=错位器抑制器
+gui.de.dislocatorInhibitor.main.title=移位器抑制器
 
 gui.de.playerDetector.whiteList=白名单
 gui.de.playerDetector.blackList=黑名单

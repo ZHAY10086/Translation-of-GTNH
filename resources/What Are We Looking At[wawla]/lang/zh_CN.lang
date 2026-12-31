@@ -326,7 +326,7 @@ description.enchantment.vaporising=击杀怪物时有一定几率掉落对应类
 #Misc. Enchantments
 description.enchant.cofh.holding=提升保险箱或背包的容量(每级8-9格).
 description.enchant.cofh.multishot=让弓可以只消耗一支箭,射出多个箭头.
-description.enchantment.draconicevolution.reaperEnchant=击杀怪物时有几率掉落相应的怪物灵魂.此增益可与龙研武器自带的增益叠加.
+description.enchantment.draconicevolution.reaperEnchant=击杀生物时有概率掉落对应的生物灵魂。该额外概率可与龙之进化各类武器自带的灵魂掉落概率叠加。
 description.enchantment.damage.endermen=对末影生物造成更多伤害并阻止其瞬移.
 description.enchantment.damage.radioactivity=为你的武器或护甲施加辐射,让你的敌人或玩家痛苦不堪.
 description.gadomancy.enchantment.revealer=头盔魔咒.可以看到灵气节点,类似奇术工艺的揭示护目镜.

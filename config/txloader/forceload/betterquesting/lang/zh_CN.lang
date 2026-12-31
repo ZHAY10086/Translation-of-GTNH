@@ -1383,7 +1383,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALLQ.desc=想要大量的圆石、石头�
 
 # Quest: Magnets != Magic
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALSw.name=§2§l磁铁 ≠ 魔法
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALSw.desc=厌倦了跟着矿石或者其他方块跑来跑去？ 使用磁铁吧！ 虽然它的范围有限，但谁在乎呢？你只要记得开启它就行。%n%n等到HV阶段，如果你还需要磁铁的话，可以将其升级为更好的。%n%n[note]提示：%n- 磁铁可以通过按键绑定中龙研的“开关物品错位器”按键来进行开关%n%n- 磁铁收集物品时的音效可通过龙研的mod配置项关闭。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALSw.desc=厌倦了跟着矿石或者其他方块跑来跑去？ 使用磁铁吧！ 虽然它的范围有限，但谁在乎呢？你只要记得开启它就行。%n%n等到HV阶段，如果你还需要磁铁的话，可以将其升级为更好的。%n%n[note]提示：%n- 磁铁可以通过按键绑定中龙之研究的“开关物品移位器”按键来进行开关%n%n- 磁铁收集物品时的音效可通过龙之研究的mod配置项关闭。[/note]
 
 # Quest: Cobalt and Arsenic from Cobaltite
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALYg.name=§2§l钴和砷从辉钴来
@@ -1955,7 +1955,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALnw.name=§6§l我需要来一杯。敬�
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALnw.desc=处理红宝石矿石最有效的方法，优于电解。%n%n[note]记得在NEI中查看蓝宝石和绿色蓝宝石的类似处理流程。[/note]
 
 # Quest: First Kanthal
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMAA.name=§6§l第一块坎塔尔合金锭
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMAA.name=§6§l第一块坎塔尔合金
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMAA.desc=你制成了你的第一块坎塔尔合金锭。是时候多造一些，升级你的电动高炉了。
 
 # Quest: Coolant
@@ -1987,8 +1987,8 @@ betterquesting.quest.dJfn1aekS9asG9ve6FJskQ.name=§6§lMV板材切割机
 betterquesting.quest.dJfn1aekS9asG9ve6FJskQ.desc=我相信你现在已经发现了，切割机的部分配方需要相当长的时间才能完成。幸运的是，MV 切割机相比 LV 版本应该能很好地加速这一过程。%n%n[note]在任务线的后期，切割超低功率IC晶圆时也会需要它！[/note]
 
 # Quest: Dislocator Inhibitor
-betterquesting.quest.epVKHW7jSUiiLW4BPCqv9g.name=§6§l错位宝石抑制器
-betterquesting.quest.epVKHW7jSUiiLW4BPCqv9g.desc=不想让你的磁铁把什么玩意都吸到身上了？你很走运，有了玄钢以后这个问题就会迎刃而解。%n%n%n错位宝石抑制器可以抑制龙之进化的传送符咒，还可以自定义到最大16格的范围。你可以让它完全停止自动拾取，或者自己配置一个拾取的白名单/黑名单。还有，你可以决定它是一直开启，还是只在有红石信号时才开启。%n
+betterquesting.quest.epVKHW7jSUiiLW4BPCqv9g.name=§6§l移位器抑制器
+betterquesting.quest.epVKHW7jSUiiLW4BPCqv9g.desc=不想让你的磁铁把什么玩意都吸到身上了？你很走运，有了玄钢以后这个问题就会迎刃而解。%n%n%n移位器抑制器可以抑制龙之进化的传送符咒，还可以自定义到最大16格的范围。你可以让它完全停止自动拾取，或者自己配置一个拾取的白名单/黑名单。还有，你可以决定它是一直开启，还是只在有红石信号时才开启。
 
 # Quest: String Theory?
 betterquesting.quest.kz0dyVKfTm6PuIWsz3CYvQ.name=§6§l“线”理论？
@@ -2333,7 +2333,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHIA.desc=岩石切割机是一种自带�
 
 # Quest: Magnetic Personality
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHQg.name=§5§l私人磁铁
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHQg.desc=如果你没有从战利品袋里开到过电磁铁，那就用振动晶体做一个吧。在服务器中，如果你移动得太快，它就不能很好地工作，但它能使收获作物变得简单许多。%n%n[note]译者注：试试龙研的物品错位器吧，现在它的造价大幅度下调了。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHQg.desc=如果你没有从战利品袋里开到过电磁铁，那就用振动晶体做一个吧。在服务器中，如果你移动得太快，它就不能很好地工作，但它能使收获作物变得简单许多。%n%n[note]译者注：试试龙之研究的物品移位器吧，现在它的造价大幅度下调了。[/note]
 
 # Quest: LV Field Generator
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHTw.name=§5§lLV力场发生器
@@ -4224,7 +4224,7 @@ betterquesting.quest.94ivNBMMTAC7qATq_uroGw.desc=我们知道这不是自动化�
 
 # Quest: Awakened Core
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAB0w.name=§5§l§n觉醒核心
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAB0w.desc=到目前为止，一定还有什么东西，沉睡在你制作和研究的所有龙研材料的深处。是时候唤醒它了！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAB0w.desc=到目前为止，一定还有什么东西，沉睡在你制作和研究的所有龙之研究材料的深处。是时候唤醒它了！
 
 # Quest: Infinity Helmet
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKCA.name=§5§l§n无尽头盔
@@ -4614,11 +4614,11 @@ betterquesting.questline.l37V2WvbSHGZQ5oMgAfBuw.desc=也许偶尔休息一下…
 
 # Quest: T4: Advanced
 betterquesting.quest.-fvTafFJRo67bYWh46USSw.name=§c§l§nT4：进阶
-betterquesting.quest.-fvTafFJRo67bYWh46USSw.desc=§3进阶§r压缩时空场发生器允许最高§lT4§r级别的配方，每次成功运行产出§l1152L§r黑矮星物质。%n%n§3进阶§r时间膨胀场发生器对鸿蒙之眼的所有配方提供§287.5%%§r时间减少，但减少§c27.75%%§r成功率。%n%n§3进阶§r稳定力场发生器为鸿蒙之眼提升§215%%§r成功率，但减少§c15%%§r产率并且增加§c25%%§r能量消耗。
+betterquesting.quest.-fvTafFJRo67bYWh46USSw.desc=§3进阶§r时空压缩场发生器允许最高§lT4§r级别的配方，每次成功运行产出§l1152L§r黑矮星物质。%n%n§3进阶§r时间膨胀场发生器对和谐之眼的所有配方提供§287.5%%§r时间减少，但减少§c27.75%%§r成功率。%n%n§3进阶§r稳定力场发生器为和谐之眼提升§215%%§r成功率，但减少§c15%%§r产率并且增加§c25%%§r能量消耗。
 
 # Quest: Finally, Universium!
 betterquesting.quest.21tDEYptRuOgSJym30Watg.name=§c§l§n最后--宇宙素！
-betterquesting.quest.21tDEYptRuOgSJym30Watg.desc=你终于解决了这个问题。谁能想到，让死去的恒星保持足够长的时间，会导致你的人造太阳系内爆，进而引发宇宙大爆炸？%n%n如果你能在恒星再次开始膨胀之前，立刻充分利用那么多质量，你就能把整个宇宙握在手心了。%n%n这是你从鸿蒙之眼中获得的第三种也是最后一种材料。%n%n[note]它主要用于UXV的合成，但你的前几批宇宙素应该放在永恒生产循环中。它的任务位于“终极目标”篇章中！%n%n恭喜！现在你可以制造磁流体约束恒星物质（蓝框熔岩）了。[/note]
+betterquesting.quest.21tDEYptRuOgSJym30Watg.desc=你终于解决了这个问题。谁能想到，让死去的恒星保持足够长的时间，会导致你的人造太阳系内爆，进而引发宇宙大爆炸？%n%n如果你能在恒星再次开始膨胀之前，立刻充分利用那么多质量，你就能把整个宇宙握在手心了。%n%n这是你从和谐之眼中获得的第三种也是最后一种材料。%n%n[note]它主要用于UXV的合成，但你的前几批宇宙素应该放在永恒生产循环中。它的任务位于“终极目标”篇章中！%n%n恭喜！现在你可以制造磁流体约束恒星物质（蓝框熔岩）了。[/note]
 
 # Quest: Wireless Multi-Amp Hatches
 betterquesting.quest.2TXAUm6oQ0OhtMK79tC5cw.name=§c§l§n无线多安仓
@@ -4658,19 +4658,19 @@ betterquesting.quest.C0erucWORuCA_neG7VCkvg.desc=利用诸神之锻炉产生的�
 
 # Quest: White Dwarf Matter
 betterquesting.quest.DVLahVNUQ-CvjYwmvkUn-Q.name=§c§l§n白矮星物质
-betterquesting.quest.DVLahVNUQ-CvjYwmvkUn-Q.desc=谁知道创造人造太阳系最终会让你提取到一颗刚刚死去的恒星的内核呢？%n%n以你目前鸿蒙之眼的粗制机壳，你只能加速人造太阳系的寿命来观测白矮星。%n%n也许这个物质会帮助你进一步推动这一进程。%n%n[note]这是三种鸿蒙之眼材料之一。用它将你的机壳升级到 T4.[/note]
+betterquesting.quest.DVLahVNUQ-CvjYwmvkUn-Q.desc=谁知道创造人造太阳系最终会让你提取到一颗刚刚死去的恒星的内核呢？%n%n以你目前和谐之眼的粗制机壳，你只能加速人造太阳系的寿命来观测白矮星。%n%n也许这个物质会帮助你进一步推动这一进程。%n%n[note]这是三种和谐之眼材料之一。用它将你的机壳升级到 T4.[/note]
 
 # Quest: T6: Exotic
 betterquesting.quest.HFpuUdRKS--dsQzGEvjW2w.name=§c§l§nT6：异星
-betterquesting.quest.HFpuUdRKS--dsQzGEvjW2w.desc=§e异星§r§r压缩时空场发生器允许最高§lT6§r级别的配方，每次成功运行产出§l18432L§r黑矮星物质。%n%n§e异星§r时间膨胀场发生器对鸿蒙之眼的所有配方提供§296.875%%§r时间减少，但减少§c46.25%%§r成功率。%n%n§e异星§r稳定力场发生器为鸿蒙之眼提升§225%%§r成功率，但减少§c25%%§r产率并且增加§c15%%§r能量消耗。
+betterquesting.quest.HFpuUdRKS--dsQzGEvjW2w.desc=§e异星§r§r时空压缩场发生器允许最高§lT6§r级别的配方，每次成功运行产出§l18432L§r黑矮星物质。%n%n§e异星§r时间膨胀场发生器对和谐之眼的所有配方提供§296.875%%§r时间减少，但减少§c46.25%%§r成功率。%n%n§e异星§r稳定力场发生器为和谐之眼提升§225%%§r成功率，但减少§c25%%§r产率并且增加§c15%%§r能量消耗。
 
 # Quest: T3: Stable
 betterquesting.quest.Hgj4aBbmQUCkp325rL-McQ.name=§c§l§nT3：稳定
-betterquesting.quest.Hgj4aBbmQUCkp325rL-McQ.desc=§9稳定§r压缩时空场发生器允许最高§lT3§r级别的配方，每次成功运行产出§l18432L§r白矮星物质。%n%n§9稳定§r时间膨胀场发生器对鸿蒙之眼的所有配方提供§275%%§r时间减少，但减少§c18.5%%§r成功率。%n%n§9稳定§r稳定力场发生器为鸿蒙之眼提升§210%%§r成功率，但减少§c10%%§r产率并且增加§c30%%§r能量消耗。
+betterquesting.quest.Hgj4aBbmQUCkp325rL-McQ.desc=§9稳定§r时空压缩场发生器允许最高§lT3§r级别的配方，每次成功运行产出§l18432L§r白矮星物质。%n%n§9稳定§r时间膨胀场发生器对和谐之眼的所有配方提供§275%%§r时间减少，但减少§c18.5%%§r成功率。%n%n§9稳定§r稳定力场发生器为和谐之眼提升§210%%§r成功率，但减少§c10%%§r产率并且增加§c30%%§r能量消耗。
 
 # Quest: Resplendent Components
 betterquesting.quest.LxgRRQ25SE2IQOCMxZa8ug.name=§c§l§n光辉组件
-betterquesting.quest.LxgRRQ25SE2IQOCMxZa8ug.desc=到了鸿蒙之眼的最后几级，即便是精致组件也开始力不从心。唯有远胜于恒星物质的材料方能胜任。%n%n将蓝框熔岩融入其结构后，光辉组件便足以承受你的鸿蒙之眼所能制造出的最极端条件。
+betterquesting.quest.LxgRRQ25SE2IQOCMxZa8ug.desc=到了和谐之眼的最后几级，即便是精致组件也开始力不从心。唯有远胜于恒星物质的材料方能胜任。%n%n将蓝框熔岩融入其结构后，光辉组件便足以承受你的和谐之眼所能制造出的最极端条件。
 
 # Quest: Yet Another Space Elevator Upgrade
 betterquesting.quest.MiGXZ65sRwiAdpsCrVB0Eg.name=§c§l§n是的，太空电梯再次升级
@@ -4678,7 +4678,7 @@ betterquesting.quest.MiGXZ65sRwiAdpsCrVB0Eg.desc=这个坏小子可以同时支�
 
 # Quest: Stars, So Many Stars
 betterquesting.quest.QO1gudFvTtKgWe9942dW3Q.name=§c§l§n星星，好多星星
-betterquesting.quest.QO1gudFvTtKgWe9942dW3Q.desc=永恒线圈？是时候去获取第三个星门奖杯了。%n你知道的，你提供两个星门的材料，就能得到你的奖杯。就是这么简单。%n%n[note]我们的穿越时间之旅继续向前，进入UMV，也称为超维度等离子锻炉时代。%n%n令人惊讶的是，现在仍然是2022年，但自我们上一站到达UEV时代以来，已经发生了巨大的变化。超维度等离子锻炉已经实装，包括海珀珍和永恒线圈，UMV的机器零件因此也可以制作了。无线能源现在也存在了，包括青金元那种和常规仓室那种，AE2FC也加入了整合包，允许直接使用流体合成（意味着不再需要容量瓶搬运）。%n发电的情况自UEV时代以来没有太大变化，除了戴森云更加bug了，可以提供免费的无限电力（滥用这点会被贴上滥用bug的标签）。%n其他一些新的有用的东西是巨型合金冶炼炉、集成矿石处理厂、太空电梯、UIV和UMV小机器、极限工业温室、工业屠宰场、工业蜂箱和巨蜂箱、YOT储罐、存储输入总线、数据库链和龙研聚合装置。%n星门的成本现在已经飙升得比以往任何时候都高，标志着GT:NH终极目标的新阶段，扩张的阶段。%n%n这次领先的§aGDCloud§r团队被§aNeo Caelestia§r团队挑战，他们以惊人的速度进步，越来越接近成为第一个到达星门的人，但最终还是没能完全赶上，因此§aGDCloud§r团队再次在§a2022年11月19日§r第一个征服了挑战。%n%nP.S. 你知道该怎么做，对吧？这是清单：%n-PCB工厂、部件装配线、进阶装配线、超维度等离子搅拌机、鸿蒙之眼、量子操纵者%n-多安无线仓%n-低于1t的超频、批处理、多方块机器内置的溢出保护%n-ME请求器、存储输入仓、样板输入总线%n%nP.P.S. 混沌电容库？那是什么？[/note]
+betterquesting.quest.QO1gudFvTtKgWe9942dW3Q.desc=永恒线圈？是时候去获取第三个星门奖杯了。%n你知道的，你提供两个星门的材料，就能得到你的奖杯。就是这么简单。%n%n[note]我们的穿越时间之旅继续向前，进入UMV，也称为超维度等离子锻炉时代。%n%n令人惊讶的是，现在仍然是2022年，但自我们上一站到达UEV时代以来，已经发生了巨大的变化。超维度等离子锻炉已经实装，包括海珀珍和永恒线圈，UMV的机器零件因此也可以制作了。无线能源现在也存在了，包括青金元那种和常规仓室那种，AE2FC也加入了整合包，允许直接使用流体合成（意味着不再需要容量瓶搬运）。%n发电的情况自UEV时代以来没有太大变化，除了戴森云更加bug了，可以提供免费的无限电力（滥用这点会被贴上滥用bug的标签）。%n其他一些新的有用的东西是巨型合金冶炼炉、集成矿石处理厂、太空电梯、UIV和UMV小机器、极限工业温室、工业屠宰场、工业蜂箱和巨蜂箱、YOT储罐、存储输入总线、数据库链和龙研聚合装置。%n星门的成本现在已经飙升得比以往任何时候都高，标志着GT:NH终极目标的新阶段，扩张的阶段。%n%n这次领先的§aGDCloud§r团队被§aNeo Caelestia§r团队挑战，他们以惊人的速度进步，越来越接近成为第一个到达星门的人，但最终还是没能完全赶上，因此§aGDCloud§r团队再次在§a2022年11月19日§r第一个征服了挑战。%n%nP.S. 你知道该怎么做，对吧？这是清单：%n-PCB工厂、部件装配线、进阶装配线、超维度等离子搅拌机、和谐之眼、量子操纵者%n-多安无线仓%n-低于1t的超频、批处理、多方块机器内置的溢出保护%n-ME请求器、存储输入仓、样板输入总线%n%nP.P.S. 混沌电容库？那是什么？[/note]
 
 # Quest: A Second Ring has Hit the Godforge
 betterquesting.quest.Qjg1J4kuS-6937dCEUqHUw.name=§c§l§n神锻已达第二环
@@ -4686,7 +4686,7 @@ betterquesting.quest.Qjg1J4kuS-6937dCEUqHUw.desc=随着更多环状结构被放�
 
 # Quest: Reinforced Components
 betterquesting.quest.RTzMnAU8SvC0mzrDPHDbPg.name=§c§l§n强化组件
-betterquesting.quest.RTzMnAU8SvC0mzrDPHDbPg.desc=原始组件已不足以制造出更好的鸿蒙之眼所需的部件。是时候升级了！%n%n将白矮星物质融入其结构后，强化组件便能在远强得多的时空压缩场中维持自身形态。
+betterquesting.quest.RTzMnAU8SvC0mzrDPHDbPg.desc=原始组件已不足以制造出更好的和谐之眼所需的部件。是时候升级了！%n%n将白矮星物质融入其结构后，强化组件便能在远强得多的时空压缩场中维持自身形态。
 
 # Quest: Magnetic Monopole Matter
 betterquesting.quest.U7Ta5d7PSii76sbIPbltlw.name=§c§l磁单极子物质
@@ -4694,7 +4694,7 @@ betterquesting.quest.U7Ta5d7PSii76sbIPbltlw.desc=随着对诸神之锻炉的完�
 
 # Quest: Perfected Components
 betterquesting.quest.VYn4yi1TSiqJRhtK8YOjjQ.name=§c§l§n完美组件
-betterquesting.quest.VYn4yi1TSiqJRhtK8YOjjQ.desc=你的鸿蒙之眼可能不需要超过光辉组件等级的东西，但工厂的其他部分很快便会需要。%n%n完美组件需要极其昂贵的材料，比如磁物质。你暂时还不需要它们，但未来的UXV部件装配线外壳、星阵和星门部件都将大量需求。
+betterquesting.quest.VYn4yi1TSiqJRhtK8YOjjQ.desc=你的和谐之眼可能不需要超过光辉组件等级的东西，但工厂的其他部分很快便会需要。%n%n完美组件需要极其昂贵的材料，比如磁物质。你暂时还不需要它们，但未来的UXV部件装配线外壳、星阵和星门部件都将大量需求。
 
 # Quest: Convergence
 betterquesting.quest.XoEzTtuPQjyeHTyqp9eY8Q.name=§c§l§n维度收敛
@@ -4702,11 +4702,11 @@ betterquesting.quest.XoEzTtuPQjyeHTyqp9eY8Q.desc=在长时间运行你的DTPF[no
 
 # Quest: T7: Perfect
 betterquesting.quest.bKW2YJfES6yvbes8JQRb0g.name=§c§l§nT7：完美
-betterquesting.quest.bKW2YJfES6yvbes8JQRb0g.desc=§6完美§r压缩时空场发生器允许最高§lT7§r级别的配方，每次成功运行产出§l1152L§r§5宇宙素§r。%n%n§6完美§r时间膨胀场发生器对鸿蒙之眼的所有配方提供§298.4375%%§r时间减少，但减少§c55.5%%§r成功率。%n%n§6完美§r稳定力场发生器为鸿蒙之眼提升§230%%§r成功率，但减少§c30%%§r产率并且增加§c10%%§r能量消耗。
+betterquesting.quest.bKW2YJfES6yvbes8JQRb0g.desc=§6完美§r时空压缩场发生器允许最高§lT7§r级别的配方，每次成功运行产出§l1152L§r§5宇宙素§r。%n%n§6完美§r时间膨胀场发生器对和谐之眼的所有配方提供§298.4375%%§r时间减少，但减少§c55.5%%§r成功率。%n%n§6完美§r稳定力场发生器为和谐之眼提升§230%%§r成功率，但减少§c30%%§r产率并且增加§c10%%§r能量消耗。
 
 # Quest: Black Dwarf Matter
 betterquesting.quest.bPYTUdlkSCiRi0eDHHw7tw.name=§c§l§n黑矮星物质
-betterquesting.quest.bPYTUdlkSCiRi0eDHHw7tw.desc=用来自白矮星的物质来强化你的机壳是个好主意。%n%n你现在可以加速太阳系，直到黑矮星形成。这种材料很可能是观察和了解接下来会发生什么的关键。%n%n这是你的三种鸿蒙之眼材料中的第二种。用它将你的机壳升级到T7.%n%n[note]一旦所有机壳都达到7级，鸿蒙之眼的产能将大于耗能.[/note]
+betterquesting.quest.bPYTUdlkSCiRi0eDHHw7tw.desc=用来自白矮星的物质来强化你的机壳是个好主意。%n%n你现在可以加速太阳系，直到黑矮星形成。这种材料很可能是观察和了解接下来会发生什么的关键。%n%n这是你的三种和谐之眼材料中的第二种。用它将你的机壳升级到T7.%n%n[note]一旦所有机壳都达到7级，和谐之眼的产能将大于耗能.[/note]
 
 # Quest: A Solder Singularity
 betterquesting.quest.cEX6SRxLTnSHOyvKPkBybw.name=§c§l§n焊料奇点
@@ -4714,15 +4714,15 @@ betterquesting.quest.cEX6SRxLTnSHOyvKPkBybw.desc=突变活性焊料对于你的�
 
 # Quest: T2: Primitive
 betterquesting.quest.cO67NYK2QsyDlcvFGkk43A.name=§c§l§nT2：原始
-betterquesting.quest.cO67NYK2QsyDlcvFGkk43A.desc=§d原始§r压缩时空场发生器允许最高§lT2§r级别的配方，每次成功运行产出§l4608L§r白矮星物质。%n%n§d原始§r时间膨胀场发生器对鸿蒙之眼的所有配方提供§250%%§r时间减少，但减少§c9.25%%§r成功率。%n%n§d原始§r稳定力场发生器为鸿蒙之眼提升§25%%§r成功率，但减少§c5%%§r产率并且增加§c35%%§r能量消耗。
+betterquesting.quest.cO67NYK2QsyDlcvFGkk43A.desc=§d原始§r时空压缩场发生器允许最高§lT2§r级别的配方，每次成功运行产出§l4608L§r白矮星物质。%n%n§d原始§r时间膨胀场发生器对和谐之眼的所有配方提供§250%%§r时间减少，但减少§c9.25%%§r成功率。%n%n§d原始§r稳定力场发生器为和谐之眼提升§25%%§r成功率，但减少§c5%%§r产率并且增加§c35%%§r能量消耗。
 
 # Quest: Stellar Catalyst
 betterquesting.quest.fj2VzJf2Rgev7uY-h3CkJQ.name=§c§l§n恒星催化剂
-betterquesting.quest.fj2VzJf2Rgev7uY-h3CkJQ.desc=到目前为止，你改进超维度催化剂的尝试都是徒劳的，但有了鸿蒙之眼中产出的原始恒星等离子体，你终于可以制造出更加稳定且强大的催化剂了。%n%n你还需要一些更高级的等离子体来帮助其保持稳定。%n%n[warn]请小心处理它！我们不为你的基地变成超巨型黑洞负责./s[/warn]
+betterquesting.quest.fj2VzJf2Rgev7uY-h3CkJQ.desc=到目前为止，你改进超维度催化剂的尝试都是徒劳的，但有了和谐之眼中产出的原始恒星等离子体，你终于可以制造出更加稳定且强大的催化剂了。%n%n你还需要一些更高级的等离子体来帮助其保持稳定。%n%n[warn]请小心处理它！我们不为你的基地变成超巨型黑洞负责./s[/warn]
 
 # Quest: T9: Gallifreyan
-betterquesting.quest.g5CfYPLATaiRyVInsqn9_w.name=§c§l§nT9：鸿蒙
-betterquesting.quest.g5CfYPLATaiRyVInsqn9_w.desc=§f§l鸿蒙§r压缩时空场发生器允许最高§lT10§r级别的配方，每次成功运行产出§l18432L§r宇宙素。%n%n§f§l鸿蒙§r时间膨胀场发生器对鸿蒙之眼的所有配方提供§299.609375%%§r时间减少，但减少§c74%%§r成功率。%n%n§f§l鸿蒙§r稳定力场发生器为鸿蒙之眼提升§240%%§r成功率，但减少§c40%%§r产率。%n%n[note]如果你想运行T10鸿蒙之眼的同时保持能量净产出，最佳配置是T9/T8/T9（即使用太初时间膨胀场发生器）。[/note]
+betterquesting.quest.g5CfYPLATaiRyVInsqn9_w.name=§c§l§nT9：伽里弗雷
+betterquesting.quest.g5CfYPLATaiRyVInsqn9_w.desc=§f§l伽里弗雷§r时空压缩场发生器允许最高§lT10§r级别的配方，每次成功运行产出§l18432L§r宇宙素。%n%n§f§l伽里弗雷§r时间膨胀场发生器对和谐之眼的所有配方提供§299.609375%%§r时间减少，但减少§c74%%§r成功率。%n%n§f§l伽里弗雷§r稳定力场发生器为和谐之眼提升§240%%§r成功率，但减少§c40%%§r产率。%n%n[note]如果你想运行T10和谐之眼的同时保持能量净产出，最佳配置是T9/T8/T9（即使用太初时间膨胀场发生器）。[/note]
 
 # Quest: Saving on SpaceTime
 betterquesting.quest.hWXZi-whQfmgWO0EII7g2g.name=§c§l§n节省你的时空
@@ -4742,7 +4742,7 @@ betterquesting.quest.k0ryGOkkSBOgYUcVY-J4rw.desc=与它的前身一样，它可�
 
 # Quest: An Eye at the End of Time
 betterquesting.quest.kazCPEWoSmiZhR4bkHlEBQ.name=§c§l§n一只位于时间尽头的眼睛
-betterquesting.quest.kazCPEWoSmiZhR4bkHlEBQ.desc=既然你已经制作了一台或者好几台永恒锻炉，现在是时候迈向下一个等级，UXV了。%n%n介绍游戏中的最终多方块结构，也是迄今为止最昂贵的。%n它引入了4种新材料：原始恒星等离子体，白矮星物质和黑矮星物质，最后是宇宙素。%n%n它有3种不同等级的外壳，每种有9个等级：%n%n压缩时空场发生器：%n- 确定可以运行的行星方块的等级，同时每级减少3%%的处理时间。%n%n时间膨胀场发生器：%n- 每级减少50%%的配方时间，同时每级减少9.25%%的配方成功率。%n%n稳定力场发生器：%n- 每级增加5%%的配方成功率，同时每级减少5%%的配方产出量。%n%n较低等级的稳定力场生成器有能量输出的惩罚。%n%n找到不同外壳等级的最佳配置可能是一项艰巨的任务，因此建议使用这个计算器来评估配置和可视化产出：[url]https://docs.google.com/spreadsheets/d/1FTFdfmY_UWbTbFOyNzARKeI90pbHvPBH6M3JHJmaC-E/edit?usp=sharing[/url]%n%n[note]请务必阅读鸿蒙之眼控制器的tooltip。它详细解释了所有内容！根据你的GUI缩放比例，它可能有多个页面。[/note]%n%n[note]嗯……基本上所有内容。鸿蒙之眼内置保底系统以防玩家红温，其运作逻辑如下：%n%n（此处所有概率均为小数形式）%n存在计数器C，初始值为当前配方成功率P。若配方失败，则向C追加（1-P）*P。当C≥1时，下一次必定成功且C重置为P。%n若在C达到≥1前配方成功，则同样重置计数器。%n切换配方时C立即重置为新配方的P值（即便下次本该保底成功）%n保底效果可能被溢出惩罚覆盖（因惩罚作用于保底之后），但C值不受影响，故保底效果会顺延至下轮配方。%n并行数>1时保底机制失效。[/note]
+betterquesting.quest.kazCPEWoSmiZhR4bkHlEBQ.desc=既然你已经制作了一台或者好几台永恒锻炉，现在是时候迈向下一个等级，UXV了。%n%n介绍游戏中的最终多方块结构，也是迄今为止最昂贵的。%n它引入了4种新材料：原始恒星等离子体，白矮星物质和黑矮星物质，最后是宇宙素。%n%n它有3种不同等级的外壳，每种有9个等级：%n%n时空压缩场发生器：%n- 确定可以运行的行星方块的等级，同时每级减少3%%的处理时间。%n%n时间膨胀场发生器：%n- 每级减少50%%的配方时间，同时每级减少9.25%%的配方成功率。%n%n稳定力场发生器：%n- 每级增加5%%的配方成功率，同时每级减少5%%的配方产出量。%n%n较低等级的稳定力场生成器有能量输出的惩罚。%n%n找到不同外壳等级的最佳配置可能是一项艰巨的任务，因此建议使用这个计算器来评估配置和可视化产出：[url]https://docs.google.com/spreadsheets/d/1FTFdfmY_UWbTbFOyNzARKeI90pbHvPBH6M3JHJmaC-E/edit?usp=sharing[/url]%n%n[note]请务必阅读和谐之眼控制器的tooltip。它详细解释了所有内容！根据你的GUI缩放比例，它可能有多个页面。[/note]%n%n[note]嗯……基本上所有内容。和谐之眼内置保底系统以防玩家红温，其运作逻辑如下：%n%n（此处所有概率均为小数形式）%n存在计数器C，初始值为当前配方成功率P。若配方失败，则向C追加（1-P）*P。当C≥1时，下一次必定成功且C重置为P。%n若在C达到≥1前配方成功，则同样重置计数器。%n切换配方时C立即重置为新配方的P值（即便下次本该保底成功）%n保底效果可能被溢出惩罚覆盖（因惩罚作用于保底之后），但C值不受影响，故保底效果会顺延至下轮配方。%n并行数>1时保底机制失效。[/note]
 
 # Quest: Storing Computation in the Cloud
 betterquesting.quest.lBuQcNYjQ8-YsMFqW6U1tQ.name=§c§l§n云端托管算力
@@ -4750,7 +4750,7 @@ betterquesting.quest.lBuQcNYjQ8-YsMFqW6U1tQ.desc=无线算力与无线数据类�
 
 # Quest: T8: Tipler
 betterquesting.quest.lU1caedNR6G6fdJqbivacw.name=§c§l§nT8：太初
-betterquesting.quest.lU1caedNR6G6fdJqbivacw.desc=§4太初§r压缩时空场发生器允许最高§lT8§r级别的配方，每次成功运行产出§l4608L§r宇宙素。%n%n§4太初§r时间膨胀场发生器对鸿蒙之眼的所有配方提供§299.21875%%§r时间减少，但减少§c64.75%%§r成功率。%n%n§4太初§r稳定力场发生器为鸿蒙之眼提升§235%%§r成功率，但减少§c35%%§r产率并且增加§c5%%§r能量消耗。
+betterquesting.quest.lU1caedNR6G6fdJqbivacw.desc=§4太初§r时空压缩场发生器允许最高§lT8§r级别的配方，每次成功运行产出§l4608L§r宇宙素。%n%n§4太初§r时间膨胀场发生器对和谐之眼的所有配方提供§299.21875%%§r时间减少，但减少§c64.75%%§r成功率。%n%n§4太初§r稳定力场发生器为和谐之眼提升§235%%§r成功率，但减少§c35%%§r产率并且增加§c5%%§r能量消耗。
 
 # Quest: Shirabon
 betterquesting.quest.o8_pX-OSRJKBGzDsGujvNw.name=§c§l§n调律源金
@@ -4766,7 +4766,7 @@ betterquesting.quest.sKLPeimGTFS6_hIyc-SOXA.desc=这是你最后必须制作的�
 
 # Quest: Refined Components
 betterquesting.quest.teFEMExsSEWHYV79M8gpHw.name=§c§l§n精致组件
-betterquesting.quest.teFEMExsSEWHYV79M8gpHw.desc=强化组件对鸿蒙之眼的提升终究有限。想要组装其更强力的部件，还需要一次升级。%n%n将黑矮星物质融入其结构后，精致组件便能在更剧烈的时空扭曲中保持稳定。
+betterquesting.quest.teFEMExsSEWHYV79M8gpHw.desc=强化组件对和谐之眼的提升终究有限。想要组装其更强力的部件，还需要一次升级。%n%n将黑矮星物质融入其结构后，精致组件便能在更剧烈的时空扭曲中保持稳定。
 
 # Quest: Tier 4 QFT Catalysts
 betterquesting.quest.u-2IsyxKTLiZuTY417qWKw.name=§c§l§nT4量子操纵者催化剂
@@ -4774,15 +4774,15 @@ betterquesting.quest.u-2IsyxKTLiZuTY417qWKw.desc=现在有了调律源金，你�
 
 # Quest: Raw Stellar Plasma
 betterquesting.quest.uXczmEsfT2uRCSnx8Vm4RQ.name=§c§l§n原始恒星等离子体
-betterquesting.quest.uXczmEsfT2uRCSnx8Vm4RQ.desc=原始恒星等离子体由任意等级的鸿蒙之眼产出，可以被用于制作包括恒星催化剂在内的许多东西。%n%n[note]你得小心使用这种材料，因为之后用星阵运行鸿蒙之眼会需要它而不是氢和氦，所以要确保它永远不会用完！[/note]
+betterquesting.quest.uXczmEsfT2uRCSnx8Vm4RQ.desc=原始恒星等离子体由任意等级的和谐之眼产出，可以被用于制作包括恒星催化剂在内的许多东西。%n%n[note]你得小心使用这种材料，因为之后用星阵运行和谐之眼会需要它而不是氢和氦，所以要确保它永远不会用完！[/note]
 
 # Quest: Are you Ready?
 betterquesting.quest.v5GltE2BTW-Me_rEqy5uFg.name=§c§l§n你准备好了吗？
-betterquesting.quest.v5GltE2BTW-Me_rEqy5uFg.desc=从现在开始，你将被极其缓慢的处理配方折磨。%n%n考虑完成你的量子操纵者集群，升级或更换你的旧基建，以此来拯救岌岌可危的TPS。%n%n你绝对应该升级你的发电和基础设施，以处理数百万个配方。%n%n鸿蒙之眼在能够盈余电力之前，将消耗你的大部分电力。%n%n愿Colen垂怜于你的灵魂。%n%n[note]欢迎来到休息室，请不要在机器上跳来跳去。[/note]
+betterquesting.quest.v5GltE2BTW-Me_rEqy5uFg.desc=从现在开始，你将被极其缓慢的处理配方折磨。%n%n考虑完成你的量子操纵者集群，升级或更换你的旧基建，以此来拯救岌岌可危的TPS。%n%n你绝对应该升级你的发电和基础设施，以处理数百万个配方。%n%n和谐之眼在能够盈余电力之前，将消耗你的大部分电力。%n%n愿Colen垂怜于你的灵魂。%n%n[note]欢迎来到休息室，请不要在机器上跳来跳去。[/note]
 
 # Quest: T5: Superb
 betterquesting.quest.va9yzhTSSUWxgareXVIaXQ.name=§c§l§nT5：卓越
-betterquesting.quest.va9yzhTSSUWxgareXVIaXQ.desc=§a卓越§r压缩时空场发生器允许最高§lT5§r级别的配方，每次成功运行产出§l4608L§r黑矮星物质。%n%n§a卓越§r时间膨胀场发生器对鸿蒙之眼的所有配方提供§293.75%%§r时间减少，但减少§c37%%§r成功率。%n%n§a卓越§r稳定力场发生器为鸿蒙之眼提升§220%%§r成功率，但减少§c20%%§r产率并且增加§c20%%§r能量消耗。
+betterquesting.quest.va9yzhTSSUWxgareXVIaXQ.desc=§a卓越§r时空压缩场发生器允许最高§lT5§r级别的配方，每次成功运行产出§l4608L§r黑矮星物质。%n%n§a卓越§r时间膨胀场发生器对和谐之眼的所有配方提供§293.75%%§r时间减少，但减少§c37%%§r成功率。%n%n§a卓越§r稳定力场发生器为和谐之眼提升§220%%§r成功率，但减少§c20%%§r产率并且增加§c20%%§r能量消耗。
 
 # Quest: Eternity
 betterquesting.quest.wGq5FvuuROyyMPbT_SkMYg.name=§c§l§n永恒
@@ -4807,7 +4807,7 @@ betterquesting.quest.3jUq4tkmRty9x5vvnqtD9w.desc=算力发展得太快了！我�
 
 # Quest: Tier 13 (UXV)
 betterquesting.quest.7wI7VuLKRe6lqAJpuYKKJg.name=§4§l§n第13阶段（UXV）
-betterquesting.quest.7wI7VuLKRe6lqAJpuYKKJg.desc=欢迎来到GTNH的最终电压等级（截至目前）。%n%n希望你在这一等级玩得开心，不过你得做好长时间挂机的准备。%n%n既然你已经有了稳定制造蓝框熔岩的方法，不妨把鸿蒙之眼集群升级到T9，这样能大幅提升宇宙素的产量。%n%n祝你星门合成快乐！%n%n[warn]这个电压等级还远未完成，以后很可能会有不少改动。[/warn]%n%n[note]中文wiki UXV阶段：  §1§n[url]https://gtnh.huijiwiki.com/p/94633[/url]§r[/note]
+betterquesting.quest.7wI7VuLKRe6lqAJpuYKKJg.desc=欢迎来到GTNH的最终电压等级（截至目前）。%n%n希望你在这一等级玩得开心，不过你得做好长时间挂机的准备。%n%n既然你已经有了稳定制造蓝框熔岩的方法，不妨把和谐之眼集群升级到T9，这样能大幅提升宇宙素的产量。%n%n祝你星门合成快乐！%n%n[warn]这个电压等级还远未完成，以后很可能会有不少改动。[/warn]%n%n[note]中文wiki UXV阶段：  §1§n[url]https://gtnh.huijiwiki.com/p/94633[/url]§r[/note]
 
 # Quest: The Door to Heaven?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKDA.name=§6§l§n天堂之门？
@@ -4851,7 +4851,7 @@ betterquesting.quest.DGfri1njSxOeS79XXo4NIg.desc=这是最终的能源仓。你�
 
 # Quest: Fabricating Solar Systems... in Parallel
 betterquesting.quest.IGVryoMbRu28q08v4uwSuw.name=§4§l§n制造太阳系……但是并行化！
-betterquesting.quest.IGVryoMbRu28q08v4uwSuw.desc=你可能已经注意到了，与你目前能生产的宇宙素数量相比，UXV部件非常昂贵。%n%n使用星阵将允许你并行运行鸿蒙之眼配方。你可以查看tooltip第二页中的数学公式计算。%n%n如果想直接得到答案，你可以使用这个表格来计算：[url]https://docs.google.com/spreadsheets/d/1FTFdfmY_UWbTbFOyNzARKeI90pbHvPBH6M3JHJmaC-E/edit?usp=sharing[/url]%n%n[warn]注意，如果使用星阵，鸿蒙之眼将使用原始恒星等离子体，而不是氢气和氦气。[/warn]%n%n[note]确保你已经发了足够多的电。[/note]
+betterquesting.quest.IGVryoMbRu28q08v4uwSuw.desc=你可能已经注意到了，与你目前能生产的宇宙素数量相比，UXV部件非常昂贵。%n%n使用星阵将允许你并行运行和谐之眼配方。你可以查看tooltip第二页中的数学公式计算。%n%n如果想直接得到答案，你可以使用这个表格来计算：[url]https://docs.google.com/spreadsheets/d/1FTFdfmY_UWbTbFOyNzARKeI90pbHvPBH6M3JHJmaC-E/edit?usp=sharing[/url]%n%n[warn]注意，如果使用星阵，和谐之眼将使用原始恒星等离子体，而不是氢气和氦气。[/warn]%n%n[note]确保你已经发了足够多的电。[/note]
 
 # Quest: See You Next Time!
 betterquesting.quest.KNM9ICNAQIa8NaFoXwCC9g.name=§6§l§n下次见！
@@ -4871,7 +4871,7 @@ betterquesting.quest.UVG21mYSQJex90gQWdkpIw.desc=它有着高达64的并行数�
 
 # Quest: Humongous Hatch
 betterquesting.quest.Uj0PvsNCQw-aWaEOvlFpow.name=§4§l§n奆型输入仓
-betterquesting.quest.Uj0PvsNCQw-aWaEOvlFpow.desc=终于……那离谱的鸿蒙之眼输入仓限制的救世主！%n%n它能将运行之间的等待时间削减到之前的几分之一。
+betterquesting.quest.Uj0PvsNCQw-aWaEOvlFpow.desc=终于……那离谱的和谐之眼输入仓限制的救世主！%n%n它能将运行之间的等待时间削减到之前的几分之一。
 
 # Quest: Maybe Change Your Mind
 betterquesting.quest.W5cccuPzQGqJzhYW_kBMcQ.name=§6§l§n也许该换个想法
@@ -4887,7 +4887,7 @@ betterquesting.quest.fTEQD_w8TTerm_ETSVcBmA.desc=星门的框架。你不会想�
 
 # Quest: Simulating a Solar System
 betterquesting.quest.hNdNrT_aSKaYi_TnT7cowA.name=§4§l§n模拟一个太阳系
-betterquesting.quest.hNdNrT_aSKaYi_TnT7cowA.desc=几乎和真的一样昂贵，对吧？不用担心，这个星门和目前的成就只是个开始。%n%n[note]我们的旅程暂时告一段落，进入了UXV时代，也就是鸿蒙之眼时代。%n%n2023年，游戏不断被推向新的高度。鸿蒙之眼和直到UXV级别的机器部件都已经出现。多方块结构已经获得了无数的便利性提升，包括1toc、批处理、溢出保护，以及众多AE2新增内容：如样板输入总线、存储输入仓、请求器等。自动化从未如此简单，但目标却从未如此遥远。硅岩燃料现在有了多个等级。能够一直用到游戏后期。甚至可以与（现已修复的）戴森云竞争，但仍然不及最大化的鸿蒙之眼产生的巨大能量（12.8T EU/t！）%n%n最初，星门的配方似乎不可能实现，需要在数百个最大化的鸿蒙之眼上运行数月，这促使进行了一些后期的调整使星门的实现更现实。在调整之后，竞赛再次开始，这次是在§aJohny709§r和§aGDCloud§r之间。§aJohny§r在最后阶段耗尽了精力，而§aGDCloud§r被另一个默默的竞争者§aStarStack§r超越，后者于§a2023年6月26日§r首次攻克了这一挑战。%n%n这不仅仅是第一次，还标志着“团队挑战赛时代”的开始，出现了更大量的挑战，例如§aBallers Run§r（推动该时代的发展）、§aBee Run§r（对GTNH项目及其整体管理产生了广泛影响）和§aCell Run 2§r（当时最快的星门挑战，用时仅用73天，推广了许多自动化技术，如请求器下单产线）。%n%n此外，这个版本见证了第一位玩家达成“GTNH之神”，即第三次完成星门挑战。§aGDCloud§r作为§aCell Run 2§r的一员于§a2024年6月23日§r获得了这个称号。此后，还有三位玩家达成了这一成就：§aRamspace§r于§a2024年9月29日§r。以及§aStaffiX§r和§aserenibyss§r在一次团队挑战中于§a2024年11月17日§r。%n%nP.S.：以下是和往常一样的清单：%n-新的多方块结构，如高强度激光蚀刻机、大规模固化器、工业高压釜等。%n-诸神之锻炉、黑洞压缩机、反物质发电、T4精密组装机。%n-DTPF维度收敛、部件装配线的等级加速、大型真空冷冻机的亚空间冷却模式、MK-V聚变提速亚稳态鿫。%n-无线数据仓、无线光学接口、Debug未定元解析器。%n-人造宇宙存储元件、智能阻挡模式。[/note]
+betterquesting.quest.hNdNrT_aSKaYi_TnT7cowA.desc=几乎和真的一样昂贵，对吧？不用担心，这个星门和目前的成就只是个开始。%n%n[note]我们的旅程暂时告一段落，进入了UXV时代，也就是和谐之眼时代。%n%n2023年，游戏不断被推向新的高度。和谐之眼和直到UXV级别的机器部件都已经出现。多方块结构已经获得了无数的便利性提升，包括1toc、批处理、溢出保护，以及众多AE2新增内容：如样板输入总线、存储输入仓、请求器等。自动化从未如此简单，但目标却从未如此遥远。硅岩燃料现在有了多个等级。能够一直用到游戏后期。甚至可以与（现已修复的）戴森云竞争，但仍然不及最大化的和谐之眼产生的巨大能量（12.8T EU/t！）%n%n最初，星门的配方似乎不可能实现，需要在数百个最大化的和谐之眼上运行数月，这促使进行了一些后期的调整使星门的实现更现实。在调整之后，竞赛再次开始，这次是在§aJohny709§r和§aGDCloud§r之间。§aJohny§r在最后阶段耗尽了精力，而§aGDCloud§r被另一个默默的竞争者§aStarStack§r超越，后者于§a2023年6月26日§r首次攻克了这一挑战。%n%n这不仅仅是第一次，还标志着“团队挑战赛时代”的开始，出现了更大量的挑战，例如§aBallers Run§r（推动该时代的发展）、§aBee Run§r（对GTNH项目及其整体管理产生了广泛影响）和§aCell Run 2§r（当时最快的星门挑战，用时仅用73天，推广了许多自动化技术，如请求器下单产线）。%n%n此外，这个版本见证了第一位玩家达成“GTNH之神”，即第三次完成星门挑战。§aGDCloud§r作为§aCell Run 2§r的一员于§a2024年6月23日§r获得了这个称号。此后，还有三位玩家达成了这一成就：§aRamspace§r于§a2024年9月29日§r。以及§aStaffiX§r和§aserenibyss§r在一次团队挑战中于§a2024年11月17日§r。%n%nP.S.：以下是和往常一样的清单：%n-新的多方块结构，如高强度激光蚀刻机、大规模固化器、工业高压釜等。%n-诸神之锻炉、黑洞压缩机、反物质发电、T4精密组装机。%n-DTPF维度收敛、部件装配线的等级加速、大型真空冷冻机的亚空间冷却模式、MK-V聚变提速亚稳态鿫。%n-无线数据仓、无线光学接口、Debug未定元解析器。%n-人造宇宙存储元件、智能阻挡模式。[/note]
 
 # Quest: T3 Exo-Foundry
 betterquesting.quest.iLn_-6-LSk-wEOfi9muW3w.name=§4§l§nT3 异星铸造塔
@@ -4907,7 +4907,7 @@ betterquesting.quest.smCKxKkMSeyIAUeFInS4hQ.desc=你需要竭尽所能尽快做�
 
 # Quest: An Offering To The Gods
 betterquesting.quest.ztV-j35XSXaQ0OQ1TSyKew.name=§4§l§n祭祀诸神
-betterquesting.quest.ztV-j35XSXaQ0OQ1TSyKew.desc=又一个星门配方，又一个奖杯。你已经知道规矩了：提交相当于两座旧版星门所需的材料，获得一座可爱的小奖杯。%n%n[note]我们的旅程来到了最近的一站，进入了优化的时代。%n%n来到2025年，游戏变得比以往任何时候都更加完善。事实上，我们可能添加了太多便利性改进，以至于这座星门意外获得了“EZ Gate”（简单门）的绰号。当然，简单也是相对的；毕竟这仍然是一座星门。%n%n物质操纵者彻底改变了基地建设和基础设施扩张，让玩家能够规划、复制和移动整套结构，而NEI自动合成也显著加快了前期发展速度。Et Futurum Requiem模组为整合包带来了下界合金和海晶石，以及它们的全新产线。在游戏末期，T4纳米锻炉终于为无休止地堆砌T3纳米锻炉提供了急需的替代方案，而鸿蒙之眼保底机制也让那些脸黑到极点的时刻不再那么难熬。%n%n自动化手段也在不断改进，数年积累的知识让从前需要整个团队花费数月才能解决的问题，变成了如今已有成熟解决方案的生产难题。在整合包之外，社区还创造了无数的计算器、规划器、可视化工具，以及专为自动化、基地设计、产线优化，或是纯粹整活而开发的程序。%n%n这些变化带来的成果有目共睹。这个时代完成的星门数量超过了以往任何时代，Discord上记录的星门总数在2.9版本发布前便已突破1000座。%n%n2026年1月26日，一支由整合包中数位最富才华和经验的玩家组成的团队，仅用22天16小时45分钟就完成了一次完整的星门速通，创造了新的速通纪录。在同一次速通中，§aPxx500§r和§aAdam§r还达成了有记录以来首个“星门奥运冠军”（五门）成就。%n%n不过，这两项纪录都没能保持多久！速通玩家们卷土重来，于2026年10月5日再次完成了一次完整的星门速通，这次仅用了17天15小时28分钟。就在一天后，另一场独立进行的TeuTeuLand挑战也宣告完成，让§aAdam§r成为了世界上首位达成“职业戒网瘾大师”（六门）成就的玩家！%n%n在单人挑战方面，首个单人GTNH: Gods（三门）成由于2025年7月2日由§aSintken§r达成，第二个则在不久后的2025年7月24日由§aLordPeverell§r达成。%n%nP.S.：这是一如既往的更新名单：%n-物质操纵者%n-离心中枢%n-大型强子对撞机%n-LATEX%n-纳米芯片组装综合体%n-玻色-爱因斯坦凝聚态组装线%n-异星铸造塔%n-太阳能板制造厂%n-T4纳米锻炉%n-鸿蒙之眼保底机制%n-超级库存补充器[/note]%n%n§2P.S.：以防你好奇，2.7是最后一个需要制作两套星门才能认证完成挑战的版本。到了2.8版本，这项要求降低为一套星门。但为了完成这个任务，你仍然需要制作相当于两套星门的材料，因为这两个版本之间星门的配方并没有变化。%n%n抱歉啦，任务大师们 :P§r
+betterquesting.quest.ztV-j35XSXaQ0OQ1TSyKew.desc=又一个星门配方，又一个奖杯。你已经知道规矩了：提交相当于两座旧版星门所需的材料，获得一座可爱的小奖杯。%n%n[note]我们的旅程来到了最近的一站，进入了优化的时代。%n%n来到2025年，游戏变得比以往任何时候都更加完善。事实上，我们可能添加了太多便利性改进，以至于这座星门意外获得了“EZ Gate”（简单门）的绰号。当然，简单也是相对的；毕竟这仍然是一座星门。%n%n物质操纵者彻底改变了基地建设和基础设施扩张，让玩家能够规划、复制和移动整套结构，而NEI自动合成也显著加快了前期发展速度。Et Futurum Requiem模组为整合包带来了下界合金和海晶石，以及它们的全新产线。在游戏末期，T4纳米锻炉终于为无休止地堆砌T3纳米锻炉提供了急需的替代方案，而和谐之眼保底机制也让那些脸黑到极点的时刻不再那么难熬。%n%n自动化手段也在不断改进，数年积累的知识让从前需要整个团队花费数月才能解决的问题，变成了如今已有成熟解决方案的生产难题。在整合包之外，社区还创造了无数的计算器、规划器、可视化工具，以及专为自动化、基地设计、产线优化，或是纯粹整活而开发的程序。%n%n这些变化带来的成果有目共睹。这个时代完成的星门数量超过了以往任何时代，Discord上记录的星门总数在2.9版本发布前便已突破1000座。%n%n2026年1月26日，一支由整合包中数位最富才华和经验的玩家组成的团队，仅用22天16小时45分钟就完成了一次完整的星门速通，创造了新的速通纪录。在同一次速通中，§aPxx500§r和§aAdam§r还达成了有记录以来首个“星门奥运冠军”（五门）成就。%n%n不过，这两项纪录都没能保持多久！速通玩家们卷土重来，于2026年10月5日再次完成了一次完整的星门速通，这次仅用了17天15小时28分钟。就在一天后，另一场独立进行的TeuTeuLand挑战也宣告完成，让§aAdam§r成为了世界上首位达成“职业戒网瘾大师”（六门）成就的玩家！%n%n在单人挑战方面，首个单人GTNH: Gods（三门）成由于2025年7月2日由§aSintken§r达成，第二个则在不久后的2025年7月24日由§aLordPeverell§r达成。%n%nP.S.：这是一如既往的更新名单：%n-物质操纵者%n-离心中枢%n-大型强子对撞机%n-LATEX%n-纳米芯片组装综合体%n-玻色-爱因斯坦凝聚态组装线%n-异星铸造塔%n-太阳能板制造厂%n-T4纳米锻炉%n-和谐之眼保底机制%n-超级库存补充器[/note]%n%n§2P.S.：以防你好奇，2.7是最后一个需要制作两套星门才能认证完成挑战的版本。到了2.8版本，这项要求降低为一套星门。但为了完成这个任务，你仍然需要制作相当于两套星门的材料，因为这两个版本之间星门的配方并没有变化。%n%n抱歉啦，任务大师们 :P§r
 
 
 ## Quest Line: Feeding Yourself
@@ -5989,11 +5989,11 @@ betterquesting.quest.BC7LS6iHTYW_U0-SuIA4Sg.name=让我们在熔岩上冲浪吧�
 betterquesting.quest.BC7LS6iHTYW_U0-SuIA4Sg.desc=奇金船是宏伟之木船的升级版本。你从制造由魔法材料制成的船只中获得的经验使你能够建造一艘速度更快的船。此外，奇术涂层不仅允许它在河流中航行，还能在熔岩河流中航行！带上它在下界度假并享受吧。
 
 # Quest: Enhanced Charm of Dislocation
-betterquesting.quest.G7ACOCTJRi-bk6XQxZVtIQ.name=高级错位宝石
+betterquesting.quest.G7ACOCTJRi-bk6XQxZVtIQ.name=强化移位护符
 betterquesting.quest.G7ACOCTJRi-bk6XQxZVtIQ.desc=非常强力。
 
 # Quest: Charm of Dislocation
-betterquesting.quest.SxCNz5_RSym0Q-uKaG2JRA.name=错位宝石
+betterquesting.quest.SxCNz5_RSym0Q-uKaG2JRA.name=移位护符
 betterquesting.quest.SxCNz5_RSym0Q-uKaG2JRA.desc=它们的耐久有限。因此可以选择将它们放在基座上以避免损失耐久，或使用奇术修复台进行修复。
 
 # Quest: Planar Gateways
@@ -8252,7 +8252,7 @@ betterquesting.quest.J2ok3rFLS7quyIlHPaN0FQ.desc=在UV你解锁了给涡轮自�
 
 # Quest: Naquadah Based Fuel MkVI
 betterquesting.quest.KHL_yx4XTKOtsHHZ60ZZpg.name=硅岩基流体燃料 Mk-VI
-betterquesting.quest.KHL_yx4XTKOtsHHZ60ZZpg.desc=每升产出2,077,795,200 EU/t，持续12s。相当离谱的发电，也有相当离谱的消耗。这条产线需要大量的基建，不过能够产出数以万亿计的EU/t。%n%n配方所需的星体钛和天体钨可以从激光蚀刻或者等离子线产出。%n%n三钛可以通过聚变或者DD采矿产出。%n%n调律源金需要大量的聚变和DTPF来维持产出。%n%n在拥有鸿蒙之眼以后，你可以使用浓缩原始恒星等离子体混合物来提高产率以产出更多的能量。%n%n为了充分利用MkVI燃料，你还得考虑使用富快子时间流体。
+betterquesting.quest.KHL_yx4XTKOtsHHZ60ZZpg.desc=每升产出2,077,795,200 EU/t，持续12s。相当离谱的发电，也有相当离谱的消耗。这条产线需要大量的基建，不过能够产出数以万亿计的EU/t。%n%n配方所需的星体钛和天体钨可以从激光蚀刻或者等离子线产出。%n%n三钛可以通过聚变或者DD采矿产出。%n%n调律源金需要大量的聚变和DTPF来维持产出。%n%n在拥有和谐之眼以后，你可以使用浓缩原始恒星等离子体混合物来提高产率以产出更多的能量。%n%n为了充分利用MkVI燃料，你还得考虑使用富快子时间流体。
 
 # Quest: Tier 4 Coil
 betterquesting.quest.KlI9Fbh9SsK4ckVNMJqGFA.name=4阶线圈
@@ -10875,7 +10875,7 @@ betterquesting.quest.n7bXGuetSf2NltGy5xk4IA.desc=反复前往终端拿取物品�
 
 # Quest: Optimizing Patterns in Late Game!
 betterquesting.quest.opVg0YQ3RCiBbG62PozSLQ.name=在游戏后期优化样板！
-betterquesting.quest.opVg0YQ3RCiBbG62PozSLQ.desc=在你的AE系统中下单时，你可能已经看到了名为§6优化样板§r的按钮，现在是时候好好利用它了！%n%n只需要在你的AE网络中添加一个样板优化矩阵（也只需要一个）你就能启用该功能了。%n%n§l#它有什么作用？%n§r%n该功能允许你在合成大量物品时翻倍你的样板。%n%n1. 在AE计算一个大订单后，只需点击§6优化样板§r按钮便会出现一个新窗口。%n2. 在这里，你可以指定单个样板的最大步骤数，建议设置成100或1000[warn]过度优化样板可能会导致等待时间的变长[/warn]。这时候你也可以通过点击某个样板来禁止对其进行优化，但如果你已经在me接口中选择了不允许优化本接口中的样板，那这些样板就不会再有不允许优化样板的按钮了。%n§%n%n3. 点击§6优化样板§r便大功告成！重新下单即可看到样板步骤的变化。%n%n所有更改都是[warn]永久的且不可自动复原的[/warn]！因此请确保排除你不想改动的接口（确保§6允许样板优化§r的按钮是§7灰色§r），比如：%n-装配线的ME接口%n-梦魇工作台的ME接口%n-或者ME接口指向没有无限或近乎无限容量仓室（例如箱子或者存储元件）%n样板只会以二次指数倍叠乘，因此你的进阶装配线样板或许是安全的。%n%n[note]如果你对下单的最大步骤数感到疑惑，请看下面的例子：%n下单一台鸿蒙之眼时计算出需要1,000,008根UHV超导导线（共41667步，一步24跟UHV超导导线的样板），现在你选择优化样板并且希望步骤数不超过1000,为了达成这一目标你的UHV超导导线的样板将会被乘以64倍（41667/64约等于652,这个合成轮数小于1000）。点击样板优化后，你的uhv超导导线样板将会从24根变成1536根。[/note]
+betterquesting.quest.opVg0YQ3RCiBbG62PozSLQ.desc=在你的AE系统中下单时，你可能已经看到了名为§6优化样板§r的按钮，现在是时候好好利用它了！%n%n只需要在你的AE网络中添加一个样板优化矩阵（也只需要一个）你就能启用该功能了。%n%n§l#它有什么作用？%n§r%n该功能允许你在合成大量物品时翻倍你的样板。%n%n1. 在AE计算一个大订单后，只需点击§6优化样板§r按钮便会出现一个新窗口。%n2. 在这里，你可以指定单个样板的最大步骤数，建议设置成100或1000[warn]过度优化样板可能会导致等待时间的变长[/warn]。这时候你也可以通过点击某个样板来禁止对其进行优化，但如果你已经在me接口中选择了不允许优化本接口中的样板，那这些样板就不会再有不允许优化样板的按钮了。%n§%n%n3. 点击§6优化样板§r便大功告成！重新下单即可看到样板步骤的变化。%n%n所有更改都是[warn]永久的且不可自动复原的[/warn]！因此请确保排除你不想改动的接口（确保§6允许样板优化§r的按钮是§7灰色§r），比如：%n-装配线的ME接口%n-梦魇工作台的ME接口%n-或者ME接口指向没有无限或近乎无限容量仓室（例如箱子或者存储元件）%n样板只会以二次指数倍叠乘，因此你的进阶装配线样板或许是安全的。%n%n[note]如果你对下单的最大步骤数感到疑惑，请看下面的例子：%n下单一台和谐之眼时计算出需要1,000,008根UHV超导导线（共41667步，一步24跟UHV超导导线的样板），现在你选择优化样板并且希望步骤数不超过1000,为了达成这一目标你的UHV超导导线的样板将会被乘以64倍（41667/64约等于652,这个合成轮数小于1000）。点击样板优化后，你的uhv超导导线样板将会从24根变成1536根。[/note]
 
 # Quest: Oceans in a Bottle
 betterquesting.quest.pDcGv1OwTsueRoVXFZ6wHw.name=瓶中海洋
@@ -11231,7 +11231,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKzw.name=团结起来，蜜蜂们！
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKzw.desc=这些框架有助于防止基因衰退。
 
 # Quest: IAADDS
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAM1A.name=巨型工业蜂箱
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAM1A.name=工业养蜂环境适应室与雄蜂驯养站
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAM1A.desc=又叫做巨型蜂箱。%n%n它有三种主要模式（使用螺丝刀切换）和两种运行模式（用shift+螺丝刀切换）：%n%n输入模式：不消耗能量。将蜂后放进输入总线，以将它们放入内部缓冲区。%n%n输出模式：不消耗能量。会让你的蜜蜂回到输出总线。%n%n运行模式-普通：处理时间为5秒。每个蜂后都将使机器多消耗1A-LuV.所有蜜蜂都受到64倍加速和8个产量升级以及一个基因稳定升级的影响。最妙的是，巨型蜂箱将为其中的每个蜜蜂都提供完美环境。%n%n你还可以通过为机器提供蜂王浆来增加产量。每粒蜂王浆将为每只蜜蜂提供5%%的奖励，最高可为200%%，仅在每次运行开始时消耗并仅应用于该次运行。当然，正常的蜜蜂属性仍然有效，不过巨蜂箱可以为任意蜜蜂提供完美的环境。%n%n运行模式-蜂群：在这种模式下你只能放入1个蜂后。巨型蜂箱将以每次运行消耗100蜂王浆的代价慢慢生产出卑贱种公主蜂。基本处理时间为1分钟并需要1A-IV，但该过程可以超频。%n%n[note]是的，你需要成千上万的皇后，而不是公主，所以加油让它生！[/note]
 
 # Quest: Pollen Collection Kit
@@ -12315,7 +12315,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABAQ.desc=有一个非常方便的办法�
 
 # Quest: Infinite... Lava?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABAg.name=无限的……熔岩？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABAg.desc=好吧，它确实需要一点火之要素的Centivis。但是如果你将它做出来你就再也不需要考虑熔岩的问题了。 不过，这玩意可不便宜。（奇术秘典：奇术探索）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABAg.desc=好吧，它确实需要一些Ignis Centi-Vis。但是如果你将它做出来你就再也不需要考虑熔岩的问题了。 不过，这玩意可不便宜。（奇术秘典：奇术探索）
 
 # Quest: Infinite Water!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABAw.name=无限的水源！
@@ -12896,7 +12896,7 @@ betterquesting.quest.q9PTMZlaR-GCnyoGNoO8Pw.desc=说实话……没有哪个（�
 
 # Quest: Magical Maintenance Hatch
 betterquesting.quest.u2VAsYrLRE-JvHOMy132lQ.name=魔法维护仓
-betterquesting.quest.u2VAsYrLRE-JvHOMy132lQ.desc=维护多方块机器会相当痛苦，特别是你更想去处理你基地里的其他任务的时候。%n为了解决这个问题，某位工程师发明了魔法维护仓——一个简单的维护仓，使用centi-vis来修复你的所有维护问题。%n%n只需将这个仓室装到任何一台多方块机器上，并保证其处于centi-vis网络的范围内。这个设备会消耗每种元始要素2500 centi-vis来解决任何多方块出现的维护问题。%n%n[note]这个仓室能够存储每种元始要素5000 centi-vis。这意味着平均需要1000刻（50秒）来建立初始缓存。[/note]%n%n[warn]如果你无法让它正常工作，请确认你将本仓室放在一个Vis中继器或者一个具有所有元始要素的充能节点附近。[/warn]
+betterquesting.quest.u2VAsYrLRE-JvHOMy132lQ.desc=维护多方块机器会相当痛苦，特别是你更想去处理你基地里的其他任务的时候。%n为了解决这个问题，某位工程师发明了魔法维护仓——一个简单的维护仓，使用Centi-Vis来修复你的所有维护问题。%n%n只需将这个仓室装到任何一台多方块机器上，并保证其处于Centi-Vis网络的范围内。这个设备会消耗每种元始要素2500 Centi-Vis来解决任何多方块出现的维护问题。%n%n[note]这个仓室能够存储每种元始要素5000 Centi-Vis。这意味着平均需要1000刻（50秒）来建立初始缓存。[/note]%n%n[warn]如果你无法让它正常工作，请确认你将本仓室放在一个Vis中继器或者一个具有所有元始要素的充能节点附近。[/warn]
 
 
 ## Quest Line: Kaaami, Haaaami, ... HA!
@@ -13029,7 +13029,7 @@ betterquesting.quest.B8wl-jDeRKurSwRIOFwxWA.desc=还记得我之前提过，这�
 
 # Quest: Large Essentia Smeltery
 betterquesting.quest.GoTATpPcQAuqGyfJG_dI-Q.name=大型源质冶炼厂
-betterquesting.quest.GoTATpPcQAuqGyfJG_dI-Q.desc=§5§l大型源质冶炼厂§r是GT版本的炼金炉，作为高级炼金炉的继任者，在将物品冶炼为源质上速度极快。%n%n不像它的前一版本只需要centi-vis作为能源，它还需要电能。所需的电量取决于源质扩散单元的等级和机器的并行数。%n%n新手 -> EV%n达人 -> IV%n大师 -> LuV%n宗师 -> ZPM%n%n机器的可用并行数同时取决于源质扩散单元的等级和长度：%n§3并行数 = (2^等级 * (长度-1))§r
+betterquesting.quest.GoTATpPcQAuqGyfJG_dI-Q.desc=§5§l大型源质冶炼厂§r是GT版本的炼金炉，作为高级炼金炉的继任者，在将物品冶炼为源质上速度极快。%n%n不像它的前一版本只需要Centi-Vis作为能源，它还需要电能。所需的电量取决于源质扩散单元的等级和机器的并行数。%n%n新手 -> EV%n达人 -> IV%n大师 -> LuV%n宗师 -> ZPM%n%n机器的可用并行数同时取决于源质扩散单元的等级和长度：%n§3并行数 = (2^等级 * (长度-1))§r
 
 # Quest: Runeforged Thaumaturge's Ring
 betterquesting.quest.LEdLGZmUQRajQVkXPr9HgQ.name=「符文锻造」奇术使指环

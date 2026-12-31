@@ -4,7 +4,7 @@ itemGroup.EM=TecTech丨元物质
 
 #Blocks
 tile.quantumStuff.name=量子物质
-tile.Eye of Harmony Renderer.name=鸿蒙之眼渲染器
+tile.Eye of Harmony Renderer.name=和谐之眼渲染器
 
 tile.quantumGlass.name=量子玻璃
 tile.quantumGlass.desc.0=致密但透明
@@ -18,7 +18,7 @@ tile.reactorSim.name=反应堆模拟器
 tile.reactorSim.desc.0=裂变反应未定元解析器9001
 tile.reactorSim.desc.1=爆炸，但没有那么多...
 
-gt.spacetime_compression_field_generator.name=压缩时空场发生器 
+gt.spacetime_compression_field_generator.name=时空压缩场发生器 
 gt.time_acceleration_field_generator.name=时间膨胀场发生器
 gt.stabilisation_field_generator.name=稳定力场发生器
 
@@ -123,7 +123,7 @@ item.tm.powerpassupgradecover.desc.2=将它们像圣诞彩灯一样串起来!
 
 item.tm.itemAstralArrayFabricator.name=星阵
 item.tm.itemAstralArrayFabricator.desc0=平行维度？！
-item.tm.itemAstralArrayFabricator.desc1=此设备能够增强鸿蒙之眼的空间压缩度，
+item.tm.itemAstralArrayFabricator.desc1=此设备能够增强和谐之眼的空间压缩度，
 item.tm.itemAstralArrayFabricator.desc2=触及更遥远的空间。
 item.tm.itemAstralArrayFabricator.desc3=允许配方执行并行。
 
@@ -587,7 +587,7 @@ gt.blockmachines.pipe.energystream.block.name=激光真空管机械方块
 gt.blockmachines.pipe.datastream.block.name=光缆机械方块
 
 # Eye of Harmony
-achievement.gt.blockmachines.multimachine.em.eye_of_harmony=鸿蒙之眼控制器
+achievement.gt.blockmachines.multimachine.em.eye_of_harmony=和谐之眼控制器
 achievement.gt.blockcasingsBA0.12=无尽时空能量边界方块
 gt.blockcasingsBA0.12.desc.0=在时空区域之间提供一座稳定的桥梁.
 achievement.gt.blockcasingsBA0.11=强化空间结构方块
@@ -603,15 +603,15 @@ eoh.rightclick.wirecutter.2=检测到 %s 个星阵
 gt.blockmachines.antimatterForge.name=半稳定反物质稳定序列器
 gt.blockmachines.antimatterGenerator.name=屏蔽拉格朗日湮灭矩阵
 
-achievement.gt.spacetime_compression_field_generator.0=粗制压缩时空场发生器
-achievement.gt.spacetime_compression_field_generator.1=原始压缩时空场发生器
-achievement.gt.spacetime_compression_field_generator.2=稳定压缩时空场发生器
-achievement.gt.spacetime_compression_field_generator.3=先进压缩时空场发生器
-achievement.gt.spacetime_compression_field_generator.4=卓越压缩时空场发生器
-achievement.gt.spacetime_compression_field_generator.5=异星压缩时空场发生器
-achievement.gt.spacetime_compression_field_generator.6=完美压缩时空场发生器
-achievement.gt.spacetime_compression_field_generator.7=太初压缩时空场发生器
-achievement.gt.spacetime_compression_field_generator.8=鸿蒙压缩时空场发生器
+achievement.gt.spacetime_compression_field_generator.0=粗制时空压缩场发生器
+achievement.gt.spacetime_compression_field_generator.1=原始时空压缩场发生器
+achievement.gt.spacetime_compression_field_generator.2=稳定时空压缩场发生器
+achievement.gt.spacetime_compression_field_generator.3=先进时空压缩场发生器
+achievement.gt.spacetime_compression_field_generator.4=卓越时空压缩场发生器
+achievement.gt.spacetime_compression_field_generator.5=异星时空压缩场发生器
+achievement.gt.spacetime_compression_field_generator.6=完美时空压缩场发生器
+achievement.gt.spacetime_compression_field_generator.7=太初时空压缩场发生器
+achievement.gt.spacetime_compression_field_generator.8=伽里弗雷时空压缩场发生器
 
 achievement.gt.time_acceleration_field_generator.0=粗制时间膨胀场发生器
 achievement.gt.time_acceleration_field_generator.1=原始时间膨胀场发生器
@@ -621,7 +621,7 @@ achievement.gt.time_acceleration_field_generator.4=卓越时间膨胀场发生�
 achievement.gt.time_acceleration_field_generator.5=异星时间膨胀场发生器
 achievement.gt.time_acceleration_field_generator.6=完美时间膨胀场发生器
 achievement.gt.time_acceleration_field_generator.7=太初时间膨胀场发生器
-achievement.gt.time_acceleration_field_generator.8=鸿蒙时间膨胀场发生器
+achievement.gt.time_acceleration_field_generator.8=伽里弗雷时间膨胀场发生器
 
 achievement.gt.stabilisation_field_generator.0=粗制稳定力场发生器
 achievement.gt.stabilisation_field_generator.1=原始稳定力场发生器
@@ -631,7 +631,7 @@ achievement.gt.stabilisation_field_generator.4=卓越稳定力场发生器
 achievement.gt.stabilisation_field_generator.5=异星稳定力场发生器
 achievement.gt.stabilisation_field_generator.6=完美稳定力场发生器
 achievement.gt.stabilisation_field_generator.7=太初稳定力场发生器
-achievement.gt.stabilisation_field_generator.8=鸿蒙稳定力场发生器
+achievement.gt.stabilisation_field_generator.8=伽里弗雷稳定力场发生器
 
 # Forge of the Gods / Godforge
 fog.upgrade.confirm=构筑
@@ -1162,7 +1162,7 @@ GT5U.gui.text.time_line=时间：%s 秒
 GT5U.gui.text.time_line_with_ticks=时间：%s秒（%d tick）
 
 # RecipeMaps
-gt.recipe.eyeofharmony=鸿蒙之眼
+gt.recipe.eyeofharmony=和谐之眼
 gt.recipe.researchStation=研究站
 gt.recipe.fog_plasma=太阳热能等离子制造机
 gt.recipe.fog_exotic=太阳聚变异化器
@@ -1716,7 +1716,7 @@ tt.eoh.fancy_names.superb=卓越
 tt.eoh.fancy_names.exotic=异星
 tt.eoh.fancy_names.perfect=完美
 tt.eoh.fancy_names.tipler=太初
-tt.eoh.fancy_names.gallifreyan=鸿蒙
+tt.eoh.fancy_names.gallifreyan=伽里弗雷
 tt.eoh.fancy_names.unknown=未知
 
 tt.godforge.casings.Error.Tooltip=错误，请报告给GTNH团队
@@ -1750,7 +1750,7 @@ tt.eoh.time_dilation.standard.tooltip=§b§l盒子里的时间膨胀。
 tt.eoh.time_dilation.error.tooltip=§c§l错误，请报告给GTNH团队
 tt.eoh.spacetime.standard.tooltip.0=支持内部时空容积高达%dkm³。
 tt.eoh.spacetime.standard.tooltip.1=§b§l能够运行最高%d级的配方
-tt.eoh.spacetime.name=%s压缩时空场发生器
+tt.eoh.spacetime.name=%s时空压缩场发生器
 tt.eoh.stabilisation.name=%s稳定力场发生器
 tt.eoh.time_dilation.name=%s时间膨胀场发生器
 
@@ -1793,8 +1793,8 @@ tt.infodata.eoh.control_block_statistics.header=§6§m------------§r§6控制�
 tt.infodata.eoh.internal_storage.header=§6§m-------------§r§6内部存储§m-------------
 tt.infodata.eoh.other_stats.header=§6§m-------------§r§6其他属性§m-------------
 tt.infodata.eoh.divider=§6§m-----------------------------------------
-tt.infodata.eoh.spacetime_compression.grade=压缩时空场等级：%s（%s）
-tt.infodata.eoh.spacetime_compression.grade.none=压缩时空场等级：无
+tt.infodata.eoh.spacetime_compression.grade=时空压缩场等级：%s（%s）
+tt.infodata.eoh.spacetime_compression.grade.none=时空压缩场等级：无
 tt.infodata.eoh.time_dilation.grade=时间膨胀场等级：%s（%s）
 tt.infodata.eoh.time_dilation.grade.none=时间膨胀场等级：无
 tt.infodata.eoh.stabilisation.grade=稳定力场等级：%s（%s）
@@ -1941,7 +1941,7 @@ gt.godforgecasing.8.name=简谐声子传输管道
 
 # Multiblocks
 gt.blockmachines.multimachine.em.exotic_module.name=太阳聚变异化器
-gt.blockmachines.multimachine.em.eye_of_harmony.name=鸿蒙之眼
+gt.blockmachines.multimachine.em.eye_of_harmony.name=和谐之眼
 gt.blockmachines.multimachine.em.forge_of_gods.name=诸神之锻炉
 gt.blockmachines.multimachine.em.molten_module.name=太阳射流融化核心
 gt.blockmachines.multimachine.em.plasma_module.name=太阳热能等离子制造机

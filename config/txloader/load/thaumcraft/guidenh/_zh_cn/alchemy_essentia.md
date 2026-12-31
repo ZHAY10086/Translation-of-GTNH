@@ -171,7 +171,7 @@ Thaumic Energistics 将源质存入 ME 网络,使用**源质存储元件**与**�
 源质需求扩大后,可以逐步更换提炼设备,沿用已有的储存和分发系统：
 
 - <ItemLink id="thaumicbases:advAlchFurnace" showIcon="left" />：普通炼金炉的强化选择,熔炼更快,仍通过上方的奥术蒸馏器输出源质,可配合风箱使用.
-- <ItemLink id="Thaumcraft:blockAlchemyFurnace" showIcon="left" />：需要元始珍珠相关研究,拥有 500 点源质缓存,通过火、混沌和水的 Centi-Vis 供能.<br>
+- <ItemLink id="Thaumcraft:blockAlchemyFurnace" showIcon="left" />：需要元始珍珠相关研究,拥有 500 点源质缓存,通过 Ignis、Perditio 和 Aqua 的 Centi-Vis 供能.<br>
 原料从顶部炉口投入,底部接口输出源质；安装炼金格栅后便于使用物品物流投料.
 - **大型源质冶炼厂**：GT 提供的大规模提炼设备,需要电力与 Centi-Vis,使用源质输出仓或 ME 源质输出仓接入后续系统.结构和扩散单元会影响加工能力.
 

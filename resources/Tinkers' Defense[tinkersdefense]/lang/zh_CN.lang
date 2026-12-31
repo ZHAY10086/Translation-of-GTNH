@@ -12,11 +12,11 @@ material.queensgold=女王金
 item.DogbeariumIngot.name=狗熊钢锭
 tile.DogbeariumBlock.name=狗熊钢块
 tile.MoltenDogbearium.name=熔融狗熊钢
-material.dogbearium=狗熊钢锭
+material.dogbearium=狗熊钢
 material.dogbearium.ability=锯齿
 
 tile.CrestMount.name=纹章坐骑
-tile.ArmorAnvil.name=护甲铁砧
+tile.ArmorAnvil.name=盔甲铁砧
 tile.JewelersBench.name=珠宝商席
 
 tool.roundshield=圆盾
@@ -27,7 +27,7 @@ fluid.moltenQueensGold.name=熔融女王金
 fluid.moltenDogbearium.name=熔融狗熊钢
 
 gui.toolstation.roundshield.name=圆盾
-gui.toolstation.roundshield.desc=一块简单的盾牌，平均的耐久度，平均的防御力。
+gui.toolstation.roundshield.desc=一面简单的盾牌，平均的耐久度，平均的防御力。
 
 gui.toolstation.heatershield.name=骑士盾
-gui.toolstation.heatershield.desc=一块简单的盾牌，高耐久度，高防御力。
+gui.toolstation.heatershield.desc=一面简单的盾牌，高耐久度，高防御力。
