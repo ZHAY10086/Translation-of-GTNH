@@ -10,7 +10,7 @@ navigation:
   position: -5001
 ---
 
-# 合金冶炼炉
+# 合金高炉
 
 <GameScene interactive={true} wrap="square" align="right" width="220" height="200">
   <ImportStructureLib controller="gregtech:gt.blockmachines:810" />
@@ -246,4 +246,4 @@ ABS 的每一侧都可以与其他机器共用墙壁，以节省机械方块、�
 
 ## 参考资料
 
-- [GTNH Wiki：合金冶炼炉](https://wiki.gtnewhorizons.com/wiki/Alloy_Blast_Smelter)
+- [GTNH Wiki：合金高炉](https://wiki.gtnewhorizons.com/wiki/Alloy_Blast_Smelter)

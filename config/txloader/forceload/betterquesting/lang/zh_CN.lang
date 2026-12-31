@@ -2795,7 +2795,7 @@ betterquesting.quest.6ENNFc4RS3u2sQFL5fnz1A.desc=快看，是最新最棒的力�
 
 # Quest: Tier 5 (IV)
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA1Q.name=§9§l第5阶段（IV）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA1Q.desc=IV阶段。你需要钨钢制造机器。推荐造访的行星和卫星：火星、火卫一和火卫二。%n%n记得将你的电动高炉线圈升级为钛铂钒线圈。%n%n你现在应该已经搞明白“如何玩GregTech”了。如果没有的话，去清理基地里面机器炸的坑吧……%n%n很多多方块结构都在这个阶段解锁。记得先准备一台合金冶炼炉，然后检查大批量加工任务页。%n%n[note]中文wiki IV阶段：  §1§n[url]https://gtnh.huijiwiki.com/p/79133[/url]§r[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA1Q.desc=IV阶段。你需要钨钢制造机器。推荐造访的行星和卫星：火星、火卫一和火卫二。%n%n记得将你的电动高炉线圈升级为钛铂钒线圈。%n%n你现在应该已经搞明白“如何玩GregTech”了。如果没有的话，去清理基地里面机器炸的坑吧……%n%n很多多方块结构都在这个阶段解锁。记得先准备一台合金高炉，然后检查大批量加工任务页。%n%n[note]中文wiki IV阶段：  §1§n[url]https://gtnh.huijiwiki.com/p/79133[/url]§r[/note]
 
 # Quest: On Your Way to Asteroids and Other Rocket Tier 3 DIMs
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA1w.name=§9§l踏上前往小行星带和其他3阶星球的征程
@@ -3135,7 +3135,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAL6Q.desc=处理的下一步，就是将�
 
 # Quest: Zirconium Ingots
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAL6g.name=§9§l锆锭
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAL6g.desc=只需要将四氯化锆溶液配合镁粉，放入电动高炉中进行煅烧，然后就大功告成了！%n%n锆在很多不同多方块机器中都有用到，例如你可能已经做过了的合金冶炼炉。它还可以用于制造浓缩棒，为你的核反应堆提供额外的提升。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAL6g.desc=只需要将四氯化锆溶液配合镁粉，放入电动高炉中进行煅烧，然后就大功告成了！%n%n锆在很多不同多方块机器中都有用到，例如你可能已经做过了的合金高炉。它还可以用于制造浓缩棒，为你的核反应堆提供额外的提升。
 
 # Quest: We Ain't Running a Farm!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAL6w.name=§9§l我们不是在经营农场！
@@ -3885,7 +3885,7 @@ betterquesting.quest.ydavD3O5QcKvxk2wIDtakw.desc=在获得一定量的§2海晶�
 
 # Quest: Prismatic Naquadah
 betterquesting.quest.zIDk7MniRMGE9u_1Slo2qg.name=§b§l海晶硅岩
-betterquesting.quest.zIDk7MniRMGE9u_1Slo2qg.desc=哇，一种新的金属？%n%n将你新制得的§2富集硅岩§r和§2海晶酸§r在§5§l合金冶炼炉§r中结合，你会发现形成了一种新型金属：§3海晶硅岩§r。%n%n[warn]这种极其坚固但又柔韧异常的材料，后续将会被用于多种不同的结构和材料之中。[/warn]
+betterquesting.quest.zIDk7MniRMGE9u_1Slo2qg.desc=哇，一种新的金属？%n%n将你新制得的§2富集硅岩§r和§2海晶酸§r在§5§l合金高炉§r中结合，你会发现形成了一种新型金属：§3海晶硅岩§r。%n%n[warn]这种极其坚固但又柔韧异常的材料，后续将会被用于多种不同的结构和材料之中。[/warn]
 
 
 ## Quest Line: Tier 8 - UV
@@ -4183,7 +4183,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKnQ.desc=你需要异氙来制造下一�
 
 # Quest: Optical SMDs
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMkA.name=§4§l§n光学贴片元件
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMkA.desc=你现在能制作光学贴片元件了！它们是UEV+电路板的必要元件。%n%n有些原材料要用合金冶炼炉制造，也许是时候再来几台了。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMkA.desc=你现在能制作光学贴片元件了！它们是UEV+电路板的必要元件。%n%n有些原材料要用合金高炉制造，也许是时候再来几台了。
 
 # Quest: Wait, PBI wasn't the last plastic?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMsQ.name=§4§l§n等等，PBI（聚苯并咪唑）不是最后一种塑料？
@@ -7254,7 +7254,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIFQ.desc=有了真空冷冻机之后，�
 
 # Quest: Playing With the Big Boys, Chemically
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJXQ.name=§6§l大男孩，咱们来玩玩化工吧
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJXQ.desc=该设施将为你处理稍后需要的某些化学配方。比如火箭燃料。 注意，只有达到配方所需化工厂等级才能运行相应配方。%n%n而且化工厂需要大量资源，开始采矿吧！ 某些配方需要催化剂，将它们放在催化剂仓内。 催化剂消耗耐久，包括看起来没有耐久的。%n%n[note]碳化硅可在搅拌机中获得，不一定需要合金冶炼炉。[/note]%n%n可用的固体外壳：（决定化工厂可运行的配方等级）%n1 强化青铜机械方块%n2 坚固钢机械方块%n3 强化铝机械方块%n4 洁净不锈钢机械方块%n5 加强钛机械方块%n6 强化钨钢机械方块%n7 强化劳伦姆合金机械方块%n8 强化博特姆合金机械方块%n%n可用的机械方块：（决定仓室/总线的等级上限）%nULV-UHV机械方块（UHV即可解锁所有仓室/总线）%n%n可用的管道方块：（从2并行，100%%催化剂消耗几率开始，每级管道方块提升+2并行，-20%%催化剂消耗几率）%n青铜%n钢%n钛%n钨钢%n%n从白铜线圈到永恒线圈，所有等级线圈都可用。每个等级提速+50%%，初始速度（白铜线圈）为50%%。%n%n[note]另外：使用觉醒龙素及以上等级的线圈+钨钢管道方块，不会消耗催化剂耐久。[/note]%n%n[note]中文wiki 埃克森美孚化工厂：  §1§n[url]https://gtnh.huijiwiki.com/p/182[/url]§r[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJXQ.desc=该设施将为你处理稍后需要的某些化学配方。比如火箭燃料。 注意，只有达到配方所需化工厂等级才能运行相应配方。%n%n而且化工厂需要大量资源，开始采矿吧！ 某些配方需要催化剂，将它们放在催化剂仓内。 催化剂消耗耐久，包括看起来没有耐久的。%n%n[note]碳化硅可在搅拌机中获得，不一定需要合金高炉。[/note]%n%n可用的固体外壳：（决定化工厂可运行的配方等级）%n1 强化青铜机械方块%n2 坚固钢机械方块%n3 强化铝机械方块%n4 洁净不锈钢机械方块%n5 加强钛机械方块%n6 强化钨钢机械方块%n7 强化劳伦姆合金机械方块%n8 强化博特姆合金机械方块%n%n可用的机械方块：（决定仓室/总线的等级上限）%nULV-UHV机械方块（UHV即可解锁所有仓室/总线）%n%n可用的管道方块：（从2并行，100%%催化剂消耗几率开始，每级管道方块提升+2并行，-20%%催化剂消耗几率）%n青铜%n钢%n钛%n钨钢%n%n从白铜线圈到永恒线圈，所有等级线圈都可用。每个等级提速+50%%，初始速度（白铜线圈）为50%%。%n%n[note]另外：使用觉醒龙素及以上等级的线圈+钨钢管道方块，不会消耗催化剂耐久。[/note]%n%n[note]中文wiki 埃克森美孚化工厂：  §1§n[url]https://gtnh.huijiwiki.com/p/182[/url]§r[/note]
 
 # Quest: Better Glass Upgrade, EV Glass
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_A.name=§8§l更好的玻璃，升级：EV玻璃
@@ -7643,7 +7643,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKxg.desc=这台多方块机器专用于�
 
 # Quest: I Want SOLIDS Not LIQUIDS!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKxw.name=§9§l我要固体，不要液体！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKxw.desc=当你的合金冶炼炉不适用时，就用它吧。这台机器也需要线圈。%n%n请注意，这是GT合金炉的多方块版本，而不是GT++合金冶炼炉的固体版本。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKxw.desc=当你的合金高炉不适用时，就用它吧。这台机器也需要线圈。%n%n请注意，这是GT合金炉的多方块版本，而不是GT++合金高炉的固体版本。
 
 # Quest: Steamy Mincer
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKzA.name=§c§l蒸汽动力绞肉机
@@ -7651,7 +7651,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKzA.desc=它是你值得信赖的蒸汽�
 
 # Quest: MABS
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAM1Q.name=§2§l§n巨型合金冶炼炉
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAM1Q.desc=巨型多方块机器和GT++的邪恶结合一定是一些疯子的杰作。它是一台至多256并行的终极合金冶炼炉。使用更高级的线圈和玻璃同样会提升处理速度并降低能量消耗。%n%n玻璃的等级限制了能源仓和配方的等级。和其他多方块机器一样,UEV玻璃可以解锁所有等级，使用激光仓需要UV玻璃。%n%n玻璃等级决定配方等级，例如UHV等级配方需要UHV级别的玻璃。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAM1Q.desc=巨型多方块机器和GT++的邪恶结合一定是一些疯子的杰作。它是一台至多256并行的终极冶金炉。使用更高级的线圈和玻璃同样会提升处理速度并降低能量消耗。%n%n玻璃的等级限制了能源仓和配方的等级。和其他多方块机器一样,UEV玻璃可以解锁所有等级，使用激光仓需要UV玻璃。%n%n玻璃等级决定配方等级，例如UHV等级配方需要UHV级别的玻璃。
 
 # Quest: Another Chemical Multiblock?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMig.name=§d§l另一台多方块化学反应釜？
@@ -7675,7 +7675,7 @@ betterquesting.quest.Plg8vg0gS9Ks2Ddc5sIVOg.desc=你在蒸汽时代是怎么压�
 
 # Quest: Insane Voltage Multiblocks
 betterquesting.quest.RFgYQ7LAQD-p1gHMaeg5Sg.name=§9§lIV阶段的多方块机器
-betterquesting.quest.RFgYQ7LAQD-p1gHMaeg5Sg.desc=当你到达IV机械国度，你可以组装更多的多方块机器并加速你的自动化！%n%n从IV阶段开始，大多数多方块机器都需要特殊的合金，其中有些需要像你之前用过的金属一样（在熔炉或者电动高炉中）冶炼，但也有些合金必须在合金冶炼炉中制成流体，然后需要固化。%n%n需要合金冶炼炉的多方块机器在更后面。为了解锁它们的任务，你需要首先合成合金冶炼炉。然而，有许多机器不需要合金冶炼炉，只需要对应的IV单方块机器以及一些其他资源就能制作。%n%n都在这里了……但如果你仔细查看NEI,也许还能找到更多。祝你好运！
+betterquesting.quest.RFgYQ7LAQD-p1gHMaeg5Sg.desc=当你到达IV机械国度，你可以组装更多的多方块机器并加速你的自动化！%n%n从IV阶段开始，大多数多方块机器都需要特殊的合金，其中有些需要像你之前用过的金属一样（在熔炉或者电动高炉中）冶炼，但也有些合金必须在合金高炉中制成流体，然后需要固化。%n%n需要合金高炉的多方块机器在更后面。为了解锁它们的任务，你需要首先合成合金高炉。然而，有许多机器不需要合金高炉，只需要对应的IV单方块机器以及一些其他资源就能制作。%n%n都在这里了……但如果你仔细查看NEI,也许还能找到更多。祝你好运！
 
 # Quest: L.A.T.E.X. Cable Coater
 betterquesting.quest.RV7RYWwgRSaI4oNfhfZljw.name=§5§lL.A.T.E.X.包线机
@@ -8240,7 +8240,7 @@ betterquesting.quest.D0JaazeIQ8qctaMx9xTqEw.desc=在这部分，你可以在发�
 
 # Quest: Runite Plasma - The Mk2 Conclusion
 betterquesting.quest.DPl-UUZfTAa-ezdD_m8Huw.name=虚恩等离子体 - MK-II之末
-betterquesting.quest.DPl-UUZfTAa-ezdD_m8Huw.desc=要完成这条聚变产线，你需要用一种特殊的材料，也是GT++的材料：泰坦精钢，来激发你的星体钛等离子体。泰坦精钢可是耗电大头，这也是为什么只需要2L这么低的输入量，你也不得不将一台冶炼泰坦精钢的合金冶炼炉贡献给一台聚变虚恩等离子体的MK2反应堆。如果你想扩大这条产线的规模，最佳方案就是建造一台巨型合金冶炼炉，并利用电动高炉的线圈来节省一些电力消耗，进而提高发电产线效率。%n%n虚恩等离子体有着350M的热值，也就可以很好地运行在三元金属巨型涡轮而没有惩罚，但锡等离子体由于其热值不及虚恩等离子体的一半，在相同的涡轮配置下会有74.5%%的惩罚。如果你想大规模扩大等离子发电量，可以选择MK2聚变产线，但MK3聚变产线可能是个更好的选择。%n%n0.144:1的反应堆比例也同样适用于这步。
+betterquesting.quest.DPl-UUZfTAa-ezdD_m8Huw.desc=要完成这条聚变产线，你需要用一种特殊的材料，也是GT++的材料：泰坦精钢，来激发你的星体钛等离子体。泰坦精钢可是耗电大头，这也是为什么只需要2L这么低的输入量，你也不得不将一台冶炼泰坦精钢的合金高炉贡献给一台聚变虚恩等离子体的MK2反应堆。如果你想扩大这条产线的规模，最佳方案就是建造一台巨型合金冶炼炉，并利用电动高炉的线圈来节省一些电力消耗，进而提高发电产线效率。%n%n虚恩等离子体有着350M的热值，也就可以很好地运行在三元金属巨型涡轮而没有惩罚，但锡等离子体由于其热值不及虚恩等离子体的一半，在相同的涡轮配置下会有74.5%%的惩罚。如果你想大规模扩大等离子发电量，可以选择MK2聚变产线，但MK3聚变产线可能是个更好的选择。%n%n0.144:1的反应堆比例也同样适用于这步。
 
 # Quest: I'll teach you... how to Praise the Sun!
 betterquesting.quest.Hn_igsosSbKsnATeYgvPgw.name=§9§l我来教你……怎么赞美太阳！
@@ -8308,7 +8308,7 @@ betterquesting.quest.pLCgOVmqTUCudSXZusnceg.desc=这是我和你提过的那个�
 
 # Quest: Force Plasma - The Mk1 Ending
 betterquesting.quest.tSCw6KSbR8a4TCNWlrmkYQ.name=力量等离子体 - MK-I结束
-betterquesting.quest.tSCw6KSbR8a4TCNWlrmkYQ.desc=得到之前的两种等离子体后，即刻把他们聚变成新的东西——氖等离子体。直接用的话，没准你会做出来Neon（霓虹灯/氖气）！当然更多还是用来生产后面更有用的材料，多留意一下。%n%n然而氖不是MK1最后一个需要做的等离子体。你需要在适当的阶段搞定三种等离子体的生产，和一个非等离子材料，才能开始最后的步骤得到最终想要的发电用的等离子体。 那个非等离子体材料是奥金，你之前可能已经用过了。这一步你最好用合金冶炼炉来实现自动化，并附带稳定的钍-232供应。%n%n翻合成表时你大概会发现制作1000L力量等离子体只需要144L氖等离子体，后面系列任务的最终目标产出步骤也是这个数量关系，而且都是一系列聚变配方的瓶颈步骤。一台力量等离子体聚变需要0.144台氖等离子体聚变，或者说，一台聚变生产氖能供约7台生产力量等离子（准确说是6.944……台）。%n%nMK1部分的核聚变产链到力量等离子体为止，这是拥有每桶150M EU燃料值的等离子体，它在使用无尽催化剂转子的特大等离子涡轮中的效率惩罚为53.5%%，而氦等离子同情况下的效率惩罚为86.1%%。可能ZPM阶段你还不需要这些，但这些将会是你未来发展的奠基石。
+betterquesting.quest.tSCw6KSbR8a4TCNWlrmkYQ.desc=得到之前的两种等离子体后，即刻把他们聚变成新的东西——氖等离子体。直接用的话，没准你会做出来Neon（霓虹灯/氖气）！当然更多还是用来生产后面更有用的材料，多留意一下。%n%n然而氖不是MK1最后一个需要做的等离子体。你需要在适当的阶段搞定三种等离子体的生产，和一个非等离子材料，才能开始最后的步骤得到最终想要的发电用的等离子体。 那个非等离子体材料是奥金，你之前可能已经用过了。这一步你最好用合金高炉来实现自动化，并附带稳定的钍-232供应。%n%n翻合成表时你大概会发现制作1000L力量等离子体只需要144L氖等离子体，后面系列任务的最终目标产出步骤也是这个数量关系，而且都是一系列聚变配方的瓶颈步骤。一台力量等离子体聚变需要0.144台氖等离子体聚变，或者说，一台聚变生产氖能供约7台生产力量等离子（准确说是6.944……台）。%n%nMK1部分的核聚变产链到力量等离子体为止，这是拥有每桶150M EU燃料值的等离子体，它在使用无尽催化剂转子的特大等离子涡轮中的效率惩罚为53.5%%，而氦等离子同情况下的效率惩罚为86.1%%。可能ZPM阶段你还不需要这些，但这些将会是你未来发展的奠基石。
 
 # Quest: Well, It Doesn't Produce Any Pollution...
 betterquesting.quest.xCs-hKv-SV23LlvnYVroZA.name=§8§l至少，它不会产生任何污染……
@@ -9613,7 +9613,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKhg.desc=将煤焦油和硫酸混合以�
 
 # Quest: Serious Upgrades
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKhw.name=§9§l重大升级
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKhw.desc=如果你觉得“嘿，这个紫色的东西还不错，为什么不做绿色的呢？”好吧，首先，你可能需要专业协助。其次，你需要进入ZPM阶段才能制造所需的机械方块，完毕。一台ZPM的合金冶炼炉是制作部件必不可少的机器，所以等你制造出ZPM能源仓再来吧。%n%n你可能可以自行解决大部分问题，但请记住，某些材料需要在合金冶炼炉中才能制成，固化，打粉，然后作为另一配方的原料重新投入合金冶炼炉中。比如：路菲恩化合物需要的哈斯特洛依合金-N，以及铼和镝。铼是由非标合金冶炼炉配方制出的，而镝需要稀土（III）或前往废土世界才能制得。你还需要稀土（II）或稀土（III）中的镱或者再次前往废土世界。[warn]废土世界矿脉可能非常难找，因为它非常稀有。[/warn]你也可以试试通过GT++的研磨机和浮选槽从铁铝榴石矿石中提取镱。%n%n玩得开心！%n%n[note]几乎可以肯定，你将需要的比任务要求的多，但一如既往，确切的数量取决于你的仓室/总线数量。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKhw.desc=如果你觉得“嘿，这个紫色的东西还不错，为什么不做绿色的呢？”好吧，首先，你可能需要专业协助。其次，你需要进入ZPM阶段才能制造所需的机械方块，完毕。一台ZPM的合金高炉是制作部件必不可少的机器，所以等你制造出ZPM能源仓再来吧。%n%n你可能可以自行解决大部分问题，但请记住，某些材料需要在合金高炉中才能制成，固化，打粉，然后作为另一配方的原料重新投入合金高炉中。比如：路菲恩化合物需要的哈斯特洛依合金-N，以及铼和镝。铼是由非标合金高炉配方制出的，而镝需要稀土（III）或前往废土世界才能制得。你还需要稀土（II）或稀土（III）中的镱或者再次前往废土世界。[warn]废土世界矿脉可能非常难找，因为它非常稀有。[/warn]你也可以试试通过GT++的研磨机和浮选槽从铁铝榴石矿石中提取镱。%n%n玩得开心！%n%n[note]几乎可以肯定，你将需要的比任务要求的多，但一如既往，确切的数量取决于你的仓室/总线数量。[/note]
 
 # Quest: Tier 7 Control Computer
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKjg.name=7阶火箭控制电脑
@@ -14725,7 +14725,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFZg.desc=核心调制台需要经验等�
 
 # Quest: Mallard Rust Smelly
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFiA.name=§9§l炖屎炉
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFiA.desc=……其实学名叫合金冶炼炉。嗯，这名字科学多了。这台多方块机器可以生产更高级的合金，用于制作更先进的多方块机器，还能满足你的焊料需求。这台机器会直接将原料熔炼成液体。它甚至可以更快地熔化钨之类的金属！——至少在你的电动高炉有更好的线圈之前是这样的。%n%n[note]现在你解锁的大部分多方块机器都是可选的，但它们相较于你现有的单方块机器有大幅增强。它们不仅处理速度更快，还具备一些高级功能，比如无需单元即可电解化合物，或是集多种模头于一身。它们还自带超净间环境。[/note]%n%n[note]译者注：标题原文是Mallard Rust Smelly（直译为“野鸭生锈臭臭”），是合金冶炼炉（Alloy Blast Smelter）的英文谐音。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFiA.desc=……其实学名叫合金高炉。嗯，这名字科学多了。这台多方块机器可以生产更高级的合金，用于制作更先进的多方块机器，还能满足你的焊料需求。这台机器会直接将原料熔炼成液体。它甚至可以更快地熔化钨之类的金属！——至少在你的电动高炉有更好的线圈之前是这样的。%n%n[note]现在你解锁的大部分多方块机器都是可选的，但它们相较于你现有的单方块机器有大幅增强。它们不仅处理速度更快，还具备一些高级功能，比如无需单元即可电解化合物，或是集多种模头于一身。它们还自带超净间环境。[/note]%n%n[note]译者注：标题原文是Mallard Rust Smelly（直译为“野鸭生锈臭臭”），是合金高炉（Alloy Blast Smelter）的英文谐音。[/note]
 
 # Quest: Shake That Booty...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFjA.name=§5§l摇起来……
@@ -14905,7 +14905,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMEg.desc=精密组装机有两种模式�
 
 # Quest: Industrial Coke Oven
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMOQ.name=§8§l工业焦炉
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMOQ.desc=你为EV阶段所做的努力可能会将你推向GT++多方块机器，虽然由于制造大多数GT++多方块机器的特殊合金都需要在合金冶炼炉（IV阶段）内合成，即大部分GT++多方块都需要到IV阶段以后才可以建造，但是§5§l工业焦炉§r（ICO）不需要！%n%n那么它能做什么呢？顾名思义，它就是一台非常非常快的焦炉。事实上它的速度可以顶得上几十台热解炉，而且它其实也继承了热解炉的合成表，所以你仍然可以从中获取额外流体，如木炭副产，同时又能大大提高处理速度。需要注意的是，这台多方块机器需要钛和少量钨。未加工的铂可从镍矿或者陨铁矿中获得。你可以在处理末地石粉、末影黏浆或月尘的过程中获得不少钨。%n%n在EV阶段你只能使用隔热焦炉机械方块，其可以提供§616x§r并行。当你在IV阶段解锁了高速钢-S后就可以换成绝热焦炉机械方块，它可以将机器升级到§632x§r并行。%n%n你还可以额外添加至多15片结构来增加它的并行数，隔热焦炉机械方块每片提供§68x§r并行，绝热焦炉机械方块每片提供§616x§r并行%n%n[note]目前阶段，线圈方块等级不会影响机器性能，不过当你升级到无尽线圈后，你将可以使用多A能源仓，升级到永恒线圈后将不再限制机器的片数。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMOQ.desc=你为EV阶段所做的努力可能会将你推向GT++多方块机器，虽然由于制造大多数GT++多方块机器的特殊合金都需要在合金高炉（IV阶段）内合成，即大部分GT++多方块都需要到IV阶段以后才可以建造，但是§5§l工业焦炉§r（ICO）不需要！%n%n那么它能做什么呢？顾名思义，它就是一台非常非常快的焦炉。事实上它的速度可以顶得上几十台热解炉，而且它其实也继承了热解炉的合成表，所以你仍然可以从中获取额外流体，如木炭副产，同时又能大大提高处理速度。需要注意的是，这台多方块机器需要钛和少量钨。未加工的铂可从镍矿或者陨铁矿中获得。你可以在处理末地石粉、末影黏浆或月尘的过程中获得不少钨。%n%n在EV阶段你只能使用隔热焦炉机械方块，其可以提供§616x§r并行。当你在IV阶段解锁了高速钢-S后就可以换成绝热焦炉机械方块，它可以将机器升级到§632x§r并行。%n%n你还可以额外添加至多15片结构来增加它的并行数，隔热焦炉机械方块每片提供§68x§r并行，绝热焦炉机械方块每片提供§616x§r并行%n%n[note]目前阶段，线圈方块等级不会影响机器性能，不过当你升级到无尽线圈后，你将可以使用多A能源仓，升级到永恒线圈后将不再限制机器的片数。[/note]
 
 # Quest: Bet On The Distillus
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMQQ.name=§9§l赌上蒸馏
