@@ -939,7 +939,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAcw.desc=就像物品节点一样，液�
 
 # Quest: Alloy Smelter
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAdA.name=§2§l合金炉
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAdA.desc=将你的蒸汽合金炉升级到LV，或者考虑换用大型蒸汽合金炉。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAdA.desc=将你的蒸汽合金炉升级到LV，或者考虑换用蒸汽熔合机。
 
 # Quest: Gotta Catch 'em All
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAdQ.name=§2§l目标是宝〇梦大师
@@ -3332,7 +3332,7 @@ betterquesting.quest.8zpQos1hR1CbwmWldvxSpg.desc=加热下界合金碎片是个�
 
 # Quest: Netherite Materials
 betterquesting.quest.9dt9i3MYRa-NB6KROtAYFA.name=§d§l下界合金材料
-betterquesting.quest.9dt9i3MYRa-NB6KROtAYFA.desc=完成下界合金产线并成功搭建了Mk-I聚变反应堆后，你终于可以获取§5§l硼等离子体§r了。它是各种§4§l下界合金材料§r所需的原料。%n%n这些材料在接下来的游戏中非常重要，并且会被广泛用于各种物品和材料。因此，在你继续推进进度时，升级产线的电力分配和所用配方非常重要。%n%n[note]在产线升级方面，UHV级电力和量子操纵者是最重要的里程碑。[/note]
+betterquesting.quest.9dt9i3MYRa-NB6KROtAYFA.desc=完成下界合金产线并成功搭建了Mk-I聚变反应堆后，你终于可以获取§5§l硼等离子体§r了。它是各种§4§l下界合金材料§r所需的原料。%n%n这些材料在接下来的游戏中非常重要，并且会被广泛用于各种物品和材料。因此，在你继续推进进度时，升级产线的电力分配和所用配方非常重要。%n%n[note]在产线升级方面，UHV级电力和量子场重组仪是最重要的里程碑。[/note]
 
 # Quest: Automated Mining
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAyQ.name=§d§l自动挖掘
@@ -3444,11 +3444,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKKg.desc=既然你终于获得了制造�
 
 # Quest: Fetching Tellurium
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKKw.name=§d§l获取碲
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKKw.desc=碲有以下几种获取方式：%n%n1）用电动高炉处理粉碎的铅矿石可获得2个碲粒；%n2）用最强的酸处理稀土获取稀土（III），分离出的硫碲金锗矿可以产出碲；%n3）进入废土世界；%n4）等你有了虚空采矿场，可以将其布置在主世界以获取碲。%n5）通过艾萨研磨机、工业浮选机和真空干燥炉处理铂矿石。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKKw.desc=碲有以下几种获取方式：%n%n1）用电动高炉处理粉碎的铅矿石可获得2个碲粒；%n2）用最强的酸处理稀土获取稀土（III），分离出的硫碲金锗矿可以产出碲；%n3）进入废土世界；%n4）等你有了虚空采矿场，可以将其布置在主世界以获取碲。%n5）通过艾萨磨机、浮选槽调节器和真空干燥炉处理铂矿石。
 
 # Quest: Fetching Cubic Zirconia
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKLA.name=§d§l获取立方氧化锆
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKLA.desc=将锆和氧化钇在电动高炉内结合可获得立方氧化锆。幸运的是你只需要粉末。%n%n获得锆的方法有：%n1）罗斯128b上的红锆石矿石%n2）筛选锡石、锡、或钛铁（要是你讨厌罗斯的话）%n%n氧气很容易就能获得，但是钇就不那么简单了。你有多种选择：%n1）将稀土处理成稀土（I）（查阅MV的任务）%n2）使用更强的酸将稀土处理成稀土（II），然后从分离出的钇矿粉中获得%n3）在你拥有了T6火箭以后，就可以在海卫一直接挖到纯钇矿石，简单得令人尖叫！%n4）在ZPM阶段，可以尝试前往废土世界以获取一些奇怪的GT++矿石，其中的一些矿石中含有钇（随机矿石的世界生成，泰裤辣！）%n5）通过艾萨研磨机、工业浮选机和真空干燥炉处理铁铝榴石矿石%n%n你§o可以§r通过红石或者陨石获得稀土，但你也能直接从独居石或者其他矿石的副产物中获得。希望你没把它们扔了？
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKLA.desc=将锆和氧化钇在电动高炉内结合可获得立方氧化锆。幸运的是你只需要粉末。%n%n获得锆的方法有：%n1）罗斯128b上的红锆石矿石%n2）筛选锡石、锡、或钛铁（要是你讨厌罗斯的话）%n%n氧气很容易就能获得，但是钇就不那么简单了。你有多种选择：%n1）将稀土处理成稀土（I）（查阅MV的任务）%n2）使用更强的酸将稀土处理成稀土（II），然后从分离出的钇矿粉中获得%n3）在你拥有了T6火箭以后，就可以在海卫一直接挖到纯钇矿石，简单得令人尖叫！%n4）在ZPM阶段，可以尝试前往废土世界以获取一些奇怪的GT++矿石，其中的一些矿石中含有钇（随机矿石的世界生成，泰裤辣！）%n5）通过艾萨磨机、浮选槽调节器和真空干燥炉处理铁铝榴石矿石%n%n你§o可以§r通过红石或者陨石获得稀土，但你也能直接从独居石或者其他矿石的副产物中获得。希望你没把它们扔了？
 
 # Quest: Fetching Prasiolite
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKLQ.name=§d§l获取堇云石
@@ -3592,11 +3592,11 @@ betterquesting.quest.SmLW-ht6TrKSmAUDyDoNqg.desc=下界合金碎片是你下界�
 
 # Quest: Netherrack Froth
 betterquesting.quest.WNC6mX67QGG5gpjX0YkvDw.name=§d§l下界岩泡沫
-betterquesting.quest.WNC6mX67QGG5gpjX0YkvDw.desc=将研磨产物与邪恶原油在§5§l浮选机§r中混合，你就可以得到§4下界岩泡沫§r。%n%n[note]你可能需要保证它的稳定供应。[/note]
+betterquesting.quest.WNC6mX67QGG5gpjX0YkvDw.desc=将研磨产物与邪恶原油在§5§l浮选槽§r中混合，你就可以得到§4下界岩泡沫§r。%n%n[note]你可能需要保证它的稳定供应。[/note]
 
 # Quest: Netherrack Milling
 betterquesting.quest.XDZFjGB9RlWlrW0mHFoL0g.name=§d§l粉碎下界岩
-betterquesting.quest.XDZFjGB9RlWlrW0mHFoL0g.desc=随着下界合金线到来的是第一处你必须用到§5§l艾萨研磨机§r的地方。你需要用它制作§4研磨下界岩§r。你会用到很多研磨下界岩，所以应当时刻注意维持你的下界岩和研磨球产出。%n%n下界岩的最佳生产方式是在碎石机里使用荧石粉，或者压缩下界岩粉（你可能在挖矿时搞到了一大堆）。%n%n研磨球的生产有两个选项：%n%n§2§l-皂石->§r§2更便宜，但只有铝的50%%效率%n§3§l-铝->§r§3更贵，但比皂石有效两倍
+betterquesting.quest.XDZFjGB9RlWlrW0mHFoL0g.desc=随着下界合金线到来的是第一处你必须用到§5§l艾萨磨机§r的地方。你需要用它制作§4研磨下界岩§r。你会用到很多研磨下界岩，所以应当时刻注意维持你的下界岩和研磨球产出。%n%n下界岩的最佳生产方式是在碎石机里使用荧石粉，或者压缩下界岩粉（你可能在挖矿时搞到了一大堆）。%n%n研磨球的生产有两个选项：%n%n§2§l-皂石->§r§2更便宜，但只有铝的50%%效率%n§3§l-铝->§r§3更贵，但比皂石有效两倍
 
 # Quest: Poor Nether Waste
 betterquesting.quest.afDCORKvSI-Vk_Mh2-rnZw.name=§d§l贫瘠下界废水
@@ -4030,7 +4030,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKmw.desc=如果你在NEI中查询如何�
 
 # Quest: Kevlar
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAM0g.name=§2§l§n凯芙拉
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAM0g.desc=凯芙拉可以用于部分高阶材料合成。虽然凯芙拉产线又长又繁琐，但你现在应该已经掌握NEI的使用方法了，对吧？%n%n[note]提示：如果不想做这条52步长的产线，你或许可以看看凯芙拉蜂。如果你的科技等级足够高的话（UMV+），量子操纵者的配方也可以帮你跳过这一切。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAM0g.desc=凯芙拉可以用于部分高阶材料合成。虽然凯芙拉产线又长又繁琐，但你现在应该已经掌握NEI的使用方法了，对吧？%n%n[note]提示：如果不想做这条52步长的产线，你或许可以看看凯芙拉蜂。如果你的科技等级足够高的话（UMV+），量子场重组仪的配方也可以帮你跳过这一切。[/note]
 
 # Quest: Space Elevator
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAM0w.name=§2§l§n太空电梯
@@ -4408,7 +4408,7 @@ betterquesting.quest.s6BLu9oMS86AXyR1FQ1imA.desc=UEV超导，又一个无尽的�
 
 # Quest: UEV Field Generator
 betterquesting.quest.uUtOQgjtTCS5AWZPWG0qUQ.name=§5§l§nUEV力场发生器
-betterquesting.quest.uUtOQgjtTCS5AWZPWG0qUQ.desc=价格不菲但物有所值。这些能让你制造出像量子操纵者和铸造塔这样强大的机器。
+betterquesting.quest.uUtOQgjtTCS5AWZPWG0qUQ.desc=价格不菲但物有所值。这些能让你制造出像量子场重组仪和铸造塔这样强大的机器。
 
 # Quest: Infinity Breastplate
 betterquesting.quest.y-pBsDI2QGS3B9sGG0Pqsg.name=§5§l§n无尽胸甲
@@ -4585,7 +4585,7 @@ betterquesting.quest.nghPgh6-TuSKXUlzGXGrpw.desc=更好的太空电梯模块需�
 
 # Quest: Spacetime Splitting
 betterquesting.quest.pW_B3nmQTxy87apiA9DyMA.name=§9§l§n时空分离
-betterquesting.quest.pW_B3nmQTxy87apiA9DyMA.desc=时空……被分离开了？？？我们生活的世界真是疯狂。%n%n在后续的游戏进程中，制造各种物品都会大量用到这两种流体，所以务必搭建好足够的生产线来满足需求。不过好消息是，目前阶段只需要少量生产就够了。%n%n你最终能够通过超维度等离子锻炉和量子操纵者的配方来大幅加快生产速度，但就目前而言，离心中枢完全能够胜任生产任务。%n%n[note]除了作为合成材料以外，它们还可以用来加速硅岩反应堆、半稳定反物质稳定序列器和真空冷冻机。[/note]%n%n[note]在拥有UMV级能源仓之前制作这些流体时，可以使用高功率的 UIV 激光仓来超频离心中枢。%n%n重模式会消耗大量能量。[/note]
+betterquesting.quest.pW_B3nmQTxy87apiA9DyMA.desc=时空……被分离开了？？？我们生活的世界真是疯狂。%n%n在后续的游戏进程中，制造各种物品都会大量用到这两种流体，所以务必搭建好足够的生产线来满足需求。不过好消息是，目前阶段只需要少量生产就够了。%n%n你最终能够通过超维度等离子锻炉和量子场重组仪的配方来大幅加快生产速度，但就目前而言，离心中枢完全能够胜任生产任务。%n%n[note]除了作为合成材料以外，它们还可以用来加速硅岩反应堆、半稳定反物质稳定序列器和真空冷冻机。[/note]%n%n[note]在拥有UMV级能源仓之前制作这些流体时，可以使用高功率的 UIV 激光仓来超频离心中枢。%n%n重模式会消耗大量能量。[/note]
 
 # Quest: Your First SpaceTime
 betterquesting.quest.q5Gvvfe5Tm2gxZfi7VIgpg.name=§9§l§n你的第一块时空
@@ -4678,7 +4678,7 @@ betterquesting.quest.MiGXZ65sRwiAdpsCrVB0Eg.desc=这个坏小子可以同时支�
 
 # Quest: Stars, So Many Stars
 betterquesting.quest.QO1gudFvTtKgWe9942dW3Q.name=§c§l§n星星，好多星星
-betterquesting.quest.QO1gudFvTtKgWe9942dW3Q.desc=永恒线圈？是时候去获取第三个星门奖杯了。%n你知道的，你提供两个星门的材料，就能得到你的奖杯。就是这么简单。%n%n[note]我们的穿越时间之旅继续向前，进入UMV，也称为超维度等离子锻炉时代。%n%n令人惊讶的是，现在仍然是2022年，但自我们上一站到达UEV时代以来，已经发生了巨大的变化。超维度等离子锻炉已经实装，包括海珀珍和永恒线圈，UMV的机器零件因此也可以制作了。无线能源现在也存在了，包括青金元那种和常规仓室那种，AE2FC也加入了整合包，允许直接使用流体合成（意味着不再需要容量瓶搬运）。%n发电的情况自UEV时代以来没有太大变化，除了戴森云更加bug了，可以提供免费的无限电力（滥用这点会被贴上滥用bug的标签）。%n其他一些新的有用的东西是巨型合金冶炼炉、集成矿石处理厂、太空电梯、UIV和UMV小机器、极限工业温室、工业屠宰场、工业蜂箱和巨蜂箱、YOT储罐、存储输入总线、数据库链和龙研聚合装置。%n星门的成本现在已经飙升得比以往任何时候都高，标志着GT:NH终极目标的新阶段，扩张的阶段。%n%n这次领先的§aGDCloud§r团队被§aNeo Caelestia§r团队挑战，他们以惊人的速度进步，越来越接近成为第一个到达星门的人，但最终还是没能完全赶上，因此§aGDCloud§r团队再次在§a2022年11月19日§r第一个征服了挑战。%n%nP.S. 你知道该怎么做，对吧？这是清单：%n-PCB工厂、部件装配线、进阶装配线、超维度等离子搅拌机、和谐之眼、量子操纵者%n-多安无线仓%n-低于1t的超频、批处理、多方块机器内置的溢出保护%n-ME请求器、存储输入仓、样板输入总线%n%nP.P.S. 混沌电容库？那是什么？[/note]
+betterquesting.quest.QO1gudFvTtKgWe9942dW3Q.desc=永恒线圈？是时候去获取第三个星门奖杯了。%n你知道的，你提供两个星门的材料，就能得到你的奖杯。就是这么简单。%n%n[note]我们的穿越时间之旅继续向前，进入UMV，也称为超维度等离子锻炉时代。%n%n令人惊讶的是，现在仍然是2022年，但自我们上一站到达UEV时代以来，已经发生了巨大的变化。超维度等离子锻炉已经实装，包括海珀珍和永恒线圈，UMV的机器零件因此也可以制作了。无线能源现在也存在了，包括青金元那种和常规仓室那种，AE2FC也加入了整合包，允许直接使用流体合成（意味着不再需要容量瓶搬运）。%n发电的情况自UEV时代以来没有太大变化，除了戴森云更加bug了，可以提供免费的无限电力（滥用这点会被贴上滥用bug的标签）。%n其他一些新的有用的东西是巨型合金冶炼炉、集成矿石处理厂、太空电梯、UIV和UMV小机器、极限工业温室、工业屠宰场、工业蜂箱和巨蜂箱、YOT储罐、存储输入总线、数据库链和龙研聚合装置。%n星门的成本现在已经飙升得比以往任何时候都高，标志着GT:NH终极目标的新阶段，扩张的阶段。%n%n这次领先的§aGDCloud§r团队被§aNeo Caelestia§r团队挑战，他们以惊人的速度进步，越来越接近成为第一个到达星门的人，但最终还是没能完全赶上，因此§aGDCloud§r团队再次在§a2022年11月19日§r第一个征服了挑战。%n%nP.S. 你知道该怎么做，对吧？这是清单：%n-PCB工厂、部件装配线、进阶装配线、超维度等离子搅拌机、和谐之眼、量子场重组仪%n-多安无线仓%n-低于1t的超频、批处理、多方块机器内置的溢出保护%n-ME请求器、存储输入仓、样板输入总线%n%nP.P.S. 混沌电容库？那是什么？[/note]
 
 # Quest: A Second Ring has Hit the Godforge
 betterquesting.quest.Qjg1J4kuS-6937dCEUqHUw.name=§c§l§n神锻已达第二环
@@ -4769,8 +4769,8 @@ betterquesting.quest.teFEMExsSEWHYV79M8gpHw.name=§c§l§n精致组件
 betterquesting.quest.teFEMExsSEWHYV79M8gpHw.desc=强化组件对和谐之眼的提升终究有限。想要组装其更强力的部件，还需要一次升级。%n%n将黑矮星物质融入其结构后，精致组件便能在更剧烈的时空扭曲中保持稳定。
 
 # Quest: Tier 4 QFT Catalysts
-betterquesting.quest.u-2IsyxKTLiZuTY417qWKw.name=§c§l§nT4量子操纵者催化剂
-betterquesting.quest.u-2IsyxKTLiZuTY417qWKw.desc=现在有了调律源金，你终于可以制作用于你的T4量子操纵者的催化剂了。%n%n[note]这些东西非常的贵。在批发这些东西之前，你可能会想看看超维度等离子锻炉的维度收敛，还有更快地制造亚稳态鿫的方法。[/note]
+betterquesting.quest.u-2IsyxKTLiZuTY417qWKw.name=§c§l§nT4量子场重组仪催化剂
+betterquesting.quest.u-2IsyxKTLiZuTY417qWKw.desc=现在有了调律源金，你终于可以制作用于你的T4量子场重组仪的催化剂了。%n%n[note]这些东西非常的贵。在批发这些东西之前，你可能会想看看超维度等离子锻炉的维度收敛，还有更快地制造亚稳态鿫的方法。[/note]
 
 # Quest: Raw Stellar Plasma
 betterquesting.quest.uXczmEsfT2uRCSnx8Vm4RQ.name=§c§l§n原始恒星等离子体
@@ -4778,7 +4778,7 @@ betterquesting.quest.uXczmEsfT2uRCSnx8Vm4RQ.desc=原始恒星等离子体由任�
 
 # Quest: Are you Ready?
 betterquesting.quest.v5GltE2BTW-Me_rEqy5uFg.name=§c§l§n你准备好了吗？
-betterquesting.quest.v5GltE2BTW-Me_rEqy5uFg.desc=从现在开始，你将被极其缓慢的处理配方折磨。%n%n考虑完成你的量子操纵者集群，升级或更换你的旧基建，以此来拯救岌岌可危的TPS。%n%n你绝对应该升级你的发电和基础设施，以处理数百万个配方。%n%n和谐之眼在能够盈余电力之前，将消耗你的大部分电力。%n%n愿Colen垂怜于你的灵魂。%n%n[note]欢迎来到休息室，请不要在机器上跳来跳去。[/note]
+betterquesting.quest.v5GltE2BTW-Me_rEqy5uFg.desc=从现在开始，你将被极其缓慢的处理配方折磨。%n%n考虑完成你的量子场重组仪集群，升级或更换你的旧基建，以此来拯救岌岌可危的TPS。%n%n你绝对应该升级你的发电和基础设施，以处理数百万个配方。%n%n和谐之眼在能够盈余电力之前，将消耗你的大部分电力。%n%n愿Colen垂怜于你的灵魂。%n%n[note]欢迎来到休息室，请不要在机器上跳来跳去。[/note]
 
 # Quest: T5: Superb
 betterquesting.quest.va9yzhTSSUWxgareXVIaXQ.name=§c§l§nT5：卓越
@@ -4786,7 +4786,7 @@ betterquesting.quest.va9yzhTSSUWxgareXVIaXQ.desc=§a卓越§r时空压缩场发�
 
 # Quest: Eternity
 betterquesting.quest.wGq5FvuuROyyMPbT_SkMYg.name=§c§l§n永恒
-betterquesting.quest.wGq5FvuuROyyMPbT_SkMYg.desc=请务必考虑使用它来改进磁流体约束恒星物质的生产。你还需要它来制造蓝框熔岩部件。%n%n这个生产循环的敲门砖是随机产生且昂贵的。为了一个催化剂和头5次摇奖机会，你总共需要20,736L宇宙素。%n%n量子操纵者的配方每次尝试有25%%的几率生产永恒。你也许应该用等离子体来开启量子操纵者的聚焦模式，并聚焦生产永恒。%n%n[note]你知道量子操纵者有流体模式吗？它可以用来提取熔融调律源金。只要用§a螺丝刀§r右击控制器就可以了.[/note]%n%n[note]用永恒块建造一个完整的信标可能有点奢侈，你觉得呢?[/note]
+betterquesting.quest.wGq5FvuuROyyMPbT_SkMYg.desc=请务必考虑使用它来改进磁流体约束恒星物质的生产。你还需要它来制造蓝框熔岩部件。%n%n这个生产循环的敲门砖是随机产生且昂贵的。为了一个催化剂和头5次摇奖机会，你总共需要20,736L宇宙素。%n%n量子场重组仪的配方每次尝试有25%%的几率生产永恒。你也许应该用等离子体来开启量子场重组仪的聚焦模式，并聚焦生产永恒。%n%n[note]你知道量子场重组仪有流体模式吗？它可以用来提取熔融调律源金。只要用§a螺丝刀§r右击控制器就可以了.[/note]%n%n[note]用永恒块建造一个完整的信标可能有点奢侈，你觉得呢?[/note]
 
 
 ## Quest Line: Endgame Goals
@@ -7346,11 +7346,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALew.desc=如果你未能让中子动能�
 
 # Quest: Air-Filter
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALpQ.name=§6§l空气过滤机
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALpQ.desc=大型空气过滤器%n%n这种超棒的多方块机器有3个版本：LV阶段解锁的T1，HV阶段后期解锁的T2，和IV阶段解锁的T3。%n%n它有两种模式：%n%n- 普通模式：每次污染清理周期中，按顺序清理工作范围内一个区块的污染。%n- 随机模式：每次污染清理周期中，在工作范围内的所有污染区块中随机选取一个区块进行清理。%n手持螺丝刀右键控制器方块即可在两种模式之间切换。%n%n手持螺丝刀Shift+右键点击控制器方块可以调节工作范围，从1x1区块到(2*等级+1)x(2*等级+1)区块可调。默认工作范围即为最大工作范围。%n%n默认设置下，污染清理值=30*机器等级系数*消声仓数*涡轮效率*机器效率*2.5^有效等级。其中：%n%n- 机器等级系数：机器等级提供的增益系数，T1=1（0%%增益）、T2=1.05（5%%增益）、T3=1.10（10%%增益）%n%n- 消声仓数：字面意思，至多为8。%n%n- 涡轮效率：用于运行该机器的涡轮效率值。若控制器中没有涡轮，则大型空气过滤器无法工作。%n%n- 机器效率：无维护问题时为100%%，每有一个维护问题-10%%。%n%n- 有效等级：电压等级与消声仓等级的较小者。%n%n，默认设置下，使用吸附过滤网可以使污染清理效率翻倍。将其放入输入总线后，吸附过滤网会被消耗并供接下来的30次成功的污染清理周期使用。污染低于10k单位的区块会被该机器视为无污染。清理无污染区块的污染清理周期不计入“成功的污染清理周期”次数。30次成功的污染清理周期后，输出总线中会生产出一个脏的吸附过滤网。%n%n对控制器方块使用便携式扫描仪，即可获知其是否在使用吸附过滤网，以及吸附过滤网的剩余周期数。%n%n一个污染清理周期持续10秒，污染清理每秒进行一次。%n%n[note]PS：如果你鸽了这个任务并做了T2或者T3版本作为代替，这个任务也会完成！[/note]%n%n译者注：涡轮不会损耗，这是个bug。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALpQ.desc=电动空气过滤器%n%n这种超棒的多方块机器有3个版本：LV阶段解锁的T1，HV阶段后期解锁的T2，和IV阶段解锁的T3。%n%n它有两种模式：%n%n- 普通模式：每次污染清理周期中，按顺序清理工作范围内一个区块的污染。%n- 随机模式：每次污染清理周期中，在工作范围内的所有污染区块中随机选取一个区块进行清理。%n手持螺丝刀右键控制器方块即可在两种模式之间切换。%n%n手持螺丝刀Shift+右键点击控制器方块可以调节工作范围，从1x1区块到(2*等级+1)x(2*等级+1)区块可调。默认工作范围即为最大工作范围。%n%n默认设置下，污染清理值=30*机器等级系数*消声仓数*涡轮效率*机器效率*2.5^有效等级。其中：%n%n- 机器等级系数：机器等级提供的增益系数，T1=1（0%%增益）、T2=1.05（5%%增益）、T3=1.10（10%%增益）%n%n- 消声仓数：字面意思，至多为8。%n%n- 涡轮效率：用于运行该机器的涡轮效率值。若控制器中没有涡轮，则电动空气过滤器无法工作。%n%n- 机器效率：无维护问题时为100%%，每有一个维护问题-10%%。%n%n- 有效等级：电压等级与消声仓等级的较小者。%n%n，默认设置下，使用吸附过滤网可以使污染清理效率翻倍。将其放入输入总线后，吸附过滤网会被消耗并供接下来的30次成功的污染清理周期使用。污染低于10k单位的区块会被该机器视为无污染。清理无污染区块的污染清理周期不计入“成功的污染清理周期”次数。30次成功的污染清理周期后，输出总线中会生产出一个脏的吸附过滤网。%n%n对控制器方块使用便携式扫描仪，即可获知其是否在使用吸附过滤网，以及吸附过滤网的剩余周期数。%n%n一个污染清理周期持续10秒，污染清理每秒进行一次。%n%n[note]PS：如果你鸽了这个任务并做了T2或者T3版本作为代替，这个任务也会完成！[/note]%n%n译者注：涡轮不会损耗，这是个bug。
 
 # Quest: Absorption Filter
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALpg.name=§6§l吸附过滤网
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALpg.desc=等你到了MV阶段后就可以制造自己的吸附过滤网了，大大提升大型空气过滤器的工作效率。 每30个周期将会消耗一个吸附过滤网，产生一个脏的吸附过滤网。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALpg.desc=等你到了MV阶段后就可以制造自己的吸附过滤网了，大大提升电动空气过滤器的工作效率。 每30个周期将会消耗一个吸附过滤网，产生一个脏的吸附过滤网。
 
 # Quest: You Are Not Prepared... But They Are
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALqQ.name=§6§l你还没准备好……但他们准备好了
@@ -7358,23 +7358,23 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALqQ.desc=完全自己手搓建造非常�
 
 # Quest: Focusing Science and Mystery
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAM2A.name=§6§l聚焦的科学与奥秘
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAM2A.desc=这一机制是完全可选的，且从不用于合成。不过，当并行数很高，或者需要制作解锁更高等级的独特物品时，它十分有用。“聚焦”---总的来说，就是提高量子操纵者的产物输出概率。有两种可选的聚焦方式。每种聚焦方式都需要一种新的等离子体，分别是镎等离子体和镄等离子体。它们需要在MK4聚变中由其他等离子体制作。两种等离子可以单独也可以同时使用。%n%n当供应镎等离子体时，你可以指定当前配方中的一种产物作为聚焦产物；这一产物需要在输入总线中使用编程电路指定（这也是编程电路对该多方块的唯一作用），编程电路1代表NEI中的第1种产物，电路2代表NEI中的第2种，以此类推。玩家可以选择他们最需要所有产物中的哪一种；正因这一机制的存在，所有的配方都有多种不同的输出。%n%n当一种产物由镎等离子体聚焦时，该产物的产出概率上升，同时其余所有产物的产出概率下降。其改变机制如下：%n%n->当没有聚焦时，每种产物的概率均为100/产物种类数；%n当聚焦时，%n->若结构等级与配方等级一致，其余所有产物的概率将减半，减少部分的概率转移到聚焦产物概率上（例如，20/20/20/20/20变为60/10/10/10/10）；%n->若结构等级比配方等级高1，其余产物概率将再次减半（例如，60/10/10/10/10将进一步变为80/5/5/5/5）；%n->若结构等级比配方等级高2或3，聚焦产物概率变为100%%而其余所有产物概率变为0%%。%n%n总的来说，使用镎等离子体聚焦并不能增加总产量，留着用来增产那些稀有的、随该多方块一起添加的物品吧；相对的，通过选择聚焦产物，它允许玩家自己选择、并用更有用的产物替代不那么有用的产物。%n%n当提供镄等离子体时，当前配方的所有产出概率将全部增加，除非概率已经是100%%。镄等离子提供的增幅随着增幅前的概率减少而增加，在产出概率为0%%（高等级结构并使用镎等离子体聚焦）时达到最大。%n%n使用镄等离子体聚焦时，其概率的变化由它与100%%的距离决定；这一增幅同时应用于所有产物，其机制如下：%n%n->若结构等级与配方等级一致，每种产物概率增加其“失败”概率的1/4（例如，一种50%%概率产出的产物有50%%概率失败，因而它会获得12.5%%增幅，变为62.5%%）。%n->若结构等级比配方等级高1，每种产物概率增加其“失败”概率的1/3。%n->若结构等级比配方等级高2或3，每种产物概率增加其“失败”概率的1/2%n%n如果同时提供两种等离子体，并使用比配方等级高2或3级的结构，一个5种产物的配方的产出概率将从20/20/20/20/20变为100/50/50/50/50。%n%n许多后期多方块机器都有并行功能，即它们能同时处理多次同一配方，但也需要更多的EU；这使得功率成为这些多方块结构的最大限制，而对量子操纵者来说也是一样，特别是它的配方输入都相当简单便宜：功率越高，产量越多。%n%n也就是说，想要量子操纵者运行更快的玩家会做更多的催化剂来解锁更高的并行，但这种方式最多只能达到64并行。而聚焦能改变产物的产出概率，从而显著增加每次运行的产物数量。按产出速率计算，如果用镎等离子体聚焦得到100%%产出概率，64并行的4产物配方对聚焦产物能达到相当于256并行的速率。%n%n对高等级、高并行的量子操纵者而言，这将节省大量的EU；这将是聚焦的主要使用原因，两种聚焦方式在这里都很有用。不过，等离子体的使用量并非与并行数无关，而是与配方催化剂数，也即并行数的平方根成正比。%n%n聚焦对3种用于升级结构等级的物品格外有用：因为产出概率比一般情况小得多，聚焦时它们能获得更多的加成，以激励玩家在升级多方块时更多地使用聚焦机制。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAM2A.desc=这一机制是完全可选的，且从不用于合成。不过，当并行数很高，或者需要制作解锁更高等级的独特物品时，它十分有用。“聚焦”---总的来说，就是提高量子场重组仪的产物输出概率。有两种可选的聚焦方式。每种聚焦方式都需要一种新的等离子体，分别是镎等离子体和镄等离子体。它们需要在MK4聚变中由其他等离子体制作。两种等离子可以单独也可以同时使用。%n%n当供应镎等离子体时，你可以指定当前配方中的一种产物作为聚焦产物；这一产物需要在输入总线中使用编程电路指定（这也是编程电路对该多方块的唯一作用），编程电路1代表NEI中的第1种产物，电路2代表NEI中的第2种，以此类推。玩家可以选择他们最需要所有产物中的哪一种；正因这一机制的存在，所有的配方都有多种不同的输出。%n%n当一种产物由镎等离子体聚焦时，该产物的产出概率上升，同时其余所有产物的产出概率下降。其改变机制如下：%n%n->当没有聚焦时，每种产物的概率均为100/产物种类数；%n当聚焦时，%n->若结构等级与配方等级一致，其余所有产物的概率将减半，减少部分的概率转移到聚焦产物概率上（例如，20/20/20/20/20变为60/10/10/10/10）；%n->若结构等级比配方等级高1，其余产物概率将再次减半（例如，60/10/10/10/10将进一步变为80/5/5/5/5）；%n->若结构等级比配方等级高2或3，聚焦产物概率变为100%%而其余所有产物概率变为0%%。%n%n总的来说，使用镎等离子体聚焦并不能增加总产量，留着用来增产那些稀有的、随该多方块一起添加的物品吧；相对的，通过选择聚焦产物，它允许玩家自己选择、并用更有用的产物替代不那么有用的产物。%n%n当提供镄等离子体时，当前配方的所有产出概率将全部增加，除非概率已经是100%%。镄等离子提供的增幅随着增幅前的概率减少而增加，在产出概率为0%%（高等级结构并使用镎等离子体聚焦）时达到最大。%n%n使用镄等离子体聚焦时，其概率的变化由它与100%%的距离决定；这一增幅同时应用于所有产物，其机制如下：%n%n->若结构等级与配方等级一致，每种产物概率增加其“失败”概率的1/4（例如，一种50%%概率产出的产物有50%%概率失败，因而它会获得12.5%%增幅，变为62.5%%）。%n->若结构等级比配方等级高1，每种产物概率增加其“失败”概率的1/3。%n->若结构等级比配方等级高2或3，每种产物概率增加其“失败”概率的1/2%n%n如果同时提供两种等离子体，并使用比配方等级高2或3级的结构，一个5种产物的配方的产出概率将从20/20/20/20/20变为100/50/50/50/50。%n%n许多后期多方块机器都有并行功能，即它们能同时处理多次同一配方，但也需要更多的EU；这使得功率成为这些多方块结构的最大限制，而对量子场重组仪来说也是一样，特别是它的配方输入都相当简单便宜：功率越高，产量越多。%n%n也就是说，想要量子场重组仪运行更快的玩家会做更多的催化剂来解锁更高的并行，但这种方式最多只能达到64并行。而聚焦能改变产物的产出概率，从而显著增加每次运行的产物数量。按产出速率计算，如果用镎等离子体聚焦得到100%%产出概率，64并行的4产物配方对聚焦产物能达到相当于256并行的速率。%n%n对高等级、高并行的量子场重组仪而言，这将节省大量的EU；这将是聚焦的主要使用原因，两种聚焦方式在这里都很有用。不过，等离子体的使用量并非与并行数无关，而是与配方催化剂数，也即并行数的平方根成正比。%n%n聚焦对3种用于升级结构等级的物品格外有用：因为产出概率比一般情况小得多，聚焦时它们能获得更多的加成，以激励玩家在升级多方块时更多地使用聚焦机制。
 
 # Quest: Catalyzing Miracles
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAM2Q.name=§6§l催化奇迹
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAM2Q.desc=量子操纵者使用化工厂也使用的那种催化剂。然而，就像拥有觉醒龙素或更高等级线圈的化工厂一样，它不会在配方完成时消耗催化剂的耐久，更像是现实化学反应中的催化剂，它们在反应结束后会被重新生成为最初的物质。这使得这里使用的催化剂的制作成本更高，就像与高等级线圈配合来制作突变活性焊料的无限突变催化剂一样。%n%n鉴于没有耐久损失，似乎只需要制作一次催化剂。然而，两个原因使得你需要制作不止一份催化剂：首先，每个量子操纵者配方使用不同的催化剂；其次，量子操纵者通过计算大宗催化剂仓中所含催化剂的数量来确定并行（上限为2,147,483,647）。这套系统使你只制造一份催化剂就可以解锁配方的使用，但最好多制作一些。而且多份催化剂只会改变配方的运行速度，前提是你要提供足够的EU。%n%n每个能够使你跳过某个生产线的催化剂都需要该产线解锁的材料来制作。也就是说，必须使用原始加工线才能跳过它们。量子操纵者的每个配方都是如此。%n%n为了提高处理的总体速度，你的一种选择是添加更多催化剂来增加量子操纵者的并行。另一种更复杂的方法是通过向系统添加更多能量来增加成功输出的概率，但以一种特殊的方式：不是直接使用EU，而是生成大量的等离子体来提高量子处理过程。%n%n不同的等离子体有不同的功能。你也可以通过升级结构中的方块来增强量子操纵者。这些升级依赖于更高级和更强大的材料，主要来自于超维度等离子锻炉。然而，仅靠那些材料是不够的，因为这些常规来源的物质无法维持量子稳定性。幸运的是，量子操纵者本身就可以生产你所需要的这些奇异材料。你在尝试跳过一些生产线时发现了它们。因此，量子操纵者允许你更简单的生产现有材料，在这个过程中，它产出了一些全新的材料，供你升级结构本身。%n%n你总共发现了三种新物质，机器也就有了四个层级。第一级是初始层级，之后的每个层级都需要这些新物质来建造。在现实生活中，这些物质只是理论上的理想材料。它们的特性都neta自其对应的跳过的产线。%n%n你升级量子操纵者所需要的第一种奇异物品是超稳态自修复黏合剂。要制作这种材料，请使用黏合促进催化剂执行胶水/焊料配方。此外，制作其他催化剂来证明您在量子领域之旅中已经准备就绪。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAM2Q.desc=量子场重组仪使用化工厂也使用的那种催化剂。然而，就像拥有觉醒龙素或更高等级线圈的化工厂一样，它不会在配方完成时消耗催化剂的耐久，更像是现实化学反应中的催化剂，它们在反应结束后会被重新生成为最初的物质。这使得这里使用的催化剂的制作成本更高，就像与高等级线圈配合来制作突变活性焊料的无限突变催化剂一样。%n%n鉴于没有耐久损失，似乎只需要制作一次催化剂。然而，两个原因使得你需要制作不止一份催化剂：首先，每个量子场重组仪配方使用不同的催化剂；其次，量子场重组仪通过计算大宗催化剂仓中所含催化剂的数量来确定并行（上限为2,147,483,647）。这套系统使你只制造一份催化剂就可以解锁配方的使用，但最好多制作一些。而且多份催化剂只会改变配方的运行速度，前提是你要提供足够的EU。%n%n每个能够使你跳过某个生产线的催化剂都需要该产线解锁的材料来制作。也就是说，必须使用原始加工线才能跳过它们。量子场重组仪的每个配方都是如此。%n%n为了提高处理的总体速度，你的一种选择是添加更多催化剂来增加量子场重组仪的并行。另一种更复杂的方法是通过向系统添加更多能量来增加成功输出的概率，但以一种特殊的方式：不是直接使用EU，而是生成大量的等离子体来提高量子处理过程。%n%n不同的等离子体有不同的功能。你也可以通过升级结构中的方块来增强量子场重组仪。这些升级依赖于更高级和更强大的材料，主要来自于超维度等离子锻炉。然而，仅靠那些材料是不够的，因为这些常规来源的物质无法维持量子稳定性。幸运的是，量子场重组仪本身就可以生产你所需要的这些奇异材料。你在尝试跳过一些生产线时发现了它们。因此，量子场重组仪允许你更简单的生产现有材料，在这个过程中，它产出了一些全新的材料，供你升级结构本身。%n%n你总共发现了三种新物质，机器也就有了四个层级。第一级是初始层级，之后的每个层级都需要这些新物质来建造。在现实生活中，这些物质只是理论上的理想材料。它们的特性都neta自其对应的跳过的产线。%n%n你升级量子场重组仪所需要的第一种奇异物品是超稳态自修复黏合剂。要制作这种材料，请使用黏合促进催化剂执行胶水/焊料配方。此外，制作其他催化剂来证明您在量子领域之旅中已经准备就绪。
 
 # Quest: Tier 2 Shielding
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAM2g.name=§6§l等级2：屏蔽
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAM2g.desc=你可以考虑将§3中子屏蔽核心方块§r替换为§3寰宇强化屏蔽核心方块§r，以提升量子操纵者的聚焦能力。与2阶的操纵者类似，这些部件同样需要§3超稳态自修复黏合剂§r。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAM2g.desc=你可以考虑将§3中子屏蔽核心方块§r替换为§3寰宇强化屏蔽核心方块§r，以提升量子场重组仪的聚焦能力。与2阶的操纵者类似，这些部件同样需要§3超稳态自修复黏合剂§r。
 
 # Quest: Tier 3 Shielding
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAM2w.name=§6§l等级3：屏蔽
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAM2w.desc=你可以考虑将§3寰宇强化屏蔽核心方块§r替换为§3无尽强化屏蔽核心方块§r，以进一步提升量子操纵者的聚焦能力。与3阶的操纵者类似，这些部件同样需要§3复合稀土超导材料§r。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAM2w.desc=你可以考虑将§3寰宇强化屏蔽核心方块§r替换为§3无尽强化屏蔽核心方块§r，以进一步提升量子场重组仪的聚焦能力。与3阶的操纵者类似，这些部件同样需要§3复合稀土超导材料§r。
 
 # Quest: Tier 4 Shielding
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAM3A.name=§6§l等级4：屏蔽
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAM3A.desc=你可以考虑将§3无尽强化屏蔽核心方块§r替换为§3时空扭曲核心方块§r，以将量子操纵者的聚焦能力推至终极形态。与4阶的操纵者类似，这些部件同样需要§3超固态超能硅岩黑体§r。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAM3A.desc=你可以考虑将§3无尽强化屏蔽核心方块§r替换为§3时空扭曲核心方块§r，以将量子场重组仪的聚焦能力推至终极形态。与4阶的操纵者类似，这些部件同样需要§3超固态超能硅岩黑体§r。
 
 # Quest: Too much Indium?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMSA.name=§6§l铟太多了？
@@ -7394,7 +7394,7 @@ betterquesting.quest.Ds_ok-hRS2ODJNs3LUP9kw.desc=可持续性。这并非一个�
 
 # Quest: Tier 2 Manipulating
 betterquesting.quest.Mf1D7e-LTaW3rbBRYmxBAQ.name=§6§lT2 操控
-betterquesting.quest.Mf1D7e-LTaW3rbBRYmxBAQ.desc=在取得重大进展后，你可以通过将§3中子脉冲控制方块§r替换为§3寰宇强化脉冲控制方块§r，将量子操纵者升级至第二级。安装完成后，量子操纵者将能够§6跳过独居石线§r、§6跳过硅岩线的前两步§r以及§6跳过下界合金线§r。%n%n这些机械方块需要更高级的材料，包括§3超稳态自修复黏合剂§r，该材料仅能在一级量子操纵者中制作。这种粘合剂不仅具有卓越的粘合性能——还能承受二级、三级甚至四级量子操纵者的强大能量流！§o%n%n谁知道之后还需要什么材料呢？！
+betterquesting.quest.Mf1D7e-LTaW3rbBRYmxBAQ.desc=在取得重大进展后，你可以通过将§3中子脉冲控制方块§r替换为§3寰宇强化脉冲控制方块§r，将量子场重组仪升级至第二级。安装完成后，量子场重组仪将能够§6跳过独居石线§r、§6跳过硅岩线的前两步§r以及§6跳过下界合金线§r。%n%n这些机械方块需要更高级的材料，包括§3超稳态自修复黏合剂§r，该材料仅能在一级量子场重组仪中制作。这种粘合剂不仅具有卓越的粘合性能——还能承受二级、三级甚至四级量子场重组仪的强大能量流！§o%n%n谁知道之后还需要什么材料呢？！
 
 # Quest: A Beginner's Guide to Particle Physics
 betterquesting.quest.NGG2rHQ4T4SInwXT8XTGSg.name=§6§l粒子物理学新手指南
@@ -7494,11 +7494,11 @@ betterquesting.quest.tQecVBhjRRyfR3sqeNBrtA.desc=如果你觉得普通的超级�
 
 # Quest: Tier 4 Manipulating
 betterquesting.quest.tXVcSBqQQnS4tF8VoMqr6Q.name=§6§lT4 操控
-betterquesting.quest.tXVcSBqQQnS4tF8VoMqr6Q.desc=§l终于，你做到了§r！现在你可以通过将§3无尽强化脉冲控制方块§r替换为§3时空连续体撕裂方块§r，将量子操纵者升级至最高等级。这次终极升级解锁了所有产线跳过能力，包括跳过§6生物细胞、凯夫拉，以及拉多X+异氙§r的能力。%n%n即便完成了之前的各种升级，这最后一步仍遥不可及。对早期量子操纵者使用的基础组件，如生物电路板，跳过其化学产线的能力始终无法实现——§o到目前为止§r。你需要一种远超以往的全新材料才能达到量子操纵者的理论极限，它深藏在硅岩产线的后半段。%n%n你所需的材料将成为你的巅峰之作——§3超固态超能硅岩黑体§r。这种非凡物质既是完美黑体（能吸收所有辐射而无反射），又表现为超固态，能像零黏度的流体般流动。将这些特性结合于单一材料中，可确保在任何电压等级（甚至包括MAX等级！）下都能实现稳定、毫不费力的量子能量流。%n%n凭借这一突破，你的量子操纵者已完全解锁，能够制作高至UHV阶段的组件。
+betterquesting.quest.tXVcSBqQQnS4tF8VoMqr6Q.desc=§l终于，你做到了§r！现在你可以通过将§3无尽强化脉冲控制方块§r替换为§3时空连续体撕裂方块§r，将量子场重组仪升级至最高等级。这次终极升级解锁了所有产线跳过能力，包括跳过§6生物细胞、凯夫拉，以及拉多X+异氙§r的能力。%n%n即便完成了之前的各种升级，这最后一步仍遥不可及。对早期量子场重组仪使用的基础组件，如生物电路板，跳过其化学产线的能力始终无法实现——§o到目前为止§r。你需要一种远超以往的全新材料才能达到量子场重组仪的理论极限，它深藏在硅岩产线的后半段。%n%n你所需的材料将成为你的巅峰之作——§3超固态超能硅岩黑体§r。这种非凡物质既是完美黑体（能吸收所有辐射而无反射），又表现为超固态，能像零黏度的流体般流动。将这些特性结合于单一材料中，可确保在任何电压等级（甚至包括MAX等级！）下都能实现稳定、毫不费力的量子能量流。%n%n凭借这一突破，你的量子场重组仪已完全解锁，能够制作高至UHV阶段的组件。
 
 # Quest: Tier 3 Manipulating
 betterquesting.quest.vK1Ed8HPTTms4QxfaA_P8Q.name=§6§lT3 操控
-betterquesting.quest.vK1Ed8HPTTms4QxfaA_P8Q.desc=借助更先进的材料，你可以通过将§3寰宇强化脉冲控制方块§r替换为§3无尽强化脉冲控制方块§r，将量子操纵者升级至第三级。该阶量子操纵者解锁了两项崭新的强大能力：§6跳过硅岩线§r和§6跳过干细胞线§r。%n%n这种新机械方块需要更为尖端的材料，包括只能在2阶量子操纵者中合成的§3复合稀土超导材料§r。与专注于结构完整性的§3超稳态自修复黏合剂§r不同，这种复合材料专为能量传输设计。由于自动修复功能已完全实现，我们现在可以将重点转向提升组件间及多方块机器内部的能流。%n%n普通超导体会在量子应力下失效，但这种复合材料彻底消除了外壳的所有电阻。其精密分层的稀土元素的平滑过渡，使量子流能够无损耗、无失稳地自由流动。%n%n§o接下来，你还会发现什么呢？！
+betterquesting.quest.vK1Ed8HPTTms4QxfaA_P8Q.desc=借助更先进的材料，你可以通过将§3寰宇强化脉冲控制方块§r替换为§3无尽强化脉冲控制方块§r，将量子场重组仪升级至第三级。该阶量子场重组仪解锁了两项崭新的强大能力：§6跳过硅岩线§r和§6跳过干细胞线§r。%n%n这种新机械方块需要更为尖端的材料，包括只能在2阶量子场重组仪中合成的§3复合稀土超导材料§r。与专注于结构完整性的§3超稳态自修复黏合剂§r不同，这种复合材料专为能量传输设计。由于自动修复功能已完全实现，我们现在可以将重点转向提升组件间及多方块机器内部的能流。%n%n普通超导体会在量子应力下失效，但这种复合材料彻底消除了外壳的所有电阻。其精密分层的稀土元素的平滑过渡，使量子流能够无损耗、无失稳地自由流动。%n%n§o接下来，你还会发现什么呢？！
 
 # Quest: More Algae Uses
 betterquesting.quest.wgxwGsMBScCIIWzrgyfb8w.name=§6§l藻类的更多用途
@@ -7511,7 +7511,7 @@ betterquesting.questline.AAAAAAAAAAAAAAAAAAAAEQ.desc=任务书的这一页展示
 
 # Quest: A Steam-Powered Whirl!
 betterquesting.quest.0rUmaWIPQPaL93q-_pgKXw.name=§c§l一台蒸汽驱动的离心机！
-betterquesting.quest.0rUmaWIPQPaL93q-_pgKXw.desc=在蒸汽时代，如何离心分离稀有材料？答案当然是制造和使用大型蒸汽离心机！通过使用蒸汽产生旋转力，这个多方块机器可以快速且轻松地离心不同的材料。%n%n如果你觉得离心需要很长时间，那么大型蒸汽离心机可以加速这一切！%n%n§3这个多方块机器可以处理最高LV级别的配方，并且能够处理需要输出仓的配方。但如果你想处理需要流体输入的配方，你将来可能需要建造一台LV离心机。
+betterquesting.quest.0rUmaWIPQPaL93q-_pgKXw.desc=在蒸汽时代，如何离心分离稀有材料？答案当然是制造和使用蒸汽分离机！通过使用蒸汽产生旋转力，这个多方块机器可以快速且轻松地离心不同的材料。%n%n如果你觉得离心需要很长时间，那么蒸汽分离机可以加速这一切！%n%n§3这个多方块机器可以处理最高LV级别的配方，并且能够处理需要输出仓的配方。但如果你想处理需要流体输入的配方，你将来可能需要建造一台LV离心机。
 
 # Quest: Big Beautiful Brewery
 betterquesting.quest.3SzKMSj0StOAOzVmInDjZQ.name=§5§l大而美的酿造室
@@ -7543,7 +7543,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABgg.desc=§5§l工业锻造锤§r是一�
 
 # Quest: A Volcano For Your Base.
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABhQ.name=§9§l基地火山
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABhQ.desc=生产圆石的终极机器。也可以将红石大规模转化为黑曜石，以获取可再生的硅、镁、铁和氧。%n%n§5§l工业碎石机§r有着§2§l3倍§r的速度加成，电力消耗减少§3§l25%%§r。同时比起碎石机来说，每提升一个电压等级，都会增加§6§l8§r次并行。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABhQ.desc=生产圆石的终极机器。也可以将红石大规模转化为黑曜石，以获取可再生的硅、镁、铁和氧。%n%n§5§l巨岩发生器§r有着§2§l3倍§r的速度加成，电力消耗减少§3§l25%%§r。同时比起碎石机来说，每提升一个电压等级，都会增加§6§l8§r次并行。
 
 # Quest: You Smell Like a Distillery!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADAA.name=§5§l你闻起来像掉到了酒桶里！
@@ -7567,7 +7567,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFjw.desc=旋转，升温——听起来�
 
 # Quest: I Think I'm Going to be Sick
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAH7A.name=§8§l我感觉我要吐了
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAH7A.desc=用多方块采矿场获得的数以千计的矿石可以交给§5§l工业离心机§r处理。之后你会需要一排这机器，但一两台就足以启动了。%n%n这台多方块结构提供每电压等级§6§l4-8§r并行，以§2§l2-3倍§r速度处理配方，并提供§3§l10%%§rEU消耗减免。这让它完爆了单方块离心机和大型蒸汽离心机。%n%n最大并行与处理速度系数从最小值开始，随着离心机动量增加而达到最大值%n%n离心机运行时每 10 游戏刻会获得 1%% 动量%n§3（即从 0%% 到 100%% 需 50s）§r%n%n反之，在闲置时，其将每 5 游戏刻损失 2%% 动量%n§3（即从 100%% 到 0%% 需 12.5s）§r%n%n[note]译者注：建议根据自己的需要选择打粉-离心、洗矿-打粉-离心、洗矿-热离-打粉这些工序。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAH7A.desc=用多方块采矿场获得的数以千计的矿石可以交给§5§l工业离心机§r处理。之后你会需要一排这机器，但一两台就足以启动了。%n%n这台多方块结构提供每电压等级§6§l4-8§r并行，以§2§l2-3倍§r速度处理配方，并提供§3§l10%%§rEU消耗减免。这让它完爆了单方块离心机和蒸汽分离机。%n%n最大并行与处理速度系数从最小值开始，随着离心机动量增加而达到最大值%n%n离心机运行时每 10 游戏刻会获得 1%% 动量%n§3（即从 0%% 到 100%% 需 50s）§r%n%n反之，在闲置时，其将每 5 游戏刻损失 2%% 动量%n§3（即从 100%% 到 0%% 需 12.5s）§r%n%n[note]译者注：建议根据自己的需要选择打粉-离心、洗矿-打粉-离心、洗矿-热离-打粉这些工序。[/note]
 
 # Quest: Bask In The Currents
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAH7Q.name=§9§l沐浴在电流中
@@ -7635,7 +7635,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKKQ.desc=这些用于构建4台7片的�
 
 # Quest: Cool Guys Don't Look At Explosions
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKxQ.name=§9§l真男人从来不回头看爆炸
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKxQ.desc=他们用自动化来完成。%n%n和普通的聚爆压缩机相比，§5§l进阶聚爆压缩机§r拥有§2§l2倍§r速度，并提供§6§l1+（电压等级/2）§r并行数。%n%n[note]这台多方块机器可以在IV阶段制造，不过还要用到铂线材料和ZPM电路板。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKxQ.desc=他们用自动化来完成。%n%n和普通的聚爆压缩机相比，§5§l密度^2§r拥有§2§l2倍§r速度，并提供§6§l1+（电压等级/2）§r并行数。%n%n[note]这台多方块机器可以在IV阶段制造，不过还要用到铂线材料和ZPM电路板。[/note]
 
 # Quest: Let Me Fabricate a New Universe...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKxg.name=§b§l让我制造一个新的宇宙……
@@ -7647,7 +7647,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKxw.desc=当你的合金冶炼炉不适�
 
 # Quest: Steamy Mincer
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKzA.name=§c§l蒸汽动力绞肉机
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKzA.desc=它是你值得信赖的蒸汽研磨机的多方块版本。%n%n作为一个3x3x4的多方块结构，如果还处于蒸汽时代，它的造价可能让你觉得很昂贵。但是这台机器平均每个矿石的处理时间非常短，足以支撑你初期的矿石处理系统！%n%n它会被HV研磨机淘汰，因为HV研磨机解锁了额外的输出槽，可以输出研磨的副产物，而蒸汽研磨机只会产出配方第一格的主产物。不过，在你达到HV阶段之前，它已经完全够用了！%n%n§3蒸汽研磨机只能处理最高LV等级的配方。%n%n[note]中文wiki 大型蒸汽研磨机：  §1§n[url]https://gtnh.huijiwiki.com/p/128[/url]§r[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKzA.desc=它是你值得信赖的蒸汽研磨机的多方块版本。%n%n作为一个3x3x4的多方块结构，如果还处于蒸汽时代，它的造价可能让你觉得很昂贵。但是这台机器平均每个矿石的处理时间非常短，足以支撑你初期的矿石处理系统！%n%n它会被HV研磨机淘汰，因为HV研磨机解锁了额外的输出槽，可以输出研磨的副产物，而蒸汽研磨机只会产出配方第一格的主产物。不过，在你达到HV阶段之前，它已经完全够用了！%n%n§3蒸汽研磨机只能处理最高LV等级的配方。%n%n[note]中文wiki 蒸汽粉碎机：  §1§n[url]https://gtnh.huijiwiki.com/p/128[/url]§r[/note]
 
 # Quest: MABS
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAM1Q.name=§2§l§n巨型合金冶炼炉
@@ -7671,7 +7671,7 @@ betterquesting.quest.Itn1KOiISHSbXzoDd2BB8w.desc=没有什么东西能比大型�
 
 # Quest: More Steam, More Pressure!
 betterquesting.quest.Plg8vg0gS9Ks2Ddc5sIVOg.name=§c§l更多蒸汽，更多压力！
-betterquesting.quest.Plg8vg0gS9Ks2Ddc5sIVOg.desc=你在蒸汽时代是怎么压缩东西的？简单，在一个地方放一堆蒸汽，在高压下，可以施加一个力来压缩东西……%n%n让我们仅仅是把它变大。有了大型蒸汽压缩机，你就可以拥有更大规模的压缩机，类似其他蒸汽多方块机器。如果你觉得压缩的配方耗时过长，这将是一个很好的解决方案。%n%n等到多方块结构成型后，请提供大量蒸汽以获得大量压缩后的物品。
+betterquesting.quest.Plg8vg0gS9Ks2Ddc5sIVOg.desc=你在蒸汽时代是怎么压缩东西的？简单，在一个地方放一堆蒸汽，在高压下，可以施加一个力来压缩东西……%n%n让我们仅仅是把它变大。有了蒸汽压实机，你就可以拥有更大规模的压缩机，类似其他蒸汽多方块机器。如果你觉得压缩的配方耗时过长，这将是一个很好的解决方案。%n%n等到多方块结构成型后，请提供大量蒸汽以获得大量压缩后的物品。
 
 # Quest: Insane Voltage Multiblocks
 betterquesting.quest.RFgYQ7LAQD-p1gHMaeg5Sg.name=§9§lIV阶段的多方块机器
@@ -7691,11 +7691,11 @@ betterquesting.quest.VJN1qfd5SjCkm7CXVd9Pag.desc=一刻也没有为建造AE系�
 
 # Quest: Steam Blender?
 betterquesting.quest.WEwrzX4ZRkSxJ3M6cBesfA.name=§c§l蒸汽搅拌机？
-betterquesting.quest.WEwrzX4ZRkSxJ3M6cBesfA.desc=既然可以用蒸汽和活塞来混合粉末，为什么还要使用复杂的导线和电路呢？大型蒸汽搅拌机是这些蒸汽多方块中最大的一个，可以满足你一段时间的搅拌需求，比LV单方块搅拌机有着更多的并行数。%n%n[note]该多方块机器只能处理LV级以下的配方。[/note]
+betterquesting.quest.WEwrzX4ZRkSxJ3M6cBesfA.desc=既然可以用蒸汽和活塞来混合粉末，为什么还要使用复杂的导线和电路呢？蒸汽混料机是这些蒸汽多方块中最大的一个，可以满足你一段时间的搅拌需求，比LV单方块搅拌机有着更多的并行数。%n%n[note]该多方块机器只能处理LV级以下的配方。[/note]
 
 # Quest: Steam Fusing?
 betterquesting.quest.WGhhKERfRTiJXKZEPoRf1Q.name=§c§l蒸汽合金？
-betterquesting.quest.WGhhKERfRTiJXKZEPoRf1Q.desc=觉得单方块合金炉太慢？不妨试试大型蒸汽合金炉。它将以极低的蒸汽消耗与更高的效率轻松完成你的合金任务。%n（更多信息请查询tooltip！）%n%n虽然NEI显示需要硼玻璃，你仍然可以使用任意HV等级的玻璃来代替，比如普通玻璃，纯净玻璃或者石英玻璃。如果仍然选择使用硼玻璃，可通过电解硼砂获取硼。%n%n[note]仅能运行最高LV级的配方。[/note]
+betterquesting.quest.WGhhKERfRTiJXKZEPoRf1Q.desc=觉得单方块合金炉太慢？不妨试试蒸汽熔合机。它将以极低的蒸汽消耗与更高的效率轻松完成你的合金任务。%n（更多信息请查询tooltip！）%n%n虽然NEI显示需要硼玻璃，你仍然可以使用任意HV等级的玻璃来代替，比如普通玻璃，纯净玻璃或者石英玻璃。如果仍然选择使用硼玻璃，可通过电解硼砂获取硼。%n%n[note]仅能运行最高LV级的配方。[/note]
 
 # Quest: Taking Things Apart
 betterquesting.quest.XA467S8MQtCEPy6L23eEEA.name=§5§l提取万物
@@ -7755,7 +7755,7 @@ betterquesting.quest.rVvLhN6YTUKhminacygRVg.desc=§5§l工业流体加热器§r�
 
 # Quest: Steam Stomping!
 betterquesting.quest.s6AEHSKiQe2XveT_oDZbZg.name=§c§l蒸汽猛击！
-betterquesting.quest.s6AEHSKiQe2XveT_oDZbZg.desc=锻造锤的速度已经相当快了，为什么不制造这个升级版，让它变得更快？有了大型蒸汽锻造锤，你就可以在任何材料上充分释放蒸汽的力量。你可以看到方块分崩离析，各种杆被挤在一起，速度比以往任何时候都快----至少在你获得更先进的技术之前是这样。%n%n§3这台大型蒸汽锻造锤只能处理LV等级及以下的配方。
+betterquesting.quest.s6AEHSKiQe2XveT_oDZbZg.desc=锻造锤的速度已经相当快了，为什么不制造这个升级版，让它变得更快？有了蒸汽锻压机，你就可以在任何材料上充分释放蒸汽的力量。你可以看到方块分崩离析，各种杆被挤在一起，速度比以往任何时候都快----至少在你获得更先进的技术之前是这样。%n%n§3这台蒸汽锻压机只能处理LV等级及以下的配方。
 
 # Quest: Engraving With Style
 betterquesting.quest.uP_FwHb_QTyAPaoZ80u74A.name=§9§l精致蚀刻
@@ -7767,7 +7767,7 @@ betterquesting.quest.w5O5rPL_Q_GDp8lxWMd0DQ.desc=你可能已经用上了蒸汽�
 
 # Quest: Pressure Washing!
 betterquesting.quest.zorY0c3BQuqLJp7ThOLG-g.name=§c§l气压洗涤！
-betterquesting.quest.zorY0c3BQuqLJp7ThOLG-g.desc=如果你一直在处理挖掘到的矿石，那么你一定会遇到各种各样的粉碎的矿石。由于这些矿石比较脏，你必须将其清洗干净，才能获得某些副产物。但如何清洗这些碎矿石呢？当然是使用大型蒸汽洗矿厂！只要有稳定的蒸汽供给和少量的水，你就能洗去杂质。并在短时间内得到洗净的矿石。%n%n如果你厌倦了长时间等待洗矿，那么这就是你的解决方案！%n%n§3这个多方块结构有两种模式，默认的洗矿机模式和简易洗矿池模式。简易洗矿池模式处理矿石的速度要快得多，但不会产生副产物。与其他多方块结构一样，可以通过机器控制器UI中的相应按钮或用螺丝刀右键单击控制器来切换模式。由于所有洗矿配方都是LV电压，因此该多方块结构可以运行所有洗矿配方。
+betterquesting.quest.zorY0c3BQuqLJp7ThOLG-g.desc=如果你一直在处理挖掘到的矿石，那么你一定会遇到各种各样的粉碎的矿石。由于这些矿石比较脏，你必须将其清洗干净，才能获得某些副产物。但如何清洗这些碎矿石呢？当然是使用蒸汽淘洗机！只要有稳定的蒸汽供给和少量的水，你就能洗去杂质。并在短时间内得到洗净的矿石。%n%n如果你厌倦了长时间等待洗矿，那么这就是你的解决方案！%n%n§3这个多方块结构有两种模式，默认的洗矿机模式和简易洗矿池模式。简易洗矿池模式处理矿石的速度要快得多，但不会产生副产物。与其他多方块结构一样，可以通过机器控制器UI中的相应按钮或用螺丝刀右键单击控制器来切换模式。由于所有洗矿配方都是LV电压，因此该多方块结构可以运行所有洗矿配方。
 
 
 ## Quest Line: How to Generate Power
@@ -9613,7 +9613,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKhg.desc=将煤焦油和硫酸混合以�
 
 # Quest: Serious Upgrades
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKhw.name=§9§l重大升级
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKhw.desc=如果你觉得“嘿，这个紫色的东西还不错，为什么不做绿色的呢？”好吧，首先，你可能需要专业协助。其次，你需要进入ZPM阶段才能制造所需的机械方块，完毕。一台ZPM的合金冶炼炉是制作部件必不可少的机器，所以等你制造出ZPM能源仓再来吧。%n%n你可能可以自行解决大部分问题，但请记住，某些材料需要在合金冶炼炉中才能制成，固化，打粉，然后作为另一配方的原料重新投入合金冶炼炉中。比如：路菲恩化合物需要的哈斯特洛依合金-N，以及铼和镝。铼是由非标合金冶炼炉配方制出的，而镝需要稀土（III）或前往废土世界才能制得。你还需要稀土（II）或稀土（III）中的镱或者再次前往废土世界。[warn]废土世界矿脉可能非常难找，因为它非常稀有。[/warn]你也可以试试通过GT++的研磨机和浮选机从铁铝榴石矿石中提取镱。%n%n玩得开心！%n%n[note]几乎可以肯定，你将需要的比任务要求的多，但一如既往，确切的数量取决于你的仓室/总线数量。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKhw.desc=如果你觉得“嘿，这个紫色的东西还不错，为什么不做绿色的呢？”好吧，首先，你可能需要专业协助。其次，你需要进入ZPM阶段才能制造所需的机械方块，完毕。一台ZPM的合金冶炼炉是制作部件必不可少的机器，所以等你制造出ZPM能源仓再来吧。%n%n你可能可以自行解决大部分问题，但请记住，某些材料需要在合金冶炼炉中才能制成，固化，打粉，然后作为另一配方的原料重新投入合金冶炼炉中。比如：路菲恩化合物需要的哈斯特洛依合金-N，以及铼和镝。铼是由非标合金冶炼炉配方制出的，而镝需要稀土（III）或前往废土世界才能制得。你还需要稀土（II）或稀土（III）中的镱或者再次前往废土世界。[warn]废土世界矿脉可能非常难找，因为它非常稀有。[/warn]你也可以试试通过GT++的研磨机和浮选槽从铁铝榴石矿石中提取镱。%n%n玩得开心！%n%n[note]几乎可以肯定，你将需要的比任务要求的多，但一如既往，确切的数量取决于你的仓室/总线数量。[/note]
 
 # Quest: Tier 7 Control Computer
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKjg.name=7阶火箭控制电脑
@@ -9677,7 +9677,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKwA.desc=前往土卫二地牢，获取6
 
 # Quest: Space Pumping
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAL3Q.name=太空钻机
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAL3Q.desc=你可能曾经想过：既然太阳系中有这么多气态巨行星，那么有没有办法“开采”它们？答案是肯定的。通过搭建“行星气体钻机”这一多方块结构，你就可以从木星、土星、天王星和海王星的大气中抽取无穷无尽的气体了。当然，你还需要在目标行星上空建造空间站，这样就能在不坠入行星的情况下靠近到足以抽取气体的距离。%n%n通过编程电路来控制抽取深度，从而提取不同气体。同时还需要提供64*深度的采矿管道，以到达选定的深度。%n%n此多方块运行时功率为：§3d*4^(T+2)§r EU/t，T为空间站等级，d为抽取深度。%n%n抽取气体没有最低线圈等级限制，但每级线圈会提供 §2§l10%%§r 的速度加成。%n%n你可能还想要一份可获取的气体以及行星等级的列表。那么请看：%n%n木星(T3)%n1 氢 - 15000 L/s%n2 氦 - 500 L/s%n3 氮 - 300 L/s%n4 氧 - 200 L/s%n%n土星(T5)%n1 氢 - 18000 L/s%n2 氦 - 800 L/s%n3 氧 - 500 L/s%n4 液态氧 - 150 L/s%n%n天王星(T5)%n1 氘 - 5000 L/s%n2 氖 - 450 L/s%n3 氩 - 250 L/s%n4 氪 - 100 L/s%n%n海王星(T6)%n1 氚 - 3000 L/s%n2 氦-3 - 500 L/s%n3 氨 - 400 L/s%n4 氙 - 350 L/s
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAL3Q.desc=你可能曾经想过：既然太阳系中有这么多气态巨行星，那么有没有办法“开采”它们？答案是肯定的。通过搭建“行星气体虹吸装置”这一多方块结构，你就可以从木星、土星、天王星和海王星的大气中抽取无穷无尽的气体了。当然，你还需要在目标行星上空建造空间站，这样就能在不坠入行星的情况下靠近到足以抽取气体的距离。%n%n通过编程电路来控制抽取深度，从而提取不同气体。同时还需要提供64*深度的采矿管道，以到达选定的深度。%n%n此多方块运行时功率为：§3d*4^(T+2)§r EU/t，T为空间站等级，d为抽取深度。%n%n抽取气体没有最低线圈等级限制，但每级线圈会提供 §2§l10%%§r 的速度加成。%n%n你可能还想要一份可获取的气体以及行星等级的列表。那么请看：%n%n木星(T3)%n1 氢 - 15000 L/s%n2 氦 - 500 L/s%n3 氮 - 300 L/s%n4 氧 - 200 L/s%n%n土星(T5)%n1 氢 - 18000 L/s%n2 氦 - 800 L/s%n3 氧 - 500 L/s%n4 液态氧 - 150 L/s%n%n天王星(T5)%n1 氘 - 5000 L/s%n2 氖 - 450 L/s%n3 氩 - 250 L/s%n4 氪 - 100 L/s%n%n海王星(T6)%n1 氚 - 3000 L/s%n2 氦-3 - 500 L/s%n3 氨 - 400 L/s%n4 氙 - 350 L/s
 
 # Quest: How Do I Charge This Stuff?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALIA.name=我该怎么为这玩意充电？
@@ -14865,7 +14865,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKqw.desc=有源变压器可以进行任�
 
 # Quest: What Even is This?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKyA.name=§d§l这到底是啥？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKyA.desc=它不单是台多方块脱水机，也是台真空干燥炉，不过真空干燥炉没有单方块机器。它应该配合艾萨研磨机和工业浮选机这两台多方块机器，用于矿物研磨处理，这是一套进阶矿物处理系统，它需要一系列的配套机器，不过对于支持的矿石也可以提供许多新产出。%n%n[note]这台多方块机器现在可以在LuV阶段制造了！[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKyA.desc=它不单是台多方块脱水机，也是台真空干燥炉，不过真空干燥炉没有单方块机器。它应该配合艾萨磨机和浮选槽调节器这两台多方块机器，用于矿物研磨处理，这是一套进阶矿物处理系统，它需要一系列的配套机器，不过对于支持的矿石也可以提供许多新产出。%n%n[note]这台多方块机器现在可以在LuV阶段制造了！[/note]
 
 # Quest: Dyson Swarm Ground Unit
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAL3w.name=§9§l§n戴森云地面单元
@@ -14897,7 +14897,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAM0Q.desc=中子素纳米蜂群移动比�
 
 # Quest: Chemical Pseudo-Altercations
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAM1w.name=§5§l§n化学终结者
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAM1w.desc=尝试学习并了解世间一切事务的运行方式是聪颖的标志，然而，要达到真正的明智，还要了解如何跳过不重要的事情。作为科学与奥秘的掌控者，物质的理化属性已经不再是限制你前行的障碍。量子操纵者能帮你跳过一切不必要的”技术细节”。%n%n这个多方块结构的目标就是将GTNH中最受欢迎和最重要的加工线，特别是化工线，统统扔掉。由于配方中的套娃，你需要早期层级的材料来制作较高层级物品的替代物，因此有许多早期加工线在整个游戏过程中保持不变。更糟糕的是，为了满足不断增长的需求，你需要一遍又一遍的铺设这些产线。为了降低延迟，该多方块结构将在一个步骤中完成这些产线的工作，而不再需要其他额外的处理步骤。%n%n量子操纵者(Quantum-Force-Transformer,QFT),UEV阶段解锁，在你拥有了光学主机，一个永恒奇点，和一点其他材料后就可以制造。占地15*15，由许多种机械方块组成，其中的两种可以被升级来提高多方块结构的等级。尽管它在UEV时可用，但升级机械方块需要大量十分昂贵的材料，以使你能够跳过更多种生产线。比如，一级量子操纵者就可以为你跳过铂系处理线，而跳过凯芙拉产线则需要四级量子操纵者。%n%n量子操纵者的每个配方都代表一条你曾经痛苦着建设过的产线，或某条产线的大部分。例如，忘掉那些大化反吧，你可以通过输入碳，氧，氢等塑料在分子水平的元素成分，就得到大量的塑料产品。所有配方都有3个或更多输出产物，每个输出都有同等概率出现，即每个产物产出的概率是100%%除以配方输出产物的数量。想要增加某种产物产出的概率？有一些附加机制可供你使用。%n%n简而言之，量子操纵者通过使用大量的能量，操纵量子场来稳定分解简单的分子并将它们组装成更复杂的分子，而无需额外添加或再进行其他受限过程。唯一你需要为量子操纵者准备的非原料的输入材料是一些特殊的催化剂，它们是芯片工业的巅峰之作。能指引原子到达你需要的位置，来形成你所需要的产品。正由于这种特性，它们本身也永远不会损坏。%n%n这种直接过程将长处理链简化为一个步骤，能将世界上所有的化工教材扔进下水道。这种极致转化有两个后果：其一，这个过程所需要的能量极其巨大。其二，在量子领域，一切都不是确定的，因此产出结果也是不确定的，除非我们再进一步。将再多的能量，再好的材料扔进机器也不能改变这第二点，那下一步是什么？接下来的两个任务将告诉你答案。%n%n[note]提示：安装多个大宗催化剂仓将允许一台量子操纵者能够运行多种配方。[/note]%n%n[note]中文wiki 量子操纵者：  §1§n[url]https://gtnh.huijiwiki.com/p/59824[/url]§r[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAM1w.desc=尝试学习并了解世间一切事务的运行方式是聪颖的标志，然而，要达到真正的明智，还要了解如何跳过不重要的事情。作为科学与奥秘的掌控者，物质的理化属性已经不再是限制你前行的障碍。量子场重组仪能帮你跳过一切不必要的”技术细节”。%n%n这个多方块结构的目标就是将GTNH中最受欢迎和最重要的加工线，特别是化工线，统统扔掉。由于配方中的套娃，你需要早期层级的材料来制作较高层级物品的替代物，因此有许多早期加工线在整个游戏过程中保持不变。更糟糕的是，为了满足不断增长的需求，你需要一遍又一遍的铺设这些产线。为了降低延迟，该多方块结构将在一个步骤中完成这些产线的工作，而不再需要其他额外的处理步骤。%n%n量子场重组仪(Quantum-Force-Transformer,QFT),UEV阶段解锁，在你拥有了光学主机，一个永恒奇点，和一点其他材料后就可以制造。占地15*15，由许多种机械方块组成，其中的两种可以被升级来提高多方块结构的等级。尽管它在UEV时可用，但升级机械方块需要大量十分昂贵的材料，以使你能够跳过更多种生产线。比如，一级量子场重组仪就可以为你跳过铂系处理线，而跳过凯芙拉产线则需要四级量子场重组仪。%n%n量子场重组仪的每个配方都代表一条你曾经痛苦着建设过的产线，或某条产线的大部分。例如，忘掉那些大化反吧，你可以通过输入碳，氧，氢等塑料在分子水平的元素成分，就得到大量的塑料产品。所有配方都有3个或更多输出产物，每个输出都有同等概率出现，即每个产物产出的概率是100%%除以配方输出产物的数量。想要增加某种产物产出的概率？有一些附加机制可供你使用。%n%n简而言之，量子场重组仪通过使用大量的能量，操纵量子场来稳定分解简单的分子并将它们组装成更复杂的分子，而无需额外添加或再进行其他受限过程。唯一你需要为量子场重组仪准备的非原料的输入材料是一些特殊的催化剂，它们是芯片工业的巅峰之作。能指引原子到达你需要的位置，来形成你所需要的产品。正由于这种特性，它们本身也永远不会损坏。%n%n这种直接过程将长处理链简化为一个步骤，能将世界上所有的化工教材扔进下水道。这种极致转化有两个后果：其一，这个过程所需要的能量极其巨大。其二，在量子领域，一切都不是确定的，因此产出结果也是不确定的，除非我们再进一步。将再多的能量，再好的材料扔进机器也不能改变这第二点，那下一步是什么？接下来的两个任务将告诉你答案。%n%n[note]提示：安装多个大宗催化剂仓将允许一台量子场重组仪能够运行多种配方。[/note]%n%n[note]中文wiki 量子场重组仪：  §1§n[url]https://gtnh.huijiwiki.com/p/59824[/url]§r[/note]
 
 # Quest: Precise Assembler
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMEg.name=§9§l精密组装机

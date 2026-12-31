@@ -2,7 +2,7 @@
 item_ids:
   - gregtech:gt.blockmachines:15559
 navigation:
-  title: 行星气体钻机
+  title: 行星气体虹吸装置
   parent: reworks.md
   icon: gregtech:gt.blockmachines:15559
 categories:
@@ -11,11 +11,11 @@ author: Skorched
 date: 2026-05-27
 ---
 
-# 行星气体钻机
+# 行星气体虹吸装置
 <GameScene wrap="square" align="right">
   <ImportStructureLib controller="gregtech:gt.blockmachines:15559"/>
 </GameScene>
-<Color id="GREEN">行星气体钻机（PGS）</Color> 是一台 IV 级多方块，用于从木星、土星、天王星和海王星这些气态巨行星中无限抽取气体。<Color id="GREEN">PGS</Color> 和流体钻井机 <ItemImage id="gregtech:gt.blockmachines:149"/> 类似，只不过它必须建在这些行星上空的空间站里。每颗气态巨行星都有 4 种可抽取气体，但同一时间只能抽其中一种。通过调整输入总线中的编程电路数值，可以改变 <Color id="GREEN">PGS</Color> 的抽取深度，从而切换目标气体。升级加热线圈和能源仓，都可以提高机器的抽取速率（L/s）。
+<Color id="GREEN">行星气体虹吸装置（PGS）</Color> 是一台 IV 级多方块，用于从木星、土星、天王星和海王星这些气态巨行星中无限抽取气体。<Color id="GREEN">PGS</Color> 和流体钻井机 <ItemImage id="gregtech:gt.blockmachines:149"/> 类似，只不过它必须建在这些行星上空的空间站里。每颗气态巨行星都有 4 种可抽取气体，但同一时间只能抽其中一种。通过调整输入总线中的编程电路数值，可以改变 <Color id="GREEN">PGS</Color> 的抽取深度，从而切换目标气体。升级加热线圈和能源仓，都可以提高机器的抽取速率（L/s）。
 
 <br clear="all"/>
 

@@ -10,7 +10,7 @@ navigation:
   position: -501
 ---
 
-# 大型蒸汽锻造锤
+# 蒸汽锻压机
 
 <GameScene interactive={true} wrap="square" align="right" width="320" height="280">
   <ImportStructureLib controller="gregtech:gt.blockmachines:31083" tier={1} />
@@ -77,7 +77,7 @@ navigation:
 
 ## 机器用途
 
-大型蒸汽锻造锤使用锻造锤配方表。查看 NEI 时，先确认物品确实有锻造锤配方，再检查配方等级、输入数量和产物。
+蒸汽锻压机使用锻造锤配方表。查看 NEI 时，先确认物品确实有锻造锤配方，再检查配方等级、输入数量和产物。
 
 | 用途 | 常见加工与注意事项 |
 | --- | --- |
@@ -110,7 +110,7 @@ navigation:
 
 ## 供汽与产能
 
-大型蒸汽锻造锤最多同时执行 8 份**同一种配方**，不代表能在一轮中处理 8 种不同物品。实际并行数量还受原料数量、输出空间和 GUI 中的并行上限设置影响。
+蒸汽锻压机最多同时执行 8 份**同一种配方**，不代表能在一轮中处理 8 种不同物品。实际并行数量还受原料数量、输出空间和 GUI 中的并行上限设置影响。
 
 例如，一份制板配方需要 3 个锭并产出 2 个板，8 并行就需要 24 个锭，一轮产出 16 个板。只放入 8 个锭不能跑满 8 并行。
 
@@ -176,4 +176,4 @@ navigation:
 
 ## 参考资料
 
-- [GTNH 中文维基：大型蒸汽锻造锤](https://gtnh.huijiwiki.com/wiki/大型蒸汽锻造锤)
+- [GTNH 中文维基：蒸汽锻压机](https://gtnh.huijiwiki.com/wiki/蒸汽锻压机)

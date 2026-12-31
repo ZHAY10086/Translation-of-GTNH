@@ -20,7 +20,7 @@ tile.fluidSludge.0.name=不流动的废水
 # Death Messages
 death.attack.plasmabolt=%s死于滚烫的等离子体
 death.attack.plasmabolt.player=%1$s被%2$s使用等离子体击杀
-death.attack.gtpp.grinder=%s被艾萨研磨机磨灭了
+death.attack.gtpp.grinder=%s被艾萨磨机磨灭了
 
 # Alternative Materials
 item.itemPlateBatteryAlloy.name=电池合金板
@@ -3811,7 +3811,7 @@ item.BasicGenericChemItem.14.name=固体酸催化剂
 item.BasicGenericChemItem.15.name=无尽突变催化剂
 
 # Added 23/10/22
-miscutils.machines.QFTFluidMode=量子操纵者流体输出模式：%s
+miscutils.machines.QFTFluidMode=量子场重组仪流体输出模式：%s
 
 # Added 16/11/22
 item.BasicGenericChemItem.16.name=铂系金属催化剂
@@ -4080,13 +4080,13 @@ gtplusplus.blockcasings.3.14.name=未命名
 gtplusplus.blockcasings.3.15.name=抑制机械方块
 
 gtplusplus.blockcasings.4.3.name=电弧炉机械方块
-gtplusplus.blockcasings.4.4.name=量子操纵者线圈方块
+gtplusplus.blockcasings.4.4.name=量子场重组仪线圈方块
 gtplusplus.blockcasings.4.10.name=真空机械方块
 gtplusplus.blockcasings.4.11.name=涡轮引擎机械方块
 
-gtplusplus.blockcasings.5.0.name=艾萨研磨机外围机械方块
-gtplusplus.blockcasings.5.1.name=艾萨研磨机管道方块
-gtplusplus.blockcasings.5.2.name=艾萨研磨机齿轮箱
+gtplusplus.blockcasings.5.0.name=艾萨磨机外围机械方块
+gtplusplus.blockcasings.5.1.name=艾萨磨机管道方块
+gtplusplus.blockcasings.5.2.name=艾萨磨机齿轮箱
 gtplusplus.blockcasings.5.3.name=元素约束外壳
 gtplusplus.blockcasings.5.4.name=气涤塔外围机械方块
 gtplusplus.blockcasings.5.5.name=加强打印机械方块
@@ -4122,7 +4122,7 @@ gtplusplus.blockspecialcasings.1.5.name=特斯拉抑制机械方块
 gtplusplus.blockspecialcasings.1.6.name=太阳能塔机械方块
 gtplusplus.blockspecialcasings.1.7.name=盐抑制机械方块
 gtplusplus.blockspecialcasings.1.8.name=热隔绝机械方块
-gtplusplus.blockspecialcasings.1.9.name=浮选机机械方块
+gtplusplus.blockspecialcasings.1.9.name=浮选槽机械方块
 gtplusplus.blockspecialcasings.1.10.name=加强引擎机械方块
 gtplusplus.blockspecialcasings.1.11.name=分子抑制机械方块
 gtplusplus.blockspecialcasings.1.12.name=高压高流电容器
@@ -4170,11 +4170,11 @@ gt.blockmachines.cyclotron.tier.single.name=COMET - 紧凑式回旋加速器
 gt.blockmachines.fusioncomputer.tier.09.name=核聚变反应堆控制电脑 Mk-IV
 gt.blockmachines.fusioncomputer.tier.10.name=核聚变反应堆控制电脑 Mk-V
 gt.blockmachines.gtplusplus.autocrafter.multi.name=大规模自动装配机v1.01
-gt.blockmachines.gtpp.multimachine.isamill.name=艾萨研磨机
+gt.blockmachines.gtpp.multimachine.isamill.name=艾萨磨机
 gt.blockmachines.gtpp.multimachine.replicator.name=大型元素复制机
 gt.blockmachines.gtpp.multimachine.rocketengine.name=火箭引擎 F-1A
 gt.blockmachines.gtpp.multimachine.semifluidgenerator.name=大型半流质发电机
-gt.blockmachines.industrialalloysmelter.controller.tier.single.name=工业合金炉
+gt.blockmachines.industrialalloysmelter.controller.tier.single.name=聚成合金炉
 gt.blockmachines.industrialfluidheater.controller.tier.single.name=工业流体加热器
 gt.blockmachines.industrialmassfab.controller.tier.single.name=物质发生器CPU
 gt.blockmachines.industrialplatepress.controller.tier.single.name=工业辊压机
@@ -4186,9 +4186,9 @@ gt.blockmachines.lftr.controller.single.name=液态氟钍反应堆
 gt.blockmachines.multimachine.adv.blastfurnace.name=炽焱高炉
 gt.blockmachines.multimachine.adv.distillationtower.name=丹格特蒸馏厂
 gt.blockmachines.multimachine.adv.vacuumfurnace.name=真空干燥炉
-gt.blockmachines.multimachine.reallybigheatexchanger.name=特大热交换机
+gt.blockmachines.multimachine.reallybigheatexchanger.name=特大型热交换机
 gt.blockmachines.nuclearsaltprocessingplant.controller.tier.single.name=反应堆熔盐加工厂
-gt.blockmachines.quantumforcetransformer.controller.tier.single.name=量子操纵者
+gt.blockmachines.quantumforcetransformer.controller.tier.single.name=量子场重组仪
 gt.blockmachines.solartower.controller.tier.single.name=太阳能塔
 gt.blockmachines.sparge.controller.single.name=气涤塔
 gt.blockmachines.substation.01.input.single.name=能源站控制节点

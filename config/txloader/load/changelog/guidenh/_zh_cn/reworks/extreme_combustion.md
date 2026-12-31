@@ -54,7 +54,7 @@ date: 2026-05-27
 | 高辛烷值汽油 | 2,500 | 4.36 L/t | 8.72 L/t |
 
 
-<Color id="GREEN">ECE</Color> 有两种工作模式，如下所示。机器会根据可用输入自动切换。强烈建议使用增压，因为它会把最大 EU/t 提高到 3 倍，并把燃料效率从 100% 提高到 150%。液氧也不难维持，最简单的方案是专门建一台真空冷冻机 <ItemImage id="gregtech:gt.blockmachines:1002"/>，或者用 [行星气体钻机](./siphon.md) <ItemImage id="gregtech:gt.blockmachines:15559"/>。
+<Color id="GREEN">ECE</Color> 有两种工作模式，如下所示。机器会根据可用输入自动切换。强烈建议使用增压，因为它会把最大 EU/t 提高到 3 倍，并把燃料效率从 100% 提高到 150%。液氧也不难维持，最简单的方案是专门建一台真空冷冻机 <ItemImage id="gregtech:gt.blockmachines:1002"/>，或者用 [行星气体虹吸装置](./siphon.md) <ItemImage id="gregtech:gt.blockmachines:15559"/>。
 
 _默认模式_
 - 输入：燃料 + 每小时 8,000L 润滑油。

@@ -19,4 +19,4 @@ navigation:
   icon: gregtech:gt.blockmachines:31151
   position: -10001
 ---
-# 量子操纵者
+# 量子场重组仪

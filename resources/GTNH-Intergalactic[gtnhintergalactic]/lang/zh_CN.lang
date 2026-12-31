@@ -148,7 +148,7 @@ ig.button.extension=扩展
 ig.button.projects=项目
 
 # Planetary Gas Siphon
-gt.blockmachines.multimachine.ig.siphon.name=行星气体钻机
+gt.blockmachines.multimachine.ig.siphon.name=行星气体虹吸装置
 gt.blockmachines.multimachine.ig.siphon.type=泵
 gt.blockmachines.multimachine.ig.siphon.desc1=建造于绕行气态行星的空间站上
 gt.blockmachines.multimachine.ig.siphon.desc2=使用编程电路设置抽取的深度(1-4)
@@ -158,7 +158,7 @@ gt.blockmachines.multimachine.ig.siphon.desc5=可加载所在区块(电烙铁切
 gt.blockmachines.multimachine.ig.siphon.lore0=333:将太空采矿提升到另一个层次!
 gt.blockmachines.multimachine.ig.siphon.lore1=333:尽情吮吸吧！
 gt.blockmachines.multimachine.ig.siphon.lore2=333:用EU换取流体
-gt.blockmachines.multimachine.ig.siphon.lore3=根据定义，这个名字是错误的...
+gt.blockmachines.multimachine.ig.siphon.lore3=按定义来说，这名字就不对……
 
 # Space Elevator
 gt.blockmachines.multimachine.ig.elevator.name=太空电梯
@@ -276,7 +276,7 @@ ig.nei.elevatorpump.amount=总量
 ig.nei.elevatorpump.see_all=查看全部
 ig.nei.spaceproject.name=太空项目
 ig.nei.spaceproject.stages=阶段：
-ig.nei.siphon.name=行星气体钻机
+ig.nei.siphon.name=行星气体虹吸装置
 ig.nei.siphon.planet=行星
 ig.nei.siphon.depth=深度
 

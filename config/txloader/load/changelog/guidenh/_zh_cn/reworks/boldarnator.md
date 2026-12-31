@@ -2,7 +2,7 @@
 item_ids:
   - gregtech:gt.blockmachines:15556
 navigation:
-  title: 工业碎石机
+  title: 巨岩发生器
   parent: reworks.md
   icon: gregtech:gt.blockmachines:15556
 categories:

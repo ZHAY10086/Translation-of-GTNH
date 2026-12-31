@@ -19,7 +19,7 @@ date: 2026-05-31
 
 <Color id="GREEN">高温气冷反应堆（HTGR）</Color> 是一台 IV 级多方块裂变增殖反应堆，用于让 <Color id="GREEN">TRISO 燃料球</Color> <ItemImage id="kubatech:htgr_item_triso_fuel:1"/> 在反应堆中衰变，并回收其中极有价值的副产物。<Color id="GREEN">HTGR</Color> 启动时至少需要预先填入 100 个 TRISO 燃料球和 51,200L 氦气；但若内部燃料球数量低于上限 10,000 个，或氦气低于上限 512,000L，机器效率就会下降，同时耗电显著上升。你还可以额外提供 IC2 冷却液和/或蒸馏水，大幅加快衰变过程，把单次运行的最长时间从 1,000 秒压缩到仅 10 秒。每次运行开始时，<Color id="GREEN">HTGR</Color> 最多会消耗当前 TRISO 燃料球总量的 0.14% 和当前氦气总量的 0.05%；之后则以最低仅 1,536 EU/t 的耗电，连续 10 秒输出最多 5,000 L/t 的热冷却剂和 160,000 L/t 的蒸汽。产出的 <Color id="GREEN">枯竭 TRISO 燃料球</Color> 可以送入 <Color id="GREEN">工业离心机</Color> 回收，取回大部分原始原料，并额外得到诸如 <Color id="GREEN">阳光化合物</Color>、<Color id="GREEN">铟</Color>、<Color id="GREEN">镥粉</Color> 和 <Color id="GREEN">镧</Color> 等副产物。满效率状态下，燃料吞吐量最高可达每小时 5,094 个 TRISO 燃料球。
 
-这些热冷却剂可以送入 <Color id="GREEN">热交换器</Color> <ItemImage id="gregtech:gt.blockmachines:15557"/>、<Color id="GREEN">大型热交换器</Color> <ItemImage id="gregtech:gt.blockmachines:1154"/> 或 <Color id="GREEN">特大热交换机</Color> <ItemImage id="gregtech:gt.blockmachines:31079"/> 来产出过热蒸汽，也可以送入 <Color id="GREEN">超级热交换机</Color> 产出超临界蒸汽；随后再由大型蒸汽涡轮发电。满效率时，这条链路的总发电能力可以轻松超过 111A 的 LuV 功率。
+这些热冷却剂可以送入 <Color id="GREEN">热交换器</Color> <ItemImage id="gregtech:gt.blockmachines:15557"/>、<Color id="GREEN">大型热交换器</Color> <ItemImage id="gregtech:gt.blockmachines:1154"/> 或 <Color id="GREEN">特大型热交换机</Color> <ItemImage id="gregtech:gt.blockmachines:31079"/> 来产出过热蒸汽，也可以送入 <Color id="GREEN">超级热交换机</Color> 产出超临界蒸汽；随后再由大型蒸汽涡轮发电。满效率时，这条链路的总发电能力可以轻松超过 111A 的 LuV 功率。
 
 <Color id="GREEN">HTGR</Color> 与 <Color id="RED">钍高温反应堆（THTR）</Color> 很相似，但两者定位不同：<Color id="RED">THTR</Color> 运行时间更长，几乎不产出副产物；换句话说，<Color id="GREEN">HTGR</Color> 更适合拿来刷资源，而 <Color id="RED">THTR</Color> 更偏向纯发电。
 
@@ -110,11 +110,11 @@ date: 2026-05-31
 
 ## 发电：
 
-尽管维持成本不低，<Color id="GREEN">HTGR</Color> 仍然能在单次运行的最多 10 秒内，输出高达 5,000 L/t 的热冷却剂和 160,000 L/t 的蒸汽。光是热冷却剂吞吐量，就已经略高于 <Color id="GREEN">钍高温反应堆</Color> <ItemImage id="gregtech:gt.blockmachines:12733"/>，是流体反应堆输出的 72 倍，也是 <Color id="GREEN">深地热泵</Color> <ItemImage id="gregtech:gt.blockmachines:12729"/> 输出的 26 倍。这一规模不仅足以在超级热交换机中生产超临界蒸汽，也足以在热交换器、大型热交换器和特大热交换机中生产海量过热蒸汽。真正的问题在于：这么多热冷却剂意味着你需要同时建很多热交换设施，并准备极其庞大的蒸馏水供应。通常更推荐 <Color id="GREEN">超级热交换机（EHE）</Color>，因为超临界蒸汽链路的总发电量更高，哪怕你需要为此多建几台机器。
+尽管维持成本不低，<Color id="GREEN">HTGR</Color> 仍然能在单次运行的最多 10 秒内，输出高达 5,000 L/t 的热冷却剂和 160,000 L/t 的蒸汽。光是热冷却剂吞吐量，就已经略高于 <Color id="GREEN">钍高温反应堆</Color> <ItemImage id="gregtech:gt.blockmachines:12733"/>，是流体反应堆输出的 72 倍，也是 <Color id="GREEN">深地热泵</Color> <ItemImage id="gregtech:gt.blockmachines:12729"/> 输出的 26 倍。这一规模不仅足以在超级热交换机中生产超临界蒸汽，也足以在热交换器、大型热交换器和特大型热交换机中生产海量过热蒸汽。真正的问题在于：这么多热冷却剂意味着你需要同时建很多热交换设施，并准备极其庞大的蒸馏水供应。通常更推荐 <Color id="GREEN">超级热交换机（EHE）</Color>，因为超临界蒸汽链路的总发电量更高，哪怕你需要为此多建几台机器。
 
 换算关系如下：
 
-- 1 L/t 热冷却剂 = 200 L/t 超临界蒸汽（EHE）或 200 L/t 过热蒸汽（热交换器 / 大型热交换器 / 特大热交换机）
+- 1 L/t 热冷却剂 = 200 L/t 超临界蒸汽（EHE）或 200 L/t 过热蒸汽（热交换器 / 大型热交换器 / 特大型热交换机）
 - 200 L/t 超临界蒸汽 = 200 L/t 过热蒸汽 = 200 L/t 蒸汽
 - 160 L/t 蒸汽 = 1 L/t 蒸馏水
 

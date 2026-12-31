@@ -2,7 +2,7 @@
 item_ids:
   - gregtech:gt.blockmachines:15547
 navigation:
-  title: 进阶聚爆压缩机
+  title: 密度^2
   parent: reworks.md
   icon: gregtech:gt.blockmachines:15547
 categories:
@@ -11,12 +11,12 @@ author: Skorched
 date: 2026-05-27
 ---
 
-# 进阶聚爆压缩机
+# 密度^2
 
 <GameScene wrap="square" align="right">
   <ImportStructureLib controller="gregtech:gt.blockmachines:15547"/>
 </GameScene>
-<Color id="GREEN">进阶聚爆压缩机（Density^2）</Color> 是一台 IV 级多方块，用于借助炸药压缩板材与粉末。<Color id="GREEN">Density^2</Color> 是 <Color id="GREEN">聚爆压缩机</Color> <ItemImage id="gregtech:gt.blockmachines:1001"/> 的直接升级版，因为它拥有 <Color id="RED">200%</Color> 速度、污染减半，并且每两个电压等级会额外提供 1 并行。到了 UHV 阶段，它会被 [电动聚爆压缩机](./eic.md) <ItemImage id="gregtech:gt.blockmachines:15563"/> 取代。
+<Color id="GREEN">密度^2</Color> 是一台 IV 级多方块，用于借助炸药压缩板材与粉末。<Color id="GREEN">Density^2</Color> 是 <Color id="GREEN">聚爆压缩机</Color> <ItemImage id="gregtech:gt.blockmachines:1001"/> 的直接升级版，因为它拥有 <Color id="RED">200%</Color> 速度、污染减半，并且每两个电压等级会额外提供 1 并行。到了 UHV 阶段，它会被 [电动聚爆压缩机](./eic.md) <ItemImage id="gregtech:gt.blockmachines:15563"/> 取代。
 <br clear="all"/>
 
 > [!NOTE]

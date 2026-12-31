@@ -10,7 +10,7 @@ navigation:
   position: -501
 ---
 
-# 大型蒸汽压缩机
+# 蒸汽压实机
 
 <GameScene interactive={true} wrap="square" align="right" width="320" height="280">
   <ImportStructureLib controller="gregtech:gt.blockmachines:31078" tier={1} />
@@ -63,7 +63,7 @@ navigation:
 
 ## 机器用途
 
-大型蒸汽压缩机使用压缩机配方表。查看 NEI 时，先确认物品有压缩配方，再检查配方等级、输入数量、产物和特殊要求。
+蒸汽压实机使用压缩机配方表。查看 NEI 时，先确认物品有压缩配方，再检查配方等级、输入数量、产物和特殊要求。
 
 | 用途 | 常见加工与注意事项 |
 | --- | --- |
@@ -94,7 +94,7 @@ navigation:
 
 ## 供汽与产能
 
-大型蒸汽压缩机最多同时执行 8 份**同一种配方**，不代表能在一轮中处理 8 种不同物品。实际并行数量还受原料数量、输出空间和 GUI 中的并行上限设置影响。
+蒸汽压实机最多同时执行 8 份**同一种配方**，不代表能在一轮中处理 8 种不同物品。实际并行数量还受原料数量、输出空间和 GUI 中的并行上限设置影响。
 
 例如，一个压块配方用 9 个锭生成 1 个金属块，那么 8 并行需要 72 个锭，一轮产出 8 个金属块。
 
@@ -162,4 +162,4 @@ navigation:
 
 ## 相关页面
 
-- [GTNH 中文维基：大型蒸汽压缩机](https://gtnh.huijiwiki.com/wiki/大型蒸汽压缩机)
+- [GTNH 中文维基：蒸汽压实机](https://gtnh.huijiwiki.com/wiki/蒸汽压实机)

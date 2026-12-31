@@ -192,7 +192,7 @@ ig.button.extension=扩展
 ig.button.projects=项目
 
 # Planetary Gas Siphon
-gt.blockmachines.multimachine.ig.siphon.name=行星气体钻机
+gt.blockmachines.multimachine.ig.siphon.name=行星气体虹吸装置
 gt.blockmachines.multimachine.ig.siphon.type=泵，PGS
 gt.blockmachines.multimachine.ig.siphon.desc0=每个线圈等级提供§a+%s%%§7速度增益
 gt.blockmachines.multimachine.ig.siphon.desc1=建造于绕行气态行星的空间站上
@@ -203,7 +203,7 @@ gt.blockmachines.multimachine.ig.siphon.desc5=可加载所在区块(电烙铁切
 gt.blockmachines.multimachine.ig.siphon.lore0=将太空采矿提升到另一个层次!
 gt.blockmachines.multimachine.ig.siphon.lore1=尽情吮吸吧！
 gt.blockmachines.multimachine.ig.siphon.lore2=用EU换取流体
-gt.blockmachines.multimachine.ig.siphon.lore3=根据定义，这个名字是错误的...
+gt.blockmachines.multimachine.ig.siphon.lore3=按定义来说，这名字就不对……
 
 # Dyson Swarm
 gt.blockmachines.multimachine.ig.dyson.name=戴森云地面单元
@@ -301,7 +301,7 @@ ig.nei.elevatorpump.name=太空钻机
 ig.nei.elevatorpump.see_all=查看全部
 ig.nei.spaceproject.name=太空项目
 ig.nei.spaceproject.stages=阶段：
-ig.nei.siphon.name=行星气体钻机
+ig.nei.siphon.name=行星气体虹吸装置
 nei.options.tools.dump.ig=GTNH-银河
 nei.options.tools.dump.ig.asteroid=太空采矿小行星
 nei.options.tools.dump.ig.asteroids=太空采矿小行星
@@ -440,7 +440,7 @@ ig.infodata.gas_siphon.eu_required.fmt=能量需求：§e%s§r EU/t
 
 # Multiblocks
 gt.blockmachines.dysonswarm.name=戴森云地面单元
-gt.blockmachines.planetarygassiphon.name=行星气体钻机
+gt.blockmachines.planetarygassiphon.name=行星气体虹吸装置
 gt.blockmachines.projectmoduleassemblert1.name=太空组装模块 Mk-I
 gt.blockmachines.projectmoduleassemblert2.name=太空组装模块 Mk-II
 gt.blockmachines.projectmoduleassemblert3.name=太空组装模块 Mk-III

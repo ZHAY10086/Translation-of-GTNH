@@ -2,7 +2,7 @@
 item_ids:
   - gregtech:gt.blockmachines:15560
 navigation:
-  title: 工业浮选机
+  title: 浮选槽调节器
   parent: reworks.md
   icon: gregtech:gt.blockmachines:15560
 categories:
@@ -11,12 +11,12 @@ author: Skorched
 date: 2026-05-27
 ---
 
-# 工业浮选机
+# 浮选槽调节器
 
 <GameScene wrap="square" align="right">
   <ImportStructureLib controller="gregtech:gt.blockmachines:15560"/>
 </GameScene>
-<Color id="GREEN">工业浮选机（FCR）</Color> 是一台 LuV 级多方块，用于将研磨矿石、松油和黄药粉加工成各种金属泡沫。随后，这些金属泡沫可以送入真空干燥炉或乌图普-塔努里 <ItemImage id="gregtech:gt.blockmachines:995"/>，进一步产出对应的稀有金属复合物。<Color id="GREEN">FCR</Color> 一次只能处理一种材料，因为它会永久锁定为首次运行的配方，不过依靠无损超频，它的扩展性依然很强。
+<Color id="GREEN">浮选槽调节器（FCR）</Color> 是一台 LuV 级多方块，用于将研磨矿石、松油和黄药粉加工成各种金属泡沫。随后，这些金属泡沫可以送入真空干燥炉或乌图普-塔努里 <ItemImage id="gregtech:gt.blockmachines:995"/>，进一步产出对应的稀有金属复合物。<Color id="GREEN">FCR</Color> 一次只能处理一种材料，因为它会永久锁定为首次运行的配方，不过依靠无损超频，它的扩展性依然很强。
 <br clear="all"/>
 
 > [!NOTE]

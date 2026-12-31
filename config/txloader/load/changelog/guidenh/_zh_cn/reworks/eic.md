@@ -15,7 +15,7 @@ date: 2026-05-27
 <GameScene wrap="square" align="right">
   <ImportStructureLib controller="gregtech:gt.blockmachines:15563"/>
 </GameScene>
-<Color id="GREEN">电动聚爆压缩机（EIC）</Color> 是一台 UHV 级多方块，用于借助电力而非炸药来压缩板材与粉末。<Color id="GREEN">EIC</Color> 是 <Color id="GREEN">聚爆压缩机</Color> <ItemImage id="gregtech:gt.blockmachines:1001"/> 与 <Color id="GREEN">进阶聚爆压缩机</Color> <ItemImage id="gregtech:gt.blockmachines:15547"/> 的直接升级版，因为它不再消耗炸药，可把原本 1 秒的配方时长压缩到 1 tick，并且最多可提供 256 并行。<Color id="GREEN">EIC</Color> 也是唯一能够制造 <Color id="GREEN">磁流体约束恒星物质（MHDCSM）</Color> 零件的机器，因此通往 UXV 的流程里它是硬性必需品，也因此强烈建议尽早搭建。
+<Color id="GREEN">电动聚爆压缩机（EIC）</Color> 是一台 UHV 级多方块，用于借助电力而非炸药来压缩板材与粉末。<Color id="GREEN">EIC</Color> 是 <Color id="GREEN">聚爆压缩机</Color> <ItemImage id="gregtech:gt.blockmachines:1001"/> 与 <Color id="GREEN">密度^2</Color> <ItemImage id="gregtech:gt.blockmachines:15547"/> 的直接升级版，因为它不再消耗炸药，可把原本 1 秒的配方时长压缩到 1 tick，并且最多可提供 256 并行。<Color id="GREEN">EIC</Color> 也是唯一能够制造 <Color id="GREEN">磁流体约束恒星物质（MHDCSM）</Color> 零件的机器，因此通往 UXV 的流程里它是硬性必需品，也因此强烈建议尽早搭建。
 
 <br clear="all"/>
 
