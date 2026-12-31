@@ -9,4 +9,4 @@ navigation:
   icon: gregtech:gt.blockmachines:31150
   position: -8001
 ---
-# 巨型合金冶炼炉
+# 巨型合金高炉
