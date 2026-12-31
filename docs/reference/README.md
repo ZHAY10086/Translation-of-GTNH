@@ -18,3 +18,9 @@ node scripts/fetch-paratranz-source.mjs --resume
 ```
 
 说明：脚本支持环境变量 `PARATRANZ_TOKEN`、`PARATRANZ_PROJECT_ID`（默认 `4964`）和 `PARATRANZ_SOURCE_DIR`。
+
+## 后续快照与官方库对照（2026-12-29）
+
+- `paratranz-source-20261229/`：2026-12-29 重新拉取的 ParaTranz 原文（969 个文件），与 12-18 参照相比英文原文实质无变化。
+- `official-source-20261229/`：官方库 `GTNewHorizons/GTNH-Translations` master HEAD `373954b`（2026-12-28）的 `daily-history/` 英文原文全量快照（886 个文件），按官方库原始结构存放（`GregTech.lang`、`config/`、`resources/`，其中 `en_US` 对应本仓的 `zh_CN`）。
+- `SOURCE-CHANGES-20261229.md` / `.csv`：官方库最新原文与当前原文参照（`paratranz-source/`）的逐文件、逐键变更表，附当前中文译文供复核。
