@@ -12182,16 +12182,16 @@ betterquesting.questline.AAAAAAAAAAAAAAAAAAAAFg.name=奇术学徒
 betterquesting.questline.AAAAAAAAAAAAAAAAAAAAFg.desc=魔法的奥秘皆藏于此。卓越的成就，但也需要大量的工作。我将成为你的导师。照我的指导，你将成为一位伟大的法师，就像我。
 
 # Quest: The Choice: Ordo
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA-A.name=选择：秩序
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA-A.desc=给我6个秩序魔晶，我就会把这个灵气节点给你。希望它能为你带来好处。不过注意，别把这个节点和其他的灵气节点放得太近，如果你放得太近，灵气节点的vis可能就会被更强大的灵气节点吞噬掉。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA-A.name=选择：Ordo
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA-A.desc=给我6个秩序魔晶簇，我就会把这个灵气节点给你。希望它能为你带来好处。不过注意，别把这个节点和其他的灵气节点放得太近，如果你放得太近，灵气节点的Vis可能就会被更强大的灵气节点吞噬掉。
 
 # Quest: The Choice: Aqua
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA-Q.name=选择：水
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA-Q.desc=给我6个水之魔晶，我就会把这个灵气节点给你。希望它能为你带来好处。不过注意，别把这个节点和其他的灵气节点放得太近，如果你放得太近，灵气节点的vis可能就会被更强大的灵气节点吞噬掉。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA-Q.name=选择：Aqua
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA-Q.desc=给我6个水之魔晶簇，我就会把这个灵气节点给你。希望它能为你带来好处。不过注意，别把这个节点和其他的灵气节点放得太近，如果你放得太近，灵气节点的Vis可能就会被更强大的灵气节点吞噬掉。
 
 # Quest: The Choice: Aer
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA-g.name=选择：风
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA-g.desc=给我6个风之魔晶，我就会把这个灵气节点给你。希望它能为你带来好处。不过注意，别把这个节点和其他的灵气节点放得太近，如果你放得太近，灵气节点的vis可能就会被更强大的灵气节点吞噬掉。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA-g.name=选择：Aer
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA-g.desc=给我6个风之魔晶簇，我就会把这个灵气节点给你。希望它能为你带来好处。不过注意，别把这个节点和其他的灵气节点放得太近，如果你放得太近，灵气节点的Vis可能就会被更强大的灵气节点吞噬掉。
 
 # Quest: Not Just For Decoration
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA-w.name=不仅是用来装饰
@@ -12275,7 +12275,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAA8w.desc=作为一名奇术使，你喜�
 
 # Quest: The Choice: Ignis
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9A.name=选择：Ignis
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9A.desc=给我6个火之魔晶，我就会把这个灵气节点给你。希望它能为你带来好处。不过注意，别把这个节点和其他的灵气节点放得太近，如果你放得太近，灵气节点的vis可能就会被更强大的灵气节点吞噬掉。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9A.desc=给我6个火之魔晶簇，我就会把这个灵气节点给你。希望它能为你带来好处。不过注意，别把这个节点和其他的灵气节点放得太近，如果你放得太近，灵气节点的Vis可能就会被更强大的灵气节点吞噬掉。
 
 # Quest: The Choice...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9Q.name=选择……
@@ -12283,11 +12283,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9Q.desc=到目前为止，你应该已�
 
 # Quest: The Choice: Terra
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9g.name=选择：Terra
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9g.desc=给我6个地之魔晶，我就会把这个灵气节点给你。希望它能为你带来好处。不过注意，别把这个节点和其他的灵气节点放得太近，如果你放得太近，灵气节点的vis可能就会被更强大的灵气节点吞噬掉。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9g.desc=给我6个地之魔晶簇，我就会把这个灵气节点给你。希望它能为你带来好处。不过注意，别把这个节点和其他的灵气节点放得太近，如果你放得太近，灵气节点的Vis可能就会被更强大的灵气节点吞噬掉。
 
 # Quest: The Choice: Perditio
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9w.name=选择：Perditio
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9w.desc=给我6个混沌魔晶，我就会把这个灵气节点给你。希望它能为你带来好处。不过注意，别把这个节点和其他的灵气节点放得太近，如果你放得太近，灵气节点的vis可能就会被更强大的灵气节点吞噬掉。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9w.desc=给我6个混沌魔晶簇，我就会把这个灵气节点给你。希望它能为你带来好处。不过注意，别把这个节点和其他的灵气节点放得太近，如果你放得太近，灵气节点的Vis可能就会被更强大的灵气节点吞噬掉。
 
 # Quest: This is the End...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA_A.name=恭喜毕业…
