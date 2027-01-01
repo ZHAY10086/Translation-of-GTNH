@@ -278,7 +278,7 @@ enderio.blockFusedQuartz.darkFusedQuartz.name=黑暗石英玻璃
 enderio.blockFusedQuartz.darkFusedGlass.name=黑暗纯净玻璃
 
 item.enderio.itemFusedQuartzFrame.name=石英玻璃框
-enderio.itemPowderIngot=粉和粒
+enderio.itemPowderIngot=粉和锭
 
 #Alloys
 enderio.itemAlloy.name=合金锭

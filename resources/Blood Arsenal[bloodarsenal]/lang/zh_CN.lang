@@ -3,8 +3,8 @@ itemGroup.BA_TAB=血之兵工厂
 
 #Blocks
 tile.blood_stone_1.name=空白血石块
-tile.blood_stone_2.name=加强血石块
-tile.blood_stone_3.name=灌输血石块
+tile.blood_stone_2.name=强化血石块
+tile.blood_stone_3.name=注血血石块
 tile.blood_stone_4.name=恶魔血石块
 tile.blood_stone_5.name=悬幽血石块
 tile.blood_tnt.name=血之TNT

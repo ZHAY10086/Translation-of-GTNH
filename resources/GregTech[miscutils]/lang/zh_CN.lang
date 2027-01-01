@@ -1520,15 +1520,15 @@ item.crushedCentrifugedFluorcaphite.name=离心氟碳铈矿矿石
 item.crushedPurifiedFluorcaphite.name=洗净的氟碳铈矿矿石
 item.dustImpureFluorcaphite.name=含杂氟碳铈矿粉
 item.dustPureFluorcaphite.name=洁净氟碳铈矿粉
-item.itemDustFlorencite.name=磷铝铈矿粉
-item.itemDustTinyFlorencite.name=小撮磷铝铈矿粉
-item.itemDustSmallFlorencite.name=小堆磷铝铈矿粉
-item.crushedFlorencite.name=粉碎的磷铝铈矿矿石
-item.oreRawFlorencite.name=粗磷铝铈矿矿石
-item.crushedCentrifugedFlorencite.name=离心磷铝铈矿矿石
-item.crushedPurifiedFlorencite.name=洗净的磷铝铈矿矿石
-item.dustImpureFlorencite.name=含杂磷铝铈矿粉
-item.dustPureFlorencite.name=洁净磷铝铈矿粉
+item.itemDustFlorencite.name=磷铝钐石粉
+item.itemDustTinyFlorencite.name=小撮磷铝钐石粉
+item.itemDustSmallFlorencite.name=小堆磷铝钐石粉
+item.crushedFlorencite.name=粉碎的磷铝钐石矿石
+item.oreRawFlorencite.name=粗磷铝钐石矿石
+item.crushedCentrifugedFlorencite.name=离心磷铝钐石矿石
+item.crushedPurifiedFlorencite.name=洗净的磷铝钐石矿石
+item.dustImpureFlorencite.name=含杂磷铝钐石粉
+item.dustPureFlorencite.name=洁净磷铝钐石粉
 item.itemDustCryoliteF.name=冰晶石（F）粉
 item.itemDustTinyCryoliteF.name=小撮冰晶石（F）粉
 item.itemDustSmallCryoliteF.name=小堆冰晶石（F）粉
@@ -2021,8 +2021,8 @@ block.ArceusAlloy2B.standard.name=阿尔宙斯合金2B块
 block.AstralTitanium.frame.name=星体钛框架
 block.AstralTitanium.standard.name=星体钛块
 block.BabbitAlloy.standard.name=巴氏合金块
-block.BlackMetal.frame.name=黑物质框架
-block.BlackMetal.standard.name=黑物质块
+block.BlackMetal.frame.name=黑金属框架
+block.BlackMetal.standard.name=黑金属块
 block.BlackTitanium.standard.name=黑钛块
 block.BloodSteel.frame.name=血钢框架
 block.BloodSteel.standard.name=血钢块
@@ -2035,7 +2035,7 @@ block.ChromaticGlass.standard.name=彩色玻璃块
 block.CinobiteA243.frame.name=西诺柏A243框架
 block.CinobiteA243.standard.name=西诺柏A243块
 block.Curium.standard.name=锔块
-block.Dragonblood.frame.name=钻石框架
+block.Dragonblood.frame.name=龙血框架
 block.Dragonblood.standard.name=龙血块
 block.EglinSteel.frame.name=埃格林钢框架
 block.EglinSteel.standard.name=埃格林钢块
@@ -2126,7 +2126,7 @@ block.TantalumCarbide.standard.name=碳化钽块
 block.Thallium.frame.name=铊框架
 block.Thallium.standard.name=铊块
 block.Titansteel.frame.name=泰坦精钢框架
-block.Titansteel.standard.name=泰坦精钢块6
+block.Titansteel.standard.name=泰坦精钢块
 block.TriniumNaquadahAlloy.standard.name=三元硅岩合金块
 block.TriniumNaquadahCarbonite.frame.name=掺碳三元硅岩合金框架
 block.TriniumNaquadahCarbonite.standard.name=掺碳三元硅岩合金块
@@ -2176,7 +2176,7 @@ tile.OreAgarditeNd.name=钇砷铜矿（Nd）矿石
 tile.OreHibonite.name=黑铝钙石矿石
 tile.OreCerite.name=铈硅石矿石
 tile.OreFluorcaphite.name=氟碳铈矿矿石
-tile.OreFlorencite.name=磷铝铈矿矿石
+tile.OreFlorencite.name=磷铝钐石矿石
 tile.OreCryoliteF.name=冰晶石（F）矿石
 
 # Misc
@@ -2349,11 +2349,11 @@ item.itemDustPerroudite.name=溴硫银汞粉
 item.itemDustTinyPerroudite.name=小撮溴硫银汞粉
 item.itemDustSmallPerroudite.name=小堆溴硫银汞粉
 
-tile.OreDemicheleite.name=溴硫铋矿石
-item.crushedDemicheleite.name=粉碎溴硫铋矿石
-item.oreRawDemicheleite.name=粗溴硫铋矿石
-item.crushedCentrifugedDemicheleite.name=离心溴硫铋矿石
-item.crushedPurifiedDemicheleite.name=洗净的溴硫铋矿石
+tile.OreDemicheleite.name=溴硫铋矿矿石
+item.crushedDemicheleite.name=粉碎溴硫铋矿矿石
+item.oreRawDemicheleite.name=粗溴硫铋矿矿石
+item.crushedCentrifugedDemicheleite.name=离心溴硫铋矿矿石
+item.crushedPurifiedDemicheleite.name=洗净的溴硫铋矿矿石
 item.dustImpureDemicheleite.name=含杂溴硫铋矿粉
 item.dustPureDemicheleite.name=纯净溴硫铋矿粉
 item.itemDustDemicheleite.name=溴硫铋矿粉
@@ -2437,14 +2437,14 @@ item.itemDustRadioactiveMineralMix.name=奇异粉
 item.itemDustTinyRadioactiveMineralMix.name=小撮奇异粉
 item.itemDustSmallRadioactiveMineralMix.name=小堆奇异粉
 
-tile.OreDemicheleiteBr.name=溴硫铋（Br）矿石
-item.crushedDemicheleiteBr.name=粉碎溴硫铋（Br）矿石
-item.oreRawDemicheleiteBr.name=粗溴硫铋（Br）矿石
-item.crushedCentrifugedDemicheleiteBr.name=离心溴硫铋（Br）矿石
-item.crushedPurifiedDemicheleiteBr.name=洗净的溴硫铋（Br）矿石
-item.dustImpureDemicheleiteBr.name=含杂溴硫铋（Br）粉
-item.dustPureDemicheleiteBr.name=纯净溴硫铋（Br）粉
-item.itemDustDemicheleiteBr.name=溴硫铋（Br）粉
+tile.OreDemicheleiteBr.name=溴硫铋矿（Br）矿石
+item.crushedDemicheleiteBr.name=粉碎溴硫铋矿（Br）矿石
+item.oreRawDemicheleiteBr.name=粗溴硫铋矿（Br）矿石
+item.crushedCentrifugedDemicheleiteBr.name=离心溴硫铋矿（Br）矿石
+item.crushedPurifiedDemicheleiteBr.name=洗净的溴硫铋矿（Br）矿石
+item.dustImpureDemicheleiteBr.name=含杂溴硫铋矿（Br）粉
+item.dustPureDemicheleiteBr.name=纯净溴硫铋矿（Br）粉
+item.itemDustDemicheleiteBr.name=溴硫铋矿（Br）粉
 
 
 # Materials
@@ -2968,8 +2968,8 @@ item.GTPP.BattPack.09.name.name=充电工具包[UHV]
 
 # Added 13/3/19
 item.gtpp.debug.scanner.name=GT++Debug扫描器
-item.itemDustTinyDemicheleiteBr.name=小撮溴硫铋（Br）
-item.itemDustSmallDemicheleiteBr.name=小堆溴硫铋（Br）
+item.itemDustTinyDemicheleiteBr.name=小撮溴硫铋矿（Br）
+item.itemDustSmallDemicheleiteBr.name=小堆溴硫铋矿（Br）
 tile.Block of Lithium 7.name=锂-7块
 
 # Added 14/3/19
@@ -3076,24 +3076,24 @@ item.itemPlateDoubleBabbitAlloy.name=双重巴氏合金板
 item.itemCellBabbitAlloy.name=巴氏合金单元
 tile.Block of Babbit Alloy.name=巴氏合金块
 
-item.itemIngotBlackMetal.name=黑物质锭
-item.itemHotIngotBlackMetal.name=热黑物质锭
-item.itemDustBlackMetal.name=黑物质粉
-item.itemDustTinyBlackMetal.name=小撮黑物质粉
-item.itemDustSmallBlackMetal.name=小堆黑物质粉
-item.itemNuggetBlackMetal.name=黑物质粒
-item.itemPlateBlackMetal.name=黑物质板
-item.itemPlateDoubleBlackMetal.name=双重黑物质板
-item.itemBoltBlackMetal.name=黑物质螺栓
-item.itemRodBlackMetal.name=黑物质杆
-item.itemRodLongBlackMetal.name=长黑物质杆
-item.itemRingBlackMetal.name=黑物质环
-item.itemScrewBlackMetal.name=黑物质螺丝
-item.itemRotorBlackMetal.name=黑物质转子
-item.itemGearBlackMetal.name=黑物质齿轮
-item.itemCellBlackMetal.name=黑物质单元
-tile.Block of Black Metal.name=黑物质块
-tile.Black Metal Frame Box.name=黑物质框架
+item.itemIngotBlackMetal.name=黑金属锭
+item.itemHotIngotBlackMetal.name=热黑金属锭
+item.itemDustBlackMetal.name=黑金属粉
+item.itemDustTinyBlackMetal.name=小撮黑金属粉
+item.itemDustSmallBlackMetal.name=小堆黑金属粉
+item.itemNuggetBlackMetal.name=黑金属粒
+item.itemPlateBlackMetal.name=黑金属板
+item.itemPlateDoubleBlackMetal.name=双重黑金属板
+item.itemBoltBlackMetal.name=黑金属螺栓
+item.itemRodBlackMetal.name=黑金属杆
+item.itemRodLongBlackMetal.name=长黑金属杆
+item.itemRingBlackMetal.name=黑金属环
+item.itemScrewBlackMetal.name=黑金属螺丝
+item.itemRotorBlackMetal.name=黑金属转子
+item.itemGearBlackMetal.name=黑金属齿轮
+item.itemCellBlackMetal.name=黑金属单元
+tile.Block of Black Metal.name=黑金属块
+tile.Black Metal Frame Box.name=黑金属框架
 
 
 # Added 29/04/2019
@@ -3278,7 +3278,7 @@ item.itemPlateDenseAbyssalAlloy.name=致密深渊合金板
 item.itemPlateDenseArcanite.name=致密奥金板
 item.itemPlateDenseArceusAlloy2B.name=致密阿尔宙斯合金2B板
 item.itemPlateDenseAstralTitanium.name=致密星体钛板
-item.itemPlateDenseBlackMetal.name=致密黑物质板
+item.itemPlateDenseBlackMetal.name=致密黑金属板
 item.itemPlateDenseBloodSteel.name=致密血钢板
 item.itemPlateDenseBotmium.name=致密博特姆合金板
 item.itemPlateDenseCelestialTungsten.name=致密天体钨板
@@ -3391,7 +3391,7 @@ item.itemHeavyPlateRhugnor.name=重型鲁格诺板
 item.itemHeavyPlateAdvancedNitinol.name=重型高级镍钛诺板
 item.itemHeavyPlateAstralTitanium.name=重型星体钛板
 item.itemHeavyPlateCelestialTungsten.name=重型天体钨板
-item.itemHeavyPlateBlackMetal.name=重型黑物质板
+item.itemHeavyPlateBlackMetal.name=重型黑金属板
 item.itemHeavyPlateAncientGranite.name=重型古花岗岩板
 
 item.GTPP.bauble.fireprotection.0.name=超级披萨手套
@@ -3427,11 +3427,11 @@ item.null.name=无效物品，请到github反馈
 
 
 # Added 24/8/19
-tile.OreGreenockite.name=硫镉矿石
-item.crushedGreenockite.name=粉碎的硫镉矿石
-item.oreRawGreenockite.name=粗硫镉矿石
-item.crushedCentrifugedGreenockite.name=离心硫镉矿石
-item.crushedPurifiedGreenockite.name=洗净的硫镉矿石
+tile.OreGreenockite.name=硫镉矿矿石
+item.crushedGreenockite.name=粉碎的硫镉矿矿石
+item.oreRawGreenockite.name=粗硫镉矿矿石
+item.crushedCentrifugedGreenockite.name=离心硫镉矿矿石
+item.crushedPurifiedGreenockite.name=洗净的硫镉矿矿石
 item.dustImpureGreenockite.name=含杂硫镉矿粉
 item.dustPureGreenockite.name=洁净硫镉矿粉
 item.itemDustGreenockite.name=硫镉矿粉

@@ -165,25 +165,25 @@ option.wawla.pixelmon.showAbility=是否显示能力?
 option.wawla.pixelmon.showHeldItem=是否显示持有物品?
 option.wawla.pixelmon.showNature=是否显示天性?
 option.wawla.pixelmon.showSize=是否显示成长状态?
-option.wawla.pixelmon.showIV=Show IV's?
-option.wawla.pixelmon.showEV=Show EV's?
+option.wawla.pixelmon.showIV=显示个体值？
+option.wawla.pixelmon.showEV=显示努力值？
 
 #Thaumcraft Tooltips
 tooltip.wawla.thaumcraft.aspect=要素
-tooltip.wawla.thaumcraft.linked=链接
+tooltip.wawla.thaumcraft.linked=已链接
 tooltip.wawla.thaumcraft.dimension=维度
 tooltip.wawla.thaumcraft.experience=经验
 
 #Thaumcraft Options
-option.wawla.thaumcraft.jarAspect=是否显示罐中要素?
-option.wawla.thaumcraft.jarAmount=是否显示源质数量?
-option.wawla.thaumcraft.mirrorLink=是否显示魔镜链接?
-option.wawla.thaumcraft.mirrorDim=是否显示魔镜维度?
-option.wawla.thaumcraft.jarEXP=是否显示罐中经验?
-option.wawla.thaumcraft.wandItem=是否显示充能时间?
-option.wawla.thaumcraft.wandCharge=是否显示法杖充能?
-option.wawla.thaumcraft.pedestalItem=是否显示基座物品?
-option.wawla.thaumcraft.deconAspect=是否显示解构要素?
+option.wawla.thaumcraft.jarAspect=是否显示罐中要素？
+option.wawla.thaumcraft.jarAmount=是否显示罐中要素数量？
+option.wawla.thaumcraft.mirrorLink=是否显示魔镜链接坐标？
+option.wawla.thaumcraft.mirrorDim=是否显示魔镜链接维度？
+option.wawla.thaumcraft.jarEXP=是否显示罐中经验？
+option.wawla.thaumcraft.wandItem=是否显示充能物品？
+option.wawla.thaumcraft.wandCharge=是否显示法杖充能？
+option.wawla.thaumcraft.pedestalItem=是否显示基座物品？
+option.wawla.thaumcraft.deconAspect=是否显示解构台要素？
 
 #Artifice Enchantment Descriptions
 description.enchantment.artifice.invisible=一种盔甲魔咒，可使装备的盔甲看起来隐形。
@@ -209,125 +209,125 @@ description.enchantment.ttinkerer:desintegrate=附魔后的工具能够非常轻
 description.enchantment.ttinkerer:vampirism=此魔咒仅能用于武器。当此武器对敌人造成伤害时，会将伤害数值的一部分作为生命值返还给使用者。
 description.enchantment.ttinkerer:dispersedStrike=此魔咒仅能用于武器。在对一个目标进行第一次攻击时攻击力翻倍，继续攻击威力会下降。
 description.enchantment.ttinkerer:focusedStrike=此魔咒仅能用于武器。对一个目标的首次攻击威力会下降，但多次攻击同一目标威力会上升。
-description.enchantment.ttinkerer:finalStrike=此魔咒仅能用于武器. 有几率打出三倍伤害.
-description.enchantment.ttinkerer:valiance=此魔咒仅能用于武器. 附魔后的武器在佩戴者生命垂危时威力会上升.
-description.enchantment.ttinkerer:quickDraw=此魔咒仅能用于弓，附魔后的弓拉弓速度将会加快。
+description.enchantment.ttinkerer:finalStrike=该魔咒只能应用于剑。造成伤害时，此效果有几率使伤害变为三倍。
+description.enchantment.ttinkerer:valiance=该魔咒只能应用于剑。持有者生命值较低时，此效果会提高造成的伤害。
+description.enchantment.ttinkerer:quickDraw=该魔咒适用于弓，装备后可使弓完全拉满所需的时间更短。
 
 #Ars Magica 2 Enchantment Descriptions
-description.enchantment.magicresist=Reduces amount of damage received from magical sources.
+description.enchantment.magicresist=降低来自魔法来源的伤害。
 description.enchantment.soulbound=当玩家死亡并重生时，该物品仍会留在物品栏中，不会掉落。
 
 #Red Power 2 Enchantment Descriptions
-description.enchantment.vorpal=Increases the chance that a mob will drop its head on death.
-description.enchantment.disjunction=Increases damage dealt to Enderman and Wither Skeletons.
+description.enchantment.vorpal=提高生物死亡时掉落其头颅的概率。
+description.enchantment.disjunction=提高对末影人和凋灵骷髅造成的伤害。
 
 #Special Mobs Enchantment Descriptions
-description.enchantment.SpecialMobs.painBow=A bow based enchantment which deals additional damage which will bypass protection. Each level deals an additional half heart of damage.
-description.enchantment.SpecialMobs.painSword=A sword based enchantment which deals additional damage which will bypass protection. Each level deals an additional half heart of damage.
-description.enchantment.SpecialMobs.plagueBow=用于弓的魔咒，为受击的生物施加一个随机负面效果（迟缓/反胃/失明/饥饿/虚弱/中毒）。
-description.enchantment.SpecialMobs.plagueSword=用于剑的魔咒，为受击的生物施加一个随机负面效果（迟缓/反胃/失明/饥饿/虚弱/中毒）。
-description.enchantment.SpecialMobs.poisonBow=A bow based enchantment which gives the damaged mob poison. Each level increases the power of the poison effect applied.
-description.enchantment.SpecialMobs.poisonSword=A sword based enchantment which gives the damaged mob poison. Each level increases the power of the poison effect applied.
+description.enchantment.SpecialMobs.painBow=一种适用于弓的魔咒，可造成无视保护效果的额外伤害。每级额外造成半颗心的伤害。
+description.enchantment.SpecialMobs.painSword=一种适用于剑的魔咒，可造成无视保护效果的额外伤害。每级额外造成半颗心的伤害。
+description.enchantment.SpecialMobs.plagueBow=一种适用于弓的魔咒，可给被击中的生物施加随机的负面效果。可能的效果包括缓慢、反胃、失明、饥饿、虚弱和中毒。
+description.enchantment.SpecialMobs.plagueSword=一种适用于剑的魔咒，可给被击中的生物施加随机的负面效果。可能的效果包括缓慢、反胃、失明、饥饿、虚弱和中毒。
+description.enchantment.SpecialMobs.poisonBow=一种适用于弓的魔咒，可使被击中的生物中毒。每级都会提高所施加中毒效果的强度。
+description.enchantment.SpecialMobs.poisonSword=一种适用于剑的魔咒，可使被击中的生物中毒。每级都会提高所施加中毒效果的强度。
 
 #Natural Absorption Enchantment Descriptions
-description.enchantment.NaturalAbsorption.absorb=An enchantment for armour. The equipped piece of armour will increase the players maximum absorption amount.
+description.enchantment.NaturalAbsorption.absorb=一种适用于盔甲的魔咒。穿戴附有该魔咒的盔甲可提高玩家的最大伤害吸收量。
 
 #Simple Flight Enchantment Descriptions
-description.enchantment.fly_longer=Increases the total amount of flaps on Simple Flight devices.
-description.enchantment.fly_faster=Decreases the duration between flaps on Simple Flight devices. Useless on Jet Packs and Jet Gliders.
+description.enchantment.fly_longer=增加Simple Flight装置的总扇动次数。
+description.enchantment.fly_faster=缩短Simple Flight装置两次扇动之间的间隔。对喷气背包和喷气滑翔翼无效。
 
 #More Swords Mod Enchantment Descriptions
-description.msm.unused=Note: This item/block has been added to help achieve compatibility with other mods. As of now these do not do anything and are not an ordinary part of this mod. No new ores or tools will be added this is ONLY for for mod compatibility.
-description.enchantment.msm.ignite=This enchantmentwill set damaged mobs on fire doing damage equal to that of the enchantment level.
-description.enchantment.msm.spark=This enchantmentwill do 3 fire damage to mobs within 2.4 blocks of the damaged mob. Both the player and the target mob will not be set on fire.
-description.enchantment.msm.feast=This enchantmentwill restore 0-3 durability when used. The amount restored is multiplied by the level of the effect.
-description.enchantment.msm.vitality=该魔咒会使工具消耗256点耐久，并给予玩家数个增益效果，包括生命恢复、瞬间治疗和生命提升。
-description.enchantment.msm.venomAspect=该魔咒会使目标生物中毒。该效果会持续与中毒等级相同的秒数。注意：许多原版怪物，例如蜘蛛、僵尸和骷髅都不会中毒，该魔咒对这些生物无效。
-description.enchantment.msm.absorb=This enchantmenthas a 5% chance to restore 0-2 hunger points when used.
-description.enchantment.msm.keenEdge=This enchantmentincreases the damage of the sword by 1 for each level of the effect.
-description.enchantment.msm.scorn=This enchantmentwill double the damage of the sword by 2 when used in dimensions other than the surface world.
-description.enchantment.msm.enderPulse=This enchantmentwill warp the player where they are looking when used. This effect has a range of 18 blocks per level. This enchantmentwill damage the item by 50 points every time it is used. The player will also take 1 damage in fall damage.
-description.enchantment.msm.enderAura=This enchantmenthas a 15% chance of activating when the player is hit. When activated the player will warp to a random mob within 30 blocks. This mob may not always be friendly. If no mob is found then the effect will be canceled.
-description.enchantment.msm.greed=This enchantmenthas a 7% chance to drop 1-3 extra points of exp.
-description.enchantment.msm.wisdom=This enchantmentis currently broken. My bad :/
-description.enchantment.msm.frozenAspect=This enchantmentwill slow mobs for 3 seconds per level.
-description.enchantment.msm.frostWave=This enchantmentwill slow mobs within 2.5 blocks of the target mob for 1.5 seconds.
-description.enchantment.msm.ascension=This enchantmentwill propel targeted mobs upwards into the air. Hit the mob before it hits the ground to make increase the launch aspect of the effect exponential amount.
-description.enchantment.msm.descension=This enchantmentwill cause the player to fall at a much slower rate than normal. To activate the effect press and hold shift.
-description.enchantment.msm.shadows=This enchantmentwill blind the target mob for 1.5 seconds. There is also a 12% chance that the wither effect will be applied for a second.
-description.enchantment.msm.decay=This enchantmentwill apply the wither effect to the target mob for just under 4 seconds.
-description.enchantment.msm.stealth=This enchantmentwill cause the player to become invisible when activated. Unlike the potion of invisibility this effect will not give off particles and has no time limit or duration. To toggle this on or off simply right click with the sword. It's worth noting that 武器 and armor will still be visible while this effect is enabled.
-description.enchantment.msm.extinction=This enchantmentwill kill all mobs on the map that are an instance of the target mob. This can be used on boats to kill all boats in the world and can be used to manage entities in the world. This effect will not target players.
+description.msm.unused=注：添加此物品/方块是为了帮助与其他模组兼容。目前它们没有任何作用，也不是本模组的正常组成部分。不会添加新的矿石或工具，这仅用于模组兼容。
+description.enchantment.msm.ignite=该魔咒会使被击中的生物着火，并造成等同于魔咒等级的伤害。
+description.enchantment.msm.spark=该魔咒会对被击中生物2.4格内的生物造成3点火焰伤害。玩家和目标生物均不会被点燃。
+description.enchantment.msm.feast=该魔咒在使用时会恢复0-3点耐久度。恢复量会乘以魔咒等级。
+description.enchantment.msm.vitality=此魔咒在使用时会消耗256点耐久度，并给予使用者数种增益效果，如生命恢复、瞬间治疗和额外生命值。
+description.enchantment.msm.venomAspect=此魔咒会使目标生物中毒。效果持续秒数等同于魔咒等级。需要注意的是，许多原版生物（如蜘蛛、僵尸和骷髅）无法被中毒，因此该魔咒对它们无效。
+description.enchantment.msm.absorb=此魔咒使用时有5%的概率恢复0-2点饥饿值。
+description.enchantment.msm.keenEdge=每级魔咒等级会使剑的伤害提高1点。
+description.enchantment.msm.scorn=在主世界以外的维度中使用时，此魔咒会使剑的伤害提高2点。
+description.enchantment.msm.enderPulse=此魔咒使用时会将玩家传送至其视线所指的位置。每级的作用范围为18格。每次使用都会使物品损失50点耐久。玩家还会受到1点摔落伤害。
+description.enchantment.msm.enderAura=此魔咒在玩家受到攻击时有15%的概率触发。触发后，玩家会传送至30格内的一只随机生物处。这只生物未必友好。如果附近没有找到生物，则魔咒不会生效。
+description.enchantment.msm.greed=此魔咒有7%的概率额外掉落1-3点经验。
+description.enchantment.msm.wisdom=此魔咒目前存在问题。我的锅 :/
+description.enchantment.msm.frozenAspect=每级魔咒等级会使生物减速3秒。
+description.enchantment.msm.frostWave=此魔咒会使目标生物周围2.5格内的生物减速1.5秒。
+description.enchantment.msm.ascension=此魔咒会将目标生物向上击飞至空中。在它落地前再次击中该生物，可使该魔咒的击飞效果呈指数级增强。
+description.enchantment.msm.descension=此魔咒会使玩家的下落速度远低于正常水平。按住Shift即可激活该效果。
+description.enchantment.msm.shadows=此魔咒会使目标生物失明1.5秒。另有12%的概率使其获得1秒的凋零效果。
+description.enchantment.msm.decay=此魔咒会使目标生物获得略少于4秒的凋零效果。
+description.enchantment.msm.stealth=此魔咒激活后会使玩家隐身。与隐身药水不同，该效果不会散发粒子，也没有时间限制或持续时间。只需用剑右键点击即可开关。需要注意的是，启用该效果时剑和盔甲仍然可见。
+description.enchantment.msm.extinction=此魔咒会杀死地图中所有与目标生物同类的生物。可用于船只，以杀死世界中的所有船只，也可用于管理世界中的实体。该效果不会以玩家为目标。
 
 #Railcraft Enchantments
-description.enchantment.railcraft.crowbar.destruction=撬棍专用魔咒. 扩大范围.
-description.enchantment.railcraft.crowbar.implosion=撬棍专用魔咒. 提高对苦力怕的伤害.
-description.enchantment.railcraft.crowbar.wrecking=撬棍专用魔咒. 提高伤害(类似锋利魔咒).
+description.enchantment.railcraft.crowbar.destruction=该魔咒仅适用于撬棍。可大范围拆除方块。
+description.enchantment.railcraft.crowbar.implosion=该魔咒仅适用于撬棍。提高对苦力怕造成的伤害。
+description.enchantment.railcraft.crowbar.wrecking=该魔咒仅适用于撬棍。提高伤害（效果同锋利）。
 
 #OpenBlocks Enchantments
-description.enchantment.openblocks.explosive=受到伤害时,将消耗火药产生一次爆炸,伤害怪物并破坏方块.
-description.enchantment.openblocks.flimflam=攻击玩家者将遭遇"厄运".
-description.enchantment.openblocks.laststand=当玩家只有一点生命值(半心)时,将消耗XP等级吸收下次伤害.
+description.enchantment.openblocks.explosive=受到伤害时，会消耗火药引发爆炸，对生物和方块造成伤害。
+description.enchantment.openblocks.flimflam=给任何攻击玩家的目标带来“坏运气”。
+description.enchantment.openblocks.laststand=当使用者仅剩半颗心时，下一次攻击不会致死，而是消耗经验等级来吸收伤害。
 
 #Forbidden Magic Enchantments
-description.enchantment.cluster=拥有炽心魔咒的避役镐采掘特定矿石时有一定几率掉落矿簇.矿簇比原矿纯净得多,可以像矿石一样被熔炼.炽心魔咒等级越高,掉落矿簇的几率越高.
-description.enchantment.consuming=使用吞噬魔咒的工具采掘圆石、泥土、沙砾或下界岩时,不会产生掉落.
-description.enchantment.corrupting=堕落魔咒可以让你无需前往下界即可获得七宗罪碎片.有堕落魔咒的镐开采蕴魔石时,有一定几率掉落七宗罪碎片.注意只有开采蕴魔石有效,直接采掘晶簇不会触发堕落.
-description.enchantment.educational=将知识注入武器中后,你创造了一种魔咒.使用带有教育魔咒的武器猛力捶击怪物头部,以使它们掉落更多的经验,增益取决于附魔等级.
+description.enchantment.cluster=带有炽心魔咒的避役镐在挖掘某些矿石时，有几率掉落矿簇。矿簇比原矿纯净得多，熔炼后可获得两份该矿石的正常熔炼产物。炽心的等级越高，掉落矿簇的几率越高。
+description.enchantment.consuming=被吞噬魔咒工具开采的任何圆石、泥土、沙砾或下界岩都会直接销毁，而不会掉落。
+description.enchantment.corrupting=堕落魔咒可以让你无需前往下界即可获得七宗罪碎片。有堕落魔咒的镐开采蕴魔石时，有一定几率掉落七宗罪碎片。注意只有开采蕴魔石有效，直接采掘魔晶簇不会触发堕落。
+description.enchantment.educational=你创造了一种魔咒，能将知识与学习的精髓注入武器。将这样的学识砸进怪物的脑袋，会使它们掉落比平常更多的经验，具体数量取决于魔咒等级。
 description.enchantment.greedy=每当资本家武器击杀敌对生物时，有几率掉落绿宝石碎片。如果击杀村民，则会改为掉落绿宝石。
-description.enchantment.impact=避役工具附魔冲击后,可一次开采3x3范围的方块,使探矿更快,平地更容易.
-description.enchantment.voidtouched=虚空之触魔咒赋予避役工具与虚空工具相同的耐久恢复属性.
-description.enchantment.wrath=暴怒魔咒会增加武器的攻击力,而且可与锋利、节肢杀手、亡灵杀手魔咒共存.
+description.enchantment.impact=带有冲击魔咒的避役工具会开采3x3范围的方块，而不只是单个方块，让探索性采矿更快，也更容易平整区域。
+description.enchantment.voidtouched=虚空之触魔咒赋予避役工具与虚空工具相同的自我修复特性。
+description.enchantment.wrath=暴怒魔咒会提升武器的攻击力，且可与锋利、节肢杀手和亡灵杀手兼容。
 
 #BiblioCraft Enchantments
-description.Eternal Compass=玩家死亡后,重生时会获得一个指向死亡地点的永恒罗盘.
-description.Reading=看向收藏馆mod方块内的物品时,显示物品名称.
+description.Eternal Compass=玩家死亡后会携带一枚永恒罗盘针重生，它会指引玩家回到死亡地点。
+description.Reading=查看世界中收藏馆模组方块里的物品时，会显示其悬停文本。
 
 #Witching Gadgets Enchantments
-description.enchantment.wg.backstab=附有背刺魔咒的武器从敌人后方发动攻击时,每级魔咒会造成额外20%的伤害,在目标没有发现你的情况下,再额外增加40%.
-description.enchantment.wg.gemstoneBrittle=为切割出的宝石注入脆性.
-description.enchantment.wg.gemstonePotency=为切割出的宝石注入更多效力.
-description.enchantment.wg.invisibleGear=此魔咒的第一级可在玩家隐身时让装备隐形,而第二级可以让装备永久隐形.
-description.enchantment.wg.rideProtect=当有东西跳到你头上的时候移动会变得困难.将此魔咒赋予你的头盔就能解决这个问题.每个试图跳到你头上的家伙都会被甩下来并受到伤害.
-description.enchantment.wg.soulbound=附有灵魂绑定魔咒的物品/工具/装备在玩家死亡后仍然留在物品栏中,不会掉落.
-description.enchantment.wg.stealth=将此魔咒赋予你的靴子或护腿,在蹲下时有几率不被发现.这个几率每级提升10%,但如果你在目标的视野内,此几率会减少10%.一旦被发现,将通知半径5格内的所有敌人.
+description.enchantment.wg.backstab=附有背刺魔咒的物品在从背后攻击时，每级额外造成20%伤害；若目标尚未察觉到你，还会再额外造成40%伤害。
+description.enchantment.wg.gemstoneBrittle=为巫术切割宝石注入易碎效果。
+description.enchantment.wg.gemstonePotency=灌注巫术切割宝石，使其效能更强。
+description.enchantment.wg.invisibleGear=该魔咒的第一级会在你自身隐身时使装备变为半透明，第二级则会让装备永久隐形。
+description.enchantment.wg.rideProtect=被人骑在背上时，行动会变得极其困难。给你的头盔附上这种排斥魔咒就能解决这个问题。所有试图跳到你身上的人都会被甩开并受到伤害。
+description.enchantment.wg.soulbound=玩家死亡时，该物品/工具/护甲会保留在物品栏中，不会掉落在地上。
+description.enchantment.wg.stealth=将该魔咒应用于靴子或护腿，可让你在潜行时有一定几率不被发现。每提升一级，几率增加10%，但若处于目标视野内，几率会降低10%。一旦被识破，5格半径内的所有敌人都会收到警报。
 description.enchantment.wg.unveiling=该魔咒可应用于揭示护目镜或其他具备相同功能的头部装备。佩戴附有此魔咒的物品时，你将能看见拥有隐身增益效果的生物。此外，他人身上的半透明魔咒将对你失效，而灵体斗篷穿戴者的身形也会更加清晰地显现出来。
 
 #Thaumic Exploration Enchantments
-description.enchantment.binding=I级束缚魔咒可以使被攻击的生物获得几秒缓慢buff. 而II级魔咒不仅可以阻止末影人的瞬移而且还可以暂时阻止苦力怕的自爆几秒.
-description.enchantment.disarm=攻击敌人可使其武器有几率掉落,对玩家无效.注意:荆棘魔咒也会触发此效果.
-description.enchantment.nightVision=装备有夜视魔咒的物品时,可获得永久夜视buff.
+description.enchantment.binding=I级时，使被击中的生物减速数秒。II级时，阻止末影人瞬移并阻止苦力怕爆炸数秒。
+description.enchantment.disarm=攻击敌人有一定概率掉落其武器，对其他玩家无效。注意：原版的荆棘魔咒也会触发此效果。
+description.enchantment.nightVision=装备带有该魔咒的物品时，获得永久夜视药水效果。
 
 #EnderIO Enchantments
-description.enchantment.autosmelt=使用带有此魔咒的物品开采方块时,会直接掉落该方块的熔炉产物.
-description.enchantment.xpboost=此魔咒可按比例提升杀怪/玩家或开采方块掉落的经验. 
-description.enchantment.enderio.soulBound=附有灵魂绑定魔咒的物品/工具/装备在玩家死亡后仍然留在物品栏中,不会掉落.
+description.enchantment.autosmelt=使用带有此魔咒的物品挖掘方块时，会直接掉落该方块的熔炼产物。
+description.enchantment.xpboost=该魔咒按百分比提高击杀生物或玩家、破坏方块时掉落的经验值数量。
+description.enchantment.enderio.soulBound=玩家死亡时，该物品/工具/护甲会保留在物品栏中，不会掉落在地上。
 
 #EnderZoo Enchantments
-description.enchantment.enderzoo.witherArrow=击中后施加5秒凋零效果.
-description.enchantment.enderzoo.witherWeapon=击中后施加5秒凋零效果.
+description.enchantment.enderzoo.witherArrow=击中后施加5秒凋零效果。
+description.enchantment.enderzoo.witherWeapon=击中后施加5秒凋零效果。
 
 #BattleGear Enchantments
-description.enchantment.bash.weightless=降低盾击的耐力消耗.
-description.enchantment.bash.power=提升盾击的推力(击退更远).
-description.enchantment.bash.damage=增加盾击伤害.
-description.enchantment.shield.usage=降低盾牌格挡的耐力消耗.
-description.enchantment.shield.recover=提升按住格挡时的耐力恢复速度,格挡攻击时无效.
-description.enchantment.bow.loot=提升弓箭击杀掉落战利品几率.
-description.enchantment.bow.charge=减少拉弓时间,不影响视野.
+description.enchantment.bash.weightless=降低盾击的耐力消耗。
+description.enchantment.bash.power=提升盾击的推力（进一步击退对手）。
+description.enchantment.bash.damage=增加盾击伤害。
+description.enchantment.shield.usage=降低盾牌格挡的耐力消耗。
+description.enchantment.shield.recover=提升按住格挡时的耐力恢复速度，格挡攻击时无效。
+description.enchantment.bow.loot=用弓击杀时有一定概率增加战利品掉落。
+description.enchantment.bow.charge=缩短弓的蓄力时间，且不影响视野。
 
 #Thaumic Bases Enchantments
-description.enchantment.elderKnowledge=击杀怪物有几率获取知识.
-description.enchantment.eldritchBane=对末影人或邪术生物造成更多伤害.
-description.enchantment.magicTouch=击杀生物时掉落更多的原始要素球.
+description.enchantment.elderKnowledge=有概率从被击杀的生物身上获得知识。
+description.enchantment.eldritchBane=对邪术生物造成更多伤害。
+description.enchantment.magicTouch=从击杀的敌人处获得更多要素球。
 description.enchantment.tainted=攻击敌人时对其施加腐化之毒。
-description.enchantment.vaporising=击杀怪物时有一定几率掉落对应类型的晶化源质.
+description.enchantment.vaporising=从被击杀的生物处获得结晶源质。
 
 #Misc. Enchantments
-description.enchant.cofh.holding=提升保险箱或背包的容量(每级8-9格).
-description.enchant.cofh.multishot=让弓可以只消耗一支箭,射出多个箭头.
+description.enchant.cofh.holding=增加保险箱或背包的槽位数量（每级8-9个）。
+description.enchant.cofh.multishot=让弓可以只消耗1支箭，但射出多支箭。
 description.enchantment.draconicevolution.reaperEnchant=击杀生物时有概率掉落对应的生物灵魂。该额外概率可与龙之进化各类武器自带的灵魂掉落概率叠加。
-description.enchantment.damage.endermen=对末影生物造成更多伤害并阻止其瞬移.
-description.enchantment.damage.radioactivity=为你的武器或护甲施加辐射,让你的敌人或玩家痛苦不堪.
-description.gadomancy.enchantment.revealer=头盔魔咒.可以看到灵气节点,类似奇术工艺的揭示护目镜.
-description.enchantment.projectred.expansion.fuel_efficiency=使喷气背包具有更高的燃料效率.
+description.enchantment.damage.endermen=对末影生物造成更多伤害，并阻止它们瞬移。
+description.enchantment.damage.radioactivity=为你的武器或盔甲添加放射性，伤害生物或玩家。
+description.gadomancy.enchantment.revealer=一种适用于头盔的魔咒。装备时可以看到灵气节点，效果类似奇术工艺的揭示护目镜。
+description.enchantment.projectred.expansion.fuel_efficiency=使喷气背包具有更高的燃料效率。

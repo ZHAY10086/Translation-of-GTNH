@@ -320,26 +320,26 @@ tile.waterstone.5.desc=镶板水磨石
 tile.waterstone.6.desc=华丽镶板水磨石
 
 #Hex Plating
-tile.chisel.hexPlating.name=六角金属镀层块
-tile.hexPlating.black.desc=黑色金属镀层
-tile.hexPlating.blue.desc=蓝色金属镀层
-tile.hexPlating.brown.desc=棕色金属镀层
-tile.hexPlating.cyan.desc=青色金属镀层
-tile.hexPlating.green.desc=绿色金属镀层
-tile.hexPlating.light_blue.desc=淡蓝色金属镀层
-tile.hexPlating.silver.desc=淡灰色金属镀层
-tile.hexPlating.lime.desc=黄绿色金属镀层
-tile.hexPlating.magenta.desc=品红色金属镀层
-tile.hexPlating.orange.desc=橙色金属镀层
-tile.hexPlating.pink.desc=粉红色金属镀层
-tile.hexPlating.purple.desc=紫色金属镀层
-tile.hexPlating.red.desc=红色金属镀层
-tile.hexPlating.white.desc=白色金属镀层
-tile.hexPlating.yellow.desc=黄色金属镀层
-tile.hexPlating.gray.desc=灰色金属镀层
+tile.chisel.hexPlating.name=六角镀层方块
+tile.hexPlating.black.desc=黑色镀层
+tile.hexPlating.blue.desc=蓝色镀层
+tile.hexPlating.brown.desc=棕色镀层
+tile.hexPlating.cyan.desc=青色镀层
+tile.hexPlating.green.desc=绿色镀层
+tile.hexPlating.light_blue.desc=淡蓝色镀层
+tile.hexPlating.silver.desc=淡灰色镀层
+tile.hexPlating.lime.desc=黄绿色镀层
+tile.hexPlating.magenta.desc=品红色镀层
+tile.hexPlating.orange.desc=橙色镀层
+tile.hexPlating.pink.desc=粉红色镀层
+tile.hexPlating.purple.desc=紫色镀层
+tile.hexPlating.red.desc=红色镀层
+tile.hexPlating.white.desc=白色镀层
+tile.hexPlating.yellow.desc=黄色镀层
+tile.hexPlating.gray.desc=灰色镀层
 
 #Hex Large Plating
-tile.chisel.hexLargePlating.name=大型六角金属镀层块
+tile.chisel.hexLargePlating.name=大型六角镀层方块
 
 #Grimstone
 tile.chisel.grimstone.name=阴森石

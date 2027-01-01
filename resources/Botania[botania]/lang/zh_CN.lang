@@ -3419,7 +3419,7 @@ botania.page.terrasteelArmor4=&1泰拉钢靴子&0
 # -- TERRA BLADE
 botania.entry.terraSword=泰拉之刃
 botania.tagline.terraSword=发射激光的剑
-botania.page.terraSword0=&1泰拉之刃&0由&1泰拉钢&0制作而成，是一把注入了自然之力的剑。不仅有着相当于&1钻石剑&0的强度，还会像&1魔钢工具&0一样使用物品栏的&4魔力&0，但在挥舞时，有一定几率发出一道相当于近身伤害的光线。
+botania.page.terraSword0=&1泰拉之刃&0由&1泰拉钢锭&0制作而成，是一把注入了自然之力的剑。不仅有着相当于&1钻石剑&0的强度，还会像&1魔钢工具&0一样使用物品栏的&4魔力&0，但在挥舞时，有一定几率发出一道相当于近身伤害的光线。
 botania.page.terraSword1=不会破碎的英雄之剑
 
 # -- TERRA SHATTERER

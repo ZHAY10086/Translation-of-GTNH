@@ -1436,7 +1436,7 @@ witchery.werewolf.mooncharmcrafted=一个声音低语道，“别再弄丢了！
 witchery.werewolf.notworthy=你的头脑中回响起一个声音，“你不值得我的恩赐！”
 
 witchery.werewolf.level2begin=一个声音回响起来，“%s个金锭！带来给我！！”
-witchery.werewolf.level2progress=一个声音低沉道，“%s金子还不够，你还缺少%s！”
+witchery.werewolf.level2progress=一个低沉的声音咆哮道：“需要%s块金锭，你还缺%s块！”
 witchery.werewolf.level2complete=一个声音低语道，“金子闪烁，魅影完成，释放野性，月之永恒！”
 
 witchery.werewolf.level3begin=一个声音诉说道，“磨快你的爪子，撕裂%s只最弱的猎物，把他们的羊排带来给我！”

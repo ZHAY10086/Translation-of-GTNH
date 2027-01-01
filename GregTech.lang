@@ -179,7 +179,7 @@ languagefile {
     S:Material.black=黑
     S:Material.blackbronze=黑青铜
     S:Material.blackdwarfmatter=黑矮星物质
-    S:Material.blackmetal=黑物质
+    S:Material.blackmetal=黑金属
     S:Material.blackplutonium=黑钚
     S:Material.blacksteel=黑钢
     S:Material.blacksteel.ChemicalFormula=Ni(AuAgCu₃)(Fe₅C)₃
@@ -571,7 +571,7 @@ languagefile {
     S:Material.flerovium_gt5u=
     S:Material.flint=燧石
     S:Material.flocculationwasteliquid=絮凝废液
-    S:Material.florencite=磷铝铈矿
+    S:Material.florencite=磷铝钐石
     S:Material.fluix=流变
     S:Material.fluor-buergerite=氟铁电气石
     S:Material.fluor-buergerite.ChemicalFormula=NaFe₃Al₆(Si₆O₁₈)(BO₃)₃O₃F
@@ -663,7 +663,7 @@ languagefile {
     S:Material.gravitonshard=引力子碎片
     S:Material.greenfuchsite=绿铬云母
     S:Material.greenfuchsite.ChemicalFormula=KAl₃Si₃O₁(OH)₂
-    S:Material.greenockite=硫镉
+    S:Material.greenockite=硫镉矿
     S:Material.greensapphire=绿色蓝宝石
     S:Material.greensapphirejuice=绿色蓝宝石汁
     S:Material.greenstone=绿岩
@@ -2329,8 +2329,8 @@ languagefile {
     S:gt.research.page.1.GT_MAGICABSORB=通过研究魔法能量转换方式，你找到了一种将附近的灵气转化为电力的方法。
     S:gt.research.page.1.GT_MAGICABSORB2=更高输出！榨尽一切魔力！
     S:gt.research.page.1.GT_MAGICENERGY=在尝试将魔力融入你的工业机器的过程中，你发现了一种将魔法能量转化为电力的方法。
-    S:gt.research.page.1.GT_MAGICENERGY2=多次的优化尝试后，魔法能源发电机的输出有了显著提高。
-    S:gt.research.page.1.GT_MAGICENERGY3=进一步的尝试让魔法能源发电机的输出功率大幅提升了。
+    S:gt.research.page.1.GT_MAGICENERGY2=多次的优化尝试后，魔法能量发电机的输出有了显著提高。
+    S:gt.research.page.1.GT_MAGICENERGY3=进一步的尝试让魔法能量发电机的输出功率大幅提升了。
     S:gt.research.page.1.GT_TRANSALUMINIUM=你发现了一种增殖铝的方法：将铝粒浸没在从其他金属中提取的Metallum源质中。<BR><BR>这种嬗变稍微更难实现，因为铝具有特殊性质，需要更高的有序度才能得到预期结果。
     S:gt.research.page.1.GT_TRANSANTIMONY=你发现了一种增殖锑的方法：将锑粒浸没在从其他金属中提取的Metallum源质中。
     S:gt.research.page.1.GT_TRANSBATTERYALLOY=对青铜嬗变的发现让你得出结论：它同样适用于其他合金，例如电池合金。
@@ -2379,11 +2379,11 @@ languagefile {
     S:tc.research_name.GT_FILL_WATER_BUCKET=水之嬗变
     S:tc.research_name.GT_HAZMATENCH=防化
     S:tc.research_name.GT_IRON_TO_STEEL=钢之嬗变
-    S:tc.research_name.GT_MAGICABSORB=魔法能源吸收
-    S:tc.research_name.GT_MAGICABSORB2=进阶魔法能源吸收
-    S:tc.research_name.GT_MAGICENERGY=魔法能源转换
-    S:tc.research_name.GT_MAGICENERGY2=达人级魔法能源转换
-    S:tc.research_name.GT_MAGICENERGY3=大师级魔法能源转换
+    S:tc.research_name.GT_MAGICABSORB=魔法能量吸收
+    S:tc.research_name.GT_MAGICABSORB2=改良魔法能量吸收
+    S:tc.research_name.GT_MAGICENERGY=魔法能量转换
+    S:tc.research_name.GT_MAGICENERGY2=达人级魔法能量转换
+    S:tc.research_name.GT_MAGICENERGY3=大师级魔法能量转换
     S:tc.research_name.GT_TRANSALUMINIUM=铝之嬗变
     S:tc.research_name.GT_TRANSANTIMONY=锑之嬗变
     S:tc.research_name.GT_TRANSBATTERYALLOY=电池合金之嬗变

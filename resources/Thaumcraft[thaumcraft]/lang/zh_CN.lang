@@ -1163,7 +1163,7 @@ tc.research_page.ENCHFABRIC.2=这套装备的各个部件能略微降低使用�
 #
 tc.research_name.ENCHANT=法袍
 tc.research_text.ENCHANT=新的魔咒
-tc.research_page.ENCHANT.1=奇术工艺添加了数种独特的魔咒。<BR>§n疾速§r<BR>该魔咒可应用于各类鞋履，提升穿戴者的地面移动速度。魔咒等级越高，提供的速度加成越大。<BR>§n修复§r<BR>该魔咒会从你物品栏中的法杖吸取Vis，缓慢修复物品的耐久度。Vis消耗量取决于物品的价值。
+tc.research_page.ENCHANT.1=奇术工艺添加了数种独特的魔咒。<BR>§n疾速§r<BR>该魔咒可应用于各类鞋子，提升穿戴者的地面移动速度。魔咒等级越高，提供的速度加成越大。<BR>§n修复§r<BR>该魔咒会从你物品栏中的法杖吸取Vis，缓慢修复物品的耐久度。Vis消耗量取决于物品的价值。
 tc.research_page.ENCHANT.2=魔咒等级越高，修复速度越快。该魔咒只能应用于由奇术工艺制作的物品，而且即便如此，也并非所有此类物品都适用。
 #
 tc.research_name.ELEMENTALAXE=奔流之斧
