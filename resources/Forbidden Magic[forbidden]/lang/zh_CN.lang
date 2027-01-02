@@ -176,7 +176,7 @@ forbidden.research_page.NETHERSHARDS.3b=暴怒碎片会在暴力行径周围结�
 #
 forbidden.research_name.SKULLAXE=采颅者之斧
 forbidden.research_text.SKULLAXE=砍掉他们的脑袋！
-forbidden.research_page.SKULLAXE.1=有些怪物就是让人火大。骷髅！整天咔哒咔哒地晃来晃去，还把你当活靶子练手。还有那些苦力怕！鬼鬼祟祟地到处乱逛，炸东西炸得好像这儿全是它们家一样！你真想一斧子把那一张张得意洋洋的脑袋全砍下来，插在尖桩上。<BR><BR>幸运的是，你发现了能让你如愿以偿的物品。采颅者之斧有几率斩下被它击杀的怪物的头颅，甚至对其他人类也可能有效！可惜的是，注魔让这把斧头变得过于嗜血，反而没法痛快地砍伐乏味的植物。
+forbidden.research_page.SKULLAXE.1=有些怪物就是让人火大。骷髅！整天咔哒咔哒地晃来晃去，还把你当活靶子练手。还有那些苦力怕！鬼鬼祟祟地到处乱逛，炸东西炸得好像这儿全是它们家一样！你真想一斧子把那一张张得意洋洋的脑袋全砍下来，插在尖桩上。<BR><BR>幸运的是，你发现了能让你如愿以偿的物品。采颅者之斧有概率斩下被它击杀的怪物的头颅，甚至对其他人类也可能有效！可惜的是，注魔让这把斧头变得过于嗜血，反而没法痛快地砍伐乏味的植物。
 #
 forbidden.research_name.RINGFOOD=滋养指环
 forbidden.research_text.RINGFOOD=芝士泡芙能预防坏血病，对吧？
@@ -193,7 +193,7 @@ forbidden.research_page.FOCUSBLINK.1=唉。<BR><BR>比起床更糟的，大概�
 forbidden.research_name.TAINTSHOVEL=净化者之锹
 forbidden.research_text.TAINTSHOVEL=就像热刀切过令人作呕的黄油
 forbidden.research_page.TAINTSHOVEL.1=有时，清除成片腐化最简单的方法，就是直接把它们挖掉。<BR><BR>使用银树和秩序碎片强化奇金锹，你打造出了一件能够对抗腐化的工具。净化者之锹能够像挖开普通泥土那样捣稀泥一般地挖开腐化后的大地。<BR><BR>手持它右击，净化者之锹就会消耗一些耐久，净化小范围内所有的咒波黏浆和气体。你就不必再用圆石来一点点处理注魔的灾难了！
-forbidden.research_page.TAINTSHOVEL.2=用这把柄锹挖开腐化大地时，释放出的扭曲能量有一定几率结晶为腐化碎片。与其他腐化材料不同，晶体结构让这些碎片足够稳定，可以随身携带。
+forbidden.research_page.TAINTSHOVEL.2=用这把柄锹挖开腐化大地时，释放出的扭曲能量有一定概率结晶为腐化碎片。与其他腐化材料不同，晶体结构让这些碎片足够稳定，可以随身携带。
 #
 forbidden.research_name.TAINTPICK=歪曲之镐
 forbidden.research_text.TAINTPICK=黑曜石粉碎者
@@ -298,7 +298,7 @@ forbidden.research_page.MORPHTOOLS.1=避役工具是种三合一的工具。在�
 #
 forbidden.research_name.CLUSTER=魔咒：炽心
 forbidden.research_text.CLUSTER=炽心避役
-forbidden.research_page.CLUSTER.1=你发现了一种魔咒，能让避役镐模仿炽心之镐的效果。带有炽心魔咒的避役镐在挖掘某些矿石时，有几率掉落矿簇。矿簇比原矿纯净得多，熔炼后可获得两份该矿石的正常熔炼产物。炽心的等级越高，掉落矿簇的几率越高。
+forbidden.research_page.CLUSTER.1=你发现了一种魔咒，能让避役镐模仿炽心之镐的效果。带有炽心魔咒的避役镐在挖掘某些矿石时，有概率掉落矿簇。矿簇比原矿纯净得多，熔炼后可获得两份该矿石的正常熔炼产物。炽心的等级越高，掉落矿簇的概率越高。
 #
 forbidden.research_name.IMPACT=魔咒：冲击
 forbidden.research_text.IMPACT=总有一天，那堵墙终将倒塌。

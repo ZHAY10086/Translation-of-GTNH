@@ -100,7 +100,7 @@ description.enchantment.arrowDamage=该魔咒使弓造成的伤害提高25% * (�
 description.enchantment.arrowKnockback=该魔咒会使被击中的生物被击退，远离玩家。该魔咒适用于弓。
 description.enchantment.arrowFire=该魔咒会使射出的箭矢着火。被击中的生物也会着火。这种火焰只会影响生物、玩家和TNT方块。该魔咒仅适用于弓。
 description.enchantment.arrowInfinite=该魔咒可防止射出的箭被消耗。此效果要求玩家物品栏中至少有一支箭。该魔咒仅适用于弓。
-description.enchantment.lootBonusFishing=该魔咒每级可使玩家钓鱼时获得宝藏的几率提高1%。该魔咒仅适用于鱼竿。
+description.enchantment.lootBonusFishing=该魔咒每级可使玩家钓鱼时获得宝藏的概率提高1%。该魔咒仅适用于鱼竿。
 description.enchantment.fishingSpeed=该魔咒每级可使鱼咬钩所需的时间减少5秒，同时每级使获得垃圾和宝藏的概率提高1%。
 
 #Jewelrycraft Tooltips
@@ -127,11 +127,11 @@ option.wawla.tinkers.showBurnTime=是否显示燃烧时间?
 
 #AquaCulture Enchantment Descriptions
 description.enchantment.aquacultureAppealing=该魔咒可让玩家有更充裕的时间钓上鱼。
-description.enchantment.aquacultureBarbedHook=该魔咒会提高玩家钓上鱼的几率。
+description.enchantment.aquacultureBarbedHook=该魔咒会提高玩家钓上鱼的概率。
 description.enchantment.aquacultureDoubleHook=该魔咒可让玩家可以钓到不止一条鱼或战利品。
 description.enchantment.aquacultureHeavyLine=该魔咒可让玩家能钓到更大、更重的鱼。
 description.enchantment.aquacultureLongCast=该魔咒可让钓竿的鱼钩（浮标）能抛得更远。
-description.enchantment.aquacultureMagnetic=该魔咒会提高玩家钓到鱼的几率。
+description.enchantment.aquacultureMagnetic=该魔咒会提高玩家钓到鱼的概率。
 description.enchantment.aquacultureShortCast=该魔咒块可让钓竿的鱼钩（浮标）抛得更近。
 
 #Pixelmon Tooltips
@@ -209,7 +209,7 @@ description.enchantment.ttinkerer:desintegrate=附魔后的工具能够非常轻
 description.enchantment.ttinkerer:vampirism=此魔咒仅能用于武器。当此武器对敌人造成伤害时，会将伤害数值的一部分作为生命值返还给使用者。
 description.enchantment.ttinkerer:dispersedStrike=此魔咒仅能用于武器。在对一个目标进行第一次攻击时攻击力翻倍，继续攻击威力会下降。
 description.enchantment.ttinkerer:focusedStrike=此魔咒仅能用于武器。对一个目标的首次攻击威力会下降，但多次攻击同一目标威力会上升。
-description.enchantment.ttinkerer:finalStrike=该魔咒只能应用于剑。造成伤害时，此效果有几率使伤害变为三倍。
+description.enchantment.ttinkerer:finalStrike=该魔咒只能应用于剑。造成伤害时，此效果有概率使伤害变为三倍。
 description.enchantment.ttinkerer:valiance=该魔咒只能应用于剑。持有者生命值较低时，此效果会提高造成的伤害。
 description.enchantment.ttinkerer:quickDraw=该魔咒适用于弓，装备后可使弓完全拉满所需的时间更短。
 
@@ -270,11 +270,11 @@ description.enchantment.openblocks.flimflam=给任何攻击玩家的目标带来
 description.enchantment.openblocks.laststand=当使用者仅剩半颗心时，下一次攻击不会致死，而是消耗经验等级来吸收伤害。
 
 #Forbidden Magic Enchantments
-description.enchantment.cluster=带有炽心魔咒的避役镐在挖掘某些矿石时，有几率掉落矿簇。矿簇比原矿纯净得多，熔炼后可获得两份该矿石的正常熔炼产物。炽心的等级越高，掉落矿簇的几率越高。
+description.enchantment.cluster=带有炽心魔咒的避役镐在挖掘某些矿石时，有概率掉落矿簇。矿簇比原矿纯净得多，熔炼后可获得两份该矿石的正常熔炼产物。炽心的等级越高，掉落矿簇的概率越高。
 description.enchantment.consuming=被吞噬魔咒工具开采的任何圆石、泥土、沙砾或下界岩都会直接销毁，而不会掉落。
-description.enchantment.corrupting=堕落魔咒可以让你无需前往下界即可获得七宗罪碎片。有堕落魔咒的镐开采蕴魔石时，有一定几率掉落七宗罪碎片。注意只有开采蕴魔石有效，直接采掘魔晶簇不会触发堕落。
+description.enchantment.corrupting=堕落魔咒可以让你无需前往下界即可获得七宗罪碎片。有堕落魔咒的镐开采蕴魔石时，有一定概率掉落七宗罪碎片。注意只有开采蕴魔石有效，直接采掘魔晶簇不会触发堕落。
 description.enchantment.educational=你创造了一种魔咒，能将知识与学习的精髓注入武器。将这样的学识砸进怪物的脑袋，会使它们掉落比平常更多的经验，具体数量取决于魔咒等级。
-description.enchantment.greedy=每当资本家武器击杀敌对生物时，有几率掉落绿宝石碎片。如果击杀村民，则会改为掉落绿宝石。
+description.enchantment.greedy=每当资本家武器击杀敌对生物时，有概率掉落绿宝石碎片。如果击杀村民，则会改为掉落绿宝石。
 description.enchantment.impact=带有冲击魔咒的避役工具会开采3x3范围的方块，而不只是单个方块，让探索性采矿更快，也更容易平整区域。
 description.enchantment.voidtouched=虚空之触魔咒赋予避役工具与虚空工具相同的自我修复特性。
 description.enchantment.wrath=暴怒魔咒会提升武器的攻击力，且可与锋利、节肢杀手和亡灵杀手兼容。
@@ -290,7 +290,7 @@ description.enchantment.wg.gemstonePotency=灌注巫术切割宝石，使其效�
 description.enchantment.wg.invisibleGear=该魔咒的第一级会在你自身隐身时使装备变为半透明，第二级则会让装备永久隐形。
 description.enchantment.wg.rideProtect=被人骑在背上时，行动会变得极其困难。给你的头盔附上这种排斥魔咒就能解决这个问题。所有试图跳到你身上的人都会被甩开并受到伤害。
 description.enchantment.wg.soulbound=玩家死亡时，该物品/工具/护甲会保留在物品栏中，不会掉落在地上。
-description.enchantment.wg.stealth=将该魔咒应用于靴子或护腿，可让你在潜行时有一定几率不被发现。每提升一级，几率增加10%，但若处于目标视野内，几率会降低10%。一旦被识破，5格半径内的所有敌人都会收到警报。
+description.enchantment.wg.stealth=将该魔咒应用于靴子或护腿，可让你在潜行时有一定概率不被发现。每提升一级，概率增加10%，但若处于目标视野内，概率会降低10%。一旦被识破，5格半径内的所有敌人都会收到警报。
 description.enchantment.wg.unveiling=该魔咒可应用于揭示护目镜或其他具备相同功能的头部装备。佩戴附有此魔咒的物品时，你将能看见拥有隐身增益效果的生物。此外，他人身上的半透明魔咒将对你失效，而灵体斗篷穿戴者的身形也会更加清晰地显现出来。
 
 #Thaumic Exploration Enchantments

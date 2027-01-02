@@ -268,7 +268,7 @@ botania.wings9=翼：唯一
 botania.armorset.manasteel.name=魔力亲和
 botania.armorset.manasteel.desc=魔力工具消耗魔力减免10%
 botania.armorset.elementium.name=精灵祝福
-botania.armorset.elementium.desc=精灵攻击有几率附加特殊效果
+botania.armorset.elementium.desc=精灵攻击有概率附加特殊效果
 botania.armorset.terrasteel.name=远古意志
 botania.armorset.terrasteel.desc0=魔力工具消耗魔力减免20%
 botania.armorset.terrasteel.desc1=生命回复(饥饿值未满时也能回复)
@@ -3419,7 +3419,7 @@ botania.page.terrasteelArmor4=&1泰拉钢靴子&0
 # -- TERRA BLADE
 botania.entry.terraSword=泰拉之刃
 botania.tagline.terraSword=发射激光的剑
-botania.page.terraSword0=&1泰拉之刃&0由&1泰拉钢锭&0制作而成，是一把注入了自然之力的剑。不仅有着相当于&1钻石剑&0的强度，还会像&1魔钢工具&0一样使用物品栏的&4魔力&0，但在挥舞时，有一定几率发出一道相当于近身伤害的光线。
+botania.page.terraSword0=&1泰拉之刃&0由&1泰拉钢锭&0制作而成，是一把注入了自然之力的剑。不仅有着相当于&1钻石剑&0的强度，还会像&1魔钢工具&0一样使用物品栏的&4魔力&0，但在挥舞时，有一定概率发出一道相当于近身伤害的光线。
 botania.page.terraSword1=不会破碎的英雄之剑
 
 # -- TERRA SHATTERER
@@ -3442,12 +3442,12 @@ botania.page.waterRod1=保持地球的洁净，它不是天王星
 botania.entry.elfGear=源质钢装备
 botania.tagline.elfGear=具有特殊属性的魔力钢等效装备
 botania.page.elfGear0=就像其他金属那样，&1源质钢&0能用于制作工具和护甲。<br>这些装备有不错的耐磨性，约为钻石的一半，也有抽取&4魔力&0以防磨损的能力。
-botania.page.elfGear1=每一种工具都有着它们自己独特的能力。护甲会让穿戴者在被攻击时有几率刷出一只&1小精灵&0追逐攻击者，造成一定伤害。<br>装备的&1源质钢护甲&0越多，这个几率越高。
+botania.page.elfGear1=每一种工具都有着它们自己独特的能力。护甲会让穿戴者在被攻击时有概率刷出一只&1小精灵&0追逐攻击者，造成一定伤害。<br>装备的&1源质钢护甲&0越多，这个概率越高。
 botania.page.elfGear2=首先，&1源质钢镐&0会破坏一切&1圆&0&1石&0，&1泥土&0，&1下界岩&0和其他常见材料，只留下矿物和有用的资源。<br>将&1源质钢镐&0与&1泰拉粉碎者&0在合成栏中结合会给予后者这种能力。这个过程不能撤销。
 botania.page.elfGear3=我的包里倒出来都是圆石
 botania.page.elfGear4=&1源质钢锹&0，会让所挖的受重力影响的方块（&1沙砾&0，&1沙子&0，等等），挖掉它上方/下方同样材料的方块，挖矿时再也不会有沙砾掉下来了。
 botania.page.elfGear5=把东西放在其他东西上
-botania.page.elfGear6=&1源质钢斧&0也能作为武器使用，如果用在最后一击攻击&4僵尸&0，&4骷髅射手&0，&4苦力怕&0甚至其他&4玩家&0，就有几率斩首，留下他们的头。
+botania.page.elfGear6=&1源质钢斧&0也能作为武器使用，如果用在最后一击攻击&4僵尸&0，&4骷髅射手&0，&4苦力怕&0甚至其他&4玩家&0，就有概率斩首，留下他们的头。
 botania.page.elfGear7=砍下他们的头
 botania.page.elfGear8=&1源质钢剪刀&0拥有的能力就是，像拿着弓一样拉伸时，会快速剪下持有者为中心大范围内所有羊的毛。
 botania.page.elfGear9=Nui？她是无害的
@@ -3990,7 +3990,7 @@ botania.page.divaCharm1=你应该尊重大姐头
 # -- GREAT FAIRY RING
 botania.entry.pixieRing=精灵指环
 botania.tagline.pixieRing=生成更多的精灵朋友(警告: 你的朋友喜欢自杀)
-botania.page.pixieRing0=这个指环类似&1源质钢护甲&0，使用之前最好还是先了解它的力量。穿戴时&1精灵指环&0会增加装备者受攻击时&4小精灵&0出现的几率，即便没有装备&1源质钢&0&1护甲&0也是有效的。
+botania.page.pixieRing0=这个指环类似&1源质钢护甲&0，使用之前最好还是先了解它的力量。穿戴时&1精灵指环&0会增加装备者受攻击时&4小精灵&0出现的概率，即便没有装备&1源质钢&0&1护甲&0也是有效的。
 botania.page.pixieRing1=我们有方方的头，还有尖尖的帽子
 
 # -- GLOBETROTTER'S SASH

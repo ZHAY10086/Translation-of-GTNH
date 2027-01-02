@@ -436,7 +436,7 @@ witchinggadgets_research_page.SCANCAMERA.2=像使用奇术测量仪那样使用�
 #SAUNASTOVE
 witchinggadgets_research_name.SAUNASTOVE=奇术桑拿炉
 witchinggadgets_research_text.SAUNASTOVE=[WG] 芬兰魔法！
-witchinggadgets_research_page.SAUNASTOVE.1=个人清洁与水疗体验似乎成了奇术使之间的新潮流。顺应这一潮流，这台桑拿炉会让周围区域充满令人愉悦、具有净化效果的蒸汽。<BR>身处这种蒸汽中时，你会受到保护，免受扭曲效果影响，并有一定几率降低临时扭曲。不过，洗完桑拿后你也会变得相当饿！<BR>桑拿炉只需水即可运作，可用桶之类的流体容器加入，也可直接泵入。一桶水能让桑拿炉持续运行10分钟！
+witchinggadgets_research_page.SAUNASTOVE.1=个人清洁与水疗体验似乎成了奇术使之间的新潮流。顺应这一潮流，这台桑拿炉会让周围区域充满令人愉悦、具有净化效果的蒸汽。<BR>身处这种蒸汽中时，你会受到保护，免受扭曲效果影响，并有一定概率降低临时扭曲。不过，洗完桑拿后你也会变得相当饿！<BR>桑拿炉只需水即可运作，可用桶之类的流体容器加入，也可直接泵入。一桶水能让桑拿炉持续运行10分钟！
 witchinggadgets_research_page.SAUNASTOVE.2=如果你使用了EnviroMine，桑拿还会让你口渴并略微过热，但对保持神智大有裨益！
 
 #CRYSTALCAPSULE
@@ -459,7 +459,7 @@ witchinggadgets_research_page.ENCH_UNVEILING.1=每位奇术使都有这样的时
 #
 witchinggadgets_research_name.ENCH_STEALTH=魔咒：隐匿
 witchinggadgets_research_text.ENCH_STEALTH=[WG] 鬼鬼祟祟！
-witchinggadgets_research_page.ENCH_STEALTH.1=面对感知敏锐的生物时，潜行往往根本行不通。不过现在可以了！将该魔咒应用于靴子或护腿，可让你在潜行时有一定几率不被发现。每提升一级，几率增加10%，但若处于目标视野内，几率会降低10%。<BR>一旦被识破，5格半径内的所有敌人都会收到警报。
+witchinggadgets_research_page.ENCH_STEALTH.1=面对感知敏锐的生物时，潜行往往根本行不通。不过现在可以了！将该魔咒应用于靴子或护腿，可让你在潜行时有一定概率不被发现。每提升一级，概率增加10%，但若处于目标视野内，概率会降低10%。<BR>一旦被识破，5格半径内的所有敌人都会收到警报。
 #
 witchinggadgets_research_name.ENCH_BACKSTAB=魔咒：背刺
 witchinggadgets_research_text.ENCH_BACKSTAB=[WG] 盗贼总是从背后下手

@@ -124,7 +124,7 @@ tm.research.page.WAND_AUGMENTATION_TAINTED_CORE.1=一切都有光明的一面和
 tm.research.name.WAND_AUGMENTATION_TAINT_CAPPING=法杖强化：腐化杖端
 tm.research.desc.WAND_AUGMENTATION_TAINT_CAPPING=[WIP]循环再利用
 tm.research.page.WAND_AUGMENTATION_TAINT_CAPPING.1=你对魔法的研究经验告诉你，你做出的每一个选择都可能产生黑暗的后果。粗心的奇术使经常导致咒波的积累。通过你的研究，你发现咒波实际上是被腐化的普通Vis，成了一种污秽的紫色物质。你已经找到了一种方法，可以将一种强化集成到你的杖端中，使你可以直接从咒波和腐化的物体中吸取Vis。不幸的是，这种转化并非1：1，在转化过程中Vis常常会中途崩溃。
-tm.research.page.WAND_AUGMENTATION_TAINT_CAPPING.3=将这个强化应用到法杖中将给予法杖从咒波和腐化的物体中吸取Vis的能力。Vis非常不稳定，有50%的几率散失在环境中而无法被法杖吸收，还有25%（如果吸收成功）的几率变异成Perditio（混沌）。<LINE>这个强化需要先安装“腐化核心”强化。
+tm.research.page.WAND_AUGMENTATION_TAINT_CAPPING.3=将这个强化应用到法杖中将给予法杖从咒波和腐化的物体中吸取Vis的能力。Vis非常不稳定，有50%的概率散失在环境中而无法被法杖吸收，还有25%（如果吸收成功）的概率变异成Perditio（混沌）。<LINE>这个强化需要先安装“腐化核心”强化。
 
 # Wand Augmentation: Contact Discharge
 tm.research.name.WAND_AUGMENTATION_CONTACT_DISCHARGE=法杖强化：接触放能

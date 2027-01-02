@@ -15,7 +15,7 @@ gtnop.gui.nei.weightedChance=生成权重
 gtnop.gui.nei.worldNames=生成世界
 gtnop.gui.nei.restrictBiome=生物群系限制
 gtnop.gui.nei.dimension=维度
-gtnop.gui.nei.chance=几率
+gtnop.gui.nei.chance=概率
 gtnop.gui.nei.fluidAmount=储量
 gtnop.gui.nei.lineKey=%s
 gtnop.gui.nei.lineValue=%s
@@ -34,7 +34,7 @@ gtnop.gui.nei.asteroidSporadic=次要生成二
 
 gtnop.gui.nei.oreName=矿石名称
 gtnop.gui.nei.amount=每区块生成个数
-gtnop.gui.nei.chanceDrops=几率掉落
+gtnop.gui.nei.chanceDrops=概率掉落
 
 gtnop.gui.nei.ieVeinComponent=矿脉构成
 gtnop.gui.nei.fromMod=来自模组

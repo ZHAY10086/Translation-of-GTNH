@@ -1764,7 +1764,7 @@ GTPP.tooltip.air_filter.1=剩余 %d/%d 次使用。
 GTPP.tooltip.fish_trap.0=这个陷阱周围的水方块越多，捕鱼速度越快
 GTPP.tooltip.fish_trap.1=也可以与最多4个其他渔栅并排放置
 GTPP.tooltip.fish_trap.2=至少需要两个面接触水
-GTPP.tooltip.fish_trap.3=1/1000的几率产出三倍战利品。
+GTPP.tooltip.fish_trap.3=1/1000的概率产出三倍战利品。
 
 # Circuit Table
 GTPP.tooltip.circuit_table.0=简易电路配置
@@ -2929,8 +2929,8 @@ GT5U.recipes.recipe_by.modified=合成表修改者：%s
 GT5U.recipes.recipe_by=原始合成表来源：%s
 GT5U.recipes.not_consume=不在加工时消耗
 GT5U.recipes.not_consume_parallel=不在加工时消耗，但决定机器的并行
-GT5U.recipes.chance.consume=消耗几率：%s
-GT5U.recipes.chance.output=输出几率：%s
+GT5U.recipes.chance.consume=消耗概率：%s
+GT5U.recipes.chance.output=输出概率：%s
 GT5U.recipes.chance.unorganized=有 %d%% 概率改为产出未组织的版本
 
 GT5U.machines.tier=等级
@@ -3111,7 +3111,7 @@ GT5U.machines.industrialapiary.infoextended.tooltip.1=温度：%2$s
 GT5U.machines.industrialapiary.infoextended.tooltip.2=湿度：%3$s
 GT5U.machines.industrialapiary.infoextended.tooltip.3=蜜蜂基因组速度：%4$.1f
 GT5U.machines.industrialapiary.infoextended.tooltip.4=生产速度：%5$.2f
-GT5U.machines.industrialapiary.infoextended.tooltip.5=授粉几率：%6$d %%
+GT5U.machines.industrialapiary.infoextended.tooltip.5=授粉概率：%6$d %%
 GT5U.machines.industrialapiary.infoextended.tooltip.6=寿命：%7$d %%
 GT5U.machines.industrialapiary.infoextended.tooltip.7=范围：%8$d x %9$d x %10$d
 GT5U.machines.industrialapiary.upgradeslot.tooltip=升级槽
@@ -3813,7 +3813,7 @@ GT5U.gui.text.nac.info.line_specifics.primitive.body1=预激活未调谐电路�
 GT5U.gui.text.nac.info.line_specifics.primitive.body2=其他原始电路每批仅使原始校准进度 +1。
 GT5U.gui.text.nac.info.line_specifics.primitive.calibration.effect1=§3一级§r - §240%%阈值§r - 10%%概率将原始电路配方时间设为10刻
 GT5U.gui.text.nac.info.line_specifics.primitive.calibration.effect2=§3二级§r - §280%% 阈值§r - +5%%概率使ULV-EV原始电路产量翻倍
-GT5U.gui.text.nac.info.line_specifics.primitive.calibration.effect3=§3三级§r - §2100%% 阈值§r - +5%%（总计10%%）几率使ULV-EV原始电路产量翻倍
+GT5U.gui.text.nac.info.line_specifics.primitive.calibration.effect3=§3三级§r - §2100%% 阈值§r - +5%%（总计10%%）概率使ULV-EV原始电路产量翻倍
 GT5U.gui.text.nac.info.line_specifics.crystal.header=晶体电路板
 GT5U.gui.text.nac.info.line_specifics.crystal.power_distribution=建议电力分配：§d20%% 矩阵§r / §380%% 非矩阵
 GT5U.gui.text.nac.info.line_specifics.crystal.module_count=建议额外模块：§a1 个蚀刻阵列
@@ -8514,7 +8514,7 @@ GT5U.scanner.base_info_4=可以作为信标基座
 GT5U.scanner.fluid_handler_info_1=储罐 %s：%sL / %sL %s
 GT5U.scanner.reactor_info_1=热量：%s / %s 加热修改值：%s
 GT5U.scanner.side_info_1=扩展朝向：%s
-GT5U.scanner.wrench_info_1=朝向：%s / 几率：%s%%
+GT5U.scanner.wrench_info_1=朝向：%s / 概率：%s%%
 GT5U.scanner.wrench_info_2=你可以用扳手进行拆卸
 GT5U.scanner.wrench_info_3=你不能用扳手进行拆卸
 GT5U.scanner.ic2_info_1=线损：%s
@@ -8763,7 +8763,7 @@ GT5U.infodata.pubp.catalyst_entry=%s：%s
 GT5U.infodata.pubp.quark_combination=夸克组合正确识别：%s
 
 GT5U.infodata.purification_unit_base.linked_at=该净化装置与位于%d,%d,%d的水净化厂相连。
-GT5U.infodata.purification_unit_base.success_chance=成功几率：%s
+GT5U.infodata.purification_unit_base.success_chance=成功概率：%s
 GT5U.infodata.purification_unit_base.not_linked=该净化单元未与任何净水厂连接。
 
 GT5U.infodata.purification_unit_degasser.control_signal=当前控制信号（二进制）：0b%s

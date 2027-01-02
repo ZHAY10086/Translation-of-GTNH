@@ -4,7 +4,7 @@ neiintegration.no=否
 neiintegration.shaped=有序
 neiintegration.shapeless=无序
 
-neiintegration.chance=几率：%s
+neiintegration.chance=概率：%s
 neiintegration.chance.never=无
 neiintegration.chance.lessThan1=<1%
 

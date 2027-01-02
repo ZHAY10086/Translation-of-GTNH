@@ -947,7 +947,7 @@ tc.research_page.RESEARCHDUPE.1=你发现了复制已完成研究笔记的方法
 tc.research_name.DECONSTRUCTOR=解构台
 tc.research_text.DECONSTRUCTOR=光是仔细端详还不够
 tc.research_page.DECONSTRUCTOR.1=在任何奇术使的生涯中，总会遇到这样的阶段：因知识不足而无法继续推进研究。<BR>一种可行的办法便是解构台。它能让你将物品拆解为可供检视的最简单部分。不过也有局限——解构台会把复合要素拆解为组成它们的要素，直到只剩元始要素为止。在此过程中会流失大量知识，奇术使至多也只能指望获得一条元始知识。<BR>例如铁（Metallum）
-tc.research_page.DECONSTRUCTOR.2=会被简化为§2Terra§0与§8Ordo§0，而其中只有一种有机会被发现。<BR>而且这个过程相当缓慢，物品拥有的要素越少，发现新知识的几率也越低。
+tc.research_page.DECONSTRUCTOR.2=会被简化为§2Terra§0与§8Ordo§0，而其中只有一种有机会被发现。<BR>而且这个过程相当缓慢，物品拥有的要素越少，发现新知识的概率也越低。
 #
 tc.research_name.BASICTHAUMATURGY=基础法杖制作
 tc.research_text.BASICTHAUMATURGY=你的第一件工具
@@ -972,7 +972,7 @@ tc.research_page.NODEPRESERVE=现在你能更好地控制从节点中汲取的Vi
 #
 tc.research_name.THAUMOMETER=奇术测量仪
 tc.research_text.THAUMOMETER=测量魔法
-tc.research_page.THAUMOMETER.1=这件奇术测量仪是奇术使装备中最实用、也最重要的工具之一，仅次于法杖。<BR>首先，它能让你扫描物体、生物或神秘现象，并测定它们的魔法构成。你只需按住右键并稍作等待。<BR>其次，它能让发现节点变得更容易——透过奇术测量仪的镜片观察时，节点会清晰可见，甚至能穿透实体方块！
+tc.research_page.THAUMOMETER.1=这件奇术测量仪是奇术使装备中最实用、也最重要的工具之一，仅次于法杖。<BR>首先，它能让你扫描物体、生物或神秘现象，并测定它们的魔法构成。你只需按住右键并稍作等待。<BR>其次，它能让发现节点变得更容易——透过奇术测量仪的镜片观察时，节点会清晰可见，甚至能穿透固体方块！
 #
 tc.research_name.GOGGLES=揭示护目镜
 tc.research_text.GOGGLES=洞见无形之物
@@ -1173,7 +1173,7 @@ tc.research_page.ELEMENTALAXE.2=以这种方式砍下的木头会自动向你漂
 #
 tc.research_name.ELEMENTALPICK=炽心之镐
 tc.research_text.ELEMENTALPICK=精炼之热
-tc.research_page.ELEMENTALPICK.1=通过以火之碎片为奇金镐注魔，你打造出了一把闪耀着熔炉炽热的镐子。<BR>开采矿石方块时，你有几率改为挖出一簇原生矿簇。原生矿簇更易处理，熔炼时可产出双倍于常规的金属。<BR>它还可以用于探测你右键点击的任意表面，找出附近蕴藏的珍贵矿石、熔岩或水源。
+tc.research_page.ELEMENTALPICK.1=通过以火之碎片为奇金镐注魔，你打造出了一把闪耀着熔炉炽热的镐子。<BR>开采矿石方块时，你有概率改为挖出一簇原生矿簇。原生矿簇更易处理，熔炼时可产出双倍于常规的金属。<BR>它还可以用于探测你右键点击的任意表面，找出附近蕴藏的珍贵矿石、熔岩或水源。
 tc.research_page.ELEMENTALPICK.2=使用此工具时按住Shift，将暂停其所有特殊效果，使其像普通镐一样工作。
 #
 tc.research_name.ELEMENTALSWORD=西风之剑
@@ -1682,7 +1682,7 @@ tc.research_page.MASKGRINNINGDEVIL.1=此面具乃是奇金要塞兜鍪的专属�
 #
 tc.research_name.MASKANGRYGHOST=暴怒幽魂面具
 tc.research_text.MASKANGRYGHOST=奇金要塞兜鍪升级
-tc.research_page.MASKANGRYGHOST.1=此面具乃是奇金要塞兜鍪的专属附件。<BR>当你戴着这副阴森的面具在战斗中被击中时，攻击你的生物有几率获得凋零效果。<BR>它们罪有应得。
+tc.research_page.MASKANGRYGHOST.1=此面具乃是奇金要塞兜鍪的专属附件。<BR>当你戴着这副阴森的面具在战斗中被击中时，攻击你的生物有概率获得凋零效果。<BR>它们罪有应得。
 #
 tc.research_name.MASKSIPPINGFIEND=嗜血邪妖面具
 tc.research_text.MASKSIPPINGFIEND=奇金要塞兜鍪升级

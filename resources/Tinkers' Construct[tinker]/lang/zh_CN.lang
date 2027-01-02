@@ -927,7 +927,7 @@ gui.toolstation18=剩余强化次数：
 gui.toolstation19=伤害减免：
 gui.toolstation20=保护：
 gui.toolstation21=备弹量：
-gui.toolstation22=损坏几率：
+gui.toolstation22=损坏概率：
 gui.toolstation23=最大攻击：
 
 gui.partcrafter.durability=耐久: %s
@@ -940,7 +940,7 @@ gui.partcrafter.arrowspeed=箭矢速度：%s
 gui.partcrafter.arrow=箭矢
 gui.partcrafter.bolt=弩箭
 gui.partcrafter.weight=权重：%s
-gui.partcrafter.breakchance=损坏几率：%s %%
+gui.partcrafter.breakchance=损坏概率：%s %%
 
 gui.mining1=§7石头§r
 gui.mining2=§f铁§r

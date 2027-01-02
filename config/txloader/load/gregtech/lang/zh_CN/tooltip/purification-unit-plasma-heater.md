@@ -4,7 +4,7 @@
 每个完整的热循环需要首先将水加热到{color_heat:{var:heating_point}{K}},
 随后冷却到{color_cold:0{K}}
 配方开始时的初始温度会被重置为{color_cold:0{K}}
-完成每个完整的热循环会使配方成功几率提高{color_misc:{var:success}%}
+完成每个完整的热循环会使配方成功概率提高{color_misc:{var:success}%}
 一旦温度到达{color_danger:{var:max_temp}{K}}，配方将失败并输出{color_steam:蒸汽}
 {hr}
 消耗至多{color_hot:{var:max_plasma} {L}/s}的{color_hot:{var:plasma}}和至多{color_cold:{var:max_coolant} {L}/s}的{color_cold:{var:coolant}}

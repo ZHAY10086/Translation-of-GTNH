@@ -105,13 +105,13 @@ gendustry.label.temperature=温度：%s
 gendustry.label.humidity=湿度：%s
 gendustry.label.energy=能量需求：%s %s/t
 gendustry.label.lifespan=寿命改变：%s
-gendustry.label.flowering=授粉几率：%s
+gendustry.label.flowering=授粉概率：%s
 gendustry.label.production=产量改变：%s
 gendustry.label.territory=活动范围：%s
 
 gendustry.label.erase=放入熔炉以清除基因内容
 gendustry.label.recipes=点击以查看合成表
-gendustry.label.consume=消耗几率：%s%%
+gendustry.label.consume=消耗概率：%s%%
 gendustry.label.mutatron.death=死亡率(卑贱)：%s%%
 gendustry.label.mutatron.degrade=衰退率(原始)：%s%%
 

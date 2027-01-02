@@ -1,25 +1,25 @@
-betterloadingscreen.state.minecraft_init=Minecraft初始化
-betterloadingscreen.state.construction=构建
+betterloadingscreen.state.minecraft_init=Minecraft初始化中
+betterloadingscreen.state.construction=构建阶段
 betterloadingscreen.state.pre_initialization=预初始化
 betterloadingscreen.state.initialization=初始化
 betterloadingscreen.state.post_initialization=后初始化
 betterloadingscreen.state.completed=已完成
-betterloadingscreen.state.reloading_resource_packs=重新加载资源包
-betterloadingscreen.memory_usage=内存消耗：%5d/%5d MB
+betterloadingscreen.state.reloading_resource_packs=正在重新加载资源包
+betterloadingscreen.memory_usage=内存占用：%5d/%5d MB
 betterloadingscreen.loading=正在加载
 
-alexiillib.gui.contributors=参与者
-alexiillib.gui.commits=历史变更日志
-alexiillib.gui.connectExternallyDisabled=外部连接已禁用，因此无法获取参与者列表和变更日志。
+alexiillib.gui.contributors=贡献者
+alexiillib.gui.commits=更新日志历史
+alexiillib.gui.connectExternallyDisabled=外部连接已被禁用，因此无法获取贡献者列表和更新日志
 
 alexiillib.config.title=主配置文件
-alexiillib.config.button=编辑主要配置
+alexiillib.config.button=编辑主配置
 alexiillib.config.tech.title=科技树
 alexiillib.config.tech.button=编辑科技树
-alexiillib.config.help=天哪！为什么这不是一项配置？还有这些颜色是什么意思？
+alexiillib.config.help=救命，为什么这不是配置？这些颜色又都代表什么？
 alexiillib.config.closeHelp=关闭帮助
 
 #This is a list, so adding "civcraft.gui.config.help3=..." is fine (and etc) 
-alexiillib.gui.config.help.0=可以通过左上方的按钮访问配置（不用担心，配置仍然存在）
-alexiillib.gui.config.help.1=左侧是为此mod付出了一些时间和精力的所有人员列表
-alexiillib.gui.config.help.2=右侧是这个mod的变更日志。金色表示你正在使用的版本，蓝色是新变更日志开始的位置，而绿色表示CurseForge上有可用的jar文件。
+alexiillib.gui.config.help.0=可以通过左上角的按钮访问配置（别担心，配置仍然在那里）
+alexiillib.gui.config.help.1=左侧是为这个模组投入时间与精力的所有人员列表
+alexiillib.gui.config.help.2=右侧是该模组的更新日志，其中金色表示你当前使用的版本，蓝色表示新一段更新日志的开始，绿色表示CurseForge上已有可用的构建jar文件。

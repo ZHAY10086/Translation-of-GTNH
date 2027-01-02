@@ -1,7 +1,7 @@
 将电极插入 {color_name:电极仓}
 速度、并行数、超频及能耗均取决于电极
 部分电极具有特殊效果，请查看其提示信息
-耐久度低于 {red:{var:surge_threshold}%} 时：有 {red:{var:surge_chance}%} 几率触发一次 {color_danger:电弧浪涌}
+耐久度低于 {red:{var:surge_threshold}%} 时：有 {red:{var:surge_chance}%} 概率触发一次 {color_danger:电弧浪涌}
 每次执行配方前起弧，起弧功率随电极惩罚和并行数缩放
 工作结束后灭弧
 {hr}

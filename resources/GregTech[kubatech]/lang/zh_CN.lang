@@ -6,7 +6,7 @@ kubatech.htgrrecipes=高温气冷反应堆
 
 #NEI
 kubatech.defusioncrafter.tier=外壳等级: %s
-kubatech.mobhandler.eec_chance=§5在工业屠宰场内掉落的几率: %s%%
+kubatech.mobhandler.eec_chance=§5在工业屠宰场内掉落的概率: %s%%
 kubatech.mobhandler.eec_disabled=§5不会在工业屠宰场内掉落
 
 #Commands

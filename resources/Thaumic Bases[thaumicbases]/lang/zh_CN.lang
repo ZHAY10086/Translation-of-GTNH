@@ -7,7 +7,7 @@ enchantment.magicTouch=魔法之触
 enchantment.tainted=腐化
 enchantment.vaporising=蒸发
 tb.rec.enchantments.magictouched=附魔了魔法之触的武器杀死生物时会掉落更多的要素球。
-tb.rec.enchantments.vaporising=附魔了蒸发的武器杀死生物时，有几率掉落对应的晶化源质。
+tb.rec.enchantments.vaporising=附魔了蒸发的武器杀死生物时，有概率掉落对应的晶化源质。
 
 #blocks
 tile.quicksilverBlock.name=水银块
@@ -677,7 +677,7 @@ tb.rec.revolver.spe.page.0=你找到了一种提升子弹飞行速度的方法�
 
 tc.research_name.TB.Revolver.Tainted=左轮枪升级：腐化
 tc.research_text.TB.Revolver.Tainted=它是活的！勉强算是吧。
-tb.rec.revolver.tai.page.0=给你的武器灌注腐化未必是个好主意，但你还是试了。总之，结果如下——这项升级会提高左轮枪对所有生物的基础伤害，但对腐化生物反而会降低伤害！子弹还有几率使目标染上腐化之毒！<BR>最高等级：§6§l3§r§0<BR>冲突魔咒：§n元始§r、§0§n睿智§r
+tb.rec.revolver.tai.page.0=给你的武器灌注腐化未必是个好主意，但你还是试了。总之，结果如下——这项升级会提高左轮枪对所有生物的基础伤害，但对腐化生物反而会降低伤害！子弹还有概率使目标染上腐化之毒！<BR>最高等级：§6§l3§r§0<BR>冲突魔咒：§n元始§r、§0§n睿智§r
 
 tc.research_name.TB.Revolver.Void=左轮枪升级：虚空
 tc.research_text.TB.Revolver.Void=与子弹融合

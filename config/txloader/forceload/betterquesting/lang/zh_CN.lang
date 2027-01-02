@@ -152,11 +152,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALDw.desc=本任务涵盖了所有的覆�
 
 # Quest: Lootbag Uptiering
 betterquesting.quest.ZM4oSqeWQRW1Y-zoE01ivg.name=战利品袋升级
-betterquesting.quest.ZM4oSqeWQRW1Y-zoE01ivg.desc=在GTNH中，战利品袋（lootbag）是非常实用的资源加速工具。它们有许多不同的类型，并且这些类型都拥有升级路径，可以获得更好的资源。%n%n当你想要升级战利品袋时，有两条路径可选：时运魔咒，或者升级战利品袋本身。给战利品袋附魔时运可以提升开启时获得稀有掉落的几率，而升级战利品袋本身则会将掉落池切换为更高级战利品袋的掉落池。值得注意的是，如果你选择提升战利品袋等级，需要消耗3个前一级的战利品袋，所以在升级前要确认是否值得这样做。%n%n§2如果你想要最大化收益，推荐同时提升战利品袋等级并附加时运魔咒。%n§r%n[note]请务必使用NEI查看所有相关信息。对战利品袋按下U，你就能看到潜在掉落物，不同时运等级对应的掉落几率，以及提升袋子等级所需的合成配方。[/note]%n
+betterquesting.quest.ZM4oSqeWQRW1Y-zoE01ivg.desc=在GTNH中，战利品袋（lootbag）是非常实用的资源加速工具。它们有许多不同的类型，并且这些类型都拥有升级路径，可以获得更好的资源。%n%n当你想要升级战利品袋时，有两条路径可选：时运魔咒，或者升级战利品袋本身。给战利品袋附魔时运可以提升开启时获得稀有掉落的概率，而升级战利品袋本身则会将掉落池切换为更高级战利品袋的掉落池。值得注意的是，如果你选择提升战利品袋等级，需要消耗3个前一级的战利品袋，所以在升级前要确认是否值得这样做。%n%n§2如果你想要最大化收益，推荐同时提升战利品袋等级并附加时运魔咒。%n§r%n[note]请务必使用NEI查看所有相关信息。对战利品袋按下U，你就能看到潜在掉落物，不同时运等级对应的掉落概率，以及提升袋子等级所需的合成配方。[/note]%n
 
 # Quest: Build Your Own Keep Inventory
 betterquesting.quest.ezKBb_2UTLWr71XJ03B7wQ.name=§5§l手搓死亡不掉落
-betterquesting.quest.ezKBb_2UTLWr71XJ03B7wQ.desc=Ender IO 模组加入了游戏中最实用的魔咒之一：灵魂绑定。附有此魔咒的物品在死亡时会保留在你的物品栏中，而其他物品则会进入你的坟墓。%n%n最棒的是：它几乎适用于所有物品，甚至包括通常排斥附魔的物品：%n%n背包（普通背包和冒险背包）——包括其中的所有物品%n渡鸦斗篷和天空之杖%n甚至匠魂工具——它们通常完全无视原版魔咒%n%n如何获取：%n%nEnder IO 的附魔器可以使用书与笔和末影晶体合成灵魂绑定附魔书。参见 [questlink]AAAAAAAAAAAAAAAAAAAAqg==[/questlink] 任务。%n%n战利品袋有时能够开出附魔书，其中包含灵魂绑定——更高阶的袋子提供更好的几率。参见“你是否感到不幸？”任务。%n%n找到了已经带有灵魂绑定的物品？可以使用龙之进化的祛魔台将其剥离以获得附魔书。参见 [questlink]AAAAAAAAAAAAAAAAAAAIFA==[/questlink] 任务——在祛魔台周围放置书架会减少其造成的损害。%n%n使用这个魔咒则很简单：使用原版铁砧，就像其他任何魔咒一样。%n%n[note]附注：将灵魂绑定魔咒在背包本身上——背包及其内部所有物品在死亡时都会伴随你。[/note]
+betterquesting.quest.ezKBb_2UTLWr71XJ03B7wQ.desc=Ender IO 模组加入了游戏中最实用的魔咒之一：灵魂绑定。附有此魔咒的物品在死亡时会保留在你的物品栏中，而其他物品则会进入你的坟墓。%n%n最棒的是：它几乎适用于所有物品，甚至包括通常排斥附魔的物品：%n%n背包（普通背包和冒险背包）——包括其中的所有物品%n渡鸦斗篷和天空之杖%n甚至匠魂工具——它们通常完全无视原版魔咒%n%n如何获取：%n%nEnder IO 的附魔器可以使用书与笔和末影晶体合成灵魂绑定附魔书。参见 [questlink]AAAAAAAAAAAAAAAAAAAAqg==[/questlink] 任务。%n%n战利品袋有时能够开出附魔书，其中包含灵魂绑定——更高阶的袋子提供更好的概率。参见“你是否感到不幸？”任务。%n%n找到了已经带有灵魂绑定的物品？可以使用龙之进化的祛魔台将其剥离以获得附魔书。参见 [questlink]AAAAAAAAAAAAAAAAAAAIFA==[/questlink] 任务——在祛魔台周围放置书架会减少其造成的损害。%n%n使用这个魔咒则很简单：使用原版铁砧，就像其他任何魔咒一样。%n%n[note]附注：将灵魂绑定魔咒在背包本身上——背包及其内部所有物品在死亡时都会伴随你。[/note]
 
 
 ## Quest Line: Tier 0 - Stone Age
@@ -273,7 +273,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAKw.desc=你已经发现棉花很有用�
 
 # Quest: Your First Tool
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAB2A.name=§a§l你的第一把工具
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAB2A.desc=当你准备好了匠魂的各种组装台、加工台，就可以开始制作你第一个§o真正的§r匠魂工具了。如果到现在你还没找到过村庄、从箱子里顺点部件的话，那只能先做燧石工具了。%n%n先来制作镐子、锹和斧头吧。%n%n记住，大多数匠魂原版中的工具部件，在NEI中不会显示。但这不代表你不能合成它们 - 请以模板和模具上的tooltip为参考。%n%n你的新工具起初会比较弱，但你用得越多，它们也会越来越强。工具等级提升时有几率获得一个强化槽，越往后升级所需的经验也越多。工具最高等级为99级，一共能有20个强化槽。组成工具的各个部件可以替换，不过要消耗少量经验值，且工具必须为完全修复的状态。%n%n每次更换镐头后，你都需要重新提高采掘等级，才能发挥其全部的能力。这把镐子就需要从石头升级到铜。如果你拿到了僵尸、骷髅或苦力怕的头颅，就可以用它跳过练级的过程。在这里使用头颅不会消耗强化槽，但会改变工具外观，直到再次更换部件为止。%n%n物品 = 当采掘等级小于等于X时可用%n僵尸 = 1%n骷髅 = 2%n苦力怕 = 4%n凋灵骷髅 = 7%n下界之星 = 8%n%n你可以使用纸绑定结增加一个强化槽。当然，工具升级本身也会增加强化槽。%n%n[note]中文wiki 匠魂工具：§1§n[url]https://gtnh.huijiwiki.com/p/94730[/url]§r[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAB2A.desc=当你准备好了匠魂的各种组装台、加工台，就可以开始制作你第一个§o真正的§r匠魂工具了。如果到现在你还没找到过村庄、从箱子里顺点部件的话，那只能先做燧石工具了。%n%n先来制作镐子、锹和斧头吧。%n%n记住，大多数匠魂原版中的工具部件，在NEI中不会显示。但这不代表你不能合成它们 - 请以模板和模具上的tooltip为参考。%n%n你的新工具起初会比较弱，但你用得越多，它们也会越来越强。工具等级提升时有概率获得一个强化槽，越往后升级所需的经验也越多。工具最高等级为99级，一共能有20个强化槽。组成工具的各个部件可以替换，不过要消耗少量经验值，且工具必须为完全修复的状态。%n%n每次更换镐头后，你都需要重新提高采掘等级，才能发挥其全部的能力。这把镐子就需要从石头升级到铜。如果你拿到了僵尸、骷髅或苦力怕的头颅，就可以用它跳过练级的过程。在这里使用头颅不会消耗强化槽，但会改变工具外观，直到再次更换部件为止。%n%n物品 = 当采掘等级小于等于X时可用%n僵尸 = 1%n骷髅 = 2%n苦力怕 = 4%n凋灵骷髅 = 7%n下界之星 = 8%n%n你可以使用纸绑定结增加一个强化槽。当然，工具升级本身也会增加强化槽。%n%n[note]中文wiki 匠魂工具：§1§n[url]https://gtnh.huijiwiki.com/p/94730[/url]§r[/note]
 
 # Quest: Upgrade 2.0
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAB2g.name=§a§l升级2.0
@@ -1283,7 +1283,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAF7w.desc=那换成大型钢制流体单�
 
 # Quest: Diamond Spikes
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFBQ.name=§2§l钻石锥刺
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFBQ.desc=钻石锥刺会伤害除底部以外的任何一侧触碰的怪物（或者你自己！）。它拥有 7 点攻击伤害，与钻石剑相同。怪物不会绕开这个方块，而是会像对待普通实心方块一样，试图从它上面走过去。大多数爆炸都不会破坏钻石锥刺，因为它具有非常高的爆炸抗性。%n%n它们同样可以附上普通钻石剑所能获得的所有魔咒。这包括抢夺、锋利，并且效果与剑上的完全相同。有趣的是，被钻石锥刺杀死的怪物会掉落经验，就如同由玩家亲手击杀一般。%n%n还存在更弱的其他版本锥刺，但谁会想用呢？假如你碰巧需要最后一击，或许可以考虑用木锥刺。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFBQ.desc=钻石锥刺会伤害除底部以外的任何一侧触碰的怪物（或者你自己！）。它拥有 7 点攻击伤害，与钻石剑相同。怪物不会绕开这个方块，而是会像对待普通固体方块一样，试图从它上面走过去。大多数爆炸都不会破坏钻石锥刺，因为它具有非常高的爆炸抗性。%n%n它们同样可以附上普通钻石剑所能获得的所有魔咒。这包括抢夺、锋利，并且效果与剑上的完全相同。有趣的是，被钻石锥刺杀死的怪物会掉落经验，就如同由玩家亲手击杀一般。%n%n还存在更弱的其他版本锥刺，但谁会想用呢？假如你碰巧需要最后一击，或许可以考虑用木锥刺。
 
 # Quest: Black and Decker
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGAQ.name=§2§lBlack and Decker（美国一家著名电动工具公司）
@@ -1311,7 +1311,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHAA.desc=使用地震勘探者时，你�
 
 # Quest: Better Gallium and Arsenic Sources
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHBA.name=§2§l镓和砷的更好来源
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHBA.desc=有几种方法可以增加你的镓产量。%n%n1. 寻找锌沙砾矿石并且处理它以获得镓。%n%n2. 培育锌蜜蜂，将获得的镓蜂窝和氢氯酸反应。这种蜜蜂不需要太多的蜜蜂育种进度，并且处理其蜂窝只要 LV 电压。%n%n3. 使用“绿色革命”章节中的作物获取锌叶子，可以将粉碎的锌矿石、闪锌矿石变为四倍的洗净矿石。%n%n4. 将热力离心后的矿石放入HV粉碎机，有10%%的几率获得镓粉。%n%n5. 使用月球上丰富的铝土矿。%n%n6. 击杀暮色森林中的红帽地精或红帽工兵。另外，地精会掉落砷粉。%n%n7. 通过奇术工艺的炼金来复制镓粒。该方法需要涉足§l禁忌§r研究，所以你可能不想这么做。%n%n至于砷，暮色森林中的辉钴矿是不错的来源，参见任务“钴和砷从辉钴来”。%n%n镍叶草作物可以使辉钴矿增产至四倍。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHBA.desc=有几种方法可以增加你的镓产量。%n%n1. 寻找锌沙砾矿石并且处理它以获得镓。%n%n2. 培育锌蜜蜂，将获得的镓蜂窝和氢氯酸反应。这种蜜蜂不需要太多的蜜蜂育种进度，并且处理其蜂窝只要 LV 电压。%n%n3. 使用“绿色革命”章节中的作物获取锌叶子，可以将粉碎的锌矿石、闪锌矿石变为四倍的洗净矿石。%n%n4. 将热力离心后的矿石放入HV粉碎机，有10%%的概率获得镓粉。%n%n5. 使用月球上丰富的铝土矿。%n%n6. 击杀暮色森林中的红帽地精或红帽工兵。另外，地精会掉落砷粉。%n%n7. 通过奇术工艺的炼金来复制镓粒。该方法需要涉足§l禁忌§r研究，所以你可能不想这么做。%n%n至于砷，暮色森林中的辉钴矿是不错的来源，参见任务“钴和砷从辉钴来”。%n%n镍叶草作物可以使辉钴矿增产至四倍。
 
 # Quest: Filling the World With Fluids...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHNg.name=§2§l用流体填充世界……
@@ -1608,7 +1608,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADBQ.desc=这种制造碳板的方法需�
 
 # Quest: Bio Organic Mesh
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADBg.name=§6§l生物有机网
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADBg.desc=如果你想保护环境，可以用高压釜将16个植物球制成未加工的生物纤维。可以使用下列液体：%n%n-生物质：33%%几率。%n-甲醇：50%%几率。%n-柴油：90%%几率。%n-高十六烷值柴油：100%%几率。 %n%n§r然而，想要通过这种方法制造碳板，你还需要电动高炉。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADBg.desc=如果你想保护环境，可以用高压釜将16个植物球制成未加工的生物纤维。可以使用下列液体：%n%n-生物质：33%%概率。%n-甲醇：50%%概率。%n-柴油：90%%概率。%n-高十六烷值柴油：100%%概率。 %n%n§r然而，想要通过这种方法制造碳板，你还需要电动高炉。
 
 # Quest: Carbon Plates
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADCg.name=§6§l碳板
@@ -2361,7 +2361,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHbw.desc=HV能源仓是一台更快的�
 
 # Quest: Recycle for the Environment
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHcg.name=§5§l为了环境循环利用
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHcg.desc=如果你有堆积如山的原木、树苗、下界岩或别的垃圾，将它们回收然后获得废料吧。[note]（废料的产出几率并非100%%）[/note]。废料可用于生产UU物质增幅液（UU-A），可以使生产UU物质的耗时缩短为1/4,从而节省大量能量。%n%n某些物品，例如圆石、石头、小堆或者小撮粉这类太容易获取的物品不会产生废料。但是只要你能扔进去的任何粉末或垃圾都能让你获得废料。%n%n译者注：贴在回收机上的传送带模块可以帮助你分辨哪些物品无法产生废料——不会产生废料的物品不会被自动输入机器。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHcg.desc=如果你有堆积如山的原木、树苗、下界岩或别的垃圾，将它们回收然后获得废料吧。[note]（废料的产出概率并非100%%）[/note]。废料可用于生产UU物质增幅液（UU-A），可以使生产UU物质的耗时缩短为1/4,从而节省大量能量。%n%n某些物品，例如圆石、石头、小堆或者小撮粉这类太容易获取的物品不会产生废料。但是只要你能扔进去的任何粉末或垃圾都能让你获得废料。%n%n译者注：贴在回收机上的传送带模块可以帮助你分辨哪些物品无法产生废料——不会产生废料的物品不会被自动输入机器。
 
 # Quest: How Much is Too Much Cobblestone?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHdQ.name=§5§l太多的圆石是多少？
@@ -2454,7 +2454,7 @@ betterquesting.quest.0fzaxas8R8OJzvYvqX5d9w.desc=或者，你可以使用生碳�
 
 # Quest: Pulverize the Planet
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA1A.name=§8§l粉碎星球
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA1A.desc=就是字面的意思。 你可以把大部分的行星岩石扔到粉碎机里打碎，这些被打碎的粉通过离心有一定几率产出很多有用的金属或其他玩意。基于星球不同而产出不同。 这需要不少能量，但是我确信可以帮助到你。%n%n想要获得钨酸锂，你可以离心之前粉碎的月尘，或是用HV以上的粉碎机粉碎末地石并将其离心，也可以离心末影黏浆（然后发现离心后不返还桶...）。%n%n如果想要制造火箭的话，在能够去出产此矿石的星球之前，你得通过以上方式获取一点。然而，请注意你需要一台具有钛铂钒线圈的电动高炉来将钨钢粉熔炼为锭！%n%n[note]完成任务之一即可.[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA1A.desc=就是字面的意思。 你可以把大部分的行星岩石扔到粉碎机里打碎，这些被打碎的粉通过离心有一定概率产出很多有用的金属或其他玩意。基于星球不同而产出不同。 这需要不少能量，但是我确信可以帮助到你。%n%n想要获得钨酸锂，你可以离心之前粉碎的月尘，或是用HV以上的粉碎机粉碎末地石并将其离心，也可以离心末影黏浆（然后发现离心后不返还桶...）。%n%n如果想要制造火箭的话，在能够去出产此矿石的星球之前，你得通过以上方式获取一点。然而，请注意你需要一台具有钛铂钒线圈的电动高炉来将钨钢粉熔炼为锭！%n%n[note]完成任务之一即可.[/note]
 
 # Quest: Tier 4 (EV)
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAsA.name=§8§l第4阶段（EV）
@@ -2698,7 +2698,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAI-Q.desc=万岁！我的所有铂金属�
 
 # Quest: Platinum Salt Recycling
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI-g.name=§8§l铂盐回收
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI-g.desc=什么，回收？太蠢了。我只想销毁这些东西！--这可能就是你现在的想法，但你需要知道，铂盐中的铂含量仍然很高。我们应该对其进行回收，以从中获取尽可能多的铂！%n%n筛选可以获得精炼铂盐。出产几率为95%%。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI-g.desc=什么，回收？太蠢了。我只想销毁这些东西！--这可能就是你现在的想法，但你需要知道，铂盐中的铂含量仍然很高。我们应该对其进行回收，以从中获取尽可能多的铂！%n%n筛选可以获得精炼铂盐。出产概率为95%%。
 
 # Quest: Platinum Processing, Step 2b
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI-w.name=§8§l铂处理，步骤2b
@@ -3119,7 +3119,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAL5Q.desc=这个过程有点复杂，所�
 
 # Quest: Sifting the Goodness Out
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAL5g.name=§9§l筛出好东西
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAL5g.desc=是的，你没看错，筛选流体的配方！这里的很多材料都并非其最佳来源，但总比没有好。%n%n另外，硫酸独居石其实也并不是实际的化合物，仅仅作为一个术语，代指稀土的各种硫酸盐集合体。%n%n本任务只要求主产物，毕竟谁想担心几率问题呢？
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAL5g.desc=是的，你没看错，筛选流体的配方！这里的很多材料都并非其最佳来源，但总比没有好。%n%n另外，硫酸独居石其实也并不是实际的化合物，仅仅作为一个术语，代指稀土的各种硫酸盐集合体。%n%n本任务只要求主产物，毕竟谁想担心概率问题呢？
 
 # Quest: Hafnium Line
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAL5w.name=§9§l铪处理线
@@ -3299,7 +3299,7 @@ betterquesting.quest.n22vWzZHSu6Gn63EBV1FUw.desc=恭喜！你已经完成了铂�
 
 # Quest: Thorium 232?
 betterquesting.quest.nNTmwkdsQgyE6QAfmIwcvg.name=§9§l钍-232？
-betterquesting.quest.nNTmwkdsQgyE6QAfmIwcvg.desc=所以你正在查看钍-232，并想知道如何制造它？%n%n你可以用很长的配方以可怕的几率将其离心，但有更好的方法来获得它。%n%n钍-232共有三条处理路线，不过第三条路线需要在解锁聚变，并能够使用中子活化器之后才能解锁。%n%n第一条路径需要你可能还不熟悉的化工厂。此路径是最快的，只需两个步骤即可获得钍-232，但需要硼砂。硼砂可以通过开采盐矿脉时作为副产获得，也可以通过蜜蜂或CropsNH获取。%n%n第二条路径是一条六步的处理链，需要化学反应釜，离心机和电动高炉。尽管处理过程更长，但它提供了更好的转化率（75%%，而不是化工厂的25%%），这条路线不使用硼砂，而是每份钍-232需要消耗 100 L 氟；其中使用的硝酸可以完全回收，因此相比硼砂路线，这条路线更适合扩大生产规模。
+betterquesting.quest.nNTmwkdsQgyE6QAfmIwcvg.desc=所以你正在查看钍-232，并想知道如何制造它？%n%n你可以用很长的配方以可怕的概率将其离心，但有更好的方法来获得它。%n%n钍-232共有三条处理路线，不过第三条路线需要在解锁聚变，并能够使用中子活化器之后才能解锁。%n%n第一条路径需要你可能还不熟悉的化工厂。此路径是最快的，只需两个步骤即可获得钍-232，但需要硼砂。硼砂可以通过开采盐矿脉时作为副产获得，也可以通过蜜蜂或CropsNH获取。%n%n第二条路径是一条六步的处理链，需要化学反应釜，离心机和电动高炉。尽管处理过程更长，但它提供了更好的转化率（75%%，而不是化工厂的25%%），这条路线不使用硼砂，而是每份钍-232需要消耗 100 L 氟；其中使用的硝酸可以完全回收，因此相比硼砂路线，这条路线更适合扩大生产规模。
 
 # Quest: Getting Samarium in LuV
 betterquesting.quest.tu5Lk_jKQR-qgTYD1o3sLg.name=§9§l在LuV阶段获取钐
@@ -3316,7 +3316,7 @@ betterquesting.questline.AAAAAAAAAAAAAAAAAAAACA.desc=你已经走了这么远了
 
 # Quest: Netherite Scrap Seed
 betterquesting.quest.01C00SMsRUyKUD2zJht8tA.name=§d§l下界合金碎片种子
-betterquesting.quest.01C00SMsRUyKUD2zJht8tA.desc=终于，我们可以开始利用一些下界合金碎片了！%n%n将热下界合金碎片与一些富集下界废水在一个§5§l高压釜§r中合成，有§2§l10%%§r的几率获得一个§4下界合金碎片种子§r。%n%n需要注意的是，如之前所提到的，下界合金碎片在这个配方中会被循环利用，所以真正的消耗只是富集下界废水。鉴于概率较低，你需要让这个配方尽可能频繁地运行。
+betterquesting.quest.01C00SMsRUyKUD2zJht8tA.desc=终于，我们可以开始利用一些下界合金碎片了！%n%n将热下界合金碎片与一些富集下界废水在一个§5§l高压釜§r中合成，有§2§l10%%§r的概率获得一个§4下界合金碎片种子§r。%n%n需要注意的是，如之前所提到的，下界合金碎片在这个配方中会被循环利用，所以真正的消耗只是富集下界废水。鉴于概率较低，你需要让这个配方尽可能频繁地运行。
 
 # Quest: Dense Netherite Plate
 betterquesting.quest.4v3YtOxvT8aWIwy7NEJNhw.name=§d§l致密下界合金板
@@ -3480,7 +3480,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKdQ.desc=自动维护仓会消耗一定�
 
 # Quest: Mutating Things is Cool
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKeA.name=§d§l突变令人愉悦
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKeA.desc=制作晶体芯片原料时，要是觉得铕这个配方太贵了的话，你还有另外两个选择： 菌泥和诱变剂。%n%n诱变剂比菌泥高到不知道哪里去了，但怎么获得呢？我会教你的。%n%n首先，在火星收集一些菌泥，在酿造室中配合U-238将其制成富集菌泥。 然后，将其发酵获得发酵菌泥。 最后蒸馏获得诱变剂。%n%n但一桶就够了吗？恐怕不够！不过可以用细菌培养缸制造更多。 将诱变剂配合神秘水晶粉制成培养皿。不过几率极低……所以你得做好失败多次的准备。%n%n制成培养皿后即可将其放入培养缸控制器中，不会消耗。要求至少LuV等级的玻璃、钚杆提供辐射。%n%n菌泥也可以用培养缸大量合成，而且培养皿做起来简单多了。%n%n[note]诱变剂也用于基因工业中，所以要是你对养蜂感兴趣的话，多做点吧。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKeA.desc=制作晶体芯片原料时，要是觉得铕这个配方太贵了的话，你还有另外两个选择： 菌泥和诱变剂。%n%n诱变剂比菌泥高到不知道哪里去了，但怎么获得呢？我会教你的。%n%n首先，在火星收集一些菌泥，在酿造室中配合U-238将其制成富集菌泥。 然后，将其发酵获得发酵菌泥。 最后蒸馏获得诱变剂。%n%n但一桶就够了吗？恐怕不够！不过可以用细菌培养缸制造更多。 将诱变剂配合神秘水晶粉制成培养皿。不过概率极低……所以你得做好失败多次的准备。%n%n制成培养皿后即可将其放入培养缸控制器中，不会消耗。要求至少LuV等级的玻璃、钚杆提供辐射。%n%n菌泥也可以用培养缸大量合成，而且培养皿做起来简单多了。%n%n[note]诱变剂也用于基因工业中，所以要是你对养蜂感兴趣的话，多做点吧。[/note]
 
 # Quest: Ether Strike!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALaQ.name=§d§l乙醚冲击（Ether Strike）！
@@ -3612,7 +3612,7 @@ betterquesting.quest.nx7KEyhlTc6qYVM1vImkBA.desc=§n其中一种§r使用贫瘠�
 
 # Quest: Brittle Netherite Scrap
 betterquesting.quest.rlVdurFlSbuoWZAIUG0-aA.name=§d§l易碎的下界合金碎片
-betterquesting.quest.rlVdurFlSbuoWZAIUG0-aA.desc=你已经非常接近了，只剩下最后几步。%n%n现在你已经获得了下界合金碎片种子，可以将它们与贫瘠下界废水在§5§l化学浸洗机§r中结合，有§2§l50%%§r的几率获得3个§4脆弱的下界合金碎片§r。作为奖励，还有§2§l50%%§r的几率返还你的下界合金碎片种子，以便再次运行该配方。%n%n[note]别担心，这是最后一个基于几率的下界合金配方。[/note]
+betterquesting.quest.rlVdurFlSbuoWZAIUG0-aA.desc=你已经非常接近了，只剩下最后几步。%n%n现在你已经获得了下界合金碎片种子，可以将它们与贫瘠下界废水在§5§l化学浸洗机§r中结合，有§2§l50%%§r的概率获得3个§4脆弱的下界合金碎片§r。作为奖励，还有§2§l50%%§r的概率返还你的下界合金碎片种子，以便再次运行该配方。%n%n[note]别担心，这是最后一个基于概率的下界合金配方。[/note]
 
 # Quest: Nether Air & Semifluid
 betterquesting.quest.x79CeO4ORDWIbPLtdtp1wQ.name=§d§l下界空气和半流质下界空气
@@ -3974,7 +3974,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKWg.desc=要制作湿件电路板，你�
 
 # Quest: This is Not How You Make Cheese
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKWw.name=§2§l§n这可不像你做奶酪一样
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKWw.desc=为了制造湿件电路板，你需要无菌培养基和干细胞。%n%n首先你需要通过细菌培养缸或者酿造室都可以获得的“细菌”，虽然培养缸更加高效，但培养缸需要培养物，所以还是得先走酿造室这条路。培养缸需要至少在放射仓内放入铋杆才能提供正确剂量的辐射，而且要最低EV等级的玻璃才能生产细菌。一共有3个不同的配方，后期如果想的话可以试试更高级的配方。%n%n你还需要肉末和琼脂，所以需要一个稳定的肉类来源。*珠海渔场、动物农场或是肉玫瑰/金鱼草农场都可以。%n%n琼脂的加工链更加复杂，而且需要大量的肉，但与铂系处理比起来就是小巫见大巫。%n%n用一些细菌来制作出合适的培养皿（只有15%%的几率成功），然后将培养皿放入细菌培养缸的控制器方块。为了生产培养基原液，细菌培养缸需要IV等级的玻璃，同时放射仓最起码需要铀杆才能提供所需辐射。这个同样也有更高阶的配方。%n%n[note]培养皿在细菌培养缸中不会被消耗。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKWw.desc=为了制造湿件电路板，你需要无菌培养基和干细胞。%n%n首先你需要通过细菌培养缸或者酿造室都可以获得的“细菌”，虽然培养缸更加高效，但培养缸需要培养物，所以还是得先走酿造室这条路。培养缸需要至少在放射仓内放入铋杆才能提供正确剂量的辐射，而且要最低EV等级的玻璃才能生产细菌。一共有3个不同的配方，后期如果想的话可以试试更高级的配方。%n%n你还需要肉末和琼脂，所以需要一个稳定的肉类来源。*珠海渔场、动物农场或是肉玫瑰/金鱼草农场都可以。%n%n琼脂的加工链更加复杂，而且需要大量的肉，但与铂系处理比起来就是小巫见大巫。%n%n用一些细菌来制作出合适的培养皿（只有15%%的概率成功），然后将培养皿放入细菌培养缸的控制器方块。为了生产培养基原液，细菌培养缸需要IV等级的玻璃，同时放射仓最起码需要铀杆才能提供所需辐射。这个同样也有更高阶的配方。%n%n[note]培养皿在细菌培养缸中不会被消耗。[/note]
 
 # Quest: Intelligent Circuits
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKXA.name=§2§l§n智能电路
@@ -4014,7 +4014,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKlw.desc=行吧，目前来说你已经�
 
 # Quest: DNA Samples for Copying Cultures
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKmA.name=§2§l§n复制细菌-DNA样品瓶
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKmA.desc=DNA样品瓶是复制细菌的必需品。 大部分样品瓶的制取几率都很低，但这种是100%%. 我相信你可以自己弄清楚的，但请记住，模块不会被消耗，另外某种作物可作为洗涤粉的材料。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKmA.desc=DNA样品瓶是复制细菌的必需品。 大部分样品瓶的制取概率都很低，但这种是100%%. 我相信你可以自己弄清楚的，但请记住，模块不会被消耗，另外某种作物可作为洗涤粉的材料。
 
 # Quest: Data Orbs for Copying Cultures
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKmQ.name=§2§l§n复制细菌-数据球
@@ -4022,7 +4022,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKmQ.desc=获取样品瓶后，你需要�
 
 # Quest: Actually Copying Cultures
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKmg.name=§2§l§n复制细菌
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKmg.desc=复制细菌需要准备：%n%n1）一个无菌培养皿%n2）一个质膜（由干细胞制成，或在制作酶溶液时获得）%n3）干细胞%n4）相应数据球%n5）液态DNA%n6）一台UV生物实验室%n7）克隆细胞合成模块%n%n数据球可以改换为任意想要复制的细菌数据。 请记住，以常规方式获得第二个细菌培养皿可能会更容易，并且通常存在一种替代方法，该方法可以利用其产生的液体使其具有更高的成功几率。%n%nPS： 此配方是唯一使用模块的配方，所以你可以一眼就看到，但数字会改变，所以我无法准确指出在哪个页面。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKmg.desc=复制细菌需要准备：%n%n1）一个无菌培养皿%n2）一个质膜（由干细胞制成，或在制作酶溶液时获得）%n3）干细胞%n4）相应数据球%n5）液态DNA%n6）一台UV生物实验室%n7）克隆细胞合成模块%n%n数据球可以改换为任意想要复制的细菌数据。 请记住，以常规方式获得第二个细菌培养皿可能会更容易，并且通常存在一种替代方法，该方法可以利用其产生的液体使其具有更高的成功概率。%n%nPS： 此配方是唯一使用模块的配方，所以你可以一眼就看到，但数字会改变，所以我无法准确指出在哪个页面。
 
 # Quest: General Purpose Fermenting Bacteria
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKmw.name=§2§l§n通用酵母菌
@@ -4171,7 +4171,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKdw.desc=你已经取得了很多进步�
 
 # Quest: Industrial Scale Seaweed Production
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKeQ.name=§4§l§n工业化生产藻类
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKeQ.desc=所以你可能注意到了，生物电路板需要的鲸鱼座藻类数量有点……夸张。亲自收集这些藻类实在令人痛苦，而谁又想专门写个程序控制机器人呢？更别提服务器了。还好，现在终于有了一种生产藻类的手段。%n%n你需要准备的第一种材料是……鲸鱼座藻类自己！将藻类配合不明液体制成培养皿。这需要点时间，因为几率低得令人发指。你还需要UV生物实验室。%n%n拥有培养皿后你就能制造海藻基质，由未知营养琼脂与一系列物品混合制成。最后离心即可获得藻类。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKeQ.desc=所以你可能注意到了，生物电路板需要的鲸鱼座藻类数量有点……夸张。亲自收集这些藻类实在令人痛苦，而谁又想专门写个程序控制机器人呢？更别提服务器了。还好，现在终于有了一种生产藻类的手段。%n%n你需要准备的第一种材料是……鲸鱼座藻类自己！将藻类配合不明液体制成培养皿。这需要点时间，因为概率低得令人发指。你还需要UV生物实验室。%n%n拥有培养皿后你就能制造海藻基质，由未知营养琼脂与一系列物品混合制成。最后离心即可获得藻类。
 
 # Quest: Beyond the Limit
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKiA.name=§4§l§n超越极限
@@ -4179,7 +4179,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKiA.desc=为了制造UEV部件或生物�
 
 # Quest: Xenoxene Xenoxsis
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKnQ.name=§4§l§n异氙菌
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKnQ.desc=你需要异氙来制造下一级别的塑料，拉多X聚合物，以及下一级的贴片元件。%n%n要做出异氙菌的培养皿有点难。配方类似于通用酵母菌。 请注意，这条合成线上的所有配方成功率都较低。%n%n第一步是获取巴纳德菌的培养皿，然后是对应的DNA样品瓶，再然后是对应的数据球。如果你之前没有获得巴纳德C的树苗和泥土（来种植以获取更多原木）的话，回到巴纳德C采集一些吧。%n%n与通用酵母菌配方的唯一区别就是--巴纳德菌的数据球替换了普通酵母。你需要先获取巴纳德菌的质粒样品瓶。%n%n下一步的配方还是一样的，只是换成了鲸鱼座T星E藻的培养皿和巴纳德菌质粒样品瓶，这样就有38.7%%的几率可以制得异氙菌。%n%n当你有了异氙培养皿后，应该能自己找出制造异氙的方法。%n%n有了异氙之后，你就可以用束流合成器配方来更高效地获取培养皿。%n%n[note]过了这么多年，现在NEI终于支持显示转化的配方了！[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKnQ.desc=你需要异氙来制造下一级别的塑料，拉多X聚合物，以及下一级的贴片元件。%n%n要做出异氙菌的培养皿有点难。配方类似于通用酵母菌。 请注意，这条合成线上的所有配方成功率都较低。%n%n第一步是获取巴纳德菌的培养皿，然后是对应的DNA样品瓶，再然后是对应的数据球。如果你之前没有获得巴纳德C的树苗和泥土（来种植以获取更多原木）的话，回到巴纳德C采集一些吧。%n%n与通用酵母菌配方的唯一区别就是--巴纳德菌的数据球替换了普通酵母。你需要先获取巴纳德菌的质粒样品瓶。%n%n下一步的配方还是一样的，只是换成了鲸鱼座T星E藻的培养皿和巴纳德菌质粒样品瓶，这样就有38.7%%的概率可以制得异氙菌。%n%n当你有了异氙培养皿后，应该能自己找出制造异氙的方法。%n%n有了异氙之后，你就可以用束流合成器配方来更高效地获取培养皿。%n%n[note]过了这么多年，现在NEI终于支持显示转化的配方了！[/note]
 
 # Quest: Optical SMDs
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMkA.name=§4§l§n光学贴片元件
@@ -4392,7 +4392,7 @@ betterquesting.quest.omilMDAFTVWzvZwo0SmnMw.desc=既然你抵达了马赫斯，�
 
 # Quest: NAC™: Optical Package
 betterquesting.quest.oyyde6hbRUOyVcAf7IP5HA.name=§5§l§n纳米芯片组装综合体§r§5§n™§r§5§n§l：光学电路扩展包
-betterquesting.quest.oyyde6hbRUOyVcAf7IP5HA.desc=您可能已经注意到，如果像之前那样用电路装配线和装配线制作光学电路，它们将比其它所有电路系列都要贵得多。纳米芯片组装综合体™为您提供了解决方案！%n%n隆重推出最新的§5§n光学电路扩展包§r，允许您以高效得多的方式生产光学电路！阅读下附的用户指南以了解安装步骤。%n%n§o经外界人士审查，本公司对于光学电路的其它生产方式的产率变化§n概不负责§r§o。纳米芯片组装综合体™在光学电路制作上的优势完全是巧合。§r§r%n%n§l§n光学优化组织器用户指南：§r%n%n光学优化组织器需要两种不同等级的净化水以运行。然而它们不仅仅是额外运行成本！每种不低于3级的净化水都能够为模块的运行提供增益：%n- 3级净化水（1000L/s）：0.8x 水消耗（对两种净化水均生效）%n- 4级净化水（800L/s）：0.6x 水消耗（对两种净化水均生效）%n- 5级净化水（800L/s）：0.9x 配方耗时%n- 6级净化水（600L/s）：0.7x 配方耗时%n- 7级净化水（600L/s）：0.9x 配方EU消耗%n- 8级净化水（400L/s）：0.7x 配方EU消耗%n%n净化水仅会在模块运行时被消耗。相同类型的净化水增益（如5级水+6级水）可以叠乘。%n%n纳米芯片组装综合体™将追踪并记录最近100,000个制作的电路，当某种电路的制作量达到一个特定百分比时，其将被校准到该电路类型。主机计为一个已制作电路，其下每一级只按上一级的一半计入。光学电路的制作总量达到60%%（60,000）时，纳米芯片组装综合体™将被“完全校准”到光学电路。%n%n一旦完全校准到光学，净化水的增益将被计算两次（平方）。%n%n由组装矩阵产生的光学电路有§550%%§r的几率以未组织的形式产出，需要将它们重新传输到光学组织器中。
+betterquesting.quest.oyyde6hbRUOyVcAf7IP5HA.desc=您可能已经注意到，如果像之前那样用电路装配线和装配线制作光学电路，它们将比其它所有电路系列都要贵得多。纳米芯片组装综合体™为您提供了解决方案！%n%n隆重推出最新的§5§n光学电路扩展包§r，允许您以高效得多的方式生产光学电路！阅读下附的用户指南以了解安装步骤。%n%n§o经外界人士审查，本公司对于光学电路的其它生产方式的产率变化§n概不负责§r§o。纳米芯片组装综合体™在光学电路制作上的优势完全是巧合。§r§r%n%n§l§n光学优化组织器用户指南：§r%n%n光学优化组织器需要两种不同等级的净化水以运行。然而它们不仅仅是额外运行成本！每种不低于3级的净化水都能够为模块的运行提供增益：%n- 3级净化水（1000L/s）：0.8x 水消耗（对两种净化水均生效）%n- 4级净化水（800L/s）：0.6x 水消耗（对两种净化水均生效）%n- 5级净化水（800L/s）：0.9x 配方耗时%n- 6级净化水（600L/s）：0.7x 配方耗时%n- 7级净化水（600L/s）：0.9x 配方EU消耗%n- 8级净化水（400L/s）：0.7x 配方EU消耗%n%n净化水仅会在模块运行时被消耗。相同类型的净化水增益（如5级水+6级水）可以叠乘。%n%n纳米芯片组装综合体™将追踪并记录最近100,000个制作的电路，当某种电路的制作量达到一个特定百分比时，其将被校准到该电路类型。主机计为一个已制作电路，其下每一级只按上一级的一半计入。光学电路的制作总量达到60%%（60,000）时，纳米芯片组装综合体™将被“完全校准”到光学电路。%n%n一旦完全校准到光学，净化水的增益将被计算两次（平方）。%n%n由组装矩阵产生的光学电路有§550%%§r的概率以未组织的形式产出，需要将它们重新传输到光学组织器中。
 
 # Quest: Wireless Data for Your Assembly Lines!
 betterquesting.quest.pLB6Sb0FSZ65cjWJ_Q4IIg.name=§5§l§n为装配线提供无线数据！
@@ -4786,7 +4786,7 @@ betterquesting.quest.va9yzhTSSUWxgareXVIaXQ.desc=§a卓越§r时空压缩场发�
 
 # Quest: Eternity
 betterquesting.quest.wGq5FvuuROyyMPbT_SkMYg.name=§c§l§n永恒
-betterquesting.quest.wGq5FvuuROyyMPbT_SkMYg.desc=请务必考虑使用它来改进磁流体约束恒星物质的生产。你还需要它来制造蓝框熔岩部件。%n%n这个生产循环的敲门砖是随机产生且昂贵的。为了一个催化剂和头5次摇奖机会，你总共需要20,736L宇宙素。%n%n量子场重组仪的配方每次尝试有25%%的几率生产永恒。你也许应该用等离子体来开启量子场重组仪的聚焦模式，并聚焦生产永恒。%n%n[note]你知道量子场重组仪有流体模式吗？它可以用来提取熔融调律源金。只要用§a螺丝刀§r右击控制器就可以了.[/note]%n%n[note]用永恒块建造一个完整的信标可能有点奢侈，你觉得呢?[/note]
+betterquesting.quest.wGq5FvuuROyyMPbT_SkMYg.desc=请务必考虑使用它来改进磁流体约束恒星物质的生产。你还需要它来制造蓝框熔岩部件。%n%n这个生产循环的敲门砖是随机产生且昂贵的。为了一个催化剂和头5次摇奖机会，你总共需要20,736L宇宙素。%n%n量子场重组仪的配方每次尝试有25%%的概率生产永恒。你也许应该用等离子体来开启量子场重组仪的聚焦模式，并聚焦生产永恒。%n%n[note]你知道量子场重组仪有流体模式吗？它可以用来提取熔融调律源金。只要用§a螺丝刀§r右击控制器就可以了.[/note]%n%n[note]用永恒块建造一个完整的信标可能有点奢侈，你觉得呢?[/note]
 
 
 ## Quest Line: Endgame Goals
@@ -5826,7 +5826,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACnA.desc=橡皮艇只需要一些橡胶�
 
 # Quest: Inflatable Boot
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACnQ.name=充气床
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACnQ.desc=哦不，我是指船……充气船是第一艘不会撞坏的船。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACnQ.desc=我本来想说的是船……充气船是第一种撞到固体方块时不会损坏的船。
 
 # Quest: Carbon Fiber Boat
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACng.name=碳纤维轻艇
@@ -6327,7 +6327,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAICg.desc=骑士金属是暮色森林装�
 
 # Quest: Sometimes Life is Scary and Dark - Bring a Backpack
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIQA.name=有时生活是可怕而黑暗的-带上一个背包
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIQA.desc=既然你到达了MV阶段，那么就可以制作探险背包了。这个非常有用的背包可以做很多事情。它可以存储2个工具-可以快速切换；有内置储罐以存储液体-使用背包软管访问它们；一个内置工作台；以及存储功能。%n%n当在你背上时，可以用快捷键打开，默认是B。检查你的“选项”-“控制”。%n%n当放在地上时，可以右键打开，还能布置并使用睡袋。%n%n它们也可以通过升级来添加特殊能力。想获知比这里介绍的更多的特殊能力，请查看[url]https://wiki.gtnewhorizons.com/wiki/Adventure_Backpacks[/url]。%n%n[note]探险背包和直升机背包共用同一个槽位，所以你只能择一装备，或是交替使用。[/note]%n%n译者注：死亡时探险背包有几率消失，这个几率在有灼烧状态时非常大，所以不要放太贵重的物品。%n%n[note]中文wiki 探险者背包：  §1§n[url]https://gtnh.huijiwiki.com/p/78944[/url]§r[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIQA.desc=既然你到达了MV阶段，那么就可以制作探险背包了。这个非常有用的背包可以做很多事情。它可以存储2个工具-可以快速切换；有内置储罐以存储液体-使用背包软管访问它们；一个内置工作台；以及存储功能。%n%n当在你背上时，可以用快捷键打开，默认是B。检查你的“选项”-“控制”。%n%n当放在地上时，可以右键打开，还能布置并使用睡袋。%n%n它们也可以通过升级来添加特殊能力。想获知比这里介绍的更多的特殊能力，请查看[url]https://wiki.gtnewhorizons.com/wiki/Adventure_Backpacks[/url]。%n%n[note]探险背包和直升机背包共用同一个槽位，所以你只能择一装备，或是交替使用。[/note]%n%n译者注：死亡时探险背包有概率消失，这个概率在有灼烧状态时非常大，所以不要放太贵重的物品。%n%n[note]中文wiki 探险者背包：  §1§n[url]https://gtnh.huijiwiki.com/p/78944[/url]§r[/note]
 
 # Quest: See Like a ... Bat?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIQQ.name=像蝙蝠一样……“看”？
@@ -7154,7 +7154,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAC_A.desc=炸药是聚爆压缩机所使�
 
 # Quest: Time to Drill for Oil!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC_Q.name=§6§l钻机时刻！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC_Q.desc=泵是很好用，但你现在到了一个需要更多多多多多多石油的阶段。这个多方块结构能帮你钻油（或其他地下流体），但你还需要使用地震探矿去搜寻石油。你可以找到原油、轻油、石油或重油。也有几率找到天然气。%n%n供给钻机越高电压就可以使其钻得越快。使用对应的能源仓来接收电力。%n%n稍后你可以升级钻机，使其可以同时从多个区块抽取地下流体。%n%n你需要将采矿管道放入机器的控制器方块GUI中。如果要用到超过64个采矿管道，还可以使用输入总线。%n%n钻机和发电机都是GT机器，所以别忘了防雨。然后在旅行地图上标记好位置，这样你就再也不会忘记自己把钻机放哪了！%n%n在宇宙中的各个星球维度，基岩下方有可能有各种流体，查看“提示、技巧”任务栏获取相关信息。%n%n[note]中文wiki 油气流体钻机：  §1§n[url]https://gtnh.huijiwiki.com/p/928[/url]§r[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC_Q.desc=泵是很好用，但你现在到了一个需要更多多多多多多石油的阶段。这个多方块结构能帮你钻油（或其他地下流体），但你还需要使用地震探矿去搜寻石油。你可以找到原油、轻油、石油或重油。也有概率找到天然气。%n%n供给钻机越高电压就可以使其钻得越快。使用对应的能源仓来接收电力。%n%n稍后你可以升级钻机，使其可以同时从多个区块抽取地下流体。%n%n你需要将采矿管道放入机器的控制器方块GUI中。如果要用到超过64个采矿管道，还可以使用输入总线。%n%n钻机和发电机都是GT机器，所以别忘了防雨。然后在旅行地图上标记好位置，这样你就再也不会忘记自己把钻机放哪了！%n%n在宇宙中的各个星球维度，基岩下方有可能有各种流体，查看“提示、技巧”任务栏获取相关信息。%n%n[note]中文wiki 油气流体钻机：  §1§n[url]https://gtnh.huijiwiki.com/p/928[/url]§r[/note]
 
 # Quest: Let's Get Crackin!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC_g.name=§6§l裂化石油
@@ -7202,7 +7202,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADFA.desc=在四种锅炉中，大型钨�
 
 # Quest: Cleanroom
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADrA.name=§6§l超净间
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADrA.desc=更加先进（也更加洁净！）的电路板需要在无尘环境下才能制作。为了得到无尘环境我们需要超净间。超净间是个有趣的多方块结构，因为你将在它的§o内部§r放置其他机器！%n%n超净间是整体大小在3x4x3到15x15x15之间的中空多方块结构。超净间的底部并不需要是正方形，长方形也可以。顶层由过滤机外壳构成，除了边缘，它是塑料混凝土方块。控制器必须位于顶层的中心。如果超净间的长或宽是双数，那么控制器可以放在中心两块（或四块）中的任意一块。结构的其余部分均由塑料混凝土方块搭建而成。%n%n其中最多30%%的塑料混凝土方块可以用其它的方块或材料代替：%n%n一扇防爆门可以让你进出无尘室。请确保门是关着的，否则超净间会迅速失去洁净度。旅行锚和电梯也可以使用，如果需要，甚至可以将它们嵌入地板中。如果你喜欢的话，也可以使用超凡玻璃作为“门”。%n%n你可以使用线缆二极管或机器外壳，来自动通过墙壁输送电力和材料。但是在为你的内部机器更新换代时你要万分小心。务必拆下旧的机器外壳和线缆二级管，然后用新的更高电压的替换，否则你一定会很伤心的。如果只是用于传输物品，那就不用管等级的事。%n%n如果你想看到内部，可以使用任何EV级别以上的玻璃，例如防爆玻璃、魔力玻璃和超凡玻璃。如果超净间没有成型，请注意30%%的限制：问题往往由你放置了太多玻璃导致的。%n%n最后，超净间本身还需要维护仓和能源仓来运转。这个多方块结构的耗电量有点不同寻常，一开始是40 EU/t，然后逐渐降低。但即使是在使用40 EU/t的情况下，要给它足够的电，单个LV能源仓就足够了，因为它接收2A-LV。请记住，这只适用于超净间，并不是一个普适规则。%n%n让我们现在先造一个5x5x5大小的超净间，你以后可以根据需要对它进行扩建。给它通电，让它运行，直到洁净度达到100%%。如果洁净度低于100%%，超净间内的机器就有几率吞掉在其中制作的物品，因此您要让超净间始终保持运行状态！%n%n任何维护问题都会使洁净度上限降低10%%。你可以使用便携式扫描仪手动监控超净间，或是使用工业信息屏或维护提示覆盖板配上红石灯或蜂鸣报警器来自动监控。%n%n[note]多方块机器，如大型化学反应釜或是高强度激光蚀刻机，都可以提供无尘环境，所以这些机器无需放入超净间。不过，你在使用其他机器，例如生物实验室时还是会需要超净间的。[/note]%n%n[note]其它有用的提示：你可以使用AE的无线接入器或跨载接口，来跳过机器外壳，进行物品运输，你还可以使用更高级的能源仓以更快地达到100%%的洁净度。[/note]%n%n[warn]请注意：你不能在超净间内使用任何会产生污染的机器，否则超净间会停止工作。[/warn]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADrA.desc=更加先进（也更加洁净！）的电路板需要在无尘环境下才能制作。为了得到无尘环境我们需要超净间。超净间是个有趣的多方块结构，因为你将在它的§o内部§r放置其他机器！%n%n超净间是整体大小在3x4x3到15x15x15之间的中空多方块结构。超净间的底部并不需要是正方形，长方形也可以。顶层由过滤机外壳构成，除了边缘，它是塑料混凝土方块。控制器必须位于顶层的中心。如果超净间的长或宽是双数，那么控制器可以放在中心两块（或四块）中的任意一块。结构的其余部分均由塑料混凝土方块搭建而成。%n%n其中最多30%%的塑料混凝土方块可以用其它的方块或材料代替：%n%n一扇防爆门可以让你进出无尘室。请确保门是关着的，否则超净间会迅速失去洁净度。旅行锚和电梯也可以使用，如果需要，甚至可以将它们嵌入地板中。如果你喜欢的话，也可以使用超凡玻璃作为“门”。%n%n你可以使用线缆二极管或机器外壳，来自动通过墙壁输送电力和材料。但是在为你的内部机器更新换代时你要万分小心。务必拆下旧的机器外壳和线缆二级管，然后用新的更高电压的替换，否则你一定会很伤心的。如果只是用于传输物品，那就不用管等级的事。%n%n如果你想看到内部，可以使用任何EV级别以上的玻璃，例如防爆玻璃、魔力玻璃和超凡玻璃。如果超净间没有成型，请注意30%%的限制：问题往往由你放置了太多玻璃导致的。%n%n最后，超净间本身还需要维护仓和能源仓来运转。这个多方块结构的耗电量有点不同寻常，一开始是40 EU/t，然后逐渐降低。但即使是在使用40 EU/t的情况下，要给它足够的电，单个LV能源仓就足够了，因为它接收2A-LV。请记住，这只适用于超净间，并不是一个普适规则。%n%n让我们现在先造一个5x5x5大小的超净间，你以后可以根据需要对它进行扩建。给它通电，让它运行，直到洁净度达到100%%。如果洁净度低于100%%，超净间内的机器就有概率吞掉在其中制作的物品，因此您要让超净间始终保持运行状态！%n%n任何维护问题都会使洁净度上限降低10%%。你可以使用便携式扫描仪手动监控超净间，或是使用工业信息屏或维护提示覆盖板配上红石灯或蜂鸣报警器来自动监控。%n%n[note]多方块机器，如大型化学反应釜或是高强度激光蚀刻机，都可以提供无尘环境，所以这些机器无需放入超净间。不过，你在使用其他机器，例如生物实验室时还是会需要超净间的。[/note]%n%n[note]其它有用的提示：你可以使用AE的无线接入器或跨载接口，来跳过机器外壳，进行物品运输，你还可以使用更高级的能源仓以更快地达到100%%的洁净度。[/note]%n%n[warn]请注意：你不能在超净间内使用任何会产生污染的机器，否则超净间会停止工作。[/warn]
 
 # Quest: A Very Useful Scanner
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADrQ.name=§6§l一个非常有用的扫描仪
@@ -7254,7 +7254,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIFQ.desc=有了真空冷冻机之后，�
 
 # Quest: Playing With the Big Boys, Chemically
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJXQ.name=§6§l大男孩，咱们来玩玩化工吧
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJXQ.desc=该设施将为你处理稍后需要的某些化学配方。比如火箭燃料。 注意，只有达到配方所需化工厂等级才能运行相应配方。%n%n而且化工厂需要大量资源，开始采矿吧！ 某些配方需要催化剂，将它们放在催化剂仓内。 催化剂消耗耐久，包括看起来没有耐久的。%n%n[note]碳化硅可在搅拌机中获得，不一定需要合金高炉。[/note]%n%n可用的固体外壳：（决定化工厂可运行的配方等级）%n1 强化青铜机械方块%n2 坚固钢机械方块%n3 强化铝机械方块%n4 洁净不锈钢机械方块%n5 加强钛机械方块%n6 强化钨钢机械方块%n7 强化劳伦姆合金机械方块%n8 强化博特姆合金机械方块%n%n可用的机械方块：（决定仓室/总线的等级上限）%nULV-UHV机械方块（UHV即可解锁所有仓室/总线）%n%n可用的管道方块：（从2并行，100%%催化剂消耗几率开始，每级管道方块提升+2并行，-20%%催化剂消耗几率）%n青铜%n钢%n钛%n钨钢%n%n从白铜线圈到永恒线圈，所有等级线圈都可用。每个等级提速+50%%，初始速度（白铜线圈）为50%%。%n%n[note]另外：使用觉醒龙素及以上等级的线圈+钨钢管道方块，不会消耗催化剂耐久。[/note]%n%n[note]中文wiki 埃克森美孚化工厂：  §1§n[url]https://gtnh.huijiwiki.com/p/182[/url]§r[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJXQ.desc=该设施将为你处理稍后需要的某些化学配方。比如火箭燃料。 注意，只有达到配方所需化工厂等级才能运行相应配方。%n%n而且化工厂需要大量资源，开始采矿吧！ 某些配方需要催化剂，将它们放在催化剂仓内。 催化剂消耗耐久，包括看起来没有耐久的。%n%n[note]碳化硅可在搅拌机中获得，不一定需要合金高炉。[/note]%n%n可用的固体外壳：（决定化工厂可运行的配方等级）%n1 强化青铜机械方块%n2 坚固钢机械方块%n3 强化铝机械方块%n4 洁净不锈钢机械方块%n5 加强钛机械方块%n6 强化钨钢机械方块%n7 强化劳伦姆合金机械方块%n8 强化博特姆合金机械方块%n%n可用的机械方块：（决定仓室/总线的等级上限）%nULV-UHV机械方块（UHV即可解锁所有仓室/总线）%n%n可用的管道方块：（从2并行，100%%催化剂消耗概率开始，每级管道方块提升+2并行，-20%%催化剂消耗概率）%n青铜%n钢%n钛%n钨钢%n%n从白铜线圈到永恒线圈，所有等级线圈都可用。每个等级提速+50%%，初始速度（白铜线圈）为50%%。%n%n[note]另外：使用觉醒龙素及以上等级的线圈+钨钢管道方块，不会消耗催化剂耐久。[/note]%n%n[note]中文wiki 埃克森美孚化工厂：  §1§n[url]https://gtnh.huijiwiki.com/p/182[/url]§r[/note]
 
 # Quest: Better Glass Upgrade, EV Glass
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_A.name=§8§l更好的玻璃，升级：EV玻璃
@@ -7571,7 +7571,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAH7A.desc=用多方块采矿场获得的�
 
 # Quest: Bask In The Currents
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAH7Q.name=§9§l沐浴在电流中
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAH7Q.desc=§r[warn]这个多方块结构总是按照结构中能源仓的等级运行配方。如果机器没有获得足够的能量供应，它将无法启动。[/warn]%n%n虽然这个多方块结构在IV阶段就可以制作，但我们建议§n完成硅岩线之后再建造§r。%n%n%n该多方块结构有3种不同模式：§3常规§r、§4电动高炉§r和§6矿石§r。%n%n%n在§3常规§r模式下，该多方块结构会§3处理普通的电弧炉配方§r。%n%n在§4电动高炉§r模式下，该多方块结构可以处理§4所有电动高炉配方，无视线圈等级需求§r。这项功能的代价是§l配方的基础电压等级提高2级§r。可运行配方等级由能源仓等级决定。%n%n在§6矿石§r模式下，这台机器仅能处理可在普通熔炉中冶炼的矿石和粗矿，直接产出熔融金属。%n%n%n除了这些模式外，这台机器还有3个不同的处理阶段。%n%n§l起弧阶段：§r在开始运行配方前，机器需要花费6秒起弧。启动耗能由安装的电极参数决定：§6最大并行数§r × §2耗电倍率§r ×（1 + §4启动惩罚§r）。启动所需的电流以电极tooltip中的“§l启动电流§r”参数形式展示。%n%n§l处理阶段：§r在此阶段，机器按安装的电极的速度、并行、OC系数与耗电倍率运行配方。如果机器无法找到可用的配方，则会进入停机阶段。%n%n§l停机阶段：§r机器进入6秒钟的阶段，期间不处理任何配方，也不消耗任何能量。在停机阶段之后，需要再次经过启动阶段才能处理配方。%n%n%n电极同样具有耐久，并可能提供特殊效果。某些电极可以改变正常的起弧、处理和停机阶段的行为，所以一定要经常查看电极的tooltip。%n%n如果所用电极的耐久度降至§c25%%§r以下，则每次运行配方有§c5%%§r的几率引发一次电弧涌流，此时机器需要再次起弧。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAH7Q.desc=§r[warn]这个多方块结构总是按照结构中能源仓的等级运行配方。如果机器没有获得足够的能量供应，它将无法启动。[/warn]%n%n虽然这个多方块结构在IV阶段就可以制作，但我们建议§n完成硅岩线之后再建造§r。%n%n%n该多方块结构有3种不同模式：§3常规§r、§4电动高炉§r和§6矿石§r。%n%n%n在§3常规§r模式下，该多方块结构会§3处理普通的电弧炉配方§r。%n%n在§4电动高炉§r模式下，该多方块结构可以处理§4所有电动高炉配方，无视线圈等级需求§r。这项功能的代价是§l配方的基础电压等级提高2级§r。可运行配方等级由能源仓等级决定。%n%n在§6矿石§r模式下，这台机器仅能处理可在普通熔炉中冶炼的矿石和粗矿，直接产出熔融金属。%n%n%n除了这些模式外，这台机器还有3个不同的处理阶段。%n%n§l起弧阶段：§r在开始运行配方前，机器需要花费6秒起弧。启动耗能由安装的电极参数决定：§6最大并行数§r × §2耗电倍率§r ×（1 + §4启动惩罚§r）。启动所需的电流以电极tooltip中的“§l启动电流§r”参数形式展示。%n%n§l处理阶段：§r在此阶段，机器按安装的电极的速度、并行、OC系数与耗电倍率运行配方。如果机器无法找到可用的配方，则会进入停机阶段。%n%n§l停机阶段：§r机器进入6秒钟的阶段，期间不处理任何配方，也不消耗任何能量。在停机阶段之后，需要再次经过启动阶段才能处理配方。%n%n%n电极同样具有耐久，并可能提供特殊效果。某些电极可以改变正常的起弧、处理和停机阶段的行为，所以一定要经常查看电极的tooltip。%n%n如果所用电极的耐久度降至§c25%%§r以下，则每次运行配方有§c5%%§r的概率引发一次电弧涌流，此时机器需要再次起弧。
 
 # Quest: Bate Bate Chocolate
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAH7g.name=§9§l搅拌/搅拌/巧克力
@@ -8799,7 +8799,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMIw.desc=如果你以前依循着可再�
 
 # Quest: Trees Growing Faster
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMJA.name=加速植树
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMJA.desc=无论你之前获取原木的手段是什么，现在都可以将其简化了。不用种树，就可以从多方块机器中源源不断获取原木，再简单不过了！ 这就是原木拟生场的工作，配合指定输入：锯。 这台多方块机器可以替换掉之前用于原木自动化的盆栽树，但是IV阶段才能制造。现阶段你还有以下两种选择：%n%n如果继续使用盆栽树的话，前提是你已经获得了高三围的盆栽树，可以使用HV作物管理器，或是其多方块版本：农场。 这台多方块农场有点特殊，因为它需要铀电子管切换IC2作物农场模式，而铀电子管又需要末影之眼，所以HV阶段才能解锁（译者注：其实可以找村民）；不过多方块农场的管理范围很大，范围内足以种植超过1000株作物，而正确建造的农场耗能仅为6A-ULV。它还可以自动化浇水、施肥，而且施肥效率比它的竞争者高多了。与作物管理器相比，它的唯一缺点就是损失了每次收获几率掉落的额外作物。%n%n除了这两种选择之外，你也可以用EIO的种植站自动化获取原木，这其实是更经典的树场机器。种植站同样是HV阶段才解锁的，不过使用起来更加方便，也更加可靠，只需要一点能量，就可以快速为你提供原木了。最好使用不会损坏的伐木斧（译者注：或者治愈之斧），配上原木产量较高的树木品种（云杉就不错）。要生产大量木材，可以使用洒水器或是世界加速器加速。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMJA.desc=无论你之前获取原木的手段是什么，现在都可以将其简化了。不用种树，就可以从多方块机器中源源不断获取原木，再简单不过了！ 这就是原木拟生场的工作，配合指定输入：锯。 这台多方块机器可以替换掉之前用于原木自动化的盆栽树，但是IV阶段才能制造。现阶段你还有以下两种选择：%n%n如果继续使用盆栽树的话，前提是你已经获得了高三围的盆栽树，可以使用HV作物管理器，或是其多方块版本：农场。 这台多方块农场有点特殊，因为它需要铀电子管切换IC2作物农场模式，而铀电子管又需要末影之眼，所以HV阶段才能解锁（译者注：其实可以找村民）；不过多方块农场的管理范围很大，范围内足以种植超过1000株作物，而正确建造的农场耗能仅为6A-ULV。它还可以自动化浇水、施肥，而且施肥效率比它的竞争者高多了。与作物管理器相比，它的唯一缺点就是损失了每次收获概率掉落的额外作物。%n%n除了这两种选择之外，你也可以用EIO的种植站自动化获取原木，这其实是更经典的树场机器。种植站同样是HV阶段才解锁的，不过使用起来更加方便，也更加可靠，只需要一点能量，就可以快速为你提供原木了。最好使用不会损坏的伐木斧（译者注：或者治愈之斧），配上原木产量较高的树木品种（云杉就不错）。要生产大量木材，可以使用洒水器或是世界加速器加速。
 
 # Quest: Sapling Power
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMJQ.name=树苗之力
@@ -9016,11 +9016,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMXw.desc=下一步是什么，让核反�
 
 # Quest: Can We Get Uranium Here?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMYA.name=我们能在这弄到铀吗？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMYA.desc=是的你可以。事实上，远不用等到EV阶段你就可以获得铀，不过速度会有很大差异，这取决于你如何解决这个问题。 在核反应堆上，铀是钍的主要升级，带来了更多的能量，以及一种不同而有用的增殖副产物，但你需要大约3组铀-238才能摆出最强的基础IC2铀核反应堆。%n%n不过怎么获得呢？其中一个解答就是，从钍中获取铀。请查看NEI，处理钍矿石的过程中，有几率获得铀粉，可将其用作核燃料；但是，考虑到钍是下界的稀有矿石，即便一个矿石可以出产4个粉碎矿，这样的获取速度还是太慢了。 看来想要快速获取铀，只能等到T2行星解锁后在其上直接开采铀矿了，不过这并非唯一方式。 有一个秘密，涉及到NH杂交作物。%n%n应该怎么做呢？嗯，很简单。有一种CropsNH作物叫做天罚之雷，对应的就是钍，其产物可以将每个粉碎的钍矿石翻两番，转化为4个纯净的钍矿石，而且还能同时以流体的形式输出一个铀锭！这意味着每个钍矿石可以给你4个铀锭，以及大约42个矿石，你可以完成一个大型反应堆设施循环。 需要在天罚之雷下方放置对应矿石才能使其完全成熟，所以别忘了留点矿石。%n%nEV铀核反应堆是一项主要针对杂交作物玩家的成就，所以本任务不要求这些东西。不过这仍然是一个有用的秘密，所以我在这里与大家分享。另外，在任务书中，铀作物任务的奖励是32个沥青铀，不管是用来四倍铀还是获取镭进而得到氡都是极好的！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMYA.desc=是的你可以。事实上，远不用等到EV阶段你就可以获得铀，不过速度会有很大差异，这取决于你如何解决这个问题。 在核反应堆上，铀是钍的主要升级，带来了更多的能量，以及一种不同而有用的增殖副产物，但你需要大约3组铀-238才能摆出最强的基础IC2铀核反应堆。%n%n不过怎么获得呢？其中一个解答就是，从钍中获取铀。请查看NEI，处理钍矿石的过程中，有概率获得铀粉，可将其用作核燃料；但是，考虑到钍是下界的稀有矿石，即便一个矿石可以出产4个粉碎矿，这样的获取速度还是太慢了。 看来想要快速获取铀，只能等到T2行星解锁后在其上直接开采铀矿了，不过这并非唯一方式。 有一个秘密，涉及到NH杂交作物。%n%n应该怎么做呢？嗯，很简单。有一种CropsNH作物叫做天罚之雷，对应的就是钍，其产物可以将每个粉碎的钍矿石翻两番，转化为4个纯净的钍矿石，而且还能同时以流体的形式输出一个铀锭！这意味着每个钍矿石可以给你4个铀锭，以及大约42个矿石，你可以完成一个大型反应堆设施循环。 需要在天罚之雷下方放置对应矿石才能使其完全成熟，所以别忘了留点矿石。%n%nEV铀核反应堆是一项主要针对杂交作物玩家的成就，所以本任务不要求这些东西。不过这仍然是一个有用的秘密，所以我在这里与大家分享。另外，在任务书中，铀作物任务的奖励是32个沥青铀，不管是用来四倍铀还是获取镭进而得到氡都是极好的！
 
 # Quest: Uranium Basic Nukes
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMYQ.name=铀基核反应堆
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMYQ.desc=铀核反应堆是钍核反应堆的老大哥。对于单个IC2核反应堆，可用的最大摆法用到7个四联铀燃料棒或28个铀燃料棒。这相当于3组铀-238，很难从钍矿石中提取到这个数量的铀，不过从火卫一中发现的绿色矿石中提取就容易多了。摆法与之前的非常相似，但也有一些重要区别，区别是什么呢？%n%n首先就是燃料不同。这些燃料棒需要用到铀-238与少量铀-235的混合物，其中U-235比较稀有。 你可以在处理某些相关矿石的过程中几率获取铀-235，基本上够用了。 但也可以通过奇术工艺，将9个铀-238粒，转化为7个铀-235粒，而且不用深入研究奇术工艺即可解锁此配方。 将这两者组装并灌入燃料棒，即可完成发电燃料的准备工作，比起钍燃料棒，铀燃料棒的输出功率更高，但燃烧时间较短：钍燃料棒可以燃烧50000秒，而铀燃料棒只有20000秒。%n%n其次就是核反应堆摆法不同。每根铀燃料棒的发热更高，所以核反应堆内部的摆法需要进行一定的变化。输出功率最高(4200 EU/t)的恒温堆摆法可见英文wiki“Nuclear Reactors”页面的“DESIGN #6: URANIUM v3”小节。%n%n等到燃料棒枯竭后，你可以再次处理它们，回收3/4的铀-235，并获得一点钚。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMYQ.desc=铀核反应堆是钍核反应堆的老大哥。对于单个IC2核反应堆，可用的最大摆法用到7个四联铀燃料棒或28个铀燃料棒。这相当于3组铀-238，很难从钍矿石中提取到这个数量的铀，不过从火卫一中发现的绿色矿石中提取就容易多了。摆法与之前的非常相似，但也有一些重要区别，区别是什么呢？%n%n首先就是燃料不同。这些燃料棒需要用到铀-238与少量铀-235的混合物，其中U-235比较稀有。 你可以在处理某些相关矿石的过程中概率获取铀-235，基本上够用了。 但也可以通过奇术工艺，将9个铀-238粒，转化为7个铀-235粒，而且不用深入研究奇术工艺即可解锁此配方。 将这两者组装并灌入燃料棒，即可完成发电燃料的准备工作，比起钍燃料棒，铀燃料棒的输出功率更高，但燃烧时间较短：钍燃料棒可以燃烧50000秒，而铀燃料棒只有20000秒。%n%n其次就是核反应堆摆法不同。每根铀燃料棒的发热更高，所以核反应堆内部的摆法需要进行一定的变化。输出功率最高(4200 EU/t)的恒温堆摆法可见英文wiki“Nuclear Reactors”页面的“DESIGN #6: URANIUM v3”小节。%n%n等到燃料棒枯竭后，你可以再次处理它们，回收3/4的铀-235，并获得一点钚。
 
 # Quest: Further IC2 Nuke Potential
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMYg.name=IC2核反应堆的深层潜力
@@ -9136,7 +9136,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMgg.desc=你有勇气造一台强冷核�
 
 # Quest: Duranium and the Beam Crafter
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMgw.name=铿铀与束流合成器
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMgw.desc=在此前的任务中，铿铀作为制造三钛的一种材料而被引入。虽说这确实是其一大用途，不过它的作用远不止于此。它的另一个重要配方在§b束流合成器§r中，几率产出量子反常。%n%n首先，§b束流合成器§r是什么？这是一台类似核聚变反应堆的多方块机器，不过仅用于合成新材料。它消耗能量，将单个粒子与其他粒子加速碰撞，或与流体相互碰撞，以生成新材料。它的大部分配方都没什么用，不过也可以合成量子反常。你可以在“多方块结构”中的“合成新玩法：粒子束流！”任务中查看更多详细信息。铿铀可以在这台机器中用于制造量子反常——这是一个概率合成，不过量子反常有一个特性：使用它转化方块时，它不会被消耗。因此，你只需要生产出一个量子反常即可。%n%n这是必需的吗？嗯……是的。当你到达游戏的某个阶段后，可能会发现自己需要一种新的合金焊料，名为突变活性焊料。想要合成这种焊料，你需要一座博特姆合金化工厂，而博特姆合金需要用到高级镍钛诺。而高级镍钛诺，是需要用到量子反常进行转化的方块之一。鉴于铿铀是合成量子反常的唯一流体选择，所以也变成了必需品，不过是ZPM之后的几个阶段。%n%n另外，还有其他配方会用到量子反常，比如大型元素复制机。它是一台非常强大的复制机，它的速度和它支持的配方，可以极大地提升你的自动化水平；但是请注意，这里的量子反常会被消耗，所以如果你只有一个的话，别用在这里。不过，后面还会有更多需要消耗量子反常的配方，比如量子操纵仪的外壳，届时必须实现自动生产量子反常。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMgw.desc=在此前的任务中，铿铀作为制造三钛的一种材料而被引入。虽说这确实是其一大用途，不过它的作用远不止于此。它的另一个重要配方在§b束流合成器§r中，概率产出量子反常。%n%n首先，§b束流合成器§r是什么？这是一台类似核聚变反应堆的多方块机器，不过仅用于合成新材料。它消耗能量，将单个粒子与其他粒子加速碰撞，或与流体相互碰撞，以生成新材料。它的大部分配方都没什么用，不过也可以合成量子反常。你可以在“多方块结构”中的“合成新玩法：粒子束流！”任务中查看更多详细信息。铿铀可以在这台机器中用于制造量子反常——这是一个概率合成，不过量子反常有一个特性：使用它转化方块时，它不会被消耗。因此，你只需要生产出一个量子反常即可。%n%n这是必需的吗？嗯……是的。当你到达游戏的某个阶段后，可能会发现自己需要一种新的合金焊料，名为突变活性焊料。想要合成这种焊料，你需要一座博特姆合金化工厂，而博特姆合金需要用到高级镍钛诺。而高级镍钛诺，是需要用到量子反常进行转化的方块之一。鉴于铿铀是合成量子反常的唯一流体选择，所以也变成了必需品，不过是ZPM之后的几个阶段。%n%n另外，还有其他配方会用到量子反常，比如大型元素复制机。它是一台非常强大的复制机，它的速度和它支持的配方，可以极大地提升你的自动化水平；但是请注意，这里的量子反常会被消耗，所以如果你只有一个的话，别用在这里。不过，后面还会有更多需要消耗量子反常的配方，比如量子操纵仪的外壳，届时必须实现自动生产量子反常。
 
 # Quest: Reactors are Expensive!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMhQ.name=反应堆很贵！
@@ -10303,7 +10303,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAE7A.desc=合成处理单元的一部分�
 
 # Quest: Imma Chargin' My...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFCg.name=吱吱吱……充电
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFCg.desc=充能定质石英是制作很多AE物品的基础材料。只需混合红石粉和定质石英粉，即可获得充能定质石英粉。%n%n使用高压釜可将其晶化。如果你有大量的钠，也可以使用化学反应釜的配方。你还可以使用AE的充能器，直接充能定质石英，但它速度较慢。充能器底部可直接与GT线缆或AE线缆连接。%n%n[note]请注意，某些（相当一部分）配方只有一定几率出产充能定质石英水晶。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFCg.desc=充能定质石英是制作很多AE物品的基础材料。只需混合红石粉和定质石英粉，即可获得充能定质石英粉。%n%n使用高压釜可将其晶化。如果你有大量的钠，也可以使用化学反应釜的配方。你还可以使用AE的充能器，直接充能定质石英，但它速度较慢。充能器底部可直接与GT线缆或AE线缆连接。%n%n[note]请注意，某些（相当一部分）配方只有一定概率出产充能定质石英水晶。[/note]
 
 # Quest: Keeping Your Network Happy
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFCw.name=保持网络稳定
@@ -11056,7 +11056,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAD4Q.desc=处理丝滑蜂窝可以得到�
 
 # Quest: Woven Silk
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAD4w.name=丝绸
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAD4w.desc=离心丝滑蜂胶，有60%%的几率得到丝缕。用林业木工机或者格雷的组装机将9个丝缕制成丝绸。%n%n这种编织物可以用来制作养蜂员套装或者将你的林业背包升级到45格。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAD4w.desc=离心丝滑蜂胶，有60%%的概率得到丝缕。用林业木工机或者格雷的组装机将9个丝缕制成丝绸。%n%n这种编织物可以用来制作养蜂员套装或者将你的林业背包升级到45格。
 
 # Quest: Apiarist's Cloth
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAD5A.name=养蜂员套装
@@ -11076,7 +11076,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAEWQ.desc=浸渍框架比未处理框架�
 
 # Quest: Production Frames
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEWg.name=精制框架（生产框架）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEWg.desc=精制框架比浸渍框架还要好。%n每个精制框架可提高一倍的产量。经过验证在三种林业原版框架中（未处理、浸渍和精制）精制框架是最经久耐用的！%n%n你可以制作它们或从村民那里购买。如果你找不到养蜂员村民，还有几个其他选择。治疗一个僵尸村民、在村庄中添加门来让村民们自己增加人口、或是用丘比特的弓和箭……%n%n魔法框架相关：%n魔法蜜蜂的所有框架都以魔法框架为核心。同时魔法框架本身也有特殊功能-打破最大产量提升。普通框架无法达到16倍以上的产量（4框架），但有了魔法框架，这个最大值可以继续提升-不过有一点需要注意，超过16倍的产量会让你的蜜蜂超负荷工作，有一定几率退化成卑贱种。这种退化可能发生在任何蜜蜂工作周期，不止是蜜蜂死亡时。降低基因衰退的框架可以降低发生这种情况的几率。%n%n当然，具有悠长的寿命，高产的基因，蜂拥而至和巨量的框架，你可能认为这是值得的。%n%n请注意，普通产物的生产上限为200%%，而特殊产物的生产上限为100%%.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEWg.desc=精制框架比浸渍框架还要好。%n每个精制框架可提高一倍的产量。经过验证在三种林业原版框架中（未处理、浸渍和精制）精制框架是最经久耐用的！%n%n你可以制作它们或从村民那里购买。如果你找不到养蜂员村民，还有几个其他选择。治疗一个僵尸村民、在村庄中添加门来让村民们自己增加人口、或是用丘比特的弓和箭……%n%n魔法框架相关：%n魔法蜜蜂的所有框架都以魔法框架为核心。同时魔法框架本身也有特殊功能-打破最大产量提升。普通框架无法达到16倍以上的产量（4框架），但有了魔法框架，这个最大值可以继续提升-不过有一点需要注意，超过16倍的产量会让你的蜜蜂超负荷工作，有一定概率退化成卑贱种。这种退化可能发生在任何蜜蜂工作周期，不止是蜜蜂死亡时。降低基因衰退的框架可以降低发生这种情况的概率。%n%n当然，具有悠长的寿命，高产的基因，蜂拥而至和巨量的框架，你可能认为这是值得的。%n%n请注意，普通产物的生产上限为200%%，而特殊产物的生产上限为100%%.
 
 # Quest: Alvearies
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEYw.name=蜂箱组
@@ -11100,7 +11100,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAF6g.desc=这些框架会让你的蜜蜂�
 
 # Quest: Are the Bees Buzzing, or Screaming?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAF6w.name=蜜蜂嗡嗡作响还是尖叫？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAF6w.desc=这些框架会使突变的发生率增加，它们超级有用。%n%n按住Shift即可查看这些框架的属性，你应该注意到了有些数据旁边还有括号，括号内的数字是最大叠加后的数据。这只对更多蜜蜂（Extra-Bees）的框架有效。%n%n同时使用多个框架时，其各项数据计算时是相乘而不是相加，所以在蜂箱组中放入4个框架后，灵魂框架就达到了极限，而加速框架需要使用9个才会达到极限，当然这只是同种框架的极限，你还可以继续增加。%n%n举个例子，5x［电刺激器］3x［基因突变器］4x1.8x［框架］=157x，只需一代即可获得那些只有1%%几率的蜜蜂啦！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAF6w.desc=这些框架会使突变的发生率增加，它们超级有用。%n%n按住Shift即可查看这些框架的属性，你应该注意到了有些数据旁边还有括号，括号内的数字是最大叠加后的数据。这只对更多蜜蜂（Extra-Bees）的框架有效。%n%n同时使用多个框架时，其各项数据计算时是相乘而不是相加，所以在蜂箱组中放入4个框架后，灵魂框架就达到了极限，而加速框架需要使用9个才会达到极限，当然这只是同种框架的极限，你还可以继续增加。%n%n举个例子，5x［电刺激器］3x［基因突变器］4x1.8x［框架］=157x，只需一代即可获得那些只有1%%概率的蜜蜂啦！
 
 # Quest: Breeding Bees Into Oblivion
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAF7A.name=以湮灭培育蜜蜂
@@ -11136,7 +11136,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIKg.desc=GT++的诱变框架可使你的
 
 # Quest: Upgrading the Alveary
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIKw.name=蜂箱组升级
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIKw.desc=这些蜂箱组的基础升级使它更强大。%n%n框架栏-自动化-使蜂箱组可以安装框架。每个蜜蜂工作周期（27s）消耗§55点耐久§r.如果在当前刻耐久耗尽，那么框架就会失效。%n稳定器-使蜜蜂突变的几率为0，但是不影响基因的自由组合。非常适合将某条特性培育进蜜蜂基因。%n蜂箱组能量接口-为蜂箱组中需要能量的框架供能%n蜂箱组滤网-收集蜜蜂工作范围内的花粉，而不是让它们给树授粉，收集的花粉可以手动使用。 需要手动将丝绸放入蜂箱组中。%n蜂箱组克隆盒-在蜂箱组周围生成蜂巢，其内为卑贱种蜂后。新生成的蜂后为内部蓝本的完全基因克隆体。克隆盒需要蜂王浆或芬芳团块，而后者效率更高。%n%n[note]请注意，所有的升级方块都必须在蜂箱组的底部两层。同时中央方块不可为升级方块，不过底部中央方块可以为升级方块。[/note]%n%n[warn]需要能量时，蜂箱组能量接口会吸收所有电流，充满一个极小的缓存。所以请使用EIO电容或类似的设备，防止其浪费主线电流。[/warn]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIKw.desc=这些蜂箱组的基础升级使它更强大。%n%n框架栏-自动化-使蜂箱组可以安装框架。每个蜜蜂工作周期（27s）消耗§55点耐久§r.如果在当前刻耐久耗尽，那么框架就会失效。%n稳定器-使蜜蜂突变的概率为0，但是不影响基因的自由组合。非常适合将某条特性培育进蜜蜂基因。%n蜂箱组能量接口-为蜂箱组中需要能量的框架供能%n蜂箱组滤网-收集蜜蜂工作范围内的花粉，而不是让它们给树授粉，收集的花粉可以手动使用。 需要手动将丝绸放入蜂箱组中。%n蜂箱组克隆盒-在蜂箱组周围生成蜂巢，其内为卑贱种蜂后。新生成的蜂后为内部蓝本的完全基因克隆体。克隆盒需要蜂王浆或芬芳团块，而后者效率更高。%n%n[note]请注意，所有的升级方块都必须在蜂箱组的底部两层。同时中央方块不可为升级方块，不过底部中央方块可以为升级方块。[/note]%n%n[warn]需要能量时，蜂箱组能量接口会吸收所有电流，充满一个极小的缓存。所以请使用EIO电容或类似的设备，防止其浪费主线电流。[/warn]
 
 # Quest: Busy Bees Buzzing Boldly
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAILA.name=忙碌的蜜蜂尽情嗡鸣
@@ -11144,7 +11144,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAILA.desc=这些升级通过使蜜蜂保�
 
 # Quest: A Stim a Day Keeps the Doctor Awake
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAILQ.name=一天一刺激，医生找上门
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAILQ.desc=电刺激器支持可容纳4个电子管的电路板，提供多种功能。使用林业的电烙铁在先进电路板上设置四个插槽中的电子管。各种电子管的作用如下：%n%n铁电子管 -> +0.5产量%n钻石电子管 -> +1.5产量%n磷灰石电子管 -> 1.5x授粉（最大5x）%n黑曜石电子管 -> 0.8x寿命%n青金石电子管 -> 1.5x寿命（最大5x）%n烈焰电子管 -> 模拟地狱温度%n金电子管 -> 1.5x突变概率（最大5x）%n锡电子管 -> 0.4x范围（最小0.1x）和-0.1产量%n青铜电子管 -> 1.5x范围（最大5x）%n%n所有电子管都会导致基因衰退几率提高50%%。这会影响卑贱种的死亡时间，所以如果你用的是始祖种，那就不用担心。%n%n记住寿命是按蜜蜂工作周期而非时间计算的。如果你需要小于1蜜蜂工作周期的寿命，你需要世界加速器。%n%n[note]育种员笔记：%n8台电刺激器中的12个金电子管和20个黑曜石电子管足以创造出一台超级育种蜂箱组，拉满突变概率并显著减少寿命。如果你已经在蜂箱中使用湮没框架来进行培育了，记住这两者*不能*互换，因为蜂箱组不能使用世界加速器，你能得到的最短的寿命只有1蜜蜂工作周期=27秒。另一方面，在蜂箱组中显著提升突变概率在杂交方面可能更快。%n%n养蜂员笔记：%n或者，你也可以给三个电刺激器换上：%n* 10x 钻石电子管%n* 2x 铁电子管%n这会让你刚好顶到产量的上限。更高的产量都得冒着让你的始祖种公主蜂因为过劳而变成卑贱种的风险。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAILQ.desc=电刺激器支持可容纳4个电子管的电路板，提供多种功能。使用林业的电烙铁在先进电路板上设置四个插槽中的电子管。各种电子管的作用如下：%n%n铁电子管 -> +0.5产量%n钻石电子管 -> +1.5产量%n磷灰石电子管 -> 1.5x授粉（最大5x）%n黑曜石电子管 -> 0.8x寿命%n青金石电子管 -> 1.5x寿命（最大5x）%n烈焰电子管 -> 模拟地狱温度%n金电子管 -> 1.5x突变概率（最大5x）%n锡电子管 -> 0.4x范围（最小0.1x）和-0.1产量%n青铜电子管 -> 1.5x范围（最大5x）%n%n所有电子管都会导致基因衰退概率提高50%%。这会影响卑贱种的死亡时间，所以如果你用的是始祖种，那就不用担心。%n%n记住寿命是按蜜蜂工作周期而非时间计算的。如果你需要小于1蜜蜂工作周期的寿命，你需要世界加速器。%n%n[note]育种员笔记：%n8台电刺激器中的12个金电子管和20个黑曜石电子管足以创造出一台超级育种蜂箱组，拉满突变概率并显著减少寿命。如果你已经在蜂箱中使用湮没框架来进行培育了，记住这两者*不能*互换，因为蜂箱组不能使用世界加速器，你能得到的最短的寿命只有1蜜蜂工作周期=27秒。另一方面，在蜂箱组中显著提升突变概率在杂交方面可能更快。%n%n养蜂员笔记：%n或者，你也可以给三个电刺激器换上：%n* 10x 钻石电子管%n* 2x 铁电子管%n这会让你刚好顶到产量的上限。更高的产量都得冒着让你的始祖种公主蜂因为过劳而变成卑贱种的风险。[/note]
 
 # Quest: X-Men, or Should I Say X-Bee?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAILg.name=X战警，或者我应该说X-蜜蜂？
@@ -11200,7 +11200,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIzw.desc=此框架可以让你的蜜蜂�
 
 # Quest: Ghetto Biome Changing
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJcA.name=廉价的生物群系改变
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJcA.desc=如果你不想将生物群系变更为特定的某一种，只想让蜜蜂拥有中性的环境，也许用节点比较适合你。你可以试着种植银树，这样有几率获得一个纯净节点，你也可以用各种方式搬回来一个纯净节点。%n%n请注意，“无能量”的纯净节点不会改变任何东西，除非它有生命（Victus）。你可以试试凶险或腐化节点，但……有些事可没有后悔药。节点的影响范围半径11格。 想要变回原有生物群系，可以使用空灵花（半径7格）。 请注意，岩精和游灵都会在魔法类生物群系中生成。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJcA.desc=如果你不想将生物群系变更为特定的某一种，只想让蜜蜂拥有中性的环境，也许用节点比较适合你。你可以试着种植银树，这样有概率获得一个纯净节点，你也可以用各种方式搬回来一个纯净节点。%n%n请注意，“无能量”的纯净节点不会改变任何东西，除非它有生命（Victus）。你可以试试凶险或腐化节点，但……有些事可没有后悔药。节点的影响范围半径11格。 想要变回原有生物群系，可以使用空灵花（半径7格）。 请注意，岩精和游灵都会在魔法类生物群系中生成。
 
 # Quest: Bee Slurry, the Breakfast of, Well, Weirdos
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAK0A.name=蜂浆，早餐，很好，Weirdos
@@ -11381,7 +11381,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAEXA.desc=寻常蜂和森林蜂杂交可�
 
 # Quest: Breed some common bees
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEXQ.name=培育一些寻常蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEXQ.desc=想要蜜蜂进行杂交，你需要两种不同品种的蜂。从不同的自然生成的蜂巢中获得一只雄蜂和一只公主蜂（比如说草原蜂和森林蜂）。%n%n蜂房中无法杂交。你可以在蜂箱或者其他养蜂的设备中进行杂交得到一个新的品种。某些框架将有助于此过程。缩短它们的寿命意味着更快的更新迭代速度。变异几率提升意味着更快获得稀有蜜蜂。%n%n普通蜜蜂每2.2分钟会产生一次蜜蜂产物。注意，生产时间是基于蜜蜂的基本生产速度和产品稀有性的近似值。它们不能反映实际的生产时间。%n%n使用蜜蜂分析仪或是GT扫描仪扫描蜜蜂的基因组，确保你培育的蜜蜂是纯种的。%n%n[note]育种员笔记：%n%n在一开始，这里就有个陷阱。寻常蜂是由最普通的品种杂交而来的。问题在于，杂交线下一位的田野蜂，是寻常蜂与大多数普通品种杂交而来的。然后，高尚蜂和勤奋蜂是由寻常蜂和田野蜂杂交而来的。你可能会从两只普通蜜蜂开始，不管不顾地让后代循环回去，然后继续整个过程。以下是一个例子，展示了一只公主蜂随时间推移可能获得的显性：隐性基因组合：%n%n草原：森林%n草原：寻常（耶！）%n寻常：草原（双倍耶！显性性状了！）%n田野：寻常（不是！）%n。 . 。 一段时间后 。 . 。%n勤奋：高尚（什么鬼？！）%n%n与此同时，这个任务仍然会摆在那里，等着你提交寻常蜂。真糟糕！%n%n如果田野品种开始出现，就把相关的公主蜂和雄蜂都都塞进一个箱子，暂时假装什么都没发生。你完成这个任务后，就可以使用它们来启动田野蜂。%n%n现在，如果你没有任何加快繁殖速度的方法，也不想站在旁边进行精细化管理，你可以尝试使用过滤功能，或者只是不时地查看结果。无论哪种方式，如果你在服务器上，最好不要把它扔在那里挂机一夜。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEXQ.desc=想要蜜蜂进行杂交，你需要两种不同品种的蜂。从不同的自然生成的蜂巢中获得一只雄蜂和一只公主蜂（比如说草原蜂和森林蜂）。%n%n蜂房中无法杂交。你可以在蜂箱或者其他养蜂的设备中进行杂交得到一个新的品种。某些框架将有助于此过程。缩短它们的寿命意味着更快的更新迭代速度。变异概率提升意味着更快获得稀有蜜蜂。%n%n普通蜜蜂每2.2分钟会产生一次蜜蜂产物。注意，生产时间是基于蜜蜂的基本生产速度和产品稀有性的近似值。它们不能反映实际的生产时间。%n%n使用蜜蜂分析仪或是GT扫描仪扫描蜜蜂的基因组，确保你培育的蜜蜂是纯种的。%n%n[note]育种员笔记：%n%n在一开始，这里就有个陷阱。寻常蜂是由最普通的品种杂交而来的。问题在于，杂交线下一位的田野蜂，是寻常蜂与大多数普通品种杂交而来的。然后，高尚蜂和勤奋蜂是由寻常蜂和田野蜂杂交而来的。你可能会从两只普通蜜蜂开始，不管不顾地让后代循环回去，然后继续整个过程。以下是一个例子，展示了一只公主蜂随时间推移可能获得的显性：隐性基因组合：%n%n草原：森林%n草原：寻常（耶！）%n寻常：草原（双倍耶！显性性状了！）%n田野：寻常（不是！）%n。 . 。 一段时间后 。 . 。%n勤奋：高尚（什么鬼？！）%n%n与此同时，这个任务仍然会摆在那里，等着你提交寻常蜂。真糟糕！%n%n如果田野品种开始出现，就把相关的公主蜂和雄蜂都都塞进一个箱子，暂时假装什么都没发生。你完成这个任务后，就可以使用它们来启动田野蜂。%n%n现在，如果你没有任何加快繁殖速度的方法，也不想站在旁边进行精细化管理，你可以尝试使用过滤功能，或者只是不时地查看结果。无论哪种方式，如果你在服务器上，最好不要把它扔在那里挂机一夜。[/note]
 
 # Quest: Breed some noble bees
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEXg.name=培育一些高尚蜂
@@ -11805,7 +11805,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIug.desc=复苏蜂只能在离灵气节�
 
 # Quest: Empowering
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIuw.name=赋能蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIuw.desc=赋能蜂将会随机为附近节点添加要素，可以养出个超大的节点。在满月时有最高几率培育出它，由复苏蜂和Vis蜂杂交培育而来。%n%n[note]有几个版本中灵气节点体积是有上限的，但是现在上限被移除了！或许你可以去Discord频道，赞美赞美Runakai. :)[/note] %n%n译者注：实际上还是有软上限……但是足够用了。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIuw.desc=赋能蜂将会随机为附近节点添加要素，可以养出个超大的节点。在满月时有最高概率培育出它，由复苏蜂和Vis蜂杂交培育而来。%n%n[note]有几个版本中灵气节点体积是有上限的，但是现在上限被移除了！或许你可以去Discord频道，赞美赞美Runakai. :)[/note] %n%n译者注：实际上还是有软上限……但是足够用了。
 
 # Quest: Edenic
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIvA.name=伊甸蜂
@@ -11829,7 +11829,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIwA.desc=小心，这种蜜蜂的特殊�
 
 # Quest: Thaumic Shards
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIwQ.name=奇术碎片蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIwQ.desc=奇术碎片蜂有几率为你生产任意碎片蜂胶。它需要魔法森林生物群系。由奇金粉蜂和碧水蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIwQ.desc=奇术碎片蜂有概率为你生产任意碎片蜂胶。它需要魔法森林生物群系。由奇金粉蜂和碧水蜂杂交培育而来。
 
 # Quest: Salis Mundus
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIwg.name=世界盐蜂
@@ -11857,7 +11857,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIxw.desc=凋灵蜂可为你生产凋灵�
 
 # Quest: Withering
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIyA.name=凋零蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIyA.desc=它给所有靠近的生物施加凋零debuff.必须在下界才能培育出来。突变几率很低，所以是时候找找能提升突变几率的框架了。由恶魔蜂和恶毒蜂杂交培育而来。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIyA.desc=它给所有靠近的生物施加凋零debuff.必须在下界才能培育出来。突变概率很低，所以是时候找找能提升突变概率的框架了。由恶魔蜂和恶毒蜂杂交培育而来。
 
 # Quest: Spiteful
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIyQ.name=恶毒蜂
@@ -11913,7 +11913,7 @@ betterquesting.quest.Mrfvj2-bQ4SGkFsdtNzI1A.desc=月球蜂可以让你获取月�
 
 # Quest: Salt
 betterquesting.quest.N0ZqNLJfSmaBKTNU7TbIAQ.name=盐
-betterquesting.quest.N0ZqNLJfSmaBKTNU7TbIAQ.desc=此时，你可能已经注意到，这些更高级的金属蜂巢无法用离心机提取。取而代之的是，你需要将它们与一些氢氯酸一起放入化学反应釜。这将使你陷入困境。现在，你正试图实现后稀缺时代，却受到氯的限制。%n%n说到困境/泡菜(pickle)，氢氯酸和泡菜其实有点相似，对吧？毕竟，两者都是用盐来制作的！盐蜂就非常适合这个。嗯，磷灰石蜂杂交线可以为你提供一些盐，同时还能为磷酸提供一些磷，但你必须先从灰烬蜂开始。与此同时，在获取所有主要矿石蜜蜂的过程中，你可能顺便就达成了盐蜂的前置。%n%n在盐块上用黏土蜂和铝蜂来杂交出它。%n%n它会产出盐蜂窝，硼砂粉，矿渣蜂窝和少量锂蜂窝。盐蜂窝需要最低MV等级的离心机，但至少它不需要用酸在化学反应釜里处理！%n%n[note]育种员笔记：%n%n培育这种蜜蜂有两大挑战：%n%n1. 5%%的变异几率。你可以考虑尝试写字台小游戏来提高这个几率。如果这样做，请优先选择铝雄蜂，因为你很可能正在推进其他铝蜂杂交出的蜜蜂，而它们无论如何都只有5%%的变异几率。它们或许都需要一点小小的提升。%n%n2. 黏土蜂和铝蜂的湿度需求差异。黏土蜂需要湿润的环境，而铝蜂和盐蜂则需要环境完全干燥。如果你无法控制气候或任何蜂种的耐受性，可以考虑先给黏土蜂配上一只温和公主蜂。这样很有可能为你带来一只喜欢干燥气候的黏土公主蜂。然后，你就可以完全在干旱的生物群落中进行育种了。[/note]
+betterquesting.quest.N0ZqNLJfSmaBKTNU7TbIAQ.desc=此时，你可能已经注意到，这些更高级的金属蜂巢无法用离心机提取。取而代之的是，你需要将它们与一些氢氯酸一起放入化学反应釜。这将使你陷入困境。现在，你正试图实现后稀缺时代，却受到氯的限制。%n%n说到困境/泡菜(pickle)，氢氯酸和泡菜其实有点相似，对吧？毕竟，两者都是用盐来制作的！盐蜂就非常适合这个。嗯，磷灰石蜂杂交线可以为你提供一些盐，同时还能为磷酸提供一些磷，但你必须先从灰烬蜂开始。与此同时，在获取所有主要矿石蜜蜂的过程中，你可能顺便就达成了盐蜂的前置。%n%n在盐块上用黏土蜂和铝蜂来杂交出它。%n%n它会产出盐蜂窝，硼砂粉，矿渣蜂窝和少量锂蜂窝。盐蜂窝需要最低MV等级的离心机，但至少它不需要用酸在化学反应釜里处理！%n%n[note]育种员笔记：%n%n培育这种蜜蜂有两大挑战：%n%n1. 5%%的变异概率。你可以考虑尝试写字台小游戏来提高这个概率。如果这样做，请优先选择铝雄蜂，因为你很可能正在推进其他铝蜂杂交出的蜜蜂，而它们无论如何都只有5%%的变异概率。它们或许都需要一点小小的提升。%n%n2. 黏土蜂和铝蜂的湿度需求差异。黏土蜂需要湿润的环境，而铝蜂和盐蜂则需要环境完全干燥。如果你无法控制气候或任何蜂种的耐受性，可以考虑先给黏土蜂配上一只温和公主蜂。这样很有可能为你带来一只喜欢干燥气候的黏土公主蜂。然后，你就可以完全在干旱的生物群落中进行育种了。[/note]
 
 # Quest: Barnarda
 betterquesting.quest.Ni8HtEo3SuGvXHXa7N7uoA.name=巴纳德
@@ -12046,7 +12046,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJMA.desc=这种看起来像附魔台的�
 
 # Quest: Find all the Ores in the End
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJMQ.name=找到末地中的所有矿石
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJMQ.desc=末地粉矿石：%n生成于末地任意高度的末地石中。使用任意镐开采此矿石时，会掉落1-2个末地粉。%n%n末地金属矿石：%n一种稀有矿石，会在地牢高塔附近开始出现，并且你探索得越远，它就越常见。%n%n火成岩矿石：%n生成于末地的燃烧之山中，有时也会生成在末地小岛上。该方块会散发熔岩粒子效果，但不会对玩家造成伤害。使用铁以上的镐开采该矿石时，会掉落一个火成岩。%n%n[note]注意：时运魔咒不会影响火成岩矿石。不过，精准采集魔咒对该方块有效。你可以使用机器粉碎该方块获得更多产出。[/note]%n%n失稳珠矿石：%n生成于末地的生态岛屿中，在烈焰矿井中出现率更高。使用高级镐开采该矿石时，有40%%的几率掉落一个失稳珠，另外60%%几率不掉落任何物品。%n%n[note]注意：每级时运魔咒可提升4%%失稳珠掉落几率，也可用精准采集魔咒。使用锻造锤的效率更高[/note]%n%n星尘矿石：%n生成于末地的生态岛屿中。使用高级镐开采时，有几率掉落0-4个星尘。尽管这种矿石会成簇生成，同一矿簇中的两个矿石方块也可能彼此相距较远，因此星尘矿石是一种稀有资源，需要彻底地勘探开采。%n%n[note]注意：星尘矿石方块各侧面纹理不同。[/note]%n%n闪锌：通常能在空中的末地石球中发现，粉碎即可获得普通的粉碎闪锌矿矿石。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJMQ.desc=末地粉矿石：%n生成于末地任意高度的末地石中。使用任意镐开采此矿石时，会掉落1-2个末地粉。%n%n末地金属矿石：%n一种稀有矿石，会在地牢高塔附近开始出现，并且你探索得越远，它就越常见。%n%n火成岩矿石：%n生成于末地的燃烧之山中，有时也会生成在末地小岛上。该方块会散发熔岩粒子效果，但不会对玩家造成伤害。使用铁以上的镐开采该矿石时，会掉落一个火成岩。%n%n[note]注意：时运魔咒不会影响火成岩矿石。不过，精准采集魔咒对该方块有效。你可以使用机器粉碎该方块获得更多产出。[/note]%n%n失稳珠矿石：%n生成于末地的生态岛屿中，在烈焰矿井中出现率更高。使用高级镐开采该矿石时，有40%%的概率掉落一个失稳珠，另外60%%概率不掉落任何物品。%n%n[note]注意：每级时运魔咒可提升4%%失稳珠掉落概率，也可用精准采集魔咒。使用锻造锤的效率更高[/note]%n%n星尘矿石：%n生成于末地的生态岛屿中。使用高级镐开采时，有概率掉落0-4个星尘。尽管这种矿石会成簇生成，同一矿簇中的两个矿石方块也可能彼此相距较远，因此星尘矿石是一种稀有资源，需要彻底地勘探开采。%n%n[note]注意：星尘矿石方块各侧面纹理不同。[/note]%n%n闪锌：通常能在空中的末地石球中发现，粉碎即可获得普通的粉碎闪锌矿矿石。
 
 # Quest: Enhanced Brewing Stand
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJMg.name=强化酿造台
@@ -12126,7 +12126,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJRA.desc=活性物质是一种用来制�
 
 # Quest: Silverfish Blood
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJRQ.name=蠹虫之血
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJRQ.desc=在腐化岛屿和地牢内有成群的蠹虫，蠹虫之血的掉落概率是有1/56。金剑可将此几率提升为1/14。%n%n这种稀有的材料可用于酿造感染解药，也可以被拿去制成一些诅咒。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJRQ.desc=在腐化岛屿和地牢内有成群的蠹虫，蠹虫之血的掉落概率是有1/56。金剑可将此概率提升为1/14。%n%n这种稀有的材料可用于酿造感染解药，也可以被拿去制成一些诅咒。
 
 # Quest: Infestation Remedy
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJRg.name=感染解药
@@ -12138,7 +12138,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJRw.desc=不稳定药水是一种特殊�
 
 # Quest: Curses
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJSA.name=诅咒
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJSA.desc=诅咒是一种神奇的粉末，它自身会附着在一块区域的方块、怪物或玩家上，使用活性物质、末地粉和特定成分合成。%n%n可以将其放置在方块或实体上，也可以将其掷出。如果将它扔进一群实体中，它将有几率同时击中更多实体。%n%n诅咒终将消失，但是可以通过使用星尘和奥术碎片制作它们来使其永固。%n%n永恒诅咒将永久停留在方块或怪物上，同时对玩家而言，其持续时间比正常诅咒更长。%n%n放置在方块上的诅咒仅对施放它的玩家可见，并在短时间内对受它影响的玩家可见。%n%n距离诅咒足够近也可以看见它，但这需要非常小心。%n%n使用净化药水可以消除诅咒。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJSA.desc=诅咒是一种神奇的粉末，它自身会附着在一块区域的方块、怪物或玩家上，使用活性物质、末地粉和特定成分合成。%n%n可以将其放置在方块或实体上，也可以将其掷出。如果将它扔进一群实体中，它将有概率同时击中更多实体。%n%n诅咒终将消失，但是可以通过使用星尘和奥术碎片制作它们来使其永固。%n%n永恒诅咒将永久停留在方块或怪物上，同时对玩家而言，其持续时间比正常诅咒更长。%n%n放置在方块上的诅咒仅对施放它的玩家可见，并在短时间内对受它影响的玩家可见。%n%n距离诅咒足够近也可以看见它，但这需要非常小心。%n%n使用净化药水可以消除诅咒。
 
 # Quest: Potion of Purity
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJSQ.name=净化药水
@@ -12592,7 +12592,7 @@ betterquesting.questline.AAAAAAAAAAAAAAAAAAAAFw.desc=囊括扭曲。
 
 # Quest: Smoke Your Normal Warp Away
 betterquesting.quest.6pH9sRoUSbCDG8eWqXS_ow.name=抽掉你的一般扭曲
-betterquesting.quest.6pH9sRoUSbCDG8eWqXS_ow.desc=一般扭曲值太高了？祛邪肥皂对你来说太贵了？%n%n好吧，算你走运，你可以用银树烟斗和一些心净烟草来消除扭曲值。这是个相当便宜且可持续的消除一般扭曲值的方法（前提是你能稳定获取大量魔力）。%n%n它还有几率降低你的临时扭曲值。%n%n[note]每份心净烟草有10%%的几率减少普通扭曲值，所以你需要准备不少。[/note]
+betterquesting.quest.6pH9sRoUSbCDG8eWqXS_ow.desc=一般扭曲值太高了？祛邪肥皂对你来说太贵了？%n%n好吧，算你走运，你可以用银树烟斗和一些心净烟草来消除扭曲值。这是个相当便宜且可持续的消除一般扭曲值的方法（前提是你能稳定获取大量魔力）。%n%n它还有概率降低你的临时扭曲值。%n%n[note]每份心净烟草有10%%的概率减少普通扭曲值，所以你需要准备不少。[/note]
 
 # Quest: Adept Thaumaturgy
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABBA.name=奇术达人
@@ -12760,7 +12760,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAESg.desc=在奥术浴场洗澡能够自�
 
 # Quest: Temp Warp Remover Soap
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAESw.name=洗澡的时候打肥皂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAESw.desc=这种肥皂很特别。它会祛除临时扭曲，还有小概率祛除一些一般扭曲。先洗个澡可以提高祛除一般扭曲的几率。%n%n之后你可以升级这种肥皂，使其能够祛除永久扭曲。%n%n[note]提示：你需要用凿子处理一下油脂方块才能让合成表生效。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAESw.desc=这种肥皂很特别。它会祛除临时扭曲，还有小概率祛除一些一般扭曲。先洗个澡可以提高祛除一般扭曲的概率。%n%n之后你可以升级这种肥皂，使其能够祛除永久扭曲。%n%n[note]提示：你需要用凿子处理一下油脂方块才能让合成表生效。[/note]
 
 # Quest: Beacon
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAETg.name=信标
@@ -12776,7 +12776,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAEpw.desc=还可以在权杖配方中用�
 
 # Quest: Advanced Node Stabilizer
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFZw.name=高级节点稳定器
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFZw.desc=高级节点稳定器的作用类似于普通节点稳定器，但具有关键差异。 它仍然会阻止它影响的节点被耗尽，但节点仍然可以从其他较小的节点抽取Vis。 它还有更高的几率来改善衰落和不稳定的节点。 缺点是它影响的任何节点的充能速度都会极慢极慢……
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFZw.desc=高级节点稳定器的作用类似于普通节点稳定器，但具有关键差异。 它仍然会阻止它影响的节点被耗尽，但节点仍然可以从其他较小的节点抽取Vis。 它还有更高的概率来改善衰落和不稳定的节点。 缺点是它影响的任何节点的充能速度都会极慢极慢……
 
 # Quest: Infuse Your Focus
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFeQ.name=升级你的核心
@@ -12868,7 +12868,7 @@ betterquesting.quest.IU6FR1ikR2iDES8JOyklMg.desc=§5§l元始护甲§r是要塞�
 
 # Quest: The BEST Soap!
 betterquesting.quest.Jl453zbkSfC4pl9kglgy6A.name=最好的肥皂！
-betterquesting.quest.Jl453zbkSfC4pl9kglgy6A.desc=总算，你现在可以减少你的永久扭曲值了。%n%n减少永久扭曲值的几率为10%%，若拥有扭曲防护效果则提升至25%%，若处于净化流体中则进一步提升至40%%。%n%n[warn]此肥皂存在一些副作用。请确保你有办法消除一般（及临时）扭曲值。[/warn]
+betterquesting.quest.Jl453zbkSfC4pl9kglgy6A.desc=总算，你现在可以减少你的永久扭曲值了。%n%n减少永久扭曲值的概率为10%%，若拥有扭曲防护效果则提升至25%%，若处于净化流体中则进一步提升至40%%。%n%n[warn]此肥皂存在一些副作用。请确保你有办法消除一般（及临时）扭曲值。[/warn]
 
 # Quest: Infused Seeds
 betterquesting.quest.Jph4U5ZRTDifVbmAKCp1ug.name=蕴魔种子
@@ -12888,7 +12888,7 @@ betterquesting.quest.TBMfXgORRHuggrozS7vsVA.desc=不想再把你的世界盐浪�
 
 # Quest: Who Came Up With This Name??
 betterquesting.quest.lMDEhTDISSG1u2HYaZVg9w.name=谁想出的这个名字？？
-betterquesting.quest.lMDEhTDISSG1u2HYaZVg9w.desc=祛邪肥皂的效力不够强？%n%n这款肥皂有50%%的几率降低你的常规扭曲值，若持有扭曲防护效果（通过净化浴盐获得）则提升至75%%，若身处净化流体中则提升至100%%。%n该肥皂还能100%%清除§l所有§r临时扭曲值！%n%n要是你好奇这个英文单词怎么读：建议直接放弃。（译者注：Sanitizing / ˈsænɪtaɪzɪŋ / 消毒的）
+betterquesting.quest.lMDEhTDISSG1u2HYaZVg9w.desc=祛邪肥皂的效力不够强？%n%n这款肥皂有50%%的概率降低你的常规扭曲值，若持有扭曲防护效果（通过净化浴盐获得）则提升至75%%，若身处净化流体中则提升至100%%。%n该肥皂还能100%%清除§l所有§r临时扭曲值！%n%n要是你好奇这个英文单词怎么读：建议直接放弃。（译者注：Sanitizing / ˈsænɪtaɪzɪŋ / 消毒的）
 
 # Quest: Research Completer
 betterquesting.quest.q9PTMZlaR-GCnyoGNoO8Pw.name=奥法研究阐释者
@@ -13118,7 +13118,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYA.desc=法杖核心：寒霜，将发�
 
 # Quest: Magical Base Defense
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYQ.name=用魔法保护你的基地
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYQ.desc=法杖核心：结界，可以用来创造“结界方块”。使用一根法杖或权杖右击需要保护的方块，就可以施加保护。这会使方块无法被其他玩家破坏或对其做出更不恰当的行为，直到通过用法杖再次右击它来解除保护。如果你试图对着玻璃使用结界核心，它会破坏玻璃。另有一种被称结界玻璃的方块，请查找“结界奥术”研究。你也无法对实体方块（如GT机器）使用结界核心。请注意，只有对方块进行保护的玩家才能将其保护状态取消。%n%n在手持装有该核心的法杖时，自己保护过的方块会出现一个边框，在其他时候，结界方块与原方块的显示效果无异。结界方块是[note]完全坚不可摧[/note]的，当所有者或其他玩家试图打破它时，会产生类似于符文阻挡的粒子效果。此外，结界方块将失去其自身的特性，例如：受保护的重力方块（沙子和沙砾等）将不再掉落，受保护的草方块上将不再长草，在受保护的浮冰上行走将不会打滑等。结界方块不会受到红石和活塞等外部影响。 破坏结界方块的唯一方法是通过所有者使用手中的法杖右键单击其本身。%n%n[note]特别注意：受保护的方块会发光。大量受保护的方块会造成不小的卡顿。[/note]%n%n[note]该核心可以在核心调制台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5建筑师§r（2级）：允许使用“法杖杂项切换”按键绑定调整核心的工作范围。潜行时“法杖杂项切换”按键可以让你选择沿某个坐标轴调整范围。基础最大范围为7x7x7%n§5增广§r（需要§5建筑师§r升级）§r：每级将建筑师升级各方向的最大范围扩展一个方块。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYQ.desc=法杖核心：结界，可以用来创造“结界方块”。使用一根法杖或权杖右击需要保护的方块，就可以施加保护。这会使方块无法被其他玩家破坏或对其做出更不恰当的行为，直到通过用法杖再次右击它来解除保护。如果你试图对着玻璃使用结界核心，它会破坏玻璃。另有一种被称结界玻璃的方块，请查找“结界奥术”研究。你也无法对方块实体（如GT机器）使用结界核心。请注意，只有对方块进行保护的玩家才能将其保护状态取消。%n%n在手持装有该核心的法杖时，自己保护过的方块会出现一个边框，在其他时候，结界方块与原方块的显示效果无异。结界方块是[note]完全坚不可摧[/note]的，当所有者或其他玩家试图打破它时，会产生类似于符文阻挡的粒子效果。此外，结界方块将失去其自身的特性，例如：受保护的重力方块（沙子和沙砾等）将不再掉落，受保护的草方块上将不再长草，在受保护的浮冰上行走将不会打滑等。结界方块不会受到红石和活塞等外部影响。 破坏结界方块的唯一方法是通过所有者使用手中的法杖右键单击其本身。%n%n[note]特别注意：受保护的方块会发光。大量受保护的方块会造成不小的卡顿。[/note]%n%n[note]该核心可以在核心调制台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗%n§5建筑师§r（2级）：允许使用“法杖杂项切换”按键绑定调整核心的工作范围。潜行时“法杖杂项切换”按键可以让你选择沿某个坐标轴调整范围。基础最大范围为7x7x7%n§5增广§r（需要§5建筑师§r升级）§r：每级将建筑师升级各方向的最大范围扩展一个方块。
 
 # Quest: Keep it Away from Bags of Holding
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYg.name=远离次元袋
@@ -13138,7 +13138,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFaA.desc=法杖核心：伊芙利特之�
 
 # Quest: Pocket Dolly
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFaQ.name=便携滑轨
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFaQ.desc=法杖核心：转移可以拾取和放置任何方块，甚至是方块实体和通常无法移动的东西，比如刷怪笼，已种植的作物等等。%n%n[warn]请谨慎使用，不要移动你无法移动的东西，比如门扉组件或者某些多方块结构部件，除非你非常喜欢游戏崩溃摧毁你的存档。换言之，如果你是单人游玩并且有存档备份，那就悉听尊便，只要你知道其中的风险。[/warn]%n%n它消耗：%n5 Ordo+5 Perditio+1 Terra：采集任何固体方块。%n25 Ordo+25 Perditio+5 Terra：可以采集任何实体方块（例如箱子）。%n100 Ordo+100 Perditio+20 Terra：采集刷怪笼。%n%n[note]该核心可以在核心调制台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFaQ.desc=法杖核心：转移可以拾取和放置任何方块，甚至是方块实体和通常无法移动的东西，比如刷怪笼，已种植的作物等等。%n%n[warn]请谨慎使用，不要移动你无法移动的东西，比如门扉组件或者某些多方块结构部件，除非你非常喜欢游戏崩溃摧毁你的存档。换言之，如果你是单人游玩并且有存档备份，那就悉听尊便，只要你知道其中的风险。[/warn]%n%n它消耗：%n5 Ordo+5 Perditio+1 Terra：采集任何固体方块。%n25 Ordo+25 Perditio+5 Terra：可以采集任何方块实体（例如箱子）。%n100 Ordo+100 Perditio+20 Terra：采集刷怪笼。%n%n[note]该核心可以在核心调制台中接受以下升级：[/note]%n§5节俭§r：每级降低10%%Vis消耗
 
 # Quest: Medic!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFag.name=医疗兵！
@@ -13388,7 +13388,7 @@ betterquesting.questline.AAAAAAAAAAAAAAAAAAAAGw.desc=这是什么样的巫术！
 
 # Quest: Fire Burn and...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABTA.name=被火烧伤和……
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABTA.desc=为了开始满足你的基本巫术需求，你需要一个巫师烤炉。%n%n它用于为你的配方提供最基本的成分：熏气。%n%n巫师烤炉可以捕获烘烤过程中的熏气副产物。右键烤炉激活其GUI，你将会看到燃料栏边有个额外的栏位，那是用来放置黏土罐的。如果烘烤时有黏土罐存在，熏气将有几率被捕获并装入一个黏土罐中。这些熏气在某些配方中很重要。如果没有黏土罐，就不会有熏气被捕获。%n%n升级巫师烤炉%n%n巫师烤炉可以通过在其左右放置熏气漏斗或过滤强化型熏气漏斗升级。每个熏气漏斗将提升10%%的烘烤速度并提升25%%的副产物几率，而过滤强化型熏气漏斗可以提升30%%的副产物几率。 巫师烤炉只能附加两个升级，并且必须与烤炉同向。%n%n满级的巫师烤炉烘烤速度为熔炉的130%%，并且有90%%的几率获得熏气副产物。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABTA.desc=为了开始满足你的基本巫术需求，你需要一个巫师烤炉。%n%n它用于为你的配方提供最基本的成分：熏气。%n%n巫师烤炉可以捕获烘烤过程中的熏气副产物。右键烤炉激活其GUI，你将会看到燃料栏边有个额外的栏位，那是用来放置黏土罐的。如果烘烤时有黏土罐存在，熏气将有概率被捕获并装入一个黏土罐中。这些熏气在某些配方中很重要。如果没有黏土罐，就不会有熏气被捕获。%n%n升级巫师烤炉%n%n巫师烤炉可以通过在其左右放置熏气漏斗或过滤强化型熏气漏斗升级。每个熏气漏斗将提升10%%的烘烤速度并提升25%%的副产物概率，而过滤强化型熏气漏斗可以提升30%%的副产物概率。 巫师烤炉只能附加两个升级，并且必须与烤炉同向。%n%n满级的巫师烤炉烘烤速度为熔炉的130%%，并且有90%%的概率获得熏气副产物。
 
 # Quest: Offerings
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABTQ.name=祭品
@@ -13472,7 +13472,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAGFA.desc=女神之息是许多合成表�
 
 # Quest: Mutated Saplings
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGFQ.name=变异的树苗
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAGFQ.desc=这些树苗最初只能通过在合适的方块（如树苗、草）上使用转生粉获得。鉴于树苗的变异是随机的，可能要多试几次才能成功。在这之后，就可以通过长成的树得到更多树苗。%n%n在巫师烤炉里燃烧它们会产生木灰，并且有几率获取独特的产物：%n山梨树树苗：魔力之息%n山楂树树苗：纯净之息%n赤杨树树苗：厄运之息%n%n山梨树会掉落山梨树浆果，你还需要些赤杨树原木用于祭坛。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAGFQ.desc=这些树苗最初只能通过在合适的方块（如树苗、草）上使用转生粉获得。鉴于树苗的变异是随机的，可能要多试几次才能成功。在这之后，就可以通过长成的树得到更多树苗。%n%n在巫师烤炉里燃烧它们会产生木灰，并且有概率获取独特的产物：%n山梨树树苗：魔力之息%n山楂树树苗：纯净之息%n赤杨树树苗：厄运之息%n%n山梨树会掉落山梨树浆果，你还需要些赤杨树原木用于祭坛。
 
 # Quest: Whiff of Magic
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGFg.name=魔力之息
@@ -13488,7 +13488,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAGGA.desc=要获得巫术种子，你需�
 
 # Quest: Purified Milk
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGGQ.name=纯牛奶
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAGGQ.desc=纯牛奶是一种与普通牛奶类似的解毒剂，虽然它只有一定几率成功，且只会消除一种状态效果。 但它的好处是可以堆叠到64个。%n%n纯牛奶是沉睡之酿的一种成分。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAGGQ.desc=纯牛奶是一种与普通牛奶类似的解毒剂，虽然它只有一定概率成功，且只会消除一种状态效果。 但它的好处是可以堆叠到64个。%n%n纯牛奶是沉睡之酿的一种成分。
 
 # Quest: Brew of Love
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGGg.name=爱之酿
@@ -13528,7 +13528,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAGIw.desc=巫师使用的蒸馏器（旧�
 
 # Quest: Nightmare Protection
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGJA.name=梦魇防护
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAGJA.desc=夜魇之织梦者有两种效果，首先它会在玩家从一夜好眠中醒来时为玩家增加短暂的虚弱效果。 其次，它会腐蚀附近的所有其他织梦者，使它们产生相反的效果。 如果织梦者被附近的另一个夜魇之织梦者摧毁，那么它会为玩家附加一个短暂的失明效果而不是反胃效果。%n%n夜魇之织梦者也可以用来抵御喝下沉睡之酿后做的噩梦。附近有夜魇之织梦者会将噩梦的几率降低到50%%（这可以通过其他方式进一步降低！）。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAGJA.desc=夜魇之织梦者有两种效果，首先它会在玩家从一夜好眠中醒来时为玩家增加短暂的虚弱效果。 其次，它会腐蚀附近的所有其他织梦者，使它们产生相反的效果。 如果织梦者被附近的另一个夜魇之织梦者摧毁，那么它会为玩家附加一个短暂的失明效果而不是反胃效果。%n%n夜魇之织梦者也可以用来抵御喝下沉睡之酿后做的噩梦。附近有夜魇之织梦者会将噩梦的概率降低到50%%（这可以通过其他方式进一步降低！）。
 
 # Quest: Oil of Vitriol
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGJQ.name=浓硫酸
@@ -13544,11 +13544,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAGJw.desc=邪恶熏气（通常称为二�
 
 # Quest: The Spirit World - Dream
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGKA.name=精神世界-美梦
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAGKA.desc=将夜魇之织梦者放在靠近你睡觉的地方，再次进入精神世界，你现在有50%%的几率做美梦（白昼）。 如有必要，请多尝试几次。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAGKA.desc=将夜魇之织梦者放在靠近你睡觉的地方，再次进入精神世界，你现在有50%%的概率做美梦（白昼）。 如有必要，请多尝试几次。
 
 # Quest: Wake Me Up Later
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGKQ.name=晚点叫醒我
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAGKQ.desc=在美梦世界你可以找到一些纤细棉花，这是进一步发展所需要的。美梦中也没有怪物会来打扰你。%n%n纤细棉花可以被收集并重新种植，但只有在精神世界中，且在水心池旁边的泥土或草地上才会蔓延繁殖。%n%n夜魇之织梦者附近放置纤细棉花将进一步减少噩梦的几率（每株减少10%%，最多2株）。%n%n当从精神世界返回时，纤细棉花将保留在玩家背包中。 
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAGKQ.desc=在美梦世界你可以找到一些纤细棉花，这是进一步发展所需要的。美梦中也没有怪物会来打扰你。%n%n纤细棉花可以被收集并重新种植，但只有在精神世界中，且在水心池旁边的泥土或草地上才会蔓延繁殖。%n%n夜魇之织梦者附近放置纤细棉花将进一步减少噩梦的概率（每株减少10%%，最多2株）。%n%n当从精神世界返回时，纤细棉花将保留在玩家背包中。 
 
 # Quest: Fanciful Thread
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGKg.name=梦中幻想线团
@@ -13576,7 +13576,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAGLw.desc=甜蜜饥饿是其他合成表�
 
 # Quest: Brew of Flowing Spirit
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGMA.name=水心之酿
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAGMA.desc=水心之酿以液体形式捕捉精神世界的本质。它只能在精神世界中酿造！%n%n水心之酿可以扔到地面上，瓶子会爆裂产生液体（然后可以用桶收集此液体）。 站在此液体中会对大多数生物产生轻微的治疗效果。恶魔或亡灵生物将被削弱。站在此液体中的噩梦将失去其无敌效果！%n%n夜魇之织梦者附近有水心之酿液体时，每个液体方块（最多3个）会使噩梦几率降低10%%。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAGMA.desc=水心之酿以液体形式捕捉精神世界的本质。它只能在精神世界中酿造！%n%n水心之酿可以扔到地面上，瓶子会爆裂产生液体（然后可以用桶收集此液体）。 站在此液体中会对大多数生物产生轻微的治疗效果。恶魔或亡灵生物将被削弱。站在此液体中的噩梦将失去其无敌效果！%n%n夜魇之织梦者附近有水心之酿液体时，每个液体方块（最多3个）会使噩梦概率降低10%%。
 
 # Quest: We Need Another Oven
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGMQ.name=我们需要另一个巫师烤炉
@@ -13632,7 +13632,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAGPQ.desc=炽烈之织梦者有两种效�
 
 # Quest: Now I Feel Bad...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGbQ.name=现在我感觉很糟糕……
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAGbQ.desc=..。我知道苦力怕有心。用你的仪祭匕首猎杀一些苦力怕获取它。你可能需要附魔高等级的抢夺以获得更高的掉落几率。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAGbQ.desc=..。我知道苦力怕有心。用你的仪祭匕首猎杀一些苦力怕获取它。你可能需要附魔高等级的抢夺以获得更高的掉落概率。
 
 # Quest: Rumplestiltskin!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGbg.name=Rumplestiltskin：名字古怪的小矮人儿！（格林童话）
@@ -13664,11 +13664,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJHg.desc=一份可让死者复活的羊�
 
 # Quest: Taglock Kit
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJHw.name=巫媒
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJHw.desc=巫媒（Taglock-Kit）用于收集其他玩家或生物的标记（Taglock），例如头发、指甲屑或血液，在各种配方中，巫师们通过巫媒，在生物与巫术之间建立联系。%n%n想要收集巫媒，对着生物或者对着玩家使用过的床右键即可。在同一张床上重复右键，将循环收集用过该张床的每个玩家的巫媒。还可以在陷阱箱上收集打开箱子的玩家的巫媒，或在血玫瑰上收集走过它的玩家的巫媒。%n%nShift-左键任意床将收集当前玩家的巫媒。%n%n直接对玩家使用巫媒收集可能会失败，失败的同时还会通知该玩家你想做什么。想要提高收集成功的几率，你需要潜行并从背后靠近他。%n%n只能从登录到同一世界的玩家那里收集巫媒。%n%n带有骨针的玻璃瓶即可制成巫媒。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJHw.desc=巫媒（Taglock-Kit）用于收集其他玩家或生物的标记（Taglock），例如头发、指甲屑或血液，在各种配方中，巫师们通过巫媒，在生物与巫术之间建立联系。%n%n想要收集巫媒，对着生物或者对着玩家使用过的床右键即可。在同一张床上重复右键，将循环收集用过该张床的每个玩家的巫媒。还可以在陷阱箱上收集打开箱子的玩家的巫媒，或在血玫瑰上收集走过它的玩家的巫媒。%n%nShift-左键任意床将收集当前玩家的巫媒。%n%n直接对玩家使用巫媒收集可能会失败，失败的同时还会通知该玩家你想做什么。想要提高收集成功的概率，你需要潜行并从背后靠近他。%n%n只能从登录到同一世界的玩家那里收集巫媒。%n%n带有骨针的玻璃瓶即可制成巫媒。
 
 # Quest: Mutandis Extremis
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJIA.name=超级转生粉
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJIA.desc=超级转生粉是转生粉的升级版，巫师们常用它来使植物突变为其他物种。超级转生粉具有转生粉的所有属性，但它可用于多阶段的植物，如小麦、仙人掌等。它还可以使熟肉突变。%n%n如果在草方块上使用超级转生粉，有一定几率使其突变为菌丝，反之亦然。%n%n对水下的泥土使用超级转生粉，有一定几率使其周围的泥土突变为黏土。%n%n突变植物是获取山梨树、山楂树和赤杨树苗的唯一方法。%n%n某些配方需要超级转生粉作为配料。%n%n超级转生粉可由转生粉与下界疣制成。%n%n[note]某些巫师炼药锅配方需要祭坛能量。超级转生粉就是其中之一。请先阅读《巫师酿造手册》以获知祭坛能量需求。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJIA.desc=超级转生粉是转生粉的升级版，巫师们常用它来使植物突变为其他物种。超级转生粉具有转生粉的所有属性，但它可用于多阶段的植物，如小麦、仙人掌等。它还可以使熟肉突变。%n%n如果在草方块上使用超级转生粉，有一定概率使其突变为菌丝，反之亦然。%n%n对水下的泥土使用超级转生粉，有一定概率使其周围的泥土突变为黏土。%n%n突变植物是获取山梨树、山楂树和赤杨树苗的唯一方法。%n%n某些配方需要超级转生粉作为配料。%n%n超级转生粉可由转生粉与下界疣制成。%n%n[note]某些巫师炼药锅配方需要祭坛能量。超级转生粉就是其中之一。请先阅读《巫师酿造手册》以获知祭坛能量需求。[/note]
 
 # Quest: Mandrake Noise Protection
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJIQ.name=曼德拉噪音防护
@@ -13676,7 +13676,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJIQ.desc=没有一对可靠的耳罩，�
 
 # Quest: Ent Twig
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJIg.name=树人嫩芽
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJIg.desc=杀死树人会掉落树人嫩芽。而树人嫩芽可用于制作变异枝条和神秘枝条。%n%n当大量砍伐山梨树、山楂树和赤杨树时有几率生成树人。%n%n很难通过常规手段杀死树人，但是由于某些原因，某些工具对树人格外有效。%n%n杀死树人还有几率掉落暮色的苔藓和超多生物群系的苔藓。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJIg.desc=杀死树人会掉落树人嫩芽。而树人嫩芽可用于制作变异枝条和神秘枝条。%n%n当大量砍伐山梨树、山楂树和赤杨树时有概率生成树人。%n%n很难通过常规手段杀死树人，但是由于某些原因，某些工具对树人格外有效。%n%n杀死树人还有概率掉落暮色的苔藓和超多生物群系的苔藓。
 
 # Quest: Redstone Soup?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJIw.name=红石汤？
@@ -13688,7 +13688,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJJA.desc=圣餐杯可升级祭坛，提�
 
 # Quest: Arthana
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJJQ.name=仪祭匕首
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJJQ.desc=仪祭匕首是巫师使用的一种礼仪用刀，既可以收集特殊的食材，也可以进行一些仪式。它的一般属性与金剑一致（伤害，附魔能力等），但它同时具备铁剑的耐久。可用金锭修复。%n%n仪祭匕首的主要用途是收集巫术中使用的特殊原料（它将显著提高怪物掉落此类原料的几率）（例如蝙蝠之毛，狗之舌等）。使用它击杀亡灵生物还有小几率掉落幽灵粉末。%n%n当仅有原版Minecraft和巫术mod（且不使用其他模组）时，使用仪祭匕首杀死骷髅是获取骷髅头颅的唯一方式，掉落几率约为5%%（头颅是祭坛的重要升级）。使用仪祭匕首还有较小几率获得其他头颅（从怪物或玩家身上）。抢夺魔咒可增加所有掉落几率。%n%n仪祭匕首无法提高凋灵骷髅头颅的掉落几率，只能通过抢夺魔咒这种常规方式提高。%n%n某些圆环仪式需要用到仪祭匕首，不过在仪式过程中不会消耗它。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJJQ.desc=仪祭匕首是巫师使用的一种礼仪用刀，既可以收集特殊的食材，也可以进行一些仪式。它的一般属性与金剑一致（伤害，附魔能力等），但它同时具备铁剑的耐久。可用金锭修复。%n%n仪祭匕首的主要用途是收集巫术中使用的特殊原料（它将显著提高怪物掉落此类原料的概率）（例如蝙蝠之毛，狗之舌等）。使用它击杀亡灵生物还有小概率掉落幽灵粉末。%n%n当仅有原版Minecraft和巫术mod（且不使用其他模组）时，使用仪祭匕首杀死骷髅是获取骷髅头颅的唯一方式，掉落概率约为5%%（头颅是祭坛的重要升级）。使用仪祭匕首还有较小概率获得其他头颅（从怪物或玩家身上）。抢夺魔咒可增加所有掉落概率。%n%n仪祭匕首无法提高凋灵骷髅头颅的掉落概率，只能通过抢夺魔咒这种常规方式提高。%n%n某些圆环仪式需要用到仪祭匕首，不过在仪式过程中不会消耗它。
 
 # Quest: Happenstance Oil
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJJg.name=巧合油
@@ -13744,7 +13744,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJdw.desc=接下来，我们需要将一�
 
 # Quest: Finally Binding a Familiar
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJeA.name=最后，绑定爱宠
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJeA.desc=现在你有了蟾蜍和猫头鹰，除此之外你还可以选择猫作为你的爱宠。 为啥我们不直接绑定猫，还费了半天搞出蟾蜍和猫头鹰呢？ 其实，无论如何你都会用到这两种生物的，而且谁不喜欢能有多种选择呢？ 想要进行绑定仪式（圆环法阵第6页），你需要蒸馏出一些恶魔之血。 现在就做，顺便把剩下所需的物品都准备好。%n%n准备完毕后，再确认一下祭坛有足够的能量，你就能开始绑定仪式了。 你要知道不同爱宠能为你提供不同的增益。 查看官方wiki获取详细信息。%n%n译者注：%n猫爱宠增益：%n提升诅咒仪式威力，移除诅咒更轻松。 使玩家能进行腐化娃娃之咒仪式、能酿造诅咒跳跃之酿。%n%n猫头鹰爱宠增益：%n提升魔法扫帚的操控性。 使玩家能酿造鹰击之酿%n%n蟾蜍爱宠增益：%n酿造装瓶时有5%%几率多获得一瓶药水（可与其他提升几率效果叠加），稍微扩大巫术药水有效范围（对亡灵药水或其他爱宠专属药水无效）。 使玩家能酿造青蛙舌头之酿。%n%n爱宠具有50点生命和5点护甲，而爱宠与主人之间有灵魂锁链，因此在主人附近的爱宠能分担10%%主人的伤害，如果距离过远的话只能分担1%%的伤害（反之亦然，爱宠受到的伤害也会部分转移到主人身上，所以最好把它留在安全的地方）。 另外需要注意的是，如果爱宠死亡，主人也会死亡（大概）。 你可以通过圆环法阵第52页的爱宠召唤仪式重新召唤死亡或者遣散状态的爱宠。 如果你在极限模式下，不想因为爱宠而承受死亡的风险，可以在潜行状态下右键坐着的爱宠，即可将爱宠遣散。 译者注：遣散状态下的爱宠不会为玩家提供增益。%n%n现在去谋杀一些你的新朋友吧，撕下小毛头鹰之翼，剁下青蛙趾。 记得用仪祭匕首哦。 下一步需要先知之石。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJeA.desc=现在你有了蟾蜍和猫头鹰，除此之外你还可以选择猫作为你的爱宠。 为啥我们不直接绑定猫，还费了半天搞出蟾蜍和猫头鹰呢？ 其实，无论如何你都会用到这两种生物的，而且谁不喜欢能有多种选择呢？ 想要进行绑定仪式（圆环法阵第6页），你需要蒸馏出一些恶魔之血。 现在就做，顺便把剩下所需的物品都准备好。%n%n准备完毕后，再确认一下祭坛有足够的能量，你就能开始绑定仪式了。 你要知道不同爱宠能为你提供不同的增益。 查看官方wiki获取详细信息。%n%n译者注：%n猫爱宠增益：%n提升诅咒仪式威力，移除诅咒更轻松。 使玩家能进行腐化娃娃之咒仪式、能酿造诅咒跳跃之酿。%n%n猫头鹰爱宠增益：%n提升魔法扫帚的操控性。 使玩家能酿造鹰击之酿%n%n蟾蜍爱宠增益：%n酿造装瓶时有5%%概率多获得一瓶药水（可与其他提升概率效果叠加），稍微扩大巫术药水有效范围（对亡灵药水或其他爱宠专属药水无效）。 使玩家能酿造青蛙舌头之酿。%n%n爱宠具有50点生命和5点护甲，而爱宠与主人之间有灵魂锁链，因此在主人附近的爱宠能分担10%%主人的伤害，如果距离过远的话只能分担1%%的伤害（反之亦然，爱宠受到的伤害也会部分转移到主人身上，所以最好把它留在安全的地方）。 另外需要注意的是，如果爱宠死亡，主人也会死亡（大概）。 你可以通过圆环法阵第52页的爱宠召唤仪式重新召唤死亡或者遣散状态的爱宠。 如果你在极限模式下，不想因为爱宠而承受死亡的风险，可以在潜行状态下右键坐着的爱宠，即可将爱宠遣散。 译者注：遣散状态下的爱宠不会为玩家提供增益。%n%n现在去谋杀一些你的新朋友吧，撕下小毛头鹰之翼，剁下青蛙趾。 记得用仪祭匕首哦。 下一步需要先知之石。
 
 # Quest: Greenhouses on Mountains, Hell on Earth
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJeQ.name=山巅的温室，地上的炼狱
@@ -14453,7 +14453,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAdw.desc=如果你碰巧收集了像剑�
 
 # Quest: Dark Steel Tools
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAjA.name=§6§l玄钢工具
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAjA.desc=还有玄钢制成的工具。它们都可以接受升级。按住shift以获得tooltip，它会解释你需要用什么材料来给工具升级。%n%n这些工具还可以像原版工具一样获得魔咒。%n%n终结之剑可以提升凋灵骷髅头与末影珍珠的掉落几率。它还可以升级，能够传送玩家。%n%n玄钢剪刀可以被注能，可以一次剪下5x5x3的范围（包括树叶）。用它来清理巨大的红木吧！可能你还能找到它别的用途。%n%n玄钢斧，一旦被注能，放入种植站的玄钢斧可以被无线充能。%n%n玄钢镐？好吧，它能开采钴，要是你还没有别的能开采钴的镐子的话。要是你的日常开采镐比这个好的话，玄钢镐还可以用来作为装饰物……
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAjA.desc=还有玄钢制成的工具。它们都可以接受升级。按住shift以获得tooltip，它会解释你需要用什么材料来给工具升级。%n%n这些工具还可以像原版工具一样获得魔咒。%n%n终结之剑可以提升凋灵骷髅头与末影珍珠的掉落概率。它还可以升级，能够传送玩家。%n%n玄钢剪刀可以被注能，可以一次剪下5x5x3的范围（包括树叶）。用它来清理巨大的红木吧！可能你还能找到它别的用途。%n%n玄钢斧，一旦被注能，放入种植站的玄钢斧可以被无线充能。%n%n玄钢镐？好吧，它能开采钴，要是你还没有别的能开采钴的镐子的话。要是你的日常开采镐比这个好的话，玄钢镐还可以用来作为装饰物……
 
 # Quest: And It Will Never Break
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAmA.name=§5§l它永远不会损坏
@@ -14613,7 +14613,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAERw.desc=要是金子攒够了，你就�
 
 # Quest: Moron's Guide to Better Trees
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEWw.name=种树傻瓜指南
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEWw.desc=林业的树有多种属性。当你获得一棵具有某条优秀属性的树后，就可以把这条属性移植到其他树身上。这样一来，你就能得到一棵集全部你理想属性于一身的终极神树——包括结果实的种类！要是你已经能制造基因工业（Gendustry）的机器，还可以用它们提取基因。%n%n[warn]由于蝴蝶会严重影响TPS，请在室内或者地下进行你的林业树木培育工作。[/warn]%n%n请记住，完成杂交树任务所需提交的是“纯合”的树，“杂合”的树可不行。你最好先进行保留性杂交，直至拿到所有的纯种树为止。%n%n想要加快树木培育速度，就把树围起来，让蝴蝶跑不出去，然后培育活动范围和授粉性状更良好的蜜蜂。还可以使用框架——如果你做得起它们的话。要是你能造出蜂箱组，筛滤（花粉收集）也能帮助你更精准地育种。你要么得用蜜蜂，要么用蝴蝶，因为树木不会自行相互授粉。%n%n树具有以下属性：%n§2树苗/生育能力（S）§r：破坏树叶获得树苗的几率。高树苗值适合用于制作生物质或其他用途。你想要的应该是巴尔杉树、醋栗树和枫香树。%n%n等位基因    掉落几率%n最低        1%%%n较低        2.5%%%n低          3.5%%%n平均        5%%%n高          10%%%n%n[warn]成熟（M）[/warn]：树苗长成树的速度。如果你打算直接砍树获取原木，这个参数很重要。金树莓的成熟速度为最快。%n%n等位基因    长成时间%n最慢        10%n较慢        7%n慢速        5%n平均        4%n快速        3%n较快        2%n最快        ?%n%n§d高度（H）§r：决定树木的高度。巨杉的数值最好，只是可能有点§o太§r高大了。%n%n等位基因    高度值%n最小        25%%%n较小        50%%%n小          75%%%n平均        100%%%n大          125%%%n较大        150%%%n最大        175%%%n巨大        BIG%n%n§b干围（G）§r：树的粗细。越粗的树有越多的原木与树叶，但也需要更多的树苗才能开始生长。必须使用同种且干围相同的树苗。西北角的树苗决定了新树的状态，催长时也应在此处施用骨粉。在这一属性上，巨杉仍然是最优的。%n%n等位基因/尺寸%n1x1%n2x2%n3x3%n4x4%n%n产量（Y）：破坏树叶获得果实的几率。苹果树和辣椒的数值最高。%n%n等位基因    掉落几率%n最低        2.5%%%n较低        5%%%n低          10%%%n平均        20%%%n高          30%%%n较高        ?%%%n%n§6多汁（S）§r：控制两种属性：(1)树叶中果实成熟的速度，(2)在林业的发酵机中，每个树苗可产生的生物质量。每个游戏刻，每个带有果实的树叶方块都有概率成长一个阶段，更高的多汁属性对应着更高的成长概率。你可以用蜂蜜或果汁来提高发酵机的产率。高槿树和红花槭具有最高的多汁属性。在NEI中无法查询已分析树苗在发酵机中的合成配方（“杂合”树苗大概也如此）。%n%n等位基因     多汁属性  成熟速度%n最低    0.10          1x%n较低     0.20          2x%n低        0.30          3x%n平均  0.40          4x%n高        0.60          6x%n更高    0.80          8x%n最高   1.00         10x %n%n等位基因    生物质（林业）%n最低        50 L%n较低        100 L%n低          150 L%n平均        200 L%n高          300 L%n%n[warn]耐火[/warn]：这条属性适用于原木。只有海岸红杉和巨杉拥有耐火属性。%n%n§7特殊效果§r：所有树都没有特殊效果。%n%n下面是关于其他参数的信息：%n%n§2生长§r：绿心樟树是唯一的例外，它要求的不是光照而是热带环境，只能在温度为90%%-190%%，且湿度为90%%-200%%的生物群系中培育，只能在120%%-190%%的温度和90%%-200%%的湿度下生长。剩余所有树种，都仅需光照即可生长。%n%n[note]土壤[/note]：所有树种都为“平均”，具体含义不明。可能与下面提到的一些未被真正使用的属性有关。%n%n§3耐受§r：是否可以在沙地上种植。只有沙漠刺槐和猴面包树可以耐受沙地。这条属性只有两种取值：平原或平原+沙漠。%n%n§5结果§r：理论上树木会结什么果。由物种决定。树木只可能结出这条属性列出类型的果实，而与树木在果实（F）属性下显示的值无关。有些更多树（Extra Trees）模组的树种支持全部四种果实类型，但林业本体没有这样的树。%n%n§a果实（F）§r：决定树木出产的水果或坚果。每种水果/坚果有不同的优势：%n李子和樱桃李只产出100L果汁，但在流体提取机或榨汁机中有60%%的几率出产覆盖物。%n木瓜可产出600L果汁，但覆盖物的产率仅为10%%。%n椰子可产出300L种子油，但产出覆盖物的几率仅为25%%。%n使用林业的多方块农场，就不用为了获取水果/坚果而破坏树叶方块了。将其模式设置为手动果园，然后将所有东西都摆好。%n%n§b族群§r：告诉你果实属性中列出的水果/坚果所属的族群是什么：梨果族、梅果族、坚果族或是丛林。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEWw.desc=林业的树有多种属性。当你获得一棵具有某条优秀属性的树后，就可以把这条属性移植到其他树身上。这样一来，你就能得到一棵集全部你理想属性于一身的终极神树——包括结果实的种类！要是你已经能制造基因工业（Gendustry）的机器，还可以用它们提取基因。%n%n[warn]由于蝴蝶会严重影响TPS，请在室内或者地下进行你的林业树木培育工作。[/warn]%n%n请记住，完成杂交树任务所需提交的是“纯合”的树，“杂合”的树可不行。你最好先进行保留性杂交，直至拿到所有的纯种树为止。%n%n想要加快树木培育速度，就把树围起来，让蝴蝶跑不出去，然后培育活动范围和授粉性状更良好的蜜蜂。还可以使用框架——如果你做得起它们的话。要是你能造出蜂箱组，筛滤（花粉收集）也能帮助你更精准地育种。你要么得用蜜蜂，要么用蝴蝶，因为树木不会自行相互授粉。%n%n树具有以下属性：%n§2树苗/生育能力（S）§r：破坏树叶获得树苗的概率。高树苗值适合用于制作生物质或其他用途。你想要的应该是巴尔杉树、醋栗树和枫香树。%n%n等位基因    掉落概率%n最低        1%%%n较低        2.5%%%n低          3.5%%%n平均        5%%%n高          10%%%n%n[warn]成熟（M）[/warn]：树苗长成树的速度。如果你打算直接砍树获取原木，这个参数很重要。金树莓的成熟速度为最快。%n%n等位基因    长成时间%n最慢        10%n较慢        7%n慢速        5%n平均        4%n快速        3%n较快        2%n最快        ?%n%n§d高度（H）§r：决定树木的高度。巨杉的数值最好，只是可能有点§o太§r高大了。%n%n等位基因    高度值%n最小        25%%%n较小        50%%%n小          75%%%n平均        100%%%n大          125%%%n较大        150%%%n最大        175%%%n巨大        BIG%n%n§b干围（G）§r：树的粗细。越粗的树有越多的原木与树叶，但也需要更多的树苗才能开始生长。必须使用同种且干围相同的树苗。西北角的树苗决定了新树的状态，催长时也应在此处施用骨粉。在这一属性上，巨杉仍然是最优的。%n%n等位基因/尺寸%n1x1%n2x2%n3x3%n4x4%n%n产量（Y）：破坏树叶获得果实的概率。苹果树和辣椒的数值最高。%n%n等位基因    掉落概率%n最低        2.5%%%n较低        5%%%n低          10%%%n平均        20%%%n高          30%%%n较高        ?%%%n%n§6多汁（S）§r：控制两种属性：(1)树叶中果实成熟的速度，(2)在林业的发酵机中，每个树苗可产生的生物质量。每个游戏刻，每个带有果实的树叶方块都有概率成长一个阶段，更高的多汁属性对应着更高的成长概率。你可以用蜂蜜或果汁来提高发酵机的产率。高槿树和红花槭具有最高的多汁属性。在NEI中无法查询已分析树苗在发酵机中的合成配方（“杂合”树苗大概也如此）。%n%n等位基因     多汁属性  成熟速度%n最低    0.10          1x%n较低     0.20          2x%n低        0.30          3x%n平均  0.40          4x%n高        0.60          6x%n更高    0.80          8x%n最高   1.00         10x %n%n等位基因    生物质（林业）%n最低        50 L%n较低        100 L%n低          150 L%n平均        200 L%n高          300 L%n%n[warn]耐火[/warn]：这条属性适用于原木。只有海岸红杉和巨杉拥有耐火属性。%n%n§7特殊效果§r：所有树都没有特殊效果。%n%n下面是关于其他参数的信息：%n%n§2生长§r：绿心樟树是唯一的例外，它要求的不是光照而是热带环境，只能在温度为90%%-190%%，且湿度为90%%-200%%的生物群系中培育，只能在120%%-190%%的温度和90%%-200%%的湿度下生长。剩余所有树种，都仅需光照即可生长。%n%n[note]土壤[/note]：所有树种都为“平均”，具体含义不明。可能与下面提到的一些未被真正使用的属性有关。%n%n§3耐受§r：是否可以在沙地上种植。只有沙漠刺槐和猴面包树可以耐受沙地。这条属性只有两种取值：平原或平原+沙漠。%n%n§5结果§r：理论上树木会结什么果。由物种决定。树木只可能结出这条属性列出类型的果实，而与树木在果实（F）属性下显示的值无关。有些更多树（Extra Trees）模组的树种支持全部四种果实类型，但林业本体没有这样的树。%n%n§a果实（F）§r：决定树木出产的水果或坚果。每种水果/坚果有不同的优势：%n李子和樱桃李只产出100L果汁，但在流体提取机或榨汁机中有60%%的概率出产覆盖物。%n木瓜可产出600L果汁，但覆盖物的产率仅为10%%。%n椰子可产出300L种子油，但产出覆盖物的概率仅为25%%。%n使用林业的多方块农场，就不用为了获取水果/坚果而破坏树叶方块了。将其模式设置为手动果园，然后将所有东西都摆好。%n%n§b族群§r：告诉你果实属性中列出的水果/坚果所属的族群是什么：梨果族、梅果族、坚果族或是丛林。
 
 # Quest: Kinetic Power HV
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEcQ.name=§5§l动能发电机（HV）
@@ -14697,7 +14697,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAF3Q.desc=整合包加入了ServerUtiliti
 
 # Quest: Nobody Wants an Explosion...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAF3w.name=§6§l没有人想爆炸……
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAF3w.desc=……对吧？所以，在搭建多方块机器时，请记住，电力机器不喜欢暴露于雨雪。雨雪会导致机器着火。而火有几率引发爆炸。爆炸还会引爆其他机器，造成连锁反应，直到你的基地变成一个大坑。这就是需要备份的原因之一。注意安全！%n%n如果最坏的情况已经发生了，可以在“logs/Explosion.log”文件里追溯爆炸的起因。不过这个文件似乎会在世界加载时重置。%n%n[note]译者注：机器六面中任何一面接触到雨，都可能会使附近着火从而引发爆炸！[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAF3w.desc=……对吧？所以，在搭建多方块机器时，请记住，电力机器不喜欢暴露于雨雪。雨雪会导致机器着火。而火有概率引发爆炸。爆炸还会引爆其他机器，造成连锁反应，直到你的基地变成一个大坑。这就是需要备份的原因之一。注意安全！%n%n如果最坏的情况已经发生了，可以在“logs/Explosion.log”文件里追溯爆炸的起因。不过这个文件似乎会在世界加载时重置。%n%n[note]译者注：机器六面中任何一面接触到雨，都可能会使附近着火从而引发爆炸！[/note]
 
 # Quest: Not Enough Items - Now with Bookmarks and Recent History!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAF4Q.name=§a§lNot enough items（NEI）现已支持书签和历史记录！
@@ -14805,11 +14805,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIYQ.desc=错误：键位过多，连104�
 
 # Quest: Safety First
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIcQ.name=§c§l安全第一
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIcQ.desc=以下是为格雷科技新手准备的，关于电力的一些提示和警告。%n%n机器不喜欢淋雨，否则附近就会着火。而机器附近的火有一定几率引爆机器。此外，向机器传输高于其等级的电压也会引发爆炸。如果你像许多人那样，把东西都堆在一起，这一炸可就是一串了。不过，传输超过某台机器所需安培数的电流是不会造成损害的。%n%n在线缆里传输过高电压或过大电流，会造成线缆烧毁，引发火灾，进而可能引爆附近的机器。确保发电机和电池箱输出的电流数不超过线缆/导线的承载上限。%n%n一台产生1A电流的发电机，理论上能为多台机器供电——如果那些机器运行的配方耗电低于满额电压的话。%n%n举个例子，研磨机处理矿石时只需2 EU/t，所以只要线缆不太长，你就可以用一台1A发电机带动好几台研磨机。为何线缆长度很重要？因为线损计算单位为/电流/米。请注意，线缆比导线性能更好。%n%n但是要当心！有些配方的耗电量远超你的预期，比如研磨机处理“沙子→石英矿砂”的配方。%n%n大部分机器只消耗1A电流，但也有例外，比如热力离心机、世界加速器和质量发生器。注意，为了确保运行时电力充足，机器可以接收比自身配方消耗更多的安培数（通常上限为 2A）——尤其是在因线损（常见于LV阶段）导致机器接收的1A电力包损失太多的情况下。机器接收最大电流的公式是：[(配方所需 EU/t * 2) / 电压等级] + 1。在选用线缆时，请牢记这一点。%n%n某些机器专用于处理多A电流，比如电池箱、变压器和线缆二级管。请查阅“EU的存储与变压”任务栏，了解更多信息。%n%n如果你想输送更大的电流，那就用更粗的电缆，或者超导导线（MV+，不过ULV和LV也有自己的无线损线缆）。到了后期，你还可以用激光仓来输送巨量电流。甚至还有无线EU网络，不过现在还可望而不可即。%n%n单方块机器跳电会重置配方进度，不会吞掉物品。但多方块机器跳电就会吞掉物品了。%n%n请注意，任何向外输出EU的方块，都存在内阻，EU损失为：每安培损失2 ^ (电压等级 - 1) EU。比如说，LV下每安培损耗1 EU，MV下损耗2 EU，依此类推。因此，串联大量电池箱会浪费大量电能。在LV后期搭建第一台电力高炉时，你就必须留意这些损耗了——或许用发电机贴脸供电更合适？当然，如果你想在更远的距离上保持电流充足，可以偶尔放个电池箱来给电流“加加油”，不过随着游戏流程推进，机器内阻造成的损失影响会越来越小。%n%n如果这里还没有看明白的话，请前往[url]https://wiki.gtnewhorizons.com/wiki/Electricity[/url] 阅读更多信息。%n%n如果你更喜欢看视频学习，那么Youtube上也有些很棒的资源，比如HamCorp的电力指南：[url]https://www.youtube.com/watch?v=lpDPY8J-4QY[/url]%n%n[note]中文wiki 电力： §1§n[url]https://gtnh.huijiwiki.com/p/149[/url]§r[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIcQ.desc=以下是为格雷科技新手准备的，关于电力的一些提示和警告。%n%n机器不喜欢淋雨，否则附近就会着火。而机器附近的火有一定概率引爆机器。此外，向机器传输高于其等级的电压也会引发爆炸。如果你像许多人那样，把东西都堆在一起，这一炸可就是一串了。不过，传输超过某台机器所需安培数的电流是不会造成损害的。%n%n在线缆里传输过高电压或过大电流，会造成线缆烧毁，引发火灾，进而可能引爆附近的机器。确保发电机和电池箱输出的电流数不超过线缆/导线的承载上限。%n%n一台产生1A电流的发电机，理论上能为多台机器供电——如果那些机器运行的配方耗电低于满额电压的话。%n%n举个例子，研磨机处理矿石时只需2 EU/t，所以只要线缆不太长，你就可以用一台1A发电机带动好几台研磨机。为何线缆长度很重要？因为线损计算单位为/电流/米。请注意，线缆比导线性能更好。%n%n但是要当心！有些配方的耗电量远超你的预期，比如研磨机处理“沙子→石英矿砂”的配方。%n%n大部分机器只消耗1A电流，但也有例外，比如热力离心机、世界加速器和质量发生器。注意，为了确保运行时电力充足，机器可以接收比自身配方消耗更多的安培数（通常上限为 2A）——尤其是在因线损（常见于LV阶段）导致机器接收的1A电力包损失太多的情况下。机器接收最大电流的公式是：[(配方所需 EU/t * 2) / 电压等级] + 1。在选用线缆时，请牢记这一点。%n%n某些机器专用于处理多A电流，比如电池箱、变压器和线缆二级管。请查阅“EU的存储与变压”任务栏，了解更多信息。%n%n如果你想输送更大的电流，那就用更粗的电缆，或者超导导线（MV+，不过ULV和LV也有自己的无线损线缆）。到了后期，你还可以用激光仓来输送巨量电流。甚至还有无线EU网络，不过现在还可望而不可即。%n%n单方块机器跳电会重置配方进度，不会吞掉物品。但多方块机器跳电就会吞掉物品了。%n%n请注意，任何向外输出EU的方块，都存在内阻，EU损失为：每安培损失2 ^ (电压等级 - 1) EU。比如说，LV下每安培损耗1 EU，MV下损耗2 EU，依此类推。因此，串联大量电池箱会浪费大量电能。在LV后期搭建第一台电力高炉时，你就必须留意这些损耗了——或许用发电机贴脸供电更合适？当然，如果你想在更远的距离上保持电流充足，可以偶尔放个电池箱来给电流“加加油”，不过随着游戏流程推进，机器内阻造成的损失影响会越来越小。%n%n如果这里还没有看明白的话，请前往[url]https://wiki.gtnewhorizons.com/wiki/Electricity[/url] 阅读更多信息。%n%n如果你更喜欢看视频学习，那么Youtube上也有些很棒的资源，比如HamCorp的电力指南：[url]https://www.youtube.com/watch?v=lpDPY8J-4QY[/url]%n%n[note]中文wiki 电力： §1§n[url]https://gtnh.huijiwiki.com/p/149[/url]§r[/note]
 
 # Quest: Moron's Guide to Breeding Better Bees
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIoQ.name=蜜蜂培育傻瓜指南
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIoQ.desc=首先，可别被这里看到的这么多蜜蜂吓到了。还有更多没列出来的，你得靠NEI去找！%n%n哈哈，开玩笑的，别慌！蜜蜂培育线大多会从上到下地逐步解锁，一步步地告诉你接下来能做什么。大图标则代表特别强大的蜜蜂。许多基础蜜蜂有多种培育路线，这里只展示了其中一种。%n%n蜜蜂有两套性状，活跃的（显性基因）和不活跃的（隐性基因），显性基因影响蜜蜂的活动方式，而隐性基因只会影响培育遗传。%n%n每种性状要么是[warn]显性的[/warn]，要么是§9隐性的§r，通常分别用红色和蓝色表示。当你培育出新的公主蜂和雄蜂时，记得检查两套性状，如果一致，就得到了纯种的目标蜜蜂。你可以用带有隐性基因的蜜蜂继续育种，尝试让它们在后续杂交中变成显性。实地考察工具包或者GT扫描仪看不到蜜蜂的隐性基因，需要用蜜蜂分析仪才行。%n%n育种时，有个好办法是先定下一个“模板蜂”。模板蜂是几乎没有杂交潜力的，但它拥有你想要的全部性状——短寿、夜行性、穴居性、耐雨飞行性、湿度与温度耐受性高、生育能力高等等。一旦你有了这只模板蜂，就可以培育出一批显性/隐性基因一致的纯种公主蜂和雄峰。这些就会成为你的种蜂基群。%n%n当你想培育新品种的蜜蜂时，你需要的是雄蜂——这样你就可以动用你的“基群”公主蜂与这只雄蜂杂交，培育出新品种，还不用忍受那些恼人的副作用或限制。如果在杂交中得到了属性不好的公主蜂，你可以用“基群”里的雄蜂把它们“洗”回正常；如果限制很烦人，那就干脆将其束之高阁。记得留着你想要的性状和品种，并逐步把“基群”那些好的性状融合过来。这一步不必在蜂箱里做，也可以用蜂房完成。切记，蜂房中不会发生任何物种突变。卑贱种的蜜蜂很适合用于交换性状，因为它们可以随意处置——在100个繁殖周期后，它们有几率死去，之后每多繁殖一代，死亡几率就会稍微增加一点，不过遗传稳定升级之类的框架可以让它们活得更长久些。%n%n一旦你稳定住了某个品种，就批量培育些雄蜂。你可以用它们把始祖种公主蜂转化成新的品种。始祖种公主蜂不会死亡，不过在某些情况下（比如使用了大量提高产量的框架），她们会退化为卑贱种。石头蜂就是始祖种极好的来源——它们所有的公主蜂都是始祖种，性状还不错，而且地下到处都是。要是有个末影采石场，就可以轻易获取它们。%n%n把两种不同品种的性状变成第三种品种的性状叫做 §o突变§r。只是把一种物种变成另一种则不算。突变的几率以及所需条件都会显示在蜜蜂育种标签页中。突变可能要求蜂箱下方有特定方块、处于特定的月相，或者附近有特定东西才能发生。突变会发生在“显性-隐性”和“隐性-显性”之间。所以，如果你有一只 A:B 的公主蜂（显性 A，隐性 B），想把它变成 C:C 的纯种蜂，你就需要用一只 A:B 的雄蜂来和它配种。这样，公主蜂的显性 A 与雄蜂的隐性 B 杂交，公主蜂的隐性 B 与雄蜂的显性 A 杂交。最终产出的公主蜂和雄蜂，在显性和隐性性状上都有机会发生突变。%n%n如果一只新突变出的蜜蜂在显性和隐性性状上都属于新品种，那它就是“纯种”了。这就是完成任务所需的，也是让这个品种能够长久保留下来的前提。如果突变出的性状只出现在其中一套性状里，那它后续的遗传就只是普通杂交，不会再保留当初引发突变的那些特殊条件。新蜜蜂品种还有一套默认的性状，突变后它会努力表现出这些默认性状。你可能刚开始用的是两个气候适应能力相近的品种，最后却会突变出一个对温湿度要求完全不同的品种。在你培育出纯种蜜蜂之后，还要继续强化你想要的性状，好从它身上拿到其他想要的性状。%n%n说到底，品种本身的性状决定了蜜蜂生产什么，而其余的都可以随意调整。除了品种本身之外，所有性状都可以导入到任何蜜蜂身上。品种也决定了该蜜蜂初始偏好的温度和湿度。特殊品种的蜜蜂需要在其最佳温度/湿度环境下才会产出特殊产物。你可以用蜂箱组或工业蜂箱来模拟类似的环境，但提高耐受性是绝对无效的。%n%n高级框架可以提升突变几率，或者缩短寿命以加快育种周期。但是，过高的倍率会增加基因衰退几率，让始祖种公主蜂退化成卑贱种。%n%n一个推荐的早期蜜蜂育种套路是：先去要塞图书馆里找到一个“湮没框架”，然后用类似“奇术修复者”的手段让它一直保持修复。这样能极快地缩短蜂后变成后代的周转时间。你可以在蜂箱里手动盯着这个过程，再插上你能找到的其他框架来提高突变率。这个套路甚至可以用到你已经能做蜂箱组之后，不过蜂箱组里还有专门进一步加速的组件。%n%n看起来很复杂吧，因为本来就很复杂！但它也是危险与乐趣并存的！%n%n[note]中文wiki 林业蜜蜂：  [url]https://gtnh.huijiwiki.com/p/424[/url][/note]%n[note]中文wiki 养蜂员手册：  [url]https://gtnh.huijiwiki.com/p/79465[/url][/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIoQ.desc=首先，可别被这里看到的这么多蜜蜂吓到了。还有更多没列出来的，你得靠NEI去找！%n%n哈哈，开玩笑的，别慌！蜜蜂培育线大多会从上到下地逐步解锁，一步步地告诉你接下来能做什么。大图标则代表特别强大的蜜蜂。许多基础蜜蜂有多种培育路线，这里只展示了其中一种。%n%n蜜蜂有两套性状，活跃的（显性基因）和不活跃的（隐性基因），显性基因影响蜜蜂的活动方式，而隐性基因只会影响培育遗传。%n%n每种性状要么是[warn]显性的[/warn]，要么是§9隐性的§r，通常分别用红色和蓝色表示。当你培育出新的公主蜂和雄蜂时，记得检查两套性状，如果一致，就得到了纯种的目标蜜蜂。你可以用带有隐性基因的蜜蜂继续育种，尝试让它们在后续杂交中变成显性。实地考察工具包或者GT扫描仪看不到蜜蜂的隐性基因，需要用蜜蜂分析仪才行。%n%n育种时，有个好办法是先定下一个“模板蜂”。模板蜂是几乎没有杂交潜力的，但它拥有你想要的全部性状——短寿、夜行性、穴居性、耐雨飞行性、湿度与温度耐受性高、生育能力高等等。一旦你有了这只模板蜂，就可以培育出一批显性/隐性基因一致的纯种公主蜂和雄峰。这些就会成为你的种蜂基群。%n%n当你想培育新品种的蜜蜂时，你需要的是雄蜂——这样你就可以动用你的“基群”公主蜂与这只雄蜂杂交，培育出新品种，还不用忍受那些恼人的副作用或限制。如果在杂交中得到了属性不好的公主蜂，你可以用“基群”里的雄蜂把它们“洗”回正常；如果限制很烦人，那就干脆将其束之高阁。记得留着你想要的性状和品种，并逐步把“基群”那些好的性状融合过来。这一步不必在蜂箱里做，也可以用蜂房完成。切记，蜂房中不会发生任何物种突变。卑贱种的蜜蜂很适合用于交换性状，因为它们可以随意处置——在100个繁殖周期后，它们有概率死去，之后每多繁殖一代，死亡概率就会稍微增加一点，不过遗传稳定升级之类的框架可以让它们活得更长久些。%n%n一旦你稳定住了某个品种，就批量培育些雄蜂。你可以用它们把始祖种公主蜂转化成新的品种。始祖种公主蜂不会死亡，不过在某些情况下（比如使用了大量提高产量的框架），她们会退化为卑贱种。石头蜂就是始祖种极好的来源——它们所有的公主蜂都是始祖种，性状还不错，而且地下到处都是。要是有个末影采石场，就可以轻易获取它们。%n%n把两种不同品种的性状变成第三种品种的性状叫做 §o突变§r。只是把一种物种变成另一种则不算。突变的概率以及所需条件都会显示在蜜蜂育种标签页中。突变可能要求蜂箱下方有特定方块、处于特定的月相，或者附近有特定东西才能发生。突变会发生在“显性-隐性”和“隐性-显性”之间。所以，如果你有一只 A:B 的公主蜂（显性 A，隐性 B），想把它变成 C:C 的纯种蜂，你就需要用一只 A:B 的雄蜂来和它配种。这样，公主蜂的显性 A 与雄蜂的隐性 B 杂交，公主蜂的隐性 B 与雄蜂的显性 A 杂交。最终产出的公主蜂和雄蜂，在显性和隐性性状上都有机会发生突变。%n%n如果一只新突变出的蜜蜂在显性和隐性性状上都属于新品种，那它就是“纯种”了。这就是完成任务所需的，也是让这个品种能够长久保留下来的前提。如果突变出的性状只出现在其中一套性状里，那它后续的遗传就只是普通杂交，不会再保留当初引发突变的那些特殊条件。新蜜蜂品种还有一套默认的性状，突变后它会努力表现出这些默认性状。你可能刚开始用的是两个气候适应能力相近的品种，最后却会突变出一个对温湿度要求完全不同的品种。在你培育出纯种蜜蜂之后，还要继续强化你想要的性状，好从它身上拿到其他想要的性状。%n%n说到底，品种本身的性状决定了蜜蜂生产什么，而其余的都可以随意调整。除了品种本身之外，所有性状都可以导入到任何蜜蜂身上。品种也决定了该蜜蜂初始偏好的温度和湿度。特殊品种的蜜蜂需要在其最佳温度/湿度环境下才会产出特殊产物。你可以用蜂箱组或工业蜂箱来模拟类似的环境，但提高耐受性是绝对无效的。%n%n高级框架可以提升突变概率，或者缩短寿命以加快育种周期。但是，过高的倍率会增加基因衰退概率，让始祖种公主蜂退化成卑贱种。%n%n一个推荐的早期蜜蜂育种套路是：先去要塞图书馆里找到一个“湮没框架”，然后用类似“奇术修复者”的手段让它一直保持修复。这样能极快地缩短蜂后变成后代的周转时间。你可以在蜂箱里手动盯着这个过程，再插上你能找到的其他框架来提高突变率。这个套路甚至可以用到你已经能做蜂箱组之后，不过蜂箱组里还有专门进一步加速的组件。%n%n看起来很复杂吧，因为本来就很复杂！但它也是危险与乐趣并存的！%n%n[note]中文wiki 林业蜜蜂：  [url]https://gtnh.huijiwiki.com/p/424[/url][/note]%n[note]中文wiki 养蜂员手册：  [url]https://gtnh.huijiwiki.com/p/79465[/url][/note]
 
 # Quest: Basic Bee Stats
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIow.name=基础蜜蜂属性

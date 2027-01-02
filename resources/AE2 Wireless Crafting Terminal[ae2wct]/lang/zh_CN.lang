@@ -44,7 +44,7 @@ gui.labels.ae2wct.WirelessTermLabel=无线终端
 config.ae2wct.MaxPowerDesc=无线终端可容纳的最大能量(AE)
 config.ae2wct.InfinityBoosterCfgDesc=启用量子无限增幅器升级
 config.ae2wct.EasyModeDesc=启用简单模式(简化合成+量子无限增幅器)
-config.ae2wct.BoosterDropChance=凋灵掉落量子无限增幅器的几率(当 %-100时, 总是掉落)
+config.ae2wct.BoosterDropChance=凋灵掉落量子无限增幅器的概率(当 %-100时, 总是掉落)
 config.ae2wct.DisableBoosterDrop=启用增幅器掉落-困难模式(true=启用)
 config.ae2wct.MineTweakerOverride=启用MineTweaker覆盖(true=禁用所有合成表)
 config.ae2wct.DoVersionCheck=检查更新

@@ -10,7 +10,7 @@ tictooltips.material.arrow.weight=箭重：
 tictooltips.material.durability.modifier=耐久系数：
 
 # pattern tooltips
-tictooltips.pattern.valid.materials=有效材料：
+tictooltips.pattern.valid.materials=可用材料：
 
 # tool tooltips
 tictooltips.tool.repair.material=修理材料：
@@ -23,7 +23,7 @@ tictooltips.tool.shoddiness.modifier=%s系数：
 tictooltips.tool.burn.duration=燃烧持续时间：
 tictooltips.tool.bonus.vs.undead=对亡灵生物加成：
 tictooltips.tool.bonus.vs.spiders=对蜘蛛加成：
-tictooltips.tool.chance.to.behead=斩首几率：
+tictooltips.tool.chance.to.behead=斩首概率：
 tictooltips.tool.modifiers=强化槽：
 tictooltips.tool.knockback=击退：
 tictooltips.tool.basedamage=基础攻击：

@@ -906,7 +906,7 @@ tile.for.stained.13.name=绿色玻璃
 tile.for.stained.14.name=红色玻璃
 tile.for.stained.15.name=黑色玻璃
 
-neiintegration.chance=几率：%s
+neiintegration.chance=概率：%s
 neiintegration.chance.never=无
 neiintegration.chance.lessThan1=<1%
 neiintegration.handler.forestry.shaped=林业有序
@@ -1084,9 +1084,9 @@ forestry.allele.effect.repulsion=抗拒
 forestry.allele.effect.resurrection=复苏
 forestry.allele.effect.snowing=落雪
 
-for.beemode.easy.desc=该养蜂模式下变异几率大幅度增加，发生遗传疲劳的可能也很小。
-for.beemode.hard.desc=在增加蜂后50%%的寿命的同时稍微减少了变异几率。
-for.beemode.hardcore.desc=变异几率减半，增加单个蜂后500%%的寿命并降低20%%的生育率。
+for.beemode.easy.desc=该养蜂模式下变异概率大幅度增加，发生遗传疲劳的可能也很小。
+for.beemode.hard.desc=在增加蜂后50%%的寿命的同时稍微减少了变异概率。
+for.beemode.hardcore.desc=变异概率减半，增加单个蜂后500%%的寿命并降低20%%的生育率。
 for.beemode.insane.desc=变异率减少到正常的20%%，增加蜜蜂10倍的寿命并降低40%%的生育率。
 for.beemode.normal.desc=对一般玩家推荐使用的养蜂模式。
 
@@ -1820,7 +1820,7 @@ for.config.genetics.clear.invalid.chromosomes.comment=清除含有无效基因�
 for.config.genetics.pollinate.vanilla.trees=原版树授粉
 for.config.genetics.pollinate.vanilla.trees.comment=允许蜜蜂、蝴蝶和玩家对原版树木授粉。禁用后，原版树须经过分析方可授粉。
 for.config.genetics.research.boost.multiplier=研究突变率倍数
-for.config.genetics.research.boost.multiplier.comment=在写字台中研究时突变几率的倍数。
+for.config.genetics.research.boost.multiplier.comment=在写字台中研究时突变概率的倍数。
 for.config.genetics.research.boost.max.percent=最大研究突变率
 for.config.genetics.research.boost.max.percent.comment=在写字台中研究图片能够获得的最大百分比加成。
 
@@ -1846,7 +1846,7 @@ for.config.debug.enabled.comment=开启调试模式(仅适用于开发者)。
 
 for.config.beekeeping.mode=养蜂模式
 for.config.beekeeping.mode.comment=调整养蜂模式。
-for.config.beekeeping.second.princess=第二只公主蜂几率
+for.config.beekeeping.second.princess=第二只公主蜂概率
 for.config.beekeeping.second.princess.comment=后代出现第二只公主蜂百分率，此条为空岛/条件限制地图而设计。
 for.config.beekeeping.flowers.accepted=采蜜对象
 for.config.beekeeping.flowers.accepted.comment=能够使蜜蜂工作的鲜花类型。按下面格式进行添加：'modid:name:meta'，按行分割。也可使用通配格式'modid:name'。

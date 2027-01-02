@@ -685,8 +685,8 @@ nei.recipe.badge.nc.tooltip=不在加工时消耗
 nei.recipe.badge.ncp=NC(P)
 nei.recipe.badge.ncp.tooltip=不在加工时消耗，但决定机器的并行
 
-nei.recipe.badge.chance.consume=消耗几率：%s
-nei.recipe.badge.chance.output=输出几率：%s
+nei.recipe.badge.chance.consume=消耗概率：%s
+nei.recipe.badge.chance.output=输出概率：%s
 
 nei.recipe.items.results=产物
 nei.recipe.items.ingredients=原料
