@@ -649,7 +649,7 @@ tile.blockExperienceObelisk.tooltip.detailed.line3=至相邻的储罐中
 
 tile.blockWeatherObelisk.name=气象方尖碑
 tile.blockWeatherObelisk.tooltip.detailed.line1=改变当前天气
-tile.blockWeatherObelisk.tooltip.detailed.line2=需要一个烟花火箭和 1000L 
+tile.blockWeatherObelisk.tooltip.detailed.line2=需要一个烟花火箭和 1000 L 
 tile.blockWeatherObelisk.tooltip.detailed.line3=下列流体中的一种
 tile.blockWeatherObelisk.tooltip.detailed.line4=液态阳光：晴天
 tile.blockWeatherObelisk.tooltip.detailed.line5=云之精华：雨天

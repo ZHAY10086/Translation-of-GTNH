@@ -1,7 +1,7 @@
 #Rituals
-ritual.SuperTiC_Modifier.name=匠魂之咒
+ritual.SuperTiC_Modifier.name=勤勉匠师的咒文
 
 #Thaumcraft Compat Stuff
 tc.research_name.TINKERSAUGMENTATION=奇术升级槽
-tc.research_text.TINKERSAUGMENTATION=难道你在试图用奥术技巧骗出更多法术位？好吧，这确实是用奥术塞更多法术槽位的方式。
-STiC=你可以通过注魔祭坛,为匠魂工具增加额外的强化槽.很遗憾,符文矩阵能力有限,每柄工具只能这样获得一次额外升级槽.
+tc.research_text.TINKERSAUGMENTATION=你是想用魔法多变出几个法术位吗？你这么干还真能多变出几个法术位。
+STiC=你利用注魔祭坛为自己的匠魂工具添加了一个额外强化槽。可惜的是，符文矩阵能力有限，每件工具只能这么做一次。

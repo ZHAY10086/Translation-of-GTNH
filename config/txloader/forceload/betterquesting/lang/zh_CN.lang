@@ -458,7 +458,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAEA.desc=想要在一个储罐中储存�
 
 # Quest: Welcome to Tier 0.5, Steam!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAALA.name=§c§l欢迎来到第0.5阶，蒸汽时代！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAALA.desc=欢迎，到目前为止干得不错！这个阶段的核心是造出你的第一批机器，让你能从矿石里获取更多产物，并更高效地量产青铜锭。%n%n关于供水问题，请查看“多方块结构”章节，了解一下§9“缺水危机”§r任务提到的集水器吧。%n%n用管道连接锅炉时，请确保从底部供水，因为底部面只会接收水，也不输出蒸汽，这样就不用担心管道烧化了。木制管道足以胜任这一任务了。请确保锅炉永远不要断水——[warn]往烧干了的滚烫锅炉里加水，会引起爆炸！[/warn]%n%n蒸汽会从侧面输出。记住，蒸汽是很烫的！它会烧毁木制管道，而且，走在充满蒸汽的青铜管道上也会烫伤。用木板或纸盖住它们。或者就别往它们上面走，也别凑过去。%n%n别想了，你没法用它做自动化。想搞自动化的话，去造个电力版的吧。%n%n[note]提示：除非另有说明，否则所有锅炉的转换比均为每消耗1L的水，产出160L蒸汽。[/note]%n%n[note]中文wiki 蒸汽时代：§1§n[url]https://gtnh.huijiwiki.com/p/60073[/url]§r[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAALA.desc=欢迎，到目前为止干得不错！这个阶段的核心是造出你的第一批机器，让你能从矿石里获取更多产物，并更高效地量产青铜锭。%n%n关于供水问题，请查看“多方块结构”章节，了解一下§9“缺水危机”§r任务提到的集水器吧。%n%n用管道连接锅炉时，请确保从底部供水，因为底部面只会接收水，也不输出蒸汽，这样就不用担心管道烧化了。木制管道足以胜任这一任务了。请确保锅炉永远不要断水——[warn]往烧干了的滚烫锅炉里加水，会引起爆炸！[/warn]%n%n蒸汽会从侧面输出。记住，蒸汽是很烫的！它会烧毁木制管道，而且，走在充满蒸汽的青铜管道上也会烫伤。用木板或纸盖住它们。或者就别往它们上面走，也别凑过去。%n%n别想了，你没法用它做自动化。想搞自动化的话，去造个电力版的吧。%n%n[note]提示：除非另有说明，否则所有锅炉的转换比均为每消耗1 L的水，产出160 L蒸汽。[/note]%n%n[note]中文wiki 蒸汽时代：§1§n[url]https://gtnh.huijiwiki.com/p/60073[/url]§r[/note]
 
 # Quest: More Advanced Alloys
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAALg.name=§c§l更多高级合金
@@ -513,8 +513,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAOg.name=§c§l升级：研磨机
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAOg.desc=蒸汽研磨机的全新升级版。蒸汽消耗总量和旧版一模一样，但工作速度快了一倍。
 
 # Quest: Steam Alternatives
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAOw.name=§c§l蒸汽替代品
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAOw.desc=获取蒸汽驱动机器的方式不止一种。这条支线任务线会向你展示几种产生蒸汽的替代方案。%n%n§3对于那些需要玻璃的方案，你需要再完成几个前置任务才能看到相关指导。不过，如果你懂得使用NEI查询配方，现在直接开始做也没问题。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAOw.name=§c§l蒸汽替代方案
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAOw.desc=为机器提供蒸汽的方法不止一种。这条可选任务线会向你介绍一些其他生产蒸汽的方式。%n%n§3其中有些方法需要玻璃，你需要再推进几项任务才能了解具体做法；不过如果你知道如何用NEI查询配方，现在也可以直接制作。
 
 # Quest: Upgrade: Coal Boiler
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAPA.name=§c§l升级：燃煤锅炉
@@ -526,7 +526,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAPQ.desc=既然有了钢，你就可以�
 
 # Quest: The Power of the Sun
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAPg.name=§c§l太阳之力
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAPg.desc=太阳蕴含巨大的能量，为何不利用它来产生蒸汽呢？%n%n从底部注入水即可产生蒸汽。与其他锅炉不同，它只会从输出口一侧输出蒸汽。%n%n你需要从贫瘠矿中获取银，才能制作太阳能锅炉。在LV阶段，你可以在暮色森林中获得更多银矿资源。%n%n§3提示：太阳能锅炉会钙化，随着时间推移效率逐渐降低，最低降至40L/s。（译者注：只要把锅炉拆掉重新放置，就能重置钙化(￣▽￣)~*）等到电力时代，你就能使用蒸馏水防止钙化。%n%n[note]中文wiki 太阳能锅炉：§1§n[url]https://gtnh.huijiwiki.com/p/94748[/url]§r[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAPg.desc=太阳蕴含巨大的能量，为何不利用它来产生蒸汽呢？%n%n从底部注入水即可产生蒸汽。与其他锅炉不同，它只会从输出口一侧输出蒸汽。%n%n你需要从贫瘠矿中获取银，才能制作太阳能锅炉。在LV阶段，你可以在暮色森林中获得更多银矿资源。%n%n§3提示：太阳能锅炉会钙化，随着时间推移效率逐渐降低，最低降至40 L/s。（译者注：只要把锅炉拆掉重新放置，就能重置钙化(￣▽￣)~*）等到电力时代，你就能使用蒸馏水防止钙化。%n%n[note]中文wiki 太阳能锅炉：§1§n[url]https://gtnh.huijiwiki.com/p/94748[/url]§r[/note]
 
 # Quest: Using Steam to Cook Things
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAPw.name=§c§l用蒸汽烹饪
@@ -670,7 +670,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADaw.desc=橡胶树不是生橡胶的唯�
 
 # Quest: The GT Tank, ULV Version
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADeg.name=§c§lGT储罐，ULV版
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADeg.desc=超低压流体储罐是第一种GT储罐。它可以储存32桶，即32,000L流体，且可以装卸流体单元。制作它需要锡板、铁板、钢板、大型黏土管道和一桶水。%n%nGT储罐无法自动输出，如果你想传输流体，请使用泵、导管或其他类似功能的设备。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADeg.desc=超低压流体储罐是第一种GT储罐。它可以储存32桶，即32,000 L流体，且可以装卸流体单元。制作它需要锡板、铁板、钢板、大型黏土管道和一桶水。%n%nGT储罐无法自动输出，如果你想传输流体，请使用泵、导管或其他类似功能的设备。
 
 # Quest: It's a Dirty Job, and You're Going to Do It
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADrg.name=§c§l这活是挺脏，但你得去干
@@ -806,7 +806,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJKg.desc=准备好所需的材料后，�
 
 # Quest: Advanced Solar Boilers
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJVQ.name=§c§l高级太阳能锅炉
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJVQ.desc=当有了一些蒸汽机器后，你就可以制造高级太阳能锅炉。它们的每秒蒸汽产量更高，其他方面与简易太阳能锅炉相同。%n%n从它的底部通入水以产生蒸汽。与其他锅炉不同，这个锅炉只在输出口输出蒸汽。%n%n提示：高级太阳能锅炉会钙化，效率会随时间慢慢降低——不过蒸汽输出最低只会降到120L/s，而不是像简易太阳能锅炉那样降到40L/s。等到电力时代，你就能使用蒸馏水防止钙化。%n%n[note]你需要从暮色森林（LV+）或贫瘠矿石中获取银。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJVQ.desc=当有了一些蒸汽机器后，你就可以制造高级太阳能锅炉。它们的每秒蒸汽产量更高，其他方面与简易太阳能锅炉相同。%n%n从它的底部通入水以产生蒸汽。与其他锅炉不同，这个锅炉只在输出口输出蒸汽。%n%n提示：高级太阳能锅炉会钙化，效率会随时间慢慢降低——不过蒸汽输出最低只会降到120 L/s，而不是像简易太阳能锅炉那样降到40 L/s。等到电力时代，你就能使用蒸馏水防止钙化。%n%n[note]你需要从暮色森林（LV+）或贫瘠矿石中获取银。[/note]
 
 # Quest: I Know His Name!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJXw.name=§c§l我知道他的名字！
@@ -859,7 +859,7 @@ betterquesting.quest.53iZp0DzRzidBo4-kUsWGg.desc=人类工程学的一大壮举�
 
 # Quest: Certus Quartz Tank
 betterquesting.quest.7S9hEFF5TsW3ud7wK8_wVQ.name=§2§l定质石英水槽
-betterquesting.quest.7S9hEFF5TsW3ud7wK8_wVQ.desc=总算有个看着挺酷的储罐了！它可以储存§932,000L§r的流体，和超低压流体储罐或大型铝流体单元体积一样，它还有几个游戏体验改善的特性。%n%n-它们一组堆叠是64个，单个槽位的最大流体存储量可达§92,048,000 L§r！%n%n-每个储罐可以放在下方储罐的上面以形成一个连通的储罐塔，在装填上方储罐时，流体会自动顺着储罐向下流到最低的位置。而且即便只有下方有流体，你依旧可以从顶部抽出流体。%n%n-你可以用§l空单元§r，§l大型流体单元§r和别的§l流体容器§r右击储罐来取出或装填流体，如果你手中的流体容器不是空的，右击储罐将优先尝试把手中流体装入储罐。%n%n[warn]注意：这个储罐只在用扳手shift右击拆卸时才会保留内容物。%n用镐子挖它将会销毁其中所有流体。[/warn]
+betterquesting.quest.7S9hEFF5TsW3ud7wK8_wVQ.desc=总算有个看着挺酷的储罐了！它可以储存§932,000 L§r的流体，和超低压流体储罐或大型铝流体单元体积一样，它还有几个游戏体验改善的特性。%n%n-它们一组堆叠是64个，单个槽位的最大流体存储量可达§92,048,000 L§r！%n%n-每个储罐可以放在下方储罐的上面以形成一个连通的储罐塔，在装填上方储罐时，流体会自动顺着储罐向下流到最低的位置。而且即便只有下方有流体，你依旧可以从顶部抽出流体。%n%n-你可以用§l空单元§r，§l大型流体单元§r和别的§l流体容器§r右击储罐来取出或装填流体，如果你手中的流体容器不是空的，右击储罐将优先尝试把手中流体装入储罐。%n%n[warn]注意：这个储罐只在用扳手shift右击拆卸时才会保留内容物。%n用镐子挖它将会销毁其中所有流体。[/warn]
 
 # Quest: Welcome to Tier 1, LV
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAWA.name=§2§l欢迎来到第1阶段，LV
@@ -1039,7 +1039,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACKg.desc=搅拌机是非常有用的设�
 
 # Quest: N Like Nitrogen... Hide, the Alphabet Strikes Again!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACKw.name=§2§lN代表氮……快躲，字母表又来袭了！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACKw.desc=要得到氮气，你可以离心一些……空气。这个过程需要很长时间，尤其是在 LV 阶段。%n%n这些空气来自压缩空气单元，而它们是通过将普通单元放入压缩机中制成的。每个压缩空气单元含有 2000L 空气，与容量只有 1000L 的普通单元不同。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACKw.desc=要得到氮气，你可以离心一些……空气。这个过程需要很长时间，尤其是在 LV 阶段。%n%n这些空气来自压缩空气单元，而它们是通过将普通单元放入压缩机中制成的。每个压缩空气单元含有 2000 L 空气，与容量只有 1000 L 的普通单元不同。
 
 # Quest: Molten Redstone?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACQw.name=§2§l熔融红石？
@@ -1175,11 +1175,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADZQ.desc=你需要无瑕或精致的钻�
 
 # Quest: GT Tanks, the LV Version
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADew.name=§2§lGT储罐，LV版
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADew.desc=新一代GT储罐可以储存64,000L流体。这次确实需要用泵制造，所以有点贵。如果只需要基础输入/输出功能，还是继续使用ULV储罐比较划算。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADew.desc=新一代GT储罐可以储存64,000 L流体。这次确实需要用泵制造，所以有点贵。如果只需要基础输入/输出功能，还是继续使用ULV储罐比较划算。
 
 # Quest: GT MV Tank...Already?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADfA.name=§2§lGT MV储罐……这就能做了？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADfA.desc=中压流体储罐可以储存128,000L流体。玄钢板和LV电动泵会让制造过程有些麻烦，因为前者需要用到电动高炉。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADfA.desc=中压流体储罐可以储存128,000 L流体。玄钢板和LV电动泵会让制造过程有些麻烦，因为前者需要用到电动高炉。
 
 # Quest: Simple Ore Washer
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADgg.name=§2§l简易洗矿池
@@ -1219,7 +1219,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAEQg.desc=泵能做的不只是抽取石�
 
 # Quest: Diamond Tanks... Ooo, Shiny
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEQw.name=§2§l钻石储罐……哦，闪闪发亮
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEQw.desc=在你制造了一台切割机之后，就可以切割一些钻石板，制作容量 64,000L 的储罐了。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEQw.desc=在你制造了一台切割机之后，就可以切割一些钻石板，制作容量 64,000 L 的储罐了。
 
 # Quest: Firestone Ore/Dust
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAE_w.name=§2§l火石矿/粉
@@ -1279,7 +1279,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAF5g.desc=厌倦了满地图寻找竹林�
 
 # Quest: Portable Tanks Too Small?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAF7w.name=§2§l便携储罐太小了？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAF7w.desc=那换成大型钢制流体单元怎么样？每个可容纳 8000L 流体，且能堆叠至 64 个。不过，你得通过机器的界面（比如 ULV 储罐）来装卸流体——但话说回来，一个格子能塞下 512 桶也挺不错的！%n%n你不能像 BC 储罐那样直接在游戏世界里使用这些单元，也不能把流体倒在地上。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAF7w.desc=那换成大型钢制流体单元怎么样？每个可容纳 8000 L 流体，且能堆叠至 64 个。不过，你得通过机器的界面（比如 ULV 储罐）来装卸流体——但话说回来，一个格子能塞下 512 桶也挺不错的！%n%n你不能像 BC 储罐那样直接在游戏世界里使用这些单元，也不能把流体倒在地上。
 
 # Quest: Diamond Spikes
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFBQ.name=§2§l钻石锥刺
@@ -1371,7 +1371,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKiQ.desc=氯是一种在整个游戏过�
 
 # Quest: Faster Steam Transportation
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALIQ.name=§2§l更快的蒸汽传输
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALIQ.desc=你觉得蒸汽传输速度太慢了吗？LV电动泵每秒只能传输640L蒸汽，太让你失望了？那么，是时候制造速度是电动泵32倍的LV蒸汽阀了！%n%n蒸汽阀只支持蒸汽，速度与RC蓄水器阀门（底部）相同。%n%n[note]还有MV、HV、EV和IV版本。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALIQ.desc=你觉得蒸汽传输速度太慢了吗？LV电动泵每秒只能传输640 L蒸汽，太让你失望了？那么，是时候制造速度是电动泵32倍的LV蒸汽阀了！%n%n蒸汽阀只支持蒸汽，速度与RC蓄水器阀门（底部）相同。%n%n[note]还有MV、HV、EV和IV版本。[/note]
 
 # Quest: Long Distance Item Pipeline
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALIg.name=§2§l长距离物品管道
@@ -1395,7 +1395,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALYw.desc=大马士革钢是你当前阶�
 
 # Quest: Aluminium Tank
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALow.name=§2§l铝储罐
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALow.desc=如果你的双层铝板有富余的话，可以造个新储罐，单方块容量 96,000L。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALow.desc=如果你的双层铝板有富余的话，可以造个新储罐，单方块容量 96,000 L。
 
 # Quest: Mica Ore
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALpw.name=§2§l云母矿石
@@ -1588,7 +1588,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAC9Q.desc=红宝石矿是铬和少量氧�
 
 # Quest: Molten Polyethylene
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC9w.name=§6§l熔融聚乙烯
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC9w.desc=聚乙烯由乙烯和氧气在化学反应釜中制成。一个熔融聚乙烯单元为144L聚乙烯，刚好是一个条或者板的量。%n如果你需要更精确的容量，你可以使用容量瓶，容量瓶需要硼（电解硼砂）。%n%n你§o可能§r已经因为手持单元受到伤害。如果是的话，记得把手套戴在饰品栏里。所有的熔融单元都会产生伤害，并且容量为144L。大多数情况下熔融单元来自金属类材料，或者是被熔融——抱歉，§o流体提取§r，无论本来是什么意思——的东西。%n%n如果你材料足够的话，可以使用12个乙烯单元加上83个氧单元刚好制成124单元聚乙烯。%n%n[note]发现有些残留？试试搋子[/note]%n%n译者注：可以用通用流体单元绕过这些熔融单元，可以正常容纳1000L，且不会有伤害。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC9w.desc=聚乙烯由乙烯和氧气在化学反应釜中制成。一个熔融聚乙烯单元为144 L聚乙烯，刚好是一个条或者板的量。%n如果你需要更精确的容量，你可以使用容量瓶，容量瓶需要硼（电解硼砂）。%n%n你§o可能§r已经因为手持单元受到伤害。如果是的话，记得把手套戴在饰品栏里。所有的熔融单元都会产生伤害，并且容量为144 L。大多数情况下熔融单元来自金属类材料，或者是被熔融——抱歉，§o流体提取§r，无论本来是什么意思——的东西。%n%n如果你材料足够的话，可以使用12个乙烯单元加上83个氧单元刚好制成124单元聚乙烯。%n%n[note]发现有些残留？试试搋子[/note]%n%n译者注：可以用通用流体单元绕过这些熔融单元，可以正常容纳1000 L，且不会有伤害。
 
 # Quest: Diesel Fuel
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACKQ.name=§6§l柴油
@@ -1704,7 +1704,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADfQ.desc=这个物品你在MV阶段会�
 
 # Quest: GT Tanks, HV Tank
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADfg.name=§6§lGT储罐，HV版
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADfg.desc=高压流体储罐可以储存256桶，或者说256,000L流体。 制作它需要铝板、玄钢板、真空管、MV级电动泵和一个钢流体管道。这个造价也很令人头疼，所以非必要的情况下，不建议制造它。 这是储罐的最高版本，接下来，它将被超级缸替代。 实际上你现在就能制造超级缸了。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADfg.desc=高压流体储罐可以储存256桶，或者说256,000 L流体。 制作它需要铝板、玄钢板、真空管、MV级电动泵和一个钢流体管道。这个造价也很令人头疼，所以非必要的情况下，不建议制造它。 这是储罐的最高版本，接下来，它将被超级缸替代。 实际上你现在就能制造超级缸了。
 
 # Quest: You're Gonna Hate This in MV Too #1
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADfw.name=§6§l你还是会恨死这玩意的：MV篇 #1 
@@ -1724,7 +1724,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADow.desc=和LV版本相比，MV采矿机
 
 # Quest: Super Tank I
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADsA.name=§6§l超级缸 I
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADsA.desc=超级缸的工作方式与之前小一点的GT储罐一致，只是装得更多。 准确来说是4,000,000L。  在现阶段，建议只给需要大量储存的流体配备超级缸。 要制作超级缸I你需要先制造一个密封机械方块 I，这个东西需要钢板和大型聚乙烯管道。制造超级缸I的其他材料还包括4块电路板、2块铝板、1块脉冲铁板和1个MV级电动泵。这个造价当前来说还是很贵的。%n%n现在你可以在一个超级缸里存储5x5x5体积的RC钢质蓄水器存储的液体了。%n%n[note]超级缸和量子缸现在加入了大量实用功能。你可以用扳手拆除超级缸并拾取，这么做并不会销毁其中的液体。不过拿着超级缸会给你很严重的debuff（量子缸不会），所以最好准备些牛奶（译者注：或者盖亚疣。）%n%n如果你确实想要销毁流体，可以在拆除之前使用GUI内的全部销毁按钮，或将其放入工作台合成一下以清除掉内部数据信息。%n%n超级缸现在还有了几种可选功能：自动输出流体，锁定流体，溢出销毁模式，或是完全销毁模式。所有这些都集成在了一个简洁美观的GUI中。不得不说，这真是极其重量级的更新。[/note]（译者注：重量级的，原文为IMPACTful，一语双关，还表明了这些功能都是从IMPACT整合包“借”来的。）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADsA.desc=超级缸的工作方式与之前小一点的GT储罐一致，只是装得更多。 准确来说是4,000,000 L。  在现阶段，建议只给需要大量储存的流体配备超级缸。 要制作超级缸I你需要先制造一个密封机械方块 I，这个东西需要钢板和大型聚乙烯管道。制造超级缸I的其他材料还包括4块电路板、2块铝板、1块脉冲铁板和1个MV级电动泵。这个造价当前来说还是很贵的。%n%n现在你可以在一个超级缸里存储5x5x5体积的RC钢质蓄水器存储的液体了。%n%n[note]超级缸和量子缸现在加入了大量实用功能。你可以用扳手拆除超级缸并拾取，这么做并不会销毁其中的液体。不过拿着超级缸会给你很严重的debuff（量子缸不会），所以最好准备些牛奶（译者注：或者盖亚疣。）%n%n如果你确实想要销毁流体，可以在拆除之前使用GUI内的全部销毁按钮，或将其放入工作台合成一下以清除掉内部数据信息。%n%n超级缸现在还有了几种可选功能：自动输出流体，锁定流体，溢出销毁模式，或是完全销毁模式。所有这些都集成在了一个简洁美观的GUI中。不得不说，这真是极其重量级的更新。[/note]（译者注：重量级的，原文为IMPACTful，一语双关，还表明了这些功能都是从IMPACT整合包“借”来的。）
 
 # Quest: Fluid Solidifier
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADtw.name=§6§l流体固化器
@@ -1888,7 +1888,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHUA.desc=氯乙烯是制作先进的PVC�
 
 # Quest: Polyvinyl Chloride
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHUQ.name=§6§l聚氯乙烯
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHUQ.desc=聚氯乙烯是熔融状态的PVC（Poly-Vinyl-Chloride）。 你需要氯乙烯和氧气来制备聚氯乙烯。 稍后你会需要用它来制作贴片电容。%n%n想要让你的反应釜干干净净，你就要连做两次，或者选择那个8秒的配方重复三次。 一个单元的熔融聚氯乙烯为144L，恰好是一个条或片的量。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHUQ.desc=聚氯乙烯是熔融状态的PVC（Poly-Vinyl-Chloride）。 你需要氯乙烯和氧气来制备聚氯乙烯。 稍后你会需要用它来制作贴片电容。%n%n想要让你的反应釜干干净净，你就要连做两次，或者选择那个8秒的配方重复三次。 一个单元的熔融聚氯乙烯为144 L，恰好是一个条或片的量。
 
 # Quest: PVC Sheets
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHUg.name=§6§l聚氯乙烯片
@@ -3047,7 +3047,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJEg.desc=将硫酸铑溶解到水中，�
 
 # Quest: But... This is Expensive!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJEw.name=§9§l但是……这很贵！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJEw.desc=以前收集锌可能不是一件令人愉快的任务，但在这里，它只是用作催化剂，所以不会被消耗。%n%n电解硫酸锌，你可以获得返还的硫和4000L氧气。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJEw.desc=以前收集锌可能不是一件令人愉快的任务，但在这里，它只是用作催化剂，所以不会被消耗。%n%n电解硫酸锌，你可以获得返还的硫和4000 L氧气。
 
 # Quest: Another One Bites the Salt
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJFA.name=§9§l另一个吃盐的
@@ -3364,7 +3364,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAF1Q.desc=LuV阶段。你需要镀铑钯�
 
 # Quest: Fluid TP for Magic-Haters
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGVQ.name=§d§l反魔法者的流体传送
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAGVQ.desc=不想用魔法手段传送流体，也不想用流体P2P? TecTech为你提供了末影流体链接覆盖板！%n%n将覆盖板贴到GT容器上并打开GUI.%n频道（Channel）：具有相同材质的覆盖板可以相互链接。%n%n公共（Public）：覆盖板会链接到所有同颜色且非私有（Private）的覆盖板。 使用网络程序来了解那串颜色代码的意思，并选择自己喜欢的颜色。%n私有（Private）：不与公共频道链接。在单人游戏里没有意义。%n%n输出（Export）：流体从所附着方块向覆盖板网络移动%n输入（Import）：流体从覆盖板网络向所附着方块移动%n%n你可以同时安装多对覆盖板用于加速输入/输出。它的运行速度为8000L/t，别被wiki或源码的变量名骗了。%n%n本覆盖板可以安装在多方块的输出仓上远程§o输出§r流体，或安装在输入仓上远程§o输入§r流体。 可能在有多种流体输入/输出时不太好用，比如单方块化学反应釜。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAGVQ.desc=不想用魔法手段传送流体，也不想用流体P2P? TecTech为你提供了末影流体链接覆盖板！%n%n将覆盖板贴到GT容器上并打开GUI.%n频道（Channel）：具有相同材质的覆盖板可以相互链接。%n%n公共（Public）：覆盖板会链接到所有同颜色且非私有（Private）的覆盖板。 使用网络程序来了解那串颜色代码的意思，并选择自己喜欢的颜色。%n私有（Private）：不与公共频道链接。在单人游戏里没有意义。%n%n输出（Export）：流体从所附着方块向覆盖板网络移动%n输入（Import）：流体从覆盖板网络向所附着方块移动%n%n你可以同时安装多对覆盖板用于加速输入/输出。它的运行速度为8000 L/t，别被wiki或源码的变量名骗了。%n%n本覆盖板可以安装在多方块的输出仓上远程§o输出§r流体，或安装在输入仓上远程§o输入§r流体。 可能在有多种流体输入/输出时不太好用，比如单方块化学反应釜。
 
 # Quest: Thought Emitters Were Bad Enough?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGkA.name=§d§l你觉得发射器已经够糟糕了？
@@ -4392,7 +4392,7 @@ betterquesting.quest.omilMDAFTVWzvZwo0SmnMw.desc=既然你抵达了马赫斯，�
 
 # Quest: NAC™: Optical Package
 betterquesting.quest.oyyde6hbRUOyVcAf7IP5HA.name=§5§l§n纳米芯片组装综合体§r§5§n™§r§5§n§l：光学电路扩展包
-betterquesting.quest.oyyde6hbRUOyVcAf7IP5HA.desc=您可能已经注意到，如果像之前那样用电路装配线和装配线制作光学电路，它们将比其它所有电路系列都要贵得多。纳米芯片组装综合体™为您提供了解决方案！%n%n隆重推出最新的§5§n光学电路扩展包§r，允许您以高效得多的方式生产光学电路！阅读下附的用户指南以了解安装步骤。%n%n§o经外界人士审查，本公司对于光学电路的其它生产方式的产率变化§n概不负责§r§o。纳米芯片组装综合体™在光学电路制作上的优势完全是巧合。§r§r%n%n§l§n光学优化组织器用户指南：§r%n%n光学优化组织器需要两种不同等级的净化水以运行。然而它们不仅仅是额外运行成本！每种不低于3级的净化水都能够为模块的运行提供增益：%n- 3级净化水（1000L/s）：0.8x 水消耗（对两种净化水均生效）%n- 4级净化水（800L/s）：0.6x 水消耗（对两种净化水均生效）%n- 5级净化水（800L/s）：0.9x 配方耗时%n- 6级净化水（600L/s）：0.7x 配方耗时%n- 7级净化水（600L/s）：0.9x 配方EU消耗%n- 8级净化水（400L/s）：0.7x 配方EU消耗%n%n净化水仅会在模块运行时被消耗。相同类型的净化水增益（如5级水+6级水）可以叠乘。%n%n纳米芯片组装综合体™将追踪并记录最近100,000个制作的电路，当某种电路的制作量达到一个特定百分比时，其将被校准到该电路类型。主机计为一个已制作电路，其下每一级只按上一级的一半计入。光学电路的制作总量达到60%%（60,000）时，纳米芯片组装综合体™将被“完全校准”到光学电路。%n%n一旦完全校准到光学，净化水的增益将被计算两次（平方）。%n%n由组装矩阵产生的光学电路有§550%%§r的概率以未组织的形式产出，需要将它们重新传输到光学组织器中。
+betterquesting.quest.oyyde6hbRUOyVcAf7IP5HA.desc=您可能已经注意到，如果像之前那样用电路装配线和装配线制作光学电路，它们将比其它所有电路系列都要贵得多。纳米芯片组装综合体™为您提供了解决方案！%n%n隆重推出最新的§5§n光学电路扩展包§r，允许您以高效得多的方式生产光学电路！阅读下附的用户指南以了解安装步骤。%n%n§o经外界人士审查，本公司对于光学电路的其它生产方式的产率变化§n概不负责§r§o。纳米芯片组装综合体™在光学电路制作上的优势完全是巧合。§r§r%n%n§l§n光学优化组织器用户指南：§r%n%n光学优化组织器需要两种不同等级的净化水以运行。然而它们不仅仅是额外运行成本！每种不低于3级的净化水都能够为模块的运行提供增益：%n- 3级净化水（1000 L/s）：0.8x 水消耗（对两种净化水均生效）%n- 4级净化水（800 L/s）：0.6x 水消耗（对两种净化水均生效）%n- 5级净化水（800 L/s）：0.9x 配方耗时%n- 6级净化水（600 L/s）：0.7x 配方耗时%n- 7级净化水（600 L/s）：0.9x 配方EU消耗%n- 8级净化水（400 L/s）：0.7x 配方EU消耗%n%n净化水仅会在模块运行时被消耗。相同类型的净化水增益（如5级水+6级水）可以叠乘。%n%n纳米芯片组装综合体™将追踪并记录最近100,000个制作的电路，当某种电路的制作量达到一个特定百分比时，其将被校准到该电路类型。主机计为一个已制作电路，其下每一级只按上一级的一半计入。光学电路的制作总量达到60%%（60,000）时，纳米芯片组装综合体™将被“完全校准”到光学电路。%n%n一旦完全校准到光学，净化水的增益将被计算两次（平方）。%n%n由组装矩阵产生的光学电路有§550%%§r的概率以未组织的形式产出，需要将它们重新传输到光学组织器中。
 
 # Quest: Wireless Data for Your Assembly Lines!
 betterquesting.quest.pLB6Sb0FSZ65cjWJ_Q4IIg.name=§5§l§n为装配线提供无线数据！
@@ -4429,7 +4429,7 @@ betterquesting.quest.-HsIRcNoQYS35kDJwhdUpQ.desc=目前，在高强度激光蚀�
 
 # Quest: Quantum Tank X
 betterquesting.quest.0U_ex_O9TKWF-ShWD_4UuQ.name=§9§l§n量子缸X
-betterquesting.quest.0U_ex_O9TKWF-ShWD_4UuQ.desc=玻色-爱因斯坦凝聚态物质可不能简简单单的倒进一个大储罐里。组成它的粒子放弃了其独立身份，并且表现出同一个相干量子态。存储它需要持续施加力使这一量子态保持受限状态，一旦这种限制力消失，你所存储的一切也会随之消失。%n%n§5§l玻色-爱因斯坦凝聚态物质约束场§r储存其所在网络中的每一种纠缠凝聚态物质。它的场强同时决定了它的容量和能量需求：每单位的场强都提供1L存储容量并增加1 EU/t消耗。存储的物质无法被分割或过滤，所以你会需要仔细监控它的。%n%n超出设定容量不会阻止更多凝聚态物质进入，而会导致不稳定的约束场每秒吞噬存储的所有种类凝聚态物质的11%%，直到物质量降到设定容量以下。%n%n[warn]跳电或手动关闭机器会立刻销毁约束场中的所有物质。保证其供电格外稳定。[/warn]%n%n[note]玻色-爱因斯坦凝聚态物质探测仓可用于监控总的或特定种类的凝聚态物质的储量，从而在约束场溢出前停止纠缠装置。[/note]
+betterquesting.quest.0U_ex_O9TKWF-ShWD_4UuQ.desc=玻色-爱因斯坦凝聚态物质可不能简简单单的倒进一个大储罐里。组成它的粒子放弃了其独立身份，并且表现出同一个相干量子态。存储它需要持续施加力使这一量子态保持受限状态，一旦这种限制力消失，你所存储的一切也会随之消失。%n%n§5§l玻色-爱因斯坦凝聚态物质约束场§r储存其所在网络中的每一种纠缠凝聚态物质。它的场强同时决定了它的容量和能量需求：每单位的场强都提供1 L存储容量并增加1 EU/t消耗。存储的物质无法被分割或过滤，所以你会需要仔细监控它的。%n%n超出设定容量不会阻止更多凝聚态物质进入，而会导致不稳定的约束场每秒吞噬存储的所有种类凝聚态物质的11%%，直到物质量降到设定容量以下。%n%n[warn]跳电或手动关闭机器会立刻销毁约束场中的所有物质。保证其供电格外稳定。[/warn]%n%n[note]玻色-爱因斯坦凝聚态物质探测仓可用于监控总的或特定种类的凝聚态物质的储量，从而在约束场溢出前停止纠缠装置。[/note]
 
 # Quest: Heliofusion Exoticizer
 betterquesting.quest.0YrjX7i4QfeSo98gSE0SWg.name=§9§l太阳聚变异化器
@@ -4614,7 +4614,7 @@ betterquesting.questline.l37V2WvbSHGZQ5oMgAfBuw.desc=也许偶尔休息一下…
 
 # Quest: T4: Advanced
 betterquesting.quest.-fvTafFJRo67bYWh46USSw.name=§c§l§nT4：进阶
-betterquesting.quest.-fvTafFJRo67bYWh46USSw.desc=§3进阶§r时空压缩场发生器允许最高§lT4§r级别的配方，每次成功运行产出§l1152L§r黑矮星物质。%n%n§3进阶§r时间膨胀场发生器对和谐之眼的所有配方提供§287.5%%§r时间减少，但减少§c27.75%%§r成功率。%n%n§3进阶§r稳定力场发生器为和谐之眼提升§215%%§r成功率，但减少§c15%%§r产率并且增加§c25%%§r能量消耗。
+betterquesting.quest.-fvTafFJRo67bYWh46USSw.desc=§3进阶§r时空压缩场发生器允许最高§lT4§r级别的配方，每次成功运行产出§l1152 L§r黑矮星物质。%n%n§3进阶§r时间膨胀场发生器对和谐之眼的所有配方提供§287.5%%§r时间减少，但减少§c27.75%%§r成功率。%n%n§3进阶§r稳定力场发生器为和谐之眼提升§215%%§r成功率，但减少§c15%%§r产率并且增加§c25%%§r能量消耗。
 
 # Quest: Finally, Universium!
 betterquesting.quest.21tDEYptRuOgSJym30Watg.name=§c§l§n最后--宇宙素！
@@ -4662,11 +4662,11 @@ betterquesting.quest.DVLahVNUQ-CvjYwmvkUn-Q.desc=谁知道创造人造太阳系�
 
 # Quest: T6: Exotic
 betterquesting.quest.HFpuUdRKS--dsQzGEvjW2w.name=§c§l§nT6：异星
-betterquesting.quest.HFpuUdRKS--dsQzGEvjW2w.desc=§e异星§r§r时空压缩场发生器允许最高§lT6§r级别的配方，每次成功运行产出§l18432L§r黑矮星物质。%n%n§e异星§r时间膨胀场发生器对和谐之眼的所有配方提供§296.875%%§r时间减少，但减少§c46.25%%§r成功率。%n%n§e异星§r稳定力场发生器为和谐之眼提升§225%%§r成功率，但减少§c25%%§r产率并且增加§c15%%§r能量消耗。
+betterquesting.quest.HFpuUdRKS--dsQzGEvjW2w.desc=§e异星§r§r时空压缩场发生器允许最高§lT6§r级别的配方，每次成功运行产出§l18432 L§r黑矮星物质。%n%n§e异星§r时间膨胀场发生器对和谐之眼的所有配方提供§296.875%%§r时间减少，但减少§c46.25%%§r成功率。%n%n§e异星§r稳定力场发生器为和谐之眼提升§225%%§r成功率，但减少§c25%%§r产率并且增加§c15%%§r能量消耗。
 
 # Quest: T3: Stable
 betterquesting.quest.Hgj4aBbmQUCkp325rL-McQ.name=§c§l§nT3：稳定
-betterquesting.quest.Hgj4aBbmQUCkp325rL-McQ.desc=§9稳定§r时空压缩场发生器允许最高§lT3§r级别的配方，每次成功运行产出§l18432L§r白矮星物质。%n%n§9稳定§r时间膨胀场发生器对和谐之眼的所有配方提供§275%%§r时间减少，但减少§c18.5%%§r成功率。%n%n§9稳定§r稳定力场发生器为和谐之眼提升§210%%§r成功率，但减少§c10%%§r产率并且增加§c30%%§r能量消耗。
+betterquesting.quest.Hgj4aBbmQUCkp325rL-McQ.desc=§9稳定§r时空压缩场发生器允许最高§lT3§r级别的配方，每次成功运行产出§l18432 L§r白矮星物质。%n%n§9稳定§r时间膨胀场发生器对和谐之眼的所有配方提供§275%%§r时间减少，但减少§c18.5%%§r成功率。%n%n§9稳定§r稳定力场发生器为和谐之眼提升§210%%§r成功率，但减少§c10%%§r产率并且增加§c30%%§r能量消耗。
 
 # Quest: Resplendent Components
 betterquesting.quest.LxgRRQ25SE2IQOCMxZa8ug.name=§c§l§n光辉组件
@@ -4698,11 +4698,11 @@ betterquesting.quest.VYn4yi1TSiqJRhtK8YOjjQ.desc=你的和谐之眼可能不需�
 
 # Quest: Convergence
 betterquesting.quest.XoEzTtuPQjyeHTyqp9eY8Q.name=§c§l§n维度收敛
-betterquesting.quest.XoEzTtuPQjyeHTyqp9eY8Q.desc=在长时间运行你的DTPF[note]（8小时）[/note]之后，可以让多维空间完美对齐。%n%n凭借你新获得的技术，你现在可以完美同步地利用这些空间，让你的等离子锻炉以难以置信的速度运行。%n%n超维校准矩阵可以让DTPF以无损超频的方式运行。要做到这一点，你需要让DTPF达到最大催化剂减免状态，而额外的电力成本可以通过使用更多与配方所需相同的催化剂来抵消。%n%n总的来说，它的效率更高，而且完全值得。%n%n这个过程极其耗费催化剂。确保生产足够的催化剂来维持其运转。%n%n对于没有催化剂的配方，必须在GUI中右击维度收敛按钮来指定催化剂，否则将默认为粗制超维度催化剂。[/note]%n%n[note]写给好奇者的数学计算：%n%n为了弄清楚后台到底发生了什么，下面以一个例子来解释额外催化剂消耗值是如何计算的：%n%n所选的示例配方是使用平凡超维度催化剂的熔融中子素配方，以64安UMV（8,589,934,592 EU/t）运行。%n%n在不使用超频或DTPF催化剂减免的情况下。每次配方运行会使用14,753L平凡超维度催化剂和36,484,545,600 EU。有了催化剂减免，催化剂用量减半，即7,376.5L催化剂，取整后为7,376L。由于机器被供应了64安UMV，配方超频3次，即配方每次实际使用36,484,545,600*2^3=291,876,364,800 EU。%n%n知道了超频次数和配方的基础电压，就可以计算出配方每次在有无损超频和没有无损超频的情况下所需EU的差值，本例中有损超频造成的额外EU是291,876,364,800-36,484,545,600=255,391,819,200 EU。%n%n要得出所需的额外催化剂量，需要将这一额外的EU值除以对应催化剂（本例中为平凡超维度催化剂）的能量密度。%n%n商值等于255,391,819,200 EU/66,768,460 EU/L=3,825.037L，取整为配方每次额外需要3,825L平凡超维度催化剂。在最后一步中，该值需要乘以0.5,因为它会受到催化剂减免的影响。这意味着配方中额外添加的催化剂总量为3,825L*0.5=1,912.5L，取整为1,912L。%n%n用一个公式来概括：%n每个配方的额外催化剂数量=（B*（（2^x）-1））/2L%n其中：%nB是配方的基础EU消耗%nx是超频次数%nL是对应催化剂的EU/L[/note]
+betterquesting.quest.XoEzTtuPQjyeHTyqp9eY8Q.desc=在长时间运行你的DTPF[note]（8小时）[/note]之后，可以让多维空间完美对齐。%n%n凭借你新获得的技术，你现在可以完美同步地利用这些空间，让你的等离子锻炉以难以置信的速度运行。%n%n超维校准矩阵可以让DTPF以无损超频的方式运行。要做到这一点，你需要让DTPF达到最大催化剂减免状态，而额外的电力成本可以通过使用更多与配方所需相同的催化剂来抵消。%n%n总的来说，它的效率更高，而且完全值得。%n%n这个过程极其耗费催化剂。确保生产足够的催化剂来维持其运转。%n%n对于没有催化剂的配方，必须在GUI中右击维度收敛按钮来指定催化剂，否则将默认为粗制超维度催化剂。[/note]%n%n[note]写给好奇者的数学计算：%n%n为了弄清楚后台到底发生了什么，下面以一个例子来解释额外催化剂消耗值是如何计算的：%n%n所选的示例配方是使用平凡超维度催化剂的熔融中子素配方，以64安UMV（8,589,934,592 EU/t）运行。%n%n在不使用超频或DTPF催化剂减免的情况下。每次配方运行会使用14,753 L平凡超维度催化剂和36,484,545,600 EU。有了催化剂减免，催化剂用量减半，即7,376.5 L催化剂，取整后为7,376 L。由于机器被供应了64安UMV，配方超频3次，即配方每次实际使用36,484,545,600 * 2^3=291,876,364,800 EU。%n%n知道了超频次数和配方的基础电压，就可以计算出配方每次在有无损超频和没有无损超频的情况下所需EU的差值，本例中有损超频造成的额外EU是291,876,364,800 - 36,484,545,600=255,391,819,200 EU。%n%n要得出所需的额外催化剂量，需要将这一额外的EU值除以对应催化剂（本例中为平凡超维度催化剂）的能量密度。%n%n商值等于255,391,819,200 EU / 66,768,460 EU/L=3,825.037 L，取整为配方每次额外需要3,825 L平凡超维度催化剂。在最后一步中，该值需要乘以0.5,因为它会受到催化剂减免的影响。这意味着配方中额外添加的催化剂总量为3,825L * 0.5=1,912.5 L，取整为1,912 L。%n%n用一个公式来概括：%n每个配方的额外催化剂数量=（B*（（2^x）-1））/2L%n其中：%nB是配方的基础EU消耗%nx是超频次数%nL是对应催化剂的EU/L[/note]
 
 # Quest: T7: Perfect
 betterquesting.quest.bKW2YJfES6yvbes8JQRb0g.name=§c§l§nT7：完美
-betterquesting.quest.bKW2YJfES6yvbes8JQRb0g.desc=§6完美§r时空压缩场发生器允许最高§lT7§r级别的配方，每次成功运行产出§l1152L§r§5宇宙素§r。%n%n§6完美§r时间膨胀场发生器对和谐之眼的所有配方提供§298.4375%%§r时间减少，但减少§c55.5%%§r成功率。%n%n§6完美§r稳定力场发生器为和谐之眼提升§230%%§r成功率，但减少§c30%%§r产率并且增加§c10%%§r能量消耗。
+betterquesting.quest.bKW2YJfES6yvbes8JQRb0g.desc=§6完美§r时空压缩场发生器允许最高§lT7§r级别的配方，每次成功运行产出§l1152 L§r§5宇宙素§r。%n%n§6完美§r时间膨胀场发生器对和谐之眼的所有配方提供§298.4375%%§r时间减少，但减少§c55.5%%§r成功率。%n%n§6完美§r稳定力场发生器为和谐之眼提升§230%%§r成功率，但减少§c30%%§r产率并且增加§c10%%§r能量消耗。
 
 # Quest: Black Dwarf Matter
 betterquesting.quest.bPYTUdlkSCiRi0eDHHw7tw.name=§c§l§n黑矮星物质
@@ -4714,7 +4714,7 @@ betterquesting.quest.cEX6SRxLTnSHOyvKPkBybw.desc=突变活性焊料对于你的�
 
 # Quest: T2: Primitive
 betterquesting.quest.cO67NYK2QsyDlcvFGkk43A.name=§c§l§nT2：原始
-betterquesting.quest.cO67NYK2QsyDlcvFGkk43A.desc=§d原始§r时空压缩场发生器允许最高§lT2§r级别的配方，每次成功运行产出§l4608L§r白矮星物质。%n%n§d原始§r时间膨胀场发生器对和谐之眼的所有配方提供§250%%§r时间减少，但减少§c9.25%%§r成功率。%n%n§d原始§r稳定力场发生器为和谐之眼提升§25%%§r成功率，但减少§c5%%§r产率并且增加§c35%%§r能量消耗。
+betterquesting.quest.cO67NYK2QsyDlcvFGkk43A.desc=§d原始§r时空压缩场发生器允许最高§lT2§r级别的配方，每次成功运行产出§l4608 L§r白矮星物质。%n%n§d原始§r时间膨胀场发生器对和谐之眼的所有配方提供§250%%§r时间减少，但减少§c9.25%%§r成功率。%n%n§d原始§r稳定力场发生器为和谐之眼提升§25%%§r成功率，但减少§c5%%§r产率并且增加§c35%%§r能量消耗。
 
 # Quest: Stellar Catalyst
 betterquesting.quest.fj2VzJf2Rgev7uY-h3CkJQ.name=§c§l§n恒星催化剂
@@ -4722,7 +4722,7 @@ betterquesting.quest.fj2VzJf2Rgev7uY-h3CkJQ.desc=到目前为止，你改进超�
 
 # Quest: T9: Gallifreyan
 betterquesting.quest.g5CfYPLATaiRyVInsqn9_w.name=§c§l§nT9：伽里弗雷
-betterquesting.quest.g5CfYPLATaiRyVInsqn9_w.desc=§f§l伽里弗雷§r时空压缩场发生器允许最高§lT10§r级别的配方，每次成功运行产出§l18432L§r宇宙素。%n%n§f§l伽里弗雷§r时间膨胀场发生器对和谐之眼的所有配方提供§299.609375%%§r时间减少，但减少§c74%%§r成功率。%n%n§f§l伽里弗雷§r稳定力场发生器为和谐之眼提升§240%%§r成功率，但减少§c40%%§r产率。%n%n[note]如果你想运行T10和谐之眼的同时保持能量净产出，最佳配置是T9/T8/T9（即使用太初时间膨胀场发生器）。[/note]
+betterquesting.quest.g5CfYPLATaiRyVInsqn9_w.desc=§f§l伽里弗雷§r时空压缩场发生器允许最高§lT10§r级别的配方，每次成功运行产出§l18432 L§r宇宙素。%n%n§f§l伽里弗雷§r时间膨胀场发生器对和谐之眼的所有配方提供§299.609375%%§r时间减少，但减少§c74%%§r成功率。%n%n§f§l伽里弗雷§r稳定力场发生器为和谐之眼提升§240%%§r成功率，但减少§c40%%§r产率。%n%n[note]如果你想运行T10和谐之眼的同时保持能量净产出，最佳配置是T9/T8/T9（即使用太初时间膨胀场发生器）。[/note]
 
 # Quest: Saving on SpaceTime
 betterquesting.quest.hWXZi-whQfmgWO0EII7g2g.name=§c§l§n节省你的时空
@@ -4730,7 +4730,7 @@ betterquesting.quest.hWXZi-whQfmgWO0EII7g2g.desc=制造时空是一个相当大�
 
 # Quest: Subspace Cooling
 betterquesting.quest.hybMIjq9Q9mxxWKEE8gBWQ.name=§c§l§n亚空间冷却
-betterquesting.quest.hybMIjq9Q9mxxWKEE8gBWQ.desc=冷却异星金属锭是比熔炼它们更大的挑战。%n%n幸运的是，用新材料强化一些机械方块，可以允许你向其注入异星冷却剂，这些冷却剂可以捕捉微型时空裂缝中的极端热量，帮助你更快地冷却金属锭。%n%n通过亚空间冷却，你可以让巨型真空冷冻机实现无损超频……但需要付出一定的代价。%n%n第1级将以[warn]75L/s[/warn]的速度消耗液态无尽，支持1次无损超频。如果你有能力提供[warn]20L/s[/warn]的时空，可以直接跳到等级2，获得2次无损超频。%n%n[note]这个消耗是固定的，在运行每个配方时都保持不变。因此，在冷却金属锭时要有所选择。%n%n配方速度越快，性价比就越高，因此要找到自己的最佳平衡点。[/note]%n%n无尽冷却机械方块取代了防冻机械方块，因此你不必担心低温会损坏你的装置。
+betterquesting.quest.hybMIjq9Q9mxxWKEE8gBWQ.desc=冷却异星金属锭是比熔炼它们更大的挑战。%n%n幸运的是，用新材料强化一些机械方块，可以允许你向其注入异星冷却剂，这些冷却剂可以捕捉微型时空裂缝中的极端热量，帮助你更快地冷却金属锭。%n%n通过亚空间冷却，你可以让巨型真空冷冻机实现无损超频……但需要付出一定的代价。%n%n第1级将以[warn]75 L/s[/warn]的速度消耗液态无尽，支持1次无损超频。如果你有能力提供[warn]20 L/s[/warn]的时空，可以直接跳到等级2，获得2次无损超频。%n%n[note]这个消耗是固定的，在运行每个配方时都保持不变。因此，在冷却金属锭时要有所选择。%n%n配方速度越快，性价比就越高，因此要找到自己的最佳平衡点。[/note]%n%n无尽冷却机械方块取代了防冻机械方块，因此你不必担心低温会损坏你的装置。
 
 # Quest: Tier 12 (UMV)
 betterquesting.quest.jlXvqqgIQ_Crha2tW0gEQg.name=§c§l§n第12阶段（UMV）
@@ -4750,7 +4750,7 @@ betterquesting.quest.lBuQcNYjQ8-YsMFqW6U1tQ.desc=无线算力与无线数据类�
 
 # Quest: T8: Tipler
 betterquesting.quest.lU1caedNR6G6fdJqbivacw.name=§c§l§nT8：太初
-betterquesting.quest.lU1caedNR6G6fdJqbivacw.desc=§4太初§r时空压缩场发生器允许最高§lT8§r级别的配方，每次成功运行产出§l4608L§r宇宙素。%n%n§4太初§r时间膨胀场发生器对和谐之眼的所有配方提供§299.21875%%§r时间减少，但减少§c64.75%%§r成功率。%n%n§4太初§r稳定力场发生器为和谐之眼提升§235%%§r成功率，但减少§c35%%§r产率并且增加§c5%%§r能量消耗。
+betterquesting.quest.lU1caedNR6G6fdJqbivacw.desc=§4太初§r时空压缩场发生器允许最高§lT8§r级别的配方，每次成功运行产出§l4608 L§r宇宙素。%n%n§4太初§r时间膨胀场发生器对和谐之眼的所有配方提供§299.21875%%§r时间减少，但减少§c64.75%%§r成功率。%n%n§4太初§r稳定力场发生器为和谐之眼提升§235%%§r成功率，但减少§c35%%§r产率并且增加§c5%%§r能量消耗。
 
 # Quest: Shirabon
 betterquesting.quest.o8_pX-OSRJKBGzDsGujvNw.name=§c§l§n调律源金
@@ -4782,11 +4782,11 @@ betterquesting.quest.v5GltE2BTW-Me_rEqy5uFg.desc=从现在开始，你将被极�
 
 # Quest: T5: Superb
 betterquesting.quest.va9yzhTSSUWxgareXVIaXQ.name=§c§l§nT5：卓越
-betterquesting.quest.va9yzhTSSUWxgareXVIaXQ.desc=§a卓越§r时空压缩场发生器允许最高§lT5§r级别的配方，每次成功运行产出§l4608L§r黑矮星物质。%n%n§a卓越§r时间膨胀场发生器对和谐之眼的所有配方提供§293.75%%§r时间减少，但减少§c37%%§r成功率。%n%n§a卓越§r稳定力场发生器为和谐之眼提升§220%%§r成功率，但减少§c20%%§r产率并且增加§c20%%§r能量消耗。
+betterquesting.quest.va9yzhTSSUWxgareXVIaXQ.desc=§a卓越§r时空压缩场发生器允许最高§lT5§r级别的配方，每次成功运行产出§l4608 L§r黑矮星物质。%n%n§a卓越§r时间膨胀场发生器对和谐之眼的所有配方提供§293.75%%§r时间减少，但减少§c37%%§r成功率。%n%n§a卓越§r稳定力场发生器为和谐之眼提升§220%%§r成功率，但减少§c20%%§r产率并且增加§c20%%§r能量消耗。
 
 # Quest: Eternity
 betterquesting.quest.wGq5FvuuROyyMPbT_SkMYg.name=§c§l§n永恒
-betterquesting.quest.wGq5FvuuROyyMPbT_SkMYg.desc=请务必考虑使用它来改进磁流体约束恒星物质的生产。你还需要它来制造蓝框熔岩部件。%n%n这个生产循环的敲门砖是随机产生且昂贵的。为了一个催化剂和头5次摇奖机会，你总共需要20,736L宇宙素。%n%n量子场重组仪的配方每次尝试有25%%的概率生产永恒。你也许应该用等离子体来开启量子场重组仪的聚焦模式，并聚焦生产永恒。%n%n[note]你知道量子场重组仪有流体模式吗？它可以用来提取熔融调律源金。只要用§a螺丝刀§r右击控制器就可以了.[/note]%n%n[note]用永恒块建造一个完整的信标可能有点奢侈，你觉得呢?[/note]
+betterquesting.quest.wGq5FvuuROyyMPbT_SkMYg.desc=请务必考虑使用它来改进磁流体约束恒星物质的生产。你还需要它来制造蓝框熔岩部件。%n%n这个生产循环的敲门砖是随机产生且昂贵的。为了一个催化剂和头5次摇奖机会，你总共需要20,736 L宇宙素。%n%n量子场重组仪的配方每次尝试有25%%的概率生产永恒。你也许应该用等离子体来开启量子场重组仪的聚焦模式，并聚焦生产永恒。%n%n[note]你知道量子场重组仪有流体模式吗？它可以用来提取熔融调律源金。只要用§a螺丝刀§r右击控制器就可以了.[/note]%n%n[note]用永恒块建造一个完整的信标可能有点奢侈，你觉得呢?[/note]
 
 
 ## Quest Line: Endgame Goals
@@ -5177,7 +5177,7 @@ betterquesting.quest.82cQe4FcTTS5D8SuprUeaw.desc=你今天吃蔬菜了吗？我�
 
 # Quest: Seed Generator
 betterquesting.quest.8VW6FtZZRf6SAviHhNftWg.name=种子制造机
-betterquesting.quest.8VW6FtZZRf6SAviHhNftWg.desc=种子制造机是一种能克隆§o大多数§r现存种子的单方块机器（除了一些稀少的例外）。%n%n要克隆一颗种子，你需要提供以下材料：%n- 每点属性点36L§2富集肥料§r；所以一颗31/31/31的种子需要略低于3.4kL每颗的§2富集肥料§r。%n- 某些作物会需要额外的催化剂物品，取决于种子所生产的材料。%n%n种子制造机也有NEI配方页，所以请随意查阅。%n%n种子制造机的流体储存量§o显著低于§r大部分机器，[note]你会需要至少§5HV§r等级的机器来复制满属性的作物。[/note]%n%n§o此任务只需要其中一台机器。
+betterquesting.quest.8VW6FtZZRf6SAviHhNftWg.desc=种子制造机是一种能克隆§o大多数§r现存种子的单方块机器（除了一些稀少的例外）。%n%n要克隆一颗种子，你需要提供以下材料：%n- 每点属性点36 L§2富集肥料§r；所以一颗31/31/31的种子需要略低于3.4 kL每颗的§2富集肥料§r。%n- 某些作物会需要额外的催化剂物品，取决于种子所生产的材料。%n%n种子制造机也有NEI配方页，所以请随意查阅。%n%n种子制造机的流体储存量§o显著低于§r大部分机器，[note]你会需要至少§5HV§r等级的机器来复制满属性的作物。[/note]%n%n§o此任务只需要其中一台机器。
 
 # Quest: Not The Pipes
 betterquesting.quest.8XwasO5LQDW-ynx3pu2Zeg.name=没让你做管道
@@ -5485,7 +5485,7 @@ betterquesting.quest.SeFoun3ZTYuJ16YNy-Bq3g.desc=杂草是一种持续的威胁�
 
 # Quest: Breeding With Technology
 betterquesting.quest.Sel7hC1hT9ij2KcPa2g5ow.name=以科技培育
-betterquesting.quest.Sel7hC1hT9ij2KcPa2g5ow.desc=作物培育机是一种单方块机器，能让你确定性地培育出新作物。它会消耗亲本种子和一些§2富集肥料§r。对于材料类作物，还需消耗一个催化剂物品。%n%n培育机产出的后代作物属性为所消耗种子属性的平均值（向下取整）。[note]用两个或更多满属性作物进行培育，必定得到满属性后代。[/note]%n%n§2富集肥料§r的消耗为：每个后代作物等级144L，每点后代作物属性72L。因此，培育一个31/31/31属性的5级作物需要大约7.4KL。%n%n部分作物需要达到最低机器等级才能培育：%n- 铱叶草、锇叶草和星际之草都是§5IV§r配方%n- 钛叶草是§5EV§r%n- 铝土草是§5MV§r%n- 培育31/31/31作物需要§5HV§r机器%n%n[note]成功率从40%%起步，在§5LV§r之上每高一个电压等级便提升10%%，也就是在§5ZPM§r时必定成功。培育失败会销毁所用的亲本种子。[/note]%n%n最后提一句：当两种作物的培育需求相同时（例如泪之语和恶魔之矿），务必按正确的顺序放入种子，以免触发那个所需亲本更少的变异。%n%n§r§o你只需要一台这样的机器来完成该任务。
+betterquesting.quest.Sel7hC1hT9ij2KcPa2g5ow.desc=作物培育机是一种单方块机器，能让你确定性地培育出新作物。它会消耗亲本种子和一些§2富集肥料§r。对于材料类作物，还需消耗一个催化剂物品。%n%n培育机产出的后代作物属性为所消耗种子属性的平均值（向下取整）。[note]用两个或更多满属性作物进行培育，必定得到满属性后代。[/note]%n%n§2富集肥料§r的消耗为：每个后代作物等级144 L，每点后代作物属性72 L。因此，培育一个31/31/31属性的5级作物需要大约7.4 kL。%n%n部分作物需要达到最低机器等级才能培育：%n- 铱叶草、锇叶草和星际之草都是§5IV§r配方%n- 钛叶草是§5EV§r%n- 铝土草是§5MV§r%n- 培育31/31/31作物需要§5HV§r机器%n%n[note]成功率从40%%起步，在§5LV§r之上每高一个电压等级便提升10%%，也就是在§5ZPM§r时必定成功。培育失败会销毁所用的亲本种子。[/note]%n%n最后提一句：当两种作物的培育需求相同时（例如泪之语和恶魔之矿），务必按正确的顺序放入种子，以免触发那个所需亲本更少的变异。%n%n§r§o你只需要一台这样的机器来完成该任务。
 
 # Quest: Jungle Bonsai
 betterquesting.quest.SkvqyNIlQDmTBfLCsmDepQ.name=盆栽丛林树
@@ -5609,7 +5609,7 @@ betterquesting.quest.gukFWnMtTme0mcEh1VjuOw.desc=空间之花可用于合成或4
 
 # Quest: Gene Extractor
 betterquesting.quest.ho__TwPPRhyUmCbuUGHlkg.name=基因提取器
-betterquesting.quest.ho__TwPPRhyUmCbuUGHlkg.desc=作物基因提取器和作物合成器可以在§5EV§r阶段制造，并且允许你使用UU物质和一些数据球来创造新的种子。%n%n§l作物基因提取器§r%n§n作物基因提取器§r用于从作物中提取“基因”。你可以通过编程电路控制从作物中提取哪一种基因：%n1. 物种%n2. 生长速度%n3. 产量%n4. 抗性%n%n提取基因一般需要150s基础配方时长（除了物种基因，需要300s基础时长）%n%n§l作物合成器§r§r%n§n作物合成器§r用于从提取的基因出发，使用一定量UU物质来创造新的种子。%n%nUU物质消耗取决于所合成的种子的等级和属性：%n - 750L 每级作物等级%n - 100L 每点属性%n%n[note]作物合成器是获得和复制满属性元始浆果种子的唯一方法。[/note]
+betterquesting.quest.ho__TwPPRhyUmCbuUGHlkg.desc=作物基因提取器和作物合成器可以在§5EV§r阶段制造，并且允许你使用UU物质和一些数据球来创造新的种子。%n%n§l作物基因提取器§r%n§n作物基因提取器§r用于从作物中提取“基因”。你可以通过编程电路控制从作物中提取哪一种基因：%n1. 物种%n2. 生长速度%n3. 产量%n4. 抗性%n%n提取基因一般需要150s基础配方时长（除了物种基因，需要300s基础时长）%n%n§l作物合成器§r§r%n§n作物合成器§r用于从提取的基因出发，使用一定量UU物质来创造新的种子。%n%nUU物质消耗取决于所合成的种子的等级和属性：%n - 750 L 每级作物等级%n - 100 L 每点属性%n%n[note]作物合成器是获得和复制满属性元始浆果种子的唯一方法。[/note]
 
 # Quest: Netherrack Lilies
 betterquesting.quest.i0bdslLETVmLNrV1ZeCpRg.name=下界岩莲
@@ -6869,7 +6869,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAI0A.desc=巴西栗无法带给你太多�
 
 # Quest: Coconut
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI0Q.name=椰子树
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI0Q.desc=椰子树是种子油之王-每个坚果产出300L。用巴西栗和巴尔杉木杂交培育而来。%n%n§e椰子和种子油Get！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI0Q.desc=椰子树是种子油之王-每个坚果产出300 L。用巴西栗和巴尔杉木杂交培育而来。%n%n§e椰子和种子油Get！
 
 # Quest: Industrial Grafter
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI1w.name=工业剪枝器
@@ -7046,7 +7046,7 @@ betterquesting.quest.9Pc7p99ASnybsIbWmmg0LQ.desc=最后，要实际获得一些I
 
 # Quest: Multiblock Tanks... Railcraft Tanks
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAALQ.name=§6§l多方块储罐...RC蓄水器
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAALQ.desc=576桶的容量，这应该够你储存你截至目前为止所获得的杂酚油了吧！ 如果不够的话，你可以让这个蓄水器更大！最小的蓄水器大小是3x4x3，而最大的则是9x8x9(x,y,z)（x和z必须是相同的奇数）。%n%n如果你把阀门放在蓄水器底部的话，只需要连接一根流体管道就可以自动输出蓄水器里面的液体，不需要任何泵。输出速率为1000L/t，是GT电动泵(HV)的两倍。你可以使用BC的颜料刷和GT的喷漆罐来给蓄水器上色。%n%n如果稍后阶段你还在用RC蓄水器，可以使用电动泵等方式通过阀门主动抽取蓄水器内部的流体，抽取速率无上限。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAALQ.desc=576桶的容量，这应该够你储存你截至目前为止所获得的杂酚油了吧！ 如果不够的话，你可以让这个蓄水器更大！最小的蓄水器大小是3x4x3，而最大的则是9x8x9(x,y,z)（x和z必须是相同的奇数）。%n%n如果你把阀门放在蓄水器底部的话，只需要连接一根流体管道就可以自动输出蓄水器里面的液体，不需要任何泵。输出速率为1000 L/t，是GT电动泵(HV)的两倍。你可以使用BC的颜料刷和GT的喷漆罐来给蓄水器上色。%n%n如果稍后阶段你还在用RC蓄水器，可以使用电动泵等方式通过阀门主动抽取蓄水器内部的流体，抽取速率无上限。
 
 # Quest: You Are Now Prepared, Hopefully!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAASg.name=§6§l希望你已经准备好了！
@@ -7106,7 +7106,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAB3Q.desc=现在这种线圈是可选的�
 
 # Quest: An Industrial Mobfarm
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABdQ.name=§6§l工业化怪物农场
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABdQ.desc=§6§l工业屠宰场§r是最新的，并且可能是§l最好的§r刷怪笼+怪物磨床。有了它，你不仅可以在不影响§lTPS§r的情况下获取掉落物，而且§l极其§r高效，颇具风度。%n%n当然了，这也取决于你的剑；它的伤害、抢夺和耐久是仅有的与机器效率有关的属性。§3（不过也可以不用武器，毕竟机器内部还有锥刺！）§r%n%n在允许的情况下，偶尔会生成精英怪，这将消耗§2§l8倍§r的电力，记住这点！%n%n如果你正在使用血魔法的“§c§l苦难之井§r”仪式为你的祭坛提供lp，可以将这个多方块结构与仪式连接，它会自动“生成”并“杀死”怪物，获取生命源质，这样你就不需要含有真正的刷怪笼的装置了！%n%n§l注：§r%n每轮运行将会生产§2§l120L§r液态经验。%n如果多方块结构的动画出现了什么问题，可以使用§5电烙铁§r右键主机以关闭动画。%n阅读它的tooltip！它有一些独特的改善游戏体验的设置，你可能会用到。%n%n[warn]对多方块中的锥刺附魔不会影响机器的效率。[/warn]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABdQ.desc=§6§l工业屠宰场§r是最新的，并且可能是§l最好的§r刷怪笼+怪物磨床。有了它，你不仅可以在不影响§lTPS§r的情况下获取掉落物，而且§l极其§r高效，颇具风度。%n%n当然了，这也取决于你的剑；它的伤害、抢夺和耐久是仅有的与机器效率有关的属性。§3（不过也可以不用武器，毕竟机器内部还有锥刺！）§r%n%n在允许的情况下，偶尔会生成精英怪，这将消耗§2§l8倍§r的电力，记住这点！%n%n如果你正在使用血魔法的“§c§l苦难之井§r”仪式为你的祭坛提供lp，可以将这个多方块结构与仪式连接，它会自动“生成”并“杀死”怪物，获取生命源质，这样你就不需要含有真正的刷怪笼的装置了！%n%n§l注：§r%n每轮运行将会生产§2§l120 L§r液态经验。%n如果多方块结构的动画出现了什么问题，可以使用§5电烙铁§r右键主机以关闭动画。%n阅读它的tooltip！它有一些独特的改善游戏体验的设置，你可能会用到。%n%n[warn]对多方块中的锥刺附魔不会影响机器的效率。[/warn]
 
 # Quest: Powderbarrels
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC-Q.name=§6§l火药桶
@@ -7162,7 +7162,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAC_g.desc=在裂化石油馏分——例�
 
 # Quest: Automation, Tier 1
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACtw.name=§6§l自动化 T1
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACtw.desc=你正计划着制作许多通透玻璃，所以希望将冶炼炉自动化吗？%n%n没问题，制作一个大型青铜流体管道，将之放在浇注口下。记得用扳手将管道与浇筑口连接起来。现在那些熔融液体将在管道中流动。在管道下你必须放置铸造盆或浇铸台。%n%n在下方放置漏斗及箱子，将有助于自动输出成品。%n%n注意： 打开后立刻关闭，浇筑口每次将会精确地输出144L流体。这一点稍后会用到……
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACtw.desc=你正计划着制作许多通透玻璃，所以希望将冶炼炉自动化吗？%n%n没问题，制作一个大型青铜流体管道，将之放在浇注口下。记得用扳手将管道与浇筑口连接起来。现在那些熔融液体将在管道中流动。在管道下你必须放置铸造盆或浇铸台。%n%n在下方放置漏斗及箱子，将有助于自动输出成品。%n%n注意： 打开后立刻关闭，浇筑口每次将会精确地输出144 L流体。这一点稍后会用到……
 
 # Quest: Automation, Tier 2
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACuA.name=§6§l自动化 T2
@@ -7186,7 +7186,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADDQ.desc=这是获取木炭、杂酚油�
 
 # Quest: It's Time to Get More Steam
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADEA.name=§6§l该制造更多蒸汽了
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADEA.desc=在你有能力储存大量的能源后，寻找生产大量能源方法的必要性就开始显现出来了。你需要一台大型青铜锅炉。但为了制造这个锅炉，你需要像山一样多的青铜。这个锅炉每tick能产生800L的蒸汽，这足以供应10台基础蒸汽轮机运作了。%n%n大型锅炉既可以用水也可以用蒸馏水。每产生160L蒸汽，会消耗1L水。%n%n大型青铜锅炉的整体尺寸为3x6x3，内部三格为青铜管道方块。最下层需要包含1个输入仓、1个输出仓、5个燃烧室、1个消声仓和1个维护仓，不能含有镀铜砖块。%n%n§c警告： 不同于其他锅炉，大型锅炉在运行时必须全程保持有水。运行中任意时刻缺水，都会导致爆炸。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADEA.desc=在你有能力储存大量的能源后，寻找生产大量能源方法的必要性就开始显现出来了。你需要一台大型青铜锅炉。但为了制造这个锅炉，你需要像山一样多的青铜。这个锅炉每tick能产生800 L的蒸汽，这足以供应10台基础蒸汽轮机运作了。%n%n大型锅炉既可以用水也可以用蒸馏水。每产生160 L蒸汽，会消耗1 L水。%n%n大型青铜锅炉的整体尺寸为3x6x3，内部三格为青铜管道方块。最下层需要包含1个输入仓、1个输出仓、5个燃烧室、1个消声仓和1个维护仓，不能含有镀铜砖块。%n%n§c警告： 不同于其他锅炉，大型锅炉在运行时必须全程保持有水。运行中任意时刻缺水，都会导致爆炸。
 
 # Quest: Steam is Never Enough
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADEg.name=§6§l蒸汽永远不够
@@ -7450,7 +7450,7 @@ betterquesting.quest.isBmh7T0Sr63O2m5N4pCIQ.desc=既然你已经达到了ZPM，�
 
 # Quest: Digging Deep for Water
 betterquesting.quest.jreOZVXRQa2sGXViV7-3Gg.name=§6§l深层取水
-betterquesting.quest.jreOZVXRQa2sGXViV7-3Gg.desc=集水器不够用了吗？你是否在干燥的生物群系中建立了基地，急需更多的水？不用担心，蒸汽水泵可以解决你的问题！只要用蒸汽喂饱这个多方块结构（1500L/s），它就能产生大量的水。%n%n类似于其他蒸汽多方块结构，你可以用钢框架替换青铜框架来升级它。这将使水的产量翻倍，还不会增加额外的蒸汽消耗。%n%n§4然而，请记住这一点它依然依赖于你所在生物群系的湿度。§r%n%n§9提示：你可以在下界找到贫瘠铅矿石，或者足够幸运的话，在地牢的最底层找到铅锭！§r%n%n[note]注：可选任务目标的材料数量包括了控制器的消耗。[/note]
+betterquesting.quest.jreOZVXRQa2sGXViV7-3Gg.desc=集水器不够用了吗？你是否在干燥的生物群系中建立了基地，急需更多的水？不用担心，蒸汽水泵可以解决你的问题！只要用蒸汽喂饱这个多方块结构（1500 L/s），它就能产生大量的水。%n%n类似于其他蒸汽多方块结构，你可以用钢框架替换青铜框架来升级它。这将使水的产量翻倍，还不会增加额外的蒸汽消耗。%n%n§4然而，请记住这一点它依然依赖于你所在生物群系的湿度。§r%n%n§9提示：你可以在下界找到贫瘠铅矿石，或者足够幸运的话，在地牢的最底层找到铅锭！§r%n%n[note]注：可选任务目标的材料数量包括了控制器的消耗。[/note]
 
 # Quest: UMV Glass
 betterquesting.quest.m5N5Q9QEREyzF1B4eObk0Q.name=§c§l§nUMV玻璃
@@ -7591,7 +7591,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAH8g.desc=需要大量的氧和氢？或�
 
 # Quest: Frozen Stiff
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAH8w.name=§9§l冻僵了……
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAH8w.desc=凛冰冷冻机是§5§l真空冷冻机§r的直接升级版。它提供§6§l16§r并行，§2§l3倍§r运行速度，以及§3§l10%%§rEU减免。%n%n和炽焱高炉类似，它也有运行开销。它在处理配方时每秒消耗§c§l10L§r极寒之凛冰。它必须由凛冰输入仓供应极寒之凛冰。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAH8w.desc=凛冰冷冻机是§5§l真空冷冻机§r的直接升级版。它提供§6§l16§r并行，§2§l3倍§r运行速度，以及§3§l10%%§r EU减免。%n%n和炽焱高炉类似，它也有运行开销。它在处理配方时每秒消耗§c§l10 L§r极寒之凛冰。它必须由凛冰输入仓供应极寒之凛冰。
 
 # Quest: Hephaestus' EBF
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAH9A.name=§9§l赫菲斯托斯的电动高炉
@@ -7611,11 +7611,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAH9w.desc=§5§l亚马逊仓库§r是满�
 
 # Quest: Mega is Betta
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAH_A.name=§b§l越大越好
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAH_A.desc=对于一个需要烧制§l荒唐§r数量材料的人来说，§5§l放热壁炉§r是完美的。  这个机器怪兽可以同时处理§6§l256§r个配方。%n%n如果能够预热完全，这台多方块能运行§6§l2倍§r的并行（虽然会需要大概30分钟）。你可以为其提供§c§l250L/s§r的烈焰之炽焱来加速这个过程§2§l6倍§r。%n%n玻璃等级限制了这台机器的最高能源仓等级。你甚至可以使用TecTech的多A能源仓！ 但如果你想要使用激光仓，你需要至少§2§nUV§r等级的玻璃。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAH_A.desc=对于一个需要烧制§l荒唐§r数量材料的人来说，§5§l放热壁炉§r是完美的。  这个机器怪兽可以同时处理§6§l256§r个配方。%n%n如果能够预热完全，这台多方块能运行§6§l2倍§r的并行（虽然会需要大概30分钟）。你可以为其提供§c§l250 L/s§r的烈焰之炽焱来加速这个过程§2§l6倍§r。%n%n玻璃等级限制了这台机器的最高能源仓等级。你甚至可以使用TecTech的多A能源仓！ 但如果你想要使用激光仓，你需要至少§2§nUV§r等级的玻璃。
 
 # Quest: Frostbite!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAH_Q.name=§b§l冻伤！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAH_Q.desc=§5§l吸热冰箱§r最大并行是§6§l256§r！你也可以为其提供§9§l250L/s§r的极寒之凛冰来获得§2§l5倍§r速度增益。%n%n[note]之后，你可以将其升级到T2等级。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAH_Q.desc=§5§l吸热冰箱§r最大并行是§6§l256§r！你也可以为其提供§9§l250 L/s§r的极寒之凛冰来获得§2§l5倍§r速度增益。%n%n[note]之后，你可以将其升级到T2等级。[/note]
 
 # Quest: Empty The Oceans
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIBQ.name=§9§l把海洋捞空
@@ -7920,7 +7920,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHTg.desc=MV内燃发电机燃烧轻燃�
 
 # Quest: Fluid Regulator
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHZQ.name=§6§l流体校准器
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHZQ.desc=涡轮需要精确控制流量，否则它们会[warn]爆炸[/warn]。将流体校准器贴在连接到输入仓的管道上来控制进入涡轮的流量。想要提高流量，对准流体校准器的右侧，然后：%n%n1L-空手右键%n16L-手持螺丝刀右键%n256L-手持螺丝刀，Shift+右键%n%n想要降低流量，对准流体校准器的左侧，其余操作一致。[note]按住Shift，空手右键校准器可以打开GUI，进行更精确的设置。[/note]%n%n选定燃料后，请使用下面的GTNH发电计算器来计算需要设置的流量。在GTNH，这些数学计算就交给我们吧！至少在这个任务。%n%n[url]https://docs.google.com/spreadsheets/d/1FTFdfmY_UWbTbFOyNzARKeI90pbHvPBH6M3JHJmaC-E/edit?usp=dsharing[/url]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHZQ.desc=涡轮需要精确控制流量，否则它们会[warn]爆炸[/warn]。将流体校准器贴在连接到输入仓的管道上来控制进入涡轮的流量。想要提高流量，对准流体校准器的右侧，然后：%n%n1 L-空手右键%n16 L-手持螺丝刀右键%n256 L-手持螺丝刀，Shift+右键%n%n想要降低流量，对准流体校准器的左侧，其余操作一致。[note]按住Shift，空手右键校准器可以打开GUI，进行更精确的设置。[/note]%n%n选定燃料后，请使用下面的GTNH发电计算器来计算需要设置的流量。在GTNH，这些数学计算就交给我们吧！至少在这个任务。%n%n[url]https://docs.google.com/spreadsheets/d/1FTFdfmY_UWbTbFOyNzARKeI90pbHvPBH6M3JHJmaC-E/edit?usp=dsharing[/url]
 
 # Quest: Gas Turbine
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHZg.name=§8§l大型燃气涡轮
@@ -7936,7 +7936,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHaQ.desc=它们同样意义不大，我�
 
 # Quest: Large Heat Exchanger - Fermat's Last
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHcQ.name=§8§l大型热交换机-“费马大定理”
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHcQ.desc=大型热交换机是一种产能多方块机器，可以接受非直接的燃料，输出的也不是EU。那是它是用来做什么的呢？ §7烧开水！§r%n%n实际上，它是一种蒸汽锅炉，使用某些流体替代了固体燃料，不过机制更加复杂。它的三种主要“燃料”是熔岩，热冷却液和太阳能盐（热），其中太阳能盐（热）最强，但获取也最困难。 通过永燃之瓮或无数其他选择都可以轻易实现熔岩自动化，热冷却液通常出产于流体核反应堆，而太阳能盐（热）则在太阳能塔中生产。%n%n使用熔岩时，大型热交换机§d每1L熔岩输出160L蒸汽，输入熔岩速度最高为1000L/s§r（也就是100%%涡轮效率下§a4000 EU/t§r）。使用冷却液时，大型热交换机§d每1L热冷却液输出400L蒸汽，输入热冷却液速度最高为800L/s§r（也就是100%%涡轮效率下§a8000 EU/t§r）。使用太阳能盐（热）时，大型热交换机§d每1L太阳能盐（热）输出2000L蒸汽，输入太阳能盐（热）速度最高为160L/s§r（也就是100%%涡轮效率下§a8000 EU/t§r）。%n%n§c当你超出此输入速度时，输出变为过热蒸汽，需要通过高压蒸汽涡轮才能变回普通蒸汽。§r这时的最大输入速度为之前的两倍，转换率变为§d熔岩1:80§r，§d热冷却液1:200§r，而§d太阳能盐（热）1:1000§r，同时100%%涡轮效率下能量输出为熔岩的§a12000 EU/t§r，热冷却液的§a24000 EU/t§r以及太阳能盐（热）的§a24000 EU/t§r。%n%n§6§l非常强大，但也很复杂，需要大型蒸汽涡轮！§r%n%n想要获知更多信息，请到[url]https://wiki.gtnewhorizons.com/wiki/Large_Heat_Exchanger[/url]阅读其机制，或去到[url]https://wiki.gtnewhorizons.com/wiki/Fluid_Reactor[/url]，学习如何使用流体反应堆。%n%n[note]中文wiki 大型热交换机：  §1§n[url]https://gtnh.huijiwiki.com/p/959[/url]§r[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHcQ.desc=大型热交换机是一种产能多方块机器，可以接受非直接的燃料，输出的也不是EU。那是它是用来做什么的呢？ §7烧开水！§r%n%n实际上，它是一种蒸汽锅炉，使用某些流体替代了固体燃料，不过机制更加复杂。它的三种主要“燃料”是熔岩，热冷却液和太阳能盐（热），其中太阳能盐（热）最强，但获取也最困难。 通过永燃之瓮或无数其他选择都可以轻易实现熔岩自动化，热冷却液通常出产于流体核反应堆，而太阳能盐（热）则在太阳能塔中生产。%n%n使用熔岩时，大型热交换机§d每1 L熔岩输出160 L蒸汽，输入熔岩速度最高为1000 L/s§r（也就是100%%涡轮效率下§a4000 EU/t§r）。使用冷却液时，大型热交换机§d每1 L热冷却液输出400 L蒸汽，输入热冷却液速度最高为800 L/s§r（也就是100%%涡轮效率下§a8000 EU/t§r）。使用太阳能盐（热）时，大型热交换机§d每1 L太阳能盐（热）输出2000 L蒸汽，输入太阳能盐（热）速度最高为160 L/s§r（也就是100%%涡轮效率下§a8000 EU/t§r）。%n%n§c当你超出此输入速度时，输出变为过热蒸汽，需要通过高压蒸汽涡轮才能变回普通蒸汽。§r这时的最大输入速度为之前的两倍，转换率变为§d熔岩1:80§r，§d热冷却液1:200§r，而§d太阳能盐（热）1:1000§r，同时100%%涡轮效率下能量输出为熔岩的§a12000 EU/t§r，热冷却液的§a24000 EU/t§r以及太阳能盐（热）的§a24000 EU/t§r。%n%n§6§l非常强大，但也很复杂，需要大型蒸汽涡轮！§r%n%n想要获知更多信息，请到[url]https://wiki.gtnewhorizons.com/wiki/Large_Heat_Exchanger[/url]阅读其机制，或去到[url]https://wiki.gtnewhorizons.com/wiki/Fluid_Reactor[/url]，学习如何使用流体反应堆。%n%n[note]中文wiki 大型热交换机：  §1§n[url]https://gtnh.huijiwiki.com/p/959[/url]§r[/note]
 
 # Quest: Rocket Engine EV
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI9g.name=§8§l火箭引擎（EV）
@@ -8184,7 +8184,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALDQ.desc=流体反应堆，还有冰箱�
 
 # Quest: Large Naquadah Reactor
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALhA.name=§b§l大型硅岩反应堆
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALhA.desc=这是硅岩反应堆的多方块版本，与单方块版本的工作原理差异很大。%n%n它需要的是流体态的硅岩燃料或激发态的核燃料，而输出的是枯竭的燃料。你可以在NEI查到流体燃料的详细数据。%n%n大型硅岩反应堆运行时每秒消耗2400L液态空气，如果没有，就会持续消耗燃料但不产出能量。%n%n输入冷却液可以提升效率。%nIC2冷却液：1.05x%n超级冷却液：1.5x%n极寒之凛冰：2.75x%n富快子时间流体：5.00x%n%n输入激发流体可以提高输出功率。%n熔融铯：2x%n熔融铀-235：3x%n熔融硅岩：4x%n熔融原子分离催化剂：16x%n扩大化空间流体：64x%n请注意：与冷却液直接提升输出不同，激发流体提高功率的同时会相应地消耗更多的燃料。激发流体更像是给反应堆加了“并行”。%n%n大型硅岩反应堆同样支持§9Tec§1Tech§r多A动力仓和激光仓。%n%n[note]注：在使用最好的冷却液，激发流体和燃料时，这台发电机的发电量会达到6640亿EU/t。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALhA.desc=这是硅岩反应堆的多方块版本，与单方块版本的工作原理差异很大。%n%n它需要的是流体态的硅岩燃料或激发态的核燃料，而输出的是枯竭的燃料。你可以在NEI查到流体燃料的详细数据。%n%n大型硅岩反应堆运行时每秒消耗2400 L液态空气，如果没有，就会持续消耗燃料但不产出能量。%n%n输入冷却液可以提升效率。%nIC2冷却液：1.05x%n超级冷却液：1.5x%n极寒之凛冰：2.75x%n富快子时间流体：5.00x%n%n输入激发流体可以提高输出功率。%n熔融铯：2x%n熔融铀-235：3x%n熔融硅岩：4x%n熔融原子分离催化剂：16x%n扩大化空间流体：64x%n请注意：与冷却液直接提升输出不同，激发流体提高功率的同时会相应地消耗更多的燃料。激发流体更像是给反应堆加了“并行”。%n%n大型硅岩反应堆同样支持§9Tec§1Tech§r多A动力仓和激光仓。%n%n[note]注：在使用最好的冷却液，激发流体和燃料时，这台发电机的发电量会达到6640亿EU/t。[/note]
 
 # Quest: Nuclear Based Fuel (Th)
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALjA.name=钍基流体燃料
@@ -8240,7 +8240,7 @@ betterquesting.quest.D0JaazeIQ8qctaMx9xTqEw.desc=在这部分，你可以在发�
 
 # Quest: Runite Plasma - The Mk2 Conclusion
 betterquesting.quest.DPl-UUZfTAa-ezdD_m8Huw.name=虚恩等离子体 - MK-II之末
-betterquesting.quest.DPl-UUZfTAa-ezdD_m8Huw.desc=要完成这条聚变产线，你需要用一种特殊的材料，也是GT++的材料：泰坦精钢，来激发你的星体钛等离子体。泰坦精钢可是耗电大头，这也是为什么只需要2L这么低的输入量，你也不得不将一台冶炼泰坦精钢的合金高炉贡献给一台聚变虚恩等离子体的MK2反应堆。如果你想扩大这条产线的规模，最佳方案就是建造一台巨型合金高炉，并利用电动高炉的线圈来节省一些电力消耗，进而提高发电产线效率。%n%n虚恩等离子体有着350M的热值，也就可以很好地运行在三元金属巨型涡轮而没有惩罚，但锡等离子体由于其热值不及虚恩等离子体的一半，在相同的涡轮配置下会有74.5%%的惩罚。如果你想大规模扩大等离子发电量，可以选择MK2聚变产线，但MK3聚变产线可能是个更好的选择。%n%n0.144:1的反应堆比例也同样适用于这步。
+betterquesting.quest.DPl-UUZfTAa-ezdD_m8Huw.desc=要完成这条聚变产线，你需要用一种特殊的材料，也是GT++的材料：泰坦精钢，来激发你的星体钛等离子体。泰坦精钢可是耗电大头，这也是为什么只需要2 L这么低的输入量，你也不得不将一台冶炼泰坦精钢的合金高炉贡献给一台聚变虚恩等离子体的MK2反应堆。如果你想扩大这条产线的规模，最佳方案就是建造一台巨型合金高炉，并利用电动高炉的线圈来节省一些电力消耗，进而提高发电产线效率。%n%n虚恩等离子体有着350M的热值，也就可以很好地运行在三元金属巨型涡轮而没有惩罚，但锡等离子体由于其热值不及虚恩等离子体的一半，在相同的涡轮配置下会有74.5%%的惩罚。如果你想大规模扩大等离子发电量，可以选择MK2聚变产线，但MK3聚变产线可能是个更好的选择。%n%n0.144:1的反应堆比例也同样适用于这步。
 
 # Quest: I'll teach you... how to Praise the Sun!
 betterquesting.quest.Hn_igsosSbKsnATeYgvPgw.name=§9§l我来教你……怎么赞美太阳！
@@ -8308,7 +8308,7 @@ betterquesting.quest.pLCgOVmqTUCudSXZusnceg.desc=这是我和你提过的那个�
 
 # Quest: Force Plasma - The Mk1 Ending
 betterquesting.quest.tSCw6KSbR8a4TCNWlrmkYQ.name=力量等离子体 - MK-I结束
-betterquesting.quest.tSCw6KSbR8a4TCNWlrmkYQ.desc=得到之前的两种等离子体后，即刻把他们聚变成新的东西——氖等离子体。直接用的话，没准你会做出来Neon（霓虹灯/氖气）！当然更多还是用来生产后面更有用的材料，多留意一下。%n%n然而氖不是MK1最后一个需要做的等离子体。你需要在适当的阶段搞定三种等离子体的生产，和一个非等离子材料，才能开始最后的步骤得到最终想要的发电用的等离子体。 那个非等离子体材料是奥金，你之前可能已经用过了。这一步你最好用合金高炉来实现自动化，并附带稳定的钍-232供应。%n%n翻合成表时你大概会发现制作1000L力量等离子体只需要144L氖等离子体，后面系列任务的最终目标产出步骤也是这个数量关系，而且都是一系列聚变配方的瓶颈步骤。一台力量等离子体聚变需要0.144台氖等离子体聚变，或者说，一台聚变生产氖能供约7台生产力量等离子（准确说是6.944……台）。%n%nMK1部分的核聚变产链到力量等离子体为止，这是拥有每桶150M EU燃料值的等离子体，它在使用无尽催化剂转子的特大等离子涡轮中的效率惩罚为53.5%%，而氦等离子同情况下的效率惩罚为86.1%%。可能ZPM阶段你还不需要这些，但这些将会是你未来发展的奠基石。
+betterquesting.quest.tSCw6KSbR8a4TCNWlrmkYQ.desc=得到之前的两种等离子体后，即刻把他们聚变成新的东西——氖等离子体。直接用的话，没准你会做出来Neon（霓虹灯/氖气）！当然更多还是用来生产后面更有用的材料，多留意一下。%n%n然而氖不是MK1最后一个需要做的等离子体。你需要在适当的阶段搞定三种等离子体的生产，和一个非等离子材料，才能开始最后的步骤得到最终想要的发电用的等离子体。 那个非等离子体材料是奥金，你之前可能已经用过了。这一步你最好用合金高炉来实现自动化，并附带稳定的钍-232供应。%n%n翻合成表时你大概会发现制作1000 L力量等离子体只需要144 L氖等离子体，后面系列任务的最终目标产出步骤也是这个数量关系，而且都是一系列聚变配方的瓶颈步骤。一台力量等离子体聚变需要0.144台氖等离子体聚变，或者说，一台聚变生产氖能供约7台生产力量等离子（准确说是6.944……台）。%n%nMK1部分的核聚变产链到力量等离子体为止，这是拥有每桶150M EU燃料值的等离子体，它在使用无尽催化剂转子的特大等离子涡轮中的效率惩罚为53.5%%，而氦等离子同情况下的效率惩罚为86.1%%。可能ZPM阶段你还不需要这些，但这些将会是你未来发展的奠基石。
 
 # Quest: Well, It Doesn't Produce Any Pollution...
 betterquesting.quest.xCs-hKv-SV23LlvnYVroZA.name=§8§l至少，它不会产生任何污染……
@@ -8843,7 +8843,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMLg.desc=四硝基甲烷（TNM）的一�
 
 # Quest: Green Ethenone
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMLw.name=绿色乙烯酮
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMLw.desc=四硝基甲烷（TNM）的另一半就是乙烯酮了。同样，蒸馏塔可以让你更轻松，不过乙烯酮也比较简单明了：乙酸或丙酮都可以合成乙烯酮，这两者也都是蒸馏塔的输出产物。%n%n如果要合成乙酸的话需要用到硫酸，丙酮就简单些了，不过两种方式都可以。要了解的一件重要事情是，与其他化学品相比，你只需要少量的乙烯酮。用于生物柴油时，200L的乙烯酮足以用来合成9000L的高十六烷值柴油，在100%%效率下相当于9M EU。考虑到这一点，每桶乙烯酮相当于45M EU！ 要我说，真是太强了。%n%n显然，生产高十六烷值柴油的瓶颈将是生物柴油，或者换句话说是种子油/鱼油。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMLw.desc=四硝基甲烷（TNM）的另一半就是乙烯酮了。同样，蒸馏塔可以让你更轻松，不过乙烯酮也比较简单明了：乙酸或丙酮都可以合成乙烯酮，这两者也都是蒸馏塔的输出产物。%n%n如果要合成乙酸的话需要用到硫酸，丙酮就简单些了，不过两种方式都可以。要了解的一件重要事情是，与其他化学品相比，你只需要少量的乙烯酮。用于生物柴油时，200 L的乙烯酮足以用来合成9000 L的高十六烷值柴油，在100%%效率下相当于9M EU。考虑到这一点，每桶乙烯酮相当于45M EU！ 要我说，真是太强了。%n%n显然，生产高十六烷值柴油的瓶颈将是生物柴油，或者换句话说是种子油/鱼油。
 
 # Quest: Green Cetane-Boosted Diesel
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMMA.name=绿色高十六烷值柴油
@@ -9052,7 +9052,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMaA.desc=很遗憾，之前的那座反�
 
 # Quest: Inputs and Outputs in the LFTR
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMaQ.name=液态氟钍反应堆的输入与输出
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMaQ.desc=假设你已经建造了液态氟钍反应堆和反应堆燃料精炼厂，而且可用的燃料也已经输入，那么你就可以为反应堆通电并让其自行运行。随着反应堆的运行，使用燃料1，配合4个IV动力仓，它可以输出4A-IV；并且每个循环持续100秒（你可以在NEI找到该配方，有专门的一页介绍液态氟钍反应堆可以使用的3种燃料，以及它们能输出什么）。%n%n其他的呢？整个发电设施有两个输入和四个输出。输入之一为3种燃料中的任意一种，另一个输入是四氟铍酸锂（LTFB）。 而在输出端，有一种是固定的：铀-233，少量随机输出，每次输出平均10秒。 还有另外两种输出，枯竭铀熔盐和六氟化铀，来自于每种燃料，不过更好的燃料每次循环出产更多。 最后，枯竭钍熔盐或枯竭钍铍熔盐也是可能的输出，前者来自于燃料1，而后者来自于另外两种燃料，钍铍要比钍的更具价值。而所有这些都是为了处理后，得到更好的液态氟钍反应堆燃料，以及出产有用的增殖副产物。%n%n让我们从燃料1开始，每桶需要两桶四氟铍酸锂，可持续燃烧1000秒，并以32,768 EU/t的功率输出总计655,536,000 EU。在此之后，你会获得平均367L的铀-233、250L的枯竭铀熔盐、500L的枯竭钍熔盐，以及5L的六氟化铀。 正如你所看到的，这是一台缓慢燃烧的反应堆，这些流体每一桶都弥足珍贵！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMaQ.desc=假设你已经建造了液态氟钍反应堆和反应堆燃料精炼厂，而且可用的燃料也已经输入，那么你就可以为反应堆通电并让其自行运行。随着反应堆的运行，使用燃料1，配合4个IV动力仓，它可以输出4A-IV；并且每个循环持续100秒（你可以在NEI找到该配方，有专门的一页介绍液态氟钍反应堆可以使用的3种燃料，以及它们能输出什么）。%n%n其他的呢？整个发电设施有两个输入和四个输出。输入之一为3种燃料中的任意一种，另一个输入是四氟铍酸锂（LTFB）。 而在输出端，有一种是固定的：铀-233，少量随机输出，每次输出平均10秒。 还有另外两种输出，枯竭铀熔盐和六氟化铀，来自于每种燃料，不过更好的燃料每次循环出产更多。 最后，枯竭钍熔盐或枯竭钍铍熔盐也是可能的输出，前者来自于燃料1，而后者来自于另外两种燃料，钍铍要比钍的更具价值。而所有这些都是为了处理后，得到更好的液态氟钍反应堆燃料，以及出产有用的增殖副产物。%n%n让我们从燃料1开始，每桶需要两桶四氟铍酸锂，可持续燃烧1000秒，并以32,768 EU/t的功率输出总计655,536,000 EU。在此之后，你会获得平均367 L的铀-233、250 L的枯竭铀熔盐、500 L的枯竭钍熔盐，以及5 L的六氟化铀。 正如你所看到的，这是一台缓慢燃烧的反应堆，这些流体每一桶都弥足珍贵！
 
 # Quest: First Steps in Reprocessing
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMag.name=再处理的第一步
@@ -9076,7 +9076,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMcA.desc=我们到了，裂变的终章�
 
 # Quest: Tin Plasma From T2
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMcg.name=2级聚变 锡等离子体
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMcg.desc=将核聚变反应堆升级到MK-II后，你就可以解锁更好的发电配方了，这就是锡等离子体。氦-3与此前是一样的，不同的是现在与银发生聚变，而银有非常非常多的方式可以实现自动化。处理速度比之前略高，不过这种等离子体的燃值远高于此前的1级聚变离子，高达每桶150,000,000 EU。这样令人叹为观止的燃值，意味着单独一座2级核聚变反应堆，100%%燃料效率下的输出可达2,700,000 EU/t，再算上你现在可用的涡轮加成，这个数字还可以翻倍甚至再多的！%n%n想要完成消耗这些等离子体，你需要用上10台或更多台大型等离子涡轮，还要配上优秀的涡轮转子。不过在此之前，你最好先用这种等离子体测试一下自己的涡轮，最好是在创造模式下测试，因为燃值实在太高，1升等离子体在100%%效率下都蕴含150,000 EU。如果将输入速度设为高于2L/t，那就会直接超过ZPM动力仓的上限；如果涡轮转子的效率超过174%%，甚至2L/t都会超上限！所以在你升级动力仓之前，你都会头疼怎么降低输出功率，降低效率……只有一种办法可以解决这个问题。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMcg.desc=将核聚变反应堆升级到MK-II后，你就可以解锁更好的发电配方了，这就是锡等离子体。氦-3与此前是一样的，不同的是现在与银发生聚变，而银有非常非常多的方式可以实现自动化。处理速度比之前略高，不过这种等离子体的燃值远高于此前的1级聚变离子，高达每桶150,000,000 EU。这样令人叹为观止的燃值，意味着单独一座2级核聚变反应堆，100%%燃料效率下的输出可达2,700,000 EU/t，再算上你现在可用的涡轮加成，这个数字还可以翻倍甚至再多的！%n%n想要完成消耗这些等离子体，你需要用上10台或更多台大型等离子涡轮，还要配上优秀的涡轮转子。不过在此之前，你最好先用这种等离子体测试一下自己的涡轮，最好是在创造模式下测试，因为燃值实在太高，1升等离子体在100%%效率下都蕴含150,000 EU。如果将输入速度设为高于2 L/t，那就会直接超过ZPM动力仓的上限；如果涡轮转子的效率超过174%%，甚至2 L/t都会超上限！所以在你升级动力仓之前，你都会头疼怎么降低输出功率，降低效率……只有一种办法可以解决这个问题。
 
 # Quest: The Overclocking of the Ages
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMdA.name=超频时代
@@ -9088,7 +9088,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMdQ.desc=一台MK-II核聚变反应堆�
 
 # Quest: Bismuth Plasma For Soldering
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMdg.name=铋等离子体--焊料
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMdg.desc=谁会把等离子体当作焊料啊？这太疯狂了。好吧，到这个阶段，所有进展都很疯狂，仅此而已。%n%n不过，并非直接用等离子体充当焊料。再一次，这是一种突变活性焊料，现在在讨论它的流体输入：锡等离子体和铋等离子体。锡和铋是此前焊料的两种主要成分，这也是它们存在于此的原因。锡等离子体是2级聚变配方，而且你可能已经生产了不少用来发电，但铋等离子体是3级聚变配方，输入为锌等离子体和熔融钽，最终实际上是氚、铜和钽。%n%n配方的耗能较低，你只需要保证输入就行。氚可以从氘中离心获得，而氘又是从氢中离心得来的，另外两种输入都很简单。生产40000L这种焊料需要消耗每种等离子体18000L，几乎一种占了焊料的一半。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMdg.desc=谁会把等离子体当作焊料啊？这太疯狂了。好吧，到这个阶段，所有进展都很疯狂，仅此而已。%n%n不过，并非直接用等离子体充当焊料。再一次，这是一种突变活性焊料，现在在讨论它的流体输入：锡等离子体和铋等离子体。锡和铋是此前焊料的两种主要成分，这也是它们存在于此的原因。锡等离子体是2级聚变配方，而且你可能已经生产了不少用来发电，但铋等离子体是3级聚变配方，输入为锌等离子体和熔融钽，最终实际上是氚、铜和钽。%n%n配方的耗能较低，你只需要保证输入就行。氚可以从氘中离心获得，而氘又是从氢中离心得来的，另外两种输入都很简单。生产40000 L这种焊料需要消耗每种等离子体18000 L，几乎一种占了焊料的一半。
 
 # Quest: Optional Tier 2 Fusion
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMdw.name=MK-II 聚变的可选配方
@@ -9393,7 +9393,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFqA.desc=每枚火箭都需要一台控�
 
 # Quest: Cargo Rocket Schematic
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFqQ.name=货运火箭设计图
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFqQ.desc=货运火箭能够在星际间运输固体物品，是在不依赖于末影箱子的情况下在星际间运输物品的完美方式。%n%n这枚火箭可装载2000L火箭燃料。 安全燃料水平为80%%。%n%n你可以用箱子填入正确的插槽，以将存储空间增加到36以及54格。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFqQ.desc=货运火箭能够在星际间运输固体物品，是在不依赖于末影箱子的情况下在星际间运输物品的完美方式。%n%n这枚火箭可装载2000 L火箭燃料。 安全燃料水平为80%%。%n%n你可以用箱子填入正确的插槽，以将存储空间增加到36以及54格。
 
 # Quest: Astro Miner
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFqg.name=太空采矿机
@@ -9689,7 +9689,7 @@ betterquesting.quest.FMul7onaSFmWwPZRUSR3FA.desc=这个方块用来配置母舰�
 
 # Quest: Fancy Stripes!
 betterquesting.quest.OaE5CLFfQ8CNDmlmBWB6ZA.name=炫酷！
-betterquesting.quest.OaE5CLFfQ8CNDmlmBWB6ZA.desc=你需要引擎来驱动你的母舰。有两种不同等级的引擎及其基座，你可以在一台引擎上按§n水平直线§r安装1~10个基座。每个额外的基座都会按加算提升推力。如果你想，可以安装多个引擎，但其基座必须分开，并且所有引擎应当面向相同方向以获得最大效率。引擎和基座会组装为一个可右键打开的机器，并可以装填燃料。%n%n母舰根据可用推力和飞行距离决定其燃料消耗和总飞行时间。不过如果飞行时间如果超过一个游戏日，母舰不会允许起飞；这意味着要抵达目的地你需要足够高的推力。%n%n要抵达拉星系，使用每种引擎所需的最低配置如下：%n%n一台§5火箭引擎喷口§r（T1）提供每个§5火箭引擎基座§r§22MN§r推力，并且在飞行中消耗§32L/t§r的§6硅岩基流体燃料-MkII§r。要抵达拉星系，你至少需要§n9§r个火箭引擎基座和92,440L燃料。%n%n一台§5离子推进器喷口§r（T2）提供每个§5离子推进器基座§r§225MN§r推力，并且在飞行中消耗§31L/t§r的§6氙§r和§c10 EU/t§r能量。要抵达拉星系，你至少需要§n7§r个离子推进器基座，20,970L氙和31,970 EU。%n%n不论使用哪一种配置，若从主世界出发，你都需要先在比邻星停下补充燃料，然后再继续前往拉星系。%n%n[note]强烈推荐使用T1路线，因为所需材料要便宜得多！[/note]
+betterquesting.quest.OaE5CLFfQ8CNDmlmBWB6ZA.desc=你需要引擎来驱动你的母舰。有两种不同等级的引擎及其基座，你可以在一台引擎上按§n水平直线§r安装1~10个基座。每个额外的基座都会按加算提升推力。如果你想，可以安装多个引擎，但其基座必须分开，并且所有引擎应当面向相同方向以获得最大效率。引擎和基座会组装为一个可右键打开的机器，并可以装填燃料。%n%n母舰根据可用推力和飞行距离决定其燃料消耗和总飞行时间。不过如果飞行时间如果超过一个游戏日，母舰不会允许起飞；这意味着要抵达目的地你需要足够高的推力。%n%n要抵达拉星系，使用每种引擎所需的最低配置如下：%n%n一台§5火箭引擎喷口§r（T1）提供每个§5火箭引擎基座§r§22MN§r推力，并且在飞行中消耗§32 L/t§r的§6硅岩基流体燃料-MkII§r。要抵达拉星系，你至少需要§n9§r个火箭引擎基座和92,440 L燃料。%n%n一台§5离子推进器喷口§r（T2）提供每个§5离子推进器基座§r§225MN§r推力，并且在飞行中消耗§31 L/t§r的§6氙§r和§c10 EU/t§r能量。要抵达拉星系，你至少需要§n7§r个离子推进器基座，20,970 L氙和31,970 EU。%n%n不论使用哪一种配置，若从主世界出发，你都需要先在比邻星停下补充燃料，然后再继续前往拉星系。%n%n[note]强烈推荐使用T1路线，因为所需材料要便宜得多！[/note]
 
 # Quest: A T0 Rocket? What?
 betterquesting.quest.Oiy66UDmTVeZ95pN0yunBg.name=0阶火箭？什么？
@@ -13761,7 +13761,7 @@ betterquesting.questline.AAAAAAAAAAAAAAAAAAAAHA.desc=当普通魔法不够的时
 
 # Quest: Incense Crucible
 betterquesting.quest.1PpNSMRMR_-6fCQnguQX-A.name=香炉
-betterquesting.quest.1PpNSMRMR_-6fCQnguQX-A.desc=1.12.2血魔法中熏香祭坛的原型机%n%n其增益效果大体相似，但运作机制截然不同。%n香灰需逐阶递进使用，目前仅支持§e木灰§r与§4玫香粉末§r。%n%n香炉中存在香灰时会逸出白烟，附近侦测到可强化玩家时香炉将点燃。%n玩家香值＞0时，牺牲匕首会进入过载状态，右键献祭全部血量，仅保留1颗心。%n%n§e木灰§r：香值从§90§r提升至§9400§r%n§4玫香粉末§r：香值从§9400§r强化至§9800§r。不会从§90§r直接变成§9800§r%n%n献祭自身获得的LP增益取决于§9香值§r：%n%n§dLP§r = §d200LP§r × §c献祭红心数§r × §b香效系数§r%n%n§b香效系数§r = 1 + §9香值§r × 0.001
+betterquesting.quest.1PpNSMRMR_-6fCQnguQX-A.desc=1.12.2血魔法中熏香祭坛的原型机%n%n其增益效果大体相似，但运作机制截然不同。%n香灰需逐阶递进使用，目前仅支持§e木灰§r与§4玫香粉末§r。%n%n香炉中存在香灰时会逸出白烟，附近侦测到可强化玩家时香炉将点燃。%n玩家香值＞0时，牺牲匕首会进入过载状态，右键献祭全部血量，仅保留1颗心。%n%n§e木灰§r：香值从§90§r提升至§9400§r%n§4玫香粉末§r：香值从§9400§r强化至§9800§r。不会从§90§r直接变成§9800§r%n%n献祭自身获得的LP增益取决于§9香值§r：%n%n§dLP§r = §d200 LP§r × §c献祭红心数§r × §b香效系数§r%n%n§b香效系数§r = 1 + §9香值§r × 0.001
 
 # Quest: Tier 2 Sigils
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA5A.name=2阶印记
@@ -13769,7 +13769,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAA5A.desc=有了强化石板，你就能�
 
 # Quest: Paying the Highest Price
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAoQ.name=付出最高的代价
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAoQ.desc=当一般的魔法已经不能满足你需要的时候，你可能需要一些……更强大的力量。这份力量需要用血液来支付，你的血……或者是其他什么人或者生物的。%n%n在第一阶，你只需要放置一个血之祭坛。建议做好规划，这个祭坛将会越来越大，最高级祭坛占地23x23。%n%n请注意，在GTNH中，我们削减了获得的血并提高了合成消耗。 做好心理准备。%n%n初始祭坛内部有10,000L的储量，还有1,000L输入/出缓存（你可以将血抽出或者泵入祭坛，但一开始的速度很慢）。 血会优先注满输入/出缓存，你在第一次合成时需要注意这一点。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAoQ.desc=当一般的魔法已经不能满足你需要的时候，你可能需要一些……更强大的力量。这份力量需要用血液来支付，你的血……或者是其他什么人或者生物的。%n%n在第一阶，你只需要放置一个血之祭坛。建议做好规划，这个祭坛将会越来越大，最高级祭坛占地23x23。%n%n请注意，在GTNH中，我们削减了获得的血并提高了合成消耗。 做好心理准备。%n%n初始祭坛内部有10,000 L的储量，还有1,000 L输入/出缓存（你可以将血抽出或者泵入祭坛，但一开始的速度很慢）。 血会优先注满输入/出缓存，你在第一次合成时需要注意这一点。
 
 # Quest: Portable Battery...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAApA.name=便携式电池……（Portable battery...）
@@ -13777,7 +13777,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAApA.desc=使用它会将其与自己绑�
 
 # Quest: Poke
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAsQ.name=§o戳你一下§r
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAsQ.desc=是时候抽血了。你必须从你自己开始……%n%n每次使用可为祭坛注入100LP.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAsQ.desc=是时候抽血了。你必须从你自己开始……%n%n每次使用可为祭坛注入100 LP.
 
 # Quest: Tier 3 Sigils
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABlg.name=3阶印记
@@ -13865,7 +13865,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABqg.desc=戳你自己的手指产生的�
 
 # Quest: Tier 3 Runes
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABqw.name=3阶符文
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABqw.desc=第一种符文每枚以乘法叠加方式将祭坛输入/输出缓存速率提高50%%，第二种符文每枚为祭坛增加3500L容量，因祭坛缓存固定为祭坛容量的10%%，因此祭坛缓存容量也随之增加。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABqw.desc=第一种符文每枚以乘法叠加方式将祭坛输入/输出缓存速率提高50%%，第二种符文每枚为祭坛增加3500 L容量，因祭坛缓存固定为祭坛容量的10%%，因此祭坛缓存容量也随之增加。
 
 # Quest: Rituals Made Easy
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABrA.name=仪式让生活更美好
@@ -13997,11 +13997,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFLQ.desc=是时候得到更多的血液�
 
 # Quest: Blood Letters Pack
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJkw.name=血液背包
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJkw.desc=血液背包会每次扣除半颗心并转化为100LP存储，直到半血为止（额外生命上限也计算在内），背包的存储上限为10,000LP。 当血之祭坛没有正在合成的物品时，你可以手持背包右键祭坛，将其内存储的LP注入祭坛中。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJkw.desc=血液背包会每次扣除半颗心并转化为100 LP存储，直到半血为止（额外生命上限也计算在内），背包的存储上限为10,000 LP。 当血之祭坛没有正在合成的物品时，你可以手持背包右键祭坛，将其内存储的LP注入祭坛中。
 
 # Quest: Glass Sacrificial Dagger
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJlA.name=玻璃牺牲匕首
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJlA.desc=玻璃牺牲匕首的使用方式与普通牺牲匕首一致，不同的是每次它能带来500LP。%n%n手持燧石打碎普通玻璃即可获得玻璃碎片。%n%n不幸的是，玻璃献祭刀好像有些bug，但又有人说它一切正常。自己试试吧，遇到问题就提issue。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJlA.desc=玻璃牺牲匕首的使用方式与普通牺牲匕首一致，不同的是每次它能带来500 LP。%n%n手持燧石打碎普通玻璃即可获得玻璃碎片。%n%n不幸的是，玻璃献祭刀好像有些bug，但又有人说它一切正常。自己试试吧，遇到问题就提issue。
 
 # Quest: Imperfect Ritual Stone
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJlQ.name=不完善的仪式石
@@ -14009,7 +14009,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJlQ.desc=通过这块石头，你能举�
 
 # Quest: Well of Suffering
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJlg.name=苦难之井
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJlg.desc=苦难之井仪式将对半径6格内的怪物造成伤害，并将获得的血液注入6格之内的祭坛。每个怪物每次伤害消耗2LP，而基础收获是10LP，是不是有点赚头？更棒的是，你还能通过献祭符文提高收获的LP，是不是血赚？更不用说这个仪式可以全自动运行，自动化获取LP！%n%n[note]除了献祭活的怪物之外，你也可以使用仪式模式的工业屠宰场以获得同样的效果[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJlg.desc=苦难之井仪式将对半径6格内的怪物造成伤害，并将获得的血液注入6格之内的祭坛。每个怪物每次伤害消耗2 LP，而基础收获是10 LP，是不是有点赚头？更棒的是，你还能通过献祭符文提高收获的LP，是不是血赚？更不用说这个仪式可以全自动运行，自动化获取LP！%n%n[note]除了献祭活的怪物之外，你也可以使用仪式模式的工业屠宰场以获得同样的效果[/note]
 
 # Quest: Demon Blood Shards
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJmA.name=恶魔鲜血碎片
@@ -14613,7 +14613,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAERw.desc=要是金子攒够了，你就�
 
 # Quest: Moron's Guide to Better Trees
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEWw.name=种树傻瓜指南
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEWw.desc=林业的树有多种属性。当你获得一棵具有某条优秀属性的树后，就可以把这条属性移植到其他树身上。这样一来，你就能得到一棵集全部你理想属性于一身的终极神树——包括结果实的种类！要是你已经能制造基因工业（Gendustry）的机器，还可以用它们提取基因。%n%n[warn]由于蝴蝶会严重影响TPS，请在室内或者地下进行你的林业树木培育工作。[/warn]%n%n请记住，完成杂交树任务所需提交的是“纯合”的树，“杂合”的树可不行。你最好先进行保留性杂交，直至拿到所有的纯种树为止。%n%n想要加快树木培育速度，就把树围起来，让蝴蝶跑不出去，然后培育活动范围和授粉性状更良好的蜜蜂。还可以使用框架——如果你做得起它们的话。要是你能造出蜂箱组，筛滤（花粉收集）也能帮助你更精准地育种。你要么得用蜜蜂，要么用蝴蝶，因为树木不会自行相互授粉。%n%n树具有以下属性：%n§2树苗/生育能力（S）§r：破坏树叶获得树苗的概率。高树苗值适合用于制作生物质或其他用途。你想要的应该是巴尔杉树、醋栗树和枫香树。%n%n等位基因    掉落概率%n最低        1%%%n较低        2.5%%%n低          3.5%%%n平均        5%%%n高          10%%%n%n[warn]成熟（M）[/warn]：树苗长成树的速度。如果你打算直接砍树获取原木，这个参数很重要。金树莓的成熟速度为最快。%n%n等位基因    长成时间%n最慢        10%n较慢        7%n慢速        5%n平均        4%n快速        3%n较快        2%n最快        ?%n%n§d高度（H）§r：决定树木的高度。巨杉的数值最好，只是可能有点§o太§r高大了。%n%n等位基因    高度值%n最小        25%%%n较小        50%%%n小          75%%%n平均        100%%%n大          125%%%n较大        150%%%n最大        175%%%n巨大        BIG%n%n§b干围（G）§r：树的粗细。越粗的树有越多的原木与树叶，但也需要更多的树苗才能开始生长。必须使用同种且干围相同的树苗。西北角的树苗决定了新树的状态，催长时也应在此处施用骨粉。在这一属性上，巨杉仍然是最优的。%n%n等位基因/尺寸%n1x1%n2x2%n3x3%n4x4%n%n产量（Y）：破坏树叶获得果实的概率。苹果树和辣椒的数值最高。%n%n等位基因    掉落概率%n最低        2.5%%%n较低        5%%%n低          10%%%n平均        20%%%n高          30%%%n较高        ?%%%n%n§6多汁（S）§r：控制两种属性：(1)树叶中果实成熟的速度，(2)在林业的发酵机中，每个树苗可产生的生物质量。每个游戏刻，每个带有果实的树叶方块都有概率成长一个阶段，更高的多汁属性对应着更高的成长概率。你可以用蜂蜜或果汁来提高发酵机的产率。高槿树和红花槭具有最高的多汁属性。在NEI中无法查询已分析树苗在发酵机中的合成配方（“杂合”树苗大概也如此）。%n%n等位基因     多汁属性  成熟速度%n最低    0.10          1x%n较低     0.20          2x%n低        0.30          3x%n平均  0.40          4x%n高        0.60          6x%n更高    0.80          8x%n最高   1.00         10x %n%n等位基因    生物质（林业）%n最低        50 L%n较低        100 L%n低          150 L%n平均        200 L%n高          300 L%n%n[warn]耐火[/warn]：这条属性适用于原木。只有海岸红杉和巨杉拥有耐火属性。%n%n§7特殊效果§r：所有树都没有特殊效果。%n%n下面是关于其他参数的信息：%n%n§2生长§r：绿心樟树是唯一的例外，它要求的不是光照而是热带环境，只能在温度为90%%-190%%，且湿度为90%%-200%%的生物群系中培育，只能在120%%-190%%的温度和90%%-200%%的湿度下生长。剩余所有树种，都仅需光照即可生长。%n%n[note]土壤[/note]：所有树种都为“平均”，具体含义不明。可能与下面提到的一些未被真正使用的属性有关。%n%n§3耐受§r：是否可以在沙地上种植。只有沙漠刺槐和猴面包树可以耐受沙地。这条属性只有两种取值：平原或平原+沙漠。%n%n§5结果§r：理论上树木会结什么果。由物种决定。树木只可能结出这条属性列出类型的果实，而与树木在果实（F）属性下显示的值无关。有些更多树（Extra Trees）模组的树种支持全部四种果实类型，但林业本体没有这样的树。%n%n§a果实（F）§r：决定树木出产的水果或坚果。每种水果/坚果有不同的优势：%n李子和樱桃李只产出100L果汁，但在流体提取机或榨汁机中有60%%的概率出产覆盖物。%n木瓜可产出600L果汁，但覆盖物的产率仅为10%%。%n椰子可产出300L种子油，但产出覆盖物的概率仅为25%%。%n使用林业的多方块农场，就不用为了获取水果/坚果而破坏树叶方块了。将其模式设置为手动果园，然后将所有东西都摆好。%n%n§b族群§r：告诉你果实属性中列出的水果/坚果所属的族群是什么：梨果族、梅果族、坚果族或是丛林。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEWw.desc=林业的树有多种属性。当你获得一棵具有某条优秀属性的树后，就可以把这条属性移植到其他树身上。这样一来，你就能得到一棵集全部你理想属性于一身的终极神树——包括结果实的种类！要是你已经能制造基因工业（Gendustry）的机器，还可以用它们提取基因。%n%n[warn]由于蝴蝶会严重影响TPS，请在室内或者地下进行你的林业树木培育工作。[/warn]%n%n请记住，完成杂交树任务所需提交的是“纯合”的树，“杂合”的树可不行。你最好先进行保留性杂交，直至拿到所有的纯种树为止。%n%n想要加快树木培育速度，就把树围起来，让蝴蝶跑不出去，然后培育活动范围和授粉性状更良好的蜜蜂。还可以使用框架——如果你做得起它们的话。要是你能造出蜂箱组，筛滤（花粉收集）也能帮助你更精准地育种。你要么得用蜜蜂，要么用蝴蝶，因为树木不会自行相互授粉。%n%n树具有以下属性：%n§2树苗/生育能力（S）§r：破坏树叶获得树苗的概率。高树苗值适合用于制作生物质或其他用途。你想要的应该是巴尔杉树、醋栗树和枫香树。%n%n等位基因    掉落概率%n最低        1%%%n较低        2.5%%%n低          3.5%%%n平均        5%%%n高          10%%%n%n[warn]成熟（M）[/warn]：树苗长成树的速度。如果你打算直接砍树获取原木，这个参数很重要。金树莓的成熟速度为最快。%n%n等位基因    长成时间%n最慢        10%n较慢        7%n慢速        5%n平均        4%n快速        3%n较快        2%n最快        ?%n%n§d高度（H）§r：决定树木的高度。巨杉的数值最好，只是可能有点§o太§r高大了。%n%n等位基因    高度值%n最小        25%%%n较小        50%%%n小          75%%%n平均        100%%%n大          125%%%n较大        150%%%n最大        175%%%n巨大        BIG%n%n§b干围（G）§r：树的粗细。越粗的树有越多的原木与树叶，但也需要更多的树苗才能开始生长。必须使用同种且干围相同的树苗。西北角的树苗决定了新树的状态，催长时也应在此处施用骨粉。在这一属性上，巨杉仍然是最优的。%n%n等位基因/尺寸%n1x1%n2x2%n3x3%n4x4%n%n产量（Y）：破坏树叶获得果实的概率。苹果树和辣椒的数值最高。%n%n等位基因    掉落概率%n最低        2.5%%%n较低        5%%%n低          10%%%n平均        20%%%n高          30%%%n较高        ?%%%n%n§6多汁（S）§r：控制两种属性：(1)树叶中果实成熟的速度，(2)在林业的发酵机中，每个树苗可产生的生物质量。每个游戏刻，每个带有果实的树叶方块都有概率成长一个阶段，更高的多汁属性对应着更高的成长概率。你可以用蜂蜜或果汁来提高发酵机的产率。高槿树和红花槭具有最高的多汁属性。在NEI中无法查询已分析树苗在发酵机中的合成配方（“杂合”树苗大概也如此）。%n%n等位基因     多汁属性  成熟速度%n最低    0.10          1x%n较低     0.20          2x%n低        0.30          3x%n平均  0.40          4x%n高        0.60          6x%n更高    0.80          8x%n最高   1.00         10x %n%n等位基因    生物质（林业）%n最低        50 L%n较低        100 L%n低          150 L%n平均        200 L%n高          300 L%n%n[warn]耐火[/warn]：这条属性适用于原木。只有海岸红杉和巨杉拥有耐火属性。%n%n§7特殊效果§r：所有树都没有特殊效果。%n%n下面是关于其他参数的信息：%n%n§2生长§r：绿心樟树是唯一的例外，它要求的不是光照而是热带环境，只能在温度为90%%-190%%，且湿度为90%%-200%%的生物群系中培育，只能在120%%-190%%的温度和90%%-200%%的湿度下生长。剩余所有树种，都仅需光照即可生长。%n%n[note]土壤[/note]：所有树种都为“平均”，具体含义不明。可能与下面提到的一些未被真正使用的属性有关。%n%n§3耐受§r：是否可以在沙地上种植。只有沙漠刺槐和猴面包树可以耐受沙地。这条属性只有两种取值：平原或平原+沙漠。%n%n§5结果§r：理论上树木会结什么果。由物种决定。树木只可能结出这条属性列出类型的果实，而与树木在果实（F）属性下显示的值无关。有些更多树（Extra Trees）模组的树种支持全部四种果实类型，但林业本体没有这样的树。%n%n§a果实（F）§r：决定树木出产的水果或坚果。每种水果/坚果有不同的优势：%n李子和樱桃李只产出100 L果汁，但在流体提取机或榨汁机中有60%%的概率出产覆盖物。%n木瓜可产出600 L果汁，但覆盖物的产率仅为10%%。%n椰子可产出300 L种子油，但产出覆盖物的概率仅为25%%。%n使用林业的多方块农场，就不用为了获取水果/坚果而破坏树叶方块了。将其模式设置为手动果园，然后将所有东西都摆好。%n%n§b族群§r：告诉你果实属性中列出的水果/坚果所属的族群是什么：梨果族、梅果族、坚果族或是丛林。
 
 # Quest: Kinetic Power HV
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEcQ.name=§5§l动能发电机（HV）
@@ -14877,7 +14877,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAL4A.desc=如若你仔细阅读过戴森�
 
 # Quest: Machine Interface Fluid I/O
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALKg.name=§2§l机器GUI流体输入/输出
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALKg.desc=感谢开发组不懈的努力，现在我们可以直接在GT机器的GUI中，用单元进行流体输入/输出了。只需手持单元或是其他装有流体的容器，点击机器的流体槽即可。%n%n注意事项：%n1) 左键会尝试装满/倒空光标所指的[所有]流体容器。%n2) 右键会尝试装满/倒空光标所指的[一个]流体容器。%n3) 支持所有可在标准GT储罐（比如超级缸或XX电压储罐）使用的流体容器，包括但不限于：水瓶、原版桶、IC2单元、通用流体单元、容量瓶、大型流体单元、高压流体储罐，等等。%n4) 如果流体容器本身支持，可以存取不足一个单元（1000L，熔融态则为144L）的流体。%n5) 请记住，GUI输入不会检查此流体是否为该机器或当前配方的有效流体。%n6) 想要使用EIO的储罐，需要先放置再拿起来才能正常使用。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALKg.desc=感谢开发组不懈的努力，现在我们可以直接在GT机器的GUI中，用单元进行流体输入/输出了。只需手持单元或是其他装有流体的容器，点击机器的流体槽即可。%n%n注意事项：%n1) 左键会尝试装满/倒空光标所指的[所有]流体容器。%n2) 右键会尝试装满/倒空光标所指的[一个]流体容器。%n3) 支持所有可在标准GT储罐（比如超级缸或XX电压储罐）使用的流体容器，包括但不限于：水瓶、原版桶、IC2单元、通用流体单元、容量瓶、大型流体单元、高压流体储罐，等等。%n4) 如果流体容器本身支持，可以存取不足一个单元（1000 L，熔融态则为144 L）的流体。%n5) 请记住，GUI输入不会检查此流体是否为该机器或当前配方的有效流体。%n6) 想要使用EIO的储罐，需要先放置再拿起来才能正常使用。
 
 # Quest: 「 」
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALSA.name=§4§l「 」
@@ -14913,7 +14913,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMQQ.desc=IV阶段带来了四种GT++多�
 
 # Quest: Faster Basic Crops
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMRg.name=§6§l基础作物加速
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMRg.desc=§W欢迎来到我的TED演讲，今天我们来谈谈§6§l极限工业温室。§r%n这是最先进且§l§n无延迟§r的作物农场，并可以为你提供成吨的作物。%n这台机器在§5EV§r阶段就可以制造，但它已经不再支持CropsNH作物了（它们现在由工业农场处理）%n放置控制器方块后对其使用投影仪即可显示整体结构。%n玻璃等级会限制能源等级直到[note]UV[/note]，而[note]UV[/note]玻璃支持所有能源等级。%n手持螺丝刀Shift+右键以切换作物模式（IC2/普通），很遗憾，你不能在同一台机器内同时种植这两种作物。%n这台机器管理作物有三种模式（使用螺丝刀切换）：%n%n§l设置模式（输入）：§r%n这个模式下，你可以将作物种植到机器中。%n只需将种子放入机器的输入总线，然后使用软锤启动机器即可。%n另外，你还需要输入IC2杂交作物生长所需要的方块（如果有的话）。%n等到输入总线空了，就可以关闭机器并切换模式了。%n请注意，基于不同电压等级，机器内部的作物槽位是有限的。%n普通作物的初始槽位数为1，同时§5EV§r后的每个等级槽位数x2，每个槽位可以种植64株同种作物。%n%n§l设置模式（输出）:§r%n此模式下，你可以移动你的温室，或是升级作物。%n机器在此模式下运行时，将在输出总线中输出其内部的所有已种植作物。%n%n§l普通作物运行：§r%n对于普通作物，单次运行相当直截了当。基础运行时间为5秒，运行结束时所有作物都会长成，并将收获从输出总线中输出。另外，从§5EV§r之后，运行时间不断缩短§o（基础运行时间除以超过§6HV§r§o的级数为实际运行时间，最小1秒。WOW）§r%n%n如果你想让作物长得更快点，可以使用肥料（至多增加§l400%%掉落物§r！）。温室会在运行开始的时候，从输入总线中消耗肥料，并仅在本次运行中使用。每个肥料可以给每株作物提供200%%产量加成。此项增益均匀地应用于每株作物上，举例如下：%n普通作物模式，3个小麦种子，1个茶种子，输入4份肥料，你可以获得+150%%小麦掉落，以及+50%%茶掉落。%n%n另外，你的作物都需要水才能生长。每次运行每株作物消耗1000L水。所以，举例来说，如果你种植了576株茶作物，运行电压为[note]UV[/note]，每秒就需要576000L水。%n%n§l最后的注意事项：§r%n无法禁用动画。%n可以用反相灯。%n泥土必须为耕过的沃土（RandomThings的）。%n如果你遇到任何问题或有任何建议，请到github发issue并ping§l@kuba6000§r。%n这台多方块机器是我为了种茶写的……%n玻璃等级必须与能源仓等级匹配。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMRg.desc=§W欢迎来到我的TED演讲，今天我们来谈谈§6§l极限工业温室。§r%n这是最先进且§l§n无延迟§r的作物农场，并可以为你提供成吨的作物。%n这台机器在§5EV§r阶段就可以制造，但它已经不再支持CropsNH作物了（它们现在由工业农场处理）%n放置控制器方块后对其使用投影仪即可显示整体结构。%n玻璃等级会限制能源等级直到[note]UV[/note]，而[note]UV[/note]玻璃支持所有能源等级。%n手持螺丝刀Shift+右键以切换作物模式（IC2/普通），很遗憾，你不能在同一台机器内同时种植这两种作物。%n这台机器管理作物有三种模式（使用螺丝刀切换）：%n%n§l设置模式（输入）：§r%n这个模式下，你可以将作物种植到机器中。%n只需将种子放入机器的输入总线，然后使用软锤启动机器即可。%n另外，你还需要输入IC2杂交作物生长所需要的方块（如果有的话）。%n等到输入总线空了，就可以关闭机器并切换模式了。%n请注意，基于不同电压等级，机器内部的作物槽位是有限的。%n普通作物的初始槽位数为1，同时§5EV§r后的每个等级槽位数x2，每个槽位可以种植64株同种作物。%n%n§l设置模式（输出）:§r%n此模式下，你可以移动你的温室，或是升级作物。%n机器在此模式下运行时，将在输出总线中输出其内部的所有已种植作物。%n%n§l普通作物运行：§r%n对于普通作物，单次运行相当直截了当。基础运行时间为5秒，运行结束时所有作物都会长成，并将收获从输出总线中输出。另外，从§5EV§r之后，运行时间不断缩短§o（基础运行时间除以超过§6HV§r§o的级数为实际运行时间，最小1秒。WOW）§r%n%n如果你想让作物长得更快点，可以使用肥料（至多增加§l400%%掉落物§r！）。温室会在运行开始的时候，从输入总线中消耗肥料，并仅在本次运行中使用。每个肥料可以给每株作物提供200%%产量加成。此项增益均匀地应用于每株作物上，举例如下：%n普通作物模式，3个小麦种子，1个茶种子，输入4份肥料，你可以获得+150%%小麦掉落，以及+50%%茶掉落。%n%n另外，你的作物都需要水才能生长。每次运行每株作物消耗1000 L水。所以，举例来说，如果你种植了576株茶作物，运行电压为[note]UV[/note]，每秒就需要576000 L水。%n%n§l最后的注意事项：§r%n无法禁用动画。%n可以用反相灯。%n泥土必须为耕过的沃土（RandomThings的）。%n如果你遇到任何问题或有任何建议，请到github发issue并ping§l@kuba6000§r。%n这台多方块机器是我为了种茶写的……%n玻璃等级必须与能源仓等级匹配。
 
 # Quest: UV Power Per Turbine
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMXQ.name=§b§l单涡轮UV发电
@@ -14949,7 +14949,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMyg.desc=新技术的问世带来了适�
 
 # Quest: Liquid Cooling Tower
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMyw.name=§4§l§n水冷塔
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMyw.desc=已经撞到了PCB工厂的产能天花板？给它安装一座§5§l水冷塔§r吧；它可以让其范围内的所有PCB工厂进行超频，用§c4倍§r功率和§910L/s§r§n蒸馏水§r来换取§22倍§r处理速度。%n%n要将其连接到PCB工厂，首先左键点击PCB工厂控制器，然后右键点击水冷塔控制器。一台水冷塔可以连接到半径§216§r格范围内的任意数量的PCB工厂。%n%n[note]输入仓位于水冷塔的底层中央。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMyw.desc=已经撞到了PCB工厂的产能天花板？给它安装一座§5§l水冷塔§r吧；它可以让其范围内的所有PCB工厂进行超频，用§c4倍§r功率和§910 L/s§r§n蒸馏水§r来换取§22倍§r处理速度。%n%n要将其连接到PCB工厂，首先左键点击PCB工厂控制器，然后右键点击水冷塔控制器。一台水冷塔可以连接到半径§216§r格范围内的任意数量的PCB工厂。%n%n[note]输入仓位于水冷塔的底层中央。[/note]
 
 # Quest: PCB Factory Tier 2
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMzA.name=§4§l§n2阶PCB工厂
@@ -14957,7 +14957,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMzA.desc=随着纳米锻炉的落成，�
 
 # Quest: Liquid Cooling Tower Tier 2
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMzQ.name=§c§l§n二阶水冷塔
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMzQ.desc=随着你获得掌控时空的能力，你已经有办法维持宇宙空间般的超低温，这使得研发更棒的冷却单元成为可能。特制的机械方块可使内部保持极低温度，同时纳米蜂群得益于其极小的体型，可以有效地进行热量传递。你仍然需要冷却剂，但水由于其太高的凝固点已经不再适用，要是有一种超级……冷却剂……%n%n§5T2§r冷却塔允许用同样的§c4倍§rEU消耗来换取§24倍§r速度，这能让你的配方显著加速。它在运行时需要消耗§910L/s§r的§n超级冷却液§r。%n%n[warn]此升级与更低级的版本不兼容。[/warn]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMzQ.desc=随着你获得掌控时空的能力，你已经有办法维持宇宙空间般的超低温，这使得研发更棒的冷却单元成为可能。特制的机械方块可使内部保持极低温度，同时纳米蜂群得益于其极小的体型，可以有效地进行热量传递。你仍然需要冷却剂，但水由于其太高的凝固点已经不再适用，要是有一种超级……冷却剂……%n%n§5T2§r冷却塔允许用同样的§c4倍§rEU消耗来换取§24倍§r速度，这能让你的配方显著加速。它在运行时需要消耗§910 L/s§r的§n超级冷却液§r。%n%n[warn]此升级与更低级的版本不兼容。[/warn]
 
 # Quest: PCB Factory Tier 3
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMzg.name=§9§l§n3阶PCB工厂
@@ -15101,7 +15101,7 @@ betterquesting.quest.fhzjYvdATJuUQTMUO1pVvA.desc=银桶有72个槽位。
 
 # Quest: Hypercooler
 betterquesting.quest.h4k6r6ohQp2DJl07w8Boog.name=§9§l§n超级冷却
-betterquesting.quest.h4k6r6ohQp2DJl07w8Boog.desc=§5§l超级冷却器§r（HC）模块是你在§9§lUIV§r阶段解锁的第一个§n异星铸造塔§r模块。%n%n超级冷却器模块将需要从输入仓获取三种冷却液中的任意一种，以此为铸造塔提供额外的超频增益。输入仓可替换任意的凛冰机械方块。%n%n允许的冷却液种类：%n1. 超级冷却液（§c100L/s§r）-> §21§r次额外超频%n2. 时空（§c50L/s§r）-> §22§r次额外超频%n3. 永恒（§c25L/s§r）-> §23§r次额外超频%n%n[note]在与一个UXV阶段解锁的模块搭配前，超级冷却器不能使用永恒作为冷却液。[/note]%n%n[warn]每台铸造塔只能安装一个该模块。[/warn]
+betterquesting.quest.h4k6r6ohQp2DJl07w8Boog.desc=§5§l超级冷却器§r（HC）模块是你在§9§lUIV§r阶段解锁的第一个§n异星铸造塔§r模块。%n%n超级冷却器模块将需要从输入仓获取三种冷却液中的任意一种，以此为铸造塔提供额外的超频增益。输入仓可替换任意的凛冰机械方块。%n%n允许的冷却液种类：%n1. 超级冷却液（§c100 L/s§r）-> §21§r次额外超频%n2. 时空（§c50 L/s§r）-> §22§r次额外超频%n3. 永恒（§c25 L/s§r）-> §23§r次额外超频%n%n[note]在与一个UXV阶段解锁的模块搭配前，超级冷却器不能使用永恒作为冷却液。[/note]%n%n[warn]每台铸造塔只能安装一个该模块。[/warn]
 
 # Quest: Multiblock Revolution
 betterquesting.quest.hEsmeH74S4aOOrROI1AHxQ.name=§c§l多方块革命
@@ -15121,7 +15121,7 @@ betterquesting.quest.hvukogcPRX-hht60vc0Zgw.desc=恭喜！你已优雅地完成�
 
 # Quest: Quantum Uplink
 betterquesting.quest.jZURYQZlSuitTiiasN4J8A.name=§2§l§n量子上行链路
-betterquesting.quest.jZURYQZlSuitTiiasN4J8A.desc=§5§l量子上行链路§r是为物质操纵者专门制作的多方块结构，需借助UV科技解锁。%n%n它可以让物质操纵者无视距离，并且跨维度连接到你的ME系统。在上行链路激活时将此工具放入控制器即可链接。上行链路持续消耗1A ZPM能量以运作。%n%n另外你现在可以用它选定区域，创建伪ME样板。这样你可以快速下单用于区域内复制粘贴的所有方块。%n%n[warn]上行链路的强大也是有代价的。从AE系统移动所有物品/流体每次传输都会消耗少量等离子体。%n%n具体而言是：每件物品或每1000L流体消耗16k EU的等离子体。[/warn]
+betterquesting.quest.jZURYQZlSuitTiiasN4J8A.desc=§5§l量子上行链路§r是为物质操纵者专门制作的多方块结构，需借助UV科技解锁。%n%n它可以让物质操纵者无视距离，并且跨维度连接到你的ME系统。在上行链路激活时将此工具放入控制器即可链接。上行链路持续消耗1A ZPM能量以运作。%n%n另外你现在可以用它选定区域，创建伪ME样板。这样你可以快速下单用于区域内复制粘贴的所有方块。%n%n[warn]上行链路的强大也是有代价的。从AE系统移动所有物品/流体每次传输都会消耗少量等离子体。%n%n具体而言是：每件物品或每1000 L流体消耗16k EU的等离子体。[/warn]
 
 # Quest: NEI Next Level Search
 betterquesting.quest.kR1YVSq2R4WFu9KNM9lCZQ.name=§a§lNEI 更高级的搜索
